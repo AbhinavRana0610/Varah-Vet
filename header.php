@@ -32,15 +32,15 @@
   <link rel="icon" type="image/png" sizes="512x512" href="images/icon.png">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="css/main.min.css">
-  <!-- <link rel="stylesheet" href="css/main.min.css"> -->
-  <link rel="stylesheet" href="css/product.min.css">
-  <link rel="stylesheet" href="css/product-styles.min.css">
+  <link rel="stylesheet" href="css/main.min.css?v=20261016">
+  <!-- <link rel="stylesheet" href="css/main.min.css?v=20261016"> -->
+  <link rel="stylesheet" href="css/product.min.css?v=20261016">
+  <link rel="stylesheet" href="css/product-styles.min.css?v=20261016b">
   <link rel="shortcut icon" href="./img/icon.png" type="image/x-icon">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.min.css">
+  <link rel="stylesheet" href="style.min.css?v=20261016">
 
 </head>
 
@@ -67,16 +67,16 @@
   <header class="header" id="siteHeader">
     <div class="container">
       <nav class="navbar">
-        <a href="index.php" class="logo">
+        <a href="./" class="logo">
           <div class="logo-icon">
-            <img src="./img/icon.png" alt="">
+            <img src="./img/icon.png" alt="Varah Healthcare - Animal Feed Supplements Manufacturer in India" title="Varah Healthcare">
           </div>
           <span class="logo-text">Varah<span class="logo-highlight">Vet</span></span>
         </a>
 
         <div class="nav-menu" id="navMenu" aria-hidden="true">
           <ul class="nav-list">
-            <li><a href="index.php" class="nav-link active">Home</a></li>
+            <li><a href="./" class="nav-link active">Home</a></li>
 
             <li><a href="about-us.php" class="nav-link">About Us</a></li>
 
@@ -110,8 +110,8 @@
           </ul>
 
           <div class="cta-button1">
-            <a href="./pdf/Cattle-Catalouge.pdf" target="_blank" class="btn1   primary">Cattle Catalogue</a> 
-            <a href="./pdf/Poultry-catalouge.pdf" target="_blank" class="btn1 outline">Poultry Catalogue</a>
+            <a href="./pdf/cattle-catalogue.pdf" target="_blank" class="btn1   primary">Cattle Catalogue</a> 
+            <a href="./pdf/poultry-catalogue.pdf" target="_blank" class="btn1 outline">Poultry Catalogue</a>
           </div>
 
         </div>
@@ -138,7 +138,7 @@
     <div id="whatsapp-popup" class="popup-form">
       <div class="form-content">
         <span class="close-btn" id="close-whatsapp">&times;</span>
-        <h4>Contact via WhatsApp</h4>
+        <div class="h4">Contact via WhatsApp</div>
         <form id="whatsappForm" method="post">
           <input type="text" id="whatsappName" name="whatsappName" placeholder="Name" required>
           <input type="text" id="whatsappMobile" name="whatsappMobile" placeholder="Mobile" required>
@@ -151,7 +151,7 @@
     <div id="mail-popup" class="popup-form">
       <div class="form-content">
         <span class="close-btn" id="close-mail">&times;</span>
-        <h4>Contact via Email</h4>
+        <div class="h4">Contact via Email</div>
         <form id="mailForm" method="post">
           <input type="text" id="companyName" name="companyName" placeholder="Company Name" required>
           <input type="text" id="name" name="name" placeholder="Name" required>
@@ -302,3 +302,4 @@
         });
     });
   </script>
+<?php include __DIR__ . '/schema.php'; ?>

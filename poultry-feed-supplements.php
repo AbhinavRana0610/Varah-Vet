@@ -1,4 +1,4 @@
-<?php $page_title = "Third party manufacturer of poultry feed supplements in India";
+<?php $page_title = "Third party manufacturer of poultry feed supplements in India | Varah";
   $description = "VARAH HEALTHCARE is a third party manufacturer of poultry feed supplements in India that offers breeders, broilers, and layers cutting-edge, scientifically supported compositions. We provide completely adjustable solutions that satisfy industry requirements";
   $keyword = "Third party manufacturer of poultry feed supplements in India,Third party supplier of poultry feed supplements in India,Third party exporter of poultry feed supplements in India,Third party manufacturer of poultry feed,poultry feed supplements in India,Best Third party manufacturer of poultry feed supplements in India,Top Third party manufacturer of poultry feed supplements in India,Best Third party supplier of poultry feed supplements in India,Top Third party supplier of poultry feed supplements in India,Best Third party exporter of poultry feed supplements in India,Top Third party exporter of poultry feed supplements in India";
   include('header.php'); ?>
@@ -22,13 +22,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/poultry-feed-supp.png" alt="Poultry Feed Supplements Manufacturer in India" title="Poultry Feed Supplements Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/poultry-feed-supp.webp" alt="Poultry Feed Supplements Manufacturer in India" title="Poultry Feed Supplements Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/poultry-feed1.png" alt="Poultry Feed Supplements Manufacturer in India" title="Poultry Feed Supplements Manufacturer in India">
+                                <img src="images/poultry-feed1.webp" alt="Poultry Feed Supplements Manufacturer in India" title="Poultry Feed Supplements Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Details">
+                                <img src="images/mid2.webp" alt="Product Details">
                             </div> -->
                         </div>
                     </div>
@@ -37,13 +37,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/poultry-feed-supp.png" alt="Poultry Feed Supplements Manufacturer in India" title="Poultry Feed Supplements Manufacturer in India">
+                                <img src="images/poultry-feed-supp.webp" alt="Poultry Feed Supplements Manufacturer in India" title="Poultry Feed Supplements Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/poultry-feed1.png" alt="Poultry Feed Supplements Manufacturer in India" title="Poultry Feed Supplements Manufacturer in India">
+                                <img src="images/poultry-feed1.webp" alt="Poultry Feed Supplements Manufacturer in India" title="Poultry Feed Supplements Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 3">
+                                <img src="images/mid2.webp" alt="Thumbnail 3">
                             </div> -->
                         </div>
                     </div>
@@ -53,7 +53,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Poultry Feed Supplements </h1>
+                    <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
                     
                     
@@ -87,7 +87,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/poultry-feed-supp.png" alt="Poultry Feed Supplements Supplier in India" title="Poultry Feed Supplements Supplier in India">
+                    <img src="images/poultry-feed-supp.webp" alt="Poultry Feed Supplements Supplier in India" title="Poultry Feed Supplements Supplier in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -189,6 +189,69 @@
         </div>
     </section>
 
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Poultry Feed Supplements Supplier in India</h2>
+                <p>Varah Healthcare supplies poultry feed supplements to integrators, hatcheries, distributors and veterinary companies across India. Our range includes calcium, multivitamin, liver tonic, growth promoter, immunity and water-soluble products for broilers, layers and breeders.</p>
+                <p>These supplements help improve growth, feed conversion, immunity, egg production and shell quality, which means better results for poultry farmers. Every batch is made in ISO and GMP-certified units, and liquids are packed in 100 ml to 1 litre packs while powders come in 500 g to 20 kg packs.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Nutrition for the first weeks of growth.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, even growth in birds and animals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Vitamin, mineral and amino acid support.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Poultry Feed Supplements Exporter from India</h2>
+                <p>Poultry brands in other countries source supplements from Varah Healthcare because our products are made to both Indian and international requirements. We help with labels, product details and dispatch planning so your poultry range is always in stock.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Products for broilers, layers and breeders</li>
+                    <li><i class="fas fa-check-circle"></i>Growth, immunity and egg production support</li>
+                    <li><i class="fas fa-check-circle"></i>Private label packing available</li>
+                    <li><i class="fas fa-check-circle"></i>ISO and GMP-certified production</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Poultry Feed Supplements Manufacturer</h2>
+                <p>Choosing the right poultry feed supplements manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>Poultry farming in India runs on tight margins, so every gram of feed must work. Our supplements are designed to be simple to give through drinking water or feed, with clear dosage guidance on each label to help farmers see results.</p>
+                <p>Many poultry distributors in India offer our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> together with this range, giving farmers complete support from hatching to market.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['What poultry feed supplements does Varah Healthcare manufacture?',
+     'As a third-party manufacturer of poultry feed supplements in India, Varah Healthcare makes calcium, multivitamin, liver tonic, growth promoter, immunity and water-soluble supplements for broilers, layers and breeders.'],
+    ['How do poultry feed supplements help farmers?',
+     'Poultry feed supplements improve growth, feed conversion, immunity, egg production and shell quality, which helps farmers get better results from their flocks.'],
+    ['Can I sell poultry supplements under my own brand?',
+     'Yes. Varah Healthcare offers third-party and private label manufacturing, so poultry feed supplements are produced and packed under your brand name.'],
+    ['Which pack sizes are available for poultry supplements?',
+     'Liquids are available in 100 ml, 300 ml, 500 ml and 1 litre packs, and powders in 500 g, 1 kg, 5 kg and 20 kg packs.'],
+    ['Are your poultry supplements made in a certified facility?',
+     'Yes. Our poultry feed supplements are made in ISO and GMP-certified units, and every batch goes through quality checks.'],
+];
+include 'faq.php';
+?>
+
     <!-- Related Products Section -->
 <section class="logistics-process">
   <div class="container">
@@ -209,7 +272,7 @@
             <path d="M17 5c-2.33 0-4.31 1.46-5.12 3.5H6v2h5.88C12.69 12.54 14.67 14 17 14c2.76 0 5-2.24 5-5s-2.24-4-5-4zm0 7c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zM4 8H2v10c0 1.1.9 2 2 2h10v-2H4V8z"/>
           </svg>
         </div>
-        <h4>Step 1: Nutritional R&D</h4>
+        <h3>Step 1: Nutritional R&D</h3>
         <p>
           Expert-designed formulations targeting optimal poultry weight gain, egg quality, and immunity.
         </p>
@@ -223,7 +286,7 @@
             <path d="M3 3h18v2H3V3zm0 4h18v2H3V7zm0 4h18v2H3v-2zm0 4h12v2H3v-2zm0 4h12v2H3v-2z"/>
           </svg>
         </div>
-        <h4>Step 2: Supplement Production</h4>
+        <h3>Step 2: Supplement Production</h3>
         <p>
           Precision-blended feed supplements using high-quality ingredients in hygienic environments.
         </p>
@@ -237,7 +300,7 @@
             <path d="M20 8h-3V4H7v4H4l-2 5v6a1 1 0 001 1h3a3 3 0 006 0h2a3 3 0 006 0h3a1 1 0 001-1v-6l-2-5zM9 18a1 1 0 11-2 0 1 1 0 012 0zm10 0a1 1 0 11-2 0 1 1 0 012 0z"/>
           </svg>
         </div>
-        <h4>Step 3: Safe Farm Delivery</h4>
+        <h3>Step 3: Safe Farm Delivery</h3>
         <p>
           Delivered directly to poultry farms with proper handling and timely logistics to ensure freshness.
         </p>

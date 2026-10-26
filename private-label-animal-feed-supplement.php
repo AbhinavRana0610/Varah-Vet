@@ -1,4 +1,4 @@
-<?php $page_title = "Private label animal feed supplement manufacturer in India";
+<?php $page_title = "Private label animal feed supplement manufacturer in India | Varah";
   $description = "VARAH HEALTHCARE, a private label animal feed supplement manufacturer in India, provides premium, tailored nutritional solutions for pets, poultry, livestock, and aquaculture. We provide private labeling services that enable your brand";
   $keyword = "private label animal feed supplement manufacturer in India,private label animal feed supplement suppliers in India,private label animal feed supplement exporters in India,Custom animal feed supplement manufacturing in India,Contract manufacturer of private label animal supplements India,Private label pet feed supplement manufacturers India,Herbal animal feed supplement private label manufacturer India,Private label animal feed supplement suppliers in India,Bulk suppliers of private label animal feed supplements India,Private label animal feed supplement exporters in India,Animal feed,Feed supplements,Animal nutrition,Private label supplements,Feed manufacturers,Best Private label animal feed supplement manufacturer in India,Top Private label animal feed supplement manufacturer in India,Best Private label animal feed supplement supplier in India,Top Private label animal feed supplement supplier in India";
   include('header.php'); ?>
@@ -22,13 +22,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/ani1.png" alt="Private Label Animal Feed Supplement Manufacturer in India" title="Private Label Animal Feed Supplement Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/ani1.webp" alt="Private Label Animal Feed Supplement Manufacturer in India" title="Private Label Animal Feed Supplement Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images//ani2.png" alt="Private Label Animal Feed Supplement Manufacturer in India" title="Private Label Animal Feed Supplement Manufacturer in India">
+                                <img src="images/ani2.webp" alt="Private Label Animal Feed Supplement Manufacturer in India" title="Private Label Animal Feed Supplement Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Details">
+                                <img src="images/mid2.webp" alt="Product Details">
                             </div> -->
                         </div>
                     </div>
@@ -37,13 +37,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/ani1.png" alt="Private Label Animal Feed Supplement Manufacturer in India" title="Private Label Animal Feed Supplement Manufacturer in India">
+                                <img src="images/ani1.webp" alt="Private Label Animal Feed Supplement Manufacturer in India" title="Private Label Animal Feed Supplement Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/ani2.png" alt="Private Label Animal Feed Supplement Manufacturer in India" title="Private Label Animal Feed Supplement Manufacturer in India">
+                                <img src="images/ani2.webp" alt="Private Label Animal Feed Supplement Manufacturer in India" title="Private Label Animal Feed Supplement Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 3">
+                                <img src="images/mid2.webp" alt="Thumbnail 3">
                             </div> -->
                         </div>
                     </div>
@@ -53,7 +53,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements </h1>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
                     
                     
@@ -91,7 +91,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/ani2.png" alt="Private Label Animal Feed Supplement Supplier in India" title="Private Label Animal Feed Supplement Supplier in India">
+                    <img src="images/ani2.webp" alt="Private Label Animal Feed Supplement Supplier in India" title="Private Label Animal Feed Supplement Supplier in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -191,6 +191,68 @@
             </div>
         </div>
     </section>
+
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Private Label Animal Feed Supplements Supplier in India</h2>
+                <p>Varah Healthcare helps start-ups, veterinary marketing companies and established brands launch private label animal feed supplements in India. You choose the products, we manufacture them under your brand name, and you focus on marketing and sales without setting up a factory.</p>
+                <p>Our team can produce your existing formula, improve it, or develop a new one, and samples are shared for your approval. We also help with label design and packaging. Liquids are available in 100 ml to 1 litre packs and powders in 500 g to 20 kg packs, all made in ISO and GMP-certified units.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support for milk yield, fertility and herd health.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Growth, immunity and egg production support.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
+                    <a class="vwb-product" href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements"><h3>Export Animal Feed Supplements</h3><span>Export-ready products for global brands.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Private Label Animal Feed Supplements Exporter from India</h2>
+                <p>Brands outside India also use our private label service to build their own range. We prepare labels for your market, follow your brand standards and plan dispatch with you, so your private label products reach customers on time.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Your brand name on every pack</li>
+                    <li><i class="fas fa-check-circle"></i>Formula development and sampling</li>
+                    <li><i class="fas fa-check-circle"></i>Label and packaging design support</li>
+                    <li><i class="fas fa-check-circle"></i>ISO and GMP-certified production</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Private Label Animal Feed Supplements Manufacturer</h2>
+                <p>Choosing the right private label animal feed supplements manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>Many brand partners in India start with our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> because they sell steadily all year, and later use our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service to take their brand to new markets.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['What is private label animal feed supplement manufacturing?',
+     'In private label manufacturing, Varah Healthcare produces animal feed supplements that you sell under your own brand name. We handle formulation, production and packing, and you focus on marketing and sales.'],
+    ['Can Varah Healthcare design labels and packaging for my brand?',
+     'Yes. As a private label animal feed supplement manufacturer in India, we help with label design and long-lasting, eye-catching packaging that follows your brand standards.'],
+    ['Can I use my own formula for private label supplements?',
+     'Yes. We can manufacture your existing formula, improve it, or develop a new one with our in-house team, and samples are shared for your approval.'],
+    ['Which pack sizes can I choose for private label products?',
+     'Liquids are available in 100 ml, 300 ml, 500 ml and 1 litre packs, and powders in 500 g, 1 kg, 5 kg and 20 kg packs.'],
+    ['Are private label products made in a certified facility?',
+     'Yes. All private label animal feed supplements are made in ISO and GMP-certified units, and every batch goes through quality checks before dispatch.'],
+];
+include 'faq.php';
+?>
 <section class="logistics-process">
   <div class="container">
     <div class="heading">
@@ -212,7 +274,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Custom Feed Formulation</h4>
+        <h3>Step 1: Custom Feed Formulation</h3>
         <p>
           Work with our nutritionists to create unique formulations tailored to your market needs under your brand identity.
         </p>
@@ -227,7 +289,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Branding & Packaging</h4>
+        <h3>Step 2: Branding & Packaging</h3>
         <p>
           Choose from a wide range of packaging formats and have your private label, design, and brand applied professionally.
         </p>
@@ -244,7 +306,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Delivery Under Your Brand</h4>
+        <h3>Step 3: Delivery Under Your Brand</h3>
         <p>
           We dispatch and deliver finished products under your label to your warehouse or directly to your clients globally.
         </p>
@@ -264,7 +326,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">NEW</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 1">
+                        <img src="images/mid2.webp" alt="Related Product 1">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Advanced Poultry Supplement</h3>
@@ -275,7 +337,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 2">
+                        <img src="images/mid2.webp" alt="Related Product 2">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Dairy Cattle Booster</h3>
@@ -287,7 +349,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">BESTSELLER</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 3">
+                        <img src="images/mid2.webp" alt="Related Product 3">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Digestive Enzymes Formula</h3>
@@ -298,7 +360,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 4">
+                        <img src="images/mid2.webp" alt="Related Product 4">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Immune System Support</h3>

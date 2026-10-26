@@ -32,6 +32,7 @@
       gap: 30px;
     }
 
+    .sitemap-block h2,
     .sitemap-block h3 {
       font-size: 1.2rem;
       color: #00aeb7;
@@ -79,9 +80,9 @@
 
     <div class="sitemap-grid">
       <div class="sitemap-block">
-        <h3>Main Pages</h3>
+        <h2>Main Pages</h2>
         <ul>
-          <li><a href="index.php">Home</a></li>
+          <li><a href="./">Home</a></li>
           <li><a href="about-us.php">About Us</a></li>
           <li><a href="product.php">Products</a></li>
           <li><a href="blog.php">Blog</a></li>
@@ -91,7 +92,7 @@
       </div>
 
       <div class="sitemap-block">
-        <h3>Products</h3>
+        <h2>Products</h2>
         <ul>
           <li><a href="animal-feed-supplements.php">Animal Feed Supplements</a></li>
           <li><a href="dairy-cattle-feed-supplements.php">Dairy Cattle Feed Supplements</a></li>
@@ -110,7 +111,7 @@
       </div>
 
       <div class="sitemap-block">
-        <h3>Support</h3>
+        <h2>Support</h2>
         <ul>
           <li><a href="disclaimer.php">Disclaimer</a></li>
           <li><a href="privacy-policy.php">Privacy Policy</a></li>

@@ -33,12 +33,14 @@ Progress.";
       border-radius: 10px;
     }
 
+    .about-card .h3,
     .about-card h3 {
       font-size: 0.9rem;
       opacity: 0.7;
       margin-bottom: 10px;
     }
 
+    .about-card h1,
     .about-card h2 {
       font-size: 1.8rem;
       margin: 0;
@@ -102,11 +104,11 @@ Progress.";
   <section class="about-container">
     <div class="about-left">
       <div class="about-card">
-        <h3>OUR STORY</h3>
-        <h2>Nourishing Livestock, Empowering Brands</h2>
+        <div class="h3">OUR STORY</div>
+        <h1>Nourishing Livestock, Empowering Brands</h1>
       </div>
-      <img src="images/cal2.png" alt="Team 1" />
-      <img src="images/cattle-feed.jpg" alt="Team 2" />
+      <img src="images/cal2.webp" alt="Team 1" />
+      <img src="images/cattle-feed.webp" alt="Team 2" />
     </div>
     <div class="about-right">
       <h2>Welcome to Varah Healthcare</h2>
@@ -329,7 +331,7 @@ Progress.";
 
   <section class="about-section">
     <div class="text-content">
-      <h5>ABOUT US</h5>
+      <div class="h5">ABOUT US</div>
       <h2>Who We Are</h2>
       <p>VARAH HEALTHCARE is ready to fulfill your requirements — with accuracy and enthusiasm — whether you need a specialized manufacturer of calcium liquid feed supplements, a producer of mineral mixtures, or a comprehensive range of growth promoter supplements.
 
@@ -350,8 +352,8 @@ Progress.";
     </div>
 
     <div class="images">
-      <img src="images/expo2.png" alt="Spine">
-      <img src="images/nutri.png" alt="Doctor">
+      <img src="images/expo2.webp" alt="Spine">
+      <img src="images/nutri.webp" alt="Doctor">
      
     </div>
   </section>

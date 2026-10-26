@@ -1,6 +1,6 @@
-<?php $page_title = "Mineral mixture third party manufacturer in India";
+<?php $page_title = "Mineral mixture third party manufacturer in India | Varah";
   $description = "VARAH HEALTHCARE is devoted to creating premium mineral feed supplements for cattle, poultry, pets, and other animals as a mineral combination third party manufacturer in India.";
-  $keyword = "Mineral mixture third party manufacturer in India,Mineral mixture third party supplier in India,Mineral mixture third party exporters  in India,Third-party manufacturing of mineral mixture for animals India,Custom mineral mixture feed supplement manufacturers India,Private label animal mineral mixture manufacturer in India,Veterinary mineral mixture suppliers with private label service,Cattle and poultry mineral mixture suppliers India,Exporters of animal mineral feed supplements India,Export quality mineral mixture for dairy cattle from India,Mineral mixture,Veterinary minerals,Cattle mineral mix,Cattle mineral mixNutrition mix,Best Mineral mixture third party manufacturer in India";
+  $keyword = "Mineral mixture third party manufacturer in India,Mineral mixture third party supplier in India,Mineral mixture third party exporters  in India,Third-party manufacturing of mineral mixture for animals India,Custom mineral mixture feed supplement manufacturers India,Private label animal mineral mixture manufacturer in India,Veterinary mineral mixture suppliers with private label service,Cattle and poultry mineral mixture suppliers India,Exporters of animal mineral feed supplements India,Export quality mineral mixture for dairy cattle from India,Mineral mixture,Veterinary minerals,Cattle mineral mix,Cattle mineral mix,Nutrition mix,Best Mineral mixture third party manufacturer in India";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -22,13 +22,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/mineral mixture.png" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/mineral-mixture-img.webp" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/mixture.png" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India">
+                                <img src="images/mixture.webp" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/mixture2.png" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India">
+                                <img src="images/mixture2.webp" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India">
                             </div>
                         </div>
                     </div>
@@ -37,13 +37,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mineral mixture.png" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India">
+                                <img src="images/mineral-mixture-img.webp" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mixture.png" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India">
+                                <img src="images/mixture.webp" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mixture2.png" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India">
+                                <img src="images/mixture2.webp" alt="Mineral Mixture Manufacturer in India" title="Mineral Mixture Manufacturer in India">
                             </div>
                         </div>
                     </div>
@@ -53,7 +53,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Mineral Mixture </h1>
+                    <h1 class="vpro-product-title">Mineral Mixture Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
                     
                     
@@ -88,7 +88,7 @@
     <div class="row g-4">
       <!-- Composition Table -->
       <div class="col-md-6">
-           <h1 class="vpro-product-title">Composition </h1>
+           <h2 class="vpro-product-title">Composition</h2>
         <div class="p-3 bg-white rounded shadow-sm">
           <table class="table mb-0">
             <thead>
@@ -112,7 +112,7 @@
 
       <!-- Dosage Table -->
       <div class="col-md-6">
-           <h1 class="vpro-product-title">Dosage</h1>
+           <h2 class="vpro-product-title">Dosage</h2>
         <div class="p-3 bg-white rounded shadow-sm">
           <table class="table mb-0">
             <tbody>
@@ -136,7 +136,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/mineral mixture.png" alt="Mineral Mixture Supplier in India" title="Mineral Mixture Supplier in India">
+                    <img src="images/mineral-mixture-img.webp" alt="Mineral Mixture Supplier in India" title="Mineral Mixture Supplier in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -236,6 +236,68 @@
         </div>
     </section>
 
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Mineral Mixture Supplier in India</h2>
+                <p>Varah Healthcare supplies mineral mixture to distributors, dairy cooperatives, veterinary companies and farm owners across India. Our formula provides calcium, phosphorus and vitamin D3 with herbal extracts such as Ashwagandha, Brahmi, Shatavari and Jivanti, supporting strong bones, regular heat cycles, fertility and milk production.</p>
+                <p>The dosage table on this page covers cattle, buffaloes, heifers, calves, sheep and goats, so one product serves many farm types. Mineral mixture powder is packed in 500 g, 1 kg, 5 kg and 20 kg packs and produced in ISO and GMP-certified units.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support for milk yield, fertility and herd health.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition for cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Vitamin, mineral and amino acid support.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Mineral Mixture Exporter from India</h2>
+                <p>Brands in other countries source mineral mixture from Varah Healthcare for their cattle and livestock ranges. We help with labels for your market, product details and planned dispatch, and every batch is tested before it leaves our facility.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Calcium, phosphorus and vitamin D3</li>
+                    <li><i class="fas fa-check-circle"></i>Herbal extracts for fertility support</li>
+                    <li><i class="fas fa-check-circle"></i>Available under your brand</li>
+                    <li><i class="fas fa-check-circle"></i>Powder packs from 500 g to 20 kg</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Mineral Mixture Manufacturer</h2>
+                <p>Choosing the right mineral mixture manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>Many distributors in India offer our mineral range together with our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving farmers one complete solution for herd health and productivity.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['What does mineral mixture do for cattle?',
+     'Mineral mixture supplies calcium, phosphorus and vitamin D3 that cattle need for strong bones, regular heat cycles, fertility and milk production. Varah Healthcare mineral mixture also has herbal extracts such as Ashwagandha, Brahmi, Shatavari and Jivanti.'],
+    ['What is the dosage of mineral mixture?',
+     'The suggested dose is 50–80 g per day for cattle and buffaloes, 20–30 g per day for heifers, and 15–20 g per day for calves, sheep and goats, or as directed by your veterinarian.'],
+    ['Can Varah Healthcare manufacture mineral mixture under my brand?',
+     'Yes. As a mineral mixture third-party manufacturer in India, Varah Healthcare produces mineral mixture under your brand with your own labels and packaging.'],
+    ['Which pack sizes are available for mineral mixture?',
+     'Mineral mixture powder is available in 500 g, 1 kg, 5 kg and 20 kg packs. Other packing can be discussed with our team.'],
+    ['Is your mineral mixture made in a certified facility?',
+     'Yes. Our mineral mixture is made in ISO and GMP-certified units, and every batch is tested before dispatch.'],
+];
+include 'faq.php';
+?>
+
     <!-- Related Products Section -->
 <section class="logistics-process">
   <div class="container">
@@ -256,7 +318,7 @@
             <path d="M12 2L2 7l10 5 10-5-10-5zm0 10L2 17l10 5 10-5-10-5z"/>
           </svg>
         </div>
-        <h4>Step 1: Raw Material Sourcing</h4>
+        <h3>Step 1: Raw Material Sourcing</h3>
         <p>
           Selecting high-quality mineral ingredients for optimum formulation and effectiveness.
         </p>
@@ -270,7 +332,7 @@
             <path d="M5 19h14v2H5v-2zm1-6h12v2H6v-2zm-2-6h16v2H4V7z"/>
           </svg>
         </div>
-        <h4>Step 2: Precision Mixing</h4>
+        <h3>Step 2: Precision Mixing</h3>
         <p>
           Accurate blending of minerals to meet nutritional standards and ensure consistency.
         </p>
@@ -284,7 +346,7 @@
             <path d="M3 3h18v18H3V3zm2 16h14v-2H5v2zm0-6h14v-4H5v4z"/>
           </svg>
         </div>
-        <h4>Step 3: Packaging & Delivery</h4>
+        <h3>Step 3: Packaging & Delivery</h3>
         <p>
           Secure packaging and timely delivery to maintain product integrity at the farm.
         </p>

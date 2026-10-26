@@ -1,4 +1,4 @@
-<?php $page_title = "export animal feed supplement manufacturer in India";
+<?php $page_title = "export animal feed supplement manufacturer in India | Varah";
   $description = "VARAH HEALTHCARE, a reputable export animal feed supplement manufacturer in India, is committed to creating and distributing high-quality feed supplements for pets, poultry, livestock, and aquaculture worldwide. We assist global brands in providing";
   $keyword = "export animal feed supplement manufacturer in India,export animal feed supplement suppliers in India,export animal feed supplement exporters in India,Indian exporters of animal nutrition supplements,Veterinary nutrition product exporters from India,ISO certified animal feed exporters in India,Herbal animal feed supplement exporters from India,Cattle feed supplement exporters from India,Poultry nutrition supplement manufacturers for export,Pet food supplement exporters in India,Animal feed supplement,Feed supplement exporters,Animal nutrition India,Veterinary supplements,Cattle feed manufacturers,Pet food supplement exporters in India,Dairy cattle feed additives export suppliers India,Livestock mineral supplement exporters from India";
   include('header.php'); ?>
@@ -22,13 +22,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/expo1.png" alt="Export Animal Feed Supplement Manufacturer in India" title="Export Animal Feed Supplement Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/expo1.webp" alt="Export Animal Feed Supplement Manufacturer in India" title="Export Animal Feed Supplement Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/expo2.png" alt="Export Animal Feed Supplement Manufacturer in India" title="Export Animal Feed Supplement Manufacturer in India">
+                                <img src="images/expo2.webp" alt="Export Animal Feed Supplement Manufacturer in India" title="Export Animal Feed Supplement Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Details">
+                                <img src="images/mid2.webp" alt="Product Details">
                             </div> -->
                         </div>
                     </div>
@@ -37,13 +37,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/expo1.png" alt="Export Animal Feed Supplement Manufacturer in India" title="Export Animal Feed Supplement Manufacturer in India">
+                                <img src="images/expo1.webp" alt="Export Animal Feed Supplement Manufacturer in India" title="Export Animal Feed Supplement Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/expo2.png" alt="Export Animal Feed Supplement Manufacturer in India" title="Export Animal Feed Supplement Manufacturer in India">
+                                <img src="images/expo2.webp" alt="Export Animal Feed Supplement Manufacturer in India" title="Export Animal Feed Supplement Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 3">
+                                <img src="images/mid2.webp" alt="Thumbnail 3">
                             </div> -->
                         </div>
                     </div>
@@ -53,7 +53,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Export Animal Feed </h1>
+                    <h1 class="vpro-product-title">Export Animal Feed Supplements Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Enhancing Animal Health, Globally</p>
                     
                     
@@ -91,7 +91,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/expo2.png" alt="Export Animal Feed Supplement Supplier in India" title="Export Animal Feed Supplement Supplier in India">
+                    <img src="images/expo2.webp" alt="Export Animal Feed Supplement Supplier in India" title="Export Animal Feed Supplement Supplier in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -191,6 +191,69 @@
             </div>
         </div>
     </section>
+
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Export Animal Feed Supplements Supplier in India</h2>
+                <p>Varah Healthcare works with importers, distributors and brand owners who want reliable export animal feed supplements from India. We manufacture calcium supplements, mineral mixtures, multivitamins, growth promoters and other products for livestock, poultry, pets and aquaculture, in liquid, powder, bolus and granule forms.</p>
+                <p>Before production starts, we confirm formulation, packing and labelling with you, then share a clear quotation and delivery timeline. Each batch is made in ISO and GMP-certified units and checked before dispatch, so your customers receive the same quality in every shipment.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="private-label-animal-feed-supplement.php" title="Private Label Supplements"><h3>Private Label Supplements</h3><span>Your formula, your brand, our manufacturing.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support for milk yield, fertility and herd health.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Growth, immunity and egg production support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Animal Feed Supplements Exporter from India</h2>
+                <p>As an exporter, Varah Healthcare supplies brands in many countries. We help with labels that suit your market, plan production around your order schedule and keep you updated until dispatch, so you can focus on selling in your region.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Products for livestock, poultry, pets and aquaculture</li>
+                    <li><i class="fas fa-check-circle"></i>Labels and packing for your market</li>
+                    <li><i class="fas fa-check-circle"></i>Indian and international quality standards</li>
+                    <li><i class="fas fa-check-circle"></i>Clear quotation and delivery timeline</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Export Animal Feed Supplements Manufacturer</h2>
+                <p>Choosing the right export animal feed supplements manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>We also share the product information your importers and distributors ask for, which makes it easier to list our products in new markets.</p>
+                <p>Along with export supply, distributors in India can build their own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label animal feed supplements</a> service, using proven formulas from our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> range.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['Does Varah Healthcare export animal feed supplements?',
+     'Yes. Varah Healthcare is an export animal feed supplement manufacturer in India that supplies supplements for poultry, livestock, pets and aquaculture to brands and distributors in many countries.'],
+    ['Are your export animal feed supplements made to international standards?',
+     'Our export animal feed supplements are produced in ISO and GMP-certified units, and each batch is checked to meet both Indian and international quality requirements.'],
+    ['Can export products carry our own brand and labels?',
+     'Yes. Varah Healthcare supports private label exports, with labels and packaging designed to your brand standards and the needs of your market.'],
+    ['Which product types can be manufactured for export?',
+     'We can make liquids, powders, boluses and granules, including calcium supplements, mineral mixtures, multivitamins and growth promoters for animals and birds.'],
+    ['How do I start an export order with Varah Healthcare?',
+     'Share your target market, product list and packing needs with our team. We then confirm formulation and packing, send a clear quotation and delivery timeline, and start production once both sides agree.'],
+];
+include 'faq.php';
+?>
 <section class="logistics-process">
   <div class="container">
     <div class="heading">
@@ -211,7 +274,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Feed Manufacturing</h4>
+        <h3>Step 1: Feed Manufacturing</h3>
         <p>
           Our production units blend balanced nutrition feeds using advanced technology for optimal animal health and performance.
         </p>
@@ -226,7 +289,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Export-Grade Packaging</h4>
+        <h3>Step 2: Export-Grade Packaging</h3>
         <p>
           We use moisture-proof, tamper-evident packaging materials to ensure feed quality and safety during transit.
         </p>
@@ -241,7 +304,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Global Logistics & Compliance</h4>
+        <h3>Step 3: Global Logistics & Compliance</h3>
         <p>
           We handle international documentation, customs clearance, and global freight to deliver feed across continents efficiently.
         </p>
@@ -261,7 +324,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">NEW</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 1">
+                        <img src="images/mid2.webp" alt="Related Product 1">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Advanced Poultry Supplement</h3>
@@ -272,7 +335,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 2">
+                        <img src="images/mid2.webp" alt="Related Product 2">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Dairy Cattle Booster</h3>
@@ -284,7 +347,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">BESTSELLER</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 3">
+                        <img src="images/mid2.webp" alt="Related Product 3">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Digestive Enzymes Formula</h3>
@@ -295,7 +358,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 4">
+                        <img src="images/mid2.webp" alt="Related Product 4">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Immune System Support</h3>

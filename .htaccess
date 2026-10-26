@@ -3,6 +3,10 @@
 RewriteEngine On
 RewriteBase /
 
+# Send www.varahvet.org to varahvet.org (one hop, straight to https) so the site has one domain
+RewriteCond %{HTTP_HOST} ^www\.varahvet\.org$ [NC]
+RewriteRule ^(.*)$ https://varahvet.org/$1 [R=301,NE,L]
+
 # Force HTTPS
 RewriteCond %{HTTPS} off
 RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$ [NC]
@@ -10,18 +14,739 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
 
 # Work out the site's base path ("/" on the live site, "/varvet-anand/" on localhost)
 # so the redirects below stay inside the site wherever it is installed
-RewriteCond %{REQUEST_URI}::$1 ^(.*?/)(.*)::\2$
+# (NC: on a case-insensitive server the rule path can differ in case from the requested URL)
+RewriteCond %{REQUEST_URI}::$1 ^(.*?/)(.*)::\2$ [NC]
 RewriteRule ^(.*)$ - [E=BASE:%1]
 
 # Redirect removed duplicate / wrong-city location folders to the correct folder
-RewriteRule ^Cape(/.*)?$ %{ENV:BASE}Cape-Verde$1 [R=301,L]
-RewriteRule ^Dominican(/.*)?$ %{ENV:BASE}Dominican-Republic$1 [R=301,L]
-RewriteRule ^Oslo(/.*)?$ %{ENV:BASE}Norway$1 [R=301,L]
-RewriteRule ^IvoryCoast(/.*)?$ %{ENV:BASE}Ivory-Coast$1 [R=301,L]
-RewriteRule ^Asuncion(/.*)?$ %{ENV:BASE}Asunci\%C3\%B3n$1 [R=301,NE,L]
-# Folders literally named "Asunci%C3%B3n" and "Sana%27a" (reached via %25 in the URL) -> Asunción and Sana'a
-RewriteRule ^Asunci%C3%B3n(/.*)?$ %{ENV:BASE}Asunci\%C3\%B3n$1 [R=301,NE,L]
-RewriteRule ^Sana%27a(/.*)?$ %{ENV:BASE}Sana\%27a$1 [R=301,NE,L]
+RewriteRule ^Cape(/.*)?$ %{ENV:BASE}cape-verde$1 [R=301,L]
+RewriteRule ^Dominican(/.*)?$ %{ENV:BASE}dominican-republic$1 [R=301,L]
+RewriteRule ^Oslo(/.*)?$ %{ENV:BASE}norway$1 [R=301,L]
+RewriteRule ^IvoryCoast(/.*)?$ %{ENV:BASE}ivory-coast$1 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Asuncion(/.*)?$
+RewriteRule ^ %{ENV:BASE}asuncion%2 [R=301,L]
+# Folders literally named "Asunci%C3%B3n" and "Sana%27a" (reached via %25 in the URL)
+RewriteRule ^Asunci%C3%B3n(/.*)?$ %{ENV:BASE}asuncion$1 [R=301,L]
+RewriteRule ^Sana%27a(/.*)?$ %{ENV:BASE}sanaa$1 [R=301,L]
+
+# Catalogue PDFs were renamed (lowercase, "catalogue" spelling)
+RewriteRule ^pdf/Cattle-Catalouge\.pdf$ %{ENV:BASE}pdf/cattle-catalogue.pdf [R=301,L]
+RewriteRule ^pdf/Poultry-catalouge\.pdf$ %{ENV:BASE}pdf/poultry-catalogue.pdf [R=301,L]
+
+# Wrong product slugs that were reaching 404 (any location folder or the root)
+RewriteRule ^([a-z0-9-]+/)?chick-feed\.php$ %{ENV:BASE}$1chick-feed-supplements.php [R=301,L]
+RewriteRule ^([a-z0-9-]+/)?livestock-feed-supplement\.php$ %{ENV:BASE}$1livestock-feed-supplements.php [R=301,L]
+
+# Location folders were renamed to lowercase ASCII slugs: send the old URLs to the new ones.
+# Matched on REQUEST_URI (the URL as requested), because on a case-insensitive server the
+# rule path is already folded to the new folder's case and "^Abuja" would never match.
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Abuja(/.*)?$
+RewriteRule ^ %{ENV:BASE}abuja%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Addis\-Ababa(/.*)?$
+RewriteRule ^ %{ENV:BASE}addis-ababa%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Afghanistan(/.*)?$
+RewriteRule ^ %{ENV:BASE}afghanistan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Albania(/.*)?$
+RewriteRule ^ %{ENV:BASE}albania%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Algeria(/.*)?$
+RewriteRule ^ %{ENV:BASE}algeria%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Angola(/.*)?$
+RewriteRule ^ %{ENV:BASE}angola%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ankara(/.*)?$
+RewriteRule ^ %{ENV:BASE}ankara%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Antananarivo(/.*)?$
+RewriteRule ^ %{ENV:BASE}antananarivo%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Argentina(/.*)?$
+RewriteRule ^ %{ENV:BASE}argentina%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Armenia(/.*)?$
+RewriteRule ^ %{ENV:BASE}armenia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Astana(/.*)?$
+RewriteRule ^ %{ENV:BASE}astana%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Asunción(/.*)?$
+RewriteRule ^ %{ENV:BASE}asuncion%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Athens(/.*)?$
+RewriteRule ^ %{ENV:BASE}athens%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Australia(/.*)?$
+RewriteRule ^ %{ENV:BASE}australia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Austria(/.*)?$
+RewriteRule ^ %{ENV:BASE}austria%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Azerbaijan(/.*)?$
+RewriteRule ^ %{ENV:BASE}azerbaijan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Baghdad(/.*)?$
+RewriteRule ^ %{ENV:BASE}baghdad%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Baku(/.*)?$
+RewriteRule ^ %{ENV:BASE}baku%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Balıkesir(/.*)?$
+RewriteRule ^ %{ENV:BASE}balikesir%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bamako(/.*)?$
+RewriteRule ^ %{ENV:BASE}bamako%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bandung(/.*)?$
+RewriteRule ^ %{ENV:BASE}bandung%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bangkok(/.*)?$
+RewriteRule ^ %{ENV:BASE}bangkok%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bangladesh(/.*)?$
+RewriteRule ^ %{ENV:BASE}bangladesh%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bangui(/.*)?$
+RewriteRule ^ %{ENV:BASE}bangui%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Barbados(/.*)?$
+RewriteRule ^ %{ENV:BASE}barbados%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Beijing(/.*)?$
+RewriteRule ^ %{ENV:BASE}beijing%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Beirut(/.*)?$
+RewriteRule ^ %{ENV:BASE}beirut%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Belarus(/.*)?$
+RewriteRule ^ %{ENV:BASE}belarus%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Belgium(/.*)?$
+RewriteRule ^ %{ENV:BASE}belgium%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Belgorod(/.*)?$
+RewriteRule ^ %{ENV:BASE}belgorod%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Belize(/.*)?$
+RewriteRule ^ %{ENV:BASE}belize%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Benin(/.*)?$
+RewriteRule ^ %{ENV:BASE}benin%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Berlin(/.*)?$
+RewriteRule ^ %{ENV:BASE}berlin%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bhutan(/.*)?$
+RewriteRule ^ %{ENV:BASE}bhutan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Binh\-Phuoc(/.*)?$
+RewriteRule ^ %{ENV:BASE}binh-phuoc%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bishkek(/.*)?$
+RewriteRule ^ %{ENV:BASE}bishkek%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bogotá(/.*)?$
+RewriteRule ^ %{ENV:BASE}bogota%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bolivia(/.*)?$
+RewriteRule ^ %{ENV:BASE}bolivia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bolu(/.*)?$
+RewriteRule ^ %{ENV:BASE}bolu%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bosnia\-and\-Herzegovina(/.*)?$
+RewriteRule ^ %{ENV:BASE}bosnia-and-herzegovina%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Botswana(/.*)?$
+RewriteRule ^ %{ENV:BASE}botswana%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Brasília(/.*)?$
+RewriteRule ^ %{ENV:BASE}brasilia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bratislava(/.*)?$
+RewriteRule ^ %{ENV:BASE}bratislava%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Brazil(/.*)?$
+RewriteRule ^ %{ENV:BASE}brazil%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Brazzaville(/.*)?$
+RewriteRule ^ %{ENV:BASE}brazzaville%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Brussels(/.*)?$
+RewriteRule ^ %{ENV:BASE}brussels%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bucharest(/.*)?$
+RewriteRule ^ %{ENV:BASE}bucharest%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Budapest(/.*)?$
+RewriteRule ^ %{ENV:BASE}budapest%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Buenos\-Aires(/.*)?$
+RewriteRule ^ %{ENV:BASE}buenos-aires%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Bulgaria(/.*)?$
+RewriteRule ^ %{ENV:BASE}bulgaria%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Buriram(/.*)?$
+RewriteRule ^ %{ENV:BASE}buriram%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Burkina(/.*)?$
+RewriteRule ^ %{ENV:BASE}burkina-faso%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Burundi(/.*)?$
+RewriteRule ^ %{ENV:BASE}burundi%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1California(/.*)?$
+RewriteRule ^ %{ENV:BASE}california%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Cambodia(/.*)?$
+RewriteRule ^ %{ENV:BASE}cambodia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Cameroon(/.*)?$
+RewriteRule ^ %{ENV:BASE}cameroon%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Canada(/.*)?$
+RewriteRule ^ %{ENV:BASE}canada%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Canberra(/.*)?$
+RewriteRule ^ %{ENV:BASE}canberra%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Cape\-Verde(/.*)?$
+RewriteRule ^ %{ENV:BASE}cape-verde%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Caracas(/.*)?$
+RewriteRule ^ %{ENV:BASE}caracas%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Central\-African\-Republic(/.*)?$
+RewriteRule ^ %{ENV:BASE}central-african-republic%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Chachoengsao(/.*)?$
+RewriteRule ^ %{ENV:BASE}chachoengsao%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Chad(/.*)?$
+RewriteRule ^ %{ENV:BASE}chad%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Chattogram(/.*)?$
+RewriteRule ^ %{ENV:BASE}chattogram%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Chiba(/.*)?$
+RewriteRule ^ %{ENV:BASE}chiba%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Chile(/.*)?$
+RewriteRule ^ %{ENV:BASE}chile%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1China(/.*)?$
+RewriteRule ^ %{ENV:BASE}china%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Colombia(/.*)?$
+RewriteRule ^ %{ENV:BASE}colombia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Colorado(/.*)?$
+RewriteRule ^ %{ENV:BASE}colorado%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Comoros(/.*)?$
+RewriteRule ^ %{ENV:BASE}comoros%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Conakry(/.*)?$
+RewriteRule ^ %{ENV:BASE}conakry%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Copenhagen(/.*)?$
+RewriteRule ^ %{ENV:BASE}copenhagen%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Costa\-Rica(/.*)?$
+RewriteRule ^ %{ENV:BASE}costa-rica%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Croatia(/.*)?$
+RewriteRule ^ %{ENV:BASE}croatia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Cuba(/.*)?$
+RewriteRule ^ %{ENV:BASE}cuba%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Cyprus(/.*)?$
+RewriteRule ^ %{ENV:BASE}cyprus%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Czechia(/.*)?$
+RewriteRule ^ %{ENV:BASE}czechia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1DR\-Congo(/.*)?$
+RewriteRule ^ %{ENV:BASE}democratic-republic-of-the-congo%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Dakar(/.*)?$
+RewriteRule ^ %{ENV:BASE}dakar%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Damascus(/.*)?$
+RewriteRule ^ %{ENV:BASE}damascus%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Denmark(/.*)?$
+RewriteRule ^ %{ENV:BASE}denmark%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Dhaka(/.*)?$
+RewriteRule ^ %{ENV:BASE}dhaka%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Djibouti(/.*)?$
+RewriteRule ^ %{ENV:BASE}djibouti%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Dodoma(/.*)?$
+RewriteRule ^ %{ENV:BASE}dodoma%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Doha(/.*)?$
+RewriteRule ^ %{ENV:BASE}doha%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Dominica(/.*)?$
+RewriteRule ^ %{ENV:BASE}dominica%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Dominican\-Republic(/.*)?$
+RewriteRule ^ %{ENV:BASE}dominican-republic%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Dublin(/.*)?$
+RewriteRule ^ %{ENV:BASE}dublin%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ecuador(/.*)?$
+RewriteRule ^ %{ENV:BASE}ecuador%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Egypt(/.*)?$
+RewriteRule ^ %{ENV:BASE}egypt%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1El\-Salvador(/.*)?$
+RewriteRule ^ %{ENV:BASE}el-salvador%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Equatorial\-Guinea(/.*)?$
+RewriteRule ^ %{ENV:BASE}equatorial-guinea%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Eritrea(/.*)?$
+RewriteRule ^ %{ENV:BASE}eritrea%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Estonia(/.*)?$
+RewriteRule ^ %{ENV:BASE}estonia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Eswatini(/.*)?$
+RewriteRule ^ %{ENV:BASE}eswatini%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ethiopia(/.*)?$
+RewriteRule ^ %{ENV:BASE}ethiopia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Fiji(/.*)?$
+RewriteRule ^ %{ENV:BASE}fiji%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Finland(/.*)?$
+RewriteRule ^ %{ENV:BASE}finland%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Florida(/.*)?$
+RewriteRule ^ %{ENV:BASE}florida%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1France(/.*)?$
+RewriteRule ^ %{ENV:BASE}france%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Gabon(/.*)?$
+RewriteRule ^ %{ENV:BASE}gabon%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Gaborone(/.*)?$
+RewriteRule ^ %{ENV:BASE}gaborone%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Gambia(/.*)?$
+RewriteRule ^ %{ENV:BASE}gambia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Georgetown(/.*)?$
+RewriteRule ^ %{ENV:BASE}georgetown%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Georgia(/.*)?$
+RewriteRule ^ %{ENV:BASE}georgia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Germany(/.*)?$
+RewriteRule ^ %{ENV:BASE}germany%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ghana(/.*)?$
+RewriteRule ^ %{ENV:BASE}ghana%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Greece(/.*)?$
+RewriteRule ^ %{ENV:BASE}greece%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Guatemala(/.*)?$
+RewriteRule ^ %{ENV:BASE}guatemala%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Guinea(/.*)?$
+RewriteRule ^ %{ENV:BASE}guinea%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Guinea\-Bissau(/.*)?$
+RewriteRule ^ %{ENV:BASE}guinea-bissau%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Guyana(/.*)?$
+RewriteRule ^ %{ENV:BASE}guyana%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Haiti(/.*)?$
+RewriteRule ^ %{ENV:BASE}haiti%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Hanoi(/.*)?$
+RewriteRule ^ %{ENV:BASE}hanoi%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Harare(/.*)?$
+RewriteRule ^ %{ENV:BASE}harare%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Havana(/.*)?$
+RewriteRule ^ %{ENV:BASE}havana%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Helsinki(/.*)?$
+RewriteRule ^ %{ENV:BASE}helsinki%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ho\-Chi\-Minh(/.*)?$
+RewriteRule ^ %{ENV:BASE}ho-chi-minh%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Honduras(/.*)?$
+RewriteRule ^ %{ENV:BASE}honduras%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Hungary(/.*)?$
+RewriteRule ^ %{ENV:BASE}hungary%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ibaraki(/.*)?$
+RewriteRule ^ %{ENV:BASE}ibaraki%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Iceland(/.*)?$
+RewriteRule ^ %{ENV:BASE}iceland%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Illinois(/.*)?$
+RewriteRule ^ %{ENV:BASE}illinois%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1India(/.*)?$
+RewriteRule ^ %{ENV:BASE}india%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Indonesia(/.*)?$
+RewriteRule ^ %{ENV:BASE}indonesia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Iran(/.*)?$
+RewriteRule ^ %{ENV:BASE}iran%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Iraq(/.*)?$
+RewriteRule ^ %{ENV:BASE}iraq%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ireland(/.*)?$
+RewriteRule ^ %{ENV:BASE}ireland%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Isfahan(/.*)?$
+RewriteRule ^ %{ENV:BASE}isfahan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Israel(/.*)?$
+RewriteRule ^ %{ENV:BASE}israel%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Italy(/.*)?$
+RewriteRule ^ %{ENV:BASE}italy%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ivory\-Coast(/.*)?$
+RewriteRule ^ %{ENV:BASE}ivory-coast%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Iwate(/.*)?$
+RewriteRule ^ %{ENV:BASE}iwate%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Jakarta(/.*)?$
+RewriteRule ^ %{ENV:BASE}jakarta%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Jalisco(/.*)?$
+RewriteRule ^ %{ENV:BASE}jalisco%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Jamaica(/.*)?$
+RewriteRule ^ %{ENV:BASE}jamaica%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Japan(/.*)?$
+RewriteRule ^ %{ENV:BASE}japan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Jerusalem(/.*)?$
+RewriteRule ^ %{ENV:BASE}jerusalem%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Johor(/.*)?$
+RewriteRule ^ %{ENV:BASE}johor%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Jordan(/.*)?$
+RewriteRule ^ %{ENV:BASE}jordan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kabul(/.*)?$
+RewriteRule ^ %{ENV:BASE}kabul%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kagoshima(/.*)?$
+RewriteRule ^ %{ENV:BASE}kagoshima%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kampala(/.*)?$
+RewriteRule ^ %{ENV:BASE}kampala%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Karaj(/.*)?$
+RewriteRule ^ %{ENV:BASE}karaj%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kathmandu(/.*)?$
+RewriteRule ^ %{ENV:BASE}kathmandu%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kazakhstan(/.*)?$
+RewriteRule ^ %{ENV:BASE}kazakhstan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kenya(/.*)?$
+RewriteRule ^ %{ENV:BASE}kenya%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Khartoum(/.*)?$
+RewriteRule ^ %{ENV:BASE}khartoum%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kigali(/.*)?$
+RewriteRule ^ %{ENV:BASE}kigali%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kinshasa(/.*)?$
+RewriteRule ^ %{ENV:BASE}kinshasa%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kuala\-Lumpur(/.*)?$
+RewriteRule ^ %{ENV:BASE}kuala-lumpur%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kuwait(/.*)?$
+RewriteRule ^ %{ENV:BASE}kuwait%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kyiv(/.*)?$
+RewriteRule ^ %{ENV:BASE}kyiv%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Kyrgyzstan(/.*)?$
+RewriteRule ^ %{ENV:BASE}kyrgyzstan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1La\-Paz(/.*)?$
+RewriteRule ^ %{ENV:BASE}la-paz%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Laos(/.*)?$
+RewriteRule ^ %{ENV:BASE}laos%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Latvia(/.*)?$
+RewriteRule ^ %{ENV:BASE}latvia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Lebanon(/.*)?$
+RewriteRule ^ %{ENV:BASE}lebanon%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Leningrad(/.*)?$
+RewriteRule ^ %{ENV:BASE}leningrad%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Lesotho(/.*)?$
+RewriteRule ^ %{ENV:BASE}lesotho%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Liberia(/.*)?$
+RewriteRule ^ %{ENV:BASE}liberia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Libya(/.*)?$
+RewriteRule ^ %{ENV:BASE}libya%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Lima(/.*)?$
+RewriteRule ^ %{ENV:BASE}lima%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Lisbon(/.*)?$
+RewriteRule ^ %{ENV:BASE}lisbon%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Lithuania(/.*)?$
+RewriteRule ^ %{ENV:BASE}lithuania%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ljubljana(/.*)?$
+RewriteRule ^ %{ENV:BASE}ljubljana%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Lomé(/.*)?$
+RewriteRule ^ %{ENV:BASE}lome%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1London(/.*)?$
+RewriteRule ^ %{ENV:BASE}london%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Lopburi(/.*)?$
+RewriteRule ^ %{ENV:BASE}lopburi%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Los\-Angeles(/.*)?$
+RewriteRule ^ %{ENV:BASE}los-angeles%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Lusaka(/.*)?$
+RewriteRule ^ %{ENV:BASE}lusaka%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Luxembourg(/.*)?$
+RewriteRule ^ %{ENV:BASE}luxembourg%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Madagascar(/.*)?$
+RewriteRule ^ %{ENV:BASE}madagascar%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Madrid(/.*)?$
+RewriteRule ^ %{ENV:BASE}madrid%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Malawi(/.*)?$
+RewriteRule ^ %{ENV:BASE}malawi%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Malaysia(/.*)?$
+RewriteRule ^ %{ENV:BASE}malaysia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Mali(/.*)?$
+RewriteRule ^ %{ENV:BASE}mali%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Malta(/.*)?$
+RewriteRule ^ %{ENV:BASE}malta%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Managua(/.*)?$
+RewriteRule ^ %{ENV:BASE}managua%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Manila(/.*)?$
+RewriteRule ^ %{ENV:BASE}manila%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Manisa(/.*)?$
+RewriteRule ^ %{ENV:BASE}manisa%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Maputo(/.*)?$
+RewriteRule ^ %{ENV:BASE}maputo%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Massachusetts(/.*)?$
+RewriteRule ^ %{ENV:BASE}massachusetts%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Mauritania(/.*)?$
+RewriteRule ^ %{ENV:BASE}mauritania%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Melaka(/.*)?$
+RewriteRule ^ %{ENV:BASE}melaka%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Mexico(/.*)?$
+RewriteRule ^ %{ENV:BASE}mexico%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Mexico\-City(/.*)?$
+RewriteRule ^ %{ENV:BASE}mexico-city%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Micronesia(/.*)?$
+RewriteRule ^ %{ENV:BASE}micronesia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Minsk(/.*)?$
+RewriteRule ^ %{ENV:BASE}minsk%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Mogadishu(/.*)?$
+RewriteRule ^ %{ENV:BASE}mogadishu%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Moldova(/.*)?$
+RewriteRule ^ %{ENV:BASE}moldova%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Mongolia(/.*)?$
+RewriteRule ^ %{ENV:BASE}mongolia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Monrovia(/.*)?$
+RewriteRule ^ %{ENV:BASE}monrovia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Montenegro(/.*)?$
+RewriteRule ^ %{ENV:BASE}montenegro%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Montevideo(/.*)?$
+RewriteRule ^ %{ENV:BASE}montevideo%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Morocco(/.*)?$
+RewriteRule ^ %{ENV:BASE}morocco%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Moscow(/.*)?$
+RewriteRule ^ %{ENV:BASE}moscow%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Mozambique(/.*)?$
+RewriteRule ^ %{ENV:BASE}mozambique%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Muscat(/.*)?$
+RewriteRule ^ %{ENV:BASE}muscat%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Myanmar(/.*)?$
+RewriteRule ^ %{ENV:BASE}myanmar%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Nairobi(/.*)?$
+RewriteRule ^ %{ENV:BASE}nairobi%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Nakhon\-Ratchasima(/.*)?$
+RewriteRule ^ %{ENV:BASE}nakhon-ratchasima%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Namibia(/.*)?$
+RewriteRule ^ %{ENV:BASE}namibia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Naypyidaw(/.*)?$
+RewriteRule ^ %{ENV:BASE}naypyidaw%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Negeri(/.*)?$
+RewriteRule ^ %{ENV:BASE}negeri%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Nepal(/.*)?$
+RewriteRule ^ %{ENV:BASE}nepal%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Netherlands(/.*)?$
+RewriteRule ^ %{ENV:BASE}netherlands%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1New\-Caledonia(/.*)?$
+RewriteRule ^ %{ENV:BASE}new-caledonia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1New\-York(/.*)?$
+RewriteRule ^ %{ENV:BASE}new-york%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1New\-Zealand(/.*)?$
+RewriteRule ^ %{ENV:BASE}new-zealand%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Niamey(/.*)?$
+RewriteRule ^ %{ENV:BASE}niamey%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Nicaragua(/.*)?$
+RewriteRule ^ %{ENV:BASE}nicaragua%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Nicosia(/.*)?$
+RewriteRule ^ %{ENV:BASE}nicosia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Niger(/.*)?$
+RewriteRule ^ %{ENV:BASE}niger%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Nigeria(/.*)?$
+RewriteRule ^ %{ENV:BASE}nigeria%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1North\-Macedonia(/.*)?$
+RewriteRule ^ %{ENV:BASE}north-macedonia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Norway(/.*)?$
+RewriteRule ^ %{ENV:BASE}norway%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Nouakchott(/.*)?$
+RewriteRule ^ %{ENV:BASE}nouakchott%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Nouméa(/.*)?$
+RewriteRule ^ %{ENV:BASE}noumea%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Odessa(/.*)?$
+RewriteRule ^ %{ENV:BASE}odessa%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Oman(/.*)?$
+RewriteRule ^ %{ENV:BASE}oman%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Oregon(/.*)?$
+RewriteRule ^ %{ENV:BASE}oregon%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ottawa(/.*)?$
+RewriteRule ^ %{ENV:BASE}ottawa%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ouagadougou(/.*)?$
+RewriteRule ^ %{ENV:BASE}ouagadougou%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Pakistan(/.*)?$
+RewriteRule ^ %{ENV:BASE}pakistan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Palestine(/.*)?$
+RewriteRule ^ %{ENV:BASE}palestine%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Panama(/.*)?$
+RewriteRule ^ %{ENV:BASE}panama%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Panama\-City(/.*)?$
+RewriteRule ^ %{ENV:BASE}panama-city%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Papua\-New\-Guinea(/.*)?$
+RewriteRule ^ %{ENV:BASE}papua-new-guinea%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Paraguay(/.*)?$
+RewriteRule ^ %{ENV:BASE}paraguay%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Paris(/.*)?$
+RewriteRule ^ %{ENV:BASE}paris%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Perak(/.*)?$
+RewriteRule ^ %{ENV:BASE}perak%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Peru(/.*)?$
+RewriteRule ^ %{ENV:BASE}peru%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Philippines(/.*)?$
+RewriteRule ^ %{ENV:BASE}philippines%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Phnom\-Penh(/.*)?$
+RewriteRule ^ %{ENV:BASE}phnom-penh%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Poland(/.*)?$
+RewriteRule ^ %{ENV:BASE}poland%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Port\-Moresby(/.*)?$
+RewriteRule ^ %{ENV:BASE}port-moresby%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Port\-Vila(/.*)?$
+RewriteRule ^ %{ENV:BASE}port-vila%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Port\-au\-Prince(/.*)?$
+RewriteRule ^ %{ENV:BASE}port-au-prince%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Porto\-Novo(/.*)?$
+RewriteRule ^ %{ENV:BASE}porto-novo%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Portugal(/.*)?$
+RewriteRule ^ %{ENV:BASE}portugal%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Prachinburi(/.*)?$
+RewriteRule ^ %{ENV:BASE}prachinburi%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Prague(/.*)?$
+RewriteRule ^ %{ENV:BASE}prague%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Pretoria(/.*)?$
+RewriteRule ^ %{ENV:BASE}pretoria%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Puerto\-Rico(/.*)?$
+RewriteRule ^ %{ENV:BASE}puerto-rico%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Qatar(/.*)?$
+RewriteRule ^ %{ENV:BASE}qatar%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Quito(/.*)?$
+RewriteRule ^ %{ENV:BASE}quito%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Rabat(/.*)?$
+RewriteRule ^ %{ENV:BASE}rabat%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ramallah(/.*)?$
+RewriteRule ^ %{ENV:BASE}ramallah%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Republic\-of\-the\-Congo(/.*)?$
+RewriteRule ^ %{ENV:BASE}republic-of-the-congo%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Riga(/.*)?$
+RewriteRule ^ %{ENV:BASE}riga%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Riyadh(/.*)?$
+RewriteRule ^ %{ENV:BASE}riyadh%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Romania(/.*)?$
+RewriteRule ^ %{ENV:BASE}romania%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Rome(/.*)?$
+RewriteRule ^ %{ENV:BASE}rome%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Roseau(/.*)?$
+RewriteRule ^ %{ENV:BASE}roseau%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Russia(/.*)?$
+RewriteRule ^ %{ENV:BASE}russia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Rwanda(/.*)?$
+RewriteRule ^ %{ENV:BASE}rwanda%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Saint\-Johns(/.*)?$
+RewriteRule ^ %{ENV:BASE}saint-johns%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Saint\-Lucia(/.*)?$
+RewriteRule ^ %{ENV:BASE}saint-lucia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Sakarya(/.*)?$
+RewriteRule ^ %{ENV:BASE}sakarya%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Salvador(/.*)?$
+RewriteRule ^ %{ENV:BASE}salvador%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Samoa(/.*)?$
+RewriteRule ^ %{ENV:BASE}samoa%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1San\-José(/.*)?$
+RewriteRule ^ %{ENV:BASE}san-jose%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1San\-Juan(/.*)?$
+RewriteRule ^ %{ENV:BASE}san-juan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1San\-Salvador(/.*)?$
+RewriteRule ^ %{ENV:BASE}san-salvador%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Sana'a(/.*)?$
+RewriteRule ^ %{ENV:BASE}sanaa%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Santiago(/.*)?$
+RewriteRule ^ %{ENV:BASE}santiago%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Santo\-Domingo(/.*)?$
+RewriteRule ^ %{ENV:BASE}santo-domingo%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Sarajevo(/.*)?$
+RewriteRule ^ %{ENV:BASE}sarajevo%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Saudi\-Arabia(/.*)?$
+RewriteRule ^ %{ENV:BASE}saudi-arabia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Senegal(/.*)?$
+RewriteRule ^ %{ENV:BASE}senegal%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Seoul(/.*)?$
+RewriteRule ^ %{ENV:BASE}seoul%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Serbia(/.*)?$
+RewriteRule ^ %{ENV:BASE}serbia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Seremban(/.*)?$
+RewriteRule ^ %{ENV:BASE}seremban%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Shanghai(/.*)?$
+RewriteRule ^ %{ENV:BASE}shanghai%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Shiraz(/.*)?$
+RewriteRule ^ %{ENV:BASE}shiraz%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Sierra\-Leone(/.*)?$
+RewriteRule ^ %{ENV:BASE}sierra-leone%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Singapore(/.*)?$
+RewriteRule ^ %{ENV:BASE}singapore%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Skopje(/.*)?$
+RewriteRule ^ %{ENV:BASE}skopje%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Slovakia(/.*)?$
+RewriteRule ^ %{ENV:BASE}slovakia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Slovenia(/.*)?$
+RewriteRule ^ %{ENV:BASE}slovenia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Sofia(/.*)?$
+RewriteRule ^ %{ENV:BASE}sofia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Solomon\-Islands(/.*)?$
+RewriteRule ^ %{ENV:BASE}solomon-islands%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Somalia(/.*)?$
+RewriteRule ^ %{ENV:BASE}somalia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1South\-Africa(/.*)?$
+RewriteRule ^ %{ENV:BASE}south-africa%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1South\-Korea(/.*)?$
+RewriteRule ^ %{ENV:BASE}south-korea%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1South\-Sudan(/.*)?$
+RewriteRule ^ %{ENV:BASE}south-sudan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Spain(/.*)?$
+RewriteRule ^ %{ENV:BASE}spain%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Sri\-Lanka(/.*)?$
+RewriteRule ^ %{ENV:BASE}sri-lanka%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Stockholm(/.*)?$
+RewriteRule ^ %{ENV:BASE}stockholm%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Sucre(/.*)?$
+RewriteRule ^ %{ENV:BASE}sucre%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Sudan(/.*)?$
+RewriteRule ^ %{ENV:BASE}sudan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Surabaya(/.*)?$
+RewriteRule ^ %{ENV:BASE}surabaya%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Surin(/.*)?$
+RewriteRule ^ %{ENV:BASE}surin%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Suriname(/.*)?$
+RewriteRule ^ %{ENV:BASE}suriname%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Suva(/.*)?$
+RewriteRule ^ %{ENV:BASE}suva%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Sweden(/.*)?$
+RewriteRule ^ %{ENV:BASE}sweden%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Switzerland(/.*)?$
+RewriteRule ^ %{ENV:BASE}switzerland%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Syria(/.*)?$
+RewriteRule ^ %{ENV:BASE}syria%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Taipei(/.*)?$
+RewriteRule ^ %{ENV:BASE}taipei%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Taiwan(/.*)?$
+RewriteRule ^ %{ENV:BASE}taiwan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tajikistan(/.*)?$
+RewriteRule ^ %{ENV:BASE}tajikistan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tallinn(/.*)?$
+RewriteRule ^ %{ENV:BASE}tallinn%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tanzania(/.*)?$
+RewriteRule ^ %{ENV:BASE}tanzania%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tashkent(/.*)?$
+RewriteRule ^ %{ENV:BASE}tashkent%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tatarstan(/.*)?$
+RewriteRule ^ %{ENV:BASE}tatarstan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tbilisi(/.*)?$
+RewriteRule ^ %{ENV:BASE}tbilisi%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tegucigalpa(/.*)?$
+RewriteRule ^ %{ENV:BASE}tegucigalpa%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tehran(/.*)?$
+RewriteRule ^ %{ENV:BASE}tehran%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Texas(/.*)?$
+RewriteRule ^ %{ENV:BASE}texas%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Thailand(/.*)?$
+RewriteRule ^ %{ENV:BASE}thailand%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Thimphu(/.*)?$
+RewriteRule ^ %{ENV:BASE}thimphu%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Timor\-Leste(/.*)?$
+RewriteRule ^ %{ENV:BASE}timor-leste%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tirana(/.*)?$
+RewriteRule ^ %{ENV:BASE}tirana%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Togo(/.*)?$
+RewriteRule ^ %{ENV:BASE}togo%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tokyo(/.*)?$
+RewriteRule ^ %{ENV:BASE}tokyo%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tonga(/.*)?$
+RewriteRule ^ %{ENV:BASE}tonga%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Trinidad\-and\-Tobago(/.*)?$
+RewriteRule ^ %{ENV:BASE}trinidad-and-tobago%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tripoli(/.*)?$
+RewriteRule ^ %{ENV:BASE}tripoli%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tunis(/.*)?$
+RewriteRule ^ %{ENV:BASE}tunis%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Tunisia(/.*)?$
+RewriteRule ^ %{ENV:BASE}tunisia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Turkey(/.*)?$
+RewriteRule ^ %{ENV:BASE}turkey%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Turkmenistan(/.*)?$
+RewriteRule ^ %{ENV:BASE}turkmenistan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Uganda(/.*)?$
+RewriteRule ^ %{ENV:BASE}uganda%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ukraine(/.*)?$
+RewriteRule ^ %{ENV:BASE}ukraine%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Ulaanbaatar(/.*)?$
+RewriteRule ^ %{ENV:BASE}ulaanbaatar%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1United\-Arab\-Emirates(/.*)?$
+RewriteRule ^ %{ENV:BASE}united-arab-emirates%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1United\-Kingdom(/.*)?$
+RewriteRule ^ %{ENV:BASE}united-kingdom%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1United\-States(/.*)?$
+RewriteRule ^ %{ENV:BASE}united-states%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Uruguay(/.*)?$
+RewriteRule ^ %{ENV:BASE}uruguay%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Uzbekistan(/.*)?$
+RewriteRule ^ %{ENV:BASE}uzbekistan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Vaduz(/.*)?$
+RewriteRule ^ %{ENV:BASE}vaduz%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Valletta(/.*)?$
+RewriteRule ^ %{ENV:BASE}valletta%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Vanuatu(/.*)?$
+RewriteRule ^ %{ENV:BASE}vanuatu%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Venezuela(/.*)?$
+RewriteRule ^ %{ENV:BASE}venezuela%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Veracruz(/.*)?$
+RewriteRule ^ %{ENV:BASE}veracruz%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Vienna(/.*)?$
+RewriteRule ^ %{ENV:BASE}vienna%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Vientiane(/.*)?$
+RewriteRule ^ %{ENV:BASE}vientiane%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Vietnam(/.*)?$
+RewriteRule ^ %{ENV:BASE}vietnam%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Vilnius(/.*)?$
+RewriteRule ^ %{ENV:BASE}vilnius%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Warsaw(/.*)?$
+RewriteRule ^ %{ENV:BASE}warsaw%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Washington(/.*)?$
+RewriteRule ^ %{ENV:BASE}washington%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Wellington(/.*)?$
+RewriteRule ^ %{ENV:BASE}wellington%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Windhoek(/.*)?$
+RewriteRule ^ %{ENV:BASE}windhoek%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Yamoussoukro(/.*)?$
+RewriteRule ^ %{ENV:BASE}yamoussoukro%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Yaoundé(/.*)?$
+RewriteRule ^ %{ENV:BASE}yaounde%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Yemen(/.*)?$
+RewriteRule ^ %{ENV:BASE}yemen%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Yerevan(/.*)?$
+RewriteRule ^ %{ENV:BASE}yerevan%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Zagreb(/.*)?$
+RewriteRule ^ %{ENV:BASE}zagreb%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Zambia(/.*)?$
+RewriteRule ^ %{ENV:BASE}zambia%2 [R=301,L]
+RewriteCond %{ENV:BASE}::%{REQUEST_URI} ^(.*)::\1Zimbabwe(/.*)?$
+RewriteRule ^ %{ENV:BASE}zimbabwe%2 [R=301,L]
+
+# Homepage has one URL: send /index.php (and /index.html) to the site root "/"
+# THE_REQUEST check stops a loop when Apache serves "/" via DirectoryIndex index.php
+RewriteCond %{THE_REQUEST} ^[A-Z]+\s[^?\s]*/index\.(php|html)[?\s] [NC]
+RewriteRule ^index\.(php|html)$ %{ENV:BASE} [R=301,L]
 
 # Redirect location index.html requests to animal-feed-supplements.php
 RewriteRule ^([^/]+)/index\.html$ %{ENV:BASE}$1/animal-feed-supplements.php [R=301,L]

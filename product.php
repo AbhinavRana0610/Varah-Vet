@@ -95,19 +95,19 @@
 <section class="products-page section">
     <div class="container">
 
-        <h2 class="product-category-title">Our All Products.</h2>
+        <h1 class="product-category-title">Our All Products</h1>
         <p class="a" style="margin: auto; width: 90%; margin-bottom:2rem; font-weight: bold; text-align: center">Our Products are available in 100ml 300ml 500ml and 1Liter for liquids and 500gm 1kg 5kg 20kg for powder</p>
         <p class="a" style="margin: auto; width: 90%; font-weight: bold; text-align: center">For More Information Contact Us </p>
 
-        <h3 class="product-category-title">Poultry Products</h3>
+        <h2 class="product-category-title">Poultry Products</h2>
 
         <div class="products-gridd">
 
             <!-- Anti Diarrhoeal -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Anti Diarrhoeal.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/anti-diarrhoeal.webp" alt="Anti Diarrhoeal Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Anti Diarrhoeal <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Anti Diarrhoeal <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Diarrhoea, dysentery, loose droppings</p>
@@ -127,9 +127,9 @@
 
             <!-- Calcium & Phosphorus -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Calcium & Phosphorus.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/calcium-phosphorus.webp" alt="Calcium &amp; Phosphorus Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Calcium & Phosphorus <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Calcium & Phosphorus <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Calcium deficiency, weak bones</p>
@@ -149,9 +149,9 @@
 
             <!-- Cocci -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Cocci.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/cocci.webp" alt="Cocci Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Cocci <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Cocci <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Coccidiosis control</p>
@@ -171,9 +171,9 @@
 
             <!-- Growth Promoter -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Growth Promoter.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/growth-promoter.webp" alt="Growth Promoter Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Growth Promoter <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Growth Promoter <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Poor growth & feed conversion</p>
@@ -193,9 +193,9 @@
 
             <!-- Liver Tonic -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Liver Tonic.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/liver-tonic.webp" alt="Liver Tonic Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Liver Tonic <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Liver Tonic <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Liver stress & toxicity</p>
@@ -215,9 +215,9 @@
 
             <!-- Vitamin Supplement -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Vitamin Supplement.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/vitamin-supplement.webp" alt="Vitamin Supplement Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Vitamin Supplement <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Vitamin Supplement <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Vitamin deficiencies</p>
@@ -236,9 +236,9 @@
             </a>
             <!-- Gout & Kidney Acidifier -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Gout & Kidney Acidifier.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/gout-kidney-acidifier.webp" alt="Gout &amp; Kidney Acidifier Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Gout & Kidney Acidifier <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Gout & Kidney Acidifier <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Visceral gout, kidney stress</p>
@@ -258,9 +258,9 @@
 
             <!-- Haematinic -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Haematinic.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/haematinic.webp" alt="Haematinic Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Haematinic <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Haematinic <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Anaemia, weakness</p>
@@ -280,9 +280,9 @@
 
             <!-- Immunity Modulator -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Immunity Modulator.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/immunity-modulator.webp" alt="Immunity Modulator Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Immunity Modulator <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Immunity Modulator <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Low immunity</p>
@@ -302,9 +302,9 @@
 
             <!-- Liver & Growth Supplement -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Liver & Growth Supplement.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/liver-growth-supplement.webp" alt="Liver &amp; Growth Supplement Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Liver & Growth Supplement <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Liver & Growth Supplement <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Poor growth & liver stress</p>
@@ -324,9 +324,9 @@
 
             <!-- Natural Disinfectant -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Natural Disinfectant.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/natural-disinfectant.webp" alt="Natural Disinfectant Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Natural Disinfectant <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Natural Disinfectant <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Biosecurity & sanitation</p>
@@ -346,9 +346,9 @@
 
             <!-- Respiratory Disinfection -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Respiratory Disinfection & Solution.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/respiratory-disinfection-solution.webp" alt="Respiratory Disinfection &amp; Solution Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Respiratory Disinfection & Solution <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Respiratory Disinfection & Solution <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Respiratory issues</p>
@@ -368,9 +368,9 @@
 
             <!-- Vit E & Selenium -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Vit. E & Selenium Supplement.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/vit-e-selenium-supplement.webp" alt="Vit. E &amp; Selenium Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Vit. E & Selenium <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Vit. E & Selenium <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Oxidative stress</p>
@@ -390,9 +390,9 @@
 
             <!-- Vitamin C -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Vitamin-C.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/vitamin-c.webp" alt="Vitamin C Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Vitamin C <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Vitamin C <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Heat stress</p>
@@ -412,9 +412,9 @@
 
             <!-- Water Acidifier -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Water Acidifier.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/water-acidifier.webp" alt="Water Acidifier Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Water Acidifier <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Water Acidifier <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>High water pH</p>
@@ -434,9 +434,9 @@
 
             <!-- Water Soluble Vitamin -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/POULTRY MOCKUP/Water Soluble Vitamin.jpg"></div>
+                <div class="product-image"><img src="./img/poultry-mockup/water-soluble-vitamin.webp" alt="Water Soluble Vitamin Liquid 5L - poultry supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Water Soluble Vitamin <small>Liquid 5L</small></h4>
+                    <h3 class="product-title">Water Soluble Vitamin <small>Liquid 5L</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Nutritional deficiencies</p>
@@ -457,13 +457,13 @@
 
         </div>
 
-        <h3 class="product-category-title">Aqua Products</h3>
+        <h2 class="product-category-title">Aqua Products</h2>
 
         <div class="products-gridd">
           <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Aqua-C Powder.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/aqua-c-powder.webp" alt="Varahvet Aqua-C Powder Powder - aqua supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Varhavet Aqua-C Powder <small>Powder</small></h4>
+                    <h3 class="product-title">Varahvet Aqua-C Powder <small>Powder</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>For Fish And Aquatic Species</p>
@@ -483,14 +483,14 @@
 
         </div>
 
-        <h3 class="product-category-title">Cattle Products</h3>
+        <h2 class="product-category-title">Cattle Products</h2>
 
         <div class="products-gridd">
             
              <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Digestive Bolus.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/digestive-bolus.webp" alt="Digestive Bolus Bolus - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Digestive Bolus <small>Bolus</small></h4>
+                    <h3 class="product-title">Digestive Bolus <small>Bolus</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Digestive disorders</p>
@@ -509,9 +509,9 @@
             </a>
 
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Calcium Bolus.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/calcium-bolus.webp" alt="Calcium Bolus Bolus - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Calcium Bolus <small>Bolus</small></h4>
+                    <h3 class="product-title">Calcium Bolus <small>Bolus</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Calcium deficiency</p>
@@ -532,9 +532,9 @@
 
             <!-- Anti Bloat -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Anti Bloat 100ml.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/anti-bloat-100ml.webp" alt="Anti Bloat 100 ml - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Anti Bloat <small>100 ml</small></h4>
+                    <h3 class="product-title">Anti Bloat <small>100 ml</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Bloat and gas formation</p>
@@ -554,10 +554,10 @@
             <!-- Batisa Powder -->
             <a href="contact-us.php" class="product-card">
                 <div class="product-image">
-                    <img src="./img/Cattle, aqua/Batisa Powder.jpg" alt="Batisa Powder">
+                    <img src="./img/cattle-aqua/batisa-powder.webp" alt="Batisa Powder">
                 </div>
                 <div class="product-info">
-                    <h4 class="product-title">Batisa Powder <small>(Powder)</small></h4>
+                    <h3 class="product-title">Batisa Powder <small>(Powder)</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Digestive imbalance and appetite loss</p>
@@ -578,10 +578,10 @@
             <!-- Digestive Booster Powder -->
             <a href="contact-us.php" class="product-card">
                 <div class="product-image">
-                    <img src="./img/Cattle, aqua/digestive-booster.png" alt="Digestive Booster Powder">
+                    <img src="./img/cattle-aqua/digestive-booster.webp" alt="Digestive Booster Powder">
                 </div>
                 <div class="product-info">
-                    <h4 class="product-title">Digestive Booster Powder <small>(Powder)</small></h4>
+                    <h3 class="product-title">Digestive Booster Powder <small>(Powder)</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Indigestion, low feed intake</p>
@@ -602,10 +602,10 @@
             <!-- Energy Force -->
             <a href="contact-us.php" class="product-card">
                 <div class="product-image">
-                    <img src="./img/Cattle, aqua/Energy Force 1ltr.jpg" alt="Energy Force">
+                    <img src="./img/cattle-aqua/energy-force-1ltr.webp" alt="Energy Force">
                 </div>
                 <div class="product-info">
-                    <h4 class="product-title">Energy Force <small>(Liquid)</small></h4>
+                    <h3 class="product-title">Energy Force <small>(Liquid)</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Weakness and energy deficiency</p>
@@ -626,10 +626,10 @@
             <!-- Fat Powder -->
             <a href="contact-us.php" class="product-card">
                 <div class="product-image">
-                    <img src="./img/Cattle, aqua/Fat Powder 1kg.jpg" alt="Fat Powder">
+                    <img src="./img/cattle-aqua/fat-powder-1kg.webp" alt="Fat Powder">
                 </div>
                 <div class="product-info">
-                    <h4 class="product-title">Fat Powder <small>(Powder)</small></h4>
+                    <h3 class="product-title">Fat Powder <small>(Powder)</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Low body condition and milk fat</p>
@@ -650,10 +650,10 @@
             <!-- Mineral Mixture Powder -->
             <a href="contact-us.php" class="product-card">
                 <div class="product-image">
-                    <img src="./img/Cattle, aqua/Mineral Mixture 1kg.jpg" alt="Mineral Mixture Powder">
+                    <img src="./img/cattle-aqua/mineral-mixture-1kg.webp" alt="Mineral Mixture Powder">
                 </div>
                 <div class="product-info">
-                    <h4 class="product-title">Mineral Mixture Powder <small>(Powder)</small></h4>
+                    <h3 class="product-title">Mineral Mixture Powder <small>(Powder)</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Mineral deficiency</p>
@@ -674,10 +674,10 @@
             <!-- Varahstress -->
             <a href="contact-us.php" class="product-card">
                 <div class="product-image">
-                    <img src="./img/Cattle, aqua/Varahstress 1 ltr.jpg" alt="Varahstress">
+                    <img src="./img/cattle-aqua/varahstress-1-ltr.webp" alt="Varahstress">
                 </div>
                 <div class="product-info">
-                    <h4 class="product-title">Varahstress <small>(Liquid)</small></h4>
+                    <h3 class="product-title">Varahstress <small>(Liquid)</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Heat & environmental stress</p>
@@ -698,9 +698,9 @@
 
             <!-- Calcium Active Gel -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Calcium Active Gel 300gm.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/calcium-active-gel-300gm.webp" alt="Calcium Active Gel 300 gm - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Calcium Active Gel <small>300 gm</small></h4>
+                    <h3 class="product-title">Calcium Active Gel <small>300 gm</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Milk fever, calcium deficiency</p>
@@ -720,9 +720,9 @@
 
             <!-- Calcium Gold -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Chelated Calcium Gold 1ltr.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/chelated-calcium-gold-1ltr.webp" alt="Calcium Gold 1 Ltr - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Calcium Gold <small>1 Ltr</small></h4>
+                    <h3 class="product-title">Calcium Gold <small>1 Ltr</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Calcium & mineral deficiency</p>
@@ -742,9 +742,9 @@
 
             <!-- Calcium Granules -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Calcium Granules 1 kg.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/calcium-granules-1-kg.webp" alt="Calcium Granules 1 Kg - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Calcium Granules <small>1 Kg</small></h4>
+                    <h3 class="product-title">Calcium Granules <small>1 Kg</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Long-term calcium support</p>
@@ -764,9 +764,9 @@
 
             <!-- Calcium Xtrapower -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Calcium Xtrapower 1ltr.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/calcium-xtrapower-1ltr.webp" alt="Calcium Xtrapower 1 Ltr - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Calcium Xtrapower <small>1 Ltr</small></h4>
+                    <h3 class="product-title">Calcium Xtrapower <small>1 Ltr</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>High production calcium demand</p>
@@ -786,9 +786,9 @@
 
             <!-- Calf Expert -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Calf Expert 500ml.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/calf-expert-500ml.webp" alt="Calf Expert 500 ml - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Calf Expert <small>500 ml</small></h4>
+                    <h3 class="product-title">Calf Expert <small>500 ml</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Weak calves, poor growth</p>
@@ -808,9 +808,9 @@
 
             <!-- Heat Bolus -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Heat Bolus.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/heat-bolus.webp" alt="Heat Bolus Bolus - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Heat Bolus <small>Bolus</small></h4>
+                    <h3 class="product-title">Heat Bolus <small>Bolus</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Heat cycle induction</p>
@@ -830,9 +830,9 @@
 
             <!-- Ionic Gel -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Ionic Gel 300gm.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/ionic-gel-300gm.webp" alt="Ionic Gel 300 gm - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Ionic Gel <small>300 gm</small></h4>
+                    <h3 class="product-title">Ionic Gel <small>300 gm</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Weakness & dehydration</p>
@@ -852,9 +852,9 @@
 
             <!-- Mastitis Granules -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Mastitis Granules Front.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/mastitis-granules-front.webp" alt="Mastitis Granules 750 gm - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Mastitis Granules <small>750 gm</small></h4>
+                    <h3 class="product-title">Mastitis Granules <small>750 gm</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Mastitis & udder inflammation</p>
@@ -874,9 +874,9 @@
 
             <!-- Milk Enhance Bolus -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/MILK ENHANCE BOLUS FRONT.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/milk-enhance-bolus-front.webp" alt="Milk Enhance Bolus Bolus - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Milk Enhance Bolus <small>Bolus</small></h4>
+                    <h3 class="product-title">Milk Enhance Bolus <small>Bolus</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Low milk yield</p>
@@ -896,9 +896,9 @@
 
             <!-- Prolap Powder -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Prolap-1-300x300.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/prolap-1-300x300.webp" alt="Prolap Powder Powder - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Prolap Powder <small>Powder</small></h4>
+                    <h3 class="product-title">Prolap Powder <small>Powder</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Uterine prolapse support</p>
@@ -918,9 +918,9 @@
 
             <!-- Uterine Tonic -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Uterine Tonic 1ltr.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/uterine-tonic-1ltr.webp" alt="Uterine Tonic 1 Ltr - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Uterine Tonic <small>1 Ltr</small></h4>
+                    <h3 class="product-title">Uterine Tonic <small>1 Ltr</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Post-calving recovery</p>
@@ -940,9 +940,9 @@
 
             <!-- Uterine Advance -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Uterine Advance 1 ltr.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/uterine-advance-1-ltr.webp" alt="Uterine Advance 1 Ltr - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Uterine Advance <small>1 Ltr</small></h4>
+                    <h3 class="product-title">Uterine Advance <small>1 Ltr</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>Delayed estrus</p>
@@ -962,9 +962,9 @@
 
             <!-- Wound Heal -->
             <a href="contact-us.php" class="product-card">
-                <div class="product-image"><img src="./img/Cattle, aqua/Wound Heal 1.jpg"></div>
+                <div class="product-image"><img src="./img/cattle-aqua/wound-heal-1.webp" alt="Wound Heal Spray - cattle supplement by Varah Healthcare" loading="lazy"></div>
                 <div class="product-info">
-                    <h4 class="product-title">Wound Heal <small>Spray</small></h4>
+                    <h3 class="product-title">Wound Heal <small>Spray</small></h3>
                     <div class="product-spec">
                         <div class="spec-block"><strong>Indication</strong>
                             <p>External wounds & injuries</p>

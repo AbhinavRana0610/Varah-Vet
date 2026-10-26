@@ -1,4 +1,4 @@
-<?php $page_title = "Third-party animal nutrition supplements manufacturer in India";
+<?php $page_title = "Third-party animal nutrition supplements manufacturer in India | Varah";
   $description = "VARAH HEALTHCARE, a top third-party animal nutrition supplements manufacturer in India, is dedicated to providing high-performance, scientifically supported formulations for pets, poultry, livestock, and aquaculture. With a thorough awareness";
   $keyword = "third-party animal nutrition supplements manufacturer in India,third-party animal nutrition supplements suppliers in India,third-party animal nutrition supplements exporters in India,Contract manufacturing of animal nutrition supplements India,Private label animal nutrition supplement manufacturers India,Herbal animal nutrition supplement manufacturers India,Wholesale suppliers of animal nutrition supplements India,Herbal animal feed additive suppliers in India,Animal nutrition supplement bulk suppliers India,Exporters of animal nutrition and feed supplements India,Global suppliers of livestock nutrition supplements from India,Best Third-party animal nutrition supplements manufacturer in India,Top Third-party animal nutrition supplements manufacturer in India,Best Third-party animal nutrition supplements supplier in India,Top Third-party animal nutrition supplements supplier in India,Best Third-party animal nutrition supplements exporter in India,Top Third-party animal nutrition supplements exporter in India";
   include('header.php'); ?>
@@ -22,13 +22,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/nutri.png" alt="Animal Nutrition Supplements Manufacturer in India" title="Animal Nutrition Supplements Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/nutri.webp" alt="Animal Nutrition Supplements Manufacturer in India" title="Animal Nutrition Supplements Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/nutri1.png" alt="Animal Nutrition Supplements Manufacturer in India" title="Animal Nutrition Supplements Manufacturer in India">
+                                <img src="images/nutri1.webp" alt="Animal Nutrition Supplements Manufacturer in India" title="Animal Nutrition Supplements Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Details">
+                                <img src="images/mid2.webp" alt="Product Details">
                             </div> -->
                         </div>
                     </div>
@@ -37,13 +37,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/nutri.png" alt="Animal Nutrition Supplements Manufacturer in India" title="Animal Nutrition Supplements Manufacturer in India">
+                                <img src="images/nutri.webp" alt="Animal Nutrition Supplements Manufacturer in India" title="Animal Nutrition Supplements Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/nutri1.png" alt="Animal Nutrition Supplements Manufacturer in India" title="Animal Nutrition Supplements Manufacturer in India">
+                                <img src="images/nutri1.webp" alt="Animal Nutrition Supplements Manufacturer in India" title="Animal Nutrition Supplements Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 3">
+                                <img src="images/mid2.webp" alt="Thumbnail 3">
                             </div> -->
                         </div>
                     </div>
@@ -53,7 +53,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Animal Nutrition Supplements </h1>
+                    <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Enhancing Animal Health, Globally</p>
                     
                     
@@ -93,7 +93,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/nutri.png" alt="Animal Nutrition Supplements Manufacturer in India" title="Animal Nutrition Supplements Manufacturer in India">
+                    <img src="images/nutri.webp" alt="Animal Nutrition Supplements Manufacturer in India" title="Animal Nutrition Supplements Manufacturer in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -193,6 +193,69 @@
             </div>
         </div>
     </section>
+
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Animal Nutrition Supplements Supplier in India</h2>
+                <p>Varah Healthcare supplies animal nutrition supplements to distributors, veterinary companies and farm owners across India. Our products add the vitamins, minerals, amino acids and herbal extracts that regular feed may lack, helping cattle, poultry, pets and aquaculture species stay healthy and productive.</p>
+                <p>We offer liquids, powders, boluses and granules, so you can build a complete nutrition range from one manufacturing partner. Every batch is produced in ISO and GMP-certified units and checked before dispatch, and our team can adjust formulas to suit the animals and farming practices of your market.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, even growth in birds and animals.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Growth, immunity and egg production support.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Animal Nutrition Supplements Exporter from India</h2>
+                <p>Businesses outside India source animal nutrition supplements from Varah Healthcare because our products are made to both Indian and international requirements. We support you with labels, product information and planned dispatch so that your nutrition range is ready for your customers.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Vitamins, minerals and amino acids</li>
+                    <li><i class="fas fa-check-circle"></i>Products for cattle, poultry, pets and aquaculture</li>
+                    <li><i class="fas fa-check-circle"></i>Custom formulas on request</li>
+                    <li><i class="fas fa-check-circle"></i>Private label packing available</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Animal Nutrition Supplements Manufacturer</h2>
+                <p>Choosing the right animal nutrition supplements manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>Each product comes with clear dosage guidance on the label, helping farmers and pet owners give the right amount for the animal&#039;s age and stage of production.</p>
+                <p>Many distributors in India offer our nutrition formulas together with our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, so farmers can cover daily health, immunity and growth from one supplier.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['What are animal nutrition supplements?',
+     'Animal nutrition supplements add the vitamins, minerals, amino acids and herbal extracts that regular feed may lack. They help cattle, poultry, pets and aquaculture species stay healthy, grow well and stay productive.'],
+    ['Which animals does Varah Healthcare make nutrition supplements for?',
+     'As a third-party animal nutrition supplements manufacturer in India, Varah Healthcare develops products for dairy cattle, buffaloes, poultry, pets and aquaculture, in liquid, powder, bolus and granule forms.'],
+    ['Can Varah Healthcare develop a custom nutrition formula for my brand?',
+     'Yes. Our in-house team can create a new formula or improve your existing one, and samples are sent for your approval before production starts.'],
+    ['How is the quality of your animal nutrition supplements checked?',
+     'Varah Healthcare manufactures animal nutrition supplements in ISO and GMP-certified units, and every batch is tested microbially, nutritionally and physically.'],
+    ['Do you offer private label animal nutrition supplements?',
+     'Yes. We offer complete private label support, from your own labels and packaging to production, so you can launch animal nutrition supplements under your brand name.'],
+];
+include 'faq.php';
+?>
 <section class="logistics-process">
   <div class="container">
     <div class="heading">
@@ -213,7 +276,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Source High-Quality Ingredients</h4>
+        <h3>Step 1: Source High-Quality Ingredients</h3>
         <p>
           We choose natural vitamins, trace minerals, amino acids, and probiotics from certified suppliers worldwide.
         </p>
@@ -228,7 +291,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Scientifically Backed Formulation</h4>
+        <h3>Step 2: Scientifically Backed Formulation</h3>
         <p>
           Our team of nutritionists blend supplements to enhance immunity, digestion, and overall animal growth rates.
         </p>
@@ -243,7 +306,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Packaging & Nationwide Delivery</h4>
+        <h3>Step 3: Packaging & Nationwide Delivery</h3>
         <p>
           After quality checks, products are securely packed and delivered to farms, distributors, and retail outlets on time.
         </p>
@@ -263,7 +326,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">NEW</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 1">
+                        <img src="images/mid2.webp" alt="Related Product 1">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Advanced Poultry Supplement</h3>
@@ -274,7 +337,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 2">
+                        <img src="images/mid2.webp" alt="Related Product 2">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Dairy Cattle Booster</h3>
@@ -286,7 +349,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">BESTSELLER</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 3">
+                        <img src="images/mid2.webp" alt="Related Product 3">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Digestive Enzymes Formula</h3>
@@ -297,7 +360,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 4">
+                        <img src="images/mid2.webp" alt="Related Product 4">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Immune System Support</h3>

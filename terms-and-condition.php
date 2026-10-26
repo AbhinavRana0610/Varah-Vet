@@ -86,7 +86,7 @@
     <ul>
       <li><strong>Email:</strong> <a href="mailto:varahvet@gmail.com" style="color: #00aeb7;">varahvet@gmail.com</a></li>
       <li><strong>Phone:</strong> <a href="tel:+918475070000" style="color: #00aeb7;">+91 84750 70000</a></li>
-      <li><strong>Address:</strong> C-80, U.P.S.I.D.C, Pilakhani, Saharanpur, - 247001, Uttar Pradesh</li>
+      <li><strong>Address:</strong> C-80, U.P.S.I.D.C, Pilkhani, Saharanpur, - 247001, Uttar Pradesh</li>
     </ul>
 
     <p><strong>Last Updated:</strong> August 2026</p>

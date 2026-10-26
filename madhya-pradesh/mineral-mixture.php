@@ -1,5 +1,5 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Madhya Pradesh";
-  $description = "Looking for mineral mixture in Madhya Pradesh? Get reliable third-party manufacturing of balanced minerals for cattle, goats and poultry.";
+<?php $page_title = "Mineral Mixture Manufacturer in Madhya Pradesh | Varah";
+  $description = "Looking for mineral mixture in Madhya Pradesh? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
   $keyword = "Mineral Mixture manufacturer in Madhya Pradesh,Mineral Mixture supplier in Madhya Pradesh,Mineral Mixture exporter in Madhya Pradesh,Third party manufacturing of mineral mixture in Madhya Pradesh,Private label mineral mixture in Madhya Pradesh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -159,7 +159,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Select Natural Ingredients</h4>
+        <h3>Step 1: Select Natural Ingredients</h3>
         <p>
           We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
         </p>
@@ -174,7 +174,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Process & Formulate</h4>
+        <h3>Step 2: Process & Formulate</h3>
         <p>
           Using modern technology, we process ingredients into balanced, effective animal feed supplements.
         </p>
@@ -191,7 +191,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Quality Packaging & Delivery</h4>
+        <h3>Step 3: Quality Packaging & Delivery</h3>
         <p>
           Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
         </p>
@@ -207,6 +207,8 @@
             <div class="vwb-inner">
                 <h2>Why Brands Choose VARAH</h2>
                 <p>Farmers in Madhya Pradesh increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Madhya Pradesh, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
+                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
+                <p>Many distributors in Madhya Pradesh offer our mineral range together with our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving farmers one complete solution for herd health and productivity.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
                     <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>

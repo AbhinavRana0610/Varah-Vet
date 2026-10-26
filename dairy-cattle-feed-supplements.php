@@ -1,4 +1,4 @@
-<?php $page_title = "Third party manufacturer of dairy cattle feed supplements in India";
+<?php $page_title = "Third party manufacturer of dairy cattle feed supplements in India | Varah";
   $description = "VARAH HEALTHCARE, a trusted third-party manufacturer of dairy cattle feed supplements in India, provides nutritional solutions that are scientifically developed and customized  to satisfy the unique requirements of dairy cattle";
   $keyword = "third-party manufacturer of dairy cattle feed supplements in India,third-party supplier of dairy cattle feed supplements in India,third-party exporters of dairy cattle feed supplements in India,Dairy cattle feed,Cattle feed supplements,Contract manufacturers of cattle feed supplements in India,Private label dairy cattle supplement manufacturers India,Herbal dairy cattle feed supplement manufacturers in India,Bulk suppliers of dairy cattle nutrition supplements India,Wholesale suppliers of dairy cattle supplements in India,Cattle feed manufacturers,Feed additives India,Veterinary supplements,Cattle nutrition,Dairy supplements,Animal feed India,Best Third party manufacturer of dairy cattle feed supplements in India,Top Third party manufacturer of dairy cattle feed supplements in India,Best Third party supplier of dairy cattle feed supplements in India,Top Third party supplier of dairy cattle feed supplements in India,Best Third party exporter of dairy cattle feed supplements in India,Top Third party exporter of dairy cattle feed supplements in India";
   include('header.php'); ?>
@@ -22,13 +22,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/mid2.webp" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India">
+                                <img src="images/mid2.webp" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India">
+                                <img src="images/mid2.webp" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India">
                             </div>
                         </div>
                     </div>
@@ -37,13 +37,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India">
+                                <img src="images/mid2.webp" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India">
+                                <img src="images/mid2.webp" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India">
+                                <img src="images/mid2.webp" alt="Dairy Cattle Feed Supplements Manufacturer in India" title="Dairy Cattle Feed Supplements Manufacturer in India">
                             </div>
                         </div>
                     </div>
@@ -53,7 +53,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Dairy Cattle Feed Supplements </h1>
+                    <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
                     
                     
@@ -94,7 +94,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/mid2.png" alt="Dairy Cattle Feed Supplements Supplier in India" title="Dairy Cattle Feed Supplements Supplier in India">
+                    <img src="images/mid2.webp" alt="Dairy Cattle Feed Supplements Supplier in India" title="Dairy Cattle Feed Supplements Supplier in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -149,7 +149,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Select Nutrient-Rich Ingredients</h4>
+        <h3>Step 1: Select Nutrient-Rich Ingredients</h3>
         <p>
           We source high-quality grains, legumes, and essential minerals tailored for lactating dairy cattle.
         </p>
@@ -164,7 +164,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Balanced Formulation & Blending</h4>
+        <h3>Step 2: Balanced Formulation & Blending</h3>
         <p>
           Using precision blending techniques, we ensure the right balance of protein, fiber, and vitamins for high milk yield.
         </p>
@@ -181,7 +181,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Packaging & On-Time Delivery</h4>
+        <h3>Step 3: Packaging & On-Time Delivery</h3>
         <p>
           Products are hygienically packed and delivered directly to dairy farms, ensuring freshness and quality.
         </p>
@@ -256,6 +256,68 @@
         </div>
     </section>
 
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Dairy Cattle Feed Supplements Supplier in India</h2>
+                <p>Varah Healthcare is a dependable supplier of dairy cattle feed supplements for distributors, milk cooperatives, veterinary marketing companies and large dairy farms across India. Our dairy range includes calcium liquids, mineral mixtures, boluses, granules and tonics that support milk yield, fertility, immunity and rumen health in cows and buffaloes.</p>
+                <p>Products are made in batches that are tested microbially, nutritionally and physically, so every pack performs the same way. Liquids come in 100 ml to 1 litre packs and powders in 500 g to 20 kg packs, which helps you serve small dairy owners as well as bulk buyers.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition for cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Vitamin, mineral and amino acid support.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Dairy Cattle Feed Supplements Exporter from India</h2>
+                <p>Dairy brands in other countries choose Varah Healthcare for export-quality dairy cattle supplements. We help with market-specific labels, share product details and plan production and dispatch with you, so your dairy range reaches farmers without delays.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Formulas for milk yield and fertility</li>
+                    <li><i class="fas fa-check-circle"></i>Calcium, mineral and herbal support</li>
+                    <li><i class="fas fa-check-circle"></i>Your brand on every pack</li>
+                    <li><i class="fas fa-check-circle"></i>Indian and international quality standards</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Dairy Cattle Feed Supplements Manufacturer</h2>
+                <p>Choosing the right dairy cattle feed supplements manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>To build a full dairy program in India, our team recommends combining these products with a balanced <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for reproductive health and a fast-acting <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows around calving time.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['What dairy cattle feed supplements does Varah Healthcare manufacture?',
+     'As a third-party manufacturer of dairy cattle feed supplements in India, Varah Healthcare makes calcium liquids, mineral mixtures, boluses, granules and tonics that support milk yield, fertility, immunity, digestion and rumen health in dairy cows and buffaloes.'],
+    ['Can I sell these dairy cattle supplements under my own brand?',
+     'Yes. Varah Healthcare offers third-party and private label manufacturing, so your dairy cattle feed supplements are produced, labelled and packed under your brand name, with help on label design and packaging.'],
+    ['Are your dairy cattle supplements made in a certified facility?',
+     'Yes. Our dairy cattle feed supplements are produced in ISO and GMP-certified units, and every batch is checked microbially, nutritionally and physically before dispatch.'],
+    ['Which pack sizes are available for dairy cattle supplements?',
+     'Liquids are available in 100 ml, 300 ml, 500 ml and 1 litre packs, and powders in 500 g, 1 kg, 5 kg and 20 kg packs. Custom packing can be discussed with our team.'],
+    ['Do you supply and export dairy cattle feed supplements outside India?',
+     'Yes. Besides supplying brands across India, Varah Healthcare exports dairy cattle feed supplements and makes sure each batch meets both Indian and international requirements.'],
+];
+include 'faq.php';
+?>
+
     <!-- Related Products Section -->
     <!-- <section class="vpro-related-section">
         <div class="vpro-container">
@@ -267,7 +329,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">NEW</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 1">
+                        <img src="images/mid2.webp" alt="Related Product 1">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Advanced Poultry Supplement</h3>
@@ -278,7 +340,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 2">
+                        <img src="images/mid2.webp" alt="Related Product 2">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Dairy Cattle Booster</h3>
@@ -290,7 +352,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">BESTSELLER</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 3">
+                        <img src="images/mid2.webp" alt="Related Product 3">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Digestive Enzymes Formula</h3>
@@ -301,7 +363,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 4">
+                        <img src="images/mid2.webp" alt="Related Product 4">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Immune System Support</h3>

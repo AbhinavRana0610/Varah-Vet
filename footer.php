@@ -75,7 +75,7 @@
 <section class="newsletter-section">
   <div class="newsletter-container">
     <div class="newsletter-image">
-      <img src="images/hen1.webp" alt="Varahvet" title="Varahvet" />
+      <img src="images/hen1.webp" alt="Poultry and cattle feed supplements by Varah Healthcare" title="Varah Healthcare" />
     </div>
     <div class="newsletter-content">
       <h2>To get the latest updates on veterinary medicines, feed supplements connect with us !</h2>
@@ -95,8 +95,8 @@
   <div class="container">
     <div class="footer-content">
       <div class="footer-brand">
-        <a href="index.php" class="logo">
-          <img src="./img/icon.png" alt="">
+        <a href="./" class="logo">
+          <img src="./img/icon.png" alt="Varah Healthcare - Animal Feed Supplements Manufacturer in India" title="Varah Healthcare">
           <span>Varah Vet</span>
         </a>
         <p>Leading manufacturer of herbal veterinary supplements for all domestic animals.</p>
@@ -110,7 +110,7 @@
       <div class="footer-links">
         <h3>Quick Links</h3>
         <ul>
-          <li><a href="index.php">Home</a></li>
+          <li><a href="./">Home</a></li>
           <li><a href="about-us.php">About Us</a></li>
           <li><a href="locations.php"> Global</a></li>
           <li><a href="contact-us.php">Contact Us</a></li>
@@ -120,17 +120,17 @@
       <div class="footer-links">
         <h3>More Links</h3>
         <ul>
-          <li><a href="/site-map.php">Site Map </a></li>
-          <li><a href="/disclaimer.php">Disclaimer </a></li>
-          <li><a href="/privacy-policy.php">Privacy Policy </a></li>
-          <li><a href="/terms-and-condition.php">Terms & Conditions</a></li>
+          <li><a href="site-map.php">Site Map </a></li>
+          <li><a href="disclaimer.php">Disclaimer </a></li>
+          <li><a href="privacy-policy.php">Privacy Policy </a></li>
+          <li><a href="terms-and-condition.php">Terms & Conditions</a></li>
         </ul>
       </div>
 
       <div class="footer-map">
         <h3>Contact Us</h3>
         <ul class="contact-info small">
-          <li><strong>Address:</strong><br />C-80, U.P.S.I.D.C, Pilakhani, Saharanpur, - 247001, Uttar Pradesh</li>
+          <li><strong>Address:</strong><br />C-80, U.P.S.I.D.C, Pilkhani, Saharanpur, - 247001, Uttar Pradesh</li>
           <li><strong>Phone:</strong> <a href="tel:+918475070000">+91 84750 70000</a></li>
           <li><strong>Email:</strong> <a href="mailto:varahvet@gmail.com">varahvet@gmail.com</a></li>
         </ul>

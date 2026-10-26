@@ -81,32 +81,32 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       name: "Animal Feed Supplement",
       minOrder: "1000ml",
-      image: "images/feed.png",
+      image: "images/feed.webp",
     },
     {
       name: "Dairy Cattle Feed Supplement",
       minOrder: "1000 ml",
-      image: "images/mid2.png",
+      image: "images/mid2.webp",
     },
     {
       name: "Animal Nutrition Supplement",
       minOrder: "1000 ml",
-      image: "images/nutri.png",
+      image: "images/nutri.webp",
     },
     {
       name: "Vit-H Gold",
       minOrder: "1000 ml",
-      image: "img/Cattle, aqua/Vit-H Gold.jpg",
+      image: "img/cattle-aqua/vit-h-gold.webp",
     },
     {
       name: "Private Label Animal Feed Supplement",
       minOrder: "1000 ml",
-      image: "images/ani1.png",
+      image: "images/ani1.webp",
     },
     {
       name: "Calcium Liquid",
       minOrder: "1000 ml",
-      image: "images/cal1.png",
+      image: "images/cal1.webp",
     },
   ];
   const productsGrid = document.querySelector(".products-grid");

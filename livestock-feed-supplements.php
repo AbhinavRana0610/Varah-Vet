@@ -1,4 +1,4 @@
-<?php $page_title = "Third party manufacturer of livestock feed supplements in India";
+<?php $page_title = "Third party manufacturer of livestock feed supplements in India | Varah";
   $description = "VARAH HEALTHCARE is a reputable third-party manufacturer of livestock feed supplements in India that provides safe, efficient, and scientifically formulated feed solutions for cattle, buffalo, goats, and sheep";
   $keyword = "third-party manufacturer of livestock feed supplements in India,third-party suppliers of livestock feed supplements in India,third-party exporters of livestock feed supplements in India,Livestock supplements,Feed additives,Animal feed India,Veterinary supplements,Cattle nutrition,Poultry feed,Livestock minerals,Animal nutrition,Feed supplement India,Contract manufacturing of livestock feed supplements India,Private label livestock feed supplement manufacturers India,Herbal livestock feed supplement manufacturers in India,Veterinary livestock supplement bulk suppliers India,Herbal livestock feed premix suppliers India,Exporters of herbal livestock feed additives from India,Veterinary supplements,Cattle nutrition,Poultry feed,Animal nutrition";
   include('header.php'); ?>
@@ -23,13 +23,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/livestock.png" alt="Livestock Feed Supplements Manufacturer in India" title="Livestock Feed Supplements Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/livestock.webp" alt="Livestock Feed Supplements Manufacturer in India" title="Livestock Feed Supplements Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/livestock1.png" alt="Livestock Feed Supplements Manufacturer in India" title="Livestock Feed Supplements Manufacturer in India">
+                                <img src="images/livestock1.webp" alt="Livestock Feed Supplements Manufacturer in India" title="Livestock Feed Supplements Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Details">
+                                <img src="images/mid2.webp" alt="Product Details">
                             </div> -->
                         </div>
                     </div>
@@ -38,13 +38,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/livestock.png" alt="Livestock Feed Supplements Manufacturer in India" title="Livestock Feed Supplements Manufacturer in India">
+                                <img src="images/livestock.webp" alt="Livestock Feed Supplements Manufacturer in India" title="Livestock Feed Supplements Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/livestock1.png" alt="Livestock Feed Supplements Manufacturer in India" title="Livestock Feed Supplements Manufacturer in India">
+                                <img src="images/livestock1.webp" alt="Livestock Feed Supplements Manufacturer in India" title="Livestock Feed Supplements Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 3">
+                                <img src="images/mid2.webp" alt="Thumbnail 3">
                             </div> -->
                         </div>
                     </div>
@@ -54,7 +54,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Livestock Feed Supplements  </h1>
+                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
                     
                     
@@ -89,7 +89,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/livestock.png" alt="Livestock Feed Supplements Supplier in India" title="Livestock Feed Supplements Supplier in India">
+                    <img src="images/livestock.webp" alt="Livestock Feed Supplements Supplier in India" title="Livestock Feed Supplements Supplier in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -184,13 +184,77 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As a reliable Livestock Feed Supplements exporter in India, As a trusted third-party supplier of livestock feed supplement in India, We allow for complete customisation.</p>
+                        <p>As a reliable Livestock Feed Supplements exporter in India, As a trusted third-party supplier of livestock feed supplement in India, We allow for complete customization.</p>
                     </div>
                 </div>
 
             </div>
         </div>
     </section>
+
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Livestock Feed Supplements Supplier in India</h2>
+                <p>Varah Healthcare supplies livestock feed supplements to distributors, veterinary companies, cooperatives and farm owners across India. Our range covers cattle, buffaloes, sheep and goats, with mineral mixtures, calcium supplements, boluses, granules and tonics that support growth, immunity, fertility and daily productivity.</p>
+                <p>Livestock owners need products that work the same way every time, so every batch is tested microbially, nutritionally and physically before dispatch. Liquids are packed in 100 ml to 1 litre packs and powders in 500 g to 20 kg packs, which suits both village retailers and large farms.</p>
+                <p>If you need a livestock product that is not in our range, our team can develop the formula for you and share samples for approval before production.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support for milk yield, fertility and herd health.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, even growth in birds and animals.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Livestock Feed Supplements Exporter from India</h2>
+                <p>Livestock brands outside India work with Varah Healthcare for export-quality supplements made to Indian and international requirements. We help with labels, product information and dispatch planning, so your livestock range is ready for your market on time.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Products for cattle, buffaloes, sheep and goats</li>
+                    <li><i class="fas fa-check-circle"></i>Mineral, calcium and vitamin support</li>
+                    <li><i class="fas fa-check-circle"></i>Private label packing available</li>
+                    <li><i class="fas fa-check-circle"></i>ISO and GMP-certified production</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Livestock Feed Supplements Manufacturer</h2>
+                <p>Choosing the right livestock feed supplements manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>Indian livestock is raised in very different conditions, from stall-fed dairy cattle to grazing sheep and goats. Our livestock feed supplements are designed to fill the common gaps in these diets, especially minerals, calcium and vitamins. Clear dosage guidance on each label helps farmers give the right amount, and our team can suggest a product mix that suits the animals and season in your region.</p>
+                <p>Many farms in India keep both meat and milk animals, so buyers often order our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> along with this range to cover every animal in the herd.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['What are livestock feed supplements?',
+     'Livestock feed supplements add the minerals, vitamins and nutrients that cattle, buffaloes, sheep and goats may not get from regular feed. They support growth, immunity, fertility and productivity.'],
+    ['Which livestock supplements does Varah Healthcare manufacture?',
+     'As a third-party manufacturer of livestock feed supplements in India, Varah Healthcare makes mineral mixtures, calcium supplements, boluses, granules and tonics for cattle, buffaloes, sheep and goats.'],
+    ['Can I get livestock feed supplements made under my brand?',
+     'Yes. We offer third-party and private label manufacturing, including your own labels and packaging, so you can sell livestock supplements under your brand name.'],
+    ['How is the quality of livestock supplements maintained?',
+     'All livestock feed supplements are made in ISO and GMP-certified units, and every batch is tested microbially, nutritionally and physically.'],
+    ['Which pack sizes are available for livestock supplements?',
+     'Liquids are available in 100 ml, 300 ml, 500 ml and 1 litre packs, and powders in 500 g, 1 kg, 5 kg and 20 kg packs.'],
+];
+include 'faq.php';
+?>
 
 <section class="logistics-process">
   <div class="container">
@@ -213,7 +277,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Nutritional Formulation</h4>
+        <h3>Step 1: Nutritional Formulation</h3>
         <p>
           We develop balanced feed blends tailored for cattle, goats, and poultry with optimal protein, vitamins, and minerals.
         </p>
@@ -228,7 +292,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Hygienic Packaging</h4>
+        <h3>Step 2: Hygienic Packaging</h3>
         <p>
           Supplements are packed in moisture-resistant bags and jars to retain freshness and prevent contamination.
         </p>
@@ -243,7 +307,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Timely Supply Chain</h4>
+        <h3>Step 3: Timely Supply Chain</h3>
         <p>
           Our logistics ensure the feed supplements reach farms and distributors promptly across regional and export markets.
         </p>

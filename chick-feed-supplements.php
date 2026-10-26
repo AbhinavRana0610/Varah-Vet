@@ -1,4 +1,4 @@
-<?php $page_title = "Chick feed supplement manufacturer in India";
+<?php $page_title = "Chick feed supplement manufacturer in India | Varah";
   $description = "One of the biggest manufacturers in India of chick feed supplements, VARAH HEALTHCARE provides nutritional solutions that are properly prepared for the early stages of chicken growth. We are the perfect";
   $keyword = "Chick feed supplement manufacturer in India,Chick feed supplement supplier in India,Chick feed supplement exporters in India,Herbal chick feed supplement manufacturers in India,Private label chick feed manufacturers in India,Custom formulation chick supplement manufacturers India,Best Chick feed supplement supplier in India,Top Chick feed supplement supplier in India,Bulk chick feed additive suppliers in India,Herbal chick supplement suppliers India,Chick supplements,Poultry supplements,Chick feed,Bird nutrition,Feed additives,Broiler supplements,Animal nutrition";
   include('header.php'); ?>
@@ -22,13 +22,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/chick1.png" alt="Chick Feed Supplement Manufacturer in India" title="Chick Feed Supplement Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/chick1.webp" alt="Chick Feed Supplement Manufacturer in India" title="Chick Feed Supplement Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/chick2.png" alt="Chick Feed Supplement Manufacturer in India" title="Chick Feed Supplement Manufacturer in India">
+                                <img src="images/chick2.webp" alt="Chick Feed Supplement Manufacturer in India" title="Chick Feed Supplement Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Details">
+                                <img src="images/mid2.webp" alt="Product Details">
                             </div> -->
                         </div>
                     </div>
@@ -37,13 +37,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/chick1.png" alt="Chick Feed Supplement Manufacturer in India" title="Chick Feed Supplement Manufacturer in India">
+                                <img src="images/chick1.webp" alt="Chick Feed Supplement Manufacturer in India" title="Chick Feed Supplement Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/chick2.png" alt="Chick Feed Supplement Manufacturer in India" title="Chick Feed Supplement Manufacturer in India">
+                                <img src="images/chick2.webp" alt="Chick Feed Supplement Manufacturer in India" title="Chick Feed Supplement Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 3">
+                                <img src="images/mid2.webp" alt="Thumbnail 3">
                             </div> -->
                         </div>
                     </div>
@@ -53,7 +53,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Chick Feed   </h1>
+                    <h1 class="vpro-product-title">Chick Feed Supplements Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
                     
                     
@@ -90,7 +90,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/chick1.png" alt="Chick Feed Supplement Supplier in India" title="Chick Feed Supplement Supplier in India">
+                    <img src="images/chick1.webp" alt="Chick Feed Supplement Supplier in India" title="Chick Feed Supplement Supplier in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -193,6 +193,70 @@
         </div>
     </section>
 
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Chick Feed Supplements Supplier in India</h2>
+                <p>Varah Healthcare supplies chick feed supplements to hatcheries, poultry integrators, distributors and veterinary companies across India. The first weeks decide how well a flock performs, so our liquid and powder products focus on strong bones, good immunity and better nutrient absorption in young birds.</p>
+                <p>Our chick range includes calcium, multivitamin, growth promoter and immunity support products that are easy to give through drinking water or feed. Every batch is made in ISO and GMP-certified units and checked before dispatch, and liquids are packed in 100 ml to 1 litre packs.</p>
+                <p>If your customers need a specific chick formula, our team can develop it and share samples before production.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Growth, immunity and egg production support.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, even growth in birds and animals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Vitamin, mineral and amino acid support.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Chick Feed Supplements Exporter from India</h2>
+                <p>Poultry brands outside India choose Varah Healthcare for chick supplements made to Indian and international requirements. We help with labels for your market and plan production and dispatch with you, so your chick range reaches farms in time for the next batch of birds.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Support for bones, immunity and absorption</li>
+                    <li><i class="fas fa-check-circle"></i>Easy to give in water or feed</li>
+                    <li><i class="fas fa-check-circle"></i>Available under your brand</li>
+                    <li><i class="fas fa-check-circle"></i>Batch-wise quality checks</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Chick Feed Supplements Manufacturer</h2>
+                <p>Choosing the right chick feed supplements manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>Healthy chicks grow into productive broilers and layers, so a good start pays back through the whole flock cycle. Our products are designed to be simple to use in hatcheries and farms, with clear dosage guidance on every label.</p>
+                <p>Hatcheries and poultry distributors in India usually stock our chick range together with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, so farmers get support from day one until market age.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['Why do chicks need feed supplements?',
+     'Chicks grow very fast in the first weeks, so they need extra vitamins, minerals and amino acids for strong bones, good immunity and better nutrient absorption. Chick feed supplements fill these gaps in regular feed.'],
+    ['What chick feed supplements does Varah Healthcare make?',
+     'As a chick feed supplement manufacturer in India, Varah Healthcare makes liquid and powder supplements for chicks, including calcium, multivitamin, growth promoter and immunity support products.'],
+    ['How are chick supplements given?',
+     'Most chick supplements are mixed in drinking water or feed as per the dose on the label. For example, our growth promoter is given at 5 ml per 100 chicks per day. Follow the label or your veterinarian’s advice.'],
+    ['Can Varah Healthcare manufacture chick supplements under my brand?',
+     'Yes. We offer third-party and private label manufacturing for chick feed supplements, including your own labels and packaging.'],
+    ['Are your chick feed supplements quality tested?',
+     'Yes. Every batch is made in ISO and GMP-certified units and tested microbially, nutritionally and physically before dispatch.'],
+];
+include 'faq.php';
+?>
+
 <section class="logistics-process">
   <div class="container">
     <div class="heading">
@@ -213,7 +277,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Chick-Specific Formulation</h4>
+        <h3>Step 1: Chick-Specific Formulation</h3>
         <p>
           Develop nutrient-dense feed tailored for early-stage growth, immunity, and digestive development in chicks.
         </p>
@@ -228,7 +292,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Clean Feed Packaging</h4>
+        <h3>Step 2: Clean Feed Packaging</h3>
         <p>
           Packed in sealed and sanitized packaging to preserve freshness and avoid microbial contamination.
         </p>
@@ -243,7 +307,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Farm-Ready Distribution</h4>
+        <h3>Step 3: Farm-Ready Distribution</h3>
         <p>
           We ensure timely and safe transportation of chick feed to hatcheries and poultry farms nationwide.
         </p>

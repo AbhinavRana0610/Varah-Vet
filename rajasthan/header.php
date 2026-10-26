@@ -4,6 +4,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="google-site-verification" content="T7uS9ePSPdBeqQxpoWFFOL5DAXtPGKM6u7hGzOAPio8" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JQDG8FTW59"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-JQDG8FTW59');
+  </script>
    <title> <?php echo isset($page_title) ? $page_title : 'Animal Feed Supplements Manufacturer in Rajasthan | Varah Healthcare'; ?> </title>
 
     <meta name="description" content="  <?php echo isset($description) ? $description : 'Varah Healthcare is a trusted third-party manufacturer of animal feed supplements in Rajasthan, dedicated to improving animal health, farm productivity, and rural livelihoods through quality nutrition.'; ?>">
@@ -19,9 +32,9 @@
   <link rel="icon" type="image/png" sizes="512x512" href="../images/icon.png">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <link rel="stylesheet" href="../css/main.min.css">
-  <link rel="stylesheet" href="../css/product.min.css">
-  <link rel="stylesheet" href="../css/product-styles.min.css">
+  <link rel="stylesheet" href="../css/main.min.css?v=20261016">
+  <link rel="stylesheet" href="../css/product.min.css?v=20261016">
+  <link rel="stylesheet" href="../css/product-styles.min.css?v=20261016b">
 
 </head>
 <body>
@@ -53,7 +66,7 @@
 
   <header class="vra-nav-header">
     <div class="vra-nav-navbar">
-      <div class="vra-nav-logo" alt="Varahvet" title="Varahvet"><img src="../images/logo.png" alt="Varahvet" title="Varahvet"></div>
+      <div class="vra-nav-logo" alt="Varahvet" title="Varahvet"><img src="../images/logo.png" alt="Varah Healthcare - Animal Feed Supplements Manufacturer" title="Varah Healthcare"></div>
       <button class="vra-nav-menu-toggle" id="vra-nav-menu-toggle">
         <span class="bars">☰</span>
         <!-- <span class="close" style="display:none;">✕</span> -->
@@ -252,7 +265,7 @@
             <div id="whatsapp-popup" class="popup-form">
                 <div class="form-content">
                     <span class="close-btn" id="close-whatsapp">&times;</span>
-                    <h4>Contact via WhatsApp</h4>
+                    <div class="h4">Contact via WhatsApp</div>
                     <form id="whatsappForm" method="post">
                         <input type="text" id="whatsappName" name="whatsappName" placeholder="Name" required>
                         <input type="text" id="whatsappMobile" name="whatsappMobile" placeholder="Mobile" required>
@@ -265,7 +278,7 @@
             <div id="mail-popup" class="popup-form">
                 <div class="form-content">
                     <span class="close-btn" id="close-mail">&times;</span>
-                    <h4>Contact via Email</h4>
+                    <div class="h4">Contact via Email</div>
                     <form id="mailForm" method="post">
                         <input type="text" id="companyName" name="companyName" placeholder="Company Name" required>
                         <input type="text" id="name" name="name" placeholder="Name" required>
@@ -419,3 +432,4 @@ document.getElementById('mailForm').addEventListener('submit', function(event) {
     });
 
       </script>
+<?php include __DIR__ . '/../schema.php'; ?>

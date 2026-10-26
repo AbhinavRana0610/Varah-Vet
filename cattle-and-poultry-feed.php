@@ -21,13 +21,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/cattle.png" alt="Product Main Image" class="vpro-zoom-trigger">
+                                <img src="images/cattle.webp" alt="Product Main Image" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/cattle1.png" alt="Product Angle View">
+                                <img src="images/cattle1.webp" alt="Product Angle View">
                             </div>
                             <!-- <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Details">
+                                <img src="images/mid2.webp" alt="Product Details">
                             </div> -->
                         </div>
                     </div>
@@ -36,13 +36,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/cattle.png" alt="Thumbnail 1">
+                                <img src="images/cattle.webp" alt="Thumbnail 1">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/cattle1.png" alt="Thumbnail 2">
+                                <img src="images/cattle1.webp" alt="Thumbnail 2">
                             </div>
                             <!-- <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 3">
+                                <img src="images/mid2.webp" alt="Thumbnail 3">
                             </div> -->
                         </div>
                     </div>
@@ -52,7 +52,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Cattle and Poultry Feed </h1>
+                    <h1 class="vpro-product-title">Cattle and Poultry Feed Supplements Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
                     
                     
@@ -92,7 +92,7 @@
       <span class="tag">OUR WORK PROCESS</span>
       <h2>We always follow the best<br>ways of logistics</h2>
       <p>
-        Logisco Air freight service deliver the knowledge & opportunity to optimize every
+        From careful packing to on-time dispatch, we make sure every order reaches you safely and in good condition.
       </p>
     </div>
 
@@ -102,9 +102,9 @@
           <img src="images/step1.jpg" alt="Receive Packages" />
           <span class="step-number">1</span>
         </div>
-        <h4>Step 1: Receive Packages</h4>
+        <h3>Step 1: Receive Packages</h3>
         <p>
-          Logisco Air freight service deliver to know knowledge & opportunity to optimize.
+          Finished products are checked, labelled and packed securely in our facility before dispatch.
         </p>
       </div>
 
@@ -113,9 +113,9 @@
           <img src="images/step2.jpg" alt="Transport Packages" />
           <span class="step-number">2</span>
         </div>
-        <h4>Step 2: Transport Packages</h4>
+        <h3>Step 2: Transport Packages</h3>
         <p>
-          Logisco Air freight service deliver to know knowledge & opportunity to optimize.
+          Orders are shipped through trusted transport partners to cities, towns and rural areas.
         </p>
       </div>
 
@@ -124,9 +124,9 @@
           <img src="images/step3.jpg" alt="Deliver Packages" />
           <span class="step-number">3</span>
         </div>
-        <h4>Step 3: Deliver Packages</h4>
+        <h3>Step 3: Deliver Packages</h3>
         <p>
-          Logisco Air freight service deliver to know knowledge & opportunity to optimize.
+          Your stock arrives on schedule and in good condition, ready for your customers.
         </p>
       </div>
     </div>
@@ -143,7 +143,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/cattle.png" alt="Science Behind Our Product">
+                    <img src="images/cattle.webp" alt="Science Behind Our Product">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -257,6 +257,67 @@
         </div>
     </section>
 
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Cattle and Poultry Feed Supplements Supplier in India</h2>
+                <p>Varah Healthcare supplies cattle and poultry feed supplements to distributors, veterinary companies, cooperatives and farm owners across India. For cattle we make calcium liquids, mineral mixtures, boluses and tonics, and for poultry we make multivitamin, liver tonic, growth promoter and immunity supplements.</p>
+                <p>Working with one partner for both ranges keeps your supply simple. Every batch is made in ISO and GMP-certified units and tested before dispatch, and liquids are packed in 100 ml to 1 litre packs while powders come in 500 g to 20 kg packs.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support for milk yield, fertility and herd health.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Growth, immunity and egg production support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Nutrition for the first weeks of growth.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Cattle and Poultry Feed Supplements Exporter from India</h2>
+                <p>Brands outside India source both cattle and poultry supplements from Varah Healthcare. We help with labels for your market, product details and dispatch planning, so your full range is ready for your customers.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Cattle and poultry ranges from one partner</li>
+                    <li><i class="fas fa-check-circle"></i>Liquid, powder and bolus forms</li>
+                    <li><i class="fas fa-check-circle"></i>Private label packing available</li>
+                    <li><i class="fas fa-check-circle"></i>Indian and international quality standards</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Cattle and Poultry Feed Supplements Manufacturer</h2>
+                <p>Choosing the right cattle and poultry feed supplements manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['What cattle and poultry feed supplements does Varah Healthcare make?',
+     'As a cattle and poultry feed supplement manufacturer in India, Varah Healthcare makes calcium liquids, mineral mixtures, boluses and tonics for cattle, and multivitamin, liver tonic, growth promoter and immunity supplements for poultry.'],
+    ['Can one partner manufacture both cattle and poultry supplements for my brand?',
+     'Yes. Varah Healthcare manufactures both cattle and poultry supplements, so you can build a full product range for your brand with one manufacturing partner.'],
+    ['Do you offer private label cattle and poultry supplements?',
+     'Yes. We offer private label manufacturing with your own labels and packaging for both cattle and poultry products.'],
+    ['Which pack sizes are available?',
+     'Liquids are available in 100 ml, 300 ml, 500 ml and 1 litre packs, and powders in 500 g, 1 kg, 5 kg and 20 kg packs.'],
+    ['How is product quality maintained?',
+     'All cattle and poultry feed supplements are made in ISO and GMP-certified units, and every batch is tested microbially, nutritionally and physically.'],
+];
+include 'faq.php';
+?>
+
     <!-- Related Products Section -->
     <section class="vpro-related-section">
         <div class="vpro-container">
@@ -268,7 +329,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">NEW</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 1">
+                        <img src="images/mid2.webp" alt="Related Product 1">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Advanced Poultry Supplement</h3>
@@ -279,7 +340,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 2">
+                        <img src="images/mid2.webp" alt="Related Product 2">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Dairy Cattle Booster</h3>
@@ -291,7 +352,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">BESTSELLER</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 3">
+                        <img src="images/mid2.webp" alt="Related Product 3">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Digestive Enzymes Formula</h3>
@@ -302,7 +363,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 4">
+                        <img src="images/mid2.webp" alt="Related Product 4">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Immune System Support</h3>

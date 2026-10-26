@@ -1,4 +1,4 @@
-<?php $page_title = "Growth promoter supplements manufacturer in India";
+<?php $page_title = "Growth promoter supplements manufacturer in India | Varah";
   $description = "VARAH HEALTHCARE, a trusted Growth promoter supplements manufacturer in India, provides scientifically developed formulations that improve muscle growth, weight gain, and general performance in aquaculture,";
   $keyword = "Growth promoter supplements manufacturer in India,Growth promoter supplements supplier in India,Growth promoter supplements exporter in India,Veterinary growth promoter manufacturers in India,Herbal growth enhancer supplement manufacturers India,Livestock growth promoter supplement manufacturer India,Poultry growth promoter tonic manufacturers in India,Custom formulation growth promoter supplement manufacturers India,Animal growth tonic suppliers in India,Herbal growth promoter supplement suppliers India,Livestock feed growth booster suppliers in India,Growth promoter supplements exporter in India,Herbal livestock growth supplement exporters India,Animal supplements,Feed additives,Poultry growth tonic,Cattle growth promoter";
   include('header.php'); ?>
@@ -22,13 +22,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/growth-promoter.png" alt="Growth Promoter Supplements Manufacturer in India" title="Growth Promoter Supplements Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/growth-promoter.webp" alt="Growth Promoter Supplements Manufacturer in India" title="Growth Promoter Supplements Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="images/growth.jpg" alt="Growth Promoter Supplements Manufacturer in India" title="Growth Promoter Supplements Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Details">
+                                <img src="images/mid2.webp" alt="Product Details">
                             </div> -->
                         </div>
                     </div>
@@ -37,13 +37,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/growth-promoter.png" alt="Growth Promoter Supplements Manufacturer in India" title="Growth Promoter Supplements Manufacturer in India">
+                                <img src="images/growth-promoter.webp" alt="Growth Promoter Supplements Manufacturer in India" title="Growth Promoter Supplements Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="images/growth.jpg" alt="Growth Promoter Supplements Manufacturer in India" title="Growth Promoter Supplements Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 3">
+                                <img src="images/mid2.webp" alt="Thumbnail 3">
                             </div> -->
                         </div>
                     </div>
@@ -53,7 +53,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Growth Promoter Supplements </h1>
+                    <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
                     
                     
@@ -85,7 +85,7 @@
     <div class="row g-4">
       <!-- Composition Table -->
       <div class="col-md-6">
-        <h1 class="vpro-product-title">Composition</h1>
+        <h2 class="vpro-product-title">Composition</h2>
         <div class="p-3 bg-white rounded shadow-sm">
           <table class="table mb-0">
             <thead>
@@ -102,7 +102,7 @@
               <tr><td>Nicotinic Acid</td><td>2,500 mg</td></tr>
               <tr><td>Folic Acid</td><td>75 mg</td></tr>
               <tr><td>(*as mixture of L-Amino Acids)</td><td>50,000 mg</td></tr>
-              <tr><td>D-Calcium Panthothenate</td><td>1,250 mg</td></tr>
+              <tr><td>D-Calcium Pantothenate</td><td>1,250 mg</td></tr>
               <tr><td>Thiamine</td><td>500 mg</td></tr>
               <tr><td>Riboflavin</td><td>375 mg</td></tr>
               <tr><td>Pyridoxine</td><td>375 mg</td></tr>
@@ -117,7 +117,7 @@
 
       <!-- Dosage Table -->
       <div class="col-md-6">
-        <h1 class="vpro-product-title">Dosage</h1>
+        <h2 class="vpro-product-title">Dosage</h2>
         <div class="p-3 bg-white rounded shadow-sm">
           <table class="table mb-0">
             <tbody>
@@ -139,7 +139,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/growth-promoter.png" alt="Growth Promoter Supplements Supplier in India" title="Growth Promoter Supplements Supplier in India">
+                    <img src="images/growth-promoter.webp" alt="Growth Promoter Supplements Supplier in India" title="Growth Promoter Supplements Supplier in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -202,7 +202,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We provide customised formulas based on your specifications. Samples are sent for evaluation, and changes are made to meet your precise specifications.</p>
+                        <p>We provide customized formulas based on your specifications. Samples are sent for evaluation, and changes are made to meet your precise specifications.</p>
                     </div>
                 </div>
                 
@@ -241,6 +241,68 @@
         </div>
     </section>
 
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Growth Promoter Supplements Supplier in India</h2>
+                <p>Varah Healthcare supplies growth promoter supplements to poultry integrators, distributors and veterinary companies across India. Our formula combines soya protein hydrolysate, L-amino acids and vitamins A, D3, E and K3 with B-complex vitamins to help birds gain weight, grow evenly and convert feed better.</p>
+                <p>The dosage table on this page covers chicks, growers, finishers, layers and breeders, so one product serves the whole flock cycle. Growth promoter liquid is packed in 100 ml to 1 litre packs and made in ISO and GMP-certified units.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Growth, immunity and egg production support.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Nutrition for the first weeks of growth.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Vitamin, mineral and amino acid support.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Growth Promoter Supplements Exporter from India</h2>
+                <p>Brands outside India use Varah Healthcare as their source for growth promoter supplements. We help with labels for your market, share product details and plan dispatch with you, and every batch is checked before it leaves our facility.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Protein, amino acids and vitamins</li>
+                    <li><i class="fas fa-check-circle"></i>Dosage for every stage of the flock</li>
+                    <li><i class="fas fa-check-circle"></i>Available under your brand</li>
+                    <li><i class="fas fa-check-circle"></i>Batch-wise quality checks</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Growth Promoter Supplements Manufacturer</h2>
+                <p>Choosing the right growth promoter supplements manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>Many distributors in India stock our growth range together with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, so they can serve both poultry farms and livestock owners from one supplier.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['What is a growth promoter supplement?',
+     'A growth promoter supplement provides protein, amino acids and vitamins that help birds and animals gain weight, grow evenly and convert feed better. Varah Healthcare growth promoter contains soya protein hydrolysate, L-amino acids and vitamins A, D3, E and K3 with B-complex vitamins.'],
+    ['What is the dosage of the growth promoter for poultry?',
+     'The suggested dose is 5 ml per 100 birds per day for chicks, 7 ml for growers and finishers, and 10 ml for layers and breeders, or as directed by your veterinarian.'],
+    ['Can Varah Healthcare manufacture growth promoter supplements under my brand?',
+     'Yes. As a growth promoter supplements manufacturer in India, Varah Healthcare offers third-party and private label manufacturing with your own labels and packaging.'],
+    ['How is the quality of growth promoter supplements checked?',
+     'Growth promoter supplements are made in ISO and GMP-certified units, and every batch is tested microbially, nutritionally and physically.'],
+    ['Which pack sizes are available for growth promoter supplements?',
+     'Growth promoter liquid is available in 100 ml, 300 ml, 500 ml and 1 litre packs. Other packing can be discussed with our team.'],
+];
+include 'faq.php';
+?>
+
 <section class="logistics-process">
   <div class="container">
     <div class="heading">
@@ -260,7 +322,7 @@
             <path d="M3 17h2v2H3v-2zm4-7h2v9H7v-9zm4-5h2v14h-2V5zm4 4h2v10h-2V9zm4-7h2v17h-2V2z"/>
           </svg>
         </div>
-        <h4>Step 1: Research & Development</h4>
+        <h3>Step 1: Research & Development</h3>
         <p>
           Advanced formulation of supplements targeting improved growth rates and feed efficiency.
         </p>
@@ -274,7 +336,7 @@
             <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
           </svg>
         </div>
-        <h4>Step 2: High-Quality Production</h4>
+        <h3>Step 2: High-Quality Production</h3>
         <p>
           Precision blending and manufacturing under strict quality control to maintain potency and safety.
         </p>
@@ -288,7 +350,7 @@
             <path d="M3 18v-2l4-4 3 3 6-6 4 4v6H3zm16-5v7h2v-7h-2z"/>
           </svg>
         </div>
-        <h4>Step 3: Timely Farm Delivery</h4>
+        <h3>Step 3: Timely Farm Delivery</h3>
         <p>
           Ensuring fresh delivery to farms with professional logistics and handling services.
         </p>

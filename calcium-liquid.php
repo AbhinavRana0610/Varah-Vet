@@ -1,5 +1,5 @@
-<?php $page_title = "Calcium liquid feed supplement third party manufacturer in India";
-  $description = "Our approved production facilities, which are backed by ISO and GMP standards, enable us to be a trustworthy calcium liquid third-party supplier in India. Our reputation as a reliable calcium";
+<?php $page_title = "Calcium liquid feed supplement third party manufacturer in India | Varah";
+  $description = "Varah Healthcare is a calcium liquid manufacturer in India, making fast-absorbing calcium for dairy animals and poultry under your own brand.";
   $keyword = "Calcium liquid feed supplement third party manufacturer in India,Calcium liquid feed supplement third party supplier in India,Calcium liquid feed supplement third party exporter in India,Third-party manufacturing of liquid calcium feed supplements India,Custom formulation calcium supplement manufacturers India,Veterinary calcium liquid third-party manufacturers in India,Veterinary calcium tonic suppliers in India,Dairy cattle calcium liquid supplement suppliers India,Third-party exporters of cattle calcium tonic India,Herbal calcium tonic manufacturers for animals in India,Animal nutrition India,Calcium for animals,Animal calcium supplement,Third-party exporters of cattle calcium tonic India";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -22,13 +22,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/cal1.png" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/cal1.webp" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/cal2.png" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India">
+                                <img src="images/cal2.webp" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/cal3.png" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India">
+                                <img src="images/cal3.webp" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India">
                             </div>
                         </div>
                     </div>
@@ -37,13 +37,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/cal1.png" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India">
+                                <img src="images/cal1.webp" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/cal2.png" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India">
+                                <img src="images/cal2.webp" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/cal3.png" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India">
+                                <img src="images/cal3.webp" alt="Calcium Liquid Feed Supplement Manufacturer in India" title="Calcium Liquid Feed Supplement Manufacturer in India">
                             </div>
                         </div>
                     </div>
@@ -53,7 +53,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Calcium Liquid </h1>
+                    <h1 class="vpro-product-title">Calcium Liquid Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
                     
                     
@@ -87,7 +87,7 @@
     <div class="row g-4">
       <!-- Composition Table -->
       <div class="col-md-6">
-       <h1 class="vpro-product-title">Composition </h1>
+       <h2 class="vpro-product-title">Composition</h2>
         <div class="p-3 bg-white rounded shadow-sm">
           <table class="table mb-0" style="border:none;">
             <thead>
@@ -115,7 +115,7 @@
 
       <!-- Dosage Table -->
       <div class="col-md-6">
-      <h1 class="vpro-product-title">Dosage</h1>
+      <h2 class="vpro-product-title">Dosage</h2>
         <div class="p-3 bg-white rounded shadow-sm">
           <table class="table mb-0" style="border:none;">
             <tbody>
@@ -156,7 +156,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/cal1.png" alt="Calcium Liquid Feed Supplement Supplier in India" title="Calcium Liquid Feed Supplement Supplier in India">
+                    <img src="images/cal1.webp" alt="Calcium Liquid Feed Supplement Supplier in India" title="Calcium Liquid Feed Supplement Supplier in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -256,6 +256,68 @@
         </div>
     </section>
 
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Calcium Liquid Supplier in India</h2>
+                <p>Varah Healthcare supplies calcium liquid to distributors, dairy cooperatives, poultry farms and veterinary companies across India. Our formula provides calcium, phosphorus and vitamin D3 with vitamins A, E and B12, biotin, selenium and herbal extracts such as Shatavari and Jivanti, supporting bone strength, milk production and egg shell quality.</p>
+                <p>The dosage table on this page covers large and small animals as well as chicks, broilers, layers and breeders, so one product serves many customers. Calcium liquid is packed in 100 ml, 300 ml, 500 ml and 1 litre packs and produced in ISO and GMP-certified units.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support for milk yield, fertility and herd health.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Growth, immunity and egg production support.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, even growth in birds and animals.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Calcium Liquid Exporter from India</h2>
+                <p>Brands in other countries source calcium liquid from Varah Healthcare for their cattle and poultry ranges. We support you with labels for your market, product details and planned dispatch, and every batch is checked before it leaves our facility.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Calcium, phosphorus and vitamin D3</li>
+                    <li><i class="fas fa-check-circle"></i>Suitable for cattle and poultry</li>
+                    <li><i class="fas fa-check-circle"></i>Available under your brand</li>
+                    <li><i class="fas fa-check-circle"></i>Batch-wise quality checks</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Calcium Liquid Manufacturer</h2>
+                <p>Choosing the right calcium liquid manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>Many distributors in India stock our calcium products together with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, giving dairy farmers one complete solution for milk production and herd health.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['What does calcium liquid do for animals?',
+     'Calcium liquid supplies calcium, phosphorus and vitamin D3 that animals need for strong bones, milk production and egg shell quality. Varah Healthcare calcium liquid also has vitamins A, E, B12, biotin, selenium and herbal extracts such as Shatavari and Jivanti.'],
+    ['What is the dosage of calcium liquid for cattle?',
+     'The suggested dose is 80–100 ml daily for large animals and 40–60 ml daily for small animals, or as directed by your veterinarian.'],
+    ['Can calcium liquid be given to poultry?',
+     'Yes. For every 100 birds, the suggested dose is 10 ml daily for chicks, 20 ml daily for growers and broilers, and 50 ml daily for layers and breeders.'],
+    ['Can Varah Healthcare manufacture calcium liquid under my brand?',
+     'Yes. As a calcium liquid feed supplement third-party manufacturer in India, Varah Healthcare produces calcium liquid under your brand, with your own labels and packaging.'],
+    ['Which pack sizes are available for calcium liquid?',
+     'Calcium liquid is available in 100 ml, 300 ml, 500 ml and 1 litre packs. Other packing can be discussed with our team.'],
+];
+include 'faq.php';
+?>
+
 <section class="logistics-process">
   <div class="container">
     <div class="heading">
@@ -276,7 +338,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Precise Formulation</h4>
+        <h3>Step 1: Precise Formulation</h3>
         <p>
           Our chemists formulate high-bioavailability liquid calcium ensuring balanced mineral content and safety.
         </p>
@@ -291,7 +353,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Quality Packaging</h4>
+        <h3>Step 2: Quality Packaging</h3>
         <p>
           The liquid calcium is packaged in sterile, leak-proof bottles with dosage guides for dairy and livestock.
         </p>
@@ -306,7 +368,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Timely Distribution</h4>
+        <h3>Step 3: Timely Distribution</h3>
         <p>
           We ensure safe transport of calcium liquid through insulated shipping channels to preserve effectiveness.
         </p>

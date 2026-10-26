@@ -1,5 +1,5 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Odisha";
-  $description = "Looking for animal feed supplements in Odisha? Explore reliable third-party manufacturing, quality formulations, and bulk supply solutions.";
+<?php $page_title = "Animal Feed Supplements Manufacturer in Odisha | Varah";
+  $description = "Looking for animal feed supplements in Odisha? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
   $keyword = "Animal feed supplements manufacturer in Odisha,Animal feed supplements supplier in Odisha,Animal feed supplements exporter in Odisha,Third party manufacturing of animal feed supplements in Odisha,Private label animal feed supplements in Odisha,Veterinary feed supplements Odisha";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -153,7 +153,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Select Natural Ingredients</h4>
+        <h3>Step 1: Select Natural Ingredients</h3>
         <p>
           We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
         </p>
@@ -168,7 +168,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Process & Formulate</h4>
+        <h3>Step 2: Process & Formulate</h3>
         <p>
           Using modern technology, we process ingredients into balanced, effective animal feed supplements.
         </p>
@@ -185,7 +185,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Quality Packaging & Delivery</h4>
+        <h3>Step 3: Quality Packaging & Delivery</h3>
         <p>
           Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
         </p>
@@ -201,6 +201,7 @@
             <div class="vwb-inner">
                 <h2>Why Brands Choose VARAH</h2>
                 <p>Livestock and poultry farmers in Odisha need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Odisha, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
+                <p>Distributors in Odisha often stock our feed range alongside our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving their customers one trusted source for complete farm animal nutrition.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
                     <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>

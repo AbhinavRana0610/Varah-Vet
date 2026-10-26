@@ -1,5 +1,5 @@
-<?php $page_title = "Third party manufacturer of animal feed supplements in India";
-  $description = "We are a top Third party supplier of Dairy cattle feed supplements in India because of our ISO and GMP-certified facilities and cutting-edge machinery for precise formulation and large-scale production";
+<?php $page_title = "Third party manufacturer of animal feed supplements in India | Varah";
+  $description = "Varah Healthcare is a third-party animal feed supplements manufacturer in India, offering ISO and GMP-certified formulas for livestock and poultry.";
   $keyword = "Third party manufacturer of animal feed supplements in India,Third party suppliers of animal feed supplements in India,Third party exporters of animal feed supplements in India,Animal feed supplements,Feed supplement manufacturers,Animal supplement exporters,Feed additive suppliers,Veterinary supplements,Cattle feed manufacturers,Poultry supplements,Contract manufacturing of veterinary feed supplements in India,Third party suppliers of livestock supplements in India,Exporters of animal feed additives from India,Herbal animal feed supplement manufacturers in India,Indian exporters of veterinary nutritional products,Veterinary feed,Feed grade supplements,Best Third party manufacturer of animal feed supplements in India,Top Third party manufacturer of animal feed supplements in India,Best Third party suppliers of animal feed supplements in India,Top Third party suppliers of animal feed supplements in India,Best Third party exporter of animal feed supplements in India,Top Third party exporter of animal feed supplements in India";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -19,13 +19,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/feed.png" alt="Animal Feed Supplements Manufacturer in India" title="Animal Feed Supplements Manufacturer in India" class="vpro-zoom-trigger">
+                                <img src="images/feed.webp" alt="Animal Feed Supplements Manufacturer in India" title="Animal Feed Supplements Manufacturer in India" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/feed1.png" alt="Animal Feed Supplements Manufacturer in India" title="Animal Feed Supplements Manufacturer in India">
+                                <img src="images/feed1.webp" alt="Animal Feed Supplements Manufacturer in India" title="Animal Feed Supplements Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Details">
+                                <img src="images/mid2.webp" alt="Product Details">
                             </div> -->
                         </div>
                     </div>
@@ -34,13 +34,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/feed.png" alt="Animal Feed Supplements Manufacturer in India" title="Animal Feed Supplements Manufacturer in India">
+                                <img src="images/feed.webp" alt="Animal Feed Supplements Manufacturer in India" title="Animal Feed Supplements Manufacturer in India">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/feed1.png" alt="Animal Feed Supplements Manufacturer in India" title="Animal Feed Supplements Manufacturer in India">
+                                <img src="images/feed1.webp" alt="Animal Feed Supplements Manufacturer in India" title="Animal Feed Supplements Manufacturer in India">
                             </div>
                             <!-- <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 3">
+                                <img src="images/mid2.webp" alt="Thumbnail 3">
                             </div> -->
                         </div>
                     </div>
@@ -50,7 +50,7 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
                     
-                    <h1 class="vpro-product-title">Animal Feed Supplements</h1>
+                    <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in India</h1>
                     <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
                     
                     
@@ -87,7 +87,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/feed.png" alt="Animal Feed Supplements Manufacturer in India" title="Animal Feed Supplements Manufacturer in India">
+                    <img src="images/feed.webp" alt="Animal Feed Supplements Manufacturer in India" title="Animal Feed Supplements Manufacturer in India">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -143,7 +143,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Select Natural Ingredients</h4>
+        <h3>Step 1: Select Natural Ingredients</h3>
         <p>
           We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
         </p>
@@ -158,7 +158,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Process & Formulate</h4>
+        <h3>Step 2: Process & Formulate</h3>
         <p>
           Using modern technology, we process ingredients into balanced, effective animal feed supplements.
         </p>
@@ -175,7 +175,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Quality Packaging & Delivery</h4>
+        <h3>Step 3: Quality Packaging & Delivery</h3>
         <p>
           Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
         </p>
@@ -185,7 +185,54 @@
 </section>
 
 
-    <!-- Product FAQ Section -->
+        <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Animal Feed Supplements Supplier in India</h2>
+                <p>Varah Healthcare supplies animal feed supplements to distributors, veterinary marketing companies, dairy cooperatives and poultry integrators across India. Our range covers cattle, buffaloes, sheep, goats, poultry, pets and aquaculture, in liquid, powder, bolus and granule forms, so one partner can meet most of your product needs.</p>
+                <p>Every order is produced in ISO and GMP-certified units and checked before dispatch. Liquids are packed in 100 ml, 300 ml, 500 ml and 1 litre packs, and powders in 500 g, 1 kg, 5 kg and 20 kg packs, which suits both retail counters and bulk farm buyers. Clear pricing and planned production help you keep stock ready for the season.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support for milk yield, fertility and herd health.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Growth, immunity and egg production support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Animal Feed Supplements Exporter from India</h2>
+                <p>Brands outside India work with Varah Healthcare to source quality animal feed supplements made to both Indian and international requirements. We share product details, help with labels for your market and plan dispatch timelines with you, so your shipments arrive on schedule.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Wide range for livestock, poultry, pets and aquaculture</li>
+                    <li><i class="fas fa-check-circle"></i>ISO and GMP-certified manufacturing</li>
+                    <li><i class="fas fa-check-circle"></i>Private label packing for your brand</li>
+                    <li><i class="fas fa-check-circle"></i>Batch-wise quality checks before dispatch</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare as Your Animal Feed Supplements Manufacturer</h2>
+                <p>Choosing the right animal feed supplements manufacturer in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+                <p>Our animal feed supplements are designed for real farm conditions in India, from small dairy herds to large poultry units. Products are easy to give through feed or drinking water, and clear dosage guidance on every label helps farmers use them correctly and see results.</p>
+                <p>Distributors in India often stock our feed range alongside our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving their customers one trusted source for complete farm animal nutrition.</p>
+            </div>
+        </div>
+    </section>
+
+<!-- Product FAQ Section -->
     <section class="vpro-faq-section">
         <div class="vpro-container">
             <div class="vpro-section-title">
@@ -245,6 +292,56 @@
             </div>
         </div>
     </section>
+
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How soon can I expect to see results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most farmers report visible improvements within 7-10 days of regular use, including better coat condition, increased energy levels, and improved appetite. For production metrics like milk yield or egg production, significant improvements are typically seen within 2-3 weeks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this product safe for pregnant animals?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, our formula is completely safe for pregnant and lactating animals. In fact, many farmers report easier deliveries and healthier offspring when using our supplement during pregnancy. However, we always recommend consulting with your veterinarian for specific cases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use this with other medications?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our supplement is designed to work synergistically with most veterinary medications. However, for antibiotics, we recommend spacing administration by 2-3 hours to ensure optimal absorption of both products. When in doubt, consult your veterinarian."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the shelf life of this product?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As top third party exporter of animal feed supplements in India, When stored properly in a cool, dry place away from direct sunlight, our supplement has a shelf life of 24 months from the date of manufacture. The expiry date is clearly printed on each bottle. After opening, we recommend using within 6 months for optimal potency."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer bulk discounts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As top third party supplier of animal feed supplements in India, Yes! We offer tiered discounts for larger orders: 5% off for orders over ₹5,000, 10% off for orders over ₹10,000, and 15% off for orders over ₹25,000. Contact our sales team for even larger farm or distributor orders."
+      }
+    }
+  ]
+}
+    </script>
 
 
 

@@ -1,12 +1,12 @@
 <?php $page_title = "Contact Us | Varah Healthcare, Saharanpur";
-  $description = "Get in touch with VARAH HEALTHCARE, C-80, Pilakhni U.P.S.I.D.C, Saharanpur, Uttar Pradesh. Call +91-8475070000 or email varahvet@gmail.com.";
+  $description = "Get in touch with VARAH HEALTHCARE, C-80, Pilkhani U.P.S.I.D.C, Saharanpur, Uttar Pradesh. Call +91-8475070000 or email varahvet@gmail.com.";
   include('header.php'); ?>
 
 
 <div class="contact-container">
   <!-- Contact Details -->
   <div class="contact-details">
-    <h2>Get In Touch</h2>
+    <h1>Get In Touch</h1>
 
     <div class="info-block">
       <i class="fas fa-phone"></i>
@@ -28,7 +28,7 @@
       <i class="fas fa-map-marker-alt"></i>
       <div>
         <p class="label">Address</p>
-        <p>VARAH HEALTHCARE, C-80, Pilakhni U.P.S.I.D.C, Saharanpur - 247001, Uttar Pradesh</p>
+        <p>VARAH HEALTHCARE, C-80, Pilkhani U.P.S.I.D.C, Saharanpur - 247001, Uttar Pradesh</p>
       </div>
     </div>
 
@@ -109,9 +109,16 @@
   border-right: 1px solid #ddd;
 }
 
-.contact-details h2 {
+.contact-details h1 {
   margin-bottom: 30px;
   color: #333;
+  font-size: calc(1.325rem + .9vw);
+}
+@media (min-width: 1200px) {
+  .contact-details h1 { font-size: 2rem; }
+}
+@media (max-width: 768px) {
+  .contact-details h1 { font-size: 2rem; }
 }
 
 .info-block {

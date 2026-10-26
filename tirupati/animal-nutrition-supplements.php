@@ -1,5 +1,5 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer in Tirupati";
-  $description = "Looking for animal nutrition supplements in Tirupati? Get reliable third-party manufacturing of vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Manufacturer in Tirupati | Varah";
+  $description = "Looking for animal nutrition supplements in Tirupati? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
   $keyword = "Animal Nutrition Supplements manufacturer in Tirupati,Animal Nutrition Supplements supplier in Tirupati,Animal Nutrition Supplements exporter in Tirupati,Third party manufacturing of animal nutrition supplements in Tirupati,Private label animal nutrition supplements in Tirupati";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -153,7 +153,7 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h4>Step 1: Select Natural Ingredients</h4>
+        <h3>Step 1: Select Natural Ingredients</h3>
         <p>
           We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
         </p>
@@ -168,7 +168,7 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h4>Step 2: Process & Formulate</h4>
+        <h3>Step 2: Process & Formulate</h3>
         <p>
           Using modern technology, we process ingredients into balanced, effective animal feed supplements.
         </p>
@@ -185,7 +185,7 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h4>Step 3: Quality Packaging & Delivery</h4>
+        <h3>Step 3: Quality Packaging & Delivery</h3>
         <p>
           Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
         </p>
@@ -201,6 +201,8 @@
             <div class="vwb-inner">
                 <h2>Why Brands Choose VARAH</h2>
                 <p>Farmers and veterinarians in Tirupati increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Tirupati, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
+                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
+                <p>Many distributors in Tirupati offer our nutrition formulas together with our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, so farmers can cover daily health, immunity and growth from one supplier.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
                     <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>

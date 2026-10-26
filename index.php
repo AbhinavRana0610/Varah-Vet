@@ -7,7 +7,7 @@
     <div class="slide active hello" style="background-image: url('./img/mid-banner.jpg');" role="group" aria-roledescription="slide" aria-label="Slide 1">
       <div class="container slide-overlay-wrap">
         <div class="slide-overlay">
-          <h3>Premium Herbal Veterinary Supplements</h3>
+          <div class="h3">Premium Herbal Veterinary Supplements</div>
           <p>Safe, effective solutions for livestock &amp; poultry.</p>
         </div>
       </div>
@@ -16,7 +16,7 @@
     <div class="slide" style="background-image: url('./img/3-1.jpg');" role="group" aria-roledescription="slide" aria-label="Slide 2">
       <div class="container slide-overlay-wrap">
         <div class="slide-overlay">
-          <h3>GMP Certified Manufacturing</h3>
+          <div class="h3">GMP Certified Manufacturing</div>
           <p>Third-party manufacturing with stringent QC.</p>
         </div>
       </div>
@@ -25,7 +25,7 @@
     <div class="slide" style="background-image: url('./img/4-1.jpg');" role="group" aria-roledescription="slide" aria-label="Slide 3">
       <div class="container slide-overlay-wrap">
         <div class="slide-overlay">
-          <h3>Private Label &amp; Custom Formulation</h3>
+          <div class="h3">Private Label &amp; Custom Formulation</div>
           <p>Turnkey production, packing and labeling for your brand.</p>
         </div>
       </div>
@@ -55,7 +55,7 @@
       </div>
       <div class="hero-image animate-fade-left">
         <div class="image-placeholder hero-cover">
-          <img src="./img/doctor.avif" alt="">
+          <img src="./img/doctor.avif" alt="Veterinary feed supplement manufacturer Varah Healthcare">
         </div>
       </div>
     </div>
@@ -73,7 +73,7 @@
     <div class="about-content">
       <div class="about-image animate-fade-right">
         <div class="image-placeholder hero-cover" style=" border-radius:12px; overflow:hidden;">
-          <img src="./img/cow2.jpg" alt="">
+          <img src="./img/cow2.jpg" alt="Healthy dairy cows supported by Varah Healthcare feed supplements">
         </div>
       </div>
       <div class="about-text animate-fade-left">
@@ -100,7 +100,7 @@
       <div class="animal-card animate-scale">
         <div class="animal-image">
           <div class="image-placeholder hero-cover">
-            <img src="./img/cow.png" alt="">
+            <img src="./img/cow.webp" alt="Cattle feed supplements by Varah Healthcare">
           </div>
         </div>
         <div class="animal-content blurred-text">
@@ -112,7 +112,7 @@
       <div class="animal-card animate-scale delay-1">
         <div class="animal-image">
           <div class="image-placeholder hero-cover">
-            <img src="./img/dog.jpg" alt="">
+            <img src="./img/dog.jpg" alt="Pet supplements for dogs by Varah Healthcare">
           </div>
         </div>
         <div class="animal-content blurred-text">
@@ -124,7 +124,7 @@
       <div class="animal-card animate-scale delay-2">
         <div class="animal-image">
           <div class="image-placeholder hero-cover">
-            <img src="./img/hen1.jpg" alt="">
+            <img src="./img/hen1.jpg" alt="Poultry feed supplements for birds by Varah Healthcare">
           </div>
         </div>
         <div class="animal-content blurred-text">
@@ -136,7 +136,7 @@
       <div class="animal-card animate-scale delay-3">
         <div class="animal-image">
           <div class="image-placeholder hero-cover">
-            <img src="./img/fish.jpg" alt="">
+            <img src="./img/fish.jpg" alt="Aquaculture feed supplements for fish by Varah Healthcare">
           </div>
         </div>
         <div class="animal-content blurred-text">
@@ -378,7 +378,7 @@
           Contact Us
         </a>
 
-        <img class="contact-image" src="./img/2cows.jpg" alt="">
+        <img class="contact-image" src="./img/2cows.jpg" alt="Contact Varah Healthcare, animal feed supplements manufacturer in India">
 
 
 
@@ -408,7 +408,7 @@
           <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
           <div class="info-content">
             <h4>Address</h4>
-            <p> <span style="font-weight: bold;">VARAHVET</span> C-80, Pilakhni U.P.S.I.D.C<br>Saharanpur – 247001, Uttar Pradesh</p>
+            <p> <span style="font-weight: bold;">VARAHVET</span> C-80, Pilkhani U.P.S.I.D.C<br>Saharanpur – 247001, Uttar Pradesh</p>
           </div>
         </div>
 

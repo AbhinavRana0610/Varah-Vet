@@ -1,6 +1,6 @@
-<?php $page_title = "Third Party Veterinary Medicine Manufacturer in Ayodhya";
-$description = "The veterinary industry in Ayodhya is silently revolutionizing. Demand is increasing at an extremely difficult to disregard rate in dairy farms and poultry operations, pet care, and animal nutrition. Farmers are increasingly becoming quality conscious. They are putting more resources in production. The owners of pets are treating them as family.";
-$keyword = "Veterinary Medicine Manufacturer,Veterinary Pharma Company,Animal Medicine Manufacturer,Veterinary Drugs SupplierThird Party Veterinary Medicine Manufacturer in Ayodhya,Veterinary Medicine Contract Manufacturer in Ayodhya,Best Veterinary Pharma Company in Ayodhya,Animal Health Product Manufacturers in Ayodhya,Third Party Animal Medicine Manufacturer in Ayodhya,GMP Certified Veterinary Medicine Manufacturer in Ayodhya,Bulk Veterinary Medicine Manufacturer in Ayodhya,Animal Feed Supplement Manufacturer,Poultry Medicine Manufacturer,Affordable Veterinary Medicine Manufacturer Ayodhya,Ayurvedic Veterinary Medicine Manufacturer Ayodhya,Third Party Animal Healthcare Products Manufacturer Ayodhya,Veterinary Feed Supplement Manufacturer Ayodhya,Best Third Party Veterinary Medicine Manufacturer in Ayodhya,Reliable Veterinary Medicine Manufacturer Ayodhya,Third Party Veterinary Manufacturer with Fast Delivery Ayodhya";
+<?php $page_title = "Third Party Veterinary Medicine Manufacturer Ayodhya | Varah";
+$description = "Partner with Varah Healthcare, a third party veterinary medicine manufacturer in Ayodhya, to launch your animal healthcare brand faster.";
+$keyword = "Veterinary Medicine Manufacturer,Veterinary Pharma Company,Animal Medicine Manufacturer,Veterinary Drugs Supplier,Third Party Veterinary Medicine Manufacturer in Ayodhya,Veterinary Medicine Contract Manufacturer in Ayodhya,Best Veterinary Pharma Company in Ayodhya,Animal Health Product Manufacturers in Ayodhya,Third Party Animal Medicine Manufacturer in Ayodhya,GMP Certified Veterinary Medicine Manufacturer in Ayodhya,Bulk Veterinary Medicine Manufacturer in Ayodhya,Animal Feed Supplement Manufacturer,Poultry Medicine Manufacturer,Affordable Veterinary Medicine Manufacturer Ayodhya,Ayurvedic Veterinary Medicine Manufacturer Ayodhya,Third Party Animal Healthcare Products Manufacturer Ayodhya,Veterinary Feed Supplement Manufacturer Ayodhya,Best Third Party Veterinary Medicine Manufacturer in Ayodhya,Reliable Veterinary Medicine Manufacturer Ayodhya,Third Party Veterinary Manufacturer with Fast Delivery Ayodhya";
 include('header.php') ?>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
@@ -230,11 +230,14 @@ include('header.php') ?>
             margin-bottom: 15px;
         }
 
+        .insight-card h3,
         .insight-card h4 {
             font-weight: 700;
             margin-bottom: 10px;
             color: var(--brand-teal-dark);
         }
+        .insight-card h3 { font-size: calc(1.275rem + .3vw); }
+        @media (min-width: 1200px) { .insight-card h3 { font-size: 1.5rem; } }
 
         /* Stats Banner */
         .performance-stats {
@@ -409,7 +412,7 @@ include('header.php') ?>
             <button class="action-button" id="modalTriggerHero"><i class="fas fa-rocket"></i> Unlock the Advantage</button>
         </div>
         <div class="hero-visual">
-            <img src="../img/blog.png" alt="Veterinary manufacturing concept">
+            <img src="../img/blog.webp" alt="Veterinary manufacturing concept">
         </div>
     </div>
 </section>
@@ -424,17 +427,17 @@ include('header.php') ?>
             <p class="body-text">The veterinary industry in Ayodhya is silently revolutionizing. Demand is increasing at an extremely difficult to disregard rate in dairy farms and poultry operations, pet care, and animal nutrition. Farmers are increasingly becoming quality conscious. They are putting more resources in production. The owners of pets are treating them as family. And exporters are exploiting the demand of Ayodhya veterinary formulations in the world. This change has given a high-growth, high-opportunity market — but it has also made competition as tough as ever. However, by going in with the correct model, supported by a good Third Party Veterinary Medicine Manufacturer in Ayodhya, you could have a formidable advantage right at the first step.</p>
             
             <div class="insight-cards-grid">
-                <div class="insight-card"><i class="fas fa-tachometer-alt"></i><h4>Speed to Market</h4><p class="body-text">Launch within weeks, not years. Be first, capture demand fast.</p></div>
-                <div class="insight-card"><i class="fas fa-rupee-sign"></i><h4>Cost Efficiency</h4><p class="body-text">Zero infrastructure spend. Use capital for branding & distribution.</p></div>
-                <div class="insight-card"><i class="fas fa-chart-simple"></i><h4>Infinite Scalability</h4><p class="body-text">Grow volume without factory stress. Your partner expands with you.</p></div>
+                <div class="insight-card"><i class="fas fa-tachometer-alt"></i><h3>Speed to Market</h3><p class="body-text">Launch within weeks, not years. Be first, capture demand fast.</p></div>
+                <div class="insight-card"><i class="fas fa-rupee-sign"></i><h3>Cost Efficiency</h3><p class="body-text">Zero infrastructure spend. Use capital for branding & distribution.</p></div>
+                <div class="insight-card"><i class="fas fa-chart-simple"></i><h3>Infinite Scalability</h3><p class="body-text">Grow volume without factory stress. Your partner expands with you.</p></div>
             </div>
             
             <h2 class="section-title">Learning about Third Party Veterinary Manufacturing.</h2>
             <p class="body-text">Third-party manufacturing is at its simplest all about delegation under control. You own the brand. The market is in your hands. The strategy is defined by you. The manufacturer is involved in production, quality control and compliance. You do not have to spend years on infrastructure, but can concentrate on what generates revenue — branding, distribution and sales. It is this change of emphasis that makes the model so potent. You are not wading in the depths of operational intricacies but you are a market leader even before you start.</p>
             
             <div class="image-showcase">
-                <img src="../img/q.1.png" alt="Quality control veterinary">
-                <img src="../img/q2.png" alt="Scalable manufacturing unit">
+                <img src="../img/q-1.webp" alt="Quality control veterinary">
+                <img src="../img/q2.webp" alt="Scalable manufacturing unit">
             </div>
             
             <h2 class="section-title">The Strength of Selecting the Appropriate Partner</h2>

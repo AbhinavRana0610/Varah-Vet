@@ -21,13 +21,13 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Main Image" class="vpro-zoom-trigger">
+                                <img src="images/mid2.webp" alt="Product Main Image" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Angle View">
+                                <img src="images/mid2.webp" alt="Product Angle View">
                             </div>
                             <div class="swiper-slide">
-                                <img src="images/mid2.png" alt="Product Details">
+                                <img src="images/mid2.webp" alt="Product Details">
                             </div>
                         </div>
                     </div>
@@ -36,13 +36,13 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 1">
+                                <img src="images/mid2.webp" alt="Thumbnail 1">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 2">
+                                <img src="images/mid2.webp" alt="Thumbnail 2">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="images/mid2.png" alt="Thumbnail 3">
+                                <img src="images/mid2.webp" alt="Thumbnail 3">
                             </div>
                         </div>
                     </div>
@@ -92,7 +92,7 @@
       <span class="tag">OUR WORK PROCESS</span>
       <h2>We always follow the best<br>ways of logistics</h2>
       <p>
-        Logisco Air freight service deliver the knowledge & opportunity to optimize every
+        From careful packing to on-time dispatch, we make sure every order reaches you safely and in good condition.
       </p>
     </div>
 
@@ -102,9 +102,9 @@
           <img src="images/step1.jpg" alt="Receive Packages" />
           <span class="step-number">1</span>
         </div>
-        <h4>Step 1: Receive Packages</h4>
+        <h3>Step 1: Receive Packages</h3>
         <p>
-          Logisco Air freight service deliver to know knowledge & opportunity to optimize.
+          Finished products are checked, labelled and packed securely in our facility before dispatch.
         </p>
       </div>
 
@@ -113,9 +113,9 @@
           <img src="images/step2.jpg" alt="Transport Packages" />
           <span class="step-number">2</span>
         </div>
-        <h4>Step 2: Transport Packages</h4>
+        <h3>Step 2: Transport Packages</h3>
         <p>
-          Logisco Air freight service deliver to know knowledge & opportunity to optimize.
+          Orders are shipped through trusted transport partners to cities, towns and rural areas.
         </p>
       </div>
 
@@ -124,9 +124,9 @@
           <img src="images/step3.jpg" alt="Deliver Packages" />
           <span class="step-number">3</span>
         </div>
-        <h4>Step 3: Deliver Packages</h4>
+        <h3>Step 3: Deliver Packages</h3>
         <p>
-          Logisco Air freight service deliver to know knowledge & opportunity to optimize.
+          Your stock arrives on schedule and in good condition, ready for your customers.
         </p>
       </div>
     </div>
@@ -143,7 +143,7 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="images/mid2.png" alt="Science Behind Our Product">
+                    <img src="images/mid2.webp" alt="Science Behind Our Product">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
                 
@@ -260,6 +260,67 @@
         </div>
     </section>
 
+    <!-- Supplier -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Contract Manufacturing of Animal Feed Supplements in India</h2>
+                <p>Varah Healthcare offers contract manufacturing for companies that want to sell animal feed supplements without running their own factory. We produce customized formulas for cattle, poultry, pets and aquaculture, in liquid, powder, bolus and granule forms, as per your formula or ours.</p>
+                <p>Our in-house team can manufacture your existing formula, improve it, or create a new one, and samples are sent for your approval before production. Every batch is made in ISO and GMP-certified units and tested microbially, nutritionally and physically, so your brand gets the same quality every time.</p>
+                <p>Our range also includes:</p>
+                <div class="vwb-products">
+                    <a class="vwb-product" href="private-label-animal-feed-supplement.php" title="Private Label Supplements"><h3>Private Label Supplements</h3><span>Your formula, your brand, our manufacturing.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support for milk yield, fertility and herd health.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Growth, immunity and egg production support.</span></a>
+                    <a class="vwb-product" href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements"><h3>Export Animal Feed Supplements</h3><span>Export-ready products for global brands.</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exporter -->
+    <section class="vwb-section vwb-alt">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Contract Manufacturing for Export from India</h2>
+                <p>Companies outside India also use our contract manufacturing service. We prepare labels for your market, follow your brand standards and plan production and dispatch with you, so your products reach customers on schedule.</p>
+                <ul class="vwb-benefits">
+                    <li><i class="fas fa-check-circle"></i>Your formula or ours</li>
+                    <li><i class="fas fa-check-circle"></i>Products for cattle, poultry, pets and aquaculture</li>
+                    <li><i class="fas fa-check-circle"></i>Label and packaging support</li>
+                    <li><i class="fas fa-check-circle"></i>ISO and GMP-certified production</li>
+                </ul>
+                <p>Want to discuss your requirement? <a href="contact-us.php" title="Contact Us">Contact our team</a> for product details and a quotation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose -->
+    <section class="vwb-section">
+        <div class="vpro-container">
+            <div class="vwb-inner">
+                <h2>Why Choose Varah Healthcare for Contract Manufacturing</h2>
+                <p>Choosing the right contract manufacturer of animal feed supplements in India decides how your products perform in the field. Varah Healthcare, based in Saharanpur, Uttar Pradesh, combines ISO and GMP-certified production, an in-house formulation team and batch-wise testing, so every pack you sell meets the same standard. We work with start-ups as well as established brands, keep our quotations and timelines clear, and support you from formula approval to packing and dispatch. This is why distributors and brand owners across India and abroad trust us with their range.</p>
+            </div>
+        </div>
+    </section>
+
+<?php
+$faqs = [
+    ['What is contract manufacturing of animal feed supplements?',
+     'In contract manufacturing, Varah Healthcare produces animal feed supplements for your company as per your formula or ours, so you can sell them without setting up your own factory.'],
+    ['Which animals do you make contract manufactured supplements for?',
+     'As a contract manufacturer of animal feed supplements in India, Varah Healthcare makes customized formulas for cattle, poultry, pets and aquaculture.'],
+    ['Can you manufacture my existing formula?',
+     'Yes. We can manufacture your existing formula, improve it, or develop a new one with our in-house team, and samples are sent for your approval before production.'],
+    ['Do you help with labels and packaging?',
+     'Yes. We help with label design and packaging that follows your brand standards. Liquids are available in 100 ml, 300 ml, 500 ml and 1 litre packs, and powders in 500 g, 1 kg, 5 kg and 20 kg packs.'],
+    ['How is quality ensured in contract manufacturing?',
+     'All products are made in ISO and GMP-certified units, and every batch is tested microbially, nutritionally and physically before dispatch.'],
+];
+include 'faq.php';
+?>
+
     <!-- Related Products Section -->
     <section class="vpro-related-section">
         <div class="vpro-container">
@@ -271,7 +332,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">NEW</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 1">
+                        <img src="images/mid2.webp" alt="Related Product 1">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Advanced Poultry Supplement</h3>
@@ -282,7 +343,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 2">
+                        <img src="images/mid2.webp" alt="Related Product 2">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Dairy Cattle Booster</h3>
@@ -294,7 +355,7 @@
                 <div class="vpro-related-card">
                     <div class="vpro-related-badge">BESTSELLER</div>
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 3">
+                        <img src="images/mid2.webp" alt="Related Product 3">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Digestive Enzymes Formula</h3>
@@ -305,7 +366,7 @@
                 
                 <div class="vpro-related-card">
                     <div class="vpro-related-image">
-                        <img src="images/mid2.png" alt="Related Product 4">
+                        <img src="images/mid2.webp" alt="Related Product 4">
                     </div>
                     <div class="vpro-related-content">
                         <h3 class="vpro-related-title">Immune System Support</h3>
