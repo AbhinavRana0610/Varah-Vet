@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Lopburi | Varah";
-  $description = "Looking for animal feed supplements in Lopburi? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Lopburi | Varah";
+  $description = "Animal feed supplements from India for Lopburi importers, dairies, broiler farms and cattle keepers, supplied by Varah Healthcare on an agreed sheet.";
   $keyword = "Animal feed supplements manufacturer in Lopburi,Animal feed supplements supplier in Lopburi,Animal feed supplements exporter in Lopburi,Third party manufacturing of animal feed supplements in Lopburi,Private label animal feed supplements in Lopburi,Veterinary feed supplements Lopburi";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Lopburi - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Lopburi</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">Lock the Feed Room. You Know Why.</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Lopburi, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Lopburi is the one town in Thailand where a shopkeeper may be robbed of a yoghurt drink by somebody with a tail. Feed stores learned long ago to use proper latches. For importers, dealers and farms that need an animal feed supplements manufacturer in Lopburi, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For Thai importers and provincial dealers</li>
+                            <li><i class="fas fa-check"></i> For dairies, broiler houses, goats and beef</li>
+                            <li><i class="fas fa-check"></i> Made in India to an agreed composition</li>
+                            <li><i class="fas fa-check"></i> Packs that close properly after opening</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Who Has Been in the Store?</h2>
+                    <p class="vpro-science-desc">A short list of suspects.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Lopburi starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>The Monkey</h3>
+                                <p>Clever hands and no respect for labels.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>The Rat</h3>
+                                <p>Works at night and signs nothing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>The Cousin</h3>
+                                <p>Borrowed a scoop in March.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Latch,<br>Label, Look Again</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        The third is for the cousin.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Latch</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          A lid or bolt that needs two hands.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Label</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Species, date, amount and owner.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Look Again</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Count packs every Friday evening.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Lopburi need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Lopburi, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>For farms in Lopburi that need more than basic feed support, our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> fill vitamin and mineral gaps, while our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> keep cattle, goats and sheep productive through every season.</p>
+                <h2>Serving Lopburi's Mixed Farms</h2>
+                <p>Dairy barns in the hills, long broiler houses beside the maize, goats under the tamarind and a few bulls that belong to somebody's uncle: this province does a little of everything. An animal feed supplements manufacturer in Lopburi's market has to ask which of them is hungry today. We produce the goods in India and leave the first ten minutes of any conversation to the farmer.</p>
+                <p>Bringing a product into Thailand is the importer's work. The category, registration, Thai label and permitted claims need checking with the proper authority before anybody prints a leaflet. We provide composition, directions and batch details for that purpose. Where we do not know, we say so, and the monkey may have the leaflet.</p>
+                <p>Afternoon heat in the central plain can turn a tin-roofed store into an oven. Vitamins and live yeast dislike it. Choose the coolest room, raise the pallets and hang a cheap thermometer where the storekeeper cannot avoid it. If it passes forty at lunchtime, move the stock and not the thermometer.</p>
+                <p>Sunflower season brings visitors, cars and selfies along the farm roads. It also brings strangers to the gate. Poultry houses ought to stay closed to them, however charming the hat. Put a parking sign well away from the birds and offer water there.</p>
+                <p>Dealers do well with a narrow shelf and a wide knowledge. Stock what the district uses, learn how each item is given and refuse to sell two products that do the same job. The customer will return, usually with a cousin.</p>
+                <p>Try the monkey test. Ask the most agile child in the family to act as a macaque for ten minutes, with full permission to climb, reach, open and steal. Set a stopwatch and place five empty packs around the feed room. Adults stand outside and listen. Whatever the child brings out was never truly stored. Note how each one was taken: the window without mesh, the bin without a clip, the shelf beside the ladder. Repair these places before evening and run the test again next month with another child. Pay the thief in mango. The province has been training its shopkeepers this way for centuries, with less paperwork and far more noise on the roof.</p>
+                <p>Milk farms may continue to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, chicken growers to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and goat keepers to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pick animal feed supplements for an animal you can name and a problem you have seen, then close the latch behind you.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Lopburi</li>
+                    <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
+                    <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
+                    <li><i class="fas fa-check-circle"></i> Moisture-proof, tamper-evident packs</li>
+                    <li><i class="fas fa-check-circle"></i> New and existing formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Clear quotation and dispatch updates</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Lopburi</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Lopburi. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Lopburi means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Before writing, walk through the shop and write down what already gathers dust. An animal feed supplements supplier in Lopburi can be more useful when told about unsold goods than when shown a list of dreams.</p>
+                <p>Send species, monthly use, store temperature and importer details in the same message. Animal feed supplements are simpler to quote when nobody has to ask four times.</p>
+                <p>Then agree who will teach customers. A pack without an explanation is a puzzle, and farmers have enough of those.</p>
+                <p>Shelves worth guarding:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk herds in the hills.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For broiler and egg houses.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef cattle and goats.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days of a flock.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery and vitamins.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Lopburi, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Shops with a trusted sign over the door can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Lopburi</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Lopburi for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Lopburi keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>We make, test and pack, and the Thai importer checks, brings in and sells. If that arrangement suits you and you need an animal feed supplements exporter in Lopburi, begin with one species and one honest problem.</p>
+                <p>The paperwork is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>What did the young macaque steal first? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Do you have a warehouse in Lopburi?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>No. The products are made at Pilkhani, Saharanpur, in Uttar Pradesh, India, and we have no branch in the province.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>How hot is too hot for storage?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Follow the limit on each label. Vitamins and live yeast lose strength in heat, so use the coolest dry room and check it at midday.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>What should a dealer send first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Lopburi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Lopburi, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Species, expected use, storage and importer details. An animal feed supplements supplier in Lopburi can then share relevant composition sheets.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>Can products be sold immediately after arrival?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Lopburi, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Only when the importer confirms approval and labels. Contact us as an animal feed supplements exporter in Lopburi for the product facts needed.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Do you have a warehouse in Lopburi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "No. The products are made at Pilkhani, Saharanpur, in Uttar Pradesh, India, and we have no branch in the province."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "How hot is too hot for storage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Follow the limit on each label. Vitamins and live yeast lose strength in heat, so use the coolest dry room and check it at midday."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "What should a dealer send first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Lopburi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Lopburi, we plan every delivery so your stock reaches you on time."
+        "text": "Species, expected use, storage and importer details. An animal feed supplements supplier in Lopburi can then share relevant composition sheets."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "Can products be sold immediately after arrival?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Lopburi, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Only when the importer confirms approval and labels. Contact us as an animal feed supplements exporter in Lopburi for the product facts needed."
       }
     }
   ]
