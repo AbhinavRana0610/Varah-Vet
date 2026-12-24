@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Bolu | Varah";
-  $description = "Looking for mineral mixture in Bolu? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Bolu | Varah Healthcare";
+  $description = "Mineral mixture from India for Bolu cattle, sheep and goats in winter housing from Varah Healthcare: calcium, phosphorus, zinc and vitamins by measure.";
   $keyword = "Mineral Mixture manufacturer in Bolu,Mineral Mixture supplier in Bolu,Mineral Mixture exporter in Bolu,Third party manufacturing of mineral mixture in Bolu,Private label mineral mixture in Bolu";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Bolu - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Bolu - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Bolu - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Bolu</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">A Pinch Is Not a Unit</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Bolu, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>Grandmothers cook by the pinch and are always right. A cow fed by the pinch is a gamble, since her winter hay changes and your fingers get colder. For farms, dealers and importers that need a mineral mixture manufacturer in Bolu, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India in a powder meant to be weighed.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> For hay-fed cattle, sheep and goats</li>
+                            <li><i class="fas fa-check"></i> For the long housed season and after</li>
+                            <li><i class="fas fa-check"></i> With vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> Bags and packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Bolu - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Bolu - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">From Pinch to Gram</h2>
+                    <p class="vpro-science-desc">Three small tools do the work.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Bolu starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>A Scale</h3>
+                                <p>Borrow the one from the kitchen, once.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>A Cup</h3>
+                                <p>Mark it for cows, and mark another for sheep.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>A Nail</h3>
+                                <p>Hang the cup where the powder is used.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>Test the Hay,<br>Weigh the Dose, Keep the Habit</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Winter is won by repetition.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Know what the forage already gives.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Use grams, not courage.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Keep</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Same time, same feed, every day.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Bolu increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Bolu, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>Minerals work best with the right support. Along with this product, buyers in Bolu choose our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> to help prevent milk fever and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> to keep the whole herd healthy.</p>
+                <h2>Winter Mineral Feeding in Bolu Barns</h2>
+                <p>By February the hay near the bottom of the stack has lost colour, leaves and most of its charm. A mineral mixture manufacturer in Bolu's market can help cover gaps while animals wait for grass. Start with a forage test if you can. Mountain meadows differ from slope to slope, and the greenest one is not always the richest.</p>
+                <p>Give 40 to 50 grams a day to a cow or buffalo, and 20 to 25 grams to a calf, sheep or goat. Each kilogram holds 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, along with vitamins. Cows close to calving may need a different plan, so ask your veterinarian before continuing the usual amount through the dry period.</p>
+                <p>Tied cows are easy to feed one by one. Loose sheep are not. The bold ewe eats for three and the shy one admires the ceiling. Spread the mixed feed along a longer trough, sort animals by size and watch the last ones to arrive. A correct total can hide a very unfair dinner.</p>
+                <p>Vitamins matter more when animals see little sun and no green leaf for months. They also fade with age and poor storage. Check the date, keep the bag closed and buy for the season ahead. An old sack found behind the sledges is an antique, not a supplement.</p>
+                <p>Zinc is often mentioned beside skin and hooves, which leads people to expect miracles. Hooves grow slowly. Trim them, dry the floor and give proper minerals for months before judging. A wet passage will undo any powder by the weekend.</p>
+                <p>Challenge the best cook in the family to a pinch contest. Ask for ten pinches, each meant to be the same, and weigh every one. Even a gifted hand will wander. Then do it again after five minutes outside in the snow. The numbers are usually so different that the cook demands a recount. Pin the results above the feed bin, sign them and add a drawing. Nobody in that house will feed cattle by fingertips again, and the soup will remain exactly as good as before.</p>
+                <p><a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> covers the days after calving, and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> the milk herd. For spring turnout see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A mineral mixture needs a scale, a cup and a nail. Leave the pinch to grandmother, who has earned it.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bolu</li>
+                    <li><i class="fas fa-check-circle"></i> A winter companion to hay and silage</li>
+                    <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
+                    <li><i class="fas fa-check-circle"></i> 12.75% phosphorus and 9000 mg zinc per kg</li>
+                    <li><i class="fas fa-check-circle"></i> For cattle and small ruminants</li>
+                    <li><i class="fas fa-check-circle"></i> 1 to 20 kg packs</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Bolu</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Bolu. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Bolu means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Count housed days, multiply by animals and grams, and the winter order writes itself. A mineral mixture supplier in Bolu can quote more usefully for a hundred and fifty days and twelve cows than for a promise to need quite a lot.</p>
+                <p>Dealers should deliver to upper villages before the lanes close, and offer smaller packs in spring when demand falls. Mineral mixture keeps well only while it stays dry, sealed and within its date.</p>
+                <p>Put two marked cups in every new customer's hand. One for cattle and one for sheep costs almost nothing and prevents the most common mistake on the farm.</p>
+                <p>Also in the winter store:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For housed milk cows.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, kept from frost.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and turnout.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery and vitamins.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For winter calves.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, stored separately.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Bolu, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>A feed shop could sell <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a winter bag in its own design</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Bolu</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Bolu for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Bolu keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Snow makes the calendar strict. If you want a mineral mixture exporter in Bolu, fix species, tonnage and element limits with your importer by early summer, so that the bag is in the barn before the hay turns pale.</p>
+                <p>The working order is given on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Who lost the pinch contest? <a href="../contact-us.php" title="Contact Us">Send the figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Should minerals be given all winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>Usually daily in a hay-based ration, by label and forage test. Cows near calving may need a different plan, so ask a veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>How much do twelve cows use in a winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>At 50 grams each for 150 days, about 90 kilograms. Use your own numbers and add young stock separately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can small shops order several sizes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bolu, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Bolu, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. Tell a mineral mixture supplier in Bolu how many households and animals you serve, and discuss 1 to 20 kg packs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can the importer request a different balance?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Bolu, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>It can be discussed with a forage report and local limits. Contact us as a mineral mixture exporter in Bolu with both.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Should minerals be given all winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "Usually daily in a hay-based ration, by label and forage test. Cows near calving may need a different plan, so ask a veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "How much do twelve cows use in a winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "At 50 grams each for 150 days, about 90 kilograms. Use your own numbers and add young stock separately."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can small shops order several sizes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bolu, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Bolu, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. Tell a mineral mixture supplier in Bolu how many households and animals you serve, and discuss 1 to 20 kg packs."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can the importer request a different balance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Bolu, we provide export-grade packaging and the documentation international buyers need."
+        "text": "It can be discussed with a forage report and local limits. Contact us as a mineral mixture exporter in Bolu with both."
       }
     }
   ]

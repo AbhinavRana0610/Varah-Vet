@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer Bolu | Varah";
-  $description = "Looking for private label animal feed supplements in Bolu? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement in Bolu | Varah";
+  $description = "Need a private label animal feed supplement manufacturer in Bolu? Varah Healthcare in India offers formulas, samples, tested batches and label guidance.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Bolu,Private Label Animal Feed Supplements supplier in Bolu,Private Label Animal Feed Supplements exporter in Bolu,Third party manufacturing of private label animal feed supplements in Bolu,Private label private label animal feed supplements in Bolu";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Bolu - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Bolu - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Bolu - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Bolu</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Bolu</h1>
+                    <p class="vpro-product-subtitle">Your Recipe Card, Our Kitchen</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Bolu, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>Every famous restaurant has a dish that people order by name. Behind it stands a recipe card, a steady hand and a kitchen that does not improvise on Fridays. For firms that need a private label animal feed supplement manufacturer in Bolu, VARAH HEALTHCARE offers formula, sampling, tested production, label guidance and packing from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> For feed firms, dealers and practice groups</li>
+                            <li><i class="fas fa-check"></i> A fixed recipe for every batch</li>
+                            <li><i class="fas fa-check"></i> Pack tested with cold hands in mind</li>
+                            <li><i class="fas fa-check"></i> Turkish approvals kept with the brand owner</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Bolu - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Bolu - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What Belongs on the Recipe Card?</h2>
+                    <p class="vpro-science-desc">A cook and an auditor would agree.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Bolu starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Exact Ingredients</h3>
+                                <p>Names, amounts and limits, with nothing implied.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Method</h3>
+                                <p>How it is mixed, filled, checked and stored.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Serving</h3>
+                                <p>Animal, portion, days and warnings.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>Taste the Idea,<br>Test the Batch, Plate It Well</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        The plate comes last for a reason.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Taste the Idea</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Discuss it with ten customers first.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Test the Batch</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Approve a sample and its written results.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Plate It Well</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Then give it a clear, attractive pack.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Bolu are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Bolu, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Your own-brand range in Bolu does not have to stop at feed supplements. You can include our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and mineral support, and when you are ready to grow abroad, our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service handles international supply.</p>
+                <h2>Launching a Feed Brand From Bolu</h2>
+                <p>Good cooking travels from this province without anyone needing a slogan. People simply trust the hand. A private label animal feed supplement manufacturer in Bolu's market can lend you a kitchen in India, but the trust must be local, earned by the shop that answers questions in February when the lane is white and the cow is not eating.</p>
+                <p>Resist the urge to put everything in the pot. A powder that claims to help milk, bones, fertility, appetite, coat and character will convince nobody who owns a cow. Choose one job. Farmers remember a product by its purpose, and they forget one that reads like a wedding menu.</p>
+                <p>Check the pack in winter clothing. Can a gloved hand open it? Does the scoop reach the bottom? Will the cap crack at ten below zero? Office tests take place at a comfortable temperature with clean fingers, which is not where your customer will be standing.</p>
+                <p>The Turkish owner registers the trademark, confirms what may be claimed and supplies approved text. The label must also show true manufacture in India in whatever form the law requires. We help with technical content and pack details. We cannot approve anything on behalf of your authorities.</p>
+                <p>Work out the price backwards. Start with what a farmer pays per animal per day, take away the dealer's share, transport, tax and approval costs, and see what is left for the product. If nothing is left, change the pack or the plan. Do not change the recipe and hope that no one notices.</p>
+                <p>Invite a retired cook to your naming meeting. Tell them only what the product does and for whom, then ask what they would call it on a menu. Cooks avoid long names, because waiters must shout them. They also ask awkward questions, such as whether it tastes the same every week and what happens when an ingredient runs out. Answer those before choosing a colour. If the cook would be willing to serve it under their own name, you are probably ready for the printer.</p>
+                <p>Popular first dishes include <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for housed cattle, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for bird farms and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for flocks. Keep the private label animal feed supplement consistent and the menu short. Restaurants have become legends with less.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bolu</li>
+                    <li><i class="fas fa-check-circle"></i> Help with new or existing formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Samples and label content review</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Tested, sealed and coded batches</li>
+                    <li><i class="fas fa-check-circle"></i> Written cost and timeline</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Bolu</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Bolu move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Bolu means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Bolu</h2>
+                <p>Give a private label animal feed supplement supplier in Bolu a card with eight lines: animal, purpose, form, pack, price target, quantity, importer and trademark. If a line is empty, say when it will be filled. Eight honest lines beat forty glossy slides.</p>
+                <p>Approve the sample in writing and keep it sealed. When the full batch arrives, compare the private label animal feed supplement with that sample before the first dealer visit, exactly as a chef tastes before service.</p>
+                <p>Let two or three village shops sell it for a season. Ask for returns, questions and broken packs along with praise, then decide whether the wider region should see it.</p>
+                <p>Dishes for a short menu:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For housed cattle and sheep.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For bird farms and mills.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For flocks and spring pasture.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For fresh cows.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For practices.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk herds.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Bolu, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>All ingredients of the wider menu are on <a href="animal-feed-supplements.php" title="Animal Feed Supplements">the range page</a>.</p>
             </div>
         </div>
     </section>
@@ -239,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Bolu</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Bolu for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Bolu keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Bolu</h2>
+                <p>Your brand can be Turkish and your maker Indian, with nothing hidden from either. If you need a private label animal feed supplement exporter in Bolu, settle importer and trademark first, then send us the recipe card.</p>
+                <p><a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">Export orders</a> explains what follows.</p>
+                <p>What would a cook call your product? <a href="../contact-us.php" title="Contact Us">Whisper it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>Can we ask for a completely new formula?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
+                        <p>Yes, it can be discussed. Bring a clear need, target animal and limits, and allow time for samples and approval.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
+                        <span>Will every batch be the same?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
+                        <p>Production follows the agreed formula and checks, and each batch is coded. Compare arrivals with your approved sample.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is there a best pack for mountain shops?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bolu, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Bolu, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Test sizes with real customers, then ask a private label animal feed supplement supplier in Bolu which suitable packs are available.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
+                        <span>Can we describe it as a Bolu product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Who owns the brand name?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Bolu, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Only in a truthful way. Goods made in India need correct origin, so discuss wording with us as a private label animal feed supplement exporter in Bolu.</p>
                     </div>
                 </div>
             </div>
@@ -326,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "Can we ask for a completely new formula?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
+        "text": "Yes, it can be discussed. Bring a clear need, target animal and limits, and allow time for samples and approval."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help with label and packaging design?",
+      "name": "Will every batch be the same?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
+        "text": "Production follows the agreed formula and checks, and each batch is coded. Compare arrivals with your approved sample."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is there a best pack for mountain shops?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bolu, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Bolu, we plan every delivery so your stock reaches you on time."
+        "text": "Test sizes with real customers, then ask a private label animal feed supplement supplier in Bolu which suitable packs are available."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a minimum order for private label?",
+      "name": "Can we describe it as a Bolu product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who owns the brand name?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Bolu, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Only in a truthful way. Goods made in India need correct origin, so discuss wording with us as a private label animal feed supplement exporter in Bolu."
       }
     }
   ]
