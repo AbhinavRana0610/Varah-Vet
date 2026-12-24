@@ -1,8 +1,7 @@
-<?php $page_title = "Export Animal Feed Supplements Manufacturer Phnom Penh | Varah";
-  $description = "Looking for export animal feed supplements in Phnom Penh? Varah Healthcare offers third-party manufacturing, export packing and documentation support.";
+<?php $page_title = "Export Animal Feed Supplier in Phnom Penh | Varah";
+  $description = "Export animal feed supplements from India for Phnom Penh importers. Varah Healthcare provides formula data, label drafts, sealed packs and batch records.";
   $keyword = "Export Animal Feed Supplements manufacturer in Phnom Penh,Export Animal Feed Supplements supplier in Phnom Penh,Export Animal Feed Supplements exporter in Phnom Penh,Third party manufacturing of export animal feed supplements in Phnom Penh,Private label export animal feed supplements in Phnom Penh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Phnom Penh - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Phnom Penh - VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles" title="VARAH Energy Force bottles" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Phnom Penh - VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Export Animal Feed Supplements Manufacturer in Phnom Penh</h1>
-                    <p class="vpro-product-subtitle">Global Standards, Reliable Supply</p>
+                    <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Phnom Penh</h1>
+                    <p class="vpro-product-subtitle">A Bed Frame on Two Axles With a Lawnmower Engine, and When Two of Them Meet, the Lighter One Is Taken Apart</p>
 
                     <div class="vpro-product-features">
-                        <p>Overseas buyers need products that meet strict quality, labelling and documentation standards. VARAH HEALTHCARE develops feed supplements built for international markets. As a trusted export animal feed supplements manufacturer in Phnom Penh, we produce multivitamins, energy boosters, minerals and calcium formulas with export-grade packaging and the paperwork needed for smooth customs clearance.</p>
+                        <p>Bamboo slats, an old railway line, warped, with grass between. It rattles along at forty with rice, a goat, a grandmother, a motorbike. Then something comes towards you. Everyone brakes, gets off, counts the load. The one with less lifts his platform off, the axles into the ditch, lets the other one by, puts it together again. A minute. Nobody argues. For companies that need an export animal feed manufacturer in Phnom Penh, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Export-grade packaging and labelling</li>
-                            <li><i class="fas fa-check"></i> Complete product documentation</li>
-                            <li><i class="fas fa-check"></i> Consistent, tested batch quality</li>
-                            <li><i class="fas fa-check"></i> Custom formulas for local markets</li>
+                            <li><i class="fas fa-check"></i> For importers, mills and distributors</li>
+                            <li><i class="fas fa-check"></i> By sea to the coast, or up the great river, then by truck</li>
+                            <li><i class="fas fa-check"></i> Registration, licence and papers before loading</li>
+                            <li><i class="fas fa-check"></i> One track, clear rules</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
+                    <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Phnom Penh - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Phnom Penh - VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">On the Warped Rails</h2>
+                    <p class="vpro-science-desc">Something is coming!</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an export animal feed supplements manufacturer in Phnom Penh starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Track</h3>
+                                <p>The law. There is only one.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Oncoming One</h3>
+                                <p>An open question. It has right of way.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Axles</h3>
+                                <p>Terms. Light to lift, easy to reset.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Export Animal Feed Supplements</h2>
+      <h2>Brake,<br>Yield, Reassemble</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        One minute.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Brake</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Stop when something is unclear.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Yield</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Let the authority go first.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Reassemble</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Then carry on, complete.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Importers and distributors in Phnom Penh need a partner that understands both quality and compliance. As an experienced export animal feed supplements manufacturer in Phnom Penh, VARAH HEALTHCARE helps brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>We share complete product details, plan production around your shipping schedule and prepare labels for your market, so your products move through the supply chain and reach customers without delays.</p>
-                <p>Importers in Phnom Penh who want to sell under their own name can use our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label animal feed supplements</a> service, and choose products from our wide range of <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> for cattle, poultry and other livestock.</p>
+                <h2>Who Has to Get Off?</h2>
+                <p>There's no siding. If a question comes towards you in the form of an official, a missing stamp or a new rule, then you get off. An export animal feed manufacturer in Phnom Penh's trade network likes this rule, because there's no fuss in it: goods wait, papers first.</p>
+                <p>The importer drives in front: is the company allowed to import, does the item need to be registered, how long does it take, which licence for each consignment, which health papers? What about yeasts, plant powders, animal ingredients? What must the label say in Khmer?</p>
+                <p>We hang on behind: composition, specification, analysis for each batch, packing list, codes, certificates we've actually got. If the ministry has another question we answer it within days, and don't load in the meantime.</p>
+                <p>The route's chosen by the forwarder: the seaport in the south, or barges by way of the neighbour's delta. For transit there are extra papers. We don't promise a day, in the rainy season less than ever.</p>
+                <p>Bags in wet heat need liners, pallets, distance from the wall.</p>
+                <p>Ride along. The rails are two broomsticks, the platform's an ironing board on rolling pins, on it sit the uncle, a sack and a hen. Prrrrt, that's him as well. Full speed down the hall! From the kitchen comes the aunt on a tea trolley with a form in her hand. Something's coming! Brakes, squeal, feathers. They look at one another. What've you got? One sack, says the uncle, one hen, and me. I've got registration, says the aunt, application, two copies, still open. Who's lighter? The uncle would like to discuss it. The nephew counts: you've got three things, but hers is the ministry. So off he gets, hen under his arm, ironing board against the wall, rolling pins in the umbrella stand. The aunt rolls past, waving. A minute, says the girl, with a stopwatch. For real it's seven weeks. Meanwhile the uncle sits on the shoe rack and learns the Khmer word for not for poultry. The hen's listening. Then she's back, stamp on it, thumbs up, and he puts everything together again, clack, clack, and prrrrt. When real trains were running again they had to look for a new hill for the bamboo ones. Now it goes there and back for visitors, with a cushion. The old drivers say what's missing is somebody coming towards you.</p>
+                <p>Good loads: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. What's coming towards your export animal feed order?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Phnom Penh</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
+                    <li><i class="fas fa-check-circle"></i> Labels prepared for agreed languages</li>
+                    <li><i class="fas fa-check-circle"></i> Tamper-evident and moisture-proof packs</li>
+                    <li><i class="fas fa-check-circle"></i> Progress updates until dispatch</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Supplier in Phnom Penh</h2>
-                <p>We keep ready stock of our most popular export formulas for importers, distributors and veterinary marketing companies serving Phnom Penh. Orders are packed to export standards and shipped through trusted logistics partners. Choosing VARAH as your export animal feed supplements supplier in Phnom Penh means consistent quality, clear pricing and shipments that arrive on time.</p>
-                <p>Popular products for export include:</p>
+                <h2>Export Animal Feed Supplier in Phnom Penh</h2>
+                <p>How far's the registration? That's an export animal feed supplier in Phnom Penh's trade network's first question. Importer, item, species, volume belong to it.</p>
+                <p>Distributors who also sell in neighbouring countries say so. Export animal feed for each needs its own track.</p>
+                <p>If something's unclear we'd rather get off.</p>
+                <p>On the ironing board:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and shops.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible export animal feed supplements supplier in Phnom Penh, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>With your own number plate: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Exporter in Phnom Penh</h2>
-                <p>International markets expect consistent quality and clear documentation on every shipment. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable export animal feed supplements exporter in Phnom Penh for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and test reports in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced export animal feed supplements exporter in Phnom Penh keeps your supply chain simple. <a href="../contact-us.php" title="Contact Us">Talk to our export team</a>.</p>
+                <h2>Export Animal Feed Exporter in Phnom Penh</h2>
+                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Phnom Penh's trade network, we answer for goods and papers as far as dispatch. Registration, entry, duty and sale are the importer's.</p>
+                <p>At each stop until then you'll get a message.</p>
+                <p>Prrrrt? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which products can you export?</span>
+                        <span>Can you ship before registration is finished?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours.</p>
+                        <p>No. Goods wait, papers go first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What documents do you provide with export orders?</span>
+                        <span>Sea or river?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed.</p>
+                        <p>Your forwarder compares cost, time and transit papers. We pack for either.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How do bags survive the monsoon?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Phnom Penh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Phnom Penh, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Inner liner, sealed seam, pallet, film, and a dry store. An export animal feed supplier in Phnom Penh's trade network should test it with you.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>How fast do you answer the ministry's questions?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can labels be made in the buyer's language?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Do you handle small trial orders for new markets?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an export animal feed supplements exporter in Phnom Penh, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need.</p>
+                        <p>Usually in days, if we have the data. Put them to us as an export animal feed exporter in Phnom Penh's trade network in writing.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which products can you export?",
+      "name": "Can you ship before registration is finished?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours."
+        "text": "No. Goods wait, papers go first."
       }
     },
     {
       "@type": "Question",
-      "name": "What documents do you provide with export orders?",
+      "name": "Sea or river?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed."
+        "text": "Your forwarder compares cost, time and transit papers. We pack for either."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How do bags survive the monsoon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Phnom Penh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Phnom Penh, we plan every delivery so your stock reaches you on time."
+        "text": "Inner liner, sealed seam, pallet, film, and a dry store. An export animal feed supplier in Phnom Penh's trade network should test it with you."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "How fast do you answer the ministry's questions?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can labels be made in the buyer's language?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you handle small trial orders for new markets?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an export animal feed supplements exporter in Phnom Penh, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need."
+        "text": "Usually in days, if we have the data. Put them to us as an export animal feed exporter in Phnom Penh's trade network in writing."
       }
     }
   ]
