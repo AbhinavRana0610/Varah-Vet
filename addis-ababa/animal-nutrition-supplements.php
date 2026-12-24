@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer Addis Ababa | Varah";
-  $description = "Looking for animal nutrition supplements in Addis Ababa? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Supplier in Addis Ababa | Varah";
+  $description = "Animal nutrition supplements from India for Addis Ababa vets, horse, cattle and sheep owners and importers from Varah Healthcare: iron, liver, vitamins.";
   $keyword = "Animal Nutrition Supplements manufacturer in Addis Ababa,Animal Nutrition Supplements supplier in Addis Ababa,Animal Nutrition Supplements exporter in Addis Ababa,Third party manufacturing of animal nutrition supplements in Addis Ababa,Private label animal nutrition supplements in Addis Ababa";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Addis Ababa - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Addis Ababa - VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Addis Ababa - VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Addis Ababa</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">The Donkey Has Not Been Asked How She Is Since 2009</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Addis Ababa, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>She has carried hay, water, bricks, a wardrobe and once a bride's luggage, and has never been late. If she stands with her head low this morning, somebody might pay her the compliment of an examination. For clinics, equine projects, farms and importers that need an animal nutrition supplements manufacturer in Addis Ababa, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> For veterinary clinics and distributors</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and horses by label</li>
+                            <li><i class="fas fa-check"></i> For donkeys and mules only on veterinary direction</li>
+                            <li><i class="fas fa-check"></i> For recovery, thin animals and proven shortages</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Addis Ababa - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Addis Ababa - VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Questions for a Donkey</h2>
+                    <p class="vpro-science-desc">She will answer with her body.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Addis Ababa starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Does It Hurt?</h3>
+                                <p>Look at back, girth and feet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Can You Chew?</h3>
+                                <p>Look at the teeth and the dung.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>When Did You Last Rest?</h3>
+                                <p>She looks at you.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>Unload,<br>Examine, Repay</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        It has been a while.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Unload</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Take off everything and give water.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Examine</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Wounds, teeth, hooves, worms, breath.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Repay</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Rest, feed, and treatment by a vet.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Addis Ababa increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Addis Ababa, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Along with our nutrition range, buyers in Addis Ababa can choose our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> for daily feed improvement and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for young and growing animals that need an extra boost.</p>
+                <h2>Support for Hard-Working Animals</h2>
+                <p>Highland animals work for their living, and get thin so slowly that everybody becomes used to it. An animal nutrition supplements manufacturer in Addis Ababa's market can offer iron, vitamins, liver or energy support for the species on each label. But a sore beneath a saddle, sharp teeth, worms or a double load can't be fed away. Take off the load first. It's the only treatment that takes effect in ten seconds.</p>
+                <p>Our labels name cattle, sheep, goats or horses, depending on the item. Donkeys and mules aren't small horses in every way, and a vet has to decide whether and how anything may be used in them. Ask before pouring, however long her ears.</p>
+                <p>Sheep in the cool wet highlands may carry liver fluke and lungworm. They cough, fall behind and grow a swelling under the jaw. A vet will treat according to season and signs. Liver or iron support may follow after that. Before it, you'd be hosting the parasite.</p>
+                <p>In the dry lowlands the problem's a different one: distance, thirst and an empty rumen. A weak animal can be killed by a sudden generous meal of grain. Small amounts, good hay, water in portions and patience bring it back. Energy products need directions as strict as those for grain.</p>
+                <p>Vets here cover long distances and high passes. Make their visit count. Tie the animal in good light, collect fresh dung, write down what was given. If it was something from the market with no label, bring the bag along. It is more help than an apology.</p>
+                <p>Give her a day off, with witnesses. Pick a Sunday, and announce that the donkey isn't working. Someone in the family must do what she'd have done: fetch the water, bring the hay, carry the sack from the taxi. Hang a tag on every load with its weight and who bore it. Meanwhile the vet has a peaceful look at the guest of honour: a gall on the left shoulder, a hook on a tooth, ribs you can count, feet in need of trimming. In the evening read out the tags. Together they come to a hundred and eighty kilos, and she does that before lunch. Nothing more has to be said. Sew a softer pad the same evening. On Monday she goes to work with half the load and a proper breakfast. She walks a bit faster, and at the corner she stops, looks round and waits for you to catch up.</p>
+                <p>Daily feeding for ruminants is dealt with at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Give animal nutrition supplements to the species, for the reason and until the day that a vet has named. And ask her how she is. It doesn't need to take until 2040.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Addis Ababa</li>
+                    <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
+                    <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
+                    <li><i class="fas fa-check-circle"></i> Suitable for clinic and distributor shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Checked and batch-coded</li>
+                    <li><i class="fas fa-check-circle"></i> Manufactured in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Addis Ababa</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Addis Ababa. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Addis Ababa means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>Clinics and projects should list patients by species, since that decides almost everything. An animal nutrition supplements supplier in Addis Ababa must be able to say no for donkeys as readily as yes for cattle.</p>
+                <p>Ask about contents, cold nights, warm stores and shelf life. Animal nutrition supplements cross several climates between the port and the plateau.</p>
+                <p>Order the few that you use, and leave space on the shelf for bandages. They're needed more.</p>
+                <p>For ordinary weeks:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, when advised.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Addis Ababa, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Distributors who supply clinics can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own range</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Addis Ababa</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Addis Ababa for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Addis Ababa keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Registration will ask for the contents, the species and the claim, and so should you. If you need an animal nutrition supplements exporter in Addis Ababa, put the species first in the letter, with donkeys mentioned separately.</p>
+                <p>The path is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>What did the tags add up to? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>Can horse products be given to donkeys?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>Not automatically. Metabolism and doses can differ. A veterinarian should decide for each product and animal.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>How do I feed a starved animal safely?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>In small portions of good hay with water, under veterinary advice. Sudden large grain meals can kill.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which facts do clinics receive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Addis Ababa, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Addis Ababa, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Contents, directions, storage and batch. An animal nutrition supplements supplier in Addis Ababa should send them before any order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do supplements heal saddle sores?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Addis Ababa, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>No. Rest, wound care and a better pad are needed. Contact us as an animal nutrition supplements exporter in Addis Ababa for nutrition only.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "Can horse products be given to donkeys?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "Not automatically. Metabolism and doses can differ. A veterinarian should decide for each product and animal."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "How do I feed a starved animal safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "In small portions of good hay with water, under veterinary advice. Sudden large grain meals can kill."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which facts do clinics receive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Addis Ababa, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Addis Ababa, we plan every delivery so your stock reaches you on time."
+        "text": "Contents, directions, storage and batch. An animal nutrition supplements supplier in Addis Ababa should send them before any order."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do supplements heal saddle sores?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Addis Ababa, we provide export-grade packaging and the documentation international buyers need."
+        "text": "No. Rest, wound care and a better pad are needed. Contact us as an animal nutrition supplements exporter in Addis Ababa for nutrition only."
       }
     }
   ]

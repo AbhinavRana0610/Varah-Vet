@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer Antananarivo | Varah";
-  $description = "Looking for private label animal feed supplements in Antananarivo? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Feed Supplement, Antananarivo | Varah";
+  $description = "Private label animal feed supplement manufacturer in Antananarivo's market: Varah Healthcare in India offers formulas, samples, tests and packing.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Antananarivo,Private Label Animal Feed Supplements supplier in Antananarivo,Private Label Animal Feed Supplements exporter in Antananarivo,Third party manufacturing of private label animal feed supplements in Antananarivo,Private label private label animal feed supplements in Antananarivo";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Antananarivo - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Antananarivo - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Antananarivo - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Antananarivo</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Antananarivo</h1>
+                    <p class="vpro-product-subtitle">Baskets With a Pattern You Could Read From a Bus</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Antananarivo, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>At the market each weaver's raffia has its own stripe, and regular buyers find the right stall from a moving bus. The basket says who made it, and the handle says whether they meant it. For companies that need a private label animal feed supplement manufacturer in Antananarivo, VARAH HEALTHCARE offers formula, sampling, tested production, label guidance and packing from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> For wholesalers, pharmacies and cooperatives</li>
+                            <li><i class="fas fa-check"></i> A pattern for buyers who read few words</li>
+                            <li><i class="fas fa-check"></i> Samples carried through rain and markets</li>
+                            <li><i class="fas fa-check"></i> Name, registration and language with you</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Antananarivo - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Antananarivo - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What a Handle Reveals</h2>
+                    <p class="vpro-science-desc">Lift it and you know.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Antananarivo starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Sewn or Glued?</h3>
+                                <p>Is quality built in or put on?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>For Whom?</h3>
+                                <p>A child's hand or a porter's?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>How Many Years?</h3>
+                                <p>The old ones tell the truth.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>Plait,<br>Load, Carry Home</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Empty baskets prove nothing.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Plait</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Need, formula, price and law together.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Load</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Fill samples and test them hard.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Carry Home</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Let real people use them for a month.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Antananarivo are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Antananarivo, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Your own-brand range in Antananarivo does not have to stop at feed supplements. You can include our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and mineral support, and when you are ready to grow abroad, our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service handles international supply.</p>
+                <h2>Making a Feed Brand for Highland Markets</h2>
+                <p>Customers trust hands more than headlines. A private label animal feed supplement manufacturer in Antananarivo's market can help you make something that feels right when it's picked up: firm seal, clear picture, honest weight, a scoop that isn't lost in the powder. Agree the contents and the tests first. A beautiful basket without a bottom is art, and art sells slowly in feed shops.</p>
+                <p>Ask in Anosibe or any large market which product runs out first. For small poultry keepers it may be a vitamin or mineral pack, for cattle owners something for thin winter animals. The answer from the stall is worth more than the one from the meeting room, and there's usually a snack with it.</p>
+                <p>Check name, registration, contents, claims and languages with qualified people. A word that's harmless in English may raise eyebrows in Malagasy. Read all versions aloud to someone's aunt. Aunts hear everything.</p>
+                <p>Most buyers can afford a little at a time. Calculate a pack that covers a full period for five hens or one cow at a price that fits in a closed hand. If the pack is too big, shops will open it and sell by the spoon, and your label stays behind with the bag.</p>
+                <p>Say that it's made in India and who stands behind it on the island. Both names should be readable, even after a week in a wet cart.</p>
+                <p>Send it to market in a basket. Give your sample to six stallholders, each in a different district, and ask them not to sell it but simply to carry it about all week among their own things: under the greens, next to the fish, on the bus, in the rain, on a child's lap. On Sunday the six return, and the packs are set out in a row on a mat. One has lost its corner. One smells of fish and probably always will. On two of them the blue has run. One's been opened, by the child, in four seconds, although the designer had said that it was childproof. And one looks like new, for its keeper had sewn a little cover for it, which should make you think. Pay them for the week, eat together and note down everything that happened. Then have the pack changed so that it needs no cover, and repeat the journey. A brand which has crossed Tana for a week among vegetables is afraid of nothing.</p>
+                <p>Sturdy contents include <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Give your private label animal feed supplement a stripe that's seen from the bus and a handle which holds. The passengers will do the rest.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Antananarivo</li>
+                    <li><i class="fas fa-check-circle"></i> Help with new or existing formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Samples and label content review</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Tested, sealed and coded batches</li>
+                    <li><i class="fas fa-check-circle"></i> Written cost and timeline</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Antananarivo</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Antananarivo move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Antananarivo means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Antananarivo</h2>
+                <p>Tell a private label animal feed supplement supplier in Antananarivo the coin price first, then species, days covered, contents, languages, monthly sales and importer. Small prices need the most careful planning.</p>
+                <p>Calculate print, film and freight for each pack. A private label animal feed supplement in small sachets can cost more in wrapping than in contents, so compare several sizes.</p>
+                <p>Plan a second order before the cyclone months, while the first is still selling.</p>
+                <p>To fill the basket:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle and goats.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For household chicks.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen care.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For pharmacies.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows and layers by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Antananarivo, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>Further contents are on display at <a href="animal-feed-supplements.php" title="Animal Feed Supplements">the main range</a>.</p>
             </div>
         </div>
     </section>
@@ -239,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Antananarivo</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Antananarivo for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Antananarivo keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Antananarivo</h2>
+                <p>You weave the pattern, we fill it with a tested formula. If you need a private label animal feed supplement exporter in Antananarivo, describe the buyer's hand and what it can pay.</p>
+                <p>For the voyage see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>Which pack smelled of fish? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>Are sachets cheaper than larger packs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
+                        <p>Per use they may be easier to buy, but film and filling raise the cost per gram. Compare full-period prices.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
+                        <span>How do we help buyers who read little?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
+                        <p>Use one approved drawing, one large number and a consistent colour. Test it with users before printing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>What is needed for a price?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Antananarivo, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Antananarivo, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Contents, pack, volume and print. A private label animal feed supplement supplier in Antananarivo can then compare several sizes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
+                        <span>Can shops open and resell by spoon?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Who owns the brand name?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Antananarivo, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>It should be discouraged, as directions and freshness are lost. Contact us as a private label animal feed supplement exporter in Antananarivo for small packs.</p>
                     </div>
                 </div>
             </div>
@@ -326,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "Are sachets cheaper than larger packs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
+        "text": "Per use they may be easier to buy, but film and filling raise the cost per gram. Compare full-period prices."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help with label and packaging design?",
+      "name": "How do we help buyers who read little?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
+        "text": "Use one approved drawing, one large number and a consistent colour. Test it with users before printing."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "What is needed for a price?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Antananarivo, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Antananarivo, we plan every delivery so your stock reaches you on time."
+        "text": "Contents, pack, volume and print. A private label animal feed supplement supplier in Antananarivo can then compare several sizes."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a minimum order for private label?",
+      "name": "Can shops open and resell by spoon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who owns the brand name?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Antananarivo, we provide export-grade packaging and the documentation international buyers need."
+        "text": "It should be discouraged, as directions and freshness are lost. Contact us as a private label animal feed supplement exporter in Antananarivo for small packs."
       }
     }
   ]
