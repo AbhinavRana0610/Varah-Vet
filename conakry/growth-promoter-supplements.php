@@ -1,8 +1,7 @@
-<?php $page_title = "Growth Promoter Supplements Manufacturer in Conakry | Varah";
-  $description = "Looking for growth promoter supplements in Conakry? Varah Healthcare offers third-party manufacturing for faster growth in livestock and poultry.";
+<?php $page_title = "Growth Promoter Supplements Supplier in Conakry | Varah";
+  $description = "Growth promoter supplements from India for Conakry farms, projects, vet shops and importers from Varah Healthcare: herbal Calf Expert and a poultry liquid.";
   $keyword = "Growth Promoter Supplements manufacturer in Conakry,Growth Promoter Supplements supplier in Conakry,Growth Promoter Supplements exporter in Conakry,Third party manufacturing of growth promoter supplements in Conakry,Private label growth promoter supplements in Conakry";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Conakry - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Conakry - VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm" title="Healthy poultry flock on a farm" width="721" height="590" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Conakry - VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm thumbnail" width="721" height="590" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Conakry</h1>
-                    <p class="vpro-product-subtitle">Faster, Healthier Growth the Natural Way</p>
+                    <p class="vpro-product-subtitle">Chimpanzees at Bossou Crack Nuts With Stones. It Takes Years to Learn.</p>
 
                     <div class="vpro-product-features">
-                        <p>Faster growth means earlier market weight, lower feed costs and better returns for farmers. VARAH HEALTHCARE develops supplements that support growth naturally. As a trusted growth promoter supplements manufacturer in Conakry, we produce liquid premixes with vitamins, amino acids, minerals and herbal extracts that improve appetite, feed conversion and weight gain in livestock and poultry.</p>
+                        <p>The young one watches its mother, takes a stone, misses, hits its thumb, looks at her, tries again. At four it manages the first nut, at seven it is good. Nobody has yet offered it a powder for that. For farms, projects, vet shops and importers that need a growth promoter supplements manufacturer in Conakry, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain</li>
-                            <li><i class="fas fa-check"></i> Better feed conversion ratio</li>
-                            <li><i class="fas fa-check"></i> Improved appetite and digestion</li>
-                            <li><i class="fas fa-check"></i> Uniform growth across the flock or herd</li>
+                            <li><i class="fas fa-check"></i> Calf Expert, for calves, by label</li>
+                            <li><i class="fas fa-check"></i> A nutrient liquid for chickens and other poultry by label</li>
+                            <li><i class="fas fa-check"></i> For N'Dama calves, crossbreds and broilers</li>
+                            <li><i class="fas fa-check"></i> No antibiotic in the listed formulas</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
+                    <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Conakry - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Conakry - VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Cracking the Nut</h2>
+                    <p class="vpro-science-desc">Mind your thumb.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a growth promoter supplements manufacturer in Conakry starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Anvil</h3>
+                                <p>A dry, clean place.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Hammer</h3>
+                                <p>Milk, feed, water.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Knack</h3>
+                                <p>Daily attention. Practise.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Growth Promoter Supplements</h2>
+      <h2>Watch,<br>Try, Manage</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        It is allowed to take time.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Watch</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Look at the animal first.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Try</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          One improvement at a time.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Manage</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Then keep doing it.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Conakry are under constant pressure to reach market weight sooner at a lower cost. As an experienced growth promoter supplements manufacturer in Conakry, VARAH HEALTHCARE helps veterinary brands and distributors launch effective growth products quickly, without investing in their own plant.</p>
-                <p>The dosage guide covers chicks, growers, finishers, layers and breeders, so one product supports the whole flock cycle and makes it simple for your customers to use correctly.</p>
-                <p>Many distributors in Conakry stock our growth range together with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, so they can serve both poultry farms and livestock owners from one supplier.</p>
+                <h2>Patience as a Tool</h2>
+                <p>A calf that weighs fifteen kilos at birth won't be a giant, and doesn't have to be. A growth promoter supplements manufacturer in Conakry's market shouldn't make anybody ashamed of an N'Dama calf. It needs its mother's milk, water, protection from ticks and worms, green leaves, and a rainproof corner. If all of that's in place Calf Expert, a herbal product with vitamins and minerals in 500 ml and 1 litre, may be added by label.</p>
+                <p>With broilers it's a matter of six or seven weeks, and each day costs feed. There the first question's what's in the sack. If protein's lacking they won't grow, and our liquid with soya protein hydrolysate, amino acids and vitamins is only a supplement to a decent feed. Let the sack come first.</p>
+                <p>Powders without a label that are supposed to make chickens fat in three weeks are to be found on the market. No one knows what's in them. In ours no antibiotic's listed, and you can read the rest.</p>
+                <p>In the rainy season many calves die of scours and pneumonia. Dry bedding, colostrum, navel care, an agent on the phone.</p>
+                <p>What's written for calves doesn't apply to kids, lambs or piglets.</p>
+                <p>Crack some nuts. In front of every person there's a palm nut, a flat stone and a round one, and they're told: go. No explanation. Tock, tock, ow. After two minutes there are three shattered nuts, one that's rolled away, and a cook with a blue thumb. Stop. Now they watch old Mamadou, who's been doing this for sixty years. He does nothing at first. He turns the nut until it lies still. He looks at the stone, turns that as well. Then a small, almost lazy tap. Crack. The kernel's lying there whole. How did you do that? I looked where it wants to open, he says. With this sentence they go over to the calf shed, for there's one that isn't growing. Everybody's got a stone in their hand already, so to speak: vitamins! Drench! More milk! Turn it first, says Mamadou. They turn it, that means they look. Coat dull, belly round, eyelids pale. Where does it want to open? Round belly, pale eyelids. Worms, says the agent, and nods. A small tap: the right drug, by weight. After three weeks it's playing, and only then does something from a bottle come into it, for as long as it says there. The cook's thumb is better too. She's now cracking one nut after another, without looking. Next to her sits her granddaughter with two stones, missing.</p>
+                <p>Bigger ones move on to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, birds to <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. With growth promoter supplements you tap last and lightly. Crack. Look at that. Whole.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Conakry</li>
+                    <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
+                    <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
+                    <li><i class="fas fa-check-circle"></i> Useful beside deworming and starter</li>
+                    <li><i class="fas fa-check-circle"></i> Tested in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Conakry</h2>
-                <p>We keep ready stock of our most popular growth formulas for distributors, veterinary marketing companies, poultry integrators and livestock farms across Conakry. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your growth promoter supplements supplier in Conakry means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our growth range works well alongside:</p>
+                <p>Broiler growers can send weekly weights and the feed label to a growth promoter supplements supplier in Conakry. Then you can see where it wants to open.</p>
+                <p>Vet shops: calves on one side, poultry on the other, and no advice for goats out of courtesy. Growth promoter supplements stay with the species on the label.</p>
+                <p>Projects should put money for ten calves into bedding before anything else.</p>
+                <p>More nuts:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle and goats.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible growth promoter supplements supplier in Conakry, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>How a dealer finds a sensible name is on <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Conakry</h2>
-                <p>Farmers in many countries want the same result: faster growth at a lower feed cost. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable growth promoter supplements exporter in Conakry for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced growth promoter supplements exporter in Conakry keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>The importer clears class, name and tests. If you need a growth promoter supplements exporter in Conakry, tell us species and weight at present, not the weight you dream of.</p>
+                <p>Then follows <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>How's your thumb? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which growth promoter supplements do you produce?</span>
+                        <span>How big should an N'Dama calf be?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs.</p>
+                        <p>Small is normal for the breed. Compare it with others of its age and breed, not with foreign tables.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do growth promoter supplements work?</span>
+                        <span>Are cheap growth powders safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner.</p>
+                        <p>Avoid any without a full label. They may contain drugs or hormones that harm birds and people.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>What limits broiler growth most often?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Conakry, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Conakry, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Feed protein, heat, crowding and water. A growth promoter supplements supplier in Conakry would check these before suggesting the liquid.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>May Calf Expert be given to lambs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are your growth promoters safe for regular use?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply growth promoters to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a growth promoter supplements exporter in Conakry, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Not unless the label says so. Contact us as a growth promoter supplements exporter in Conakry for its directions and contents.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which growth promoter supplements do you produce?",
+      "name": "How big should an N'Dama calf be?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs."
+        "text": "Small is normal for the breed. Compare it with others of its age and breed, not with foreign tables."
       }
     },
     {
       "@type": "Question",
-      "name": "How do growth promoter supplements work?",
+      "name": "Are cheap growth powders safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner."
+        "text": "Avoid any without a full label. They may contain drugs or hormones that harm birds and people."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "What limits broiler growth most often?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Conakry, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Conakry, we plan every delivery so your stock reaches you on time."
+        "text": "Feed protein, heat, crowding and water. A growth promoter supplements supplier in Conakry would check these before suggesting the liquid."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "May Calf Expert be given to lambs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your growth promoters safe for regular use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply growth promoters to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a growth promoter supplements exporter in Conakry, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Not unless the label says so. Contact us as a growth promoter supplements exporter in Conakry for its directions and contents."
       }
     }
   ]
