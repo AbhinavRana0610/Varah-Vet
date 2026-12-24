@@ -1,8 +1,7 @@
-<?php $page_title = "Dairy Cattle Feed Supplements Manufacturer Montevideo | Varah";
-  $description = "Looking for dairy cattle feed supplements in Montevideo? Varah Healthcare offers third-party manufacturing for better milk yield and herd health.";
+<?php $page_title = "Dairy Cattle Feed Supplements Supplier in Montevideo | Varah";
+  $description = "Dairy cattle feed supplements from India for Montevideo dairy farms, cooperatives, vets, mills and importers from Varah Healthcare: energy, calcium, udder.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Montevideo,Dairy Cattle Feed Supplements supplier in Montevideo,Dairy Cattle Feed Supplements exporter in Montevideo,Third party manufacturing of dairy cattle feed supplements in Montevideo,Private label dairy cattle feed supplements in Montevideo";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Montevideo - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Montevideo - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
                             </div>
                         </div>
                     </div>
@@ -52,7 +51,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Montevideo - VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -63,22 +62,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Montevideo</h1>
-                    <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
+                    <p class="vpro-product-subtitle">Milk, Sugar, and Then Four Hours of Stirring Until a Spoon Leaves a Road Behind It</p>
 
                     <div class="vpro-product-features">
-                        <p>Healthy, well-fed cows give more milk, conceive on time and stay productive for longer. VARAH HEALTHCARE develops dairy nutrition that supports every stage of the lactation cycle. As a trusted dairy cattle feed supplements manufacturer in Montevideo, we produce mineral, vitamin, calcium and digestive formulas that help farmers improve milk yield, fat percentage and overall herd health.</p>
+                        <p>A copper pot, low heat, a wooden spoon. For two hours nothing happens. It's milk, and it stays milk. In the third it turns the colour of sand, in the fourth like a saddle, and now you mustn't stop for a second. When you pull the spoon through and see the bottom, it's ready. For dairy farms, cooperatives, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Montevideo, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Higher milk yield and fat percentage</li>
-                            <li><i class="fas fa-check"></i> Better fertility and conception rates</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Improved digestion and rumen health</li>
+                            <li><i class="fas fa-check"></i> For grazing herds with silage and concentrate</li>
+                            <li><i class="fas fa-check"></i> For ryegrass, clover, lucerne, oats, maize silage and sorghum</li>
+                            <li><i class="fas fa-check"></i> For autumn calving, spring peak and summer heat</li>
+                            <li><i class="fas fa-check"></i> Low heat, steady hand</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -92,31 +91,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
+                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Montevideo - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Montevideo - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every dairy formula follows a clear and documented path.</p>
+                    <h2 class="vpro-science-title">At the Copper Pot</h2>
+                    <p class="vpro-science-desc">Do not stop now.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a dairy cattle feed supplements manufacturer in Montevideo starts with understanding your market, cattle breeds, feeding practices and price positioning.</p>
+                                <h3>The Milk</h3>
+                                <p>Pasture. Most of the recipe.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Fire</h3>
+                                <p>Energy. Low and even.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Spoon</h3>
+                                <p>Daily care. It never rests.</p>
                             </div>
                         </li>
                     </ul>
@@ -131,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Dairy Cattle Feed Supplements</h2>
+      <h2>Warm,<br>Stir, Draw</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Four hours.
       </p>
     </div>
 
@@ -147,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Warm</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Build up intake after calving.
         </p>
       </div>
 
@@ -162,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Stir</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Watch each group every day.
         </p>
       </div>
 
@@ -179,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Draw</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          See the bottom? Then stop.
         </p>
       </div>
     </div>
@@ -193,15 +192,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy farmers in Montevideo depend on consistent nutrition to keep their herds productive through heat stress, calving and peak lactation. As an experienced dairy cattle feed supplements manufacturer in Montevideo, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Dairy herds in Montevideo perform best when daily feeding is backed by the right minerals. That is why buyers often add our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for better conception rates and our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for quick calcium support during peak lactation.</p>
+                <h2>Can You See the Bottom Yet?</h2>
+                <p>Anyone who turns the heat up because it's taking too long gets black flakes. A dairy cattle feed supplements manufacturer in Montevideo's market finds the same fault in the first forty days after calving: more grain, faster, because the peak's supposed to come. What comes is a sour rumen and sore feet.</p>
+                <p>The dairies here live on grass, with silage and concentrate alongside. Most cows calve in autumn, and then in spring there's lush clover on top, so there's bloat about. Hay beforehand, strips by the hour, oil by the vet's plan.</p>
+                <p>Bypass fat or another energy source may close a gap that a nutritionist's calculated for fresh and high cows. On good pasture alone, at eighteen litres, there's often no gap at all.</p>
+                <p>In January there's heat stress, and shade's worth more than any product: trees, nets, water in every paddock, milking early and late, sprinklers in the yard.</p>
+                <p>Udder: cell count, dry teats, dip, dry-off plan with the vet. Our udder product isn't an antibiotic, and it doesn't replace a culture.</p>
+                <p>Stir along. Everyone gets an hour at the pot and says what's happening in the herd at the same time. The first one's bored. Nothing's happening! It's April, says the aunt, they've just calved, that's how it should look, quiet, hay, a bit of concentrate, every three days a bit more. Stir. Second hour, the cousin, and he's got plans: shall I turn it up? No. Only a little? No! He does it all the same when she's looking out of the window, and at the bottom it goes tsss. Everybody smells it at once. In the shed that's cow 212, five kilos of barley in one go, and she's standing there with an arched back. Pot off, scrape, new pot, half of it's lost. Third hour, sand-coloured, that's late August, now clover's coming, so slowly, the foreman's got his eye on the left flank of every cow. Fourth hour: she takes over herself. Nobody's talking. She draws the spoon through it, and the road stays open for one second, two, three. There. You can see the bottom. That's when she's stopped losing weight and is on heat, and now anything that was only meant for the climb gets taken off the list, with a date. The cousin gets the spoon to lick. It's burnt a bit. They argue over whether it was invented on this side of the river or the other one. The aunt says it was invented by somebody who'd forgotten the pot.</p>
+                <p>The day of birth is at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, phosphorus at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, clover weeks at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements need a low flame. Can you smell anything?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom dairy formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Montevideo</li>
+                    <li><i class="fas fa-check-circle"></i> Suited to grazing herds of every size</li>
+                    <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
+                    <li><i class="fas fa-check-circle"></i> Products for udder and uterus</li>
+                    <li><i class="fas fa-check-circle"></i> Clear use at every stage</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production</li>
                 </ul>
             </div>
         </div>
@@ -213,17 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Montevideo</h2>
-                <p>We keep ready stock of our most popular dairy formulas for distributors, veterinary marketing companies, milk cooperatives and large dairy farms across Montevideo. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your dairy cattle feed supplements supplier in Montevideo means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our dairy range works well alongside:</p>
+                <p>Hour by hour, as it were: calving date, kilos of concentrate, pasture, litres. That's a good letter to a dairy cattle feed supplements supplier in Montevideo.</p>
+                <p>Milk companies want evidence that nothing banned is in there. Dairy cattle feed supplements therefore come with composition and analysis per batch.</p>
+                <p>Technicians of the cooperative should have read it first.</p>
+                <p>From the same kitchen:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Need a dairy product that is not listed? As a flexible dairy cattle feed supplements supplier in Montevideo, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Dairy groups may have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -234,8 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Montevideo</h2>
-                <p>Dairy herds in many countries face the same challenges: heat stress, mineral deficiencies and low fertility. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable dairy cattle feed supplements exporter in Montevideo for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, fodder and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced dairy cattle feed supplements exporter in Montevideo keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Registration, class, claims and animal ingredients are cleared by the importer, whose buyers often want more than the law does. If you need a dairy cattle feed supplements exporter in Montevideo, order for autumn in summer.</p>
+                <p>The next jar's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Who turned it up? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -251,61 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which dairy cattle feed supplements do you produce?</span>
+                        <span>How fast may concentrate rise after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms.</p>
+                        <p>By about half a kilo every two or three days, watching dung and appetite. Your nutritionist can refine it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do these supplements improve milk yield?</span>
+                        <span>What helps against clover bloat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation.</p>
+                        <p>Hay first, short strips, no hungry cows on wet clover, and bloat oil by a vet's plan.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>At how many litres is bypass fat worth it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Montevideo, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Montevideo, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Not by litres alone. A dairy cattle feed supplements supplier in Montevideo should see intake, weight loss and price first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label dairy supplements?</span>
+                        <span>Can deliveries follow the calving season?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be given to pregnant and lactating cows?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply dairy supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a dairy cattle feed supplements exporter in Montevideo, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, if registration is done early. Contact us as a dairy cattle feed supplements exporter in Montevideo in the spring.</p>
                     </div>
                 </div>
             </div>
@@ -320,50 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which dairy cattle feed supplements do you produce?",
+      "name": "How fast may concentrate rise after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms."
+        "text": "By about half a kilo every two or three days, watching dung and appetite. Your nutritionist can refine it."
       }
     },
     {
       "@type": "Question",
-      "name": "How do these supplements improve milk yield?",
+      "name": "What helps against clover bloat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation."
+        "text": "Hay first, short strips, no hungry cows on wet clover, and bloat oil by a vet's plan."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "At how many litres is bypass fat worth it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Montevideo, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Montevideo, we plan every delivery so your stock reaches you on time."
+        "text": "Not by litres alone. A dairy cattle feed supplements supplier in Montevideo should see intake, weight loss and price first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label dairy supplements?",
+      "name": "Can deliveries follow the calving season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be given to pregnant and lactating cows?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply dairy supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a dairy cattle feed supplements exporter in Montevideo, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, if registration is done early. Contact us as a dairy cattle feed supplements exporter in Montevideo in the spring."
       }
     }
   ]

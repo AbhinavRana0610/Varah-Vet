@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Muscat | Varah";
-  $description = "Looking for poultry feed supplements in Muscat? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Muscat | Varah";
+  $description = "Poultry feed supplements from India for Muscat feed mills, layer and broiler farms, vets, shops and importers from Varah Healthcare: toxin, gut, shell.";
   $keyword = "Poultry Feed Supplements manufacturer in Muscat,Poultry Feed Supplements supplier in Muscat,Poultry Feed Supplements exporter in Muscat,Third party manufacturing of poultry feed supplements in Muscat,Private label poultry feed supplements in Muscat";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Muscat - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Muscat - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Muscat - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Muscat</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">The Meat Goes Into a Pit in the Ground, Sand on Top, and for Two Days Nobody Knows</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Muscat, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>Rubbed with cumin and dates, wrapped in banana leaves, tied in a woven bag with a tag, so that everyone gets his own back. Then down into the glowing pit with the whole village's bags, a lid on it, earth over it. Now you've got to wait. If somebody made a hole, it'll be charcoal. For feed mills, layer and broiler farms, vets, shops and importers that need a poultry feed supplements manufacturer in Muscat, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For mills, integrated farms and small sheds</li>
+                            <li><i class="fas fa-check"></i> For imported maize, soya, wheat bran and date by-products</li>
+                            <li><i class="fas fa-check"></i> For toxins, salty water, gut, liver, heat and shells</li>
+                            <li><i class="fas fa-check"></i> Seal the pit, tag the bag</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Muscat - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Muscat - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Beside the Pit</h2>
+                    <p class="vpro-science-desc">Do not lift the lid.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Muscat starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Embers</h3>
+                                <p>Heat. In summer there is too much.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Bag</h3>
+                                <p>A lot of feed, with a tag.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Spice</h3>
+                                <p>A supplement. Rubbed in evenly.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Rub,<br>Wrap, Bury</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Two whole days.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Rub</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Mix small doses in very evenly.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Wrap</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Keep feed dry, dark and closed.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Bury</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Write lot and date, then wait.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Muscat need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Muscat, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>For a strong start, poultry farmers in Muscat can use our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> during the first weeks, and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to support faster and healthier weight gain in broilers.</p>
+                <h2>Whose Bag Is This?</h2>
+                <p>When the pit's opened everybody looks for the tag. A poultry feed supplements manufacturer in Muscat's market wishes there were one on every silo. If hens drop off on Thursday and nobody can say which maize they've been eating since Monday, then all you can do is guess and pour things in.</p>
+                <p>Nearly all the grain comes by ship. In a hot, damp hold moulds grow, and a warm silo by the sea finishes the job. Sample per lot, aflatoxin, moisture. A binder cuts part of the risk, for some toxins, at the rate given.</p>
+                <p>Salty well water makes for wet litter and thin shells. Conductivity, sodium in the feed taken down by the nutritionist, or better water. No powder takes out salt.</p>
+                <p>Heat: pads, air speed, night feeding, salts and vitamins by the vet's plan. Date by-products are nice, sweet and sticky, and to be used in small shares.</p>
+                <p>Antibiotics by the vet, with waiting times. Bird flu and Newcastle: follow the rules, report.</p>
+                <p>Bury it. In the yard's a pit, not a deep one, and everybody lays in a bag, and on a palm-leaf tag it says what was fed when. Sand on top. You go in and drink tea for two days, in the game that's twenty minutes, and then somebody comes running: house four's down on eggs! Dig! The nephew pulls out the first bag. Tag: maize, ship in March, sample taken, clean. Not that one. The second: soya, date, all right. Third bag, a big one, there's no tag on it. Whose is it? Silence round the pit. The mill man says it must be from last week. The driver says it was the week before that. Somebody opens it and it smells sweetish, of old hats. Now you'd give a lot for a scrap of palm leaf! It goes to the lab, all of it out of the silo, new feed in, and until the result's there you know what you don't know. On the fourth there's a tag, but a different one hangs inside: toxin binder, two kilos to the tonne, since the first. It was in there! Was it enough? Not for old hats, says the vet. In the evening everybody's writing tags, with date, ship, lot, for next year as well. At the real feast they say that you recognise a family by its marinade even without a tag. The bags get mixed up all the same, every year. Then it's shared, and nobody complains, since the neighbour's was better.</p>
+                <p>The first week's at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids are at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, shells are also at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements belong in a bag with a tag. Whose is the third one?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Muscat</li>
+                    <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
+                    <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
+                    <li><i class="fas fa-check-circle"></i> Products for feed or water</li>
+                    <li><i class="fas fa-check-circle"></i> For farms, mills and dealers</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Muscat</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Muscat. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Muscat means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Name of the ship, lot, sample, water figures: a poultry feed supplements supplier in Muscat could wish for nothing better. Add age, breed, house temperature.</p>
+                <p>Mills need rate, mixing order and stability in heat. Poultry feed supplements for a shed with three hundred hens go in a one-kilo pouch with a scoop.</p>
+                <p>Evidence on each ingredient comes with the offer.</p>
+                <p>More from the pit:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Muscat, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Mills may tie their own tag on through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Muscat</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Muscat for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Muscat keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Class, evidence, species, claims and Arabic text are for the importer to clear. If you need a poultry feed supplements exporter in Muscat, tell us toxin report and tonnes a month.</p>
+                <p>The next pit's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Can you smell old hats? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Can I lower the salt in well water with a product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>No. Only treatment or another source does. Your nutritionist can lower sodium in the feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>How long should I keep feed samples?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>At least until the flock is sold, sealed, cool, with lot and date.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Are date by-products good for hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Muscat, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Muscat, we plan every delivery so your stock reaches you on time.</p>
+                        <p>In small shares by formula, dry and free of mould. A poultry feed supplements supplier in Muscat should ask how much you use.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Is your binder heat-stable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Muscat, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Ask for the data by item. Contact us as a poultry feed supplements exporter in Muscat with your pelleting temperature.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Can I lower the salt in well water with a product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "No. Only treatment or another source does. Your nutritionist can lower sodium in the feed."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "How long should I keep feed samples?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "At least until the flock is sold, sealed, cool, with lot and date."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Are date by-products good for hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Muscat, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Muscat, we plan every delivery so your stock reaches you on time."
+        "text": "In small shares by formula, dry and free of mould. A poultry feed supplements supplier in Muscat should ask how much you use."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Is your binder heat-stable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Muscat, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Ask for the data by item. Contact us as a poultry feed supplements exporter in Muscat with your pelleting temperature."
       }
     }
   ]
