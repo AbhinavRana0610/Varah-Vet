@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Hanoi | Varah";
-  $description = "Looking for calcium liquid in Hanoi? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Supplier in Hanoi | Varah Healthcare";
+  $description = "Calcium liquid from India for Hanoi milk farms, vets, layer farms, dealers and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
   $keyword = "Calcium Liquid manufacturer in Hanoi,Calcium Liquid supplier in Hanoi,Calcium Liquid exporter in Hanoi,Third party manufacturing of calcium liquid in Hanoi,Private label calcium liquid in Hanoi";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Hanoi - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Hanoi - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Hanoi - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Hanoi</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">The King Gave Back the Sword, and the Turtle Swam Off</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Hanoi, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>A king had borrowed a magic sword to win a war. When it was over, a golden turtle rose from the lake in the middle of town and asked for it back. He returned it, and that is the part worth remembering. For milk farms, vets, layer farms, dealers and importers that need a calcium liquid manufacturer in Hanoi, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Borrowed for a short time, then given back</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Hanoi - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Hanoi - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">At the Lake</h2>
+                    <p class="vpro-science-desc">Early, before the joggers.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Hanoi starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Borrow</h3>
+                                <p>At calving, for a reason.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Use</h3>
+                                <p>By mouth, standing, by label.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Return</h3>
+                                <p>Stop on the day it says.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Choose,<br>Give, Give Back</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        No keeping the sword.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Choose</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Which cow has a history?
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Small swallows, head level.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Give Back</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Back to the normal ration.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Hanoi rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Hanoi, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>Many distributors in Hanoi stock our calcium products together with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, giving dairy farmers one complete solution for milk production and herd health.</p>
+                <h2>A Loan for the Days Around Calving</h2>
+                <p>When milk comes in, a cow has to find a large amount of calcium overnight. Young cows usually manage. Older, heavier milkers sometimes do not, and then the ears go cold. A calcium liquid manufacturer in Hanoi's market can offer a support product for those days. It is a loan, taken for a good reason, and it should go back into the lake when the danger has passed.</p>
+                <p>Give it only to a cow that stands, is alert and swallows well. Hold the head level, pour slowly into the side of the mouth, and pause when she coughs. The label sets the amount and the interval.</p>
+                <p>A cow lying down with a twisted neck and a cold muzzle needs a vet immediately. Prop her on her chest, keep her out of the rain and put nothing in her mouth, because liquid in the lungs can kill her.</p>
+                <p>Several cases in one season point to the dry period. Look at body condition, at minerals before calving and at how much rice straw has replaced everything else.</p>
+                <p>Layer farms ask about soft shells most often in the hot months, when hens pant and eat less. Cool the house first, offer coarse limestone in the afternoon and check age and disease. Calcium Gold carries 6000 mg per 100 ml and Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
+                <p>Play the turtle. Place a large bowl of water on the table and float a bottle cap in it for each cow that will calve in the next two months. Cut a small sword out of silver paper, only one, and put it beside the bowl. Now each cow's keeper has to come to the lake and ask for the sword, giving three things: her age in calvings, what happened last time, and what the vet said. If the reasons are good, the sword is lent, and a date for its return is written on the cap. If the reason is that the neighbour gives it to all of his, the turtle sinks without a word. How many swords do you need at the same time? In a herd of twenty it is seldom more than two. That number is your order, with one bottle in reserve. Leave the bowl on the table for the whole season. When a date arrives, somebody must bring the sword back, in front of witnesses, and say how the cow is eating. You will see that lending is easy and returning is hard, since a person who has seen a cow do well wants to continue for luck.</p>
+                <p>For the months that follow use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, and for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. The calcium liquid goes back. The turtle is waiting.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Hanoi</li>
+                    <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Added Shatavari and Jivanti</li>
+                    <li><i class="fas fa-check-circle"></i> Range from 500 ml to 20 litres</li>
+                    <li><i class="fas fa-check-circle"></i> Made in certified units</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Hanoi</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Hanoi. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Hanoi means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>Before you order from a calcium liquid supplier in Hanoi, count the cows at risk by calving month and decide between single bottles and larger cans.</p>
+                <p>Dealers should ask one question at the counter: is she standing? Calcium liquid is sold only if the answer is yes.</p>
+                <p>Store it away from sun and close the cap after each use.</p>
+                <p>Around the shore:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the newborn calf, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Hanoi, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Dealers may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Hanoi</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Hanoi for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Hanoi keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Vitamins, herbs, species and claims are checked by the Vietnamese importer before anything is shipped. If you need a calcium liquid exporter in Hanoi, state strength, bottle size and season.</p>
+                <p>The route continues at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Who returned the sword? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>Which of the two is stronger?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>Calcium Gold has 6000 mg calcium per 100 ml and Xtrapower 3000 mg. The choice depends on the animal, the label and your vet's advice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>Can I pour it into a cow that is lying down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>No. She may inhale it. Call a vet at once and keep her propped on her chest.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is it useful for every calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Hanoi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Hanoi, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Not automatically. A calcium liquid supplier in Hanoi should ask about age and history before recommending it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can layer farms use it in water?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Hanoi, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Only as the label directs for poultry. Contact us as a calcium liquid exporter in Hanoi for directions and can sizes.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "Which of the two is stronger?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "Calcium Gold has 6000 mg calcium per 100 ml and Xtrapower 3000 mg. The choice depends on the animal, the label and your vet's advice."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "Can I pour it into a cow that is lying down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "No. She may inhale it. Call a vet at once and keep her propped on her chest."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is it useful for every calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Hanoi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Hanoi, we plan every delivery so your stock reaches you on time."
+        "text": "Not automatically. A calcium liquid supplier in Hanoi should ask about age and history before recommending it."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can layer farms use it in water?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Hanoi, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Only as the label directs for poultry. Contact us as a calcium liquid exporter in Hanoi for directions and can sizes."
       }
     }
   ]
