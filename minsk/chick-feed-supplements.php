@@ -1,8 +1,7 @@
-<?php $page_title = "Chick Feed Supplements Manufacturer in Minsk | Varah";
-  $description = "Looking for chick feed supplements in Minsk? Varah Healthcare offers third-party manufacturing for strong starts and better flock immunity.";
+<?php $page_title = "Chick Feed Supplier in Minsk | Varah Healthcare";
+  $description = "Chick feed supplements from India for Minsk hatcheries, poultry works, layer farms, village keepers and importers from Varah Healthcare: early vitamins.";
   $keyword = "Chick Feed Supplements manufacturer in Minsk,Chick Feed Supplements supplier in Minsk,Chick Feed Supplements exporter in Minsk,Third party manufacturing of chick feed supplements in Minsk,Private label chick feed supplements in Minsk";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Minsk - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Minsk - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry" title="VARAH Gout and Kidney Acidifier for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Minsk - VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Chick Feed Supplements Manufacturer in Minsk</h1>
-                    <p class="vpro-product-subtitle">A Strong Start for Every Chick</p>
+                    <h1 class="vpro-product-title">Chick Feed Manufacturer in Minsk</h1>
+                    <p class="vpro-product-subtitle">In the Village the Stove Is as Big as a Room, and the Grandchildren Sleep on Top of It</p>
 
                     <div class="vpro-product-features">
-                        <p>The first few weeks decide how well a flock performs for the rest of its life. VARAH HEALTHCARE develops early-stage nutrition that helps chicks settle in quickly and grow evenly. As a trusted chick feed supplements manufacturer in Minsk, we produce water-soluble vitamins, electrolytes, acidifiers and immunity boosters that reduce early mortality and build healthy, uniform flocks.</p>
+                        <p>Whitewashed, with a bench round it, and up on top under the ceiling lies a mattress. Outside it's twenty below. The fire went out hours ago, but the bricks go on giving off warmth until morning, evenly, from below. A cat, two children, a bowl of rising dough. For hatcheries, poultry works, layer farms, village keepers and importers that need a chick feed manufacturer in Minsk, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Lower mortality in the first weeks</li>
-                            <li><i class="fas fa-check"></i> Better yolk absorption and gut health</li>
-                            <li><i class="fas fa-check"></i> Even growth and flock uniformity</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity before vaccination</li>
+                            <li><i class="fas fa-check"></i> For poultry works, hatcheries and small yards</li>
+                            <li><i class="fas fa-check"></i> For broilers, layers and farm chicks</li>
+                            <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
+                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
+                    <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Minsk - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Minsk - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">On Top of the Stove</h2>
+                    <p class="vpro-science-desc">Pull the ladder up.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a chick feed supplements manufacturer in Minsk starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Bricks</h3>
+                                <p>Floor warmth. Heat them early.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Quilt</h3>
+                                <p>Air above, not a sealed lid.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Dough</h3>
+                                <p>A chick. It rises if it is warm.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Chick Feed Supplements</h2>
+      <h2>Heat,<br>Climb, Check</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Socks on.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Heat</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Warm the floor a day ahead.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Climb</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Settle them quickly and calmly.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Check</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Feet, crops, breath, at night.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Hatcheries and broiler farmers in Minsk know that a weak start is hard to recover from later. As an experienced chick feed supplements manufacturer in Minsk, VARAH HEALTHCARE helps veterinary brands and distributors launch reliable chick care products quickly, without investing in their own plant.</p>
-                <p>The first weeks decide how a flock performs, so our chick products are easy to give through drinking water or feed and come with clear dosage guidance for hatcheries and farms.</p>
-                <p>A good start needs good follow-up. Poultry farmers in Minsk often continue with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> after the brooding stage, and add our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to support healthy weight gain.</p>
+                <h2>Warm From Below</h2>
+                <p>Whoever's slept on such a stove knows the difference between warm air and warm bricks. A chick stands on its feet and sits on its belly. A chick feed manufacturer in Minsk's market therefore asks for the temperature of the litter, not of the thermometer at head height: around thirty when they arrive, warmed up for at least a day, longer in January.</p>
+                <p>Hold a foot to your cheek. Cold? Then the bird won't walk to the drinker, and all the vitamins in the world stay in the line.</p>
+                <p>Poultry works manage that with computers. In the village it's a box beside the stove, and there the danger's the other one: too near, too tight, no air, and a cat.</p>
+                <p>Our vitamin product's given in fresh, clean water, for the days on the label, after transport or stress. Then clear water again. Liver and kidney support's something for the vet to decide on.</p>
+                <p>The hatchery and the vet settle the vaccination plan. Bird flu brings housing orders in some winters, and they hold for nine hens as well.</p>
+                <p>Go to bed on the stove. Six people, one mattress, and a rule: you're chicks, you can only talk about what you feel. Go up. Cheep! It's hot right by the chimney, one moves away. By the wall it's icy, two crawl towards the middle. In the middle it's nice, and there's a crowd. Now the grandfather opens the little window. Aaah, says one, air! Brrr, say two, it's blowing down my neck. So open it, but at the top, and hang a cloth in front, that it doesn't fall straight on them. Better. Someone's hungry. The food's at the bottom, down a ladder. Nobody goes. Nobody! It's far too cosy. After an hour stomachs are rumbling, and still nobody goes. Aha, says the grandfather, and writes it down: feed must be up here in the first hours, on paper, all over the place, and the water too. A plate's handed up, and a mug. In a flash everyone's eating. The smallest one had a long journey today, on a bus for four hours, and has got a sachet in his mug, blue, and the grandmother's making a chalk mark on the chimney: first. Tomorrow a second, the day after a third, then that's wiped off. By nine they're all asleep in a row. That's exactly how they should lie, spread out, not one on top of the other. If you creep past now, you only hear breathing, and the dough, which is saying plop. In that stove bread, soup, felt boots and children all used to get done, in that order, or a similar one.</p>
+                <p>After the ladder it's on to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are three chalk marks on the chimney. How warm are your bricks?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Minsk</li>
+                    <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
+                    <li><i class="fas fa-check-circle"></i> Liver and kidney support options</li>
+                    <li><i class="fas fa-check-circle"></i> Clear daily preparation</li>
+                    <li><i class="fas fa-check-circle"></i> Checked production</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Supplier in Minsk</h2>
-                <p>We keep ready stock of our most popular chick care formulas for distributors, veterinary marketing companies, hatcheries and broiler integrators across Minsk. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your chick feed supplements supplier in Minsk means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our chick care range works well alongside:</p>
+                <h2>Chick Feed Supplier in Minsk</h2>
+                <p>Litter temperature at arrival, breed, number, hours on the road, water: write that to a chick feed supplier in Minsk.</p>
+                <p>Poultry works need something that suits their dosing units and a file for each lot. Chick feed vitamins for a yard come in a sachet for one litre.</p>
+                <p>Before winter, ask about frost on the journey.</p>
+                <p>Also up here:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For hens in lay, by label.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible chick feed supplements supplier in Minsk, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Hatcheries may add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet with their own stove on it</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Exporter in Minsk</h2>
-                <p>Young flocks everywhere face the same risks: transport stress, dehydration and weak immunity in the first weeks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable chick feed supplements exporter in Minsk for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced chick feed supplements exporter in Minsk keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Chick Feed Exporter in Minsk</h2>
+                <p>First law, sanctions, bank and carrier with your own advisers, then vitamins, species and registration with the importer. If you want a chick feed exporter in Minsk, have both in writing.</p>
+                <p>The ladder goes down to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Who's lying by the chimney? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which chick feed supplements do you produce?</span>
+                        <span>How long must I preheat in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks.</p>
+                        <p>At least 24 hours, often 48 with a concrete floor. Measure in the litter.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should chick supplements be started?</span>
+                        <span>Is a box beside the stove all right?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks.</p>
+                        <p>Yes, with a thermometer, space to move away, some air and a lid against the cat.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How do I know they are comfortable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Minsk, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Minsk, we plan every delivery so your stock reaches you on time.</p>
+                        <p>They lie evenly spread and breathe quietly. A chick feed supplier in Minsk should suggest that before any powder.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do vitamins help against bird flu?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are these supplements safe for day-old chicks?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply chick supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a chick feed supplements exporter in Minsk, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>No. Keep to housing and reporting rules. Contact us as a chick feed exporter in Minsk for nutrition only.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which chick feed supplements do you produce?",
+      "name": "How long must I preheat in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks."
+        "text": "At least 24 hours, often 48 with a concrete floor. Measure in the litter."
       }
     },
     {
       "@type": "Question",
-      "name": "When should chick supplements be started?",
+      "name": "Is a box beside the stove all right?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks."
+        "text": "Yes, with a thermometer, space to move away, some air and a lid against the cat."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How do I know they are comfortable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Minsk, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Minsk, we plan every delivery so your stock reaches you on time."
+        "text": "They lie evenly spread and breathe quietly. A chick feed supplier in Minsk should suggest that before any powder."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do vitamins help against bird flu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are these supplements safe for day-old chicks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply chick supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a chick feed supplements exporter in Minsk, we provide export-grade packaging and the documentation international buyers need."
+        "text": "No. Keep to housing and reporting rules. Contact us as a chick feed exporter in Minsk for nutrition only."
       }
     }
   ]
