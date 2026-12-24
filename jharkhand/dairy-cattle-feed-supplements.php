@@ -1,8 +1,7 @@
-<?php $page_title = "Dairy Cattle Feed Supplements Manufacturer in Jharkhand | Varah";
-  $description = "Looking for dairy cattle feed supplements in Jharkhand? Varah Healthcare offers third-party manufacturing for better milk yield and herd health.";
+<?php $page_title = "Dairy Cattle Feed Supplements Supplier in Jharkhand | Varah";
+  $description = "Varah Healthcare dairy cattle feed supplements for Jharkhand town dairies and village cows: energy, calcium, udder, uterus and breeding support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Jharkhand,Dairy Cattle Feed Supplements supplier in Jharkhand,Dairy Cattle Feed Supplements exporter in Jharkhand,Third party manufacturing of dairy cattle feed supplements in Jharkhand,Private label dairy cattle feed supplements in Jharkhand";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Jharkhand - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Jharkhand - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
                             </div>
                         </div>
                     </div>
@@ -52,7 +51,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Jharkhand - VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -63,22 +62,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Jharkhand</h1>
-                    <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
+                    <p class="vpro-product-subtitle">Morning Milk for the Working City</p>
 
                     <div class="vpro-product-features">
-                        <p>Healthy, well-fed cows give more milk, conceive on time and stay productive for longer. VARAH HEALTHCARE develops dairy nutrition that supports every stage of the lactation cycle. As a trusted dairy cattle feed supplements manufacturer in Jharkhand, we produce mineral, vitamin, calcium and digestive formulas that help farmers improve milk yield, fat percentage and overall herd health.</p>
+                        <p>Factory sirens and milk cans keep nearly the same hours. Before the first shift, somebody has already fed, washed and milked a cow behind a row of houses. For producers who need a dairy cattle feed supplements manufacturer in Jharkhand, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Higher milk yield and fat percentage</li>
-                            <li><i class="fas fa-check"></i> Better fertility and conception rates</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Improved digestion and rumen health</li>
+                            <li><i class="fas fa-check"></i> For dairies near Bokaro, Dhanbad and Jamshedpur</li>
+                            <li><i class="fas fa-check"></i> For small village herds</li>
+                            <li><i class="fas fa-check"></i> For crossbred, native cows and buffaloes</li>
+                            <li><i class="fas fa-check"></i> Choices for fresh, milking and dry stages</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -92,31 +91,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
+                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Jharkhand - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Jharkhand - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every dairy formula follows a clear and documented path.</p>
+                    <h2 class="vpro-science-title">The Three Shifts of a Cow</h2>
+                    <p class="vpro-science-desc">She works even when nobody is watching.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a dairy cattle feed supplements manufacturer in Jharkhand starts with understanding your market, cattle breeds, feeding practices and price positioning.</p>
+                                <h3>The Eating Shift</h3>
+                                <p>She fills the rumen and needs feed within reach.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Lying Shift</h3>
+                                <p>She rests, chews cud and sends blood through the udder.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Milking Shift</h3>
+                                <p>It is short, but it depends on the other two.</p>
                             </div>
                         </li>
                     </ul>
@@ -131,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Dairy Cattle Feed Supplements</h2>
+      <h2>Protect Every<br>Shift</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Do not reward only the last one.
       </p>
     </div>
 
@@ -147,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Longer Eating</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Offer feed several times and push it closer at night.
         </p>
       </div>
 
@@ -162,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Better Rest</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Give dry, soft space where she can rise easily.
         </p>
       </div>
 
@@ -179,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Gentler Milking</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Use clean hands, a calm voice and the same routine.
         </p>
       </div>
     </div>
@@ -193,15 +192,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy farmers in Jharkhand depend on consistent nutrition to keep their herds productive through heat stress, calving and peak lactation. As an experienced dairy cattle feed supplements manufacturer in Jharkhand, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>To build a full dairy program in Jharkhand, our team recommends combining these products with a balanced <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for reproductive health and a fast-acting <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows around calving time.</p>
+                <h2>Better Dairying for Jharkhand Homes and Farms</h2>
+                <p>Town dairies often buy everything, including water. When costs rise, green feed is the first item to disappear and the milk soon follows. A dairy cattle feed supplements manufacturer in Jharkhand's market can support energy and minerals, but a contract with a nearby fodder grower may be the most valuable improvement of the year.</p>
+                <p>Village cows may give two or three litres and still matter greatly. Children drink part of it and dung feeds the garden. Do not measure such a cow only against a commercial herd. Better water, worm control and a small balanced ration can make her useful life longer.</p>
+                <p>Tied cows need relief from cement. Lay a mat or dry bedding, trim hooves and allow a short daily walk where possible. A swollen knee is a complaint about the floor, not a sign that she needs another tonic.</p>
+                <p>The plateau has pleasant nights, yet town sheds may stay hot because walls stand close together. Open the upper side for air, shade the roof and keep the drain moving. The smell at five in the morning tells you how well the shed breathed all night.</p>
+                <p>When a cow repeatedly comes into heat, review service time, semen handling, infection, body condition and minerals together. Dairy cattle feed supplements can support a nutritional gap. They cannot correct an insemination done too late.</p>
+                <p>Prepare for the person who feeds the cows to be absent. A wedding, illness or factory overtime should not turn the ration upside down. Write the feed on a wall in ordinary measures, tie each scoop to its container and teach a second family member. Try the arrangement on a quiet Sunday while the regular person is still nearby. If the replacement can manage without calling every ten minutes, the farm has become stronger.</p>
+                <p>Around delivery, read <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> supports the daily ration, while <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> covers digestion. Review dairy cattle feed supplements at each stage of milk and give a dry cow the care of tomorrow's worker, not the leftovers of someone who has retired.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom dairy formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Jharkhand</li>
+                    <li><i class="fas fa-check-circle"></i> Suited to mixed local herds</li>
+                    <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
+                    <li><i class="fas fa-check-circle"></i> Products for udder and uterus</li>
+                    <li><i class="fas fa-check-circle"></i> Clear use at every stage</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production</li>
                 </ul>
             </div>
         </div>
@@ -213,17 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Jharkhand</h2>
-                <p>We keep ready stock of our most popular dairy formulas for distributors, veterinary marketing companies, milk cooperatives and large dairy farms across Jharkhand. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your dairy cattle feed supplements supplier in Jharkhand means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our dairy range works well alongside:</p>
+                <p>Dairy owners in one lane can share a vehicle for fodder and one order for supplements. When comparing a dairy cattle feed supplements supplier in Jharkhand, this group should list animals by stage and nominate one person who will receive the goods and divide them correctly.</p>
+                <p>Village centres should keep smaller quantities and train members to read them. If members return to the counter every week, use that visit to ask about eating, dung and heat before offering any dairy cattle feed supplements.</p>
+                <p>Arrange delivery outside busy factory traffic if the route is narrow. A driver waiting for three hours adds a cost that nobody has written in the quotation.</p>
+                <p>More support for the milk shed:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For the calving period.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For everyday strength and breeding.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For appetite and the rumen.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For blood, liver and recovery.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For female calves.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete farm range.</span></a>
                 </div>
-                <p>Need a dairy product that is not listed? As a flexible dairy cattle feed supplements supplier in Jharkhand, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Local milk brands may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">producer packs in their name</a>.</p>
             </div>
         </div>
     </section>
@@ -234,8 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Jharkhand</h2>
-                <p>Dairy herds in many countries face the same challenges: heat stress, mineral deficiencies and low fertility. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable dairy cattle feed supplements exporter in Jharkhand for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, fodder and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced dairy cattle feed supplements exporter in Jharkhand keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Industrial towns in many countries still receive milk from small sheds nearby. A trader who needs a dairy cattle feed supplements exporter in Jharkhand can explain this kind of customer clearly and ask what local rules allow.</p>
+                <p>Labels and formulas should be settled first through <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export process</a>.</p>
+                <p>Who will feed your cows if you are away tomorrow? <a href="../contact-us.php" title="Contact Us">Plan it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -251,61 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which dairy cattle feed supplements do you produce?</span>
+                        <span>How often should feed be offered to a tied cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms.</p>
+                        <p>Several smaller feeds and one before night usually help. Keep fresh water within reach all the time.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do these supplements improve milk yield?</span>
+                        <span>Can a two-litre village cow benefit from support?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation.</p>
+                        <p>Yes, if a real need exists. Begin with water, fodder, worms and minerals, and choose a cost that makes sense for her yield.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can dairies in one area combine an order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Jharkhand, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Jharkhand, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. The group may contact a dairy cattle feed supplements supplier in Jharkhand with total animals, stages and one delivery address.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label dairy supplements?</span>
+                        <span>Do you answer dairy enquiries from other countries?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be given to pregnant and lactating cows?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply dairy supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a dairy cattle feed supplements exporter in Jharkhand, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, where products are permitted. Contact us as a dairy cattle feed supplements exporter in Jharkhand with herd and country details.</p>
                     </div>
                 </div>
             </div>
@@ -320,50 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which dairy cattle feed supplements do you produce?",
+      "name": "How often should feed be offered to a tied cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms."
+        "text": "Several smaller feeds and one before night usually help. Keep fresh water within reach all the time."
       }
     },
     {
       "@type": "Question",
-      "name": "How do these supplements improve milk yield?",
+      "name": "Can a two-litre village cow benefit from support?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation."
+        "text": "Yes, if a real need exists. Begin with water, fodder, worms and minerals, and choose a cost that makes sense for her yield."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can dairies in one area combine an order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Jharkhand, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Jharkhand, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. The group may contact a dairy cattle feed supplements supplier in Jharkhand with total animals, stages and one delivery address."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label dairy supplements?",
+      "name": "Do you answer dairy enquiries from other countries?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be given to pregnant and lactating cows?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply dairy supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a dairy cattle feed supplements exporter in Jharkhand, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, where products are permitted. Contact us as a dairy cattle feed supplements exporter in Jharkhand with herd and country details."
       }
     }
   ]

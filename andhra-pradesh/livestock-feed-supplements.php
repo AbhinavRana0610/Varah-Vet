@@ -1,8 +1,7 @@
-<?php $page_title = "Livestock Feed Supplements Manufacturer Andhra Pradesh | Varah";
-  $description = "Looking for livestock feed supplements in Andhra Pradesh? Varah Healthcare offers third-party manufacturing for cattle and goats.";
+<?php $page_title = "Livestock Feed Supplement Supplier in Andhra Pradesh | Varah";
+  $description = "Varah Healthcare livestock feed supplement range for Nellore sheep, goats, cattle and buffaloes in Andhra Pradesh: rumen, bloat, iron, bone, stress.";
   $keyword = "Livestock Feed Supplements manufacturer in Andhra Pradesh,Livestock Feed Supplements supplier in Andhra Pradesh,Livestock Feed Supplements exporter in Andhra Pradesh,Third party manufacturing of livestock feed supplements in Andhra Pradesh,Private label livestock feed supplements in Andhra Pradesh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Andhra Pradesh - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Andhra Pradesh - VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Andhra Pradesh - VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in Andhra Pradesh</h1>
-                    <p class="vpro-product-subtitle">Everyday Nutrition for Healthier, More Productive Livestock</p>
+                    <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Andhra Pradesh</h1>
+                    <p class="vpro-product-subtitle">Walking With the Nellore Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>Cattle, buffaloes, goats, sheep and pigs all need balanced nutrition to stay healthy and productive. VARAH HEALTHCARE develops supplements for every type of livestock. As a trusted livestock feed supplements manufacturer in Andhra Pradesh, we produce calcium granules, mineral, vitamin and digestive formulas that support growth, fertility, milk yield and resistance to disease across the herd.</p>
+                        <p>The Nellore sheep is tall, lean and made for walking. From a distance it is often mistaken for a goat. It crosses harvested fields and dry tanks with a shepherd who sleeps wherever the flock sleeps. For keepers and shops that need a livestock feed supplement manufacturer in Andhra Pradesh, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better growth and body condition</li>
-                            <li><i class="fas fa-check"></i> Improved fertility and reproduction</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Healthier digestion and feed use</li>
+                            <li><i class="fas fa-check"></i> For Nellore sheep and local goats</li>
+                            <li><i class="fas fa-check"></i> For cattle, buffaloes and working bullocks</li>
+                            <li><i class="fas fa-check"></i> For flocks that change fields often</li>
+                            <li><i class="fas fa-check"></i> Rumen, gas, bone and stress lines</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
+                    <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Andhra Pradesh - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Andhra Pradesh - VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What the Shepherd Carries</h2>
+                    <p class="vpro-science-desc">The bag is small, so every item must earn its place.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a livestock feed supplements manufacturer in Andhra Pradesh starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Knowledge</h3>
+                                <p>He knows the fields, water points and dangerous plants.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>A Record</h3>
+                                <p>Vaccination, lambing and losses fit in one notebook.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>A Few Products</h3>
+                                <p>Each has a known use, measure and date.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Livestock Feed Supplements</h2>
+      <h2>Morning Field,<br>Noon Tree, Night Fold</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Three chances to notice illness.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: In the Morning</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          See which animals start late or limp.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Under the Noon Tree</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Listen for coughing and look for cud chewing.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: In the Night Fold</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Count, feel bellies and separate the weak.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock owners in Andhra Pradesh, from smallholders to large farms, need dependable supplements they can trust season after season. As an experienced livestock feed supplements manufacturer in Andhra Pradesh, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Every livestock product comes with clear dosage guidance for cattle, buffaloes, sheep and goats, so farmers give the right amount and see steady results in growth, fertility and productivity.</p>
-                <p>For complete herd care in Andhra Pradesh, our livestock range works well with a daily <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for strong bones and fertility, and with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows and buffaloes in milk.</p>
+                <h2>Flock and Herd Care in Andhra Pradesh</h2>
+                <p>A flock that enters a new field with an empty stomach will eat too quickly. Let it graze dry, familiar plants first and limit the first visit. A livestock feed supplement manufacturer in Andhra Pradesh's market can provide yeast, enzymes and herbs for digestion, but the shepherd's patience at the field edge is still the first protection.</p>
+                <p>Ask about crop sprays before accepting an invitation to graze. Cotton, chilli and vegetable fields may have been treated only days earlier. If the farmer cannot name the product and date, walk on. A free meal can become the most expensive one of the year.</p>
+                <p>Bluetongue and other insect-borne diseases can appear after rain. Swollen faces, fever, sore mouths or lameness should be reported early. Avoid low, wet camping places in the evening and speak with the local office about vaccination.</p>
+                <p>Lambs need the mother's milk, shade and short walks. Do not make them keep pace with adults for half a day. A small group left near the camp with one older family member may grow better and lose fewer lambs to dogs and heat.</p>
+                <p>Bullocks and buffaloes in settled homes face another risk: too much rice, spoiled bran or waste from functions. Keep temple and wedding leftovers away from the trough. Acidosis often begins with generosity.</p>
+                <p>Pay attention to the shepherd as well as the sheep. A person with fever, no shoes or no way to charge a phone cannot protect two hundred animals. Farmers who invite flocks to manure their land can offer clean water, a safe place to camp and a meal. In return they receive dung, urine and useful knowledge of the season. Such old arrangements still work when both sides are treated fairly.</p>
+                <p>Use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for planned daily support. Pale eyelids lead to <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> after diagnosis, and weakness around birth to <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A livestock feed supplement in the shepherd's bag should have a readable label and one clear reason to be there.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Andhra Pradesh</li>
+                    <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
+                    <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
+                    <li><i class="fas fa-check-circle"></i> Bloat support in a 100 ml bottle</li>
+                    <li><i class="fas fa-check-circle"></i> Packs for cautious home use</li>
+                    <li><i class="fas fa-check-circle"></i> Quality checks and batch code</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Supplier in Andhra Pradesh</h2>
-                <p>We keep ready stock of our most popular livestock formulas for distributors, veterinary marketing companies, cooperatives and large farms across Andhra Pradesh. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your livestock feed supplements supplier in Andhra Pradesh means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our livestock range works well alongside:</p>
+                <h2>Livestock Feed Supplement Supplier in Andhra Pradesh</h2>
+                <p>Flocks may pass through a town once and not return for two months. A shop choosing a livestock feed supplement supplier in Andhra Pradesh should keep compact packs that can travel, along with directions that do not depend on a second visit.</p>
+                <p>Ask the shepherd to describe the slowest animal. This one question often reveals lameness, worms, late pregnancy or hunger. Sell a livestock feed supplement only when it fits the answer, and mark the sheep or goat dose on the bill.</p>
+                <p>Animal markets are a good place for teaching if the talk is short. Show one eyelid, one weighing tape and one correct measure. People will remember these three things after the loudspeaker has forgotten your brand.</p>
+                <p>Useful in the field or at home:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For sheep, goats, cattle and calves.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and energy.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For animals after delivery.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk buffaloes and cows.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For young cattle.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, kept separate.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible livestock feed supplements supplier in Andhra Pradesh, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Shepherd groups can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a light pack with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Exporter in Andhra Pradesh</h2>
-                <p>Livestock farmers in many countries face the same challenges: poor fodder quality, mineral gaps and disease pressure. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable livestock feed supplements exporter in Andhra Pradesh for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced livestock feed supplements exporter in Andhra Pradesh keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Livestock Feed Supplement Exporter in Andhra Pradesh</h2>
+                <p>Walking flocks feed families across Africa, the Middle East and Central Asia. A buyer who needs a livestock feed supplement exporter in Andhra Pradesh can ask for small packs, strong closures and picture directions that work without a shop nearby.</p>
+                <p>Every ingredient needs approval where it will be used. <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">Export information</a> sets out the path.</p>
+                <p>What is inside your shepherd's bag? <a href="../contact-us.php" title="Contact Us">Empty it and tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which livestock feed supplements do you produce?</span>
+                        <span>Can sheep graze a harvested chilli field?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs.</p>
+                        <p>Only when the farmer confirms which chemicals were used and the safe interval has passed. If the history is unknown, avoid it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one supplement be used for all livestock?</span>
+                        <span>How far can lambs walk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species.</p>
+                        <p>It depends on age, heat and strength. Very young lambs should rest near camp and should not follow the full grazing route.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can shepherds order through one group leader?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Andhra Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Andhra Pradesh, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. The leader can contact a livestock feed supplement supplier in Andhra Pradesh with flock numbers, products and small-pack needs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you discuss products for moving flocks abroad?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>How long do your supplements stay fresh?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply livestock supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a livestock feed supplements exporter in Andhra Pradesh, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, where approved. Contact us as a livestock feed supplement exporter in Andhra Pradesh with species, weight, route and climate.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which livestock feed supplements do you produce?",
+      "name": "Can sheep graze a harvested chilli field?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs."
+        "text": "Only when the farmer confirms which chemicals were used and the safe interval has passed. If the history is unknown, avoid it."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one supplement be used for all livestock?",
+      "name": "How far can lambs walk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species."
+        "text": "It depends on age, heat and strength. Very young lambs should rest near camp and should not follow the full grazing route."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can shepherds order through one group leader?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Andhra Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Andhra Pradesh, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. The leader can contact a livestock feed supplement supplier in Andhra Pradesh with flock numbers, products and small-pack needs."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you discuss products for moving flocks abroad?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long do your supplements stay fresh?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply livestock supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a livestock feed supplements exporter in Andhra Pradesh, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, where approved. Contact us as a livestock feed supplement exporter in Andhra Pradesh with species, weight, route and climate."
       }
     }
   ]

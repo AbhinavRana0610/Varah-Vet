@@ -1,8 +1,7 @@
-<?php $page_title = "Growth Promoter Supplements Manufacturer Andhra Pradesh | Varah";
-  $description = "Looking for growth promoter supplements in Andhra Pradesh? Varah Healthcare offers third-party manufacturing for faster growth.";
+<?php $page_title = "Growth Promoter Supplements Supplier in Andhra Pradesh | Varah";
+  $description = "Varah Healthcare growth promoter supplements for Andhra Pradesh calves and broilers: herbal Calf Expert and a separate amino acid liquid for birds.";
   $keyword = "Growth Promoter Supplements manufacturer in Andhra Pradesh,Growth Promoter Supplements supplier in Andhra Pradesh,Growth Promoter Supplements exporter in Andhra Pradesh,Third party manufacturing of growth promoter supplements in Andhra Pradesh,Private label growth promoter supplements in Andhra Pradesh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Andhra Pradesh - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Andhra Pradesh - VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm" title="Healthy poultry flock on a farm" width="721" height="590" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Andhra Pradesh - VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm thumbnail" width="721" height="590" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Andhra Pradesh</h1>
-                    <p class="vpro-product-subtitle">Faster, Healthier Growth the Natural Way</p>
+                    <p class="vpro-product-subtitle">Strength Should Be Grown, Not Shown</p>
 
                     <div class="vpro-product-features">
-                        <p>Faster growth means earlier market weight, lower feed costs and better returns for farmers. VARAH HEALTHCARE develops supplements that support growth naturally. As a trusted growth promoter supplements manufacturer in Andhra Pradesh, we produce liquid premixes with vitamins, amino acids, minerals and herbal extracts that improve appetite, feed conversion and weight gain in livestock and poultry.</p>
+                        <p>At village shows, an Ongole bull enters slowly and the crowd falls silent. What they are seeing took years: a healthy mother, enough milk, good legs and a patient owner. For farms that need a growth promoter supplements manufacturer in Andhra Pradesh, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain</li>
-                            <li><i class="fas fa-check"></i> Better feed conversion ratio</li>
-                            <li><i class="fas fa-check"></i> Improved appetite and digestion</li>
-                            <li><i class="fas fa-check"></i> Uniform growth across the flock or herd</li>
+                            <li><i class="fas fa-check"></i> For Ongole, crossbred and buffalo calves</li>
+                            <li><i class="fas fa-check"></i> A separate product for broilers</li>
+                            <li><i class="fas fa-check"></i> Herbs, vitamins, minerals and amino acids</li>
+                            <li><i class="fas fa-check"></i> No antibiotic in the listed formulas</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
+                    <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Andhra Pradesh - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Andhra Pradesh - VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What Makes a Good Frame?</h2>
+                    <p class="vpro-science-desc">The hidden parts come first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a growth promoter supplements manufacturer in Andhra Pradesh starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Mother</h3>
+                                <p>Her feeding in late pregnancy shapes the calf before birth.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Milk</h3>
+                                <p>Early shortage is difficult to repair later.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Legs</h3>
+                                <p>Balanced growth is safer than hurried weight.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Growth Promoter Supplements</h2>
+      <h2>Year, Month,<br>Day</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Choose the right scale for the animal.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: A Native Calf by the Year</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Look for steady bone, feet and temperament.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: A Dairy Calf by the Month</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Measure milk, starter, weight and health.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: A Broiler by the Day</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Watch intake, water, heat and even growth.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Andhra Pradesh are under constant pressure to reach market weight sooner at a lower cost. As an experienced growth promoter supplements manufacturer in Andhra Pradesh, VARAH HEALTHCARE helps veterinary brands and distributors launch effective growth products quickly, without investing in their own plant.</p>
-                <p>The dosage guide covers chicks, growers, finishers, layers and breeders, so one product supports the whole flock cycle and makes it simple for your customers to use correctly.</p>
-                <p>Buyers in Andhra Pradesh use this range for both birds and animals, so it fits well with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flock health and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for daily herd nutrition.</p>
+                <h2>Raising Young Animals in Andhra Pradesh</h2>
+                <p>The urge to hurry growth is old, but bodies have their own order. Bone needs time, the rumen needs practice and the lungs need clean air. A growth promoter supplements manufacturer in Andhra Pradesh's market can support a well-fed calf, while colostrum, milk, starter and dry housing remain the main builders.</p>
+                <p>Buffalo calves are often the first to lose when milk prices rise. Reserve their share before the can is measured for sale. Check for roundworms with your veterinarian, keep the navel clean and act early on watery dung.</p>
+                <p>Native male calves may become valued bulls, but weight alone is a poor guide. Too much grain can harm feet and stomach. Allow walking, sunshine in mild hours and forage. A young bull that moves freely is worth more than one that stands beautifully for a photograph and limps home.</p>
+                <p>In humid sheds, raise the resting area and keep urine away from bedding. Calves breathe close to the floor, where ammonia is strongest. Lower your face to that height and decide whether you would sleep there.</p>
+                <p>Broiler growers use the other product, a liquid with soya protein hydrolysate, amino acids and vitamins. It should fit a complete feed and a cool, dry, well-aired house. Growth promoter supplements will not make up for poor chicks or a blocked drinker line.</p>
+                <p>Keep pictures, but keep numbers beside them. Stand the calf on level ground each month and photograph it from the same distance, then write the tape reading, feed and illness below. Friends may praise a large belly that is really caused by worms and poor fodder. The honest record will show whether the chest, height and movement are improving together. It will also protect you from buying praise in the form of another bottle.</p>
+                <p>Growing cattle can move to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and broiler sheds to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for gut and toxin support. Early chick care is under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Review growth promoter supplements at a fixed date. If you cannot measure a benefit, you should at least be able to explain why you are continuing.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Andhra Pradesh</li>
+                    <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
+                    <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
+                    <li><i class="fas fa-check-circle"></i> Useful beside deworming and starter</li>
+                    <li><i class="fas fa-check-circle"></i> Tested in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Andhra Pradesh</h2>
-                <p>We keep ready stock of our most popular growth formulas for distributors, veterinary marketing companies, poultry integrators and livestock farms across Andhra Pradesh. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your growth promoter supplements supplier in Andhra Pradesh means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our growth range works well alongside:</p>
+                <p>Breeders, dairies and broiler growers use the word growth for three different aims. A growth promoter supplements supplier in Andhra Pradesh should ask what the customer hopes to achieve and by when. If the answer is before Sunday's show, the honest reply is no.</p>
+                <p>Dealers should place Calf Expert with cattle products and the nutrient liquid with poultry goods. Train new staff by giving them mixed sample orders and asking them to sort the cartons. One hour of practice can prevent a long day of apologies.</p>
+                <p>For groups of calves, ask for ages, weights and health history before suggesting growth promoter supplements. Sick or starving animals need another plan first, and a trustworthy dealer will say so.</p>
+                <p>Care that supports sound growth:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For bones in growing cattle.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron and vitamins when advised.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For the young rumen and stress.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers before milk.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first poultry weeks.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For broiler health.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible growth promoter supplements supplier in Andhra Pradesh, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Breeders and dealers can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calf-care brand</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Andhra Pradesh</h2>
-                <p>Farmers in many countries want the same result: faster growth at a lower feed cost. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable growth promoter supplements exporter in Andhra Pradesh for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced growth promoter supplements exporter in Andhra Pradesh keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Ongole-type cattle have admirers in several countries, and broilers are grown in nearly all. A trader who needs a growth promoter supplements exporter in Andhra Pradesh should prepare two files with separate species, claims and doses.</p>
+                <p>No file should promise show results or a fixed gain. <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">Export guidance</a> covers the approval stage.</p>
+                <p>What does your calf's frame look like this month? <a href="../contact-us.php" title="Contact Us">Send the measurements</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which growth promoter supplements do you produce?</span>
+                        <span>Can Calf Expert prepare a bull for a show?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs.</p>
+                        <p>No product should be used as a quick show treatment. Calf Expert is for calves and works beside long-term feeding and care.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do growth promoter supplements work?</span>
+                        <span>Why does my calf have a large belly but thin back?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner.</p>
+                        <p>Worms, poor-quality fodder and too little milk are possible. Ask a veterinarian to examine it before giving a tonic.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can calf and broiler orders be combined?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Andhra Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Andhra Pradesh, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes, on separate lines. A growth promoter supplements supplier in Andhra Pradesh can confirm the correct product for each animal.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can breeders abroad ask for the calf product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are your growth promoters safe for regular use?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply growth promoters to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a growth promoter supplements exporter in Andhra Pradesh, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, subject to local approval. Contact us as a growth promoter supplements exporter in Andhra Pradesh with breed, age and country.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which growth promoter supplements do you produce?",
+      "name": "Can Calf Expert prepare a bull for a show?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs."
+        "text": "No product should be used as a quick show treatment. Calf Expert is for calves and works beside long-term feeding and care."
       }
     },
     {
       "@type": "Question",
-      "name": "How do growth promoter supplements work?",
+      "name": "Why does my calf have a large belly but thin back?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner."
+        "text": "Worms, poor-quality fodder and too little milk are possible. Ask a veterinarian to examine it before giving a tonic."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can calf and broiler orders be combined?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Andhra Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Andhra Pradesh, we plan every delivery so your stock reaches you on time."
+        "text": "Yes, on separate lines. A growth promoter supplements supplier in Andhra Pradesh can confirm the correct product for each animal."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can breeders abroad ask for the calf product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your growth promoters safe for regular use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply growth promoters to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a growth promoter supplements exporter in Andhra Pradesh, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, subject to local approval. Contact us as a growth promoter supplements exporter in Andhra Pradesh with breed, age and country."
       }
     }
   ]
