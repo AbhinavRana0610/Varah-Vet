@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Haridwar | Varah";
-  $description = "Looking for mineral mixture in Haridwar? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Haridwar | Varah Healthcare";
+  $description = "Mineral mixture for Haridwar buffaloes, cows, goats and hill livestock from Varah Healthcare. Calcium, phosphorus, zinc, vitamins, 1 kg to 20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Haridwar,Mineral Mixture supplier in Haridwar,Mineral Mixture exporter in Haridwar,Third party manufacturing of mineral mixture in Haridwar,Private label mineral mixture in Haridwar";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Haridwar - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Haridwar - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Haridwar - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Haridwar</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">From River Silt to Mountain Grass</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Haridwar, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>The river brings fresh silt to the plain, while rain removes soil from the slopes above. Fodder grown in the two places cannot offer the same minerals. For farms and shops that need a mineral mixture manufacturer in Haridwar, VARAH HEALTHCARE prepares a balanced daily powder in the adjoining Saharanpur district.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> For plains and foothill feeding</li>
+                            <li><i class="fas fa-check"></i> Suitable for buffaloes, cows and goats</li>
+                            <li><i class="fas fa-check"></i> Major minerals with trace elements</li>
+                            <li><i class="fas fa-check"></i> Strong packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Haridwar - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Haridwar - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Ask the Fodder Where It Grew</h2>
+                    <p class="vpro-science-desc">The answer may explain the animal.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Haridwar starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>On the Plain</h3>
+                                <p>Rich growth can still lack one or two important trace elements.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>On the Slope</h3>
+                                <p>Rain-washed ground often gives light fodder with uneven minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>In the Market</h3>
+                                <p>A bought bundle may come from anywhere, so nobody knows its story.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>A Clear Formula<br>for an Unclear Diet</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        The label gives one dependable part of the answer.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Fix the Levels</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Calcium, phosphorus, zinc and other nutrients follow the composition.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Fix the Blend</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Small elements are distributed before the bulk powder is completed.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Fix the Pack</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Checked goods are sealed against damp and given a code.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Haridwar increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Haridwar, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>Minerals work best with the right support. Along with this product, buyers in Haridwar choose our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> to help prevent milk fever and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> to keep the whole herd healthy.</p>
+                <h2>Daily Balance for Plains and Hill Animals</h2>
+                <p>Buffaloes in Roorkee may eat berseem in winter, cane tops in spring and bought straw in summer. The scoop should remain steady while the rest of the ration is reviewed. A mineral mixture manufacturer in Haridwar's market can supply the base; seasonal feeding still needs judgement.</p>
+                <p>Hill cows are light and may receive most of their food as cut grass. Mix the listed quantity into a little warm bran or cooked, cooled feed. Do not use boiling material, because heat can harm vitamins and useful bacteria.</p>
+                <p>Goitre and weak newborns can have several causes, including iodine shortage. Ask a veterinarian for diagnosis and advice. Extra powder from many brands is not a treatment.</p>
+                <p>Give 40 to 50 grams to an adult cow or buffalo, and 20 to 25 grams to a goat, sheep or calf. Use separate scoops and wash them away from kitchen utensils.</p>
+                <p>A mineral mixture may look slow because it does not produce drama. Its value is seen in regular heats, sound feet, better calves and fewer strange eating habits, together with proper care.</p>
+                <p>Animals producing milk may also need <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. For uterine or energy concerns consult <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and your veterinarian.</p>
+                <p>Choose a feeding hour that can survive holidays, work shifts and guests. The hour before the evening milking may suit one home, while early morning suits another. Tie the scoop to the correct bucket and let one person mark the day on a calendar. If someone travels, hand over the scoop, not just the instruction. After two months, count the empty boxes on the calendar. Improve the routine if there are many gaps. Animals cannot benefit from a perfect formula that is waiting patiently behind a closed cupboard door.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Haridwar</li>
+                    <li><i class="fas fa-check-circle"></i> Balanced powder for ruminants</li>
+                    <li><i class="fas fa-check-circle"></i> 25.5% calcium and 12.75% phosphorus</li>
+                    <li><i class="fas fa-check-circle"></i> 9000 mg zinc in every kg</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins and lactobacillus added</li>
+                    <li><i class="fas fa-check-circle"></i> Moisture-proof, tamper-evident packs</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Haridwar</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Haridwar. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Haridwar means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Shops can separate winter orders for the plains from pre-monsoon orders for the hills. A mineral mixture supplier in Haridwar should help calculate how much a remote village needs until the next dependable delivery.</p>
+                <p>Do not break a large sack into unlabelled polythene bags. Every mineral mixture pack must carry its composition, dose, batch and date all the way to the last house on the road.</p>
+                <p>Print the monthly need for one, two and four animals on a card, and leave room to write the village and next delivery date. The hill retailer can use it to prepare a sensible order without opening large sacks. Ask customers to bring back the empty pouch if they are unsure of the product name. A correct label travelling in both directions is a simple way to keep quality and memory together.</p>
+                <p>When another need appears:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For animals in milk.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For breeding, energy and udder.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For grazing changes and digestion.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For blood, liver and vitamins.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For poultry with a separate formula.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Haridwar, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Hill distributors and milk groups can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small mineral packs with their own identity</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Haridwar</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Haridwar for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Haridwar keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>River plains and washed slopes stand beside each other in many mountain countries. A buyer who needs a mineral mixture exporter in Haridwar should collect fodder information from both and not order by altitude alone.</p>
+                <p>Country limits must guide the final specification. See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> for sampling, label and packing steps.</p>
+                <p>Where did today's bundle grow? <a href="../contact-us.php" title="Contact Us">Tell us if you know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Can minerals be mixed with hot cooked feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>Let the feed cool first. High heat may damage vitamins and live bacteria in the product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>How much does a hill family with one cow need for a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>At 40 to 50 grams a day, one cow needs about 1.2 to 1.5 kg for thirty days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can dealers send original small packs uphill?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Haridwar, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Haridwar, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. A dealer needing a mineral mixture supplier in Haridwar can order sealed 1 and 2 kg packs instead of opening sacks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can one formula suit an entire mountain country?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Haridwar, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Fodder and rules may vary. Contact us as a mineral mixture exporter in Haridwar with regional details and legal limits.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Can minerals be mixed with hot cooked feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "Let the feed cool first. High heat may damage vitamins and live bacteria in the product."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "How much does a hill family with one cow need for a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "At 40 to 50 grams a day, one cow needs about 1.2 to 1.5 kg for thirty days."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can dealers send original small packs uphill?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Haridwar, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Haridwar, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. A dealer needing a mineral mixture supplier in Haridwar can order sealed 1 and 2 kg packs instead of opening sacks."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can one formula suit an entire mountain country?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Haridwar, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Fodder and rules may vary. Contact us as a mineral mixture exporter in Haridwar with regional details and legal limits."
       }
     }
   ]

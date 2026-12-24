@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer in Delhi | Varah";
-  $description = "Looking for animal nutrition supplements in Delhi? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Supplier in Delhi | Varah";
+  $description = "Vitamin, mineral and amino acid supplements for stall-fed animals in Delhi. Varah Healthcare makes tonics and boosters for brands and distributors.";
   $keyword = "Animal Nutrition Supplements manufacturer in Delhi,Animal Nutrition Supplements supplier in Delhi,Animal Nutrition Supplements exporter in Delhi,Third party manufacturing of animal nutrition supplements in Delhi,Private label animal nutrition supplements in Delhi";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,10 +42,10 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Delhi - VARAH tonic bottles" title="Animal Nutrition Supplements Manufacturer in Delhi - VARAH tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
+                                <img src="../images/water-soluble-vitamin.webp" alt="VARAH water soluble vitamin supplement for animal nutrition" title="VARAH water soluble vitamin supplement for animal nutrition" width="700" height="500" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -55,10 +54,10 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Delhi - VARAH tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/water-soluble-vitamin.webp" alt="VARAH water soluble vitamin supplement for animal nutrition thumbnail" width="700" height="500" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Delhi</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">Filling the Gaps in a City Animal's Diet</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Delhi, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>Animals kept in Delhi rarely graze. Their diet of straw, purchased green fodder and concentrate is often short on vitamins, trace minerals and amino acids, and the effects show up as weak appetite, dull coats and slow recovery. VARAH HEALTHCARE is an animal nutrition supplements manufacturer in Delhi's region that makes tonics and boosters to correct these hidden gaps.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> Multivitamin and liver tonics</li>
+                            <li><i class="fas fa-check"></i> Immunity and anti-stress boosters</li>
+                            <li><i class="fas fa-check"></i> Amino acid and B-complex blends</li>
+                            <li><i class="fas fa-check"></i> Liquid and powder formats</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Delhi - VARAH tonic bottles" title="Animal Nutrition Supplements Manufacturer in Delhi - VARAH tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Where Nutrition Supplements Make a Difference</h2>
+                    <p class="vpro-science-desc">Nutrition products work best when they target a clear stage or stress and are given for a set period. These are the moments our formulas are built for.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Delhi starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Recovery After Illness</h3>
+                                <p>Liver tonics and multivitamins help animals regain appetite and strength after disease or deworming.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Stress Periods</h3>
+                                <p>Heat, transport and vaccination drain an animal's reserves. Varahstress and Immu Booster support it through these spells.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Pregnancy and Growth</h3>
+                                <p>Vitamin A, D3, E and B12, plus trace minerals, support foetal growth, fertility and young stock development.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>Our Approach to<br>Nutrition Formulas</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Vitamins are sensitive to heat and light, so how we make them matters as much as what goes in.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Choose Stable Sources</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          We use vitamin and mineral sources chosen for stability, including chelated minerals for better absorption in the gut.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Protect Potency</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Mixing and filling are planned to protect sensitive vitamins from heat and light, using opaque bottles where needed.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Check Shelf Life</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Batches are checked for stability, so the product works as well at month twelve as at month one.
         </p>
       </div>
     </div>
@@ -199,16 +198,17 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Delhi increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Delhi, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Nutrition support works best as part of a complete feeding plan. Farmers in Delhi often use these products with our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> for everyday health and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for faster, healthier weight gain.</p>
+                <h2>Why Delhi Distributors Choose VARAH</h2>
+                <p>Veterinary counters in Delhi sell tonics all year, but demand jumps in summer and around festival transport of animals. As an animal nutrition supplements manufacturer in Delhi's supply area, we help distributors keep shelves full before those spikes.</p>
+                <p>Customers who buy tonics often need minerals too, so many pair this range with our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> or our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>.</p>
+                <p>City animals carry extra stress: confined sheds, traffic noise, long hot afternoons and fodder that changes with whatever the market has that week. Owners usually notice it first as a dull coat, a slow appetite or a dip in milk. A short course of animal nutrition supplements at that point often helps the animal recover before the problem grows into a vet visit.</p>
+                <p>Because we make poultry products as well, a single distributor can stock nutrition support for buffaloes, goats and birds from one supplier, with one invoice and one delivery. That simplicity matters in a busy wholesale market where margins are thin and shelf space is tight. Fewer suppliers also means fewer payments to track and fewer deliveries to receive.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Delhi</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins, minerals and amino acids in one range</li>
+                    <li><i class="fas fa-check-circle"></i> Herbal adaptogens such as Ashwagandha and Tulsi</li>
+                    <li><i class="fas fa-check-circle"></i> Formats for drinking water and feed</li>
+                    <li><i class="fas fa-check-circle"></i> Batch testing before release</li>
+                    <li><i class="fas fa-check-circle"></i> Repeat clients in Delhi-NCR</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +220,18 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Delhi</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Delhi. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Delhi means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>Delhi's market is split between large buyers who want litre cans for dairies and poultry farms, and small shops that sell 100 ml bottles to single-animal owners. As an animal nutrition supplements supplier in Delhi, we offer both, so you can cover every type of customer from one source.</p>
+                <p>For a new counter, we suggest starting with three fast movers: a multivitamin, a liver tonic and an immunity booster. These animal nutrition supplements answer most everyday requests, and we can send them in mixed cartons so you do not have to hold large stock of any one item.</p>
+                <p>Related ranges you can add:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, kids and broilers that lag behind.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Calcium plus vitamin D3 for milking animals.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Vitamin E, selenium and liver care for birds.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-life vitamins for young chicks.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily care for goats, sheep and cattle.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Browse our full product list.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Delhi, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Prefer to sell under your own brand? Our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label service</a> covers formula, packing and labels.</p>
             </div>
         </div>
     </section>
@@ -241,8 +242,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Delhi</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Delhi for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Delhi keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Vitamin and mineral deficiencies are common wherever animals are stall-fed or graze poor pasture. As an animal nutrition supplements exporter in Delhi, we supply importers and brands abroad with tonics that are stable through long transit.</p>
+                <p>We share samples and product documents in advance and label each shipment to suit the destination. Tonics are filled in sealed bottles and cans that protect sensitive vitamins on the way, and buyers can evaluate samples of selected animal nutrition supplements first. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Want a tonic range that sells all year? <a href="../contact-us.php" title="Contact Us">Request our product list</a> or call +91-8475070000 to discuss your needs.</p>
             </div>
         </div>
     </section>
@@ -258,61 +260,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>When should animals get a nutrition supplement?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>During recovery from illness, in heat or transport stress, around calving and while young animals are growing. Use as directed on the pack or by your veterinarian, usually as a course of one to two weeks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>Can these supplements be given in drinking water?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>Several of our liquids and powders are designed for drinking water, which makes them easy to give to poultry and large herds. Powders can also be mixed into feed for cattle, sheep and goats.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you supply small packs for retail shops?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Delhi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Delhi, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. As an animal nutrition supplements supplier in Delhi, we offer small bottles for retail counters as well as litre cans for farms.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can you export nutrition supplements?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Delhi, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. As an animal nutrition supplements exporter in Delhi, we provide export packing, labelling and documents for overseas buyers and brands.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +309,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "When should animals get a nutrition supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "During recovery from illness, in heat or transport stress, around calving and while young animals are growing. Use as directed on the pack or by your veterinarian, usually as a course of one to two weeks."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "Can these supplements be given in drinking water?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "Several of our liquids and powders are designed for drinking water, which makes them easy to give to poultry and large herds. Powders can also be mixed into feed for cattle, sheep and goats."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you supply small packs for retail shops?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Delhi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Delhi, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. As an animal nutrition supplements supplier in Delhi, we offer small bottles for retail counters as well as litre cans for farms."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can you export nutrition supplements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Delhi, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. As an animal nutrition supplements exporter in Delhi, we provide export packing, labelling and documents for overseas buyers and brands."
       }
     }
   ]

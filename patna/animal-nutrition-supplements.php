@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer in Patna | Varah";
-  $description = "Looking for animal nutrition supplements in Patna? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Supplier in Patna | Varah";
+  $description = "Animal nutrition supplements for Patna vet stores, dairies, goat farms and stables from Varah Healthcare: liver, iron, vitamin, energy, immunity.";
   $keyword = "Animal Nutrition Supplements manufacturer in Patna,Animal Nutrition Supplements supplier in Patna,Animal Nutrition Supplements exporter in Patna,Third party manufacturing of animal nutrition supplements in Patna,Private label animal nutrition supplements in Patna";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Patna - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Patna - VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Patna - VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Patna</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">After the Water Goes Down</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Patna, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>When a flood leaves, it takes the noise and leaves the work: wet straw, thin animals and a smell that stays in the walls. Recovery then becomes a daily job. For stores, farms and stables that need an animal nutrition supplements manufacturer in Patna, VARAH HEALTHCARE provides liver, iron, vitamin, energy and immunity support.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> For recovery after wet, hungry weeks</li>
+                            <li><i class="fas fa-check"></i> Liver and iron support as advised</li>
+                            <li><i class="fas fa-check"></i> For cattle, buffaloes, goats and horses</li>
+                            <li><i class="fas fa-check"></i> Clear information for field staff</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Patna - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Patna - VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Recovery Has a Queue</h2>
+                    <p class="vpro-science-desc">Please let the first item go first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Patna starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Safety and Water</h3>
+                                <p>Dry standing, clean water and shade cannot wait.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Health</h3>
+                                <p>Wounds, worms, fever and vaccines need trained attention.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Nutrition</h3>
+                                <p>Then feed and selected supplements can rebuild strength.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>A Pack That Works<br>When Everyone Is Tired</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Simple facts matter most in difficult weeks.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Easy to Identify</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Name, purpose and animal should be seen quickly.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Easy to Measure</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Quantity must not depend on somebody's memory.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Easy to Trace</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Code and date remain on the original pack.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Patna increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Patna, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Many distributors in Patna offer our nutrition formulas together with our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, so farmers can cover daily health, immunity and growth from one supplier.</p>
+                <h2>Rebuilding Strength Around Patna</h2>
+                <p>After standing in water, animals may have soft hooves, coughs and sore skin. Dry them, treat the wounds and give small meals of clean fodder. An animal nutrition supplements manufacturer in Patna's market can support the next stage, when a veterinarian has dealt with infection and parasites.</p>
+                <p>Snails and wet grass can bring flukes that harm the liver for months. Swelling beneath the jaw is a serious sign. Liver Tonic does not kill flukes; ask for proper testing and medicine first.</p>
+                <p>The great autumn cattle and horse fair near Sonepur draws animals from far away. Rest them after the journey, avoid shared buckets and examine backs and legs. Tonics cannot replace a night of quiet sleep.</p>
+                <p>Goats lose condition quickly in long rain because they dislike wet fodder and muddy ground. Hang dry leaves inside and give the weakest one her own place.</p>
+                <p>Accept relief packs only when the label can be read. Unknown animal nutrition supplements may create a second emergency.</p>
+                <p>Return to steady feeding with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Rumen help is explained in <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>.</p>
+                <p>Choose a dry verandah or school ground where animals can be examined after a flood. Mark a path so that sick ones do not brush past the healthy. Ask one volunteer to write age, owner and complaint before the veterinarian begins. Offer clean water, but no unknown feed. By the end of the day, the village will know which needs are urgent and which can wait. Products can then be arranged from a real list. Orderly care may look slow on the first morning, yet it reaches the last animal much sooner.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Patna</li>
+                    <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
+                    <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
+                    <li><i class="fas fa-check-circle"></i> Suitable for clinic and village shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Checked and batch-coded</li>
+                    <li><i class="fas fa-check-circle"></i> Manufactured in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Patna</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Patna. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Patna means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>After high water, many shops order everything at once. An animal nutrition supplements supplier in Patna can help them put liver, energy and vitamin needs in order, using what local veterinarians are actually seeing.</p>
+                <p>Discard flooded stock, even when the bottle looks perfect. Animal nutrition supplements that stood in dirty water should never be washed and returned to the shelf.</p>
+                <p>Prepare a return visit before leaving the affected village. Choose the date, name the animals to be checked and write who will keep the list. Recovery that begins with many helpers can become very lonely after a week. On the second visit, remove what is not needed and ask what has been missed. Sometimes the best contribution will be dry straw or help with a broken platform. A supplier who can recognise this earns a place in the village long after the emergency has left the newspaper. Keep the first and second lists together, and give a copy to the local animal hospital. When water rises again, nobody will have to begin with a blank page, and the animals that needed most help last time can be checked first.</p>
+                <p>For the road back to health:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weak digestion and stress.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily rebuilding.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For animals producing milk.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For fresh and pregnant cows.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flock recovery.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For healthy calves and broilers.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Patna, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Pharma distributors can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">recovery products under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Patna</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Patna for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Patna keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Floods, storms and drought weaken animals in many countries. Agencies that need an animal nutrition supplements exporter in Patna should begin with a veterinary list from the affected place.</p>
+                <p>Even relief goods need permission and correct labels. <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">Export services</a> explains what to arrange.</p>
+                <p>Who is the weakest animal in your shed today? <a href="../contact-us.php" title="Contact Us">Tell us after calling the veterinarian</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>What does swelling under the jaw mean?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>It can be linked with parasites, anaemia or low protein. A veterinarian should examine the animal quickly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>Can I use bottles that were under floodwater?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>No. Dirty water may have entered the cap or damaged the label. Record and discard them safely.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can relief groups ask for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Patna, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Patna, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. They can contact an animal nutrition supplements supplier in Patna with a veterinarian's list, animal numbers and delivery place.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you support overseas relief projects?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Patna, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>We can discuss approved products. Contact us as an animal nutrition supplements exporter in Patna with official requirements.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "What does swelling under the jaw mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "It can be linked with parasites, anaemia or low protein. A veterinarian should examine the animal quickly."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "Can I use bottles that were under floodwater?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "No. Dirty water may have entered the cap or damaged the label. Record and discard them safely."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can relief groups ask for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Patna, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Patna, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. They can contact an animal nutrition supplements supplier in Patna with a veterinarian's list, animal numbers and delivery place."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you support overseas relief projects?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Patna, we provide export-grade packaging and the documentation international buyers need."
+        "text": "We can discuss approved products. Contact us as an animal nutrition supplements exporter in Patna with official requirements."
       }
     }
   ]

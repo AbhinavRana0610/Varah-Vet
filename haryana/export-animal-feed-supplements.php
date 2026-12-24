@@ -1,8 +1,7 @@
-<?php $page_title = "Export Animal Feed Supplements Manufacturer in Haryana | Varah";
-  $description = "Looking for export animal feed supplements in Haryana? Varah Healthcare offers third-party manufacturing, export packing and documentation support.";
+<?php $page_title = "Export Animal Feed Supplier in Haryana | Varah Healthcare";
+  $description = "Export animal feed supplements for Haryana trading houses and overseas importers. Varah Healthcare handles samples, labels, packing and papers.";
   $keyword = "Export Animal Feed Supplements manufacturer in Haryana,Export Animal Feed Supplements supplier in Haryana,Export Animal Feed Supplements exporter in Haryana,Third party manufacturing of export animal feed supplements in Haryana,Private label export animal feed supplements in Haryana";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Haryana - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Haryana - VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles" title="VARAH Energy Force bottles" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Haryana - VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Export Animal Feed Supplements Manufacturer in Haryana</h1>
-                    <p class="vpro-product-subtitle">Global Standards, Reliable Supply</p>
+                    <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Haryana</h1>
+                    <p class="vpro-product-subtitle">Helping Haryana's Traders Sell Livestock Care Abroad</p>
 
                     <div class="vpro-product-features">
-                        <p>Overseas buyers need products that meet strict quality, labelling and documentation standards. VARAH HEALTHCARE develops feed supplements built for international markets. As a trusted export animal feed supplements manufacturer in Haryana, we produce multivitamins, energy boosters, minerals and calcium formulas with export-grade packaging and the paperwork needed for smooth customs clearance.</p>
+                        <p>Haryana knows exporting. Basmati leaves from Karnal, furnishings from Panipat and engineering goods from Faridabad. Livestock supplements can move through the same trade skills. VARAH HEALTHCARE is an export animal feed manufacturer in Haryana's neighbouring industrial belt, making finished, labelled products that merchant exporters and foreign importers can place in their markets.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Export-grade packaging and labelling</li>
-                            <li><i class="fas fa-check"></i> Complete product documentation</li>
-                            <li><i class="fas fa-check"></i> Consistent, tested batch quality</li>
-                            <li><i class="fas fa-check"></i> Custom formulas for local markets</li>
+                            <li><i class="fas fa-check"></i> Finished goods ready for retail abroad</li>
+                            <li><i class="fas fa-check"></i> Neutral, VARAH or buyer-brand labels</li>
+                            <li><i class="fas fa-check"></i> Composition sheets and certificates</li>
+                            <li><i class="fas fa-check"></i> Mixed-product consignments</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
+                    <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Haryana - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Haryana - VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Four Questions We Ask First</h2>
+                    <p class="vpro-science-desc">A smooth shipment starts with a good brief. These points shape everything that follows.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an export animal feed supplements manufacturer in Haryana starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Who Will Use It?</h3>
+                                <p>A pastoral goat herder and a 10,000-bird layer farm need different products, doses and pack sizes.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>What Does the Market Allow?</h3>
+                                <p>The importer confirms local registration and label rules. We then supply the technical information needed for the file.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>How Will It Travel, and When?</h3>
+                                <p>Sea, air or road, each route changes how we pack, stack and time the order.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Export Animal Feed Supplements</h2>
+      <h2>Preparing Goods for<br>a Long Journey</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A container can spend weeks in heat and be handled many times. We plan for rough treatment.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Select the Pack</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Bottle, can, pouch or bucket is chosen according to the product, the route and how the end user will store it.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Produce Against Approval</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Bulk work begins once the sample, label and quantity have been confirmed by the buyer in writing.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Count and Protect</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Units are counted, cartons are marked and fragile lines are cushioned before they are handed to the transporter.
         </p>
       </div>
     </div>
@@ -199,16 +198,17 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Importers and distributors in Haryana need a partner that understands both quality and compliance. As an experienced export animal feed supplements manufacturer in Haryana, VARAH HEALTHCARE helps brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>We share complete product details, plan production around your shipping schedule and prepare labels for your market, so your products move through the supply chain and reach customers without delays.</p>
-                <p>Along with export supply, distributors in Haryana can build their own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label animal feed supplements</a> service, using proven formulas from our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> range.</p>
+                <h2>A Practical Partner for Merchant Exporters</h2>
+                <p>A trading house adds value through contacts, finance and shipping knowledge. It should not have to chase a factory as well. As an export animal feed manufacturer in Haryana's reach, we confirm formulation, packing and labelling first, share a clear quotation and timeline, and keep you updated until dispatch.</p>
+                <p>The inland container depots around the National Capital Region are familiar ground for Haryana's exporters. Our plant is connected to that network by road, so your usual forwarder and customs agent can handle our goods too.</p>
+                <p>First-time exporters often enter this field with one enquiry from a contact overseas. That is enough to begin. Send us the enquiry and we will help you read it: which product is meant, what information is missing and which samples would answer the buyer best.</p>
+                <p>Demand varies by region. Dairy markets lean towards <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, while countries with fast-growing broiler sectors ask for <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A small mixed consignment shows which export animal feed lines deserve a bigger commitment.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Haryana</li>
+                    <li><i class="fas fa-check-circle"></i> Clear quotation and delivery timeline</li>
+                    <li><i class="fas fa-check-circle"></i> Samples ahead of bulk orders</li>
+                    <li><i class="fas fa-check-circle"></i> Batch-wise traceability</li>
+                    <li><i class="fas fa-check-circle"></i> Artwork checked before printing</li>
+                    <li><i class="fas fa-check-circle"></i> GMP-certified plant</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +219,21 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Supplier in Haryana</h2>
-                <p>We keep ready stock of our most popular export formulas for importers, distributors and veterinary marketing companies serving Haryana. Orders are packed to export standards and shipped through trusted logistics partners. Choosing VARAH as your export animal feed supplements supplier in Haryana means consistent quality, clear pricing and shipments that arrive on time.</p>
-                <p>Popular products for export include:</p>
+                <h2>Export Animal Feed Supplier in Haryana</h2>
+                <p>As an export animal feed supplier in Haryana, we can work quietly in the background. Goods may carry your trading brand, your overseas client's brand or ours, with labels prepared for the market where they will be sold.</p>
+                <p>Repeat business becomes simpler. Once artwork, pack and formula have been approved, the next export animal feed order needs far less discussion. If a regulation changes at the destination, tell us and we will revise the label before printing.</p>
+                <p>We also advise on product mix by weight and volume. Dense powders and bulky bottles fill a container differently, and balancing the two can lower freight cost per unit.</p>
+                <p>Payment terms, delivery terms and inspection rights should be settled at the quotation stage. Ask for volume, packing, labelling and schedule to be listed together, so your own offer to the overseas buyer rests on firm figures. If the buyer wants an inspection before dispatch, raise it at this stage and not after production.</p>
+                <p>Lines that suit export programmes:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Dry, stable and easy to ship.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Liquid calcium in sealed cans.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Water-soluble and feed-mix products.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Vitamin and liver tonics.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Fertility, energy and udder care.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Antibiotic-free growth support.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible export animal feed supplements supplier in Haryana, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Building a brand overseas? Read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label manufacturing</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +243,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Exporter in Haryana</h2>
-                <p>International markets expect consistent quality and clear documentation on every shipment. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable export animal feed supplements exporter in Haryana for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and test reports in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced export animal feed supplements exporter in Haryana keeps your supply chain simple. <a href="../contact-us.php" title="Contact Us">Talk to our export team</a>.</p>
+                <h2>Export Animal Feed Exporter in Haryana</h2>
+                <p>Importers in Africa, the Middle East, Asia, Europe and the Americas have bought from VARAH. As an export animal feed exporter in Haryana's wider trade region, we deal with them directly or through an Indian merchant exporter, whichever the buyer finds easier.</p>
+                <p>Our advice to new importers is to start narrow. Register a few products, support them well in the field and widen the list later. We would rather see a second order than an oversized first one.</p>
+                <p>Ready to discuss a destination? <a href="../contact-us.php" title="Contact Us">Send your export enquiry</a> or call +91-8475070000 with the country, products and quantity you have in mind.</p>
             </div>
         </div>
     </section>
@@ -258,61 +262,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which products can you export?</span>
+                        <span>I have never exported supplements. Can I start with you?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours.</p>
+                        <p>Yes. You will need the usual export registrations and an importer who knows the local rules. We provide the product, samples and technical details.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What documents do you provide with export orders?</span>
+                        <span>Can one shipment contain several products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed.</p>
+                        <p>Yes. As an export animal feed supplier in Haryana, we can combine liquids, powders and boluses, with a carton-wise packing list.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Who arranges import approval?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Haryana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Haryana, we plan every delivery so your stock reaches you on time.</p>
+                        <p>The importer normally applies in the destination country. We support the application with composition, label and quality documents.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Will you print our brand on export packs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can labels be made in the buyer's language?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Do you handle small trial orders for new markets?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an export animal feed supplements exporter in Haryana, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. As an export animal feed exporter in Haryana, we produce buyer-brand labels once the artwork has been approved.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +311,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which products can you export?",
+      "name": "I have never exported supplements. Can I start with you?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours."
+        "text": "Yes. You will need the usual export registrations and an importer who knows the local rules. We provide the product, samples and technical details."
       }
     },
     {
       "@type": "Question",
-      "name": "What documents do you provide with export orders?",
+      "name": "Can one shipment contain several products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed."
+        "text": "Yes. As an export animal feed supplier in Haryana, we can combine liquids, powders and boluses, with a carton-wise packing list."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Who arranges import approval?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Haryana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Haryana, we plan every delivery so your stock reaches you on time."
+        "text": "The importer normally applies in the destination country. We support the application with composition, label and quality documents."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Will you print our brand on export packs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can labels be made in the buyer's language?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you handle small trial orders for new markets?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an export animal feed supplements exporter in Haryana, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need."
+        "text": "Yes. As an export animal feed exporter in Haryana, we produce buyer-brand labels once the artwork has been approved."
       }
     }
   ]

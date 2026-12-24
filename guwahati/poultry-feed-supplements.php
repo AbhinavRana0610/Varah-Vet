@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Guwahati | Varah";
-  $description = "Looking for poultry feed supplements in Guwahati? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Guwahati | Varah";
+  $description = "Poultry feed supplements for Guwahati broiler farms, layer units, feed shops and mills from Varah Healthcare: toxin, gut, liver, shell and water.";
   $keyword = "Poultry Feed Supplements manufacturer in Guwahati,Poultry Feed Supplements supplier in Guwahati,Poultry Feed Supplements exporter in Guwahati,Third party manufacturing of poultry feed supplements in Guwahati,Private label poultry feed supplements in Guwahati";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Guwahati - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Guwahati - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Guwahati - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Guwahati</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">Local Birds for a Region That Buys From Afar</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Guwahati, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>For a long time, eggs reached the North East after a journey longer than most people's holidays. Local farms are slowly changing that, one shed at a time. For growers, mills and dealers that need a poultry feed supplements manufacturer in Guwahati, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For new and established poultry farms</li>
+                            <li><i class="fas fa-check"></i> Toxin support for travelled grain</li>
+                            <li><i class="fas fa-check"></i> Gut, liver, kidney and shell products</li>
+                            <li><i class="fas fa-check"></i> For feed mills, farms and shops</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Guwahati - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Guwahati - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What Happens to a Feed Bag Here</h2>
+                    <p class="vpro-science-desc">Follow it for thirty days.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Guwahati starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Days on the Road</h3>
+                                <p>It may meet rain, heat and rough loading.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Days in the Store</h3>
+                                <p>Humid air enters through every small tear.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Days in the Shed</h3>
+                                <p>An open bag loses quality faster than a closed one.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Smell, Feel,<br>Then Feed</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Use your senses before the birds use theirs.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Smell</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Good feed has a clean grain smell, never a musty one.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Feel</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          It should run through the fingers without warmth or lumps.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Offer it fresh and empty the pans before refilling.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Guwahati need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Guwahati, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>Healthy flocks begin with healthy chicks. Along with this range, buyers in Guwahati often choose our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the brooding stage and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for better feed conversion.</p>
+                <h2>Running a Poultry Shed Around Guwahati</h2>
+                <p>Most maize and soya travel into the region, so storage begins long before your farm. Ask suppliers for loading dates and reject wet or warm bags. A poultry feed supplements manufacturer in Guwahati's market can add toxin support to a careful feed plan, but it cannot make mouldy grain fit to eat.</p>
+                <p>Humidity stays high for much of the year. Fans and side openings must remove moist air as well as heat. If water stands on the ceiling in the morning or litter clumps under the drinkers, change the airflow and fix leaks before buying another gut product.</p>
+                <p>Red, iron-rich groundwater is common in parts of Assam. It can stain lines, change taste and feed bacterial slime. Test the source, use suitable filtration and clean the pipes between flocks. Ask how iron may affect any medicine or vitamin given through water.</p>
+                <p>Bird flu and other serious diseases can move with live birds, crates and vehicles. Do not accept returned birds from a market. Wash crates, limit visitors and report sudden deaths straight away. Supplements have no role in stopping an outbreak.</p>
+                <p>Layer farming demands patience. Before starting, calculate pullet cost, feed, light, trays, breakage and the weeks without eggs. Shell products help only when age, light and the complete ration have been considered.</p>
+                <p>Keep a page for each flock and enter poultry feed supplements beside the reason for using them. Early vitamins are described in <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, and the broiler liquid in <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. After three flocks, that notebook will answer questions that no salesperson can.</p>
+                <p>Place feed deliveries at the gate instead of inside the shed whenever possible. Drivers visit many farms in a day, and their boots and wheels should not enter the bird area. A small covered platform near the road is a useful investment.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Guwahati</li>
+                    <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
+                    <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
+                    <li><i class="fas fa-check-circle"></i> Products for feed or water</li>
+                    <li><i class="fas fa-check-circle"></i> For farms, mills and dealers</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Guwahati</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Guwahati. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Guwahati means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Feed shops often act as adviser, lender and buyer for small growers. A shop comparing a poultry feed supplements supplier in Guwahati should ask for plain product sheets that separate feed use from water use and show the age of bird for each item.</p>
+                <p>Mills need a different conversation. They should review composition, inclusion rate, mixing order and storage before adding anything to a formula. A small error in one tonne reaches thousands of birds by the next evening.</p>
+                <p>Because replacement stock takes time to arrive, keep a reserve of poultry feed supplements that growers use regularly, and rotate it by date. Rare items can be ordered against a named customer. This keeps money moving and avoids a corner full of faded cartons after the rains.</p>
+                <p>To support every poultry stage:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broilers and amino acids.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers when shells weaken.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats and cattle.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants on the farm.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Guwahati, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Local mills can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">additives packed under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Guwahati</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Guwahati for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Guwahati keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Poultry growers in nearby humid countries also depend on grain that has travelled far. A firm that needs a poultry feed supplements exporter in Guwahati can build its offer around storage, toxins and clean water.</p>
+                <p>The buyer's country decides which additives may be used. Consult <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> before preparing a list.</p>
+                <p>How many days old is the feed in your shed? <a href="../contact-us.php" title="Contact Us">Check and tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Is iron-rich water harmful to poultry?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>It may affect taste, pipes and water treatment. Have the source tested and ask a specialist about filtration and cleaning.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>How long can feed be stored in humid weather?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>Keep the time as short as you can and follow the maker's date. Use pallets, keep bags closed and discard anything musty.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can new layer farms ask for product guidance?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Guwahati, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Guwahati, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. A farm choosing a poultry feed supplements supplier in Guwahati can share flock age, ration and water results with its enquiry.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you supply mills in neighbouring countries?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Guwahati, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>We can discuss approved products. Contact us as a poultry feed supplements exporter in Guwahati with formula and import requirements.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Is iron-rich water harmful to poultry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "It may affect taste, pipes and water treatment. Have the source tested and ask a specialist about filtration and cleaning."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "How long can feed be stored in humid weather?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "Keep the time as short as you can and follow the maker's date. Use pallets, keep bags closed and discard anything musty."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can new layer farms ask for product guidance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Guwahati, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Guwahati, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. A farm choosing a poultry feed supplements supplier in Guwahati can share flock age, ration and water results with its enquiry."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you supply mills in neighbouring countries?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Guwahati, we provide export-grade packaging and the documentation international buyers need."
+        "text": "We can discuss approved products. Contact us as a poultry feed supplements exporter in Guwahati with formula and import requirements."
       }
     }
   ]

@@ -1,8 +1,7 @@
-<?php $page_title = "Growth Promoter Supplements Manufacturer in Amritsar | Varah";
-  $description = "Looking for growth promoter supplements in Amritsar? Varah Healthcare offers third-party manufacturing for faster growth in livestock and poultry.";
+<?php $page_title = "Growth Promoter Supplements Supplier in Amritsar | Varah";
+  $description = "Growth promoter supplements for Amritsar buffalo and HF calves and broilers from Varah Healthcare: herbal Calf Expert and a poultry liquid.";
   $keyword = "Growth Promoter Supplements manufacturer in Amritsar,Growth Promoter Supplements supplier in Amritsar,Growth Promoter Supplements exporter in Amritsar,Third party manufacturing of growth promoter supplements in Amritsar,Private label growth promoter supplements in Amritsar";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Amritsar - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Amritsar - VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm" title="Healthy poultry flock on a farm" width="721" height="590" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Amritsar - VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm thumbnail" width="721" height="590" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Amritsar</h1>
-                    <p class="vpro-product-subtitle">Faster, Healthier Growth the Natural Way</p>
+                    <p class="vpro-product-subtitle">The Next Champion Is Still Learning to Stand</p>
 
                     <div class="vpro-product-features">
-                        <p>Faster growth means earlier market weight, lower feed costs and better returns for farmers. VARAH HEALTHCARE develops supplements that support growth naturally. As a trusted growth promoter supplements manufacturer in Amritsar, we produce liquid premixes with vitamins, amino acids, minerals and herbal extracts that improve appetite, feed conversion and weight gain in livestock and poultry.</p>
+                        <p>Punjab celebrates champion cows and buffaloes with garlands and cameras. Nobody photographs the cold night on which that animal was a wet calf needing colostrum. For farms that need a growth promoter supplements manufacturer in Amritsar, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain</li>
-                            <li><i class="fas fa-check"></i> Better feed conversion ratio</li>
-                            <li><i class="fas fa-check"></i> Improved appetite and digestion</li>
-                            <li><i class="fas fa-check"></i> Uniform growth across the flock or herd</li>
+                            <li><i class="fas fa-check"></i> For HF, Murrah and Nili-Ravi calves</li>
+                            <li><i class="fas fa-check"></i> For broilers through a separate liquid</li>
+                            <li><i class="fas fa-check"></i> Herbal, vitamin and amino acid support</li>
+                            <li><i class="fas fa-check"></i> No antibiotic in the listed formulas</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
+                    <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Amritsar - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Amritsar - VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Champions Need Ordinary Days</h2>
+                    <p class="vpro-science-desc">Three habits build an unusual animal.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a growth promoter supplements manufacturer in Amritsar starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Same Meal Time</h3>
+                                <p>A calf settles when milk arrives on schedule.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Same Clean Bucket</h3>
+                                <p>Fewer germs mean fewer lost days.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Same Careful Eye</h3>
+                                <p>Small changes are found before they become illness.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Growth Promoter Supplements</h2>
+      <h2>Calf Shelf,<br>Poultry Shelf</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A wall between them prevents confusion.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Calf Shelf</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Calf Expert, clean cup, feeding chart and tape.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Poultry Shelf</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Amino acid liquid, water measure and flock record.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Final Check</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Read species and quantity before the cap is opened.
         </p>
       </div>
     </div>
@@ -199,16 +198,21 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Amritsar are under constant pressure to reach market weight sooner at a lower cost. As an experienced growth promoter supplements manufacturer in Amritsar, VARAH HEALTHCARE helps veterinary brands and distributors launch effective growth products quickly, without investing in their own plant.</p>
-                <p>The dosage guide covers chicks, growers, finishers, layers and breeders, so one product supports the whole flock cycle and makes it simple for your customers to use correctly.</p>
-                <p>Growth promoters give the best results with good daily nutrition. Farmers in Amritsar often combine them with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for broilers and layers, and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for cattle, goats and sheep.</p>
+                <h2>Raising Young Animals in Amritsar</h2>
+                <p>Commercial farms sometimes place the best worker with milking cows and the newest worker with calves. Reverse that thought. A growth promoter supplements manufacturer in Amritsar's market can support a calf programme, but a skilled person must see colostrum intake, navel care, scours and breathing from the first day.</p>
+                <p>Test or ask about colostrum quality when animals are many. Give enough, early, by a safe method recommended by your veterinarian. Saving five minutes at birth can cost weeks of treatment later.</p>
+                <p>Fog and cold increase the energy a calf uses. Provide deep dry straw, a jacket if needed and extra feeding on advice. Keep fresh air above the calf. A pen that is warm and full of ammonia is not comfortable.</p>
+                <p>Holstein bull calves and unwanted young stock deserve proper feed and humane decisions too. Neglect spreads disease and says something about the whole farm. Discuss responsible rearing or placement early, before they become thin.</p>
+                <p>For broilers, begin with uniform chicks and a complete feed. Growth promoter supplements for birds bring soya protein hydrolysate, amino acids and vitamins. They should be used by their label and never replace space, sleep or clean water.</p>
+                <p>Do not choose a future champion from one photograph. Follow the family record, growth, feet, breathing, temperament and health. Let the young animal walk naturally and see how it behaves when nobody is holding its head high. The most useful heifer may look ordinary beside a polished show calf, yet she will calve easily, eat well and return to the milking line for many years.</p>
+                <p>Continue older calves on <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> with suitable feed. Poultry owners can use <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the first stage and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for gut and shed health. Review growth promoter supplements on fixed dates, with the actual weight or tape reading in your hand.</p>
+                <p>Pay a small bonus for calves that reach weaning in good health, because workers care for what the owner measures and values.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Amritsar</li>
+                    <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
+                    <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
+                    <li><i class="fas fa-check-circle"></i> Useful beside deworming and starter</li>
+                    <li><i class="fas fa-check-circle"></i> Tested in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +224,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Amritsar</h2>
-                <p>We keep ready stock of our most popular growth formulas for distributors, veterinary marketing companies, poultry integrators and livestock farms across Amritsar. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your growth promoter supplements supplier in Amritsar means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our growth range works well alongside:</p>
+                <p>Large dairies can order for groups, while village homes may need one bottle for one calf. When speaking to a growth promoter supplements supplier in Amritsar, give the number of calves by age and mention any broiler requirement separately.</p>
+                <p>Shops should not sell a growth product to answer every small-calf complaint. Ask about milk, worms, fever and bedding. If the calf is ill, send the owner to a veterinarian. Trust grows when a shop can delay its own sale.</p>
+                <p>Add a simple growth card with each order and collect it after three months. The cards will show whether growth promoter supplements were used beside good care or merely expected to replace it.</p>
+                <p>Useful pages for the next step:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing heifers and bulls.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For new fodder and rumen care.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For young flocks.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For broiler health.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible growth promoter supplements supplier in Amritsar, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Breeding farms and dealers can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calf-care brand</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Amritsar</h2>
-                <p>Farmers in many countries want the same result: faster growth at a lower feed cost. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable growth promoter supplements exporter in Amritsar for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced growth promoter supplements exporter in Amritsar keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Dairy farms overseas want healthy replacements, not only attractive show animals. A trader who needs a growth promoter supplements exporter in Amritsar can request separate information for calves and poultry.</p>
+                <p>Claims should describe nutrition honestly. <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">Export supply</a> explains local label checks.</p>
+                <p>Who looks after the calves on your farm at night? <a href="../contact-us.php" title="Contact Us">Tell us about the routine</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which growth promoter supplements do you produce?</span>
+                        <span>Does a calf need a jacket in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs.</p>
+                        <p>A small, wet, ill or thin calf may benefit from one, but dry bedding and enough milk are essential. Check that the jacket stays clean and dry.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do growth promoter supplements work?</span>
+                        <span>Can Calf Expert prepare an animal for a show?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner.</p>
+                        <p>It is a calf supplement, not a quick show product. Good growth depends on feeding, health and time.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How do I order for many calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Amritsar, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Amritsar, we plan every delivery so your stock reaches you on time.</p>
+                        <p>List their ages and numbers. A growth promoter supplements supplier in Amritsar can discuss pack and quantity from that information.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can foreign farms request the poultry liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are your growth promoters safe for regular use?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply growth promoters to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a growth promoter supplements exporter in Amritsar, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, where permitted. Contact us as a growth promoter supplements exporter in Amritsar with bird type, use and country.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which growth promoter supplements do you produce?",
+      "name": "Does a calf need a jacket in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs."
+        "text": "A small, wet, ill or thin calf may benefit from one, but dry bedding and enough milk are essential. Check that the jacket stays clean and dry."
       }
     },
     {
       "@type": "Question",
-      "name": "How do growth promoter supplements work?",
+      "name": "Can Calf Expert prepare an animal for a show?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner."
+        "text": "It is a calf supplement, not a quick show product. Good growth depends on feeding, health and time."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How do I order for many calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Amritsar, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Amritsar, we plan every delivery so your stock reaches you on time."
+        "text": "List their ages and numbers. A growth promoter supplements supplier in Amritsar can discuss pack and quantity from that information."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can foreign farms request the poultry liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your growth promoters safe for regular use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply growth promoters to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a growth promoter supplements exporter in Amritsar, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, where permitted. Contact us as a growth promoter supplements exporter in Amritsar with bird type, use and country."
       }
     }
   ]

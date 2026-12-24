@@ -1,8 +1,7 @@
-<?php $page_title = "Chick Feed Supplements Manufacturer in Pune | Varah";
-  $description = "Looking for chick feed supplements in Pune? Varah Healthcare offers third-party manufacturing for strong starts and better flock immunity.";
+<?php $page_title = "Chick Feed Supplier in Pune | Varah Healthcare";
+  $description = "Chick feed supplements for Pune hatcheries, broiler integrators and layer growers from Varah Healthcare: soluble vitamins, liver and kidney care.";
   $keyword = "Chick Feed Supplements manufacturer in Pune,Chick Feed Supplements supplier in Pune,Chick Feed Supplements exporter in Pune,Third party manufacturing of chick feed supplements in Pune,Private label chick feed supplements in Pune";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Pune - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Pune - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry" title="VARAH Gout and Kidney Acidifier for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Pune - VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Chick Feed Supplements Manufacturer in Pune</h1>
-                    <p class="vpro-product-subtitle">A Strong Start for Every Chick</p>
+                    <h1 class="vpro-product-title">Chick Feed Manufacturer in Pune</h1>
+                    <p class="vpro-product-subtitle">Working Beside a Mature Poultry Industry</p>
 
                     <div class="vpro-product-features">
-                        <p>The first few weeks decide how well a flock performs for the rest of its life. VARAH HEALTHCARE develops early-stage nutrition that helps chicks settle in quickly and grow evenly. As a trusted chick feed supplements manufacturer in Pune, we produce water-soluble vitamins, electrolytes, acidifiers and immunity boosters that reduce early mortality and build healthy, uniform flocks.</p>
+                        <p>Few places in India know chicks as well as Pune. Breeding farms, hatcheries and integrators have worked here for decades, and their staff notice every small change. For teams looking for a chick feed manufacturer in Pune, VARAH HEALTHCARE supplies soluble vitamins, Vitamin-C, liver and kidney support that can fit an organised brooding programme.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Lower mortality in the first weeks</li>
-                            <li><i class="fas fa-check"></i> Better yolk absorption and gut health</li>
-                            <li><i class="fas fa-check"></i> Even growth and flock uniformity</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity before vaccination</li>
+                            <li><i class="fas fa-check"></i> For organised hatchery supply</li>
+                            <li><i class="fas fa-check"></i> Drinking-water vitamins and amino acids</li>
+                            <li><i class="fas fa-check"></i> Useful during vaccination and handling</li>
+                            <li><i class="fas fa-check"></i> Liver and renal support</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
+                    <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Pune - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Pune - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What the First Week Really Builds</h2>
+                    <p class="vpro-science-desc">Growth is visible. The more important work is happening inside.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a chick feed supplements manufacturer in Pune starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Gut</h3>
+                                <p>Villi lengthen quickly when feed reaches them early, which improves digestion later.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Immune System</h3>
+                                <p>Organs that respond to vaccines develop fast, so stress and hunger do lasting harm.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Skeleton</h3>
+                                <p>Legs that will carry a heavy bird are formed while it still fits in your hand.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Chick Feed Supplements</h2>
+      <h2>Solubility You Can<br>Check in a Glass</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Test it yourself before it enters the line.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Choose the Raw Material</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Vitamins and amino acids are selected for quality and dissolving behaviour.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Set the Strength</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Careful blending gives an even amount in each measured gram.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Seal the Batch</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Checked product is closed against moisture and coded.
         </p>
       </div>
     </div>
@@ -199,16 +198,19 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Hatcheries and broiler farmers in Pune know that a weak start is hard to recover from later. As an experienced chick feed supplements manufacturer in Pune, VARAH HEALTHCARE helps veterinary brands and distributors launch reliable chick care products quickly, without investing in their own plant.</p>
-                <p>The first weeks decide how a flock performs, so our chick products are easy to give through drinking water or feed and come with clear dosage guidance for hatcheries and farms.</p>
-                <p>Hatcheries and poultry distributors in Pune usually stock our chick range together with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, so farmers get support from day one until market age.</p>
+                <h2>Chick Care in Pune's Changing Weather</h2>
+                <p>Pune's evenings are pleasant for people and tricky for chicks. The temperature may fall by fifteen degrees between afternoon and dawn in winter. Set controllers by chick behaviour, check the coldest corner at four in the morning and close gaps near the floor.</p>
+                <p>A chick feed manufacturer in Pune's poultry market will meet technical questions, and rightly so. Ask about composition, dose, water quality and compatibility with the present vaccine plan. Product choice should follow the farm's own veterinary programme.</p>
+                <p>Rain in the western talukas brings damp litter and slippery roads. Vehicles may be delayed on hill routes, so hatcheries should inform farms at departure and carry a backup contact. Chicks that arrive late need water first and quiet handling.</p>
+                <p>Contract growers sometimes hide early losses because they fear blame. Create a system in which honest reports bring help. A phone picture of the brooder at the same hour each day can reveal problems while there is still time.</p>
+                <p>Move on to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> after brooding. Broiler nutrition through water is explained under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>.</p>
+                <p>Clean-out is where the next batch begins. Remove all litter, wash from roof to floor, let the house dry and disinfect as advised. Then leave it empty for the recommended rest period, even when a cheap lot of chicks is available tomorrow. Check drinkers by filling and draining them, open the fan boxes and seal rat holes. Bring in fresh, dry litter only when everything else is ready. Growers who hurry this stage often spend the saved days fighting disease later. Write the clean-out date on the door, so that supervisors, vaccinators and suppliers can all see it.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Pune</li>
+                    <li><i class="fas fa-check-circle"></i> Fits technical programmes</li>
+                    <li><i class="fas fa-check-circle"></i> For layers, broilers and native birds</li>
+                    <li><i class="fas fa-check-circle"></i> Easy measuring</li>
+                    <li><i class="fas fa-check-circle"></i> Composition for review</li>
+                    <li><i class="fas fa-check-circle"></i> Produced in certified units</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +221,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Supplier in Pune</h2>
-                <p>We keep ready stock of our most popular chick care formulas for distributors, veterinary marketing companies, hatcheries and broiler integrators across Pune. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your chick feed supplements supplier in Pune means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our chick care range works well alongside:</p>
+                <h2>Chick Feed Supplier in Pune</h2>
+                <p>Hatcheries and integrators usually buy by schedule. A chick feed supplier in Pune should receive placement numbers a few weeks ahead and confirm which products travel with the chicks and which are already on the farm.</p>
+                <p>Independent growers depend on dealers. Offer them a glass test for solubility, a brooding card and an honest talk about space. They will learn to choose chick feed supplements by quality and not by the size of the scheme.</p>
+                <p>Follow up on day three and again on day seven. Those two calls prevent more losses than a long lecture on placement day. Ask three things each time: how much water was consumed, how many birds died and what the shed temperature was at dawn. Note the replies beside the placement date. When something looks unusual, you already have the facts a veterinarian will request first. It also shows the grower that somebody is paying attention to the birds.</p>
+                <p>After the first weeks:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For gut, liver and shells.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler nutrients.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins under stress.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For pullets close to lay.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For custom rations.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the wider range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible chick feed supplements supplier in Pune, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Hatcheries can give growers a named starter pack made through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">contract manufacturing for your label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +244,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Exporter in Pune</h2>
-                <p>Young flocks everywhere face the same risks: transport stress, dehydration and weak immunity in the first weeks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable chick feed supplements exporter in Pune for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced chick feed supplements exporter in Pune keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Chick Feed Exporter in Pune</h2>
+                <p>Poultry equipment and expertise from this region already reach other countries. A company that needs a chick feed exporter in Pune can add early-life products to that offer.</p>
+                <p>Send water, climate and bird details before choosing samples. More is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Tell us bird type, placement number and date. <a href="../contact-us.php" title="Contact Us">Discuss the programme</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which chick feed supplements do you produce?</span>
+                        <span>How do I test solubility?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks.</p>
+                        <p>Stir the labelled quantity into a clear glass of your farm water. Look for lumps, film or sediment after a few minutes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should chick supplements be started?</span>
+                        <span>How soon should chicks eat after hatching?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks.</p>
+                        <p>As early as possible. Early feed and water support gut development, so transport time should be kept short.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can integrators set a fixed schedule?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Pune, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Pune, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. Companies needing a chick feed supplier in Pune can share placement plans for each month.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you supply chick products for other countries?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are these supplements safe for day-old chicks?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply chick supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a chick feed supplements exporter in Pune, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, subject to their rules. Contact us as a chick feed exporter in Pune with your bird type and market.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which chick feed supplements do you produce?",
+      "name": "How do I test solubility?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks."
+        "text": "Stir the labelled quantity into a clear glass of your farm water. Look for lumps, film or sediment after a few minutes."
       }
     },
     {
       "@type": "Question",
-      "name": "When should chick supplements be started?",
+      "name": "How soon should chicks eat after hatching?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks."
+        "text": "As early as possible. Early feed and water support gut development, so transport time should be kept short."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can integrators set a fixed schedule?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Pune, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Pune, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. Companies needing a chick feed supplier in Pune can share placement plans for each month."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you supply chick products for other countries?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are these supplements safe for day-old chicks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply chick supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a chick feed supplements exporter in Pune, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, subject to their rules. Contact us as a chick feed exporter in Pune with your bird type and market."
       }
     }
   ]

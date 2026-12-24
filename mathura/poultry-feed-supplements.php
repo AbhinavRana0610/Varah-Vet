@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Mathura | Varah";
-  $description = "Looking for poultry feed supplements in Mathura? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Mathura | Varah";
+  $description = "Poultry feed supplements for Mathura farms and feed dealers from Varah Healthcare: water, toxin, enzyme, shell, liver and vitamin support for flocks.";
   $keyword = "Poultry Feed Supplements manufacturer in Mathura,Poultry Feed Supplements supplier in Mathura,Poultry Feed Supplements exporter in Mathura,Third party manufacturing of poultry feed supplements in Mathura,Private label poultry feed supplements in Mathura";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Mathura - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Mathura - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Mathura - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Mathura</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">Healthy Flocks Need Honest Water</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Mathura, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>A poultry shed can buy better feed tomorrow, but it may have drilled its well ten years ago. Wherever water is hard or salty, that old decision enters every drinker. For farms and dealers that need a poultry feed supplements manufacturer in Mathura, VARAH HEALTHCARE offers water, gut, toxin, liver, shell and vitamin support.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For layers, broilers and feed mixers</li>
+                            <li><i class="fas fa-check"></i> Water and kidney support options</li>
+                            <li><i class="fas fa-check"></i> Tox, enzyme and premix products</li>
+                            <li><i class="fas fa-check"></i> For farms on the Agra-Delhi route</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Mathura - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Mathura - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Follow One Drop</h2>
+                    <p class="vpro-science-desc">It passes through more places than you think.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Mathura starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Through the Pipe</h3>
+                                <p>Scale and biofilm can narrow the line and feed bacteria.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Through the Bird</h3>
+                                <p>Excess salt or poor mineral balance may lead to more drinking and wet litter.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Into the Shed</h3>
+                                <p>Wet droppings raise ammonia, which returns to eyes and lungs.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Select by Route:<br>Feed or Water</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        The two should not be confused.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: For Feed</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Binder, enzyme and premix powders are designed to mix evenly.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: For Water</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Acidifiers, liquids and soluble products need clean equipment and exact dilution.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: For Dispatch</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Checks, codes and moisture protection complete the batch.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Mathura need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Mathura, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>For a strong start, poultry farmers in Mathura can use our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> during the first weeks, and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to support faster and healthier weight gain in broilers.</p>
+                <h2>Flock Decisions in the Mathura Belt</h2>
+                <p>Send water for testing before you build the shed and again as seasons change. Ask about pH, hardness, salt and bacteria. A poultry feed supplements manufacturer in Mathura's market can support pH management, but acidifier does not remove dissolved salt.</p>
+                <p>Mustard harvest brings fine dust and rich-smelling cake into the market. Clean the feed room after deliveries, and let a nutritionist set the amount of mustard cake. Birds may tolerate less than a buffalo can.</p>
+                <p>The dry western wind can push shed temperature upwards within an hour. Turn on foggers in short cycles, protect electrical points and raise side curtains before birds begin panting heavily.</p>
+                <p>Local demand can change during fasting and festival periods. Plan pullets, culling and broiler lifting several weeks earlier, and speak with buyers outside the city. Holding finished birds simply because the market is slow adds feed cost and risk.</p>
+                <p>Do not add poultry feed supplements to both feed and water without comparing composition. Repeated salt, vitamins or minerals can become too much.</p>
+                <p>Early-life care is under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, while broilers may be supported through <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>.</p>
+                <p>Dissolve and flush, then inspect. Many farms add cleaning material to the water line but never open its last end. Bring a clear glass and collect what comes out after the shed is empty. Mud, slime or white flakes will tell you whether the job is finished. Repeat until the glass is clean, and follow the chemical's safety directions. Birds should enter only after the line has been rinsed and filled with suitable water. This may be the least fashionable work on the farm, yet every flock drinks its result.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Mathura</li>
+                    <li><i class="fas fa-check-circle"></i> Focused feed and water products</li>
+                    <li><i class="fas fa-check-circle"></i> Help for shell, gut and liver</li>
+                    <li><i class="fas fa-check-circle"></i> Technical details for flock advisers</li>
+                    <li><i class="fas fa-check-circle"></i> Practical farm and mill packs</li>
+                    <li><i class="fas fa-check-circle"></i> Batch checks and clear codes</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Mathura</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Mathura. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Mathura means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Dealers can offer a simple yearly water calendar along with goods. A poultry feed supplements supplier in Mathura should ask for the latest report before suggesting a drinking-water product.</p>
+                <p>Take three samples from the shed: first drinker, last drinker and overhead tank. Poultry feed supplements may be blamed unfairly when all three points give different water.</p>
+                <p>File each water report with the date, tank name and place where the sample was taken. Without these details, a printed number soon loses meaning. Compare the reports after the monsoon and in the driest month. If the source changes, review every product used through the line. A steady record saves the farm from beginning a new argument every time the droppings become loose or an egg shell turns thin. Give one copy to the adviser and hang another near the pump. When a new worker joins, use the reports to explain why the tank must stay covered and why the last drinker matters as much.</p>
+                <p>Related lines for the farm:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For early vitamins and support.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler growth.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For temporary shell support.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For immunity and stress.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants only.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats and cattle nearby.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Mathura, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Feed dealers may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry range under their label</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Mathura</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Mathura for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Mathura keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Hard and brackish water affects farms in many dry countries. A firm that needs a poultry feed supplements exporter in Mathura should request a water report from its importer along with the product list.</p>
+                <p>Ingredients and dose must suit local rules. See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> for preparation.</p>
+                <p>When did you last test the last drinker? <a href="../contact-us.php" title="Contact Us">Send us the report</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Can an acidifier make salty water sweet?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>No. It can lower pH, but it does not remove dissolved salt. Treatment, blending or another source may be needed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>Where should I take a water sample?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>Test the source and the point where birds drink. The difference can reveal a tank or pipeline problem.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can farms ask for a season-wise list?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Mathura, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Mathura, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. A farm needing a poultry feed supplements supplier in Mathura can share flock age, water report and previous problems.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you supply dry-region poultry markets?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Mathura, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, after import approval. Contact us as a poultry feed supplements exporter in Mathura with water and climate details.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Can an acidifier make salty water sweet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "No. It can lower pH, but it does not remove dissolved salt. Treatment, blending or another source may be needed."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "Where should I take a water sample?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "Test the source and the point where birds drink. The difference can reveal a tank or pipeline problem."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can farms ask for a season-wise list?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Mathura, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Mathura, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. A farm needing a poultry feed supplements supplier in Mathura can share flock age, water report and previous problems."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you supply dry-region poultry markets?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Mathura, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, after import approval. Contact us as a poultry feed supplements exporter in Mathura with water and climate details."
       }
     }
   ]

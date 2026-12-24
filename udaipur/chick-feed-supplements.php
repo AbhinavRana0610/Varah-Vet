@@ -1,8 +1,7 @@
-<?php $page_title = "Chick Feed Supplements Manufacturer in Udaipur | Varah";
-  $description = "Looking for chick feed supplements in Udaipur? Varah Healthcare offers third-party manufacturing for strong starts and better flock immunity.";
+<?php $page_title = "Chick Feed Supplier in Udaipur | Varah Healthcare";
+  $description = "Chick feed supplements for Udaipur's Pratapdhan, broiler and layer growers from Varah Healthcare: soluble vitamins, liver and kidney care for chicks.";
   $keyword = "Chick Feed Supplements manufacturer in Udaipur,Chick Feed Supplements supplier in Udaipur,Chick Feed Supplements exporter in Udaipur,Third party manufacturing of chick feed supplements in Udaipur,Private label chick feed supplements in Udaipur";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Udaipur - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Udaipur - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry" title="VARAH Gout and Kidney Acidifier for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Udaipur - VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Chick Feed Supplements Manufacturer in Udaipur</h1>
-                    <p class="vpro-product-subtitle">A Strong Start for Every Chick</p>
+                    <h1 class="vpro-product-title">Chick Feed Manufacturer in Udaipur</h1>
+                    <p class="vpro-product-subtitle">Bright Feathers Begin in a Plain Brooder</p>
 
                     <div class="vpro-product-features">
-                        <p>The first few weeks decide how well a flock performs for the rest of its life. VARAH HEALTHCARE develops early-stage nutrition that helps chicks settle in quickly and grow evenly. As a trusted chick feed supplements manufacturer in Udaipur, we produce water-soluble vitamins, electrolytes, acidifiers and immunity boosters that reduce early mortality and build healthy, uniform flocks.</p>
+                        <p>The Pratapdhan, a colourful dual-purpose bird developed by scientists in this region, has made backyard poultry attractive again. Its chicks still need the same plain things: heat, water, feed and safety. For growers who need a chick feed manufacturer in Udaipur, VARAH HEALTHCARE supplies vitamins, liver and kidney support for early life.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Lower mortality in the first weeks</li>
-                            <li><i class="fas fa-check"></i> Better yolk absorption and gut health</li>
-                            <li><i class="fas fa-check"></i> Even growth and flock uniformity</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity before vaccination</li>
+                            <li><i class="fas fa-check"></i> For backyard, broiler and layer chicks</li>
+                            <li><i class="fas fa-check"></i> Useful for Pratapdhan starter groups</li>
+                            <li><i class="fas fa-check"></i> Vitamin-C for difficult weather</li>
+                            <li><i class="fas fa-check"></i> Easy to prepare in water</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
+                    <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Udaipur - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Udaipur - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Two Futures in One Box</h2>
+                    <p class="vpro-science-desc">A dual-purpose chick has two jobs waiting.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a chick feed supplements manufacturer in Udaipur starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>As a Cockerel</h3>
+                                <p>It needs sound legs and steady muscle without being forced like a broiler.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>As a Pullet</h3>
+                                <p>It needs a strong frame and healthy organs before the first egg.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>As a Backyard Bird</h3>
+                                <p>It must learn to search for food, but only after its feathers and vaccines are ready.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Chick Feed Supplements</h2>
+      <h2>From a Tested Pack<br>to a Clean Drinker</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Both ends of the journey matter.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Our End</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          The blend is weighed, mixed, checked and sealed.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: The Middle</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Shops keep it dry, cool and within date.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Your End</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          The farmer measures it into clean water and uses it on time.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Hatcheries and broiler farmers in Udaipur know that a weak start is hard to recover from later. As an experienced chick feed supplements manufacturer in Udaipur, VARAH HEALTHCARE helps veterinary brands and distributors launch reliable chick care products quickly, without investing in their own plant.</p>
-                <p>The first weeks decide how a flock performs, so our chick products are easy to give through drinking water or feed and come with clear dosage guidance for hatcheries and farms.</p>
-                <p>As chicks grow into broilers or layers in Udaipur, farmers can move on to our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for better weight gain and egg production, and use our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to keep flocks growing at a steady pace.</p>
+                <h2>Early Poultry Care in Udaipur's Hills</h2>
+                <p>A valley shed may be warm at four in the afternoon and cold by four in the morning. Watch the chicks at both hours before deciding that the heater is right. A chick feed manufacturer in Udaipur's market can offer nutrients, but it cannot stand in for that early visit.</p>
+                <p>Backyard chicks are often released too soon because they look lively. Keep them in a protected pen until they are feathered and vaccinated. Mongoose, hawks, snakes and dogs all wake up earlier than their owner.</p>
+                <p>Stone rooms hold heat in summer. Whitewash the outside, shade the roof and create a cross breeze above the chicks. Wet sacks on the outside may help if humidity remains reasonable.</p>
+                <p>Water from a bright, clear hill spring can still carry bacteria. Protect the source from animals, test it when possible and wash every drinker by hand.</p>
+                <p>Give chick feed supplements for the stated period only. Vitamins poured daily without a plan make it harder to understand what the birds truly need.</p>
+                <p>Later care is covered by <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. If you raise broilers, also see <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>.</p>
+                <p>Let every family choose one person as the chicks' guardian. Others may help, but the guardian counts them each morning and evening. Give that person a small notebook, a clean measuring spoon and the phone number of the poultry worker. Mark vaccination dates in advance. If a chick disappears, write down the likely reason while it is fresh in memory. After two months, the notebook will show whether rain, predators, disease or hunger took the most. That answer should guide the next improvement, and it may cost no more than a better basket.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Udaipur</li>
+                    <li><i class="fas fa-check-circle"></i> Good beside simple brooding</li>
+                    <li><i class="fas fa-check-circle"></i> Clear water dosage</li>
+                    <li><i class="fas fa-check-circle"></i> For varied bird types</li>
+                    <li><i class="fas fa-check-circle"></i> Liver and kidney products available</li>
+                    <li><i class="fas fa-check-circle"></i> Made under quality systems</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Supplier in Udaipur</h2>
-                <p>We keep ready stock of our most popular chick care formulas for distributors, veterinary marketing companies, hatcheries and broiler integrators across Udaipur. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your chick feed supplements supplier in Udaipur means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our chick care range works well alongside:</p>
+                <h2>Chick Feed Supplier in Udaipur</h2>
+                <p>Rural poultry projects may hand out chicks in one day, but support is needed for two months. A chick feed supplier in Udaipur should plan products, demonstrations and refill dates before the birds are distributed.</p>
+                <p>Call the first ten families after a week. If several say that the chick feed vitamin smells bad or is finished too soon, check how they are mixing and storing it.</p>
+                <p>Invite one successful family to show its brooder at the next meeting. A basket, lamp, curtain and clean drinker made from ordinary things will encourage others more than an expensive model. Let people touch the bedding and ask what went wrong as well as what succeeded. Then set a refill date together. Projects become stronger when members see that good care is possible in a home very much like their own. Leave a drawing of that brooder behind for those who missed the visit.</p>
+                <p>What comes next:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing and laying flocks.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For hens in lay.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler nutrition.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and stress.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats beside the coop.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle and small stock.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible chick feed supplements supplier in Udaipur, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Hatcheries and rural projects may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a starter pack with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Exporter in Udaipur</h2>
-                <p>Young flocks everywhere face the same risks: transport stress, dehydration and weak immunity in the first weeks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable chick feed supplements exporter in Udaipur for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced chick feed supplements exporter in Udaipur keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Chick Feed Exporter in Udaipur</h2>
+                <p>Colourful village birds are part of rural plans in many parts of Africa and Asia. An agency that needs a chick feed exporter in Udaipur can share the breed, climate and number of families, and we can discuss early-care products.</p>
+                <p>Import approval must come first. See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> for general guidance.</p>
+                <p>What colour are your chicks today? <a href="../contact-us.php" title="Contact Us">Send us a photograph</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which chick feed supplements do you produce?</span>
+                        <span>At what age can backyard chicks go outside?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks.</p>
+                        <p>It depends on feathering, weather, vaccination and predators. Many are kept protected for several weeks before supervised outings.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should chick supplements be started?</span>
+                        <span>Is Pratapdhan fed like a broiler?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks.</p>
+                        <p>No. It is a dual-purpose bird and grows at a different rate. Follow feeding advice given for the breed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can rural projects plan refills?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Udaipur, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Udaipur, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. A project that needs a chick feed supplier in Udaipur can share family numbers and distribution dates.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can you support backyard poultry outside India?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are these supplements safe for day-old chicks?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply chick supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a chick feed supplements exporter in Udaipur, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>This can be discussed if imports are allowed. Contact us as a chick feed exporter in Udaipur with the project plan.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which chick feed supplements do you produce?",
+      "name": "At what age can backyard chicks go outside?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks."
+        "text": "It depends on feathering, weather, vaccination and predators. Many are kept protected for several weeks before supervised outings."
       }
     },
     {
       "@type": "Question",
-      "name": "When should chick supplements be started?",
+      "name": "Is Pratapdhan fed like a broiler?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks."
+        "text": "No. It is a dual-purpose bird and grows at a different rate. Follow feeding advice given for the breed."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can rural projects plan refills?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Udaipur, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Udaipur, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. A project that needs a chick feed supplier in Udaipur can share family numbers and distribution dates."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can you support backyard poultry outside India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are these supplements safe for day-old chicks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply chick supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a chick feed supplements exporter in Udaipur, we provide export-grade packaging and the documentation international buyers need."
+        "text": "This can be discussed if imports are allowed. Contact us as a chick feed exporter in Udaipur with the project plan."
       }
     }
   ]

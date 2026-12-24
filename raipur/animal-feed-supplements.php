@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Raipur | Varah";
-  $description = "Looking for animal feed supplements in Raipur? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Raipur | Varah";
+  $description = "Animal feed supplements for Raipur dairies, paddy-belt farms, goat keepers and poultry sheds from Varah Healthcare, with powders, liquids and gels.";
   $keyword = "Animal feed supplements manufacturer in Raipur,Animal feed supplements supplier in Raipur,Animal feed supplements exporter in Raipur,Third party manufacturing of animal feed supplements in Raipur,Private label animal feed supplements in Raipur,Veterinary feed supplements Raipur";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Raipur - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Raipur</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">For Animals in the Land of Paddy</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Raipur, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Around Raipur, rice decides almost everything: the colour of the fields, the date of a wedding and what a cow eats in March. Straw and bran are plentiful, but they do not make a full diet. For farms and dealers looking for an animal feed supplements manufacturer in Raipur, VARAH HEALTHCARE supplies cattle, goat and poultry products from Saharanpur.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> Useful beside paddy straw and rice bran</li>
+                            <li><i class="fas fa-check"></i> For dairies, goats, hens and broilers</li>
+                            <li><i class="fas fa-check"></i> Hindi label text possible for own brands</li>
+                            <li><i class="fas fa-check"></i> Range for city stockists and rural shops</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What the Rice Belt Gives and Withholds</h2>
+                    <p class="vpro-science-desc">A full godown of straw can still leave an animal short.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Raipur starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>It Gives Bulk</h3>
+                                <p>Paddy straw fills the stomach but has silica, little protein and few minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>It Gives Energy</h3>
+                                <p>Rice bran and polish are useful, though they turn rancid when stored too long.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>It Withholds Balance</h3>
+                                <p>Green fodder, good protein and a mineral source must come from somewhere else.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>From Our Unit<br>to Your Store</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A long road asks for good preparation.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Prepare the Materials</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Inputs are checked before they join the batch.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Prepare the Product</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          The formula is made as a powder, liquid, gel, granule or bolus.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Prepare the Journey</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Tested goods are sealed, coded and packed for safe movement.
         </p>
       </div>
     </div>
@@ -199,15 +198,19 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Raipur need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Raipur, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>For farms in Raipur that need more than basic feed support, our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> fill vitamin and mineral gaps, while our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> keep cattle, goats and sheep productive through every season.</p>
+                <h2>A Sensible Way to Buy in Raipur</h2>
+                <p>Look at the animal after the paddy harvest and again before the rains. The difference shows how well the straw season was managed. An animal feed supplements manufacturer in Raipur's market can help fill gaps, provided that you know whether protein, minerals, digestion or disease is the real problem.</p>
+                <p>The city is a trading centre for the whole state. Goods bought here may travel to Durg, Bilaspur, Dhamtari, Mahasamund or Bastar. Think about the last village on that road. Will the pack still be dry, readable and affordable when it arrives?</p>
+                <p>Free grazing after harvest is an old custom. It saves fodder, but it also mixes herds and spreads disease. Vaccinate before that season, check animals each evening and keep sick ones at home.</p>
+                <p>Farm families often receive most of their cash after selling paddy. Shops that plan stock for those weeks, and offer smaller packs in the lean months, serve people better than those that push large buckets all year.</p>
+                <p>For milk visit <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for goats <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and for sheds <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>.</p>
+                <p>Use the festival and wedding calendar as well. Goats, hens and milk are sold faster in certain weeks, and families may forget routine care while guests are at home. Ask one person to stay responsible for feed, water and medicines during these days. Prepare measured portions in advance. Small acts of organisation can prevent the common story in which an animal falls ill just when everyone was too busy to look.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Raipur</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Products for several farm animals</li>
+                    <li><i class="fas fa-check-circle"></i> Batch testing and coding</li>
+                    <li><i class="fas fa-check-circle"></i> Moisture-proof, tamper-evident packs</li>
+                    <li><i class="fas fa-check-circle"></i> Quotation in writing</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +222,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Raipur</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Raipur. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Raipur means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>A stockist in the capital can reach a very wide rural market, but only with a sensible list. When choosing an animal feed supplements supplier in Raipur, ask which products suit paddy-belt cattle, which suit goats and which belong mainly with poultry farms.</p>
+                <p>Train one person at each rural counter before sending a second carton. Animal feed supplements sell slowly when nobody nearby can explain them, however good the discount may be.</p>
+                <p>Write down which village each regular customer comes from. After a few months, you may discover that one road brings goat keepers and another brings dairies. Arrange stock, leaflets and visits accordingly. This quiet knowledge is difficult for a distant competitor to copy, and it makes every carton you send more useful to the people who open it.</p>
+                <p>Stock that matches local farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle and goats on straw.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For digestion, gas and small stock.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For milk and shell support.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For broiler and layer units.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For calving, energy and fertility.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For blood, liver and vitamins.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Raipur, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Distributors who want their own name on the shelf can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">branded contract production</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +245,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Raipur</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Raipur for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Raipur keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Raipur's traders handle rice, steel and forest goods for buyers far away. A firm that needs an animal feed supplements exporter in Raipur can explore farm products with the same care over weight, route and payment.</p>
+                <p>Being far from the sea makes planning more important. The basic stages are given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Tell us your town, animals and quantity. <a href="../contact-us.php" title="Contact Us">Send your enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Is there a VARAH factory in Raipur?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>No. Our plant is at Pilkhani in Saharanpur, Uttar Pradesh. Goods for Chhattisgarh are sent according to the agreed order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>What do cattle on paddy straw usually need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>They need some green fodder, a protein source and minerals. Supplements should be chosen after these basics have been checked.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can stockists in other towns contact you?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Raipur, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Raipur, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. Whether you are in Bilaspur or Durg, or want an animal feed supplements supplier in Raipur, send your address and product list.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>Can a rice exporter add these goods?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Raipur, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>It may, after checking registrations and the importer's permission. Contact us as an animal feed supplements exporter in Raipur with the country.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Is there a VARAH factory in Raipur?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "No. Our plant is at Pilkhani in Saharanpur, Uttar Pradesh. Goods for Chhattisgarh are sent according to the agreed order."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "What do cattle on paddy straw usually need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "They need some green fodder, a protein source and minerals. Supplements should be chosen after these basics have been checked."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can stockists in other towns contact you?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Raipur, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Raipur, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. Whether you are in Bilaspur or Durg, or want an animal feed supplements supplier in Raipur, send your address and product list."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "Can a rice exporter add these goods?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Raipur, we provide export-grade packaging and the documentation international buyers need."
+        "text": "It may, after checking registrations and the importer's permission. Contact us as an animal feed supplements exporter in Raipur with the country."
       }
     }
   ]

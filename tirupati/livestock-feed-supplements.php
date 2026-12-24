@@ -1,8 +1,7 @@
-<?php $page_title = "Livestock Feed Supplements Manufacturer in Tirupati | Varah";
-  $description = "Looking for livestock feed supplements in Tirupati? Varah Healthcare offers reliable third-party manufacturing for cattle, goats, sheep and pigs.";
+<?php $page_title = "Livestock Feed Supplement Supplier in Tirupati | Varah";
+  $description = "Livestock feed supplement range for Nellore sheep, goats, cattle and buffaloes near Tirupati from Varah Healthcare: rumen, bloat, iron and stress.";
   $keyword = "Livestock Feed Supplements manufacturer in Tirupati,Livestock Feed Supplements supplier in Tirupati,Livestock Feed Supplements exporter in Tirupati,Third party manufacturing of livestock feed supplements in Tirupati,Private label livestock feed supplements in Tirupati";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Tirupati - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Tirupati - VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Tirupati - VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in Tirupati</h1>
-                    <p class="vpro-product-subtitle">Everyday Nutrition for Healthier, More Productive Livestock</p>
+                    <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Tirupati</h1>
+                    <p class="vpro-product-subtitle">For Tall Sheep and Long, Dry Paths</p>
 
                     <div class="vpro-product-features">
-                        <p>Cattle, buffaloes, goats, sheep and pigs all need balanced nutrition to stay healthy and productive. VARAH HEALTHCARE develops supplements for every type of livestock. As a trusted livestock feed supplements manufacturer in Tirupati, we produce calcium granules, mineral, vitamin and digestive formulas that support growth, fertility, milk yield and resistance to disease across the herd.</p>
+                        <p>A Nellore sheep walks with its head high, as if inspecting the field before agreeing to eat there. After harvest, it may cross miles of stubble with hundreds of companions. For shepherds, dairies and shops that need a livestock feed supplement manufacturer in Tirupati, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better growth and body condition</li>
-                            <li><i class="fas fa-check"></i> Improved fertility and reproduction</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Healthier digestion and feed use</li>
+                            <li><i class="fas fa-check"></i> For Nellore sheep and local goats</li>
+                            <li><i class="fas fa-check"></i> For cattle and buffaloes on mixed fodder</li>
+                            <li><i class="fas fa-check"></i> Help during sudden feed changes</li>
+                            <li><i class="fas fa-check"></i> Compact digestive and bloat products</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
+                    <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Tirupati - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Tirupati - VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">After Harvest, the Field Is Not Empty</h2>
+                    <p class="vpro-science-desc">It may contain food, danger or both.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a livestock feed supplements manufacturer in Tirupati starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Good Leaves</h3>
+                                <p>Clean groundnut haulms and suitable crop residue can feed a flock.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Hidden Grain</h3>
+                                <p>A spilled heap may cause severe acidosis in one hungry animal.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Unknown Spray</h3>
+                                <p>Recent farm chemicals can make an attractive field unsafe.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Livestock Feed Supplements</h2>
+      <h2>Useful Products<br>for Moving Animals</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        The shepherd's bag has no space for confusion.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Clear Purpose</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Digestion, bloat, blood, bones or stress is identified.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Clear Quantity</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Sheep, goats and cattle have separate directions.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Clear Condition</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          The code, seal and storage are checked before travel.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock owners in Tirupati, from smallholders to large farms, need dependable supplements they can trust season after season. As an experienced livestock feed supplements manufacturer in Tirupati, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Every livestock product comes with clear dosage guidance for cattle, buffaloes, sheep and goats, so farmers give the right amount and see steady results in growth, fertility and productivity.</p>
-                <p>Many farms in Tirupati keep both meat and milk animals, so buyers often order our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> along with this range to cover every animal in the herd.</p>
+                <h2>Livestock Care in the Tirupati Region</h2>
+                <p>Talk to the field owner before the flock enters. Ask about last spray, stored grain, open wells and electric wire. A livestock feed supplement manufacturer in Tirupati's market can support the rumen, but it cannot undo a poisoning caused by one unasked question.</p>
+                <p>Tall sheep need energy for walking and shade during the hottest hours. Rest near clean water, inspect feet and avoid pushing them because the next field still looks far away. Lameness soon reduces both grazing and price.</p>
+                <p>When the monsoon reaches the eastern side, wet pasture can raise the risk of worms and foot problems. Move to higher land, test dung and vaccinate early. Do not wait until several lambs have become weak.</p>
+                <p>Goats fed kitchen rice or fruit waste in large amounts may develop digestive trouble. Keep those foods limited, fresh and separate from plastic. Offer browse and dry fodder first.</p>
+                <p>A livestock feed supplement given before transport should not be used to hide overcrowding. Plan water, ventilation and a cooler departure.</p>
+                <p>Daily minerals are under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Weak animals may need <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and milk-producing does may need <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>.</p>
+                <p>Give the last helper in the walking group an important job: count the sheep that stop. One may have a thorn, another may be heavily pregnant and a third may simply be too hot. The front of the flock will never tell you this. Rest for a few minutes, offer water and look at the animals together. Record who fell behind at the evening count. If the same sheep stops again, keep it separate for examination. A strong flock is not one that hides weakness; it is one whose shepherd notices it in time.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Tirupati</li>
+                    <li><i class="fas fa-check-circle"></i> Suited to grazing and stall feeding</li>
+                    <li><i class="fas fa-check-circle"></i> Digestive herbs, enzymes and live yeast</li>
+                    <li><i class="fas fa-check-circle"></i> Anti Bloat in 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> For sheep, goats and larger animals</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Supplier in Tirupati</h2>
-                <p>We keep ready stock of our most popular livestock formulas for distributors, veterinary marketing companies, cooperatives and large farms across Tirupati. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your livestock feed supplements supplier in Tirupati means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our livestock range works well alongside:</p>
+                <h2>Livestock Feed Supplement Supplier in Tirupati</h2>
+                <p>Sheep traders may meet at a market before dawn and leave before shops open. A livestock feed supplement supplier in Tirupati should prepare orders the previous day and show the use when people have time to listen.</p>
+                <p>Offer a cloth pouch or closed box for livestock feed supplement packs carried on foot. Heat, sweat and a leaking water bottle can damage goods before the flock returns.</p>
+                <p>Prepare a short spoken message for shepherds who do not read easily. It should mention the animal, purpose, amount and emergency sign in the same order every time. Ask the listener to repeat it while holding the correct measure. This takes less than a minute, but it is far safer than handing over a folded leaflet and assuming that somebody on the road will read it. The best instruction is the one that remains after the market has gone quiet.</p>
+                <p>For the same walking herd:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily bones, feet and breeding.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For ewes and does in milk.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows at home.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For cattle calves.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds near the house.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible livestock feed supplements supplier in Tirupati, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Sheep-farm suppliers can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a clear, travel-friendly brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Exporter in Tirupati</h2>
-                <p>Livestock farmers in many countries face the same challenges: poor fodder quality, mineral gaps and disease pressure. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable livestock feed supplements exporter in Tirupati for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced livestock feed supplements exporter in Tirupati keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Livestock Feed Supplement Exporter in Tirupati</h2>
+                <p>Tall hair sheep suit warm conditions and draw interest in several dry countries. If you need a livestock feed supplement exporter in Tirupati, share actual body weight and walking conditions with the enquiry.</p>
+                <p>Live animals and feed products follow different export rules. Read <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> for the feed side.</p>
+                <p>Which field will your flock enter next? <a href="../contact-us.php" title="Contact Us">Check the questions with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which livestock feed supplements do you produce?</span>
+                        <span>What should I ask before grazing a harvested field?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs.</p>
+                        <p>Ask about spray dates, spilled grain, open wells, wire and permission from the owner. Keep the flock out if the answer is uncertain.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one supplement be used for all livestock?</span>
+                        <span>Why do sheep become lame after rain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species.</p>
+                        <p>Soft, wet feet can injure easily or become infected. Dry ground, trimming and veterinary treatment may be needed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can traders collect orders before market day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Tirupati, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Tirupati, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. A trader needing a livestock feed supplement supplier in Tirupati can arrange products and timing early.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you handle live-sheep exports?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>How long do your supplements stay fresh?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply livestock supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a livestock feed supplements exporter in Tirupati, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>No, our enquiry is for feed supplements. Contact us as a livestock feed supplement exporter in Tirupati for permitted products.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which livestock feed supplements do you produce?",
+      "name": "What should I ask before grazing a harvested field?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs."
+        "text": "Ask about spray dates, spilled grain, open wells, wire and permission from the owner. Keep the flock out if the answer is uncertain."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one supplement be used for all livestock?",
+      "name": "Why do sheep become lame after rain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species."
+        "text": "Soft, wet feet can injure easily or become infected. Dry ground, trimming and veterinary treatment may be needed."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can traders collect orders before market day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Tirupati, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Tirupati, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. A trader needing a livestock feed supplement supplier in Tirupati can arrange products and timing early."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you handle live-sheep exports?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long do your supplements stay fresh?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply livestock supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a livestock feed supplements exporter in Tirupati, we provide export-grade packaging and the documentation international buyers need."
+        "text": "No, our enquiry is for feed supplements. Contact us as a livestock feed supplement exporter in Tirupati for permitted products."
       }
     }
   ]

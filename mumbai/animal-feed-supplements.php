@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Mumbai | Varah";
-  $description = "Looking for animal feed supplements in Mumbai? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Mumbai | Varah Healthcare";
+  $description = "Animal feed supplements for Mumbai traders, vet companies, tabelas and exporters from Varah Healthcare. Dairy and poultry range, own label, bulk packs.";
   $keyword = "Animal feed supplements manufacturer in Mumbai,Animal feed supplements supplier in Mumbai,Animal feed supplements exporter in Mumbai,Third party manufacturing of animal feed supplements in Mumbai,Private label animal feed supplements in Mumbai,Veterinary feed supplements Mumbai";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Mumbai - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Mumbai</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">Sourcing for the City That Sells to Everyone</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Mumbai, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Mumbai may have few farms, but it has head offices, importers' agents, veterinary companies and buffalo tabelas that have supplied milk for generations. Each buys for a different reason. If you are looking for an animal feed supplements manufacturer in Mumbai, VARAH HEALTHCARE can support all of them with products made at its plant in Saharanpur, Uttar Pradesh.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For traders, brands and dairies</li>
+                            <li><i class="fas fa-check"></i> Liquids, powders, gels and boluses</li>
+                            <li><i class="fas fa-check"></i> Own-label production available</li>
+                            <li><i class="fas fa-check"></i> Support for overseas orders</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Who Buys in Mumbai, and Why</h2>
+                    <p class="vpro-science-desc">The same product can be right for three buyers and still need three different offers.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Mumbai starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>The Marketing Company</h3>
+                                <p>Needs dependable production, a clear formula and packing that carries its brand.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>The Merchant Exporter</h3>
+                                <p>Needs composition, suitable labels, strong cartons and documents that agree.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>The Dairy Owner</h3>
+                                <p>Needs calcium, energy and minerals that arrive on time and suit buffaloes in full milk.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>A Process You Can<br>Explain to Your Client</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        City buyers often answer to someone else. Clear steps make that easier.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Inputs</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Materials are checked before use, according to the product being made.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Production</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          The approved formula is followed for each batch and dosage form.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Release</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Quality checks, coding and moisture-proof packing complete the work.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Mumbai need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Mumbai, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Distributors in Mumbai often stock our feed range alongside our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving their customers one trusted source for complete farm animal nutrition.</p>
+                <h2>Buying Well From a Distance</h2>
+                <p>Our plant is in the north, and we say so at the beginning. An animal feed supplements manufacturer in Mumbai's market should be judged by the quality of information as much as by location. Ask for composition, samples, packing details and a written timeline. If those are clear, distance becomes a matter of planning.</p>
+                <p>Warehouse space in the city is expensive. Many companies store goods around Bhiwandi or Navi Mumbai and keep only samples at the office. Plan pack sizes, pallet height and reorder dates with this in mind. Dense powders use space better than liquids, and slow items should not occupy costly shelves for months.</p>
+                <p>Coastal air is humid for much of the year. Keep cartons on pallets, close opened packs and avoid storing goods near a loading door in July. Ask the transporter to use a covered vehicle, and inspect the cartons before you sign the receipt.</p>
+                <p>Decision makers in large firms change jobs, and knowledge leaves with them. Maintain one folder for each product with composition, approved artwork, purchase history and customer feedback. A new colleague will then continue smoothly, and mistakes will not be repeated.</p>
+                <p>Dairy buyers can start with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Trading firms may prefer <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Whatever your role, begin with a narrow list. Animal feed supplements are easier to sell when your own team can explain each one without opening a file.</p>
+                <p>Do not let the head office guess what the field needs. Ask three sales officers to spend a day each in a shed, a feed shop and a veterinary clinic, then compare their notes. One may report that packs are too large, another that the dose is hard to read, and the third that customers want a product you already sell under a confusing name. These observations cost only travel money. Put them in the next purchase brief and share them with the producer. Decisions made this way are easier to defend in a meeting, and they reach the farmer as a better pack, a clearer label and a more sensible price. Repeat the exercise twice a year, because fodder, weather and competition keep changing.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Mumbai</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Broad dairy and poultry catalogues</li>
+                    <li><i class="fas fa-check-circle"></i> Custom formulas on request</li>
+                    <li><i class="fas fa-check-circle"></i> Label design support</li>
+                    <li><i class="fas fa-check-circle"></i> Clear quotation and timeline</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,18 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Mumbai</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Mumbai. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Mumbai means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Business here moves by phone, message and quick meetings. A company that needs an animal feed supplements supplier in Mumbai will save time by sending one complete enquiry with product, pack, quantity, delivery point and purpose.</p>
+                <p>If you sell in several states, tell us the final destinations too. Direct dispatch to regional stores may be more practical than bringing all animal feed supplements into the city and sending them out again.</p>
+                <p>Popular lines by buyer type:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For tabelas and dairy dealers.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For integrators and feed companies.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For veterinary marketing firms.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cooperatives and distributors.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goat and mixed-farm markets.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler and calf care.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Mumbai, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Firms that want their own identity on the pack can choose <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">third-party manufacturing</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +245,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Mumbai</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Mumbai for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Mumbai keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Few cities understand export as well as this one. If your office needs an animal feed supplements exporter in Mumbai, we can provide products, samples and technical details for your overseas customer.</p>
+                <p>Goods for shipment can be planned towards the western ports, with inland time included. We will need the destination, product and packing requirement first.</p>
+                <p>Tell us which type of buyer you are. <a href="../contact-us.php" title="Contact Us">Send your enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Is your manufacturing unit in Mumbai?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>No. It is in Pilkhani, Saharanpur, Uttar Pradesh. We serve Mumbai buyers from there and confirm transport details with the order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Can goods go directly to another state?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Yes, direct dispatch can be discussed. Share the delivery address and invoice details when you request a quotation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you supply veterinary companies?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Mumbai, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Mumbai, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. Firms that need an animal feed supplements supplier in Mumbai can choose from the VARAH range or discuss own-label products.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>Can a merchant exporter request samples?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Mumbai, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. Contact us as an animal feed supplements exporter in Mumbai with your buyer's country, product and pack requirement.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Is your manufacturing unit in Mumbai?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "No. It is in Pilkhani, Saharanpur, Uttar Pradesh. We serve Mumbai buyers from there and confirm transport details with the order."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Can goods go directly to another state?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Yes, direct dispatch can be discussed. Share the delivery address and invoice details when you request a quotation."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you supply veterinary companies?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Mumbai, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Mumbai, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. Firms that need an animal feed supplements supplier in Mumbai can choose from the VARAH range or discuss own-label products."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "Can a merchant exporter request samples?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Mumbai, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. Contact us as an animal feed supplements exporter in Mumbai with your buyer's country, product and pack requirement."
       }
     }
   ]

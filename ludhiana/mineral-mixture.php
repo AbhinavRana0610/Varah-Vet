@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Ludhiana | Varah";
-  $description = "Looking for mineral mixture in Ludhiana? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Ludhiana | Varah Healthcare";
+  $description = "Mineral mixture for Ludhiana cows, buffaloes, Beetal goats and heifers from Varah Healthcare. Calcium, phosphorus, zinc and vitamins per kg shown.";
   $keyword = "Mineral Mixture manufacturer in Ludhiana,Mineral Mixture supplier in Ludhiana,Mineral Mixture exporter in Ludhiana,Third party manufacturing of mineral mixture in Ludhiana,Private label mineral mixture in Ludhiana";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Ludhiana - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Ludhiana - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Ludhiana - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Ludhiana</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">Count the Minerals Already in the Mixer</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Ludhiana, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>In Ludhiana, the question is not always whether a cow receives minerals. Sometimes she receives them from the concentrate, the silage additive, a premix and a generous neighbour, all on the same day. For farms that need a mineral mixture manufacturer in Ludhiana, VARAH HEALTHCARE supplies a clearly stated powder that can be checked against the full ration.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> For herds that need added minerals</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium and 12.75% phosphorus</li>
+                            <li><i class="fas fa-check"></i> 9000 mg zinc in each kilogram</li>
+                            <li><i class="fas fa-check"></i> Useful for dry cows, heifers and small farms</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Ludhiana - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Ludhiana - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Too Little, Enough, Too Much</h2>
+                    <p class="vpro-science-desc">Good feeding lives in the middle.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Ludhiana starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Too Little</h3>
+                                <p>Weak heat, poor hooves, low appetite or bone trouble may appear.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Enough</h3>
+                                <p>Nothing dramatic happens, which is exactly the purpose.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Too Much</h3>
+                                <p>One element can block another, and some can become harmful.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>Read, Add Up,<br>Then Mix</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A calculator is part of mineral feeding.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Read</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Collect every feed and premix label used that day.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Add Up</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Calculate calcium, phosphorus and trace elements per animal.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Mix</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Fill only the real gap, with a weighed quantity and even blending.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Ludhiana increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Ludhiana, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>Minerals work best with the right support. Along with this product, buyers in Ludhiana choose our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> to help prevent milk fever and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> to keep the whole herd healthy.</p>
+                <h2>Mineral Decisions on Punjab's Intensive Farms</h2>
+                <p>If your concentrate is already complete, another full dose may be unnecessary. If you mix your own feed, minerals may be essential. A mineral mixture manufacturer in Ludhiana's market should provide the composition that lets your nutritionist decide.</p>
+                <p>Where the ration needs it, cows and buffaloes are given 40 to 50 grams daily, while goats, sheep and calves receive 20 to 25 grams. Follow the total diet and professional advice, especially for a herd on several additives.</p>
+                <p>Dry cows deserve a separate calculation. Too much calcium before calving can cause trouble, so do not pour the milking-cow recipe into their trough simply because it is ready.</p>
+                <p>Mixer wagons need time and the right loading order. Place small powders with a carrier, then check samples from both ends of the feed line.</p>
+                <p>Store mineral mixture off the floor and use the oldest bag first. Irrigation leaks can damage a pallet without making a sound.</p>
+                <p>Animals in early milk may need <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> under advice. For energy, breeding and udder health visit <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>.</p>
+                <p>Draw the ration as a set of coloured boxes, with one box for silage, green fodder, straw, concentrate, premix and extra powder. Write the minerals supplied by each. Leave unknown values blank instead of guessing. The empty boxes will tell you which label, test or phone call is needed. When the picture is complete, everyone can see whether another scoop makes sense. Place an updated copy near the mixer and remove the old one. Visual arithmetic is useful on a busy farm, especially when several people speak different languages.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Ludhiana</li>
+                    <li><i class="fas fa-check-circle"></i> Stated values for ration calculation</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins and lactobacillus included</li>
+                    <li><i class="fas fa-check-circle"></i> Useful for home-mixed diets</li>
+                    <li><i class="fas fa-check-circle"></i> 1, 2, 5, 10 and 20 kg options</li>
+                    <li><i class="fas fa-check-circle"></i> Tamper-evident, moisture-proof packing</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Ludhiana</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Ludhiana. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Ludhiana means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Feed advisers and dealers can work together by keeping one ration sheet for every regular farm. A mineral mixture supplier in Ludhiana should review that sheet and accept a smaller sale when less is needed.</p>
+                <p>Small farms without a premix need simple help. Show them the mineral mixture quantity in their own scoop and let them write it on the bucket.</p>
+                <p>Invite farms to bring one difficult label each month for a short group reading. Cover the brand name and discuss only what the composition says, what remains unclear and which animal it suits. People will soon recognise units, inclusion and duplication without feeling that they are being tested. The habit is useful even when they buy another product. An informed market leaves less room for empty claims and more room for companies that state their values openly. In the end, cows benefit from that kind of competition more than they benefit from louder advertising.</p>
+                <p>Look elsewhere when the gap is different:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For fresh cows under a proper plan.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For energy, uterus and heat.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and goat digestion.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron and vitamins after diagnosis.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks with a separate premix.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Ludhiana, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Feed mills and dairy firms can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">minerals packed under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Ludhiana</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Ludhiana for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Ludhiana keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Modern farms overseas often send a detailed specification instead of a simple product name. A company needing a mineral mixture exporter in Ludhiana can use that document to compare elements, limits and daily intake.</p>
+                <p>Ask the importer about law and label too. <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">Export services</a> explains how the work continues.</p>
+                <p>How many mineral sources are in your mixer today? <a href="../contact-us.php" title="Contact Us">Count them and send the labels</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Can cows receive too many minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>Yes. Excess can disturb absorption or become toxic. Add up all sources before giving another product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>Do dry cows need the same minerals as milking cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>No. They need a separate balance, especially during the last weeks before calving. Ask a nutritionist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can feed advisers receive composition details?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Ludhiana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Ludhiana, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. An adviser checking a mineral mixture supplier in Ludhiana can request values and calculate the real ration gap.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can you review a foreign mineral specification?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Ludhiana, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, we can discuss it. Contact us as a mineral mixture exporter in Ludhiana with animal, intake and legal limits.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Can cows receive too many minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "Yes. Excess can disturb absorption or become toxic. Add up all sources before giving another product."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "Do dry cows need the same minerals as milking cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "No. They need a separate balance, especially during the last weeks before calving. Ask a nutritionist."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can feed advisers receive composition details?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Ludhiana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Ludhiana, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. An adviser checking a mineral mixture supplier in Ludhiana can request values and calculate the real ration gap."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can you review a foreign mineral specification?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Ludhiana, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, we can discuss it. Contact us as a mineral mixture exporter in Ludhiana with animal, intake and legal limits."
       }
     }
   ]

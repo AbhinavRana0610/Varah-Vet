@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Punjab | Varah";
-  $description = "Looking for animal feed supplements in Punjab? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Punjab | Varah Healthcare";
+  $description = "Animal feed supplements for Punjab's crossbred dairies, buffalo sheds and poultry farms. Varah Healthcare supplies dealers and vet brands by road.";
   $keyword = "Animal feed supplements manufacturer in Punjab,Animal feed supplements supplier in Punjab,Animal feed supplements exporter in Punjab,Third party manufacturing of animal feed supplements in Punjab,Private label animal feed supplements in Punjab,Veterinary feed supplements Punjab";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Punjab - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Punjab</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">Inputs for a State That Farms Professionally</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Punjab, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Punjab's farmers measure everything: acres, quintals, litres and margins. They expect the same precision from a supplement. If you are searching for an animal feed supplements manufacturer in Punjab, VARAH HEALTHCARE serves the state from Saharanpur with a broad range for crossbred cows, buffaloes, goats, horses and poultry, supported by clear composition and batch-wise testing.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> Products for commercial and family farms</li>
+                            <li><i class="fas fa-check"></i> Composition stated on the product</li>
+                            <li><i class="fas fa-check"></i> Dairy, poultry and equine options</li>
+                            <li><i class="fas fa-check"></i> Supply to dealers, brands and larger farms</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What Punjab's Buyers Ask For</h2>
+                    <p class="vpro-science-desc">Farms here vary in scale, but the questions are usually direct. We prepare for three of them.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Punjab starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>What Is in It?</h3>
+                                <p>Our catalogues list the composition of the products, so you can compare them line by line with others.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>What Will It Cost Per Animal?</h3>
+                                <p>Work out the daily quantity and number of days. That figure is more honest than the price on the pack.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Will It Be Available?</h3>
+                                <p>Tell us your monthly requirement early, so quantity and delivery schedule can be planned.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Discipline in<br>Every Batch</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A professional farm deserves inputs that are produced with equal care.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Verify Materials</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Minerals, vitamins and herbs are checked before they are accepted for production.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Hold the Formula</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Quantities and process are controlled so the product remains consistent over time.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Record and Release</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Finished goods are tested, coded, packed and then cleared for dispatch.
         </p>
       </div>
     </div>
@@ -199,15 +198,19 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Punjab need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Punjab, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Many buyers in Punjab combine our range with targeted <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and amino acid support, and with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> made for the daily needs of cattle, goats and sheep, so every animal on the farm gets complete care.</p>
+                <h2>Choosing a Partner for the Punjab Market</h2>
+                <p>Competition is intense in Ludhiana, Jalandhar and Moga, where dozens of brands visit the same shops. A dealer does not need another me-too label. An animal feed supplements manufacturer in Punjab's market has to offer dependable supply, sensible advice and products that farmers reorder without a scheme.</p>
+                <p>Farmers read, travel and attend dairy shows. Many follow the advice of the veterinary university in Ludhiana, which has made mineral feeding, silage and clean milking familiar terms. Speak to them with facts and they will listen. Exaggerate, and they will remember that too.</p>
+                <p>Land is expensive and fodder area is limited, so herds are fed intensively on silage, green maize, berseem and concentrate. Such rations push yields higher, and they also raise the risk of acidosis, mastitis and lameness. Animal feed supplements should therefore be chosen by problem and by stage of production.</p>
+                <p>Many families have relatives abroad and compare practices with farms in Canada or Italy. That curiosity is healthy, though advice from a cold country may not fit a June afternoon in Bathinda. Local trial and local records should decide.</p>
+                <p>Dairy owners should visit <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Poultry farms can go directly to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>.</p>
+                <p>Labour is another part of the equation. Many sheds are run by hired workers who change from season to season, and written English directions may not help them. Colour-coded tubs, a wall chart with pictures and a fixed scoop for each product reduce mistakes. Spend ten minutes explaining the routine to every new worker, then check the tubs once a week. Correct use protects the money already invested in the product.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Punjab</li>
+                    <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
+                    <li><i class="fas fa-check-circle"></i> Formulation team in-house</li>
+                    <li><i class="fas fa-check-circle"></i> Batch code on goods</li>
+                    <li><i class="fas fa-check-circle"></i> Large and small packs</li>
+                    <li><i class="fas fa-check-circle"></i> Private label for local companies</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +222,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Punjab</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Punjab. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Punjab means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Shops near milk plants, grain markets and veterinary hospitals see the most traffic. An animal feed supplements supplier in Punjab should place stock there first, then expand to village counters once demand is steady.</p>
+                <p>Offer farmers a simple comparison sheet with strength, daily dose and cost for each day. It takes an hour to prepare and answers half the questions at the counter. Avoid criticising competing brands, and let the numbers speak.</p>
+                <p>Payments follow the wheat and paddy seasons, although dairy income arrives every ten or fifteen days. Dairy customers therefore help keep animal feed supplements moving through the whole year.</p>
+                <p>Categories to stock from the start:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For transition, energy and udder care.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For high-yielding cows and buffaloes.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For intensive rations.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layer and broiler units.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For liver, vitamins and stress.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves and meat birds.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Punjab, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Local firms that want their own range can use our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label option</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +245,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Punjab</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Punjab for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Punjab keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Punjab exports bicycles, hosiery, hand tools and rice, and its business families have contacts on every continent. Those who need an animal feed supplements exporter in Punjab can add livestock products to that network with our support.</p>
+                <p>The process begins with samples and ends with goods packed for the destination. Details are given on the <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> page.</p>
+                <p>Tell us what you sell now and what customers still ask for. <a href="../contact-us.php" title="Contact Us">Write to VARAH</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>From where do you supply Punjab?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>From our plant in Saharanpur, Uttar Pradesh. Goods travel by road, and transport details are confirmed with each order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Can a large dairy buy directly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Yes, larger farms can contact us with herd size and requirement, and we will explain the options.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you appoint dealers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Punjab, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Punjab, we plan every delivery so your stock reaches you on time.</p>
+                        <p>If you want to become or find an animal feed supplements supplier in Punjab, contact us with your town, experience and present product lines.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>Can you support overseas family businesses?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Punjab, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. As an animal feed supplements exporter in Punjab's trade network, we can discuss products for importers in other countries.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "From where do you supply Punjab?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "From our plant in Saharanpur, Uttar Pradesh. Goods travel by road, and transport details are confirmed with each order."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Can a large dairy buy directly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Yes, larger farms can contact us with herd size and requirement, and we will explain the options."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you appoint dealers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Punjab, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Punjab, we plan every delivery so your stock reaches you on time."
+        "text": "If you want to become or find an animal feed supplements supplier in Punjab, contact us with your town, experience and present product lines."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "Can you support overseas family businesses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Punjab, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. As an animal feed supplements exporter in Punjab's trade network, we can discuss products for importers in other countries."
       }
     }
   ]

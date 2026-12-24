@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Ayodhya | Varah";
-  $description = "Looking for calcium liquid in Ayodhya? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Supplier in Ayodhya | Varah Healthcare";
+  $description = "Calcium liquid for Ayodhya buffaloes, cows, goats and layer farms from Varah Healthcare. Calcium Gold and Xtrapower with D3, from 500 ml to 20 litre.";
   $keyword = "Calcium Liquid manufacturer in Ayodhya,Calcium Liquid supplier in Ayodhya,Calcium Liquid exporter in Ayodhya,Third party manufacturing of calcium liquid in Ayodhya,Private label calcium liquid in Ayodhya";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Ayodhya - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Ayodhya - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Ayodhya - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Ayodhya</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">For Mothers That Feed Homes and Halwais</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Ayodhya, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>Before curd sets and before khoya thickens, a buffalo has already paid for the milk with calcium from her own body. She deserves to have it returned. For owners and shops that need a calcium liquid manufacturer in Ayodhya, VARAH HEALTHCARE supplies Calcium Gold, Calcium Xtrapower and gels to support producing animals.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For buffaloes and cows in fresh milk</li>
+                            <li><i class="fas fa-check"></i> Calcium with phosphorus and vitamins</li>
+                            <li><i class="fas fa-check"></i> A higher and a standard strength</li>
+                            <li><i class="fas fa-check"></i> Goat and poultry quantities as well</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Ayodhya - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Ayodhya - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">The Debt Hidden in a Pail</h2>
+                    <p class="vpro-science-desc">Milk is paid for daily, whether the owner notices or not.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Ayodhya starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>What Goes Out</h3>
+                                <p>Every litre of milk contains calcium that must come from somewhere.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>What Comes In</h3>
+                                <p>Straw and grass replace only part of it for a high-yielding animal.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>What Is Borrowed</h3>
+                                <p>The difference is taken from bone, and repeated borrowing leaves her weak.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Clear Weight,<br>Clear Volume</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Two numbers prevent many mistakes.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Milligrams in 100 ml</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Calcium Gold carries 6000 and Xtrapower 3000.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Millilitres in a Dose</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          The directions are stated for the type of animal.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Marks on Every Pack</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Code, date and storage advice are checked before dispatch.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Ayodhya rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Ayodhya, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>For complete care of high-yielding cows in Ayodhya, buyers pair this product with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> during lactation and a daily <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to keep calcium and phosphorus in the right balance.</p>
+                <h2>Proper Use in Village Dairies</h2>
+                <p>Neighbours often advise a new mother buffalo's owner, and each suggests a different amount. Follow the label and your veterinarian. A calcium liquid manufacturer in Ayodhya's market can provide a measured product, but five loving opinions can still produce a wrong dose.</p>
+                <p>Some families stop feeding concentrate for several days after calving because they fear indigestion. Offer light, fresh, balanced feed in small meals instead. Her appetite and calcium balance both suffer when she is left with straw alone.</p>
+                <p>River-side sheds stay cool and damp in winter. Raise a dry sleeping place and keep her chest and udder out of the mud. A weak buffalo that lies on a cold floor may find it harder to rise the next morning.</p>
+                <p>If she is already lying flat, breathing noisily or not swallowing, do not pour anything into her mouth. Turn her gently onto her chest, support her and call the veterinarian.</p>
+                <p>Homes that sell curd can keep a simple record of calving date, milk, dose days and breeding. Calcium liquid then becomes part of a plan and not just an expense remembered at festival time.</p>
+                <p>For everyday support see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. The rest of the calving kit is described in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>.</p>
+                <p>Decide who will stay awake on the first night after calving. Keep a lamp, dry cloth, clean water, measuring cup and phone together, and tell visitors to come in the morning. A new mother needs quiet more than congratulations. Check ears, breathing, dung and interest in the calf at regular intervals. Write down any medicine or calcium already given. If the veterinarian is called, this small note prevents repetition and helps treatment begin quickly. By sunrise, one careful person may have done more than a crowded courtyard.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Ayodhya</li>
+                    <li><i class="fas fa-check-circle"></i> Suitable for buffalo dairies</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamin D3 and phosphorus included</li>
+                    <li><i class="fas fa-check-circle"></i> Shatavari and Jivanti in the formula</li>
+                    <li><i class="fas fa-check-circle"></i> Household and dairy packs</li>
+                    <li><i class="fas fa-check-circle"></i> Quality-checked production</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Ayodhya</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Ayodhya. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Ayodhya means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>When milk demand rises, dealers may be tempted to push the largest can to every home. A calcium liquid supplier in Ayodhya should match the pack to the number of fresh animals and days of use.</p>
+                <p>Mark each opened bottle with a date. Calcium liquid bought for one festival should not be discovered half-full at the next one.</p>
+                <p>Help the customer choose a storage place before leaving the shop. It should be cool, dry, away from prayer items, kitchen food and children, and easy to reach at night. Put the measuring cup in a clean cover beside it. When the course is finished, ask the family to note how long the bottle lasted. That fact will guide the next purchase better than a discount board and will prevent both waste and shortage.</p>
+                <p>Prepare for fresh animals with:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For energy, udder and uterus.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For regular mineral balance.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For liver and appetite.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For gas and sudden feed changes.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the newborn's later growth.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Ayodhya, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Milk brands can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium pack under their dairy name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Ayodhya</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Ayodhya for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Ayodhya keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Curd, ghee and milk sweets are made far beyond India, and the animals behind them face the same calcium loss. If you need a calcium liquid exporter in Ayodhya, ask the buyer about breed, yield and common pack size.</p>
+                <p>Labels must be exact because dose depends on strength. Look through <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> for the next stage.</p>
+                <p>How many litres does your freshest buffalo give? <a href="../contact-us.php" title="Contact Us">Tell us her calving date too</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>Should a buffalo eat concentrate after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>She usually needs small, balanced meals that increase slowly. Ask your veterinarian if she is ill, bloated or has had a difficult birth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>Why is the strength printed per 100 ml?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>It lets you compare products and calculate how much calcium the animal receives in the advised volume.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can sweet makers buy for their milk suppliers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Ayodhya, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Ayodhya, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. A business looking for a calcium liquid supplier in Ayodhya can share the number of producers and fresh animals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you prepare calcium for foreign dairies?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Ayodhya, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>It can be discussed after local approval. Contact us as a calcium liquid exporter in Ayodhya with dose language and pack size.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "Should a buffalo eat concentrate after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "She usually needs small, balanced meals that increase slowly. Ask your veterinarian if she is ill, bloated or has had a difficult birth."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "Why is the strength printed per 100 ml?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "It lets you compare products and calculate how much calcium the animal receives in the advised volume."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can sweet makers buy for their milk suppliers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Ayodhya, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Ayodhya, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. A business looking for a calcium liquid supplier in Ayodhya can share the number of producers and fresh animals."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you prepare calcium for foreign dairies?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Ayodhya, we provide export-grade packaging and the documentation international buyers need."
+        "text": "It can be discussed after local approval. Contact us as a calcium liquid exporter in Ayodhya with dose language and pack size."
       }
     }
   ]

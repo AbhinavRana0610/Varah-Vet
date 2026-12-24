@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer UP | Varah";
-  $description = "Looking for private label animal feed supplements in Uttar Pradesh? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement, Uttar Pradesh | Varah";
+  $description = "Varah Healthcare is a private label animal feed supplement manufacturer in Uttar Pradesh, offering formulas, packing and label design for new brands.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Uttar Pradesh,Private Label Animal Feed Supplements supplier in Uttar Pradesh,Private Label Animal Feed Supplements exporter in Uttar Pradesh,Third party manufacturing of private label animal feed supplements in Uttar Pradesh,Private label private label animal feed supplements in Uttar Pradesh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Uttar Pradesh - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Uttar Pradesh - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Uttar Pradesh - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Uttar Pradesh</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Uttar Pradesh</h1>
+                    <p class="vpro-product-subtitle">Your Name on the Pack, Our Work Inside It</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Uttar Pradesh, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>A good veterinary brand can grow quickly in Uttar Pradesh, because the market is huge and farmers talk to each other. Setting up a factory first is rarely sensible. As a private label animal feed supplement manufacturer in Uttar Pradesh, VARAH HEALTHCARE makes products under your name in Saharanpur while you build the sales network.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> Use our formulas or bring your own</li>
+                            <li><i class="fas fa-check"></i> Samples for your evaluation</li>
+                            <li><i class="fas fa-check"></i> Label and packaging design support</li>
+                            <li><i class="fas fa-check"></i> Liquids, powders, gels, granules and boluses</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Uttar Pradesh - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Uttar Pradesh - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">From First Call to First Batch</h2>
+                    <p class="vpro-science-desc">The process is simple when each step is finished before the next one begins.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Uttar Pradesh starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Consultation</h3>
+                                <p>Tell us about your target animals, product type and brand idea. We help shape the formulation plan.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Sampling</h3>
+                                <p>We adapt an existing formula or create a new one, then share samples for your comments.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Agreement</h3>
+                                <p>Quantity, packing, delivery schedule and business terms are confirmed in a clear quotation.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>What Goes Into<br>a Branded Pack</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Customers see the label first and judge the contents later. Both must be right.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Manufacture</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Your product is made to the approved formula in ISO and GMP-certified units.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Quality Check</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Each batch is tested, including checks for stability, microbes and nutrients.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Brand and Dispatch</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Packs carry your design and are sent to your warehouse or your customers.
         </p>
       </div>
     </div>
@@ -199,15 +198,17 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Uttar Pradesh are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Uttar Pradesh, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Many brand partners in Uttar Pradesh start with our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> because they sell steadily all year, and later use our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service to take their brand to new markets.</p>
+                <h2>Building a Brand for Uttar Pradesh</h2>
+                <p>Trying to cover the whole state from the first day spreads money too thin. Most successful brands win one cluster, perhaps four or five districts, and expand from there. As a private label animal feed supplement manufacturer in Uttar Pradesh, we can support that gradual growth with a range that widens as you do.</p>
+                <p>Choose the range by region. Around Meerut and Bulandshahr, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and udder care suit buffalo owners. Near Agra and Jhansi, goat products deserve space. In every region, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> gives a new brand a reason to visit the same customer again.</p>
+                <p>Names matter more than founders expect. Pick one that is easy to say in Hindi, check that it is not already registered, and keep the pack design consistent across products. A farmer who cannot read should still recognise your colour and picture.</p>
+                <p>Finally, train your sales staff. Someone who can explain when not to use a product earns more respect than someone who promises everything.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Uttar Pradesh</li>
+                    <li><i class="fas fa-check-circle"></i> Made within Uttar Pradesh</li>
+                    <li><i class="fas fa-check-circle"></i> Design support or your own artwork</li>
+                    <li><i class="fas fa-check-circle"></i> Existing, improved or new formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Batch-wise quality checks</li>
+                    <li><i class="fas fa-check-circle"></i> Wide choice of pack sizes</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +219,21 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Uttar Pradesh</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Uttar Pradesh move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Uttar Pradesh means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Uttar Pradesh</h2>
+                <p>Distributors, retired field officers, dairy groups and pharmacies all approach us. As a private label animal feed supplement supplier in Uttar Pradesh, we work with start-ups and with established brands that want to add products.</p>
+                <p>Work out your numbers before ordering. Add product cost, freight, dealer margin, promotion and unsold stock, then compare the result with prices already in the market. If the figure looks tight, a different pack size may solve the problem better than a cheaper formula.</p>
+                <p>Your private label animal feed supplement range also needs correct licences and tax registration on your side. Speak to a local consultant early, so paperwork does not hold up the launch.</p>
+                <p>Think about the second order while planning the first. Many brands sell their opening stock quickly to friends and known dealers, then wait weeks because fresh labels were not arranged. Note how fast each product moves, set a reorder level and speak to us before you reach it. Regular availability is what persuades a shopkeeper to give a new brand permanent space, and it matters more to them than an introductory discount or a printed calendar.</p>
+                <p>Good candidates for a new brand:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Familiar to every dairy farmer.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Encourages monthly repeat sales.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Liver, vitamin and immunity products.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goat and mixed-herd areas.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For specialised dairy brands.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For companies with poultry customers.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Uttar Pradesh, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>You can review the entire <a href="animal-feed-supplements.php" title="Animal Feed Supplements">product range</a> before making a shortlist.</p>
             </div>
         </div>
     </section>
@@ -239,9 +243,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Uttar Pradesh</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Uttar Pradesh for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Uttar Pradesh keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Uttar Pradesh</h2>
+                <p>Indian brands with overseas contacts, and foreign brands without an Indian factory, can both use this service. As a private label animal feed supplement exporter in Uttar Pradesh, we follow your brand standards and prepare labels for the market where the goods will be sold.</p>
+                <p>Export runs need early approval of artwork and documents. Details are on our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> page.</p>
+                <p>Have a name in mind already? <a href="../contact-us.php" title="Contact Us">Tell us about your brand</a> or call +91-8475070000 to discuss formulas and samples.</p>
             </div>
         </div>
     </section>
@@ -257,61 +262,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>Can you make a formula that I already sell?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
+                        <p>Yes. We can produce your existing formula, suggest improvements or develop a new product, and samples are shared for your approval.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
+                        <span>Do you help with the label?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
+                        <p>Yes. Use our design support or provide your own artwork. Please check the final text carefully before printing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can a small company start with you?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Uttar Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Uttar Pradesh, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. As a private label animal feed supplement supplier in Uttar Pradesh, we work with new businesses too. Quantities depend on the product and are confirmed in the quotation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
+                        <span>Do you make branded products for other countries?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Who owns the brand name?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Uttar Pradesh, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. We are a private label animal feed supplement exporter in Uttar Pradesh and can prepare packs for overseas brands.</p>
                     </div>
                 </div>
             </div>
@@ -326,50 +311,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "Can you make a formula that I already sell?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
+        "text": "Yes. We can produce your existing formula, suggest improvements or develop a new product, and samples are shared for your approval."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help with label and packaging design?",
+      "name": "Do you help with the label?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
+        "text": "Yes. Use our design support or provide your own artwork. Please check the final text carefully before printing."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can a small company start with you?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Uttar Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Uttar Pradesh, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. As a private label animal feed supplement supplier in Uttar Pradesh, we work with new businesses too. Quantities depend on the product and are confirmed in the quotation."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a minimum order for private label?",
+      "name": "Do you make branded products for other countries?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who owns the brand name?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Uttar Pradesh, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. We are a private label animal feed supplement exporter in Uttar Pradesh and can prepare packs for overseas brands."
       }
     }
   ]

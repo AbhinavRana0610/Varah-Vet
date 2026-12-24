@@ -1,8 +1,7 @@
-<?php $page_title = "Livestock Feed Supplements Manufacturer in Ranchi | Varah";
-  $description = "Looking for livestock feed supplements in Ranchi? Varah Healthcare offers reliable third-party manufacturing for cattle, goats, sheep and pigs.";
+<?php $page_title = "Livestock Feed Supplement Supplier in Ranchi | Varah";
+  $description = "Livestock feed supplement range for Black Bengal goats, village cattle and buffaloes near Ranchi from Varah Healthcare: digestion, bloat, iron.";
   $keyword = "Livestock Feed Supplements manufacturer in Ranchi,Livestock Feed Supplements supplier in Ranchi,Livestock Feed Supplements exporter in Ranchi,Third party manufacturing of livestock feed supplements in Ranchi,Private label livestock feed supplements in Ranchi";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Ranchi - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Ranchi - VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Ranchi - VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in Ranchi</h1>
-                    <p class="vpro-product-subtitle">Everyday Nutrition for Healthier, More Productive Livestock</p>
+                    <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Ranchi</h1>
+                    <p class="vpro-product-subtitle">Black Bengal Goats and the Families Behind Them</p>
 
                     <div class="vpro-product-features">
-                        <p>Cattle, buffaloes, goats, sheep and pigs all need balanced nutrition to stay healthy and productive. VARAH HEALTHCARE develops supplements for every type of livestock. As a trusted livestock feed supplements manufacturer in Ranchi, we produce calcium granules, mineral, vitamin and digestive formulas that support growth, fertility, milk yield and resistance to disease across the herd.</p>
+                        <p>The Black Bengal goat is short, quick and generous. She may give two or three kids at a time and ask for very little in return, which is exactly why she is overlooked. For keepers and shops that need a livestock feed supplement manufacturer in Ranchi, VARAH HEALTHCARE supplies digestive, bloat, iron, calcium and stress products.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better growth and body condition</li>
-                            <li><i class="fas fa-check"></i> Improved fertility and reproduction</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Healthier digestion and feed use</li>
+                            <li><i class="fas fa-check"></i> Thoughtful doses for small goats</li>
+                            <li><i class="fas fa-check"></i> Digestive support in the leafy season</li>
+                            <li><i class="fas fa-check"></i> Anti Bloat in a pocketable bottle</li>
+                            <li><i class="fas fa-check"></i> Options for village cattle</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
+                    <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Ranchi - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Ranchi - VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Twins, Triplets and Trouble</h2>
+                    <p class="vpro-science-desc">A large litter is a blessing with a workload.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a livestock feed supplements manufacturer in Ranchi starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Before Birth</h3>
+                                <p>Kids fill the belly and leave less room for fodder, so feed her richer food in smaller meals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>At Birth</h3>
+                                <p>The smallest kid may be pushed away and miss its colostrum.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>After Birth</h3>
+                                <p>The mother loses weight quickly unless minerals, energy and rest are arranged.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Livestock Feed Supplements</h2>
+      <h2>Made for Use,<br>Not for Display</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A product earns its place by being needed.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Purpose</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Rumen, gas, blood, bone and stress are handled separately.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Preparation</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Herbs, enzymes, yeast, vitamins or minerals follow the chosen formula.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Plainness</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          The checked pack states animal, amount and storage simply.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock owners in Ranchi, from smallholders to large farms, need dependable supplements they can trust season after season. As an experienced livestock feed supplements manufacturer in Ranchi, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Every livestock product comes with clear dosage guidance for cattle, buffaloes, sheep and goats, so farmers give the right amount and see steady results in growth, fertility and productivity.</p>
-                <p>For complete herd care in Ranchi, our livestock range works well with a daily <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for strong bones and fertility, and with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows and buffaloes in milk.</p>
+                <h2>Goats and Cattle in Plateau Villages</h2>
+                <p>Rain and goats are poor friends. In July and August, pneumonia and worms take many kids. Raise the floor with bamboo, keep one side of the hut open for air and cut leaves before the shower. A livestock feed supplement manufacturer in Ranchi's market can help with nutrition, but the bamboo floor saves lives.</p>
+                <p>Goats wander to roadsides, tailor shops and wedding tents, and they swallow thread, polythene and leftovers. A blocked stomach has no syrup to cure it. Keep the yard clean and tie animals during public functions.</p>
+                <p>Village cattle graze under sal trees where the grass is thin. Bring home some fodder and offer salt and minerals in the evening. A calm hour beside the house also lets you find ticks.</p>
+                <p>Do not sell every fast-growing male kid. Keep or exchange a good buck from another village, since breeding with close relatives slowly weakens the flock.</p>
+                <p>Any livestock feed supplement should be tried on the right animal at the right dose. Begin with one or two, watch for a few days and then treat the rest as directed.</p>
+                <p>See <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily balance, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for mothers and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for iron and vitamins.</p>
+                <p>Count the income from goats properly. Write the sale price, but also the kids that died, the days spent grazing and the medicine bought in a hurry. Families are often surprised to find that saving two extra kids would earn more than buying another doe. Choose one cause of loss and tackle it for a whole year, perhaps the wet floor, the missed vaccine or the unnoticed worm. When that improves, choose the next. Slow progress of this kind has built many good flocks from two or three animals.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Ranchi</li>
+                    <li><i class="fas fa-check-circle"></i> Fits backyard goat keeping</li>
+                    <li><i class="fas fa-check-circle"></i> For cattle and buffaloes as well</li>
+                    <li><i class="fas fa-check-circle"></i> Herbal and enzyme support</li>
+                    <li><i class="fas fa-check-circle"></i> Light, easily carried packs</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Supplier in Ranchi</h2>
-                <p>We keep ready stock of our most popular livestock formulas for distributors, veterinary marketing companies, cooperatives and large farms across Ranchi. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your livestock feed supplements supplier in Ranchi means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our livestock range works well alongside:</p>
+                <h2>Livestock Feed Supplement Supplier in Ranchi</h2>
+                <p>Goat banks, women's groups and small breeders form a real market here. A livestock feed supplement supplier in Ranchi should learn the group's meeting day, bring one product at a time and leave time for questions.</p>
+                <p>Weigh a goat in front of people whenever you can. Most owners guess wrongly, and a livestock feed supplement dose based on a wrong guess helps nobody.</p>
+                <p>Use a cloth sling, a spring balance and a strong branch, and let people guess before you read the figure. It becomes a cheerful game, but the lesson is serious. Write the weight on a slip with the correct dose and hand it to the owner. At the following meeting, weigh the same goat again. A visible gain teaches more than a speech, and a visible loss tells everyone that help is needed.</p>
+                <p>To look after the full yard:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For does, kids and cows.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For weakness and low iron.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For heavy milkers and twin-bearing does.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For newly hatched birds.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For the family's best cow.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible livestock feed supplements supplier in Ranchi, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Goat projects can request a simple kit with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own cover and name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Exporter in Ranchi</h2>
-                <p>Livestock farmers in many countries face the same challenges: poor fodder quality, mineral gaps and disease pressure. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable livestock feed supplements exporter in Ranchi for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced livestock feed supplements exporter in Ranchi keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Livestock Feed Supplement Exporter in Ranchi</h2>
+                <p>Small, prolific goats are treasured in Bangladesh and in parts of Africa. Buyers who need a livestock feed supplement exporter in Ranchi can ask about products with doses that respect a light body.</p>
+                <p>Permitted ingredients differ from country to country. Begin with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> and a short list.</p>
+                <p>How many kids did your best goat have last time? <a href="../contact-us.php" title="Contact Us">We would love to know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which livestock feed supplements do you produce?</span>
+                        <span>How much does a Black Bengal goat weigh?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs.</p>
+                        <p>Adults are often far lighter than larger breeds. Weigh yours in a sling, because dose, feed and price all depend on it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one supplement be used for all livestock?</span>
+                        <span>What can I do for a weak third kid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species.</p>
+                        <p>Warm and dry it, help it take colostrum early and feed small amounts often. Ask a veterinarian if it cannot suck.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you work with goat groups?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Ranchi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Ranchi, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. Groups seeking a livestock feed supplement supplier in Ranchi can send member numbers, flock size and meeting place.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Are light-breed doses possible on export labels?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>How long do your supplements stay fresh?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply livestock supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a livestock feed supplements exporter in Ranchi, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>They can be discussed for suitable products. Contact us as a livestock feed supplement exporter in Ranchi with average weights.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which livestock feed supplements do you produce?",
+      "name": "How much does a Black Bengal goat weigh?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs."
+        "text": "Adults are often far lighter than larger breeds. Weigh yours in a sling, because dose, feed and price all depend on it."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one supplement be used for all livestock?",
+      "name": "What can I do for a weak third kid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species."
+        "text": "Warm and dry it, help it take colostrum early and feed small amounts often. Ask a veterinarian if it cannot suck."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you work with goat groups?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Ranchi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Ranchi, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. Groups seeking a livestock feed supplement supplier in Ranchi can send member numbers, flock size and meeting place."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Are light-breed doses possible on export labels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long do your supplements stay fresh?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply livestock supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a livestock feed supplements exporter in Ranchi, we provide export-grade packaging and the documentation international buyers need."
+        "text": "They can be discussed for suitable products. Contact us as a livestock feed supplement exporter in Ranchi with average weights."
       }
     }
   ]

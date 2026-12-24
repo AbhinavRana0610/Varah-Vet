@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Rajasthan | Varah";
-  $description = "Looking for mineral mixture in Rajasthan? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Rajasthan | Varah Healthcare";
+  $description = "Mineral mixture for Rajasthan's cattle, buffaloes, goats and sheep on dry grazing. Varah Healthcare supplies 1 to 20 kg packs with vitamins added.";
   $keyword = "Mineral Mixture manufacturer in Rajasthan,Mineral Mixture supplier in Rajasthan,Mineral Mixture exporter in Rajasthan,Third party manufacturing of mineral mixture in Rajasthan,Private label mineral mixture in Rajasthan";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Rajasthan - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Rajasthan - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Rajasthan - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Rajasthan</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">What Dry Grazing Leaves Out</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Rajasthan, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>Grass on sandy soil can look sufficient and still be poor in phosphorus, zinc and copper. Animals respond by eating soil, chewing bones and returning to heat again and again. Owners in search of a mineral mixture manufacturer in Rajasthan can use VARAH HEALTHCARE's powder, which combines major minerals, trace elements, vitamins and live lactobacillus spores.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> 12.75% phosphorus and 25.5% calcium</li>
+                            <li><i class="fas fa-check"></i> Zinc, copper, cobalt, iodine, manganese</li>
+                            <li><i class="fas fa-check"></i> For cattle, buffaloes, sheep and goats</li>
+                            <li><i class="fas fa-check"></i> Dry powder that stores well</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Rajasthan - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Rajasthan - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Signs Worth Noticing</h2>
+                    <p class="vpro-science-desc">Animals often tell us about shortages through behaviour before illness appears.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Rajasthan starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Strange Appetite</h3>
+                                <p>Licking walls or eating cloth, soil and bones may point to low phosphorus or salt.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Dull Coat and Slow Heat</h3>
+                                <p>Copper and zinc shortages can show in the hair, skin, hooves and breeding cycle.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Weak Newborns</h3>
+                                <p>A calf or kid that cannot stand and suck may reflect a mother who was short of nutrients in pregnancy.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>Keeping the<br>Powder Uniform</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Some elements are needed in tiny amounts, so careful blending is essential.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Assess Raw Minerals</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Each mineral source is checked for quality and dryness.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Blend in Order</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Trace elements, vitamins and bulk minerals are mixed until evenly spread.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Lock Out Moisture</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Pouches and buckets are sealed after testing, ready for storage in homes and shops.
         </p>
       </div>
     </div>
@@ -205,16 +204,18 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Rajasthan increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Rajasthan, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>Many distributors in Rajasthan offer our mineral range together with our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving farmers one complete solution for herd health and productivity.</p>
+                <h2>Minerals for Arid Rajasthan</h2>
+                <p>Grazing animals in dry areas have a double difficulty. Plants contain fewer minerals once they mature, and animals eat less when water is short. By the end of summer, stores in the body may be low just as breeding should begin. This is the case for steady feeding, and the reason many owners look for a mineral mixture manufacturer in Rajasthan.</p>
+                <p>Flocks that graze all day are difficult to supplement. Offer the powder in the evening when animals return, mixed with a handful of crushed grain or cake in a long trough, so that timid animals also get their share. The label suggests 20 to 25 grams for a goat or sheep and 40 to 50 grams for a cow or buffalo.</p>
+                <p>In districts with high fluoride in water, animals may develop stained teeth, lameness and thick bones. A mineral mixture supports general nutrition, but it does not cure fluorosis. A safer water source is the real answer, and a veterinarian can advise on affected animals.</p>
+                <p>Milking animals need more than a base level. Add <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> near calving and during peak yield. For goats, sheep and camels, compare the options in <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>.</p>
+                <p>Rain changes the picture, but only for a while. Young green grass is richer, and animals look better within weeks. Many owners stop supplements at this point. It is wiser to continue, because this is when most females come into heat and when growing animals make their fastest gains. Minerals given now are put to immediate use, and what is left helps the body prepare for winter.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Rajasthan</li>
+                    <li><i class="fas fa-check-circle"></i> Major and trace minerals in one pack</li>
+                    <li><i class="fas fa-check-circle"></i> Added vitamins A, D3, E and C</li>
+                    <li><i class="fas fa-check-circle"></i> Lactobacillus for digestion</li>
+                    <li><i class="fas fa-check-circle"></i> 1, 2, 5, 10 and 20 kg sizes</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +227,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Rajasthan</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Rajasthan. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Rajasthan means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Because it is dry and dense, this product suits long routes better than any liquid. A mineral mixture supplier in Rajasthan can send 5, 10 and 20 kg packs to distant towns and keep 1 and 2 kg pouches for walk-in customers.</p>
+                <p>Begin with villages that already sell milk or manage goats for sale, since owners there see animals as a business. Help each family count animals and calculate monthly use. A cow and five goats, for example, need about four and a half to five kilograms.</p>
+                <p>Gram panchayats, milk societies and shepherd groups can pool their mineral mixture needs into one order and share the freight.</p>
+                <p>Feed it together with:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Extra calcium in heavy milk.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Support for flocks and camels.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Energy and breeding care.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Vitamins after hard summers.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Growth in calves.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>The complete catalogue.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Rajasthan, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Producer companies and dairies can pack it under their own name with our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label service</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +250,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Rajasthan</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Rajasthan for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Rajasthan keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Phosphorus-poor grazing land is found in many parts of Africa and West Asia. Traders who need a mineral mixture exporter in Rajasthan can offer our powder there, or ask us to develop a formula for a particular region.</p>
+                <p>Samples and composition are shared first, and packs can be labelled for the destination. See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Not sure how much you need? <a href="../contact-us.php" title="Contact Us">Send your animal count</a> or call +91-8475070000, and we will work it out.</p>
             </div>
         </div>
     </section>
@@ -264,61 +268,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Why do my cows chew bones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>It often indicates low phosphorus. Feed a balanced mineral supplement, remove bones and carcasses from the area, and ask a veterinarian about botulism risk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>Can the powder be left out for free licking?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>It is better to feed a measured amount. With free access, some animals take too much and others none.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you supply distant districts?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Rajasthan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Rajasthan, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. Buyers who need a mineral mixture supplier in Rajasthan can share their town and quantity, and we will confirm how it can be sent.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can you make a formula for another country?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Rajasthan, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. We can develop one for firms seeking a mineral mixture exporter in Rajasthan, and share samples for approval.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +317,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Why do my cows chew bones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "It often indicates low phosphorus. Feed a balanced mineral supplement, remove bones and carcasses from the area, and ask a veterinarian about botulism risk."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "Can the powder be left out for free licking?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "It is better to feed a measured amount. With free access, some animals take too much and others none."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you supply distant districts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Rajasthan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Rajasthan, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. Buyers who need a mineral mixture supplier in Rajasthan can share their town and quantity, and we will confirm how it can be sent."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can you make a formula for another country?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Rajasthan, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. We can develop one for firms seeking a mineral mixture exporter in Rajasthan, and share samples for approval."
       }
     }
   ]

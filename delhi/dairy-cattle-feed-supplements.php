@@ -1,8 +1,7 @@
-<?php $page_title = "Dairy Cattle Feed Supplements Manufacturer in Delhi | Varah";
-  $description = "Looking for dairy cattle feed supplements in Delhi? Varah Healthcare offers third-party manufacturing for better milk yield and herd health.";
+<?php $page_title = "Dairy Cattle Feed Supplements Supplier in Delhi | Varah";
+  $description = "Varah Healthcare makes dairy cattle feed supplements for Delhi's buffalo and cow dairies: calcium, bypass fat, minerals and udder care products.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Delhi,Dairy Cattle Feed Supplements supplier in Delhi,Dairy Cattle Feed Supplements exporter in Delhi,Third party manufacturing of dairy cattle feed supplements in Delhi,Private label dairy cattle feed supplements in Delhi";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Delhi - VARAH Mastitis Granules for udder health" title="Dairy Cattle Feed Supplements Manufacturer in Delhi - VARAH Mastitis Granules for udder health" width="1000" height="750" class="vpro-zoom-trigger">
                             </div>
                         </div>
                     </div>
@@ -52,7 +51,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Delhi - VARAH Mastitis Granules for udder health thumbnail" width="1000" height="750" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -63,22 +62,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Delhi</h1>
-                    <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
+                    <p class="vpro-product-subtitle">Built for Buffalo-Heavy City Dairies</p>
 
                     <div class="vpro-product-features">
-                        <p>Healthy, well-fed cows give more milk, conceive on time and stay productive for longer. VARAH HEALTHCARE develops dairy nutrition that supports every stage of the lactation cycle. As a trusted dairy cattle feed supplements manufacturer in Delhi, we produce mineral, vitamin, calcium and digestive formulas that help farmers improve milk yield, fat percentage and overall herd health.</p>
+                        <p>Most of Delhi's milk comes from buffaloes kept in stall-fed urban dairies, many of them Murrah animals from neighbouring Haryana. These high-yielders lose condition fast after calving and drop milk in the summer heat. As a dairy cattle feed supplements manufacturer in Delhi's supply region, VARAH HEALTHCARE makes products for exactly these pressure points.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Higher milk yield and fat percentage</li>
-                            <li><i class="fas fa-check"></i> Better fertility and conception rates</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Improved digestion and rumen health</li>
+                            <li><i class="fas fa-check"></i> Calcium and energy support around calving</li>
+                            <li><i class="fas fa-check"></i> Bypass fat for body condition in peak milk</li>
+                            <li><i class="fas fa-check"></i> Udder and uterine care formulas</li>
+                            <li><i class="fas fa-check"></i> Pack sizes from 300 g gels to 20 kg buckets</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -92,31 +91,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
+                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Delhi - VARAH Mastitis Granules for udder health" title="Dairy Cattle Feed Supplements Manufacturer in Delhi - VARAH Mastitis Granules for udder health" width="1000" height="750" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every dairy formula follows a clear and documented path.</p>
+                    <h2 class="vpro-science-title">Matching Products to the Lactation Cycle</h2>
+                    <p class="vpro-science-desc">A dairy animal needs different support at each stage. We plan our dairy range, and your private label range, around that cycle.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a dairy cattle feed supplements manufacturer in Delhi starts with understanding your market, cattle breeds, feeding practices and price positioning.</p>
+                                <h3>Before Calving</h3>
+                                <p>Nutrition for pregnant animals, such as our Metamix Plus powder, helps build reserves in the last weeks before calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Calving to Peak Milk</h3>
+                                <p>Calcium gels and liquids lower the risk of milk fever, while Fat Powder with bypass fat supports energy as yield climbs.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Mid-Lactation and Re-breeding</h3>
+                                <p>Mineral mixture, uterine tonics and Heat Bolus support regular heat cycles and help reduce repeat breeding.</p>
                             </div>
                         </li>
                     </ul>
@@ -131,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Dairy Cattle Feed Supplements</h2>
+      <h2>How We Keep Dairy Formulas<br>Consistent</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Dairy farmers notice small changes in milk quickly, so consistency matters more than anything else.
       </p>
     </div>
 
@@ -147,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Source Proven Herbs</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Galactagogue herbs such as Shatavari and Jivanti are bought from checked suppliers and tested before use.
         </p>
       </div>
 
@@ -162,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Blend in Fixed Ratios</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Minerals, vitamins and herbs are mixed in controlled batches, so every bucket and bottle performs alike.
         </p>
       </div>
 
@@ -179,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Pack for Dairy Use</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Large cans and buckets suit busy dairies, while small packs suit single-animal owners in the city.
         </p>
       </div>
     </div>
@@ -193,15 +192,17 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy farmers in Delhi depend on consistent nutrition to keep their herds productive through heat stress, calving and peak lactation. As an experienced dairy cattle feed supplements manufacturer in Delhi, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>For complete herd health in Delhi, many dairy farmers pair these supplements with our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to support fertility and bone strength, and our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> to help prevent milk fever in high-yielding cows after calving.</p>
+                <h2>What Delhi Dairy Buyers Look For</h2>
+                <p>Delhi dairies feed mostly purchased fodder, wheat straw and concentrate, with little grazing. That diet often falls short on minerals and vitamins. As a dairy cattle feed supplements manufacturer in Delhi-NCR's reach, we design products that close those gaps.</p>
+                <p>Two products pair especially well with this range: our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for fresh-calved buffaloes and our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily feeding.</p>
+                <p>Summer is the hardest season for Delhi's buffaloes. Their dark skin absorbs heat and they have few sweat glands, so a stressed buffalo eats less, gives less milk and may stop showing heat. Shade, clean water and the right dairy cattle feed supplements, such as Varahstress, electrolytes and minerals, help herds hold their yield through May and June.</p>
+                <p>The second half of the year brings a different rush. Most buffalo calvings in North India fall in these months, so calcium, bypass fat and uterine tonics are in heavy demand. Planning stock early avoids shortages just when farmers need help most.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom dairy formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Delhi</li>
+                    <li><i class="fas fa-check-circle"></i> Formulas for both buffaloes and cows</li>
+                    <li><i class="fas fa-check-circle"></i> Bilingual Hindi and English dosage labels on request</li>
+                    <li><i class="fas fa-check-circle"></i> Herbal galactagogues in key products</li>
+                    <li><i class="fas fa-check-circle"></i> Bulk packs for large dairy colonies</li>
+                    <li><i class="fas fa-check-circle"></i> Clients across Delhi-NCR</li>
                 </ul>
             </div>
         </div>
@@ -213,17 +214,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Delhi</h2>
-                <p>We keep ready stock of our most popular dairy formulas for distributors, veterinary marketing companies, milk cooperatives and large dairy farms across Delhi. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your dairy cattle feed supplements supplier in Delhi means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our dairy range works well alongside:</p>
+                <p>Delhi's peak dairy problems are seasonal. In May and June, extreme heat cuts feed intake and milk yield, while the humid monsoon brings udder and hoof trouble. As a dairy cattle feed supplements supplier in Delhi, we help distributors stock the right products before each season, not after the problem appears.</p>
+                <p>Dairy farmers in Delhi buy on trust and word of mouth. Clear Hindi dosage, consistent results and a stockist who never runs out are what keep a product on their list. We support distributors on all three.</p>
+                <p>Many of our dairy cattle feed supplements come in small packs for single-animal owners and large cans or buckets for colonies, so one distributor can serve both kinds of customer from the same stock.</p>
+                <p>Pair our dairy range with:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Chelated calcium for the days after calving.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Trace minerals for fertility and milk.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Multivitamins and liver tonic for tired cows.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Digestive and anti-bloat support.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster growth for calves and heifers.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Our complete range in one place.</span></a>
                 </div>
-                <p>Need a dairy product that is not listed? As a flexible dairy cattle feed supplements supplier in Delhi, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Running your own dairy brand? We can produce any of these under your label through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label service</a>.</p>
             </div>
         </div>
     </section>
@@ -234,8 +237,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Delhi</h2>
-                <p>Dairy herds in many countries face the same challenges: heat stress, mineral deficiencies and low fertility. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable dairy cattle feed supplements exporter in Delhi for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, fodder and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced dairy cattle feed supplements exporter in Delhi keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Buffalo and cow dairies abroad, from Africa to the Middle East and South Asia, face the same calving and heat-stress challenges that Delhi farmers know well. As a dairy cattle feed supplements exporter in Delhi, we ship formulas that are proven in Indian dairy conditions.</p>
+                <p>We provide export-grade packing, labels suited to each destination and product documents in advance. Samples are available for evaluation, and our team can suggest which dairy cattle feed supplements suit the breeds and feeding systems in your country. See our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> for details.</p>
+                <p>Stocking up for the next calving season? <a href="../contact-us.php" title="Contact Us">Talk to our dairy team</a> or call +91-8475070000 for prices and samples.</p>
             </div>
         </div>
     </section>
@@ -251,61 +255,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which dairy cattle feed supplements do you produce?</span>
+                        <span>Which supplement helps after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms.</p>
+                        <p>Calcium supplements such as our Calcium Gold liquid or Calcium Active Gel, given around calving, help lower the risk of milk fever. Uterine tonics then support cleaning and recovery. Always follow the dosage on the pack.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do these supplements improve milk yield?</span>
+                        <span>Do your products suit buffaloes as well as cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation.</p>
+                        <p>Yes. Our dairy range carries dosage for both, and most Delhi customers use it mainly for buffaloes, which make up the bulk of the city's dairy herds.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can you deliver bulk orders to Delhi dairy colonies?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Delhi, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Delhi, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. As a dairy cattle feed supplements supplier in Delhi, we send bulk cans and buckets by road to distributors serving the city's dairies.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label dairy supplements?</span>
+                        <span>Do you export dairy supplements?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be given to pregnant and lactating cows?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply dairy supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a dairy cattle feed supplements exporter in Delhi, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. As a dairy cattle feed supplements exporter in Delhi, we ship to dairy distributors and brands abroad with full documentation and export-grade packing.</p>
                     </div>
                 </div>
             </div>
@@ -320,50 +304,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which dairy cattle feed supplements do you produce?",
+      "name": "Which supplement helps after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms."
+        "text": "Calcium supplements such as our Calcium Gold liquid or Calcium Active Gel, given around calving, help lower the risk of milk fever. Uterine tonics then support cleaning and recovery. Always follow the dosage on the pack."
       }
     },
     {
       "@type": "Question",
-      "name": "How do these supplements improve milk yield?",
+      "name": "Do your products suit buffaloes as well as cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation."
+        "text": "Yes. Our dairy range carries dosage for both, and most Delhi customers use it mainly for buffaloes, which make up the bulk of the city's dairy herds."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can you deliver bulk orders to Delhi dairy colonies?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Delhi, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Delhi, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. As a dairy cattle feed supplements supplier in Delhi, we send bulk cans and buckets by road to distributors serving the city's dairies."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label dairy supplements?",
+      "name": "Do you export dairy supplements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be given to pregnant and lactating cows?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply dairy supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a dairy cattle feed supplements exporter in Delhi, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. As a dairy cattle feed supplements exporter in Delhi, we ship to dairy distributors and brands abroad with full documentation and export-grade packing."
       }
     }
   ]

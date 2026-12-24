@@ -1,8 +1,7 @@
-<?php $page_title = "Growth Promoter Supplements Manufacturer in Kolkata | Varah";
-  $description = "Looking for growth promoter supplements in Kolkata? Varah Healthcare offers third-party manufacturing for faster growth in livestock and poultry.";
+<?php $page_title = "Growth Promoter Supplements Supplier in Kolkata | Varah";
+  $description = "Growth promoter supplements for Kolkata poultry traders and calf-care stockists from Varah Healthcare: nutrient liquid for birds and Calf Expert.";
   $keyword = "Growth Promoter Supplements manufacturer in Kolkata,Growth Promoter Supplements supplier in Kolkata,Growth Promoter Supplements exporter in Kolkata,Third party manufacturing of growth promoter supplements in Kolkata,Private label growth promoter supplements in Kolkata";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Kolkata - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Kolkata - VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm" title="Healthy poultry flock on a farm" width="721" height="590" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Kolkata - VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm thumbnail" width="721" height="590" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Kolkata</h1>
-                    <p class="vpro-product-subtitle">Faster, Healthier Growth the Natural Way</p>
+                    <p class="vpro-product-subtitle">Explain Growth Without Selling a Miracle</p>
 
                     <div class="vpro-product-features">
-                        <p>Faster growth means earlier market weight, lower feed costs and better returns for farmers. VARAH HEALTHCARE develops supplements that support growth naturally. As a trusted growth promoter supplements manufacturer in Kolkata, we produce liquid premixes with vitamins, amino acids, minerals and herbal extracts that improve appetite, feed conversion and weight gain in livestock and poultry.</p>
+                        <p>A buyer at a busy counter may ask for something that makes animals grow fast. The honest answer begins with a question: which animal, how old and what is it eating? For stockists seeking a growth promoter supplements manufacturer in Kolkata, VARAH HEALTHCARE supplies a poultry nutrient liquid and Calf Expert with separate, clear purposes.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain</li>
-                            <li><i class="fas fa-check"></i> Better feed conversion ratio</li>
-                            <li><i class="fas fa-check"></i> Improved appetite and digestion</li>
-                            <li><i class="fas fa-check"></i> Uniform growth across the flock or herd</li>
+                            <li><i class="fas fa-check"></i> Separate shelf for calves and poultry</li>
+                            <li><i class="fas fa-check"></i> Protein hydrolysate and amino acids</li>
+                            <li><i class="fas fa-check"></i> Calf Expert with herbs and minerals</li>
+                            <li><i class="fas fa-check"></i> No antibiotic in the listed content</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
+                    <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Kolkata - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Kolkata - VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Replace Three Common Myths</h2>
+                    <p class="vpro-science-desc">A strong sales story can still be wrong.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a growth promoter supplements manufacturer in Kolkata starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Myth: Bigger Is Healthier</h3>
+                                <p>Fast gain with weak legs, disease or uneven bodies is not successful growth.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Myth: One Bottle Fits All</h3>
+                                <p>Broilers, calves, goats and ducks do not share the same needs or dose.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Myth: Results Come Overnight</h3>
+                                <p>Real growth needs feed, time, health, comfort and careful measurement.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Growth Promoter Supplements</h2>
+      <h2>Two Labels,<br>Two Clear Uses</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        The product should prevent the wrong sale even on a crowded day.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Calf Product</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Herbs, minerals, vitamins and amino acids support early calf development.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Poultry Product</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Hydrolysed protein, amino acids and vitamins support bird nutrition.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Both Products</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Each batch is checked, coded and marked with its intended animal and directions.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Kolkata are under constant pressure to reach market weight sooner at a lower cost. As an experienced growth promoter supplements manufacturer in Kolkata, VARAH HEALTHCARE helps veterinary brands and distributors launch effective growth products quickly, without investing in their own plant.</p>
-                <p>The dosage guide covers chicks, growers, finishers, layers and breeders, so one product supports the whole flock cycle and makes it simple for your customers to use correctly.</p>
-                <p>Growth promoters give the best results with good daily nutrition. Farmers in Kolkata often combine them with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for broilers and layers, and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for cattle, goats and sheep.</p>
+                <h2>Selling Growth Support Responsibly in Kolkata</h2>
+                <p>Product names in this category can mislead people, so the label has to do more work than usual. A growth promoter supplements manufacturer in Kolkata's market should state species, purpose and quantity plainly, and help retailers explain what the product does and what it cannot do.</p>
+                <p>Ask poultry customers about age, contract, feed, water and present weight. If birds are sick or an integrator controls inputs, the sale should wait. For calves, ask about colostrum, milk, worms and scours before showing Calf Expert.</p>
+                <p>Growth promoter supplements may support a sound programme during appropriate stages. They cannot repair cheap chicks, dirty water, wet litter or constant hunger. Give this sentence to every retailer in Bengali and Hindi.</p>
+                <p>When a farmer returns with weights, compare the numbers properly. Different ages, breeds or seasons do not prove that one bottle worked or failed. Encourage a control group where practical.</p>
+                <p>Keep the calf product in a separate section from the poultry liquid. Different colour cards on the shelf can prevent an expensive mistake.</p>
+                <p>Use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for growing heifers. Broiler health beyond nutrition is covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>.</p>
+                <p>Teach staff to talk about growth in simple figures. For broilers, ask the farmer to divide total feed by total live weight sold. For calves, use a chest tape on the same day each month. Write the result on the customer's card and compare it at the next visit. People quickly understand that growth is a trend and not a feeling. They also begin to notice how a wet week, a new feed bag or a crowded pen changes the line. Once that habit is formed, the discussion about any product becomes calmer, more accurate and more useful to both sides.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Kolkata</li>
+                    <li><i class="fas fa-check-circle"></i> Clear species separation</li>
+                    <li><i class="fas fa-check-circle"></i> Nutrition-led support</li>
+                    <li><i class="fas fa-check-circle"></i> No antibiotic listed</li>
+                    <li><i class="fas fa-check-circle"></i> Information for retailer training</li>
+                    <li><i class="fas fa-check-circle"></i> Batch-tested liquids</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Kolkata</h2>
-                <p>We keep ready stock of our most popular growth formulas for distributors, veterinary marketing companies, poultry integrators and livestock farms across Kolkata. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your growth promoter supplements supplier in Kolkata means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our growth range works well alongside:</p>
+                <p>Growth products should be placed only with trained retailers. A growth promoter supplements supplier in Kolkata should provide the right leaflet, avoid exaggerated posters and answer dealer questions before the first carton is sold.</p>
+                <p>Record which area reorders growth promoter supplements and why. Repeat use linked with careful records is healthy demand; repeat use without weights may simply be habit.</p>
+                <p>Keep a sample card for each product at the counter with species, age, daily quantity and one warning. New staff can read from it while they learn. Replace the card whenever the label changes, and remove old leaflets from the drawer. Ask a senior colleague to listen to a few conversations each week and correct gently. Good selling in this category is mostly good questioning. When the questions are right, the choice of product is usually simple, and the farmer leaves with realistic expectations, a clear dose and a date for the next weighing.</p>
+                <p>Guide customers towards:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For young poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For gut, liver and disease-pressure periods.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For heifers and general balance.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats and rumen care.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery and vitamins.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For first-calving heifers.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible growth promoter supplements supplier in Kolkata, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Stockists can create distinct calf and poultry labels through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">dedicated brand production</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Kolkata</h2>
-                <p>Farmers in many countries want the same result: faster growth at a lower feed cost. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable growth promoter supplements exporter in Kolkata for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced growth promoter supplements exporter in Kolkata keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Many overseas buyers now ask for growth support without antibiotics. Those who need a growth promoter supplements exporter in Kolkata can submit the listed composition to the importer for local review.</p>
+                <p>The product description must follow destination rules. Read <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> before printing promotional material.</p>
+                <p>Tell us the species first, then the target. <a href="../contact-us.php" title="Contact Us">Send your question</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which growth promoter supplements do you produce?</span>
+                        <span>How soon will growth improve?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs.</p>
+                        <p>There is no fixed number of days. It depends on age, feed, health, weather and starting condition. Weigh animals weekly or monthly to judge.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do growth promoter supplements work?</span>
+                        <span>Can one retailer sell both calf and poultry products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner.</p>
+                        <p>Yes, if they are kept separate and staff ask the species before every sale.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you train wholesalers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Kolkata, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Kolkata, we plan every delivery so your stock reaches you on time.</p>
+                        <p>We can provide product information. Stockists needing a growth promoter supplements supplier in Kolkata can discuss their training needs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can we use growth promoter on export labels?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are your growth promoters safe for regular use?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply growth promoters to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a growth promoter supplements exporter in Kolkata, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Only where permitted. Contact us as a growth promoter supplements exporter in Kolkata to discuss the product description.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which growth promoter supplements do you produce?",
+      "name": "How soon will growth improve?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs."
+        "text": "There is no fixed number of days. It depends on age, feed, health, weather and starting condition. Weigh animals weekly or monthly to judge."
       }
     },
     {
       "@type": "Question",
-      "name": "How do growth promoter supplements work?",
+      "name": "Can one retailer sell both calf and poultry products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner."
+        "text": "Yes, if they are kept separate and staff ask the species before every sale."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you train wholesalers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Kolkata, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Kolkata, we plan every delivery so your stock reaches you on time."
+        "text": "We can provide product information. Stockists needing a growth promoter supplements supplier in Kolkata can discuss their training needs."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can we use growth promoter on export labels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your growth promoters safe for regular use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply growth promoters to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a growth promoter supplements exporter in Kolkata, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Only where permitted. Contact us as a growth promoter supplements exporter in Kolkata to discuss the product description."
       }
     }
   ]

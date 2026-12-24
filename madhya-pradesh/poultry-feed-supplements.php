@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Madhya Pradesh | Varah";
-  $description = "Looking for poultry feed supplements in Madhya Pradesh? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Madhya Pradesh | Varah";
+  $description = "Poultry feed supplements for Madhya Pradesh farms from Varah Healthcare: toxin binder, acidifier, Liver Tonic, Layer Premix, vitamins and calcium.";
   $keyword = "Poultry Feed Supplements manufacturer in Madhya Pradesh,Poultry Feed Supplements supplier in Madhya Pradesh,Poultry Feed Supplements exporter in Madhya Pradesh,Third party manufacturing of poultry feed supplements in Madhya Pradesh,Private label poultry feed supplements in Madhya Pradesh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Madhya Pradesh - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Madhya Pradesh - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Madhya Pradesh - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Madhya Pradesh</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">Better Feed Use in a Soybean and Maize State</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Madhya Pradesh, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>Poultry farmers in Madhya Pradesh have an advantage many others lack: soybean and maize are grown nearby. Good raw material still needs correct storage, balance and bird health to become profit. Farms looking for a poultry feed supplements manufacturer in Madhya Pradesh can source gut, liver, toxin, vitamin and shell products from VARAH HEALTHCARE.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> Tox Powder for grain-based risk</li>
+                            <li><i class="fas fa-check"></i> Enzyme Powder for feed digestion</li>
+                            <li><i class="fas fa-check"></i> Liver Tonic with herbal extracts</li>
+                            <li><i class="fas fa-check"></i> Vitamins and premix for layers</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Madhya Pradesh - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Madhya Pradesh - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Making Local Grain Work Harder</h2>
+                    <p class="vpro-science-desc">Home-mixed feed can be excellent. It can also hide costly errors. Review these three points.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Madhya Pradesh starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Raw Material</h3>
+                                <p>Soybean must be properly processed, because raw beans contain factors that disturb digestion in birds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Storage</h3>
+                                <p>Bags kept on pallets, away from walls, stay cooler and collect less mould through the rains.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Balance</h3>
+                                <p>Protein and energy get attention, but vitamins, minerals and amino acids decide the final result.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Made for Mixing,<br>Made for Drinking</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Our poultry line has both feed and water products, and each is prepared accordingly.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Grade the Inputs</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Binders, acids, vitamins and extracts are matched to the needs of the formula.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Process Separately</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Feed powders and water liquids follow different steps to suit how they will be used.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Certify the Batch</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Quality checks are completed before sealing, labelling and release.
         </p>
       </div>
     </div>
@@ -199,16 +198,19 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Madhya Pradesh need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Madhya Pradesh, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>Many poultry distributors in Madhya Pradesh offer our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> together with this range, giving farmers complete support from hatching to market.</p>
+                <h2>Challenges Facing Poultry Farms Here</h2>
+                <p>Maize is harvested as the monsoon withdraws, and much of it is sold before it dries fully. Mould that begins in the field continues in the store. When you deal with a poultry feed supplements manufacturer in Madhya Pradesh, discuss moisture and storage first, then the dose of binder.</p>
+                <p>Watch the liver when toxins are suspected. Pale, fatty or fragile livers at post-mortem suggest a feed problem. Tox Powder in the ration and Liver Tonic through water can support recovery once the bad feed has been removed. A laboratory test gives a clearer answer than guesswork.</p>
+                <p>Markets are spread out between Indore, Bhopal, Jabalpur and Gwalior, and prices differ among them. A farm that keeps birds healthy for two or three extra days can wait for a better rate. Poultry feed supplements that support gut health and heat tolerance give you that flexibility.</p>
+                <p>Birds in the hill and forest areas meet more wild birds, rodents and predators. Net the sides, close gaps, set traps and store feed in closed bins. Rats eat more than most farmers realise, and they also spread disease.</p>
+                <p>Give new batches a good beginning with <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, and review <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acid and vitamin support.</p>
+                <p>Vaccines need the same discipline as feed. Buy them from a dealer with a working refrigerator, carry them on ice and use them within the time stated after mixing. Stop acidifier, sanitiser and medicine in the water for a day before and after a drinking-water vaccine, unless your veterinarian advises differently. Many so-called vaccine failures are really failures of handling. Write the batch number in the shed register, along with the date and the age of the birds, so that you can check it later if disease appears in the flock.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Madhya Pradesh</li>
+                    <li><i class="fas fa-check-circle"></i> Options for feed-mixing farms</li>
+                    <li><i class="fas fa-check-circle"></i> Water products for quick use</li>
+                    <li><i class="fas fa-check-circle"></i> Layer, broiler and breeder directions</li>
+                    <li><i class="fas fa-check-circle"></i> Packs for different flock sizes</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +222,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Madhya Pradesh</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Madhya Pradesh. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Madhya Pradesh means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Feed mixing farms, contract growers and backyard groups need different conversations. As a poultry feed supplements supplier in Madhya Pradesh, begin by asking who makes the feed and where the grain is kept.</p>
+                <p>During the rains, hold more binder, acidifier and gut products. From March, shift to Vitamin-C and electrolytes. Before winter, stock immunity and respiratory lines. A dealer who changes the shelf with the weather rarely holds poultry feed supplements past their date.</p>
+                <p>Contract growers may need the integrating company's permission before using outside products, so ask about this before you sell.</p>
+                <p>Add these for a full service:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first three weeks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For protein and vitamin support.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers through water.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For mixing in rations.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For stress and immunity.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For farms with other livestock.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Madhya Pradesh, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Feed millers can extend their brand to supplements through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label manufacturing</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +245,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Madhya Pradesh</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Madhya Pradesh for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Madhya Pradesh keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Importers who buy soybean meal from this region often serve poultry feed mills. Traders who want a poultry feed supplements exporter in Madhya Pradesh can offer binder, enzyme, premix and acidifier to the same mills.</p>
+                <p>Mills will want inclusion rates and composition, so request these early. Our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> page outlines the next stages.</p>
+                <p>Tell us your feed formula and flock age. <a href="../contact-us.php" title="Contact Us">Discuss it with our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Can I feed raw soybean to chickens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>No. Raw beans contain anti-nutritional factors. Use properly processed meal or full-fat soya that has been heat-treated.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>How do I know if my feed has toxins?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>Poor growth, low egg output and liver changes are clues, but a laboratory test is needed to confirm it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you supply feed-mixing farms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Madhya Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Madhya Pradesh, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. Farms that need a poultry feed supplements supplier in Madhya Pradesh can share monthly tonnage for a quotation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can I offer your products to foreign feed mills?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Madhya Pradesh, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. As a poultry feed supplements exporter in Madhya Pradesh's trade network, we can provide product details for their evaluation.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Can I feed raw soybean to chickens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "No. Raw beans contain anti-nutritional factors. Use properly processed meal or full-fat soya that has been heat-treated."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "How do I know if my feed has toxins?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "Poor growth, low egg output and liver changes are clues, but a laboratory test is needed to confirm it."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you supply feed-mixing farms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Madhya Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Madhya Pradesh, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. Farms that need a poultry feed supplements supplier in Madhya Pradesh can share monthly tonnage for a quotation."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can I offer your products to foreign feed mills?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Madhya Pradesh, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. As a poultry feed supplements exporter in Madhya Pradesh's trade network, we can provide product details for their evaluation."
       }
     }
   ]

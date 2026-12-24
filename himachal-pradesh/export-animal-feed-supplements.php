@@ -1,8 +1,7 @@
-<?php $page_title = "Export Animal Feed Supplements Manufacturer HP | Varah";
-  $description = "Need export animal feed supplements in Himachal Pradesh? Varah Healthcare offers third-party manufacturing and export packing support.";
+<?php $page_title = "Export Animal Feed Supplier, Himachal Pradesh | Varah";
+  $description = "Export animal feed manufacturer in Himachal Pradesh trade network: Varah Healthcare supports formulas, labels, safe packing and product documents.";
   $keyword = "Export Animal Feed Supplements manufacturer in Himachal Pradesh,Export Animal Feed Supplements supplier in Himachal Pradesh,Export Animal Feed Supplements exporter in Himachal Pradesh,Third party manufacturing of export animal feed supplements in Himachal Pradesh,Private label export animal feed supplements in Himachal Pradesh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Himachal Pradesh - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Himachal Pradesh - VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles" title="VARAH Energy Force bottles" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Himachal Pradesh - VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Export Animal Feed Supplements Manufacturer in Himachal Pradesh</h1>
-                    <p class="vpro-product-subtitle">Global Standards, Reliable Supply</p>
+                    <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Himachal Pradesh</h1>
+                    <p class="vpro-product-subtitle">From the Factory Valleys to Farm Markets</p>
 
                     <div class="vpro-product-features">
-                        <p>Overseas buyers need products that meet strict quality, labelling and documentation standards. VARAH HEALTHCARE develops feed supplements built for international markets. As a trusted export animal feed supplements manufacturer in Himachal Pradesh, we produce multivitamins, energy boosters, minerals and calcium formulas with export-grade packaging and the paperwork needed for smooth customs clearance.</p>
+                        <p>Baddi and Nalagarh have learned to send precise products across borders. Farther up, apple growers know what happens when a good product meets a poor road. Both lessons matter here. For companies needing an export animal feed manufacturer in Himachal Pradesh, VARAH HEALTHCARE supplies livestock and poultry supplements for planned overseas orders.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Export-grade packaging and labelling</li>
-                            <li><i class="fas fa-check"></i> Complete product documentation</li>
-                            <li><i class="fas fa-check"></i> Consistent, tested batch quality</li>
-                            <li><i class="fas fa-check"></i> Custom formulas for local markets</li>
+                            <li><i class="fas fa-check"></i> For pharma and merchant exporters</li>
+                            <li><i class="fas fa-check"></i> Cattle, small ruminant and poultry ranges</li>
+                            <li><i class="fas fa-check"></i> Several forms and pack sizes</li>
+                            <li><i class="fas fa-check"></i> Label and document support</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
+                    <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Himachal Pradesh - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Himachal Pradesh - VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Three Kinds of Precision</h2>
+                    <p class="vpro-science-desc">The factory, the road and the label each need their own.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an export animal feed supplements manufacturer in Himachal Pradesh starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Precision in the Product</h3>
+                                <p>Formula, test, date, dose and code must agree.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Precision in the Pack</h3>
+                                <p>Weight, seal, space and carton strength must match the journey.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Precision in the Promise</h3>
+                                <p>The claim should be true, permitted and understandable to a farmer.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Export Animal Feed Supplements</h2>
+      <h2>From Hill Office<br>to Overseas Farm</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Each handover should have a name beside it.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Commercial Owner</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Confirms customer, volume, price and payment.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Product Owner</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Confirms animal, formula, test and storage.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Export Owner</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Confirms label, papers, carton and dispatch.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Importers and distributors in Himachal Pradesh need a partner that understands both quality and compliance. As an experienced export animal feed supplements manufacturer in Himachal Pradesh, VARAH HEALTHCARE helps brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>We share complete product details, plan production around your shipping schedule and prepare labels for your market, so your products move through the supply chain and reach customers without delays.</p>
-                <p>Along with export supply, distributors in Himachal Pradesh can build their own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label animal feed supplements</a> service, using proven formulas from our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> range.</p>
+                <h2>A New Direction for Himachal's Exporters</h2>
+                <p>Companies near Baddi may already have quality managers and overseas agents. Ask whether those agents know feed law or meet farmers. An export animal feed manufacturer in Himachal Pradesh's trade network can provide goods, but the sales channel must reach the right shed.</p>
+                <p>Keep animal supplements completely separate from human tablets, syrups and nutraceuticals. Similar names, colours or codes create danger in production, storage and customs. A new category deserves its own file, rack and trained team.</p>
+                <p>Apple exporters understand seasonal timing. Feed buyers have seasons too, linked with rain, lambing, calving and poultry placement. Learn that calendar before choosing the shipment month.</p>
+                <p>Compare direct movement from Saharanpur with collection through your warehouse. A road into the hills may add no value if the goods must return to the plains for a port.</p>
+                <p>Mountain markets may prefer <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> or <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> in small packs. Commercial buyers may need <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> instead.</p>
+                <p>Let your first export animal feed order test the whole chain, but never use it to test unfinished quality.</p>
+                <p>Make a three-page file before a formal proposal. The first page should introduce the animal and customer, the second should state the product and evidence, and the third should explain movement and responsibility. Ask someone from quality, finance and a farming family to read all three. Each will find a different unclear sentence. Correct those sentences before sending the file abroad. A small, honest file opens better conversations than a heavy presentation filled with mountain views and phrases that no one in the meeting can explain.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Himachal Pradesh</li>
+                    <li><i class="fas fa-check-circle"></i> Units with ISO and GMP certification</li>
+                    <li><i class="fas fa-check-circle"></i> Supply to several continents</li>
+                    <li><i class="fas fa-check-circle"></i> Multi-language labels</li>
+                    <li><i class="fas fa-check-circle"></i> Tamper-evident, moisture-proof packing</li>
+                    <li><i class="fas fa-check-circle"></i> Updates until dispatch</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Supplier in Himachal Pradesh</h2>
-                <p>We keep ready stock of our most popular export formulas for importers, distributors and veterinary marketing companies serving Himachal Pradesh. Orders are packed to export standards and shipped through trusted logistics partners. Choosing VARAH as your export animal feed supplements supplier in Himachal Pradesh means consistent quality, clear pricing and shipments that arrive on time.</p>
-                <p>Popular products for export include:</p>
+                <h2>Export Animal Feed Supplier in Himachal Pradesh</h2>
+                <p>Prepare a brief that a factory manager, farmer and forwarder can all understand. An export animal feed supplier in Himachal Pradesh's network can discuss it more accurately than a message that says only 'send catalogue'.</p>
+                <p>Ask your importer how the final farmer will reach the store. This may show that a lighter export animal feed pack is worth more than a larger discount.</p>
+                <p>Compare your draft shipment with the farm calendar at the destination. Will goods arrive before grazing, birth or cold weather, or after farmers have already bought? Ask the importer to show expected stock movement for the first few months. Then agree on quantity and delivery. A beautiful product landing in the wrong month can create the same problem as fruit reaching market after the season has passed. Discuss who will store goods if they arrive early and who will pay if they arrive late. Put both answers in the written agreement. Fruit growers know how quickly a clear morning can change on the road, and that experience is worth using here. A careful buyer will appreciate the question.</p>
+                <p>Where to begin the product discussion:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For mountain and dairy livestock.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For veterinary distributors.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk projects.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows and layers.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For integrated farms.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible export animal feed supplements supplier in Himachal Pradesh, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>For an existing foreign trademark, discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-brand manufacture</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Exporter in Himachal Pradesh</h2>
-                <p>International markets expect consistent quality and clear documentation on every shipment. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable export animal feed supplements exporter in Himachal Pradesh for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and test reports in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced export animal feed supplements exporter in Himachal Pradesh keeps your supply chain simple. <a href="../contact-us.php" title="Contact Us">Talk to our export team</a>.</p>
+                <h2>Export Animal Feed Exporter in Himachal Pradesh</h2>
+                <p>VARAH serves markets in Asia, the Middle East, Africa, Europe and the Americas. If you need an export animal feed exporter in Himachal Pradesh, we can discuss supply for your approved customer and agreed trade terms.</p>
+                <p>Your importer must confirm product registration, claims, ingredients and entry requirements. We can share product information for that review.</p>
+                <p>Who will own the product decision in your company? <a href="../contact-us.php" title="Contact Us">Introduce the project</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which products can you export?</span>
+                        <span>Can animal feed supplements share a pharma warehouse?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours.</p>
+                        <p>Follow licensing and quality rules. Use a separate, controlled area so that human and animal products can never be confused.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What documents do you provide with export orders?</span>
+                        <span>Should goods go through Himachal before shipping?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed.</p>
+                        <p>Not necessarily. Direct dispatch from Saharanpur towards the selected port or depot may be more practical.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can Baddi companies begin with a small product list?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Himachal Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Himachal Pradesh, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. A company needing an export animal feed supplier in Himachal Pradesh's network should define animal, country and quantity first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can a fruit exporter enter this trade?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can labels be made in the buyer's language?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Do you handle small trial orders for new markets?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an export animal feed supplements exporter in Himachal Pradesh, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, with the correct registrations and importer. Contact us as an export animal feed exporter in Himachal Pradesh for product discussions.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which products can you export?",
+      "name": "Can animal feed supplements share a pharma warehouse?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours."
+        "text": "Follow licensing and quality rules. Use a separate, controlled area so that human and animal products can never be confused."
       }
     },
     {
       "@type": "Question",
-      "name": "What documents do you provide with export orders?",
+      "name": "Should goods go through Himachal before shipping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed."
+        "text": "Not necessarily. Direct dispatch from Saharanpur towards the selected port or depot may be more practical."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can Baddi companies begin with a small product list?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Himachal Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Himachal Pradesh, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. A company needing an export animal feed supplier in Himachal Pradesh's network should define animal, country and quantity first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can a fruit exporter enter this trade?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can labels be made in the buyer's language?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you handle small trial orders for new markets?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an export animal feed supplements exporter in Himachal Pradesh, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need."
+        "text": "Yes, with the correct registrations and importer. Contact us as an export animal feed exporter in Himachal Pradesh for product discussions."
       }
     }
   ]

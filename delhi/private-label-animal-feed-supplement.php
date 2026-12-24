@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer DL | Varah";
-  $description = "Looking for private label animal feed supplements in Delhi? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement Supplier in Delhi | Varah";
+  $description = "Launch your veterinary brand in Delhi with Varah Healthcare: private label animal feed supplements with formula, packing and label support.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Delhi,Private Label Animal Feed Supplements supplier in Delhi,Private Label Animal Feed Supplements exporter in Delhi,Third party manufacturing of private label animal feed supplements in Delhi,Private label private label animal feed supplements in Delhi";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,10 +42,10 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Delhi - vitamin supplement leaflet" title="Private Label Animal Feed Supplement Manufacturer in Delhi - vitamin supplement leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-liver-tonic.webp" alt="VARAH liver tonic leaflet for private label brands" title="VARAH liver tonic leaflet for private label brands" width="700" height="500" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -55,10 +54,10 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Delhi - vitamin supplement leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-liver-tonic.webp" alt="VARAH liver tonic leaflet for private label brands thumbnail" width="700" height="500" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Delhi</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Delhi</h1>
+                    <p class="vpro-product-subtitle">Your Brand, Our Formulas and Plant</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Delhi, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>Delhi has a large number of veterinary marketing companies, start-up brands and distributors who want their own label without building a factory. As a private label animal feed supplement manufacturer in Delhi's supply region, VARAH HEALTHCARE gives them proven formulas, production capacity and packing under their own brand name.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> Ready formulas or custom development</li>
+                            <li><i class="fas fa-check"></i> Your brand name, design and pack size</li>
+                            <li><i class="fas fa-check"></i> Bilingual Hindi and English labels on request</li>
+                            <li><i class="fas fa-check"></i> Steady repeat production</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Delhi - vitamin supplement leaflet" title="Private Label Animal Feed Supplement Manufacturer in Delhi - vitamin supplement leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Launching Your Brand in Three Stages</h2>
+                    <p class="vpro-science-desc">You focus on selling. We take care of formula, production and packing in a clear sequence.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Delhi starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Pick Your Range</h3>
+                                <p>Choose from our existing dairy, poultry and livestock formulas, or ask our R&amp;D team to develop a new one for a gap you see in the market.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Design and Approve</h3>
+                                <p>Share your logo and artwork, or let us help with label layout and dosage text. You approve samples and final labels before bulk production begins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Produce and Deliver</h3>
+                                <p>Your branded stock is made, sealed and dispatched, and repeat orders follow the same approved specification.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>How We Protect<br>Your Brand Name</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        When the product carries your name, its quality is your reputation. We treat it that way.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Approved Specification</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Every brand gets a fixed, written specification, so batches do not drift over time or between orders.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Batch Records</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Each batch is coded and documented, so any question from a customer or regulator can be traced quickly.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Quality Release</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Every batch is tested for quality before the branded packs are released for dispatch to you.
         </p>
       </div>
     </div>
@@ -199,15 +198,17 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Delhi are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Delhi, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Brands in Delhi that plan to sell in more than one country can also rely on our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service for documentation and shipping, and can add our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> to their own range.</p>
+                <h2>Why Delhi Brands Choose Private Label with VARAH</h2>
+                <p>Delhi's veterinary trade is competitive, and new brands need good products fast. As a private label animal feed supplement manufacturer in Delhi-NCR's reach, we shorten your launch time because many formulas are already proven in the field.</p>
+                <p>New brands often start with two strong sellers: our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, then add more lines as sales grow.</p>
+                <p>A brand that sells in Delhi and the nearby states needs labels farmers can read. We can print dosage and benefits in Hindi alongside English, and size packs for the way your customers buy: 500 ml bottles for single-animal owners, 5 and 20 litre cans for dairies, and pouches for village shops.</p>
+                <p>Your private label animal feed supplement range can grow at your pace. Start with a few products, test them with your distributors and add new lines only when the demand is clear. This keeps your investment low while your brand builds a name with retailers and farmers.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Delhi</li>
+                    <li><i class="fas fa-check-circle"></i> Wide catalogue of tested formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Custom formulation support</li>
+                    <li><i class="fas fa-check-circle"></i> Packs from small bottles to 20 kg buckets</li>
+                    <li><i class="fas fa-check-circle"></i> GMP-certified facility</li>
+                    <li><i class="fas fa-check-circle"></i> Private label clients in Delhi-NCR</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +219,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Delhi</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Delhi move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Delhi means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Delhi</h2>
+                <p>Starting a brand is easier when one partner covers several categories. As a private label animal feed supplement supplier in Delhi, we produce dairy, poultry and general livestock products, so you can grow your range without adding new vendors.</p>
+                <p>Repeat orders follow your approved specification and artwork, so the product your customers liked the first time is the product they get every time. That consistency is what turns a new name into a brand people ask for by name.</p>
+                <p>We also help with the practical side of launching: suggesting pack sizes that suit Delhi's price points, preparing dosage text for your labels and agreeing quantity, packing and delivery schedule before production starts. Many first-time brand owners find this support as valuable as the manufacturing itself, because it helps them avoid costly mistakes in the first year.</p>
+                <p>Categories you can brand with us:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Milk, fertility and udder care.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Products for broilers, layers and breeders.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>One of the fastest sellers for new brands.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Bulk powder in pouches and buckets.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Tonics, vitamins and boosters.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Growth support for birds and calves.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Delhi, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>Not sure where to start? See our full <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements range</a> and shortlist what your customers ask for most.</p>
             </div>
         </div>
     </section>
@@ -239,9 +242,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Delhi</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Delhi for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Delhi keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Delhi</h2>
+                <p>Overseas brands also use our private label service. As a private label animal feed supplement exporter in Delhi, we produce branded stock for buyers abroad, with labels in the language and format their market expects. Distributors in Africa, the Middle East and Asia use this route to build their own brand instead of reselling someone else's.</p>
+                <p>We prepare export packing and share product documents in advance, so your registration work can start before production ends. For details on shipping, visit our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> page.</p>
+                <p>Ready to launch your own brand? <a href="../contact-us.php" title="Contact Us">Tell us about your plans</a> or call +91-8475070000 to start with samples.</p>
             </div>
         </div>
     </section>
@@ -257,61 +261,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>Can I use your existing formulas under my brand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
+                        <p>Yes. Most of our dairy, poultry and livestock formulas can be packed under your brand name and design, which is the quickest way to launch.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
+                        <span>Can you develop a new formula for my brand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
+                        <p>Yes. Our R&amp;D team can create or improve a formula to suit your market, then share samples for approval.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you serve start-up brands in Delhi?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Delhi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Delhi, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. As a private label animal feed supplement supplier in Delhi, we work with new and established brands alike, from choosing the first formula to approving the final label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
+                        <span>Can you produce private label products for export?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Who owns the brand name?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Delhi, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. As a private label animal feed supplement exporter in Delhi, we make branded stock for overseas buyers with suitable labels and export packing.</p>
                     </div>
                 </div>
             </div>
@@ -326,50 +310,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "Can I use your existing formulas under my brand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
+        "text": "Yes. Most of our dairy, poultry and livestock formulas can be packed under your brand name and design, which is the quickest way to launch."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help with label and packaging design?",
+      "name": "Can you develop a new formula for my brand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
+        "text": "Yes. Our R&D team can create or improve a formula to suit your market, then share samples for approval."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you serve start-up brands in Delhi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Delhi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Delhi, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. As a private label animal feed supplement supplier in Delhi, we work with new and established brands alike, from choosing the first formula to approving the final label."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a minimum order for private label?",
+      "name": "Can you produce private label products for export?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who owns the brand name?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Delhi, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. As a private label animal feed supplement exporter in Delhi, we make branded stock for overseas buyers with suitable labels and export packing."
       }
     }
   ]

@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Haryana | Varah";
-  $description = "Looking for mineral mixture in Haryana? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Haryana | Varah Healthcare";
+  $description = "Mineral mixture for Haryana's buffaloes, cows and goats by Varah Healthcare, with chelated trace minerals, vitamins and probiotics in 1 to 20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Haryana,Mineral Mixture supplier in Haryana,Mineral Mixture exporter in Haryana,Third party manufacturing of mineral mixture in Haryana,Private label mineral mixture in Haryana";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Haryana - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Haryana - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Haryana - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Haryana</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">The Small Scoop Behind Regular Calving</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Haryana, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>Ask a Haryana dairy farmer about losses and the answer is often a buffalo that would not settle in calf. Minerals are not the only cause, but they are one of the easiest to correct. VARAH HEALTHCARE, a mineral mixture manufacturer in Haryana's neighbouring district of Saharanpur, produces a balanced powder with trace minerals, vitamins and live probiotics for daily feeding.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> Major and trace minerals together</li>
+                            <li><i class="fas fa-check"></i> Vitamins A, D3 and E included</li>
+                            <li><i class="fas fa-check"></i> Lactobacillus spores for digestion</li>
+                            <li><i class="fas fa-check"></i> Pouches and buckets, 1 to 20 kg</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Haryana - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Haryana - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">The Cost of an Empty Month</h2>
+                    <p class="vpro-science-desc">Each extra month between calvings means feed without a full return. Minerals influence several links in that chain.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Haryana starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Showing Heat</h3>
+                                <p>Copper, zinc, manganese and iodine take part in the hormone activity behind a visible cycle.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Holding Pregnancy</h3>
+                                <p>An animal in balanced condition is better placed to conceive and carry a strong calf.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Returning to Milk</h3>
+                                <p>Calcium and phosphorus reserves, built before calving, help the next lactation begin well.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>An Even Blend<br>in Every Bucket</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Some trace minerals are present in grams per tonne. Distribution is everything.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Grade the Salts</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Mineral salts are checked for purity, moisture and particle size, as uneven grains separate later.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Blend in Stages</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Trace elements go into a small pre-blend first, then into the main batch, so that they spread evenly.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Keep It Dry</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Powder is packed in lined pouches and lidded buckets to prevent lumps during the monsoon.
         </p>
       </div>
     </div>
@@ -205,16 +204,18 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Haryana increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Haryana, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>Many distributors in Haryana offer our mineral range together with our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving farmers one complete solution for herd health and productivity.</p>
+                <h2>Minerals and the Haryana Ration</h2>
+                <p>Intensive wheat and paddy cropping has drawn on the same soils for decades, and zinc shortage in farmland is widely recognised. What the soil lacks, fodder may lack as well. As a mineral mixture manufacturer in Haryana's reach, we see daily supplementation as routine care, not a treatment for special cases.</p>
+                <p>Common salt is not a substitute. Many households add a handful of salt or a home-made blend and believe the need is met. Salt provides sodium and chloride, but not the copper, zinc, cobalt or phosphorus that milk and breeding demand.</p>
+                <p>Feeding is easy. Mix the recommended amount into moist concentrate once a day, so nothing is left at the bottom of the manger. Expect gradual change across two or three months. A mineral mixture fed for one week and forgotten will disappoint anyone.</p>
+                <p>Animals in heavy milk usually need extra <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> as well, and thin ones may need the bypass fat found in our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy range</a>.</p>
+                <p>Repeat breeding can also come from infection, poor heat detection or late insemination. Watch animals early in the morning and again at night, when buffaloes show heat most clearly, and record every service date. If an animal returns three times, ask a veterinarian to examine her. Minerals work best as one part of this routine, along with adequate feed, clean calving areas and enough rest before the next lactation. Keep a simple calendar on the shed wall for this. It costs nothing, and it gives the veterinarian a clear history to work from.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Haryana</li>
+                    <li><i class="fas fa-check-circle"></i> Chelated trace minerals</li>
+                    <li><i class="fas fa-check-circle"></i> Probiotics and vitamins in one powder</li>
+                    <li><i class="fas fa-check-circle"></i> Measured doses for cattle and goats</li>
+                    <li><i class="fas fa-check-circle"></i> Moisture-resistant packing</li>
+                    <li><i class="fas fa-check-circle"></i> Batch records for each lot</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +227,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Haryana</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Haryana. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Haryana means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>This is a product that builds repeat trade. As a mineral mixture supplier in Haryana, we advise dealers to note which customer buys and when the pack will finish. A reminder a few days earlier keeps the animal on its routine and the customer with you.</p>
+                <p>Milk unions, farmer groups and large dairies can plan quarterly quantities in 20 kg buckets. Village stores do well with 1 kg and 5 kg pouches, which a family can finish while the powder is fresh.</p>
+                <p>Tell us your herd sizes and we will calculate how much mineral mixture you require per month before you place the order.</p>
+                <p>Add to the same order:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For animals at peak yield.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For fertility and udder care.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For appetite and rumination.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifers and calves.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For short vitamin courses.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the remaining range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Haryana, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Dairies and farmer companies can offer a member brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label programme</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +250,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Haryana</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Haryana for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Haryana keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Mineral shortages differ from country to country, so one recipe may not suit all. As a mineral mixture exporter in Haryana's trade region, we can review a buyer's soil or fodder information and discuss changes to the formula.</p>
+                <p>Powder is stable, compact and economical to ship. Ask for a sample through our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> and compare it with what your farmers use today.</p>
+                <p>Work out your monthly need with us. <a href="../contact-us.php" title="Contact Us">Send your herd details</a> or call +91-8475070000 for pack prices.</p>
             </div>
         </div>
     </section>
@@ -264,61 +268,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>How much should I feed each day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>Follow the quantity on the pack, which differs for adult cattle, calves and goats. More is not better, as excess trace minerals can be harmful.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>Can pregnant buffaloes have it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>Yes, daily minerals are useful in pregnancy. Ask your veterinarian about calcium levels in the final weeks before calving.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you supply dairies in bulk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Haryana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Haryana, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. As a mineral mixture supplier in Haryana, we offer 20 kg packs and can plan dispatch around your order schedule.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can the formula be changed for export?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Haryana, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. As a mineral mixture exporter in Haryana, we can develop a formula for your market and share samples for approval.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +317,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "How much should I feed each day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "Follow the quantity on the pack, which differs for adult cattle, calves and goats. More is not better, as excess trace minerals can be harmful."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "Can pregnant buffaloes have it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "Yes, daily minerals are useful in pregnancy. Ask your veterinarian about calcium levels in the final weeks before calving."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you supply dairies in bulk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Haryana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Haryana, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. As a mineral mixture supplier in Haryana, we offer 20 kg packs and can plan dispatch around your order schedule."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can the formula be changed for export?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Haryana, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. As a mineral mixture exporter in Haryana, we can develop a formula for your market and share samples for approval."
       }
     }
   ]

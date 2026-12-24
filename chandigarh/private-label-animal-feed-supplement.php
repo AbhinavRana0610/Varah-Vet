@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer Chandigarh | Varah";
-  $description = "Looking for private label animal feed supplements in Chandigarh? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement, Chandigarh | Varah";
+  $description = "Need a private label animal feed supplement manufacturer in Chandigarh? Varah Healthcare supports formula, samples, packing, testing and label design.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Chandigarh,Private Label Animal Feed Supplements supplier in Chandigarh,Private Label Animal Feed Supplements exporter in Chandigarh,Third party manufacturing of private label animal feed supplements in Chandigarh,Private label private label animal feed supplements in Chandigarh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Chandigarh - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Chandigarh - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Chandigarh - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Chandigarh</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Chandigarh</h1>
+                    <p class="vpro-product-subtitle">Build the Company, Not the Factory</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Chandigarh, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>Chandigarh has the ingredients of a good marketing company: educated staff, design talent, road links and three farming states within reach. What most new brands lack is production. If you need a private label animal feed supplement manufacturer in Chandigarh, VARAH HEALTHCARE can develop and produce your range in Saharanpur while your team builds the market.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> Formulas adapted to your market</li>
+                            <li><i class="fas fa-check"></i> Sampling before production</li>
+                            <li><i class="fas fa-check"></i> Label design assistance</li>
+                            <li><i class="fas fa-check"></i> Dairy, goat and poultry formats</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Chandigarh - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Chandigarh - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Plan the First Hundred Days</h2>
+                    <p class="vpro-science-desc">A launch feels long while you prepare and very short once it begins.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Chandigarh starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Days 1 to 30</h3>
+                                <p>Choose the customer group, study competing packs and approve samples and names.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Days 31 to 60</h3>
+                                <p>Finalise label, price, dealer terms and training while production is planned.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Days 61 to 100</h3>
+                                <p>Supply the first dealers, visit farms, record questions and correct small mistakes quickly.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>Clear Roles,<br>Fewer Surprises</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Good partnerships divide the work openly.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: You Decide</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Brand, customer, price position and claims remain your responsibility and your choice.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: We Produce</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Formula, manufacturing, batch testing and packing are handled at our units.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Both Approve</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Samples, artwork, quantity and timeline are confirmed before work moves ahead.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Chandigarh are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Chandigarh, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Many brand partners in Chandigarh start with our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> because they sell steadily all year, and later use our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service to take their brand to new markets.</p>
+                <h2>What Makes a Regional Brand Work</h2>
+                <p>A brand from the Tricity can speak to three states, but it should not try to sound the same everywhere. Punjabi, Hindi and Pahari-speaking farmers respond to different words and examples. A private label animal feed supplement manufacturer in Chandigarh's market can print what you approve, so test the language with real farmers before the label is final.</p>
+                <p>Decide early whether you are a product company or a service company. Product companies win on range, price and reach. Service companies win on farm visits, ration advice and follow-up. Trying to be both with four employees usually disappoints everyone, including the owner.</p>
+                <p>Design should help the user. Put species, purpose and daily quantity on the front, keep colours consistent across the range and leave space for batch and date. Stand two metres away and ask a stranger what the pack is for. If the answer is wrong, change the design.</p>
+                <p>Look at the numbers without emotion. Work out product cost, label, freight, dealer margin, field staff, returns and unpaid bills. If the selling price does not leave enough after all of these, choose another product or another channel before you print anything.</p>
+                <p>Many first ranges combine <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and one tonic from <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, because dealers can explain them easily.</p>
+                <p>Protect what you create. Register the brand name, keep design files in your own account and record every approved version with its date.</p>
+                <p>Hire for curiosity, not only for sales experience. A field officer who asks about fodder, water and past illness will find better customers than one who recites a price list. Give the team a vehicle budget, a simple reporting form and time to follow up. Hold a review each fortnight and listen to the uncomfortable news first. Young companies that hear bad news early can change direction while it is still cheap to do so. Waiting usually makes it dearer.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Chandigarh</li>
+                    <li><i class="fas fa-check-circle"></i> Existing, improved or new formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Support for start-ups</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Many pack types and sizes</li>
+                    <li><i class="fas fa-check-circle"></i> Written quotation and timeline</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +222,19 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Chandigarh</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Chandigarh move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Chandigarh means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Chandigarh</h2>
+                <p>Veterinary marketing firms, farm-service start-ups, milk companies and e-commerce sellers each need a different plan. As a private label animal feed supplement supplier in Chandigarh, we ask about the sales route first and suggest formats that suit it.</p>
+                <p>Keep the launch range short, perhaps three or four items. It is easier to train staff, manage stock and hear what customers really think. Expand your private label animal feed supplement line when one product has proved that people come back for it.</p>
+                <p>Starting points by channel:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For milk societies and feed shops.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics and pharmacies.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy dealers.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For consultants and feed mills.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goat and sheep areas.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For commercial farms.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Chandigarh, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>Browse the <a href="animal-feed-supplements.php" title="Animal Feed Supplements">full VARAH range</a> and mark the formulas that interest you.</p>
             </div>
         </div>
     </section>
@@ -239,9 +244,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Chandigarh</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Chandigarh for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Chandigarh keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Chandigarh</h2>
+                <p>Some Tricity founders plan for overseas sales from the first day. If you want a private label animal feed supplement exporter in Chandigarh, tell us the target country before the artwork is made, so that language and legal text can be planned.</p>
+                <p>One brand can have a domestic label and an export label with the same look. The export steps are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Bring your notes, your budget and your questions. <a href="../contact-us.php" title="Contact Us">Start the discussion</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,41 +263,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>What do I need before contacting you?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>We dispatch across Chandigarh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Chandigarh, we plan every delivery so your stock reaches you on time.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
+                        <p>A target customer, two or three product ideas and an approximate quantity are enough to begin a useful conversation.</p>
                     </div>
                 </div>
 
@@ -301,17 +277,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
+                        <p>Your brand should be registered in your own name or company. We produce and pack the goods according to the approved order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
+                        <span>Can a start-up apply?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Chandigarh, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. Start-ups that need a private label animal feed supplement supplier in Chandigarh are welcome to discuss formulas, packing and quantity.</p>
+                    </div>
+                </div>
+
+                <div class="vpro-faq-item">
+                    <div class="vpro-faq-question">
+                        <span>Can we plan export and local labels together?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="vpro-faq-answer">
+                        <p>Yes. Mention both markets when you approach us as a private label animal feed supplement exporter in Chandigarh.</p>
                     </div>
                 </div>
             </div>
@@ -326,34 +312,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "What do I need before contacting you?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you help with label and packaging design?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which areas do you deliver to?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We dispatch across Chandigarh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Chandigarh, we plan every delivery so your stock reaches you on time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a minimum order for private label?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
+        "text": "A target customer, two or three product ideas and an approximate quantity are enough to begin a useful conversation."
       }
     },
     {
@@ -361,15 +323,23 @@
       "name": "Who owns the brand name?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
+        "text": "Your brand should be registered in your own name or company. We produce and pack the goods according to the approved order."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
+      "name": "Can a start-up apply?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Chandigarh, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. Start-ups that need a private label animal feed supplement supplier in Chandigarh are welcome to discuss formulas, packing and quantity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we plan export and local labels together?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Mention both markets when you approach us as a private label animal feed supplement exporter in Chandigarh."
       }
     }
   ]

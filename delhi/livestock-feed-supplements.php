@@ -1,8 +1,7 @@
-<?php $page_title = "Livestock Feed Supplements Manufacturer in Delhi | Varah";
-  $description = "Looking for livestock feed supplements in Delhi? Varah Healthcare offers reliable third-party manufacturing for cattle, goats, sheep and pigs.";
+<?php $page_title = "Livestock Feed Supplement Supplier in Delhi | Varah Healthcare";
+  $description = "Digestive, anti-bloat, energy and calcium supplements for goats, sheep and cattle in Delhi, made by Varah Healthcare for distributors and brands.";
   $keyword = "Livestock Feed Supplements manufacturer in Delhi,Livestock Feed Supplements supplier in Delhi,Livestock Feed Supplements exporter in Delhi,Third party manufacturing of livestock feed supplements in Delhi,Private label livestock feed supplements in Delhi";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,10 +42,10 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Delhi - VARAH Calcium Granules" title="Livestock Feed Supplement Manufacturer in Delhi - VARAH Calcium Granules" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="VARAH calcium liquid can for livestock" title="VARAH calcium liquid can for livestock" width="700" height="500" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -55,10 +54,10 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Delhi - VARAH Calcium Granules thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="VARAH calcium liquid can for livestock thumbnail" width="700" height="500" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in Delhi</h1>
-                    <p class="vpro-product-subtitle">Everyday Nutrition for Healthier, More Productive Livestock</p>
+                    <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Delhi</h1>
+                    <p class="vpro-product-subtitle">Everyday Care for Goats, Sheep and Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>Cattle, buffaloes, goats, sheep and pigs all need balanced nutrition to stay healthy and productive. VARAH HEALTHCARE develops supplements for every type of livestock. As a trusted livestock feed supplements manufacturer in Delhi, we produce calcium granules, mineral, vitamin and digestive formulas that support growth, fertility, milk yield and resistance to disease across the herd.</p>
+                        <p>Beyond the big dairies, Delhi's outer villages around Najafgarh, Narela and Alipur keep goats, sheep and mixed herds of cattle. Goat trading also peaks before Bakrid, when animals travel long distances into the city. As a livestock feed supplement manufacturer in Delhi's supply belt, VARAH HEALTHCARE makes products that keep these animals eating, digesting and gaining well.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better growth and body condition</li>
-                            <li><i class="fas fa-check"></i> Improved fertility and reproduction</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Healthier digestion and feed use</li>
+                            <li><i class="fas fa-check"></i> Digestive and anti-bloat formulas</li>
+                            <li><i class="fas fa-check"></i> Energy and anti-stress support</li>
+                            <li><i class="fas fa-check"></i> Calcium granules for small ruminants</li>
+                            <li><i class="fas fa-check"></i> Dosage for goats, sheep, cattle and horses</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
+                    <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Delhi - VARAH Calcium Granules" title="Livestock Feed Supplement Manufacturer in Delhi - VARAH Calcium Granules" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Common Livestock Problems We Address</h2>
+                    <p class="vpro-science-desc">Most losses in small herds come from a few everyday problems. Our livestock range targets each one directly.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a livestock feed supplements manufacturer in Delhi starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Poor Digestion and Bloat</h3>
+                                <p>Digestive Booster and Anti Bloat use herbs such as Ajwain and Hing to support rumen function, improve appetite and relieve gas.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Stress and Weakness</h3>
+                                <p>Varahstress and Energy Force help animals cope with heat, long transport and recovery after illness or kidding.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Weak Bones and Low Calcium</h3>
+                                <p>Calcium Granules with vitamin D3 support bone strength in goats, sheep, calves and heifers.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Livestock Feed Supplements</h2>
+      <h2>Built for Small Herds<br>and Big Ones</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A goat keeper with five animals and a dairy with fifty need different packs, but the same quality.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Herbal Base</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          We start with herbs long trusted in Indian animal care, such as Ajwain, Ashwagandha and Amla, each checked for quality.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Balanced Additions</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Minerals, vitamins and probiotics are added in measured amounts suited to each species and body size.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Right-Size Packing</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Small pouches suit village buyers with a few animals, while 1 kg and larger packs suit bigger herds and farms.
         </p>
       </div>
     </div>
@@ -199,16 +198,18 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock owners in Delhi, from smallholders to large farms, need dependable supplements they can trust season after season. As an experienced livestock feed supplements manufacturer in Delhi, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Every livestock product comes with clear dosage guidance for cattle, buffaloes, sheep and goats, so farmers give the right amount and see steady results in growth, fertility and productivity.</p>
-                <p>Livestock owners in Delhi with dairy animals can add our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for better milk yield, and our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to correct the mineral gaps that often slow growth and fertility.</p>
+                <h2>Why Delhi Traders Stock Our Livestock Range</h2>
+                <p>Livestock buyers in Delhi want products that work without complicated dosing. As a livestock feed supplement manufacturer in Delhi-NCR's reach, we print clear, species-wise dosage on every pack, so shop staff can advise farmers with confidence.</p>
+                <p>For milking animals in the same herd, add our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. For daily minerals, our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> has separate dosage for goats and sheep.</p>
+                <p>Transport is a big stress point for goats coming into Delhi. Animals that travel for hours in trucks often arrive dehydrated, stop eating and lose weight before sale. A livestock feed supplement that combines electrolytes, energy and herbal adaptogens, given before and after the journey, helps them settle and recover their appetite.</p>
+                <p>Stall-fed goats and cattle in the outer villages face another issue: sudden diet changes when green fodder runs short. Our digestive products help the rumen cope with these switches and reduce the risk of bloat.</p>
+                <p>Horses and ponies kept for work and for wedding processions in and around the city also benefit from the range, especially in summer when long evenings of work leave them tired and dehydrated. Malt Force, our iron tonic with chelated minerals and vitamins, carries dosage for horses alongside cattle, goats and camels.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Delhi</li>
+                    <li><i class="fas fa-check-circle"></i> Herbal formulas with clear dosage</li>
+                    <li><i class="fas fa-check-circle"></i> Products for goats, sheep, cattle and horses</li>
+                    <li><i class="fas fa-check-circle"></i> Pouches, jars and buckets</li>
+                    <li><i class="fas fa-check-circle"></i> Batch-tested before dispatch</li>
+                    <li><i class="fas fa-check-circle"></i> Supply to Delhi-NCR distributors</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +220,19 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Supplier in Delhi</h2>
-                <p>We keep ready stock of our most popular livestock formulas for distributors, veterinary marketing companies, cooperatives and large farms across Delhi. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your livestock feed supplements supplier in Delhi means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our livestock range works well alongside:</p>
+                <h2>Livestock Feed Supplement Supplier in Delhi</h2>
+                <p>Goat and sheep demand in Delhi swings sharply around festivals and the summer, when heat and transport stress hit hardest. As a livestock feed supplement supplier in Delhi, we help distributors plan stock of digestive, energy and anti-stress products ahead of these peaks.</p>
+                <p>Village shops usually sell single doses, so we offer small pouches and bottles alongside 1 kg jars for larger herds. Choose any livestock feed supplement from our range and we will suggest the pack mix that fits your customers. Mixed cartons are available, so you can stock several products without tying up too much money in any single item.</p>
+                <p>You may also need:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Liquid calcium for milking goats and cows.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Weight gain support for kids and calves.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Tonics for weak or recovering animals.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Daily minerals for every ruminant.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Care for high-yield milkers.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Our complete product range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible livestock feed supplements supplier in Delhi, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Want these products under your brand? Ask about our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label service</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +242,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Exporter in Delhi</h2>
-                <p>Livestock farmers in many countries face the same challenges: poor fodder quality, mineral gaps and disease pressure. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable livestock feed supplements exporter in Delhi for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced livestock feed supplements exporter in Delhi keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Livestock Feed Supplement Exporter in Delhi</h2>
+                <p>Goats and sheep are central to farming in much of Africa, the Middle East and South Asia. As a livestock feed supplement exporter in Delhi, we supply distributors in these regions with herbal digestive and anti-stress products that suit both pastoral herds and stall-fed animals.</p>
+                <p>Each shipment comes with export packing and product documents, and samples can be evaluated first. Herbal formulas based on Ajwain, Hing and Ashwagandha are familiar to many buyers in these regions, which helps new products gain acceptance. Read more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Looking for goat and cattle products before the next peak? <a href="../contact-us.php" title="Contact Us">Get in touch</a> or call +91-8475070000 for a price list.</p>
             </div>
         </div>
     </section>
@@ -258,61 +261,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which livestock feed supplements do you produce?</span>
+                        <span>Which livestock supplement helps with bloat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs.</p>
+                        <p>Our Anti Bloat liquid, made with Ajwain, Hing and pine oil, helps relieve gas and bloating. Use as directed by your veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one supplement be used for all livestock?</span>
+                        <span>Are these products safe for goats and sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species.</p>
+                        <p>Yes. Our livestock range carries separate dosage for goats and sheep, as well as for cattle and horses. Follow the label, and ask your veterinarian if an animal is already under treatment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can you supply goat products before Bakrid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Delhi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Delhi, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. As a livestock feed supplement supplier in Delhi, we help distributors build stock before festival demand peaks. Placing orders a few weeks ahead gives the best choice of products and pack sizes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you export livestock supplements?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>How long do your supplements stay fresh?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply livestock supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a livestock feed supplements exporter in Delhi, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. As a livestock feed supplement exporter in Delhi, we supply overseas buyers with export packing, labels and documents.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +310,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which livestock feed supplements do you produce?",
+      "name": "Which livestock supplement helps with bloat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs."
+        "text": "Our Anti Bloat liquid, made with Ajwain, Hing and pine oil, helps relieve gas and bloating. Use as directed by your veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one supplement be used for all livestock?",
+      "name": "Are these products safe for goats and sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species."
+        "text": "Yes. Our livestock range carries separate dosage for goats and sheep, as well as for cattle and horses. Follow the label, and ask your veterinarian if an animal is already under treatment."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can you supply goat products before Bakrid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Delhi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Delhi, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. As a livestock feed supplement supplier in Delhi, we help distributors build stock before festival demand peaks. Placing orders a few weeks ahead gives the best choice of products and pack sizes."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you export livestock supplements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long do your supplements stay fresh?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply livestock supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a livestock feed supplements exporter in Delhi, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. As a livestock feed supplement exporter in Delhi, we supply overseas buyers with export packing, labels and documents."
       }
     }
   ]

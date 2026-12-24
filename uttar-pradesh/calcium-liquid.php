@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Uttar Pradesh | Varah";
-  $description = "Looking for calcium liquid in Uttar Pradesh? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Supplier in Uttar Pradesh | Varah Healthcare";
+  $description = "Calcium liquid made in Saharanpur by Varah Healthcare for Uttar Pradesh dairies: Calcium Gold and Xtrapower with phosphorus, D3, Shatavari, Jivanti.";
   $keyword = "Calcium Liquid manufacturer in Uttar Pradesh,Calcium Liquid supplier in Uttar Pradesh,Calcium Liquid exporter in Uttar Pradesh,Third party manufacturing of calcium liquid in Uttar Pradesh,Private label calcium liquid in Uttar Pradesh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Uttar Pradesh - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Uttar Pradesh - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Uttar Pradesh - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Uttar Pradesh</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">Two Strengths for Two Kinds of Milker</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Uttar Pradesh, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>A buffalo giving fourteen litres and a village cow giving four do not need the same dose. VARAH HEALTHCARE, a calcium liquid manufacturer in Uttar Pradesh, makes two chelated products for that reason: Calcium Gold, with the higher mineral content, and Calcium Xtrapower for routine use. Both contain phosphorus, vitamin D3, Shatavari and Jivanti.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> Gold: 6000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Xtrapower: 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Vitamins A, D3, E, B12 and H</li>
+                            <li><i class="fas fa-check"></i> 500 ml to 20 litre packs</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Uttar Pradesh - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Uttar Pradesh - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Reading the Composition</h2>
+                    <p class="vpro-science-desc">The label tells you more than the advertisement. Here is what the main parts do.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Uttar Pradesh starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Calcium with Phosphorus</h3>
+                                <p>These two work as a pair in bone and milk. Supplying one without the other gives a weaker result.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Vitamin D3</h3>
+                                <p>It helps the intestine take in calcium. Animals kept indoors all day make less of it from sunlight.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Shatavari and Jivanti</h3>
+                                <p>Both herbs have a long history in Indian dairy keeping and are included to support milk production.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Making Calcium<br>in Saharanpur</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Liquid calcium looks simple, but it must stay uniform from the first dose to the last.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Weigh the Minerals</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Glycinate and other mineral sources are weighed to the formula for Gold or Xtrapower.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Mix the Liquid</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Minerals, vitamins and herbal extracts are blended until the liquid is even throughout.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Test and Fill</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          After quality checks, the batch is filled into sealed, leak-proof bottles and cans.
         </p>
       </div>
     </div>
@@ -205,16 +204,17 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Uttar Pradesh rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Uttar Pradesh, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>Many distributors in Uttar Pradesh stock our calcium products together with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, giving dairy farmers one complete solution for milk production and herd health.</p>
+                <h2>Calcium Needs in Uttar Pradesh Herds</h2>
+                <p>Buffaloes in the western districts often calve between August and December, just as sugarcane tops begin to replace green fodder. Milk rises and the ration weakens at the same time. As a calcium liquid manufacturer in Uttar Pradesh, we see the highest interest in these months.</p>
+                <p>Smallholders sometimes stop calcium once the animal looks well. The drain continues as long as she is milking heavily, so a sensible course matters more than a single large dose. The label gives daily quantities for large animals, small animals and poultry.</p>
+                <p>Never force liquid into an animal that is lying down and dull. She may have milk fever, and drenching can send fluid into the lungs. Keep her upright on her chest and call a veterinarian at once.</p>
+                <p>Balance the rest of the diet with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. For energy and udder support, see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Uttar Pradesh</li>
+                    <li><i class="fas fa-check-circle"></i> Choice of two formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Herbs that support milk</li>
+                    <li><i class="fas fa-check-circle"></i> Poultry dose per 100 birds</li>
+                    <li><i class="fas fa-check-circle"></i> Large cans for dairies</li>
+                    <li><i class="fas fa-check-circle"></i> Private label packing available</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +226,20 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Uttar Pradesh</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Uttar Pradesh. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Uttar Pradesh means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>Village shops in Uttar Pradesh sell calcium almost every day of the season. As a calcium liquid supplier in Uttar Pradesh, we offer 500 ml, 1, 2, 3, 5, 10 and 20 litre packs, so one shop can serve a household and a dairy from the same brand.</p>
+                <p>Explain the difference between the two strengths at the counter. Recommend Gold for high yielders and freshly calved animals, and Xtrapower for steady daily use. Customers who receive the right calcium liquid the first time seldom switch to another brand.</p>
+                <p>Around calving, also keep Calcium Active Gel and Ionic Gel in 300 g packs. They are convenient when a farmer needs something ready to give.</p>
+                <p>Quality on the shelf depends on storage as well. Keep cans closed, off the floor and out of direct sun, and sell older batches first. Ask customers to shake the container and measure each dose instead of pouring by guess. For poultry, calculate the day's quantity from the number of birds, mix it in the water they will finish in a few hours and clean the drinkers afterwards. Simple care of this kind prevents waste and gives every animal a fair share.</p>
+                <p>Farmers buying calcium may also need:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Trace minerals for breeding.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Uterine, udder and energy care.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Liver Tonic and vitamins.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Calcium Granules for goats and calves.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Calcium and phosphorus for layers.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>The rest of our range.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Uttar Pradesh, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Calcium is often the first item in a new catalogue. Our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label service</a> can pack it for your brand.</p>
             </div>
         </div>
     </section>
@@ -247,8 +250,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Uttar Pradesh</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Uttar Pradesh for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Uttar Pradesh keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Dairy farmers in many countries look for an oral calcium that is easy to give. As a calcium liquid exporter in Uttar Pradesh, we supply sealed packs and share the full composition, so importers can compare it with products already on sale.</p>
+                <p>Freight on liquids is significant, so discuss pack size with your forwarder before you confirm. Our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> page covers samples, labels and papers.</p>
+                <p>Tell us the strength and pack size you want. <a href="../contact-us.php" title="Contact Us">Ask for a calcium quotation</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +268,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>What is the difference between Gold and Xtrapower?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>Gold contains twice the calcium per 100 ml, plus Silymarin and dextrose. Xtrapower is a lighter formula for regular feeding.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>Can goats and poultry take it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>Yes. The label lists separate quantities for small animals and for chicks, growers, broilers and layers.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which pack should a village shop stock?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Uttar Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Uttar Pradesh, we plan every delivery so your stock reaches you on time.</p>
+                        <p>As a calcium liquid supplier in Uttar Pradesh, we suggest 1 and 5 litre packs first, with 20 litre cans where larger dairies operate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you export calcium products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Uttar Pradesh, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. We are a calcium liquid exporter in Uttar Pradesh and can prepare labels for the destination country.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +317,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "What is the difference between Gold and Xtrapower?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "Gold contains twice the calcium per 100 ml, plus Silymarin and dextrose. Xtrapower is a lighter formula for regular feeding."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "Can goats and poultry take it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "Yes. The label lists separate quantities for small animals and for chicks, growers, broilers and layers."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which pack should a village shop stock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Uttar Pradesh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Uttar Pradesh, we plan every delivery so your stock reaches you on time."
+        "text": "As a calcium liquid supplier in Uttar Pradesh, we suggest 1 and 5 litre packs first, with 20 litre cans where larger dairies operate."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you export calcium products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Uttar Pradesh, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. We are a calcium liquid exporter in Uttar Pradesh and can prepare labels for the destination country."
       }
     }
   ]

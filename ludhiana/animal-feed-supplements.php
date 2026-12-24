@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Ludhiana | Varah";
-  $description = "Looking for animal feed supplements in Ludhiana? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Ludhiana | Varah";
+  $description = "Animal feed supplements for Ludhiana's commercial dairies, poultry farms, feed mills and dealers from Varah Healthcare, for every class of animal.";
   $keyword = "Animal feed supplements manufacturer in Ludhiana,Animal feed supplements supplier in Ludhiana,Animal feed supplements exporter in Ludhiana,Third party manufacturing of animal feed supplements in Ludhiana,Private label animal feed supplements in Ludhiana,Veterinary feed supplements Ludhiana";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Ludhiana - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Ludhiana</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">For Farms That Run Like Good Workshops</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Ludhiana, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Ludhiana can knit a sweater, build a bicycle and repair a milking machine before dinner. Its farmers expect the same exactness from a bag of feed. For dairies, poultry farms and dealers that need an animal feed supplements manufacturer in Ludhiana, VARAH HEALTHCARE supplies focused cattle, goat, horse and poultry products made at Saharanpur, Uttar Pradesh.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For commercial dairies and family herds</li>
+                            <li><i class="fas fa-check"></i> Suited to silage and concentrate feeding</li>
+                            <li><i class="fas fa-check"></i> Clear figures for feed advisers</li>
+                            <li><i class="fas fa-check"></i> Dairy, poultry, horse and goat products</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">A High-Yield Farm Has Little Slack</h2>
+                    <p class="vpro-science-desc">A loose bolt is heard only when the machine runs fast.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Ludhiana starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>The Cow Runs Fast</h3>
+                                <p>Forty litres leave no space for a careless ration.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>The Shed Runs Warm</h3>
+                                <p>Machines, bodies and concrete all release heat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>The Money Runs Early</h3>
+                                <p>Feed is paid for long before the milk cheque arrives.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Specification First,<br>Conversation Second</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Many buyers here like it this way.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Read</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Composition, animal, dose, form and pack are placed on the table.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Question</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          The adviser compares them with silage, premix and concentrate already in use.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Confirm</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Quantity, price, batch and dispatch plan are written down.
         </p>
       </div>
     </div>
@@ -199,15 +198,19 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Ludhiana need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Ludhiana, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>For farms in Ludhiana that need more than basic feed support, our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> fill vitamin and mineral gaps, while our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> keep cattle, goats and sheep productive through every season.</p>
+                <h2>What Ludhiana Farms Should Check</h2>
+                <p>Many concentrates already contain minerals, buffers, toxin binder and bypass fat. Read their labels before adding anything. An animal feed supplements manufacturer in Ludhiana's market should be willing to say that a product is unnecessary when the ration already covers it.</p>
+                <p>Paddy straw is abundant but poor in nutrition and high in silica. If used, chop it, limit it and balance it properly. Turning more of it into bedding or managed fodder can also reduce burning in the fields.</p>
+                <p>Farm workers often come from other states and may speak a different language. Put pictures and numbers beside every mixer. A ration understood by one manager is unsafe when that manager is away.</p>
+                <p>Groundwater is falling and pumping costs more every year. Repair leaking troughs, reuse suitable water for cleaning and keep the freshest water for animals.</p>
+                <p>High-yield herds can continue to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Birds are covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and horses or recovering animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>.</p>
+                <p>Run a small audit on the first working day of every quarter. Pull out all feed additives, premixes, tonics and liquids, and place them on one table. Write the purpose, animal, daily cost and expiry beside each. If nobody can explain a product, keep it aside until its use is confirmed. If two products do the same job, calculate again. This hour may be more profitable than a meeting with five salesmen. It also gives workers a chance to say which label they do not understand, before a wrong guess reaches the mixer.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Ludhiana</li>
+                    <li><i class="fas fa-check-circle"></i> Composition stated clearly</li>
+                    <li><i class="fas fa-check-circle"></i> Made in ISO and GMP-certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Several product forms</li>
+                    <li><i class="fas fa-check-circle"></i> Batch checks and coding</li>
+                    <li><i class="fas fa-check-circle"></i> Quotation with a timeline</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +222,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Ludhiana</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Ludhiana. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Ludhiana means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Jagraon, Khanna, Samrala, Raikot and Moga look to the city for feed, machinery and advice. Buyers comparing an animal feed supplements supplier in Ludhiana should ask how technical questions will be answered after the truck has gone.</p>
+                <p>Dealers can group animal feed supplements by farm type: commercial dairy, small herd, poultry house and stable. A row arranged by discount alone makes everybody search twice.</p>
+                <p>Offer regular farms a label review twice a year. Let them bring photographs of all the products they use, including those bought elsewhere. Mark overlaps, missing dates and unclear animal directions. The review may reduce one order today, but it will show that the shop understands responsibility. A farmer who saves money through honest advice is likely to return when something is truly needed. That long relationship is worth more than selling the same vitamin three times under three attractive names. Keep the marked photographs in the farm's file and compare them at the next review. If an overlap has returned, find out who added it and what they hoped it would do.</p>
+                <p>Where to begin on that row:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For energy, udder, calving and heat.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For herds without a complete premix.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For fresh cows and buffaloes.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For gut, toxin, liver and shell needs.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, goats and bloat.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and horses.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Ludhiana, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Established dealers can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line under their trade name</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +245,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Ludhiana</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Ludhiana for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Ludhiana keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>The city's hosiery, cycles and machine parts are known on several continents. A company that needs an animal feed supplements exporter in Ludhiana can use the same discipline for farm products after learning the import rules.</p>
+                <p>Look through <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a> for the main stages.</p>
+                <p>Which figure on your feed label are you unsure about? <a href="../contact-us.php" title="Contact Us">Send us a photograph</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Can I add a supplement to a complete concentrate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>Only after comparing the labels. Extra minerals, fat or vitamins may be unnecessary or even harmful.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Is VARAH's manufacturing in Punjab?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>No. The plant is at Pilkhani, Saharanpur, in Uttar Pradesh. Orders for Ludhiana are dispatched from there.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can feed dealers request technical sheets?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Ludhiana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Ludhiana, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. Anyone assessing an animal feed supplements supplier in Ludhiana can ask for composition, directions and packing details.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>Can engineering exporters add this category?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Ludhiana, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>They can, if they find a licensed feed importer. Contact us as an animal feed supplements exporter in Ludhiana to discuss products.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Can I add a supplement to a complete concentrate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "Only after comparing the labels. Extra minerals, fat or vitamins may be unnecessary or even harmful."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Is VARAH's manufacturing in Punjab?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "No. The plant is at Pilkhani, Saharanpur, in Uttar Pradesh. Orders for Ludhiana are dispatched from there."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can feed dealers request technical sheets?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Ludhiana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Ludhiana, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. Anyone assessing an animal feed supplements supplier in Ludhiana can ask for composition, directions and packing details."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "Can engineering exporters add this category?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Ludhiana, we provide export-grade packaging and the documentation international buyers need."
+        "text": "They can, if they find a licensed feed importer. Contact us as an animal feed supplements exporter in Ludhiana to discuss products."
       }
     }
   ]

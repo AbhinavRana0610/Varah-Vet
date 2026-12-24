@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Haryana | Varah";
-  $description = "Looking for animal feed supplements in Haryana? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Haryana | Varah Healthcare";
+  $description = "Animal feed supplements for Haryana's Murrah herds, egg farms and vet stores, made by Varah Healthcare just across the Yamuna in Saharanpur.";
   $keyword = "Animal feed supplements manufacturer in Haryana,Animal feed supplements supplier in Haryana,Animal feed supplements exporter in Haryana,Third party manufacturing of animal feed supplements in Haryana,Private label animal feed supplements in Haryana,Veterinary feed supplements Haryana";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Haryana - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Haryana</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">From Murrah Sheds to Egg Farms, One Supply Partner</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Haryana, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Few states take livestock as seriously as Haryana. Murrah buffaloes are family pride in Rohtak and Hisar, layer sheds line the roads around Barwala, and most villages have a store that sells veterinary products. VARAH HEALTHCARE is an animal feed supplements manufacturer in Haryana's immediate neighbourhood, with its plant in Saharanpur, the district that faces Yamunanagar and Karnal across the river.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> Separate ranges for buffalo, cow, goat and bird</li>
+                            <li><i class="fas fa-check"></i> Oral liquids, feed powders, gels and boluses</li>
+                            <li><i class="fas fa-check"></i> Herbal ingredients backed by minerals and vitamins</li>
+                            <li><i class="fas fa-check"></i> Stock for dealers, farms and marketing companies</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Choosing Products by Farm Type</h2>
+                    <p class="vpro-science-desc">Haryana does not have one kind of farm, so we do not push one standard list. We begin with who will use the product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Haryana starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Village Buffalo Owners</h3>
+                                <p>Households with two to five buffaloes want small packs, simple dosing and visible change in appetite and milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Commercial Dairies</h3>
+                                <p>Larger crossbred units plan by the month. They need cans and buckets, predictable stock and products that fit a feeding routine.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Poultry Sheds</h3>
+                                <p>Layer and broiler farms dose thousands of birds together, so water solubility and accurate strength come first.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>What Happens Before<br>a Carton Leaves Us</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Dealers put their own reputation behind what they sell. This is how we protect it.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Check What Comes In</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Mineral salts, vitamins and dried herbs are examined for identity and purity before the store accepts them.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Make to the Batch Sheet</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Ingredients are weighed and blended to a fixed formula, so that one batch performs like the next.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Inspect and Load</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Finished packs are batch-coded and checked for quality before they are released for dispatch.
         </p>
       </div>
     </div>
@@ -199,15 +198,17 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Haryana need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Haryana, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Distributors in Haryana often stock our feed range alongside our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving their customers one trusted source for complete farm animal nutrition.</p>
+                <h2>Why Haryana Dealers Prefer a Nearby Plant</h2>
+                <p>Distance decides how quickly an empty shelf is filled. Because we are an animal feed supplements manufacturer in Haryana's next-door district, stock for Yamunanagar, Karnal or Ambala has only a short road journey to make. That matters when a product sells out in the middle of the season.</p>
+                <p>Haryana's farmers are also well informed. The state is home to the National Dairy Research Institute in Karnal and the buffalo research institute in Hisar, and awareness of feeding is high. Buyers read labels and ask what each ingredient does. Our packs state composition and dosage clearly, so your counter staff can answer.</p>
+                <p>Milk producers can explore our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, while egg and broiler farms will find their products under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>.</p>
+                <p>Seasons shape the order book as well. Calcium leads during the winter calving months, electrolytes and vitamin C take over once the hot winds start, and digestive products are wanted whenever green fodder changes. Dealers who plan three months ahead rarely run short, and our team is happy to prepare that plan with you using last year's sales as a guide.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Haryana</li>
+                    <li><i class="fas fa-check-circle"></i> GMP-certified production</li>
+                    <li><i class="fas fa-check-circle"></i> Research team for herbal formulations</li>
+                    <li><i class="fas fa-check-circle"></i> Traceable batch codes</li>
+                    <li><i class="fas fa-check-circle"></i> Retail packs and farm-size packs</li>
+                    <li><i class="fas fa-check-circle"></i> ISO-certified units</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +220,18 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Haryana</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Haryana. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Haryana means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>A dealer in Sirsa serves cotton-belt villages with cows and goats. One in Panchkula may sell mostly to layer farms. As an animal feed supplements supplier in Haryana, we build each order around the local customer instead of sending the same carton everywhere.</p>
+                <p>New dealers can open with a short list of calcium, minerals, a digestive and a liver tonic. Once you see which animal feed supplements are asked for again, we add depth in those lines and drop the slow ones.</p>
+                <p>Where most Haryana orders begin:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For buffaloes in the first weeks of milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>A daily scoop for breeding and yield.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Shell, gut and summer care for birds.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Rumen and energy products for mixed herds.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, kids and broilers.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Vitamin and liver support after illness.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Haryana, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Planning a brand of your own? Our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label programme</a> covers formula, filling and label printing.</p>
             </div>
         </div>
     </section>
@@ -242,8 +242,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Haryana</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Haryana for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Haryana keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Trading firms in Gurugram, Faridabad and Panipat already sell many Indian goods abroad, and livestock care fits well beside them. As an animal feed supplements exporter in Haryana's trade network, we prepare goods for such firms and for importers who write to us directly.</p>
+                <p>We send samples and composition details first, agree on label language, and only then schedule production. Our animal feed supplements have reached Africa, the Middle East, Asia, Europe and the Americas. The full process is on our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export page</a>.</p>
+                <p>Tell us your district and the animals your customers keep. <a href="../contact-us.php" title="Contact Us">Write to our team</a> or ring +91-8475070000, and we will suggest an opening order with prices.</p>
             </div>
         </div>
     </section>
@@ -259,61 +260,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>How far is your plant from Haryana?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>Our plant is in Saharanpur, Uttar Pradesh, which borders Haryana along the Yamuna. Yamunanagar, Karnal and Ambala are the closest districts.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Can a new veterinary store open an account?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Yes. As an animal feed supplements supplier in Haryana, we work with first-time dealers and can suggest a small opening assortment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you have products for both buffaloes and poultry?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Haryana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Haryana, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. The two ranges are formulated separately, and the pack shows which species it is meant for along with the dose.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>Can Haryana trading firms export your products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Haryana, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. We work as an animal feed supplements exporter in Haryana for merchant exporters, with export cartons, labels and product papers.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +309,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "How far is your plant from Haryana?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "Our plant is in Saharanpur, Uttar Pradesh, which borders Haryana along the Yamuna. Yamunanagar, Karnal and Ambala are the closest districts."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Can a new veterinary store open an account?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Yes. As an animal feed supplements supplier in Haryana, we work with first-time dealers and can suggest a small opening assortment."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you have products for both buffaloes and poultry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Haryana, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Haryana, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. The two ranges are formulated separately, and the pack shows which species it is meant for along with the dose."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "Can Haryana trading firms export your products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Haryana, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. We work as an animal feed supplements exporter in Haryana for merchant exporters, with export cartons, labels and product papers."
       }
     }
   ]

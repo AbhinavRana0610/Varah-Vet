@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Delhi | Varah";
-  $description = "Looking for animal feed supplements in Delhi? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Delhi | Varah Healthcare";
+  $description = "Varah Healthcare makes herbal and mineral animal feed supplements for Delhi dairies, poultry traders and vet brands, with private label options.";
   $keyword = "Animal feed supplements manufacturer in Delhi,Animal feed supplements supplier in Delhi,Animal feed supplements exporter in Delhi,Third party manufacturing of animal feed supplements in Delhi,Private label animal feed supplements in Delhi,Veterinary feed supplements Delhi";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,10 +42,10 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Delhi - VARAH range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
-                                <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
+                                <img src="../images/feed-supplements-packed.webp" alt="VARAH animal feed supplements packed for dispatch to Delhi" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Delhi</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">One Partner for Every Species Your Customers Keep</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Delhi, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Delhi buys animal health products for a very mixed crowd: buffalo dairies in the city's dairy colonies, poultry traders, goat keepers in the outer villages and distributors who resell across North India. VARAH HEALTHCARE serves this market as an animal feed supplements manufacturer in Delhi's supply belt, producing liquids, powders, gels and boluses for all of them from one GMP-certified plant.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> Liquids, powders, gels and boluses under one roof</li>
+                            <li><i class="fas fa-check"></i> Herbal formulas built on time-tested ingredients</li>
+                            <li><i class="fas fa-check"></i> Dairy, poultry, goat and calf ranges</li>
+                            <li><i class="fas fa-check"></i> Sell under our name or launch your own brand</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-feed-supplements.webp" alt="Quality-tested feed supplements for livestock" title="Quality-tested feed supplements" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplements tested for livestock use" title="Quality-tested feed supplements" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">From Your Idea to a Product on the Shelf</h2>
+                    <p class="vpro-science-desc">Most Delhi buyers arrive with a market already in mind. Our job is to turn that brief into a stable, well-labelled product without delays.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Delhi starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>Range Planning</h3>
+                                <p>We talk through the species you sell for, the products that move fastest at your counters and the price band your customers accept.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>Formula and Trial Batch</h3>
+                                <p>Our R&amp;D team proposes a formula, often pairing herbs such as Shatavari or Ajwain with minerals and vitamins, and sends samples for field feedback.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>Bulk Run and Release</h3>
+                                <p>Approved products are made in bulk, checked for consistency, then packed and released with complete batch records.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Three Habits Behind Every<br>Batch We Make</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A reliable supplement is decided long before mixing starts. These habits keep our output consistent.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Test Raw Materials</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Herbs, minerals and vitamins are checked on arrival, and any lot that fails purity checks goes back.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Follow a Written Formula</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Every batch is weighed and mixed against a fixed recipe, so the hundredth batch matches the first.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Seal, Code and Dispatch</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Bottles, pouches and buckets are sealed, batch-coded and sent out with dosage guidance on every label.
         </p>
       </div>
     </div>
@@ -199,15 +198,16 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Delhi need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Delhi, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Many buyers in Delhi combine our range with targeted <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and amino acid support, and with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> made for the daily needs of cattle, goats and sheep, so every animal on the farm gets complete care.</p>
+                <h2>Why Delhi Brands Work with VARAH</h2>
+                <p>Delhi is a trading city. Many veterinary marketing companies here sell rather than manufacture, so they need a partner who can deliver a full range on schedule. That is why brands and distributors in Delhi-NCR already rely on VARAH: one animal feed supplements manufacturer in Delhi's reach, many product lines and a single point of contact.</p>
+                <p>Our plant in Saharanpur is under 200 km from the capital by road, which keeps restocking quick. Dairy buyers usually start with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, while poultry traders lean on our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>.</p>
+                <p>Every pack carries a batch code and species-wise dosage, which helps shop staff who advise farmers across the counter. When a Delhi customer asks which animal feed supplements suit a buffalo in milk, a goat after a long journey or a flock in the summer heat, the answer is printed right on the label.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Delhi</li>
+                    <li><i class="fas fa-check-circle"></i> GMP-certified manufacturing facility</li>
+                    <li><i class="fas fa-check-circle"></i> In-house R&amp;D for herbal formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Batch-wise testing and records</li>
+                    <li><i class="fas fa-check-circle"></i> Packs from 100 ml bottles to 20 kg buckets</li>
+                    <li><i class="fas fa-check-circle"></i> Regular road dispatch into Delhi-NCR</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +219,18 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Delhi</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Delhi. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Delhi means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Demand in Delhi changes with the season. Dairy colonies need calcium and minerals all year, poultry traders ask for stress and gut products in the hot months, and retail counters want small packs that sell fast. As an animal feed supplements supplier in Delhi, we keep fast movers ready and plan larger runs around your seasonal peaks.</p>
+                <p>The short road distance keeps delivery times to Delhi low, and we can combine liquids, powders and boluses in a single load. If you are new to animal feed supplements, our team will suggest a starter assortment based on the animals your customers keep, then refine it as sales data comes in.</p>
+                <p>Lines Delhi buyers order most:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Post-calving calcium for high-yield buffaloes.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Daily minerals for stall-fed cattle.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Gut, liver and stress care for flocks.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Digestion and energy support for goats and cattle.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Support for weight gain and feed conversion.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Vitamins and tonics for weak or recovering animals.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Delhi, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Need a product we do not list? Tell us what your customers are struggling with and we will build it with you, or put any of our formulas under your name through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label service</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +241,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Delhi</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Delhi for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Delhi keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Delhi is home to many merchant exporters, and several of them handle livestock health products alongside other goods. We support them, as well as overseas distributors who contact us directly, as an animal feed supplements exporter in Delhi with export-grade packing and full product documents.</p>
+                <p>Our range already reaches buyers in Africa, the Middle East, Asia, Europe and the Americas. We adapt labels to each destination, share samples for approval before production and confirm the schedule with you. Many importers first test two or three animal feed supplements, then widen the range once their farmers see results. Read more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Planning your range for Delhi? <a href="../contact-us.php" title="Contact Us">Send us your enquiry</a> or call +91-8475070000, and we will share product details, samples and a quote.</p>
             </div>
         </div>
     </section>
@@ -259,61 +259,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Which animals does your range cover?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>Cows, buffaloes, calves, goats, sheep, horses and poultry, with selected products for dogs and fish. Every pack carries species-wise dosage, so retailers can advise farmers with confidence.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Can I order a mixed range in one consignment?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Yes. Delhi distributors often combine liquids, powders and boluses in one order, and we plan mixed loads to keep freight costs sensible.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Are your formulas herbal?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Delhi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Delhi, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Most combine herbal extracts such as Shatavari, Ajwain and Ashwagandha with minerals and vitamins, and several products in the range are fully herbal.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>Do you supply buyers outside India?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Delhi, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. As an animal feed supplements exporter in Delhi, we provide export packing, labelling and documents for overseas distributors and brands.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +308,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Which animals does your range cover?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "Cows, buffaloes, calves, goats, sheep, horses and poultry, with selected products for dogs and fish. Every pack carries species-wise dosage, so retailers can advise farmers with confidence."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Can I order a mixed range in one consignment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Yes. Delhi distributors often combine liquids, powders and boluses in one order, and we plan mixed loads to keep freight costs sensible."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Are your formulas herbal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Delhi, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Delhi, we plan every delivery so your stock reaches you on time."
+        "text": "Most combine herbal extracts such as Shatavari, Ajwain and Ashwagandha with minerals and vitamins, and several products in the range are fully herbal."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "Do you supply buyers outside India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Delhi, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. As an animal feed supplements exporter in Delhi, we provide export packing, labelling and documents for overseas distributors and brands."
       }
     }
   ]

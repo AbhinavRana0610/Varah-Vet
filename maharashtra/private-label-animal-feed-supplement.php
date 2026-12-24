@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer MH | Varah";
-  $description = "Looking for private label animal feed supplements in Maharashtra? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement, Maharashtra | Varah";
+  $description = "Looking for a private label animal feed supplement manufacturer in Maharashtra? Varah Healthcare handles formula, samples, packing and label design.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Maharashtra,Private Label Animal Feed Supplements supplier in Maharashtra,Private Label Animal Feed Supplements exporter in Maharashtra,Third party manufacturing of private label animal feed supplements in Maharashtra,Private label private label animal feed supplements in Maharashtra";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Maharashtra - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Maharashtra - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Maharashtra - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Maharashtra</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Maharashtra</h1>
+                    <p class="vpro-product-subtitle">Own the Brand, Share the Workload</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Maharashtra, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>Pune start-ups, Nashik poultry consultants and Kolhapur dairy suppliers have something in common: they know their customers better than any distant company does. A brand built on that knowledge can last. If you want a private label animal feed supplement manufacturer in Maharashtra, VARAH HEALTHCARE will make and pack your range in Saharanpur under your name.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> Marathi, Hindi or English artwork</li>
+                            <li><i class="fas fa-check"></i> Ready or customised formulas</li>
+                            <li><i class="fas fa-check"></i> Suitable for start-ups and dairies</li>
+                            <li><i class="fas fa-check"></i> Liquids, powders, granules, gels, boluses</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Maharashtra - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Maharashtra - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Build It Like a Product, Not a Hobby</h2>
+                    <p class="vpro-science-desc">A little structure at the beginning prevents expensive changes later.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Maharashtra starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Write the Brief</h3>
+                                <p>Describe the animal, the problem, the user, the pack and the price in one page.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Judge the Sample</h3>
+                                <p>Check smell, flow, mixing and acceptance by animals, and ask three farmers to do the same.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Launch in Stages</h3>
+                                <p>Start with one division or one customer group. Expand when reorders arrive without reminders.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>The Work We Do<br>Behind Your Label</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Your customers see your name. These are the steps that support it.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Create or Adapt</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          A new or existing formula is prepared, and samples are shared for approval.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Manufacture and Test</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Production takes place in ISO and GMP-certified units with batch checks.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Pack and Deliver</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Approved artwork goes on the pack, and goods are sent to your warehouse.
         </p>
       </div>
     </div>
@@ -199,15 +198,19 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Maharashtra are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Maharashtra, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Your own-brand range in Maharashtra does not have to stop at feed supplements. You can include our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and mineral support, and when you are ready to grow abroad, our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service handles international supply.</p>
+                <h2>Launching in Maharashtra's Active Market</h2>
+                <p>The state has educated farmers, strong media and thousands of agri-shops, which makes it attractive and competitive at once. A private label animal feed supplement manufacturer in Maharashtra's market can help you enter quickly, but a clear identity is what keeps you there. Say what you stand for in one short Marathi sentence.</p>
+                <p>Think about channels. Cooperative stores reach dairy members, krishi seva kendras reach mixed farmers, and farm apps reach younger owners. Each expects a different margin and pack. Choose one main channel first, then learn it thoroughly.</p>
+                <p>Agricultural shows in Pune, Baramati and other centres are useful for testing interest. Collect phone numbers with permission, call within a week and ask about the visitor's herd before you mention a price.</p>
+                <p>Digital sales bring new questions about delivery and returns. Liquids are heavy and may leak if handled roughly, so powders, boluses and small bottles are easier to begin with online. Test the parcel by sending one to yourself.</p>
+                <p>Consider <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for cane-belt dairies, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for Nashik and Pune, and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for goat owners in Marathwada.</p>
+                <p>Set simple targets for the first year: number of active dealers, repeat orders and complaints solved. Total sales alone can mislead, because opening stock looks like success. Review the figures every quarter with someone outside the business who will ask uncomfortable questions. If a product is not moving, find out whether the cause is price, pack, explanation or need. Change one thing and test again before you abandon it or add another.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Maharashtra</li>
+                    <li><i class="fas fa-check-circle"></i> Formula support from our in-house team</li>
+                    <li><i class="fas fa-check-circle"></i> Your design or ours</li>
+                    <li><i class="fas fa-check-circle"></i> Wide selection of pack sizes</li>
+                    <li><i class="fas fa-check-circle"></i> Quality checks for each batch</li>
+                    <li><i class="fas fa-check-circle"></i> Clear quotation before you commit</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +221,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Maharashtra</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Maharashtra move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Maharashtra means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Maharashtra</h2>
+                <p>Veterinary marketing firms, nutrition consultants, milk unions and online sellers all have different needs. As a private label animal feed supplement supplier in Maharashtra, we discuss the business model first and the product second.</p>
+                <p>Prepare for success as well as failure. If a product suddenly sells well, can you fund a larger batch, arrange labels and answer more calls? Write a simple plan for doubling the volume, and share likely quantities with us in advance.</p>
+                <p>Protect the brand legally. Register the name and logo, keep the approved artwork safe and use the same colours everywhere. A private label animal feed supplement range becomes a business asset only when it clearly belongs to you.</p>
+                <p>Where new brands often begin:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>A daily product with repeat orders.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Strong demand from crossbred herds.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For pharmacies and clinics.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For consultants with farm clients.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goat and sheep markets.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler and calf care.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Maharashtra, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>Look through the <a href="animal-feed-supplements.php" title="Animal Feed Supplements">VARAH range</a> and choose the products you want to sample.</p>
             </div>
         </div>
     </section>
@@ -239,9 +244,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Maharashtra</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Maharashtra for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Maharashtra keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Maharashtra</h2>
+                <p>An own label can also travel through Mumbai to customers overseas. If you need a private label animal feed supplement exporter in Maharashtra, we can prepare export artwork and packing along with your domestic range.</p>
+                <p>Keep the core design the same, and change only what the destination requires. This saves cost and builds recognition. For the export process, visit <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Bring a page of notes or a full business plan. <a href="../contact-us.php" title="Contact Us">Begin with a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,61 +263,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>Can I sell my brand online?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
+                        <p>Yes, if you meet the platform's rules and the laws that apply to your product. Choose packs that survive courier handling.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
+                        <span>Can the label be in Marathi?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
+                        <p>Yes. Marathi text can be used in your artwork. Please have it checked by a fluent reader before printing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Who can use this service?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Maharashtra, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Maharashtra, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Start-ups, dealers, dairies and companies seeking a private label animal feed supplement supplier in Maharashtra are all welcome to enquire.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
+                        <span>Is there support for overseas labels?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Who owns the brand name?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Maharashtra, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes. We work as a private label animal feed supplement exporter in Maharashtra's trade network and adapt packs for each country.</p>
                     </div>
                 </div>
             </div>
@@ -326,50 +312,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "Can I sell my brand online?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
+        "text": "Yes, if you meet the platform's rules and the laws that apply to your product. Choose packs that survive courier handling."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help with label and packaging design?",
+      "name": "Can the label be in Marathi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
+        "text": "Yes. Marathi text can be used in your artwork. Please have it checked by a fluent reader before printing."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Who can use this service?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Maharashtra, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Maharashtra, we plan every delivery so your stock reaches you on time."
+        "text": "Start-ups, dealers, dairies and companies seeking a private label animal feed supplement supplier in Maharashtra are all welcome to enquire."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a minimum order for private label?",
+      "name": "Is there support for overseas labels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who owns the brand name?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Maharashtra, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes. We work as a private label animal feed supplement exporter in Maharashtra's trade network and adapt packs for each country."
       }
     }
   ]
