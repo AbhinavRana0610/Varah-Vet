@@ -1,8 +1,7 @@
-<?php $page_title = "Chick Feed Supplements Manufacturer in Brazzaville | Varah";
-  $description = "Looking for chick feed supplements in Brazzaville? Varah Healthcare offers third-party manufacturing for strong starts and better flock immunity.";
+<?php $page_title = "Chick Feed Supplier in Brazzaville | Varah Healthcare";
+  $description = "Chick feed supplements from India for Brazzaville poultry farms, households, projects and importers from Varah Healthcare: early vitamins, liver support.";
   $keyword = "Chick Feed Supplements manufacturer in Brazzaville,Chick Feed Supplements supplier in Brazzaville,Chick Feed Supplements exporter in Brazzaville,Third party manufacturing of chick feed supplements in Brazzaville,Private label chick feed supplements in Brazzaville";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Brazzaville - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Brazzaville - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry" title="VARAH Gout and Kidney Acidifier for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Brazzaville - VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Chick Feed Supplements Manufacturer in Brazzaville</h1>
-                    <p class="vpro-product-subtitle">A Strong Start for Every Chick</p>
+                    <h1 class="vpro-product-title">Chick Feed Manufacturer in Brazzaville</h1>
+                    <p class="vpro-product-subtitle">A Basket on the Head, Fifty Voices Inside It</p>
 
                     <div class="vpro-product-features">
-                        <p>The first few weeks decide how well a flock performs for the rest of its life. VARAH HEALTHCARE develops early-stage nutrition that helps chicks settle in quickly and grow evenly. As a trusted chick feed supplements manufacturer in Brazzaville, we produce water-soluble vitamins, electrolytes, acidifiers and immunity boosters that reduce early mortality and build healthy, uniform flocks.</p>
+                        <p>She crosses the avenue through hooting traffic, back straight, one hand free for greeting, and above her it is cheeping. Nobody turns round. Everyone knows that by Christmas this will be lunch. For poultry farms, households, projects and importers that need a chick feed manufacturer in Brazzaville, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Lower mortality in the first weeks</li>
-                            <li><i class="fas fa-check"></i> Better yolk absorption and gut health</li>
-                            <li><i class="fas fa-check"></i> Even growth and flock uniformity</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity before vaccination</li>
+                            <li><i class="fas fa-check"></i> For small farms, yards and training projects</li>
+                            <li><i class="fas fa-check"></i> For imported and locally hatched chicks</li>
+                            <li><i class="fas fa-check"></i> Vitamins in amounts for one jug</li>
+                            <li><i class="fas fa-check"></i> Liver and kidney support if a vet advises it</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
+                    <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Brazzaville - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Brazzaville - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">The Art of Carrying</h2>
+                    <p class="vpro-science-desc">Balance is everything.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a chick feed supplements manufacturer in Brazzaville starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Upright</h3>
+                                <p>No tilting. They slide.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Without Haste</h3>
+                                <p>But without stopping, either.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Straight Home</h3>
+                                <p>Greet people another day.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Chick Feed Supplements</h2>
+      <h2>Carry,<br>Unpack, Water</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        In that order, quickly.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Carry</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          In shade, with air at the sides.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Unpack</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Within the hour.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Water</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          First. Then feed.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Hatcheries and broiler farmers in Brazzaville know that a weak start is hard to recover from later. As an experienced chick feed supplements manufacturer in Brazzaville, VARAH HEALTHCARE helps veterinary brands and distributors launch reliable chick care products quickly, without investing in their own plant.</p>
-                <p>The first weeks decide how a flock performs, so our chick products are easy to give through drinking water or feed and come with clear dosage guidance for hatcheries and farms.</p>
-                <p>A good start needs good follow-up. Poultry farmers in Brazzaville often continue with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> after the brooding stage, and add our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to support healthy weight gain.</p>
+                <h2>From the Airport to the First Full Crop</h2>
+                <p>Many day-old chicks have a flight behind them, then a hall, a car boot, a market. By the time they get home they're thirsty, and a day older than it says on the box. A chick feed manufacturer in Brazzaville's market has to think of this day. Water at once, in flat drinkers with pebbles in so nobody drowns, and vitamins in it by label. Feed an hour or two later, on paper.</p>
+                <p>It's warm here, but not at three in the morning after rain. Without a hen or a lamp they huddle together, and the ones in the middle suffocate. A charcoal stove gives heat and also a gas that you can't smell. So put it behind a sheet of metal, with an opening above, or use an electric or gas brooder.</p>
+                <p>Feed's dear, and people stretch it with maize. In the first three weeks that's saving at the wrong end. A small bird with good starter overtakes a large one with maize by week five.</p>
+                <p>Ask for the hatchery's vaccination card. Newcastle and Gumboro are common, and a vaccine that was carried across town in a plastic bag no longer protects. Agree with the vet who brings it, and how it's kept cold.</p>
+                <p>Vitamins, liver and kidney products don't stop any infection. If several die in a day, keep one that's freshly dead, cool and wrapped up, and take it to be examined.</p>
+                <p>Practise carrying. Before the fifty voices come fill a basket with fifty small lemons, put it on someone's head, someone who can do it, and off you go along the actual route from the bus stop to the yard. An assistant walks alongside with a watch and a notebook. At the first corner a friend's standing, how are you, how's your mother? Four minutes. In the sun. Write it down. At the second corner there's a staircase, and three lemons roll out and down the whole length of it, with children after them. At the third there's a puddle and a detour. Twenty-six minutes altogether, eleven of them in full sun, three missing. Now plan the real route: earlier in the day, along the wall where it's shady, no stairs, and somebody goes on ahead and does all the greeting. On the basket a damp, light cloth, not lying on top but stretched. At home the water's already standing there. Second practice round: thirteen minutes, all the lemons present. On the actual day everyone in the street knows what's going on and calls out from the doorways: not now, she's carrying! You make lemonade out of the lemons. It's drunk beside the brooder, in whispers.</p>
+                <p>When they're bigger see <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and, for broilers, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins stop after the number of days on the pack. Forty-nine, fifty. All there. How's your mother?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Brazzaville</li>
+                    <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
+                    <li><i class="fas fa-check-circle"></i> Liver and kidney support options</li>
+                    <li><i class="fas fa-check-circle"></i> Clear daily preparation</li>
+                    <li><i class="fas fa-check-circle"></i> Checked production</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Supplier in Brazzaville</h2>
-                <p>We keep ready stock of our most popular chick care formulas for distributors, veterinary marketing companies, hatcheries and broiler integrators across Brazzaville. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your chick feed supplements supplier in Brazzaville means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our chick care range works well alongside:</p>
+                <h2>Chick Feed Supplier in Brazzaville</h2>
+                <p>Sellers of chicks can hand over a card with arrival, water, heat and vaccination. A chick feed supplier in Brazzaville will gladly provide the part on vitamins, and that part's the shortest.</p>
+                <p>Order packs for fifty and for five hundred. Chick feed products in large tubs stay open too long in the damp.</p>
+                <p>Projects should teach the route home, too.</p>
+                <p>For those who've grown out of the basket:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For hens in lay, by label.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible chick feed supplements supplier in Brazzaville, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Hatcheries and sellers may like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a starter sachet with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Exporter in Brazzaville</h2>
-                <p>Young flocks everywhere face the same risks: transport stress, dehydration and weak immunity in the first weeks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable chick feed supplements exporter in Brazzaville for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced chick feed supplements exporter in Brazzaville keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Chick Feed Exporter in Brazzaville</h2>
+                <p>The importer has vitamins, class and French directions examined. If you want a chick feed exporter in Brazzaville, give the usual batch size and how water is offered.</p>
+                <p>The way continues at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>How many lemons got lost? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which chick feed supplements do you produce?</span>
+                        <span>What do chicks need first after a journey?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks.</p>
+                        <p>Clean, cool but not cold water, straight away. Offer feed a little later, and vitamins by label if needed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should chick supplements be started?</span>
+                        <span>Is charcoal heating dangerous?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks.</p>
+                        <p>Yes, it can give off carbon monoxide. Use good ventilation and a shield, or choose another heat source.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How can I stop chicks drowning?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Brazzaville, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Brazzaville, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Use shallow drinkers or put clean pebbles in them. A chick feed supplier in Brazzaville can advise on vitamin amounts per litre.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>What if several chicks die in one day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are these supplements safe for day-old chicks?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply chick supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a chick feed supplements exporter in Brazzaville, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Take a fresh, cooled one to a vet for examination. Contact us as a chick feed exporter in Brazzaville for nutrition only.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which chick feed supplements do you produce?",
+      "name": "What do chicks need first after a journey?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks."
+        "text": "Clean, cool but not cold water, straight away. Offer feed a little later, and vitamins by label if needed."
       }
     },
     {
       "@type": "Question",
-      "name": "When should chick supplements be started?",
+      "name": "Is charcoal heating dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks."
+        "text": "Yes, it can give off carbon monoxide. Use good ventilation and a shield, or choose another heat source."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How can I stop chicks drowning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Brazzaville, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Brazzaville, we plan every delivery so your stock reaches you on time."
+        "text": "Use shallow drinkers or put clean pebbles in them. A chick feed supplier in Brazzaville can advise on vitamin amounts per litre."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "What if several chicks die in one day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are these supplements safe for day-old chicks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply chick supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a chick feed supplements exporter in Brazzaville, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Take a fresh, cooled one to a vet for examination. Contact us as a chick feed exporter in Brazzaville for nutrition only."
       }
     }
   ]

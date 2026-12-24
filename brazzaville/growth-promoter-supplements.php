@@ -1,8 +1,7 @@
-<?php $page_title = "Growth Promoter Supplements Manufacturer in Brazzaville | Varah";
-  $description = "Looking for growth promoter supplements in Brazzaville? Varah Healthcare offers third-party manufacturing for faster growth in livestock and poultry.";
+<?php $page_title = "Growth Promoter Supplements Supplier, Brazzaville | Varah";
+  $description = "Growth promoter supplements manufacturer in Brazzaville's market: Varah Healthcare in India supplies herbal Calf Expert and a poultry nutrient liquid.";
   $keyword = "Growth Promoter Supplements manufacturer in Brazzaville,Growth Promoter Supplements supplier in Brazzaville,Growth Promoter Supplements exporter in Brazzaville,Third party manufacturing of growth promoter supplements in Brazzaville,Private label growth promoter supplements in Brazzaville";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Brazzaville - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Brazzaville - VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm" title="Healthy poultry flock on a farm" width="721" height="590" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Brazzaville - VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm thumbnail" width="721" height="590" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Brazzaville</h1>
-                    <p class="vpro-product-subtitle">Faster, Healthier Growth the Natural Way</p>
+                    <p class="vpro-product-subtitle">A Gorilla Baby Weighs Two Kilos and Has Plenty of Time</p>
 
                     <div class="vpro-product-features">
-                        <p>Faster growth means earlier market weight, lower feed costs and better returns for farmers. VARAH HEALTHCARE develops supplements that support growth naturally. As a trusted growth promoter supplements manufacturer in Brazzaville, we produce liquid premixes with vitamins, amino acids, minerals and herbal extracts that improve appetite, feed conversion and weight gain in livestock and poultry.</p>
+                        <p>In the forests of the north a silverback weighs as much as three men. He began smaller than a human child, clung to his mother's fur for months and ate nothing but leaves and milk. There was no bottle. For farms, projects, agrovets and importers that need a growth promoter supplements manufacturer in Brazzaville, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain</li>
-                            <li><i class="fas fa-check"></i> Better feed conversion ratio</li>
-                            <li><i class="fas fa-check"></i> Improved appetite and digestion</li>
-                            <li><i class="fas fa-check"></i> Uniform growth across the flock or herd</li>
+                            <li><i class="fas fa-check"></i> Calf Expert for calves, as the label says</li>
+                            <li><i class="fas fa-check"></i> A liquid made for poultry and nothing else</li>
+                            <li><i class="fas fa-check"></i> For small cattle projects and broiler growers</li>
+                            <li><i class="fas fa-check"></i> No antibiotic in the listed formulas</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
+                    <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Brazzaville - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Brazzaville - VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">How Big Ones Begin</h2>
+                    <p class="vpro-science-desc">Small, and held tight.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a growth promoter supplements manufacturer in Brazzaville starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Close to Mother</h3>
+                                <p>Milk, warmth, protection.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Then Curious</h3>
+                                <p>A leaf here, a leaf there.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Then Large</h3>
+                                <p>It takes years. That is fine.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Growth Promoter Supplements</h2>
+      <h2>Hold,<br>Feed, Let Go</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        A little further each week.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Hold</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Dry, warm, with the cow.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Milk first, tender leaves next.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Let Go</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          When she manages alone.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Brazzaville are under constant pressure to reach market weight sooner at a lower cost. As an experienced growth promoter supplements manufacturer in Brazzaville, VARAH HEALTHCARE helps veterinary brands and distributors launch effective growth products quickly, without investing in their own plant.</p>
-                <p>The dosage guide covers chicks, growers, finishers, layers and breeders, so one product supports the whole flock cycle and makes it simple for your customers to use correctly.</p>
-                <p>Buyers in Brazzaville use this range for both birds and animals, so it fits well with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flock health and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for daily herd nutrition.</p>
+                <h2>Growing Without Tricks</h2>
+                <p>Broiler growers in particular are offered powders that make chickens balloon. Some of them contain hormones or antibiotics nobody mentions. A growth promoter supplements manufacturer in Brazzaville's market has to be as open as a window: neither of our two formulas lists antibiotics or hormones, and the composition's in writing. Your importer can have it tested.</p>
+                <p>The poultry liquid's made of soya protein hydrolysate, amino acids and vitamins. It may complement a feed in which there's a small gap. If the feed consists of maize and hope, half a kilo of protein's missing, and no spoonful can close that. So first go for a decent broiler feed, and only then calculate.</p>
+                <p>Broilers that don't grow are usually too crowded, too hot, thirsty, or ill. Weigh ten every week, on the same day, before feeding. The curve tells you when it began.</p>
+                <p>Calf Expert's the herbal product with vitamins and minerals for calves, 500 ml and 1 litre. Calves need colostrum in the first hours, sufficient milk, dry ground, protection from flies, and in tsetse areas someone who tests. A supplement can keep them company, not raise them.</p>
+                <p>For lambs, kids, piglets or anything else that's small there's no transferring doses. Only what's on the label counts.</p>
+                <p>Be the mother. For one day somebody takes over the smallest calf in the project and stays within an arm's length of it, just as they do in the forest. No telephone. If it lies down, sit down. When it gets up, get up as well. You'll notice things that no visitor sees. It drinks four times instead of twice, but only if nobody's standing behind it. It goes out into the sun at eight, back at nine, and then it can't find any shade, for the shade's been taken by the big ones. From ten till three it stands there breathing. That's five hours in which nothing grows! At midday twenty flies are sitting on its navel. Shoo them off, look at it: moist. The agent has to come today and not on Thursday. In the evening you smell of calf, and you've written four lines: drinks alone, needs own shade, navel, flies. The agent's been, there's a mat of palm leaves up in the corner, and the big ones have been locked out for the midday hours. After two weeks you'd no longer recognise it. It recognises you, though, and comes running up. That'll get trying when it weighs three hundred kilos. Gorilla mothers know this. At some stage they simply sit down further away.</p>
+                <p>They continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, birds with <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Use growth promoter supplements with your eyes open and the label in your hand. He's still clinging on. Let him.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Brazzaville</li>
+                    <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
+                    <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
+                    <li><i class="fas fa-check-circle"></i> Useful beside deworming and starter</li>
+                    <li><i class="fas fa-check-circle"></i> Tested in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Brazzaville</h2>
-                <p>We keep ready stock of our most popular growth formulas for distributors, veterinary marketing companies, poultry integrators and livestock farms across Brazzaville. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your growth promoter supplements supplier in Brazzaville means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our growth range works well alongside:</p>
+                <p>Broiler growers can send a growth promoter supplements supplier in Brazzaville their feed label, ten weekly weights, density and temperature. Then we'll see if there's a gap, or only a lack of shade.</p>
+                <p>Agrovets should store calf and poultry products far apart. Growth promoter supplements invite the question whether they'd do for goats as well, and the answer's no.</p>
+                <p>Don't buy unlabelled powders, no matter who's recommending them.</p>
+                <p>Others who began small:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle and goats.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible growth promoter supplements supplier in Brazzaville, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>A more modest name can be arranged through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Brazzaville</h2>
-                <p>Farmers in many countries want the same result: faster growth at a lower feed cost. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable growth promoter supplements exporter in Brazzaville for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced growth promoter supplements exporter in Brazzaville keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Name, class, herbs and test scope are to be clarified by the importer. If you need a growth promoter supplements exporter in Brazzaville, say poultry or calves, and we'll send one data sheet.</p>
+                <p>More on that at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>What did you see at nine o'clock? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which growth promoter supplements do you produce?</span>
+                        <span>Do your products contain hormones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs.</p>
+                        <p>None are listed, nor are antibiotics. Ask for composition, and let your importer arrange any tests required.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do growth promoter supplements work?</span>
+                        <span>Why are my broilers growing slowly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner.</p>
+                        <p>Check feed protein, density, heat, water and health. Weigh ten birds weekly to see when growth slowed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can the poultry liquid replace broiler feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Brazzaville, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Brazzaville, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. A growth promoter supplements supplier in Brazzaville would look at the feed first; the liquid only complements it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can Calf Expert be given to kids or lambs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are your growth promoters safe for regular use?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply growth promoters to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a growth promoter supplements exporter in Brazzaville, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Not unless a label says so. Contact us as a growth promoter supplements exporter in Brazzaville for its listed use.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which growth promoter supplements do you produce?",
+      "name": "Do your products contain hormones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs."
+        "text": "None are listed, nor are antibiotics. Ask for composition, and let your importer arrange any tests required."
       }
     },
     {
       "@type": "Question",
-      "name": "How do growth promoter supplements work?",
+      "name": "Why are my broilers growing slowly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner."
+        "text": "Check feed protein, density, heat, water and health. Weigh ten birds weekly to see when growth slowed."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can the poultry liquid replace broiler feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Brazzaville, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Brazzaville, we plan every delivery so your stock reaches you on time."
+        "text": "No. A growth promoter supplements supplier in Brazzaville would look at the feed first; the liquid only complements it."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can Calf Expert be given to kids or lambs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your growth promoters safe for regular use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply growth promoters to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a growth promoter supplements exporter in Brazzaville, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Not unless a label says so. Contact us as a growth promoter supplements exporter in Brazzaville for its listed use."
       }
     }
   ]
