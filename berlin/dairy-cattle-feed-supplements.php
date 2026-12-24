@@ -1,8 +1,7 @@
-<?php $page_title = "Dairy Cattle Feed Supplements Manufacturer in Berlin | Varah";
-  $description = "Looking for dairy cattle feed supplements in Berlin? Varah Healthcare offers third-party manufacturing for better milk yield and herd health.";
+<?php $page_title = "Dairy Cattle Feed Supplements Supplier in Berlin | Varah";
+  $description = "Dairy cattle feed supplements from India for Berlin and Brandenburg dairies, feed traders and importers from Varah Healthcare: energy, calcium, udder care.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Berlin,Dairy Cattle Feed Supplements supplier in Berlin,Dairy Cattle Feed Supplements exporter in Berlin,Third party manufacturing of dairy cattle feed supplements in Berlin,Private label dairy cattle feed supplements in Berlin";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Berlin - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Berlin - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
                             </div>
                         </div>
                     </div>
@@ -52,7 +51,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Berlin - VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -63,22 +62,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Berlin</h1>
-                    <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
+                    <p class="vpro-product-subtitle">Flat White, Oat or Real, That Will Be Four Eighty</p>
 
                     <div class="vpro-product-features">
-                        <p>Healthy, well-fed cows give more milk, conceive on time and stay productive for longer. VARAH HEALTHCARE develops dairy nutrition that supports every stage of the lactation cycle. As a trusted dairy cattle feed supplements manufacturer in Berlin, we produce mineral, vitamin, calcium and digestive formulas that help farmers improve milk yield, fat percentage and overall herd health.</p>
+                        <p>The barista draws a fern in the foam and takes eleven seconds over it. Thirty kilometres further out somebody has been up since four for the lower part of the cup. Nobody has ever drawn them a fern. For dairies, feed traders and importers that need a dairy cattle feed supplements manufacturer in Berlin, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Higher milk yield and fat percentage</li>
-                            <li><i class="fas fa-check"></i> Better fertility and conception rates</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Improved digestion and rumen health</li>
+                            <li><i class="fas fa-check"></i> For large Brandenburg herds and small cheese dairies</li>
+                            <li><i class="fas fa-check"></i> For maize silage, grass, rapeseed meal, grain and beet pulp</li>
+                            <li><i class="fas fa-check"></i> For drought years, sandy fields and hot July barns</li>
+                            <li><i class="fas fa-check"></i> Use defined by stage and by figures</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -92,31 +91,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
+                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Berlin - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Berlin - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every dairy formula follows a clear and documented path.</p>
+                    <h2 class="vpro-science-title">Anatomy of a Good Cup</h2>
+                    <p class="vpro-science-desc">From the bottom up.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a dairy cattle feed supplements manufacturer in Berlin starts with understanding your market, cattle breeds, feeding practices and price positioning.</p>
+                                <h3>Milk</h3>
+                                <p>Rumen, water, rest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Foam</h3>
+                                <p>Protein, and a healthy udder.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Fern</h3>
+                                <p>Pure vanity. But nice.</p>
                             </div>
                         </li>
                     </ul>
@@ -131,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Dairy Cattle Feed Supplements</h2>
+      <h2>Steam,<br>Pour, Draw</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        In that order only.
       </p>
     </div>
 
@@ -147,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Steam</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Bring the basics up to temperature.
         </p>
       </div>
 
@@ -162,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Pour</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Feed by group and need.
         </p>
       </div>
 
@@ -179,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Draw</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          The extra comes last.
         </p>
       </div>
     </div>
@@ -193,15 +192,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy farmers in Berlin depend on consistent nutrition to keep their herds productive through heat stress, calving and peak lactation. As an experienced dairy cattle feed supplements manufacturer in Berlin, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>To build a full dairy program in Berlin, our team recommends combining these products with a balanced <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for reproductive health and a fast-acting <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows around calving time.</p>
+                <h2>Dairying on Sand, With Sharp Pencils</h2>
+                <p>Milk price down, diesel up, rain elsewhere. Farms around the capital have learned to do their sums with a sharp pencil. A dairy cattle feed supplements manufacturer in Berlin's market should therefore name the purpose, the grams, the period and the cost per cow and day, and leave room for the word no. Many herds are already well supplied by a feed adviser and a mineral feed. In these cases nothing further is needed.</p>
+                <p>Maize on sand can have little starch after a dry summer, and grass grows when it likes. Analyse each cut and each clamp. If energy is missing for fresh cows, bypass fat may be one option among several, along with better forage and more room at the trough.</p>
+                <p>Heat has arrived in the north. From about twenty-five degrees high yielders begin to suffer. Shade, fans, sprinklers and drinking places help straight away. Dairy cattle feed supplements for hot spells can follow afterwards, if they are permitted and calculated.</p>
+                <p>Cell counts are a milking matter. Udder products do not treat mastitis, and in the EU no feed may be advertised as if it did.</p>
+                <p>Transition cows show in three weeks what was done in the dry period. Look at them, before looking at the catalogue.</p>
+                <p>Draw the fern. Everyone in the team gets a cup of coffee, a jug of milk and one attempt. The results look like a cabbage, a jellyfish, a map of Brandenburg. Ask the only one who managed it how it works, and they will say something disappointing: the milk has to be right first, cold jug, correct temperature, no big bubbles. Drawing is the final second. Now hang a photo of the cabbage beside the feeding plan and go through the fresh cow group. Milk, that means dry matter intake: right? Temperature, that means lying time and water: right? Bubbles, that means everything that disturbs, regrouping, a slippery passage, a neighbour with horns: all gone? If a single answer is no, the fern has to wait. If all of them are yes, you may discuss the additive, for one second, with a steady hand. Repeat the coffee test in a month. The cabbages will have improved. Presumably the fresh cows will too, but that you will not find out from the foam. You'll have to look at the milk record.</p>
+                <p>For minerals go to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for calving to <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, for the rumen to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pour dairy cattle feed supplements in last. Four eighty. Do you have it smaller?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom dairy formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Berlin</li>
+                    <li><i class="fas fa-check-circle"></i> Suited to large herds and farm dairies</li>
+                    <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
+                    <li><i class="fas fa-check-circle"></i> Products for udder and uterus</li>
+                    <li><i class="fas fa-check-circle"></i> Clear use at every stage</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production</li>
                 </ul>
             </div>
         </div>
@@ -213,17 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Berlin</h2>
-                <p>We keep ready stock of our most popular dairy formulas for distributors, veterinary marketing companies, milk cooperatives and large dairy farms across Berlin. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your dairy cattle feed supplements supplier in Berlin means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our dairy range works well alongside:</p>
+                <p>Let us have the ration calculation, forage tests, milk record and present mineral feed. A dairy cattle feed supplements supplier in Berlin can check whether anything at all is missing.</p>
+                <p>Feed traders should ask for category and permitted claims before they print a flyer. Dairy cattle feed supplements with a health promise can be a costly flyer.</p>
+                <p>Test on one group, at one time of year, with one change.</p>
+                <p>On the same counter:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals, if the ration has a gap.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk around calving, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and heat stress.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Need a dairy product that is not listed? As a flexible dairy cattle feed supplements supplier in Berlin, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Traders can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy line under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -234,8 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Berlin</h2>
-                <p>Dairy herds in many countries face the same challenges: heat stress, mineral deficiencies and low fertility. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable dairy cattle feed supplements exporter in Berlin for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, fodder and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced dairy cattle feed supplements exporter in Berlin keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Additive status and category come before taste, price and foam. If you need a dairy cattle feed supplements exporter in Berlin, send the importer's checklist and one ration.</p>
+                <p>The route is explained at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Cabbage or fern? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -251,61 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which dairy cattle feed supplements do you produce?</span>
+                        <span>Our cows already get a mineral feed. Do they need more?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms.</p>
+                        <p>Often not. Calculate the whole ration first, since doubling some elements can be harmful and may break legal limits.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do these supplements improve milk yield?</span>
+                        <span>At what temperature do cows suffer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation.</p>
+                        <p>High yielders can feel heat stress from the low to mid twenties, depending on humidity. Cool and water them early.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How do we prove an effect?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Berlin, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Berlin, we plan every delivery so your stock reaches you on time.</p>
+                        <p>One group, one change, a fixed time and recorded milk data. A dairy cattle feed supplements supplier in Berlin can supply dose and contents.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label dairy supplements?</span>
+                        <span>May a feed be advertised against mastitis?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be given to pregnant and lactating cows?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply dairy supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a dairy cattle feed supplements exporter in Berlin, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>No, feed may not claim to treat disease. Contact us as a dairy cattle feed supplements exporter in Berlin for neutral product facts.</p>
                     </div>
                 </div>
             </div>
@@ -320,50 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which dairy cattle feed supplements do you produce?",
+      "name": "Our cows already get a mineral feed. Do they need more?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms."
+        "text": "Often not. Calculate the whole ration first, since doubling some elements can be harmful and may break legal limits."
       }
     },
     {
       "@type": "Question",
-      "name": "How do these supplements improve milk yield?",
+      "name": "At what temperature do cows suffer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation."
+        "text": "High yielders can feel heat stress from the low to mid twenties, depending on humidity. Cool and water them early."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How do we prove an effect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Berlin, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Berlin, we plan every delivery so your stock reaches you on time."
+        "text": "One group, one change, a fixed time and recorded milk data. A dairy cattle feed supplements supplier in Berlin can supply dose and contents."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label dairy supplements?",
+      "name": "May a feed be advertised against mastitis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be given to pregnant and lactating cows?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply dairy supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a dairy cattle feed supplements exporter in Berlin, we provide export-grade packaging and the documentation international buyers need."
+        "text": "No, feed may not claim to treat disease. Contact us as a dairy cattle feed supplements exporter in Berlin for neutral product facts."
       }
     }
   ]

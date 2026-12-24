@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Bishkek | Varah";
-  $description = "Looking for mineral mixture in Bishkek? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Bishkek | Varah Healthcare";
+  $description = "Mineral mixture from India for Bishkek dairy, beef, sheep and goat farms, agrovets and importers from Varah Healthcare: calcium, phosphorus, zinc.";
   $keyword = "Mineral Mixture manufacturer in Bishkek,Mineral Mixture supplier in Bishkek,Mineral Mixture exporter in Bishkek,Third party manufacturing of mineral mixture in Bishkek,Private label mineral mixture in Bishkek";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Bishkek - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Bishkek - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Bishkek - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Bishkek</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">Salt on the Stone at the Top of the Pass</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Bishkek, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>The herder empties a bag on a flat rock, whistles, and within minutes the slope starts moving. A thousand tongues, a sound like distant rain. Salt is the oldest telephone in the mountains. For cattle, sheep and goat farms, dairies, agrovets and importers that need a mineral mixture manufacturer in Bishkek, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
+                            <li><i class="fas fa-check"></i> For mountain grass, hay, straw, barley and alfalfa</li>
+                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
+                            <li><i class="fas fa-check"></i> For winter sheds rather than summer rocks</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Bishkek - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Bishkek - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What the Stone Can Tell You</h2>
+                    <p class="vpro-science-desc">Read it when it is empty.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Bishkek starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Licked Clean</h3>
+                                <p>They wanted salt. Of course.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Gnawed</h3>
+                                <p>Something else is missing too.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Ignored</h3>
+                                <p>The grass has everything. Lovely.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>Whistle,<br>Weigh, Share</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Everyone gets a place.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Whistle</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Feed at the same hour daily.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Grams per head, not per sack.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Share</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Enough trough for the shy ones.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Bishkek increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Bishkek, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>Minerals work best with the right support. Along with this product, buyers in Bishkek choose our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> to help prevent milk fever and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> to keep the whole herd healthy.</p>
+                <h2>Beyond Salt: Minerals for the Shed Months</h2>
+                <p>Salt's sodium and chlorine, no more. It fetches the flock, but doesn't make bone. A mineral mixture manufacturer in Bishkek's market comes into it as soon as the green is gone: hay that's been rained on, straw and barley often have too little of several elements, in varying proportions. Which ones, that's shown by a feed test, not by the salesman's thumb.</p>
+                <p>In our product there's 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, with vitamins and lactobacillus. Cows get as a general amount 40 to 50 grams per day, and calves, sheep and goats 20 to 25. A hundred goats use 2 to 2.5 kilos a day. Over five winter months that's between 300 and 375 kilos, so calculate beforehand who really needs it.</p>
+                <p>In mountain regions iodine and selenium are sometimes scarce. Weak lambs, stiff legs, swellings at the throat are signs for a vet to look into. Don't add any of these on your own, for with selenium the distance between help and harm is short.</p>
+                <p>Sheep and copper: check the total amount first, always. Rams and wethers on barley need calcium and water, or they'll form stones.</p>
+                <p>Don't sprinkle a mixture with vitamins and live bacteria on a rock in the rain. It belongs in the feed, evenly, under a roof. Leave the rock to the salt.</p>
+                <p>Whistle for a count. In the shed scatter the day's mineral, mixed into barley, along the whole length of the trough, whistle, and stand on a crate with a watch. In the first ten seconds the strong ones are there, shoulder to shoulder. How many can fit? Sixty. How many have you got? A hundred. So forty are standing behind, politely, and those are precisely the ones you've bought it for: the young ewes, the old one with the bell, the one with twins. After two minutes the trough's empty. The big ones have had a double portion, and the forty the smell of it. Pull out another trough! Along the opposite wall, just planks, ten metres. Whistle again tomorrow. Now it runs left and right, all heads down, not one standing behind. Count to be sure. A hundred. The old one with the bell has the place at the very end and is taking her time. It cost four planks and twelve nails. The sack lasts exactly as long as calculated, because now everybody's eating their own. And the sound's back again. Distant rain, but indoors.</p>
+                <p>For milk there's <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Weigh out mineral mixture for winter and keep the salt for the pass. Two fingers in your mouth. No, like this.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bishkek</li>
+                    <li><i class="fas fa-check-circle"></i> For hay, straw and barley rations</li>
+                    <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
+                    <li><i class="fas fa-check-circle"></i> 12.75% phosphorus and 9000 mg zinc per kg</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins and lactobacillus added</li>
+                    <li><i class="fas fa-check-circle"></i> 1 to 20 kg packs</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Bishkek</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Bishkek. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Bishkek means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Mention to a mineral mixture supplier in Bishkek the number of animals, winter weeks, kilos of hay, straw and barley, and the length of the trough. The last one's not a joke.</p>
+                <p>Agrovets could sell salt and minerals next to each other, with one sentence on the difference. Mineral mixture isn't replaced by a lick stone, nor the stone by a mixture.</p>
+                <p>Order in August, share in October.</p>
+                <p>Along the same trough:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk around calving, on advice.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Bishkek, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Farm groups can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a winter mineral with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Bishkek</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Bishkek for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Bishkek keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Limits, vitamins, live bacteria, species and languages need the importer's examination. If you need a mineral mixture exporter in Bishkek, send the winter ration and the month of delivery.</p>
+                <p>The road over the pass is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>How many were standing behind? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Is a salt lick enough in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>It covers sodium mainly. Calcium, phosphorus, zinc and others depend on forage, so test it and calculate the rest.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>How much trough space do sheep need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>Enough for all to eat at once, often 30 to 45 cm per adult, depending on size. Count who stands behind.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>What does a flock of 100 goats need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bishkek, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Bishkek, we plan every delivery so your stock reaches you on time.</p>
+                        <p>About 2 to 2.5 kg a day at the general rate. A mineral mixture supplier in Bishkek can adjust that to your ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can it be laid out on pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Bishkek, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>No, rain ruins vitamins and bacteria. Contact us as a mineral mixture exporter in Bishkek about mixing it into feed under cover.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Is a salt lick enough in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "It covers sodium mainly. Calcium, phosphorus, zinc and others depend on forage, so test it and calculate the rest."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "How much trough space do sheep need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "Enough for all to eat at once, often 30 to 45 cm per adult, depending on size. Count who stands behind."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "What does a flock of 100 goats need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bishkek, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Bishkek, we plan every delivery so your stock reaches you on time."
+        "text": "About 2 to 2.5 kg a day at the general rate. A mineral mixture supplier in Bishkek can adjust that to your ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can it be laid out on pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Bishkek, we provide export-grade packaging and the documentation international buyers need."
+        "text": "No, rain ruins vitamins and bacteria. Contact us as a mineral mixture exporter in Bishkek about mixing it into feed under cover."
       }
     }
   ]
