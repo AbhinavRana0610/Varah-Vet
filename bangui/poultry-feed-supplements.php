@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Bangui | Varah";
-  $description = "Looking for poultry feed supplements in Bangui? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Bangui | Varah";
+  $description = "Poultry feed supplements from India for Bangui households, layer and broiler farms and importers from Varah Healthcare: toxin, gut, liver, shell, vitamins.";
   $keyword = "Poultry Feed Supplements manufacturer in Bangui,Poultry Feed Supplements supplier in Bangui,Poultry Feed Supplements exporter in Bangui,Third party manufacturing of poultry feed supplements in Bangui,Private label poultry feed supplements in Bangui";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Bangui - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Bangui - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Bangui - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Bangui</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">The Cock Crows in Sango and Is Understood by Everybody</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Bangui, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>There are dozens of languages in this country and one that joins them all. The cock on the wall uses neither, and still the whole street knows it is a quarter to five. For household flocks, layer and broiler farms, feed mixers and importers that need a poultry feed supplements manufacturer in Bangui, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For yard hens, small egg farms and broilers</li>
+                            <li><i class="fas fa-check"></i> For maize, cassava, groundnut, soya, fish and bran</li>
+                            <li><i class="fas fa-check"></i> For questions about gut, liver, shells and mould</li>
+                            <li><i class="fas fa-check"></i> Explained so that it can be passed on</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Bangui - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Bangui - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Say It So Everyone Understands</h2>
+                    <p class="vpro-science-desc">A test for advice.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Bangui starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>One Bird</h3>
+                                <p>Which, how old, how many?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>One Trouble</h3>
+                                <p>What do you see?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>One Step</h3>
+                                <p>What do we do tomorrow?</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Ask,<br>Tell, Show</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Then let them show you.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Ask</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          What is fed, and from where?
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Tell</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          The likely cause, in plain words.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Show</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          With real feed in a real bucket.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Bangui need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Bangui, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>Healthy flocks begin with healthy chicks. Along with this range, buyers in Bangui often choose our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the brooding stage and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for better feed conversion.</p>
+                <h2>Yard Hens and Young Poultry Businesses</h2>
+                <p>Eggs often come from abroad here, although hens would be available. A poultry feed supplements manufacturer in Bangui's market wants to help those trying to change this, and that begins with calculating: chicks, feed, losses, price of eggs. If feed is unavailable for a week, the hens stop for three. So first a secure source, then additives for a problem you can name.</p>
+                <p>Groundnut and maize that have been stored damp may be full of aflatoxin. The birds get dull, livers go yellow, eggs fail to appear. Dry well, store high, sort by hand, throw out the green ones. Poultry feed supplements for toxins help to bind what's left over. They don't make edible what you wouldn't eat.</p>
+                <p>Cassava delivers energy without protein and little else. It has to be well dried, limited, and balanced with soya, fish or cake. An agent can work out a mixture with local prices, on the back of an envelope, and it's worth more than the envelope's weight in vitamins.</p>
+                <p>Newcastle disease wipes out yards every year. Vaccinate village by village, on the same day, prior to the bad season. No purchases from the market without two weeks of quarantine. A dead hen belongs in a deep hole and not in the bush.</p>
+                <p>In the wet heat air's worth more than walls. Use wire on the long sides, a wide roof overhang, dry litter, few birds. If it smells sharp in the morning, then it's not the hens who are at fault.</p>
+                <p>Pass it on by word of mouth. Explain a rule to one person, with the bucket in front of you: two parts of this, one of that, a pinch of lime, stir until there's one colour. They explain it to the next, those to the third, and so on through ten people, preferably in three languages, while you've got to stand there with your mouth shut. The tenth mixes. What comes out? Two of this, fine. One of that, fine. The lime's gone missing, somewhere around number six. In its place there's a joke. Don't be cross, but ask yourself why it was the lime. It came last, it's small, and nobody said what it's for. So say it again: lime makes the shell, without lime the egg breaks. Ten people, three languages. The tenth mixes, reaches for the lime without hesitating and says to the cock why. Now it can go out into the villages. Advice is only finished when it survives ten mouths. The joke may stay in. It did no harm to the mixture.</p>
+                <p>Beginners in down are at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids for broilers at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and calcium for layers, by label, at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Use poultry feed supplements for one trouble and one step. A quarter to five. He's right.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bangui</li>
+                    <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
+                    <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
+                    <li><i class="fas fa-check-circle"></i> Products for feed or water</li>
+                    <li><i class="fas fa-check-circle"></i> For farms, mills and dealers</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Bangui</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Bangui. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Bangui means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Whoever mixes themselves should send a poultry feed supplements supplier in Bangui the recipe in buckets, along with a bucket's weight. We'll convert it and tell you what's lacking.</p>
+                <p>Farms with a few hundred birds should give eggs, feed and losses for a month. Poultry feed supplements are cheap if they solve something and dear if they don't.</p>
+                <p>Choose dry products with a long shelf life, for the next delivery is uncertain.</p>
+                <p>In the other languages of the yard:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first weeks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for hens.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Bangui, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Feed mixers may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Bangui</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Bangui for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Bangui keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Permits, contents, storage and simple French directions come first. If you need a poultry feed supplements exporter in Bangui, describe a normal customer: twenty hens or two thousand?</p>
+                <p>The rest is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>What got lost at number six? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Can cassava replace maize for hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>Partly, if well dried and balanced with protein, lime and vitamins. Ask an agent for a calculated mix.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>How do I recognise mouldy groundnuts?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>Look for green, grey or shrivelled kernels and a musty smell, but remember that toxins can be invisible. Discard doubtful lots.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which additive should a new egg farm buy?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bangui, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Bangui, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Perhaps none at first. A poultry feed supplements supplier in Bangui should ask about feed, losses and shells before advising.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Why vaccinate a whole village on one day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Bangui, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>It lowers the chance of disease circulating. Contact us as a poultry feed supplements exporter in Bangui for nutrition beside the vet's plan.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Can cassava replace maize for hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "Partly, if well dried and balanced with protein, lime and vitamins. Ask an agent for a calculated mix."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "How do I recognise mouldy groundnuts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "Look for green, grey or shrivelled kernels and a musty smell, but remember that toxins can be invisible. Discard doubtful lots."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which additive should a new egg farm buy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bangui, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Bangui, we plan every delivery so your stock reaches you on time."
+        "text": "Perhaps none at first. A poultry feed supplements supplier in Bangui should ask about feed, losses and shells before advising."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Why vaccinate a whole village on one day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Bangui, we provide export-grade packaging and the documentation international buyers need."
+        "text": "It lowers the chance of disease circulating. Contact us as a poultry feed supplements exporter in Bangui for nutrition beside the vet's plan."
       }
     }
   ]

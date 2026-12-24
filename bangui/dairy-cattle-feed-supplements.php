@@ -1,8 +1,7 @@
-<?php $page_title = "Dairy Cattle Feed Supplements Manufacturer in Bangui | Varah";
-  $description = "Looking for dairy cattle feed supplements in Bangui? Varah Healthcare offers third-party manufacturing for better milk yield and herd health.";
+<?php $page_title = "Dairy Cattle Feed Supplements Supplier in Bangui | Varah";
+  $description = "Dairy cattle feed supplements from India for Bangui herders, small dairies, vets and importers from Varah Healthcare: energy, calcium, udder, breeding.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Bangui,Dairy Cattle Feed Supplements supplier in Bangui,Dairy Cattle Feed Supplements exporter in Bangui,Third party manufacturing of dairy cattle feed supplements in Bangui,Private label dairy cattle feed supplements in Bangui";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Bangui - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Bangui - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" class="vpro-zoom-trigger">
                             </div>
                         </div>
                     </div>
@@ -52,7 +51,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
+                                <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Bangui - VARAH Mastitis Granules for udder health in dairy cows thumbnail" width="1000" height="750" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -63,22 +62,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Bangui</h1>
-                    <p class="vpro-product-subtitle">Supporting High Milk Yield and Cattle Health Naturally</p>
+                    <p class="vpro-product-subtitle">She Walks In With the Milk and Out With the News</p>
 
                     <div class="vpro-product-features">
-                        <p>Healthy, well-fed cows give more milk, conceive on time and stay productive for longer. VARAH HEALTHCARE develops dairy nutrition that supports every stage of the lactation cycle. As a trusted dairy cattle feed supplements manufacturer in Bangui, we produce mineral, vitamin, calcium and digestive formulas that help farmers improve milk yield, fat percentage and overall herd health.</p>
+                        <p>A Mbororo woman crosses the bridge at dawn with a calabash on her head and a straw lid on the calabash. By the time she has sold the milk she knows the price of everything and who has married whom. For herding families, small dairies, vets and importers that need a dairy cattle feed supplements manufacturer in Bangui, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Higher milk yield and fat percentage</li>
-                            <li><i class="fas fa-check"></i> Better fertility and conception rates</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Improved digestion and rumen health</li>
+                            <li><i class="fas fa-check"></i> For herders near the city and small dairies</li>
+                            <li><i class="fas fa-check"></i> For savanna grass, cassava leaves, haulms and brewers' grain</li>
+                            <li><i class="fas fa-check"></i> For cows giving little on long walks</li>
+                            <li><i class="fas fa-check"></i> Water, health and grass before products</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -92,31 +91,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="VARAH Mastitis Granules for udder health in dairy cows" title="VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
+                    <img src="../images/dairy-cattle-feed-supplements.webp" alt="Dairy Cattle Feed Supplements Manufacturer in Bangui - VARAH Mastitis Granules for udder health in dairy cows" title="Dairy Cattle Feed Supplements Manufacturer in Bangui - VARAH Mastitis Granules for udder health in dairy cows" width="1000" height="750" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every dairy formula follows a clear and documented path.</p>
+                    <h2 class="vpro-science-title">Under the Straw Lid</h2>
+                    <p class="vpro-science-desc">What keeps milk good.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a dairy cattle feed supplements manufacturer in Bangui starts with understanding your market, cattle breeds, feeding practices and price positioning.</p>
+                                <h3>Shade</h3>
+                                <p>Woven, light and washable.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Speed</h3>
+                                <p>Two hours, no detours.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Clean Hands</h3>
+                                <p>Hers are. And the measuring cup?</p>
                             </div>
                         </li>
                     </ul>
@@ -131,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Dairy Cattle Feed Supplements</h2>
+      <h2>Graze,<br>Water, Carry</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        The day begins at four.
       </p>
     </div>
 
@@ -147,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Graze</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          While the grass is cool.
         </p>
       </div>
 
@@ -162,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Water</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Clean, twice, near the camp.
         </p>
       </div>
 
@@ -179,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Carry</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Covered and quickly.
         </p>
       </div>
     </div>
@@ -193,15 +192,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy farmers in Bangui depend on consistent nutrition to keep their herds productive through heat stress, calving and peak lactation. As an experienced dairy cattle feed supplements manufacturer in Bangui, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Dairy herds in Bangui perform best when daily feeding is backed by the right minerals. That is why buyers often add our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for better conception rates and our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for quick calcium support during peak lactation.</p>
+                <h2>Milk From Herds Around the City</h2>
+                <p>The cows here are large, red or white and extremely self-reliant. They give two litres if the calf agrees. A dairy cattle feed supplements manufacturer in Bangui's market should be honest: for such cows expensive energy products make no sense. Minerals in the dry season can, and so can a better place to lie, water close to the camp and tsetse control planned by a vet.</p>
+                <p>A small dairy on the outskirts with crossbreds is another matter. She stands, eats what's brought, and gives eight litres. There you need to calculate: cassava leaves for protein, dried or properly wilted, brewers' grain fresh, haulms, bran. Then see what's left for dairy cattle feed supplements to do.</p>
+                <p>Cassava leaves and peel contain cyanide compounds. Wilting, drying or ensiling makes them safer. Ask an agent to show you, and don't try it out on the best cow.</p>
+                <p>Trypanosomosis eats up milk, blood and calves. A thin cow with a rough coat and swollen glands needs a test and the correct drug from a professional. If you feed her something for energy, then you're feeding the parasite's landlady.</p>
+                <p>Milk that's warm and two hours old is already a gathering. Boil it for children, always. A clean metal can, a cloth for straining, a wash after each round.</p>
+                <p>Weave a lid. While you're waiting for the cows in the evening sit together and make one out of straw, and speak a rule for keeping milk with each ring. First ring: hands. Second: udder. Third: can. Fourth: strain. Fifth: shade. Sixth: don't mix the morning's with the evening's. The person who can't think of a rule must undo their ring, and someone else goes on. A lid of eight rings needs eight rules, and whoever has made it knows them by heart without ever having seen a poster. Put it on the can. On the road she lifts it and sees at a glance, in the pattern, what she has to look after. If the milk turns in spite of it, the family count the rings in the evening: which one was loose today? The fifth, it was so hot and the bridge was closed. Tomorrow a wet cloth goes on top. That makes a ninth ring. Tourists would pay plenty for such a lid. It isn't for sale. It's documentation.</p>
+                <p>Minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, support for the rumen at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and rare calving cases at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Keep dairy cattle feed supplements for cows whose milk will pay for them. She's coming back across the bridge. Somebody's getting married.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom dairy formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Bangui</li>
+                    <li><i class="fas fa-check-circle"></i> Suited to herding camps and small dairies</li>
+                    <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
+                    <li><i class="fas fa-check-circle"></i> Products for udder and uterus</li>
+                    <li><i class="fas fa-check-circle"></i> Clear use at every stage</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production</li>
                 </ul>
             </div>
         </div>
@@ -213,17 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Bangui</h2>
-                <p>We keep ready stock of our most popular dairy formulas for distributors, veterinary marketing companies, milk cooperatives and large dairy farms across Bangui. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your dairy cattle feed supplements supplier in Bangui means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our dairy range works well alongside:</p>
+                <p>Separate camp cows and stall cows in your letter. A dairy cattle feed supplements supplier in Bangui will recommend rather little for the first and calculate for the second.</p>
+                <p>For groups give the number of families and months of dry grass. Dairy cattle feed supplements have to be in light packs that can be carried on foot.</p>
+                <p>Ask a vet or trained agent to look at the herd before the order.</p>
+                <p>In the calabash next to it:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For dry-season minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and walking stress.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For good milkers at calving, on advice.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all species.</span></a>
                 </div>
-                <p>Need a dairy product that is not listed? As a flexible dairy cattle feed supplements supplier in Bangui, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Milk groups can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small packs with their own mark</a>.</p>
             </div>
         </div>
     </section>
@@ -234,8 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Bangui</h2>
-                <p>Dairy herds in many countries face the same challenges: heat stress, mineral deficiencies and low fertility. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable dairy cattle feed supplements exporter in Bangui for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, fodder and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced dairy cattle feed supplements exporter in Bangui keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>The first question isn't the product but whether the cow's healthy. If you need a dairy cattle feed supplements exporter in Bangui, send litres, feeds, health findings and the importer's name.</p>
+                <p>Read about the way at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which ring was loose? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -251,61 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which dairy cattle feed supplements do you produce?</span>
+                        <span>Do cows giving two litres need supplements?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms.</p>
+                        <p>Rarely energy products. Water, health, grass and perhaps dry-season minerals bring more for less money.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do these supplements improve milk yield?</span>
+                        <span>How can cassava leaves be fed safely?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation.</p>
+                        <p>Wilt, dry or ensile them as an extension agent shows you, start with little and combine them with other forage.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can families share one pack?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Bangui, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Bangui, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes, if it is measured and kept dry. A dairy cattle feed supplements supplier in Bangui can suggest sizes and a simple scoop.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label dairy supplements?</span>
+                        <span>My cow is thin with swollen glands. What now?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be given to pregnant and lactating cows?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply dairy supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a dairy cattle feed supplements exporter in Bangui, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Get a test for trypanosomosis and other diseases. Contact us as a dairy cattle feed supplements exporter in Bangui only after treatment.</p>
                     </div>
                 </div>
             </div>
@@ -320,50 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which dairy cattle feed supplements do you produce?",
+      "name": "Do cows giving two litres need supplements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce mineral mixtures, calcium liquids, multivitamin formulas, udder care and digestive supplements for cows and buffaloes, in powder, granule and liquid forms."
+        "text": "Rarely energy products. Water, health, grass and perhaps dry-season minerals bring more for less money."
       }
     },
     {
       "@type": "Question",
-      "name": "How do these supplements improve milk yield?",
+      "name": "How can cassava leaves be fed safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Balanced minerals, calcium and vitamins correct common gaps in dairy rations. This supports better feed conversion, higher milk output and a steadier fat percentage, especially during peak lactation."
+        "text": "Wilt, dry or ensile them as an extension agent shows you, start with little and combine them with other forage."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can families share one pack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Bangui, covering major cities as well as rural dairy belts, through trusted transport partners. Being a reliable dairy cattle feed supplements supplier in Bangui, we plan every delivery so your stock reaches you on time."
+        "text": "Yes, if it is measured and kept dry. A dairy cattle feed supplements supplier in Bangui can suggest sizes and a simple scoop."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label dairy supplements?",
+      "name": "My cow is thin with swollen glands. What now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be given to pregnant and lactating cows?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our formulas are developed with veterinary guidance for use during pregnancy and lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply dairy supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a dairy cattle feed supplements exporter in Bangui, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Get a test for trypanosomosis and other diseases. Contact us as a dairy cattle feed supplements exporter in Bangui only after treatment."
       }
     }
   ]
