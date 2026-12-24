@@ -1,8 +1,7 @@
-<?php $page_title = "Chick Feed Supplements Manufacturer in Dublin | Varah";
-  $description = "Looking for chick feed supplements in Dublin? Varah Healthcare offers third-party manufacturing for strong starts and better flock immunity.";
+<?php $page_title = "Chick Feed Supplier in Dublin | Varah Healthcare";
+  $description = "Chick feed supplements from India for Dublin hatcheries, poultry farms, hen keepers, merchants and importers from Varah Healthcare: early vitamins, liver.";
   $keyword = "Chick Feed Supplements manufacturer in Dublin,Chick Feed Supplements supplier in Dublin,Chick Feed Supplements exporter in Dublin,Third party manufacturing of chick feed supplements in Dublin,Private label chick feed supplements in Dublin";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Dublin - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Dublin - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry" title="VARAH Gout and Kidney Acidifier for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Dublin - VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Chick Feed Supplements Manufacturer in Dublin</h1>
-                    <p class="vpro-product-subtitle">A Strong Start for Every Chick</p>
+                    <h1 class="vpro-product-title">Chick Feed Manufacturer in Dublin</h1>
+                    <p class="vpro-product-subtitle">The Viking Museum of Small Things: Combs, Beads, a Child's Toy Boat</p>
 
                     <div class="vpro-product-features">
-                        <p>The first few weeks decide how well a flock performs for the rest of its life. VARAH HEALTHCARE develops early-stage nutrition that helps chicks settle in quickly and grow evenly. As a trusted chick feed supplements manufacturer in Dublin, we produce water-soluble vitamins, electrolytes, acidifiers and immunity boosters that reduce early mortality and build healthy, uniform flocks.</p>
+                        <p>When they dug at Wood Quay, no great treasure came to light, only everyday life: a wooden horse, shoes, a comb. That is what people know the Vikings of this town by. The small things are what is left. For hatcheries, poultry farms, hen keepers, merchants and importers that need a chick feed manufacturer in Dublin, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Lower mortality in the first weeks</li>
-                            <li><i class="fas fa-check"></i> Better yolk absorption and gut health</li>
-                            <li><i class="fas fa-check"></i> Even growth and flock uniformity</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity before vaccination</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, rearing farms and garden hens</li>
+                            <li><i class="fas fa-check"></i> For layers, broilers and rare breeds</li>
+                            <li><i class="fas fa-check"></i> Vitamins for a few days, in fresh water</li>
+                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
+                    <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Dublin - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Dublin - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Finds From Day One</h2>
+                    <p class="vpro-science-desc">Use a soft brush.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a chick feed supplements manufacturer in Dublin starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>A Drop</h3>
+                                <p>Water on the beak.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>A Crumb</h3>
+                                <p>Starter, fine and fresh.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>A Feather</h3>
+                                <p>The first, by the end of week one.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Chick Feed Supplements</h2>
+      <h2>Dig,<br>Brush, Label</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Small things matter.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Dig</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Prepare the ground: warm, dry.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Brush</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Handle gently. Look closely.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Label</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Date, number, batch.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Hatcheries and broiler farmers in Dublin know that a weak start is hard to recover from later. As an experienced chick feed supplements manufacturer in Dublin, VARAH HEALTHCARE helps veterinary brands and distributors launch reliable chick care products quickly, without investing in their own plant.</p>
-                <p>The first weeks decide how a flock performs, so our chick products are easy to give through drinking water or feed and come with clear dosage guidance for hatcheries and farms.</p>
-                <p>As chicks grow into broilers or layers in Dublin, farmers can move on to our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for better weight gain and egg production, and use our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to keep flocks growing at a steady pace.</p>
+                <h2>Small Things, Well Kept</h2>
+                <p>In Cavan and Monaghan they rear poultry by the hundred thousand, in Dublin's back gardens by the half dozen, between trampoline and compost. A chick feed manufacturer in Dublin's market gets asked by both what's to go in the water. The honest answer's the same: water, first of all. Then a proper starter, heat, dry shavings. Vitamins help for some days after a journey or a chill, by the label, if the importer's cleared them for use here.</p>
+                <p>Garden keepers like to overdo it. Vitamins, garlic, oregano, cider vinegar, all in one drinker. Choose one and leave the rest, for otherwise you'll never know why the droppings are green.</p>
+                <p>Damp's the enemy in this climate. Raise the brooder off the floor, stir the shavings, move wet patches out, ventilate without a draught. Rats like chicks and starter, so close the gaps.</p>
+                <p>Anyone keeping even three hens should ask about registration and about the current measures against bird flu. The department's website has that, not us.</p>
+                <p>Bloody droppings, swollen eyes or several deaths: vet, and shoes off before the next pen.</p>
+                <p>Dig up a day. Take a shoebox full of sand and bury in it all the small things a chick needs on day one: a button for the drinker, a lentil for the feed, a match for the heat, a bit of wool for the shavings, a bead for the vaccine, a paper boat for calm, and somewhere a coin for the vitamins. Hand somebody a teaspoon and a paintbrush and let them dig, slowly, layer by layer, the way it's done by professionals. Every find's laid on a cloth and gets a label: what is it, whose job, when. The coin often turns up first, since it shines, and everyone shouts hurray. Wait. Put it at the very end of the row. Keep on digging. Where's the button? With a brush, not with the spoon! If after ten minutes something's still missing, look at your own brooder, as it'll be missing there too. It tends to be the match, meaning the heat hasn't been switched on the day before. When everything's lying on the cloth, take a picture and hang it over the box. Next time you'll only need one glance. And the little boat? Bury it again. Someone's going to find it in a thousand years and wonder how many chicks we had, and whether we were good to them.</p>
+                <p>Later comes <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for meat birds <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins go back in the box on the day the label gives. Careful with that brush.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Dublin</li>
+                    <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
+                    <li><i class="fas fa-check-circle"></i> Liver and kidney support options</li>
+                    <li><i class="fas fa-check-circle"></i> Clear daily preparation</li>
+                    <li><i class="fas fa-check-circle"></i> Checked production</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Supplier in Dublin</h2>
-                <p>We keep ready stock of our most popular chick care formulas for distributors, veterinary marketing companies, hatcheries and broiler integrators across Dublin. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your chick feed supplements supplier in Dublin means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our chick care range works well alongside:</p>
+                <h2>Chick Feed Supplier in Dublin</h2>
+                <p>What a chick feed supplier in Dublin would like to know is the number of birds, breed, starter label, whether it's a garden or a hall, and what's in the drinker already.</p>
+                <p>Merchants can sell a brooder checklist for nothing. Chick feed vitamins are the last find on it.</p>
+                <p>Ask for small packs, as opened vitamins age quickly.</p>
+                <p>Finds from later layers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For hens in lay, by label.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible chick feed supplements supplier in Dublin, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Hatcheries might ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Exporter in Dublin</h2>
-                <p>Young flocks everywhere face the same risks: transport stress, dehydration and weak immunity in the first weeks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable chick feed supplements exporter in Dublin for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced chick feed supplements exporter in Dublin keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Chick Feed Exporter in Dublin</h2>
+                <p>Vitamin forms, levels, species and label need the importer's EU check. If you want a chick feed exporter in Dublin, tell us garden or hall.</p>
+                <p>The dig goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>What was missing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which chick feed supplements do you produce?</span>
+                        <span>Is cider vinegar good for chicks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks.</p>
+                        <p>It is no substitute for clean water, warmth and starter. Do not mix it with vitamins, and ask a vet if birds are ill.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should chick supplements be started?</span>
+                        <span>How warm should the brooder be?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks.</p>
+                        <p>Watch the chicks: spread out and quietly busy is right. Start warm and lower it week by week.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do four garden chicks need vitamins?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Dublin, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Dublin, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Usually a complete starter is enough. A chick feed supplier in Dublin should tell you so before selling a tub.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Must I register a few hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are these supplements safe for day-old chicks?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply chick supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a chick feed supplements exporter in Dublin, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Ask the department, which publishes current rules. Contact us as a chick feed exporter in Dublin about vitamin composition only.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which chick feed supplements do you produce?",
+      "name": "Is cider vinegar good for chicks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks."
+        "text": "It is no substitute for clean water, warmth and starter. Do not mix it with vitamins, and ask a vet if birds are ill."
       }
     },
     {
       "@type": "Question",
-      "name": "When should chick supplements be started?",
+      "name": "How warm should the brooder be?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks."
+        "text": "Watch the chicks: spread out and quietly busy is right. Start warm and lower it week by week."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do four garden chicks need vitamins?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Dublin, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Dublin, we plan every delivery so your stock reaches you on time."
+        "text": "Usually a complete starter is enough. A chick feed supplier in Dublin should tell you so before selling a tub."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Must I register a few hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are these supplements safe for day-old chicks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply chick supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a chick feed supplements exporter in Dublin, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Ask the department, which publishes current rules. Contact us as a chick feed exporter in Dublin about vitamin composition only."
       }
     }
   ]
