@@ -1,8 +1,7 @@
-<?php $page_title = "Export Animal Feed Supplements Manufacturer Kathmandu | Varah";
-  $description = "Looking for export animal feed supplements in Kathmandu? Varah Healthcare offers third-party manufacturing, export packing and documentation support.";
+<?php $page_title = "Export Animal Feed Supplier in Kathmandu | Varah Healthcare";
+  $description = "Export animal feed supplements from India for Kathmandu importers. Varah Healthcare provides formula data, label drafts, sealed packs and batch records.";
   $keyword = "Export Animal Feed Supplements manufacturer in Kathmandu,Export Animal Feed Supplements supplier in Kathmandu,Export Animal Feed Supplements exporter in Kathmandu,Third party manufacturing of export animal feed supplements in Kathmandu,Private label export animal feed supplements in Kathmandu";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Kathmandu - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Kathmandu - VARAH Multivitamin H liquid for export" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles" title="VARAH Energy Force bottles" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Kathmandu - VARAH Multivitamin H liquid for export thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/energy-force-export.webp" alt="VARAH Energy Force bottles thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Export Animal Feed Supplements Manufacturer in Kathmandu</h1>
-                    <p class="vpro-product-subtitle">Global Standards, Reliable Supply</p>
+                    <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Kathmandu</h1>
+                    <p class="vpro-product-subtitle">One at a Time on the Hanging Bridge, and Mules Have Right of Way</p>
 
                     <div class="vpro-product-features">
-                        <p>Overseas buyers need products that meet strict quality, labelling and documentation standards. VARAH HEALTHCARE develops feed supplements built for international markets. As a trusted export animal feed supplements manufacturer in Kathmandu, we produce multivitamins, energy boosters, minerals and calcium formulas with export-grade packaging and the paperwork needed for smooth customs clearance.</p>
+                        <p>Two steel ropes, a grid of metal, a hundred metres below it a river as white as milk. From the other side comes a bell. Then you step back, press yourself against the rock on the mountain side, and let eleven mules go by. For companies that need an export animal feed manufacturer in Kathmandu, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Export-grade packaging and labelling</li>
-                            <li><i class="fas fa-check"></i> Complete product documentation</li>
-                            <li><i class="fas fa-check"></i> Consistent, tested batch quality</li>
-                            <li><i class="fas fa-check"></i> Custom formulas for local markets</li>
+                            <li><i class="fas fa-check"></i> For importers with the necessary permits</li>
+                            <li><i class="fas fa-check"></i> Overland from India through an agreed customs point</li>
+                            <li><i class="fas fa-check"></i> Permit, inspection and invoice in the right order</li>
+                            <li><i class="fas fa-check"></i> Both ends must be anchored</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/multivitamin-export.webp" alt="VARAH Multivitamin H liquid for export" title="VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
+                    <img src="../images/multivitamin-export.webp" alt="Export Animal Feed Manufacturer in Kathmandu - VARAH Multivitamin H liquid for export" title="Export Animal Feed Manufacturer in Kathmandu - VARAH Multivitamin H liquid for export" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">On the Bridge</h2>
+                    <p class="vpro-science-desc">Do not bounce.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an export animal feed supplements manufacturer in Kathmandu starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Anchor One</h3>
+                                <p>Factory: goods, tests, codes.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Anchor Two</h3>
+                                <p>Importer: permits, label, duty.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Rope</h3>
+                                <p>Papers. They have to hold.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Export Animal Feed Supplements</h2>
+      <h2>Anchor,<br>Tighten, Cross</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Look ahead.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Anchor</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Both sides sign the facts.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Tighten</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Compare each document.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Cross</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Load only when it holds.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Importers and distributors in Kathmandu need a partner that understands both quality and compliance. As an experienced export animal feed supplements manufacturer in Kathmandu, VARAH HEALTHCARE helps brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>We share complete product details, plan production around your shipping schedule and prepare labels for your market, so your products move through the supply chain and reach customers without delays.</p>
-                <p>Along with export supply, distributors in Kathmandu can build their own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label animal feed supplements</a> service, using proven formulas from our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> range.</p>
+                <h2>Anchored on Both Sides</h2>
+                <p>It's only a day or two from our gate to the border, if all goes well, and that tempts people to be careless. An export animal feed manufacturer in Kathmandu's trade network should build this short bridge as solidly as a long one. On our side: agreed formula, tested batch, coded packs, matching invoice and packing list. On your side: an authorised importer, a clear product class, import permit, quarantine rules, duty and label.</p>
+                <p>The importer has the authority confirm in advance which documents must be with the goods on arrival, and whether samples will be taken. Whatever's missing at the barrier costs parking fees and patience.</p>
+                <p>We provide composition, specification, process description, batch analysis and drafts. If we don't have a paper, we say so before the lorry's booked.</p>
+                <p>From June to September roads slip away and the air's wet. Allow time, have inner bags closed tightly, use pallets and plan stock before the rains. In October everybody wants to be home for the festival, customs included.</p>
+                <p>Buying a few cartons informally over the border isn't an alternative. No import paper, no recall, no complaint.</p>
+                <p>Build the bridge. Two tables stand at opposite ends of the room, one's called Saharanpur, the other Kathmandu. Between them you stretch two ropes, and now each paper has to go across, as a clothes peg on the rope. Whoever clips one on calls out its name, and at the other end someone answers with the counterpart. Invoice! Here, same amount. Packing list! Here, same number of cartons. Batch analysis! Silence on the other side. Does anyone need this? Nobody knows. So the rope's slack just there, and you can see it hanging down. Someone makes a note: ask the authority, by Thursday. Import permit! calls the Kathmandu table this time. What's the product called on it? Mineral mixture, says the permit. Mineral supplement, says our invoice. Two pegs that are almost the same, and they don't fit on one another. That would've meant three days at the barrier. Change it now, it takes a minute. When all pegs are in pairs, pull the ropes tight, and send a toy lorry across, with one carton on it. It wobbles, but it gets there. Then ring the bell, for here come the mules: from the other side comes the payment, by the agreed route, with its own peg. That has right of way. Whoever's got no head for heights should look at the far bank and not down at the river. That applies to shipping clerks as well.</p>
+                <p>The first to cross are often <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Take one export animal feed item and count the pegs. Where's the rope slack?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Kathmandu</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
+                    <li><i class="fas fa-check-circle"></i> Labels prepared for agreed languages</li>
+                    <li><i class="fas fa-check-circle"></i> Tamper-evident and moisture-proof packs</li>
+                    <li><i class="fas fa-check-circle"></i> Progress updates until dispatch</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Supplier in Kathmandu</h2>
-                <p>We keep ready stock of our most popular export formulas for importers, distributors and veterinary marketing companies serving Kathmandu. Orders are packed to export standards and shipped through trusted logistics partners. Choosing VARAH as your export animal feed supplements supplier in Kathmandu means consistent quality, clear pricing and shipments that arrive on time.</p>
-                <p>Popular products for export include:</p>
+                <h2>Export Animal Feed Supplier in Kathmandu</h2>
+                <p>For an export animal feed supplier in Kathmandu's trade network the opening letter should contain importer, customs point, product name as on the permit, species, volume and packs.</p>
+                <p>Use a single product name in all papers. Export animal feed is often delayed by one word too many.</p>
+                <p>Keep the same version number on formula, offer and label.</p>
+                <p>First across:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk producers.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, cattle and sheep.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For agrovets.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible export animal feed supplements supplier in Kathmandu, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Would you like your own name on the lorry? See <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Export Animal Feed Supplements Exporter in Kathmandu</h2>
-                <p>International markets expect consistent quality and clear documentation on every shipment. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable export animal feed supplements exporter in Kathmandu for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and test reports in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced export animal feed supplements exporter in Kathmandu keeps your supply chain simple. <a href="../contact-us.php" title="Contact Us">Talk to our export team</a>.</p>
+                <h2>Export Animal Feed Exporter in Kathmandu</h2>
+                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Kathmandu's trade network, we vouch for goods and batch files, and the importer for permits, duty and sale.</p>
+                <p>No fixed arrival day, only honest news up to dispatch.</p>
+                <p>Which peg had no partner? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which products can you export?</span>
+                        <span>Is import from India to Nepal free of formalities?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours.</p>
+                        <p>No. Feed products can need permits, inspection and duty. The importer has to check the current rules.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What documents do you provide with export orders?</span>
+                        <span>Which border point is used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed.</p>
+                        <p>The importer and forwarder choose one that handles this type of product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>When is the best time to order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Kathmandu, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Kathmandu, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Well before the monsoon and the October festivals. An export animal feed supplier in Kathmandu's trade network should plan stock with you.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>What do we receive from you?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can labels be made in the buyer's language?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Do you handle small trial orders for new markets?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an export animal feed supplements exporter in Kathmandu, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need.</p>
+                        <p>Goods, batch papers and data for your application. Contact us as an export animal feed exporter in Kathmandu with your importer's list.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which products can you export?",
+      "name": "Is import from India to Nepal free of formalities?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We export multivitamins, energy boosters, mineral mixtures, calcium liquids, liver tonics and growth promoters for livestock and poultry, under our brand or yours."
+        "text": "No. Feed products can need permits, inspection and duty. The importer has to check the current rules."
       }
     },
     {
       "@type": "Question",
-      "name": "What documents do you provide with export orders?",
+      "name": "Which border point is used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We share product specifications, batch test reports and the labelling and packing details your market needs. Specific requirements can be discussed before the order is placed."
+        "text": "The importer and forwarder choose one that handles this type of product."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "When is the best time to order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Kathmandu, covering major cities as well as rural areas, through trusted transport partners. Being a reliable export animal feed supplements supplier in Kathmandu, we plan every delivery so your stock reaches you on time."
+        "text": "Well before the monsoon and the October festivals. An export animal feed supplier in Kathmandu's trade network should plan stock with you."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "What do we receive from you?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can labels be made in the buyer's language?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We can prepare labels and packaging to suit your market's language and rules, based on the information your local authorities require."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you handle small trial orders for new markets?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an export animal feed supplements exporter in Kathmandu, we support trial consignments as well as regular bulk shipments, with export-grade packaging and the documentation international buyers need."
+        "text": "Goods, batch papers and data for your application. Contact us as an export animal feed exporter in Kathmandu with your importer's list."
       }
     }
   ]
