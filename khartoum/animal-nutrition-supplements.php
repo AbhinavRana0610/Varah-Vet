@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer in Khartoum | Varah";
-  $description = "Looking for animal nutrition supplements in Khartoum? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Supplier in Khartoum | Varah";
+  $description = "Animal nutrition supplements from India for Khartoum vets, field teams, traders, farms and importers from Varah Healthcare: iron, liver, vitamins, energy.";
   $keyword = "Animal Nutrition Supplements manufacturer in Khartoum,Animal Nutrition Supplements supplier in Khartoum,Animal Nutrition Supplements exporter in Khartoum,Third party manufacturing of animal nutrition supplements in Khartoum,Private label animal nutrition supplements in Khartoum";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Khartoum - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Khartoum - VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Khartoum - VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Khartoum</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">The Clay Jar at the Gate Belongs to Whoever Is Thirsty</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Khartoum, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>In front of many houses two big jars of unglazed clay stand in an iron frame, with a wooden lid and a tin cup. The water sweats through the wall, evaporates and stays cool. Nobody asks who you are. But someone fills them up again each evening. For vets, field teams, traders, farms and importers that need an animal nutrition supplements manufacturer in Khartoum, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> For veterinary field teams, clinics and traders</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
+                            <li><i class="fas fa-check"></i> After parasites, illness, long walks or drought</li>
+                            <li><i class="fas fa-check"></i> Water first, always</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Khartoum - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Khartoum - VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">At the Clay Jar</h2>
+                    <p class="vpro-science-desc">Lid back on, please.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Khartoum starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Water</h3>
+                                <p>The first remedy of all.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Cup</h3>
+                                <p>A measured dose.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Refill</h3>
+                                <p>Fodder. Every evening.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>Drink,<br>Rest, Look</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        In the shade.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Drink</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Water before any bottle.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Rest</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Shade, quiet, little steps.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Look</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Vet, test, treatment.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Khartoum increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Khartoum, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Nutrition support works best as part of a complete feeding plan. Farmers in Khartoum often use these products with our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> for everyday health and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for faster, healthier weight gain.</p>
+                <h2>First Drink, Then Talk</h2>
+                <p>Animals that have walked for days and stand there with sunken eyes don't need a tonic to begin with, they need water, in small portions, with breaks, and then shade and some hay. An animal nutrition supplements manufacturer in Khartoum's market would be a poor adviser if it said anything else. Electrolytes as directed by a vet may help. Only then does the question come up whether something is lacking.</p>
+                <p>Blood parasites, ticks, tsetse in the south, worms, flukes near the canals: there are many reasons why an animal is pale and thin. A vet or trained animal health worker decides on treatment. After that iron may be useful, or liver support, or vitamins, by species and label, for the days stated.</p>
+                <p>Animals that have starved mustn't suddenly get lots of grain. A little, often, and mostly roughage. Too much at once kills.</p>
+                <p>Rift Valley fever, brucellosis and anthrax affect people. Many abortions after rain, bleeding, sudden deaths: keep away, don't slaughter, don't touch without gloves, and report it.</p>
+                <p>Medicines without a label or with a changed date aren't bargains.</p>
+                <p>Fill the jar. Stand a clay jar by the entrance to the clinic or yard, or a bucket with a wet cloth round it, and hang a cup on it. The rule for one week is that nobody may say the name of a product before the animal has drunk, and the person as well. A man brings in a goat on a rope. She can't stand properly any more, he says, I need the red bottle. First the cup. He drinks, he hadn't noticed how thirsty he was. The goat drinks, five gulps, pause, five gulps. While she's drinking somebody has the time to look: eyelid white, coat dull, ticks behind the ear, and dung on her tail. And since the man's now sitting in the shade, he tells you that there are thirty more like that, and that the well dried up two weeks ago. Two weeks! So it's not about one bottle but about thirty goats and a well. The health worker writes down a plan in three lines: water from where, treatment for whom, what hay costs. The red bottle's on it as well, right at the bottom, for four pale ones, for ten days, after they've been treated. In the evening someone has to refill the jar, and that's the job nobody sees. Hang a list next to it. After a week count how many of those who came in asking for a bottle left with something else. Then have a drink yourself. The water tastes a bit of earth, and it's colder than anything out of a refrigerator.</p>
+                <p>Whoever's back on their legs gets <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements come after the cup. Who's filling the jar tonight?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Khartoum</li>
+                    <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
+                    <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
+                    <li><i class="fas fa-check-circle"></i> Suitable for clinic and distributor shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Checked and batch-coded</li>
+                    <li><i class="fas fa-check-circle"></i> Manufactured in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Khartoum</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Khartoum. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Khartoum means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>Field teams should tell an animal nutrition supplements supplier in Khartoum about species, regions, frequent findings, heat in transport and language of the leaflet.</p>
+                <p>Only order what can be stored properly. Animal nutrition supplements spoil more quickly in a hot vehicle than in a clay house.</p>
+                <p>Keep one list with batch, date and place of issue.</p>
+                <p>Next to the jar:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Khartoum, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Veterinary organisations can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs in their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Khartoum</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Khartoum for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Khartoum keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>The importer clears whether an item's feed or medicine, and the buyer's advisers whether it may be supplied at all. If you need an animal nutrition supplements exporter in Khartoum, have both ready.</p>
+                <p>It goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Who drank first? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>What do I do with animals that are dried out?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>Offer water in small portions with breaks, give shade, and call a vet or health worker, who can advise on electrolytes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>How do I feed starved animals again?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>Slowly, mostly with roughage and little grain, on a vet's advice. Sudden rich feed can kill.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is a tonic useful during drought?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Khartoum, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Khartoum, we plan every delivery so your stock reaches you on time.</p>
+                        <p>It cannot replace feed or water. An animal nutrition supplements supplier in Khartoum should say so clearly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can relief organisations enquire?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Khartoum, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, with their importer and completed checks. Contact us as an animal nutrition supplements exporter in Khartoum for composition and batch papers.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "What do I do with animals that are dried out?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "Offer water in small portions with breaks, give shade, and call a vet or health worker, who can advise on electrolytes."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "How do I feed starved animals again?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "Slowly, mostly with roughage and little grain, on a vet's advice. Sudden rich feed can kill."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is a tonic useful during drought?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Khartoum, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Khartoum, we plan every delivery so your stock reaches you on time."
+        "text": "It cannot replace feed or water. An animal nutrition supplements supplier in Khartoum should say so clearly."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can relief organisations enquire?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Khartoum, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, with their importer and completed checks. Contact us as an animal nutrition supplements exporter in Khartoum for composition and batch papers."
       }
     }
   ]

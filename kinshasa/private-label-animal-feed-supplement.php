@@ -1,8 +1,7 @@
-<?php $page_title = "Private Label Animal Feed Supplements Manufacturer Kinshasa | Varah";
-  $description = "Looking for private label animal feed supplements in Kinshasa? Launch your brand with Varah Healthcare's ready formulas and custom packaging.";
+<?php $page_title = "Private Label Animal Feed Supplement in Kinshasa | Varah";
+  $description = "Private label animal feed supplement manufacturer in Kinshasa: Varah Healthcare in India offers formulas, samples, tested batches and packing guidance.";
   $keyword = "Private Label Animal Feed Supplements manufacturer in Kinshasa,Private Label Animal Feed Supplements supplier in Kinshasa,Private Label Animal Feed Supplements exporter in Kinshasa,Third party manufacturing of private label animal feed supplements in Kinshasa,Private label private label animal feed supplements in Kinshasa";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Kinshasa - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Kinshasa - VARAH Vitamin Supplement product leaflet" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet" title="VARAH Liver Tonic product leaflet" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Kinshasa - VARAH Vitamin Supplement product leaflet thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/private-label-liver-tonic.webp" alt="VARAH Liver Tonic product leaflet thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Private Label Animal Feed Supplements Manufacturer in Kinshasa</h1>
-                    <p class="vpro-product-subtitle">Launch Your Own Animal Health Brand</p>
+                    <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Kinshasa</h1>
+                    <p class="vpro-product-subtitle">The Elegant Gentleman Wears Three Colours, and a Fourth Would Be a Crime</p>
 
                     <div class="vpro-product-features">
-                        <p>Building your own animal health brand no longer needs a factory or a large team. VARAH HEALTHCARE handles formulation, production and packaging for you. As a trusted private label animal feed supplements manufacturer in Kinshasa, we offer a ready portfolio of vitamins, minerals, calcium, liver tonics and growth formulas that can carry your brand name, design and pack sizes.</p>
+                        <p>On Sunday he strolls down the dusty street in a pink suit, polished shoes, a pipe he never lights. The neighbours applaud. His rule is strict: no more than three colours at once, and the shoes must be spotless, or you may as well stay at home. For companies that need a private label animal feed supplement manufacturer in Kinshasa, VARAH HEALTHCARE offers formula, sampling, tested production, label guidance and packing from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Ready formulas for a quick launch</li>
-                            <li><i class="fas fa-check"></i> Your brand name and packaging design</li>
-                            <li><i class="fas fa-check"></i> Flexible pack sizes and quantities</li>
-                            <li><i class="fas fa-check"></i> No investment in a plant</li>
+                            <li><i class="fas fa-check"></i> For traders, hatcheries, feed mills and shops</li>
+                            <li><i class="fas fa-check"></i> Three messages on the pack, no fourth</li>
+                            <li><i class="fas fa-check"></i> Samples assessed before artwork</li>
+                            <li><i class="fas fa-check"></i> Trademark, approval and final label by you</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/private-label-vitamin-supplement.webp" alt="VARAH Vitamin Supplement product leaflet" title="VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
+                    <img src="../images/private-label-vitamin-supplement.webp" alt="Private Label Animal Feed Supplement Manufacturer in Kinshasa - VARAH Vitamin Supplement product leaflet" title="Private Label Animal Feed Supplement Manufacturer in Kinshasa - VARAH Vitamin Supplement product leaflet" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">In Front of the Mirror</h2>
+                    <p class="vpro-science-desc">Collar straight.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a private label animal feed supplements manufacturer in Kinshasa starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Shoes</h3>
+                                <p>Contents. Clean all round.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Suit</h3>
+                                <p>A tight, well-cut pack.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Three Colours</h3>
+                                <p>For whom, what for, how much.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Private Label Animal Feed Supplements</h2>
+      <h2>Choose,<br>Fit, Stroll</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Chin up.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Choose</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          One purpose, three messages.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Fit</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Samples, corrections.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Stroll</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          On sale once it is approved.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Veterinary marketing companies and entrepreneurs in Kinshasa are building their own brands to earn better margins and customer loyalty. As an experienced private label animal feed supplements manufacturer in Kinshasa, VARAH HEALTHCARE helps them launch effective products quickly, without investing in their own plant.</p>
-                <p>Many brand partners in Kinshasa start with our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> because they sell steadily all year, and later use our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export animal feed supplements</a> service to take their brand to new markets.</p>
+                <h2>Elegance Means Leaving Out</h2>
+                <p>Elegant isn't the same as loud. A private label animal feed supplement manufacturer in Kinshasa's market sees packs with nine colours, two bulls and eleven promises, and no dose. Yours should be able to stroll down the street: animal, purpose, amount, readable from two metres away. The rest goes on the back, neat and complete.</p>
+                <p>The shoes are what's inside. Agreed formula, tested raw materials, even mixing, a check on each batch, code and seal. That's our job. Nobody looks at the suit any more if the shoes are dirty.</p>
+                <p>Choose where you'll stroll. Broiler farmers on the outskirts, hatcheries, goat keepers up on the plateau. For the beginning one product in one size.</p>
+                <p>The importer or licence holder approves the French text. Lingala on the poster's a good idea. No healing, no miracle, no organic. We don't present our goods as certified organic.</p>
+                <p>Origin: India. Responsible in the country: you, with address and telephone number.</p>
+                <p>Get dressed up. A volunteer stands in the middle and is the pack, and everybody hangs on him whatever they'd like to have on it: scarves, hats, chains, slips saying strong, fast, natural, German technology, a plastic cock, two pairs of sunglasses. He can hardly stand up any more. Now he has to walk down the yard, and at the other end sits an old farmer with ten hens and is to say what's being offered here. He looks for a long time. A wedding? he asks. Good. Back to the mirror. From now on the rule of three holds: only three things may stay on. An argument breaks out, of course, everyone loves their scarf. German technology's the first to go, for it isn't true, it's made in India, and that's what it'll say. Then the cock, as it's for goats after all. In the end he's wearing a goat on his chest, the word minerals across his belt, and in his hand he's carrying a real spoon. He walks. The old man says: for goats, one of those a day, how much is it? Applause! That's exactly how a gentleman's recognised, by what he's left at home. But then the old man bends forward and looks down. The shoes, he says. What's in there, and up to when is it good? So on the back, small and tidy, there's everything else. Give the volunteer something to drink. He'd like to keep the sunglasses on, and that's a fourth thing, so no.</p>
+                <p>A good figure's cut by <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. A private label animal feed supplement wears three colours. Which scarf are you taking off?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Kinshasa</li>
+                    <li><i class="fas fa-check-circle"></i> Help with new or existing formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Samples and label content review</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
+                    <li><i class="fas fa-check-circle"></i> Tested, sealed and coded batches</li>
+                    <li><i class="fas fa-check-circle"></i> Written cost and timeline</li>
                 </ul>
             </div>
         </div>
@@ -218,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Supplier in Kinshasa</h2>
-                <p>We keep ready stock of base formulas, so private label orders for brand owners, distributors and veterinary marketing companies across Kinshasa move quickly. Finished products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your private label animal feed supplements supplier in Kinshasa means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Popular products for private label include:</p>
+                <h2>Private Label Animal Feed Supplement Supplier in Kinshasa</h2>
+                <p>Write your three messages to a private label animal feed supplement supplier in Kinshasa, with species, pack, price range, yearly volume and importer.</p>
+                <p>Reckon with a minimum run and a proof stage. A private label animal feed supplement goes into production after formula, sample and text have been signed.</p>
+                <p>Protect the name before others wear it.</p>
+                <p>In the wardrobe:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For goats, cattle and sheep.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For veterinary shops.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible private label animal feed supplements supplier in Kinshasa, we can develop a custom formula for you. <a href="../contact-us.php" title="Contact Us">Share your requirements</a> to get started.</p>
+                <p>The whole wardrobe's open on <a href="animal-feed-supplements.php" title="Animal Feed Supplements">the range page</a>.</p>
             </div>
         </div>
     </section>
@@ -239,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Private Label Animal Feed Supplements Exporter in Kinshasa</h2>
-                <p>Brand owners overseas want the same thing: dependable products under their own name. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable private label animal feed supplements exporter in Kinshasa for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced private label animal feed supplements exporter in Kinshasa keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Private Label Animal Feed Supplement Exporter in Kinshasa</h2>
+                <p>Every batch is made to the signed formula and coded. If you need a private label animal feed supplement exporter in Kinshasa, have the class cleared early on.</p>
+                <p>How it gets to the port's at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>Are the shoes clean? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -257,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How does private label manufacturing work?</span>
+                        <span>May we print a foreign origin that sells better?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale.</p>
+                        <p>No. The product is made in India and the pack says so.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you help with label and packaging design?</span>
+                        <span>How much text belongs on the front?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides.</p>
+                        <p>Animal, purpose and amount are often enough. Required details go where the rules want them.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is there a design service?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Kinshasa, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Kinshasa, we plan every delivery so your stock reaches you on time.</p>
+                        <p>We supply content and technical data. A private label animal feed supplement supplier in Kinshasa works together with your designer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a minimum order for private label?</span>
+                        <span>What is the smallest order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Who owns the brand name?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply private label products to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a private label animal feed supplements exporter in Kinshasa, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>That depends on formula and pack. Contact us as a private label animal feed supplement exporter in Kinshasa for a written figure.</p>
                     </div>
                 </div>
             </div>
@@ -326,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How does private label manufacturing work?",
+      "name": "May we print a foreign origin that sells better?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You choose a formula from our range or ask for a custom one. We produce it, pack it with your brand name and design, and deliver it ready for sale."
+        "text": "No. The product is made in India and the pack says so."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help with label and packaging design?",
+      "name": "How much text belongs on the front?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Our team can help with label layout, carton design and pack sizes, or work with the artwork your designer provides."
+        "text": "Animal, purpose and amount are often enough. Required details go where the rules want them."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is there a design service?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Kinshasa, covering major cities as well as rural areas, through trusted transport partners. Being a reliable private label animal feed supplements supplier in Kinshasa, we plan every delivery so your stock reaches you on time."
+        "text": "We supply content and technical data. A private label animal feed supplement supplier in Kinshasa works together with your designer."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a minimum order for private label?",
+      "name": "What is the smallest order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum order depends on the product, formula and packaging you choose. Share your requirement and we will suggest the most practical quantity for your launch."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who owns the brand name?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You do. The brand name, trademark and design remain yours. We only manufacture and pack the products to your approved specifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply private label products to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a private label animal feed supplements exporter in Kinshasa, we provide export-grade packaging and the documentation international buyers need."
+        "text": "That depends on formula and pack. Contact us as a private label animal feed supplement exporter in Kinshasa for a written figure."
       }
     }
   ]
