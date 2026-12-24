@@ -1,8 +1,7 @@
-<?php $page_title = "Livestock Feed Supplements Manufacturer in Roseau | Varah";
-  $description = "Looking for livestock feed supplements in Roseau? Varah Healthcare offers reliable third-party manufacturing for cattle, goats, sheep and pigs.";
+<?php $page_title = "Livestock Feed Supplement Supplier in Roseau | Varah";
+  $description = "Livestock feed supplement range from India for Roseau goat, sheep and cattle keepers, shops, vets and importers from Varah Healthcare: rumen, bloat.";
   $keyword = "Livestock Feed Supplements manufacturer in Roseau,Livestock Feed Supplements supplier in Roseau,Livestock Feed Supplements exporter in Roseau,Third party manufacturing of livestock feed supplements in Roseau,Private label livestock feed supplements in Roseau";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Roseau - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Roseau - VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Roseau - VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in Roseau</h1>
-                    <p class="vpro-product-subtitle">Everyday Nutrition for Healthier, More Productive Livestock</p>
+                    <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Roseau</h1>
+                    <p class="vpro-product-subtitle">The Breadfruit Goes Into the Fire Whole, You Turn It Until It Is as Black as Coal, and Inside It Is Like Warm Cake</p>
 
                     <div class="vpro-product-features">
-                        <p>Cattle, buffaloes, goats, sheep and pigs all need balanced nutrition to stay healthy and productive. VARAH HEALTHCARE develops supplements for every type of livestock. As a trusted livestock feed supplements manufacturer in Roseau, we produce calcium granules, mineral, vitamin and digestive formulas that support growth, fertility, milk yield and resistance to disease across the herd.</p>
+                        <p>As big as a head, green, knobbly. In the yard there's a wood fire, not too high. It lies there and steams from its stalk. Someone turns it with a stick, a quarter of an hour, another quarter. If you're in a hurry you make a big flame, and then it's charcoal on the outside and glue inside. When it's right it sounds hollow. Then off with the crust, butter. For goat, sheep and cattle keepers, shops, vets and importers that need a livestock feed supplement manufacturer in Roseau, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better growth and body condition</li>
-                            <li><i class="fas fa-check"></i> Improved fertility and reproduction</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Healthier digestion and feed use</li>
+                            <li><i class="fas fa-check"></i> For tethered goats, small flocks, cattle and calves</li>
+                            <li><i class="fas fa-check"></i> For wet grass, banana, breadfruit, legumes, peel and bought feed</li>
+                            <li><i class="fas fa-check"></i> For rainy weeks, fallen fruit, kidding and storms</li>
+                            <li><i class="fas fa-check"></i> A quarter turn, then wait</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
+                    <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Roseau - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Roseau - VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Beside the Yard Fire</h2>
+                    <p class="vpro-science-desc">Turn it a bit.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a livestock feed supplements manufacturer in Roseau starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Small Fire</h3>
+                                <p>Fibre. It keeps the rumen warm.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Big Flame</h3>
+                                <p>A heap of fruit, all in one go.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Hollow Sound</h3>
+                                <p>A calm belly. You can hear it.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Livestock Feed Supplements</h2>
+      <h2>Lay,<br>Turn, Tap</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        With a stick.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Lay</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Put leaves and grass down first.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Turn</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Give starchy things bit by bit.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Tap</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Listen to the left side of the belly.
         </p>
       </div>
     </div>
@@ -199,16 +198,21 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock owners in Roseau, from smallholders to large farms, need dependable supplements they can trust season after season. As an experienced livestock feed supplements manufacturer in Roseau, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Every livestock product comes with clear dosage guidance for cattle, buffaloes, sheep and goats, so farmers give the right amount and see steady results in growth, fertility and productivity.</p>
-                <p>Many farms in Roseau keep both meat and milk animals, so buyers often order our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> along with this range to cover every animal in the herd.</p>
+                <h2>Does It Sound Hollow or Tight?</h2>
+                <p>On an island where food falls out of the trees goats don't starve, they burst. A livestock feed supplement manufacturer in Roseau's market hears the same story in season: the rope was a metre too long, she got to the breadfruit, or the ripe bananas, or the bucket with the chicken feed. In the morning she's lying there, tight as a drum, or limp with watery dung.</p>
+                <p>Starch and sugar make acid in the rumen. So leaves and grass first. Then breadfruit, banana, cassava, peel in small pieces, a handful, over a week a bit more, never a bucket. Bitter cassava must be prepared, raw it's poison. Mango stones can get stuck.</p>
+                <p>Wet legumes and young grass after rain: froth. Let them wilt.</p>
+                <p>Yeast or herbs can help with such a change for the days on the label. The 100 ml bottle's for mild bloat, on advice. If she's gasping, somebody's got to come, now.</p>
+                <p>Move the rope every day, check it for snags, water within reach, a roof. In the storm season know beforehand where you'll take them.</p>
+                <p>Copper: nothing for sheep that isn't made for sheep.</p>
+                <p>Roast it. On the grill lies the green football, and the uncle's in charge. In five minutes I want to eat! He puts on wood, more wood, cardboard, the old chair. WHOOSH. Black! Done! He cuts it open. Inside it's white glue, and his knife's stuck in it. That's the goat, says the vet, on the night with the bucket. New football. Small fire. Turn, says the grandmother, and hands him the stick, a quarter. Now what? Now nothing. He looks at his watch. A quarter. The nephew's laying leaves underneath so there's something else in there as well. A quarter. The girl's got a small packet, for the rumen, one pinch for each of the days in which it's getting more, six of them. A quarter. It smells of bread. Tap it, says the vet. Tock. Tight? Hollow, like a door. The crust comes off in one piece, and the steam goes up to the first star. Butter. No one says a thing. A captain once brought the seedlings from the other side of the world, for the sake of cheap food. His crew threw him out of his own ship because of it, as the plants got more water than the men did. He came back with another ship. At first nobody wanted to eat it. They gave it to the pigs, and watched how fond they were of it.</p>
+                <p>For every rope: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Cow: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's six pinches while you turn. Tock?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Roseau</li>
+                    <li><i class="fas fa-check-circle"></i> Right for goats, sheep and cattle</li>
+                    <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
+                    <li><i class="fas fa-check-circle"></i> Bloat support in a 100 ml bottle</li>
+                    <li><i class="fas fa-check-circle"></i> Packs for careful home use</li>
+                    <li><i class="fas fa-check-circle"></i> Quality checks and batch code</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +223,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Supplier in Roseau</h2>
-                <p>We keep ready stock of our most popular livestock formulas for distributors, veterinary marketing companies, cooperatives and large farms across Roseau. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your livestock feed supplements supplier in Roseau means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our livestock range works well alongside:</p>
+                <h2>Livestock Feed Supplement Supplier in Roseau</h2>
+                <p>What fell from the tree, how much did she get? A livestock feed supplement supplier in Roseau asks that before weight, number, rope.</p>
+                <p>Village shops need the little bottle ready before the fruit season. A livestock feed supplement in a big tub would only go lumpy there.</p>
+                <p>Live yeast needs a fridge, or leave it out.</p>
+                <p>By the same fire:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily goat, sheep and cattle minerals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible livestock feed supplements supplier in Roseau, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Shops might roast <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +246,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Exporter in Roseau</h2>
-                <p>Livestock farmers in many countries face the same challenges: poor fodder quality, mineral gaps and disease pressure. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable livestock feed supplements exporter in Roseau for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced livestock feed supplements exporter in Roseau keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Livestock Feed Supplement Exporter in Roseau</h2>
+                <p>Herbs, yeast, permit, wording: the importer asks. If you need a livestock feed supplement exporter in Roseau, start with the 100 ml bottle and a mineral.</p>
+                <p>While it cools: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Tock? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which livestock feed supplements do you produce?</span>
+                        <span>How much breadfruit can a goat have?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs.</p>
+                        <p>A handful or two in pieces, slowly raised, with plenty of leaves and grass. Never a heap.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one supplement be used for all livestock?</span>
+                        <span>Is cassava safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species.</p>
+                        <p>Bitter kinds are poisonous raw. Peel, chip and dry or cook them, and ask your livestock officer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>She is swollen on the left. What now?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Roseau, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Roseau, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Take the feed away, keep her standing, call for help. A livestock feed supplement supplier in Roseau cannot treat her by letter.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you have a bottle for one goat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>How long do your supplements stay fresh?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply livestock supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a livestock feed supplements exporter in Roseau, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, 100 ml. Contact us as a livestock feed supplement exporter in Roseau through your shop.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which livestock feed supplements do you produce?",
+      "name": "How much breadfruit can a goat have?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs."
+        "text": "A handful or two in pieces, slowly raised, with plenty of leaves and grass. Never a heap."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one supplement be used for all livestock?",
+      "name": "Is cassava safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species."
+        "text": "Bitter kinds are poisonous raw. Peel, chip and dry or cook them, and ask your livestock officer."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "She is swollen on the left. What now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Roseau, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Roseau, we plan every delivery so your stock reaches you on time."
+        "text": "Take the feed away, keep her standing, call for help. A livestock feed supplement supplier in Roseau cannot treat her by letter."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you have a bottle for one goat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long do your supplements stay fresh?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply livestock supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a livestock feed supplements exporter in Roseau, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, 100 ml. Contact us as a livestock feed supplement exporter in Roseau through your shop."
       }
     }
   ]
