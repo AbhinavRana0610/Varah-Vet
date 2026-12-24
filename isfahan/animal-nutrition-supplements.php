@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer in Isfahan | Varah";
-  $description = "Looking for animal nutrition supplements in Isfahan? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Supplier in Isfahan | Varah";
+  $description = "Animal nutrition supplements from India for Isfahan vets, clinics, farms and importers from Varah Healthcare: iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Isfahan,Animal Nutrition Supplements supplier in Isfahan,Animal Nutrition Supplements exporter in Isfahan,Third party manufacturing of animal nutrition supplements in Isfahan,Private label animal nutrition supplements in Isfahan";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Isfahan - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Isfahan - VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Isfahan - VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Isfahan</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">Rock One Minaret and the Other Begins to Tremble Too</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Isfahan, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>On the edge of the city stand two slim towers on an old tomb. If a man climbs up and pushes against the wall of one, bells ring in the second, though nobody is touching it. Things are connected that seem to stand apart. For vets, clinics, farms and importers that need an animal nutrition supplements manufacturer in Isfahan, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> For veterinary practices, clinics and farms</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, camels and poultry by label</li>
+                            <li><i class="fas fa-check"></i> After illness, parasites, lambing or transport</li>
+                            <li><i class="fas fa-check"></i> Look for the other tower</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Isfahan - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Isfahan - VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Two Towers</h2>
+                    <p class="vpro-science-desc">Hold on to the rail.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Isfahan starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The One That Shakes</h3>
+                                <p>The sign you can see.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The One Being Pushed</h3>
+                                <p>The cause.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Bell</h3>
+                                <p>Your reason to ring the vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>Hear,<br>Climb, Hold</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        One at a time.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Hear</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Notice the sign early.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Climb</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Find the cause with a vet.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Hold</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Support until it is steady.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Isfahan increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Isfahan, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Nutrition support works best as part of a complete feeding plan. Farmers in Isfahan often use these products with our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> for everyday health and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for faster, healthier weight gain.</p>
+                <h2>The Sign Is Not the Cause</h2>
+                <p>A cow eats less, and the reason sits in her hoof. A ewe coughs, and it is lungworm. A calf licks the wall, and it lacks something, or it is bored. An animal nutrition supplements manufacturer in Isfahan's market hears about the tower that's trembling, and should ask who is pushing the other one. As a rule the vet has to climb up for that.</p>
+                <p>When the cause is known and being treated, support makes sense: iron after blood loss, liver care after certain illnesses, vitamins or energy while appetite returns. Each for a limited time and by label.</p>
+                <p>In large herds hidden ketosis and displaced stomachs after calving are typical. Milk or blood tests find them. An energy drink may be part of a vet's plan, but not a replacement for one.</p>
+                <p>Flocks on dry range come down to the pens thin in autumn. Teeth, worms, mineral supply and plain hunger are to be checked in this order, on ten animals and not only on the worst.</p>
+                <p>Brucellosis passes from sheep and goats to people. After abortions wear gloves, keep dogs and children away, and inform the vet and the authority.</p>
+                <p>Rock the minarets. Two people stand back to back in the middle of the yard, joined by a loose rope round their waists, and between them, on the rope, hangs a small bell. One is the sign, the other the cause. The rest sit in front of the sign and see only them. Now the cause starts to do something, quietly: limps on one foot, scratches, holds their belly. The rope pulls, the sign sways, the bell rings. What have we here? The audience shouts out remedies. Vitamins! A tonic! Something for the nerves! They may hand all of it over, and the sign puts it dutifully in their pocket and goes on swaying just the same. After the third tin it becomes funny. At last a child stands up, walks round the pair and looks at the back. He's got a stone in his shoe! Exactly. Out with the stone, the rope goes slack, the bell is silent, and the sign has its pockets full of tins that nobody can take back. Now let those two change roles, with a new cause, perhaps a harder one, a tooth, a worm, an empty trough at night. How quickly does somebody walk round this time? That's the thing to practise, the walking round. In the end one tin may be used after all, since the patient lost weight over the stone, and it's given for ten days, with a date on the lid. Hang the bell by the stable door. When someone rings it, no one goes to the cupboard first. They go round the back.</p>
+                <p>Animals that stand firm are looked after by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Fetch animal nutrition supplements when the stone is out.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Isfahan</li>
+                    <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
+                    <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
+                    <li><i class="fas fa-check-circle"></i> Suitable for clinic and distributor shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Checked and batch-coded</li>
+                    <li><i class="fas fa-check-circle"></i> Manufactured in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Isfahan</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Isfahan. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Isfahan means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>Clinics tell an animal nutrition supplements supplier in Isfahan which species and recovery cases they see, and which ingredients need halal evidence.</p>
+                <p>Order in amounts that suit the season. Animal nutrition supplements with vitamins should not spend August in a hot storeroom.</p>
+                <p>Write batch, date and patient in the same book.</p>
+                <p>Around the tomb garden:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Isfahan, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Clinic groups might read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range in their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Isfahan</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Isfahan for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Isfahan keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>The importer clarifies whether an item is feed or medicine, and the buyer's advisers whether the trade is lawful. If you need an animal nutrition supplements exporter in Isfahan, send both answers.</p>
+                <p>After that see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>What was in the shoe? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>Should every fresh cow get an energy drink?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>No. Test and select with your vet. Many cows manage well if the dry period was right.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>What do I do after several abortions?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>Isolate the animals, wear gloves, call the vet and inform the authority. Some causes are dangerous to people.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can one product serve sheep and camels?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Isfahan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Isfahan, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Only if the label names both. An animal nutrition supplements supplier in Isfahan should not transfer doses between species.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can you give ingredient origins for halal review?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Isfahan, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Ask item by item. Contact us as an animal nutrition supplements exporter in Isfahan and name the product.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "Should every fresh cow get an energy drink?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "No. Test and select with your vet. Many cows manage well if the dry period was right."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "What do I do after several abortions?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "Isolate the animals, wear gloves, call the vet and inform the authority. Some causes are dangerous to people."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can one product serve sheep and camels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Isfahan, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Isfahan, we plan every delivery so your stock reaches you on time."
+        "text": "Only if the label names both. An animal nutrition supplements supplier in Isfahan should not transfer doses between species."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can you give ingredient origins for halal review?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Isfahan, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Ask item by item. Contact us as an animal nutrition supplements exporter in Isfahan and name the product."
       }
     }
   ]

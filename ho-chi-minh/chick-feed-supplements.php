@@ -1,8 +1,7 @@
-<?php $page_title = "Chick Feed Supplements Manufacturer in Ho Chi Minh | Varah";
-  $description = "Looking for chick feed supplements in Ho Chi Minh? Varah Healthcare offers third-party manufacturing for strong starts and better flock immunity.";
+<?php $page_title = "Chick Feed Supplier in Ho Chi Minh | Varah Healthcare";
+  $description = "Chick feed supplements from India for Ho Chi Minh hatcheries, poultry farms, backyard keepers, dealers and importers from Varah Healthcare: early vitamins.";
   $keyword = "Chick Feed Supplements manufacturer in Ho Chi Minh,Chick Feed Supplements supplier in Ho Chi Minh,Chick Feed Supplements exporter in Ho Chi Minh,Third party manufacturing of chick feed supplements in Ho Chi Minh,Private label chick feed supplements in Ho Chi Minh";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Ho Chi Minh - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Ho Chi Minh - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry" title="VARAH Gout and Kidney Acidifier for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Ho Chi Minh - VARAH Water Soluble Vitamin B-Complex for chicks thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chick-gout-kidney-acidifier.webp" alt="VARAH Gout and Kidney Acidifier for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Chick Feed Supplements Manufacturer in Ho Chi Minh</h1>
-                    <p class="vpro-product-subtitle">A Strong Start for Every Chick</p>
+                    <h1 class="vpro-product-title">Chick Feed Manufacturer in Ho Chi Minh</h1>
+                    <p class="vpro-product-subtitle">Behind Every Avenue Is an Alley, and Behind the Alley Another One</p>
 
                     <div class="vpro-product-features">
-                        <p>The first few weeks decide how well a flock performs for the rest of its life. VARAH HEALTHCARE develops early-stage nutrition that helps chicks settle in quickly and grow evenly. As a trusted chick feed supplements manufacturer in Ho Chi Minh, we produce water-soluble vitamins, electrolytes, acidifiers and immunity boosters that reduce early mortality and build healthy, uniform flocks.</p>
+                        <p>The numbers have slashes in them: 48/12/7. You turn off the noise into a lane the width of a handlebar, and suddenly there are slippers, birdcages and a grandmother who knows precisely who you are not. Small worlds have their own rules. For hatcheries, farms, backyard keepers, dealers and importers that need a chick feed manufacturer in Ho Chi Minh, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Lower mortality in the first weeks</li>
-                            <li><i class="fas fa-check"></i> Better yolk absorption and gut health</li>
-                            <li><i class="fas fa-check"></i> Even growth and flock uniformity</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity before vaccination</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, rearing houses and backyards</li>
+                            <li><i class="fas fa-check"></i> For coloured chicks, broilers and layers</li>
+                            <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
+                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/chick-feed-supplements.webp" alt="VARAH Water Soluble Vitamin B-Complex for chicks" title="VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
+                    <img src="../images/chick-feed-supplements.webp" alt="Chick Feed Manufacturer in Ho Chi Minh - VARAH Water Soluble Vitamin B-Complex for chicks" title="Chick Feed Manufacturer in Ho Chi Minh - VARAH Water Soluble Vitamin B-Complex for chicks" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Finding the House</h2>
+                    <p class="vpro-science-desc">Ask the grandmother.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a chick feed supplements manufacturer in Ho Chi Minh starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Avenue</h3>
+                                <p>Hatchery, van, traffic.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Alley</h3>
+                                <p>The door of the brooder.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Doorstep</h3>
+                                <p>Slippers. Your shoes stay here.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Chick Feed Supplements</h2>
+      <h2>Turn In,<br>Slow Down, Settle</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Switch off the engine.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Turn In</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Deliver in the cool hours.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Slow Down</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Dim light, low voices.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Settle</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Water, starter, warmth.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Hatcheries and broiler farmers in Ho Chi Minh know that a weak start is hard to recover from later. As an experienced chick feed supplements manufacturer in Ho Chi Minh, VARAH HEALTHCARE helps veterinary brands and distributors launch reliable chick care products quickly, without investing in their own plant.</p>
-                <p>The first weeks decide how a flock performs, so our chick products are easy to give through drinking water or feed and come with clear dosage guidance for hatcheries and farms.</p>
-                <p>As chicks grow into broilers or layers in Ho Chi Minh, farmers can move on to our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for better weight gain and egg production, and use our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to keep flocks growing at a steady pace.</p>
+                <h2>A Lane of Their Own</h2>
+                <p>For a chick, the brooder is the whole neighbourhood. It has to learn on day one where the water shop is and where it is warm at night. A chick feed manufacturer in Ho Chi Minh's market can offer some vitamins for the first days after a hot ride through traffic, by the label. But if the lane is badly lit and the drinker is around three corners, that will not help anyone find it.</p>
+                <p>Chicks here suffer from heat more often than from cold. Boxes stacked on a motorbike at noon are an oven. Have them delivered at dawn, open the lids at once and dip some beaks in cool, not iced, water.</p>
+                <p>All the same, a night after heavy rain can be chilly on a wet floor. Keep a lamp ready, with a cable that isn't mended with tape.</p>
+                <p>Rats, geckos, neighbours' chickens and visitors all bring something along. A change of slippers at the door is the cheapest disinfection there is, provided that they really are changed.</p>
+                <p>Vaccines are given by the vet's calendar, and vitamins or medicine are not to be mixed into the same water unless the vet says so. If many chicks die suddenly, it must be reported.</p>
+                <p>Draw a street map for chicks. Get down on the floor of the empty brooder with chalk and mark it out as a neighbourhood. The lamp is the market square. From there lanes go off, and on every lane, no further away than your outstretched arm, there's a water shop and a food stall. Give them addresses: water 1, water 2, starter 3/1. Now send in a stranger, which is to say a colleague on hands and knees with a towel over their head, so that they can see only what's in front of their nose, and place them somewhere in a corner. They're thirsty. How long do they need? If it's over a minute, there's a shop missing in that part of town. Draw it in. Next, check for dead ends, as every corner's a dead end where twenty chicks will push into each other at night. Round it off with a strip of cardboard. Is it slippery anywhere? Paper with crumbs on it makes a better pavement than smooth plastic. When the map's right, put the drinkers and feeders on the chalk marks, spread the litter, light the lamp, and wait a day. The new tenants arrive at dawn. They'll stand about for a while with their luggage, and after half an hour the first will have found water 2, and call the others. As for the vitamins, you can put them in at one shop or at all, for the number of days on the label. Put it on the shop sign. The grandmother in the lane outside has watched it all, and thinks that the lamp should hang a bit lower. She's right.</p>
+                <p>Those who have outgrown the alley move on to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins close shop on the last day. Shoes off, please.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Ho Chi Minh</li>
+                    <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
+                    <li><i class="fas fa-check-circle"></i> Liver and kidney support options</li>
+                    <li><i class="fas fa-check-circle"></i> Clear daily preparation</li>
+                    <li><i class="fas fa-check-circle"></i> Checked production</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Supplier in Ho Chi Minh</h2>
-                <p>We keep ready stock of our most popular chick care formulas for distributors, veterinary marketing companies, hatcheries and broiler integrators across Ho Chi Minh. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your chick feed supplements supplier in Ho Chi Minh means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our chick care range works well alongside:</p>
+                <h2>Chick Feed Supplier in Ho Chi Minh</h2>
+                <p>Tell a chick feed supplier in Ho Chi Minh the number and type of chicks, the hour of delivery, the distance and the starter.</p>
+                <p>Hatcheries can print a map of the brooder on the box lid. Chick feed vitamins are a small shop on it.</p>
+                <p>Order small sachets, as heat ages opened powder.</p>
+                <p>In the next lane:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For hens in lay, by label.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible chick feed supplements supplier in Ho Chi Minh, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Hatcheries might like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet bearing their name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chick Feed Supplements Exporter in Ho Chi Minh</h2>
-                <p>Young flocks everywhere face the same risks: transport stress, dehydration and weak immunity in the first weeks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable chick feed supplements exporter in Ho Chi Minh for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced chick feed supplements exporter in Ho Chi Minh keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Chick Feed Exporter in Ho Chi Minh</h2>
+                <p>The importer confirms vitamin levels, species and Vietnamese directions. If you want a chick feed exporter in Ho Chi Minh, send weekly chick numbers.</p>
+                <p>Turn left for <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>How long did the stranger take? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which chick feed supplements do you produce?</span>
+                        <span>What is the best time for chick delivery?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks.</p>
+                        <p>Early morning, before the heat. Open the boxes at once and offer cool, clean water.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should chick supplements be started?</span>
+                        <span>How many drinkers do I need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks.</p>
+                        <p>So many that no chick has to walk far. Follow the breed guide and watch where birds crowd.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do vitamins help against heat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Ho Chi Minh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Ho Chi Minh, we plan every delivery so your stock reaches you on time.</p>
+                        <p>They may support chicks for a few days, but air and water do the cooling. A chick feed supplier in Ho Chi Minh should say that first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can ducklings have the same product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are these supplements safe for day-old chicks?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply chick supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a chick feed supplements exporter in Ho Chi Minh, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Only if the label names them. Contact us as a chick feed exporter in Ho Chi Minh to check the species.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which chick feed supplements do you produce?",
+      "name": "What is the best time for chick delivery?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce water-soluble vitamins, B-complex with vitamin C, electrolytes, acidifiers and gut health supplements for day-old and growing chicks."
+        "text": "Early morning, before the heat. Open the boxes at once and offer cool, clean water."
       }
     },
     {
       "@type": "Question",
-      "name": "When should chick supplements be started?",
+      "name": "How many drinkers do I need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most farmers start vitamin and electrolyte support on the day the chicks arrive to reduce transport stress, then continue with gut and immunity support during the first weeks."
+        "text": "So many that no chick has to walk far. Follow the breed guide and watch where birds crowd."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do vitamins help against heat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Ho Chi Minh, covering major cities as well as rural areas, through trusted transport partners. Being a reliable chick feed supplements supplier in Ho Chi Minh, we plan every delivery so your stock reaches you on time."
+        "text": "They may support chicks for a few days, but air and water do the cooling. A chick feed supplier in Ho Chi Minh should say that first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can ducklings have the same product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are these supplements safe for day-old chicks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our chick formulas are developed with veterinary guidance for early-age use. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply chick supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a chick feed supplements exporter in Ho Chi Minh, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Only if the label names them. Contact us as a chick feed exporter in Ho Chi Minh to check the species."
       }
     }
   ]
