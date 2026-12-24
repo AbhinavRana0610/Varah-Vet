@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Prague | Varah";
-  $description = "Looking for calcium liquid in Prague? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Supplier in Prague | Varah Healthcare";
+  $description = "Calcium liquid from India for Prague wholesalers, dairy farms, vets, egg producers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Prague,Calcium Liquid supplier in Prague,Calcium Liquid exporter in Prague,Third party manufacturing of calcium liquid in Prague,Private label calcium liquid in Prague";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Prague - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Prague - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Prague - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Prague</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">They Say There Are Eggs in the Mortar of the Old Bridge, and One Village Sent Theirs Hard-Boiled</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Prague, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>The emperor laid the first stone himself, on a morning in 1357, in the ninth month, on the seventh day, at five thirty-one, since the stargazers liked the figures. For the mortar the whole country was to send eggs. Carts came with straw. One village had thought about it, and boiled them, so they'd not break on the way. For wholesalers, dairy farms, vets, egg producers and importers that need a calcium liquid manufacturer in Prague, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Well meant isn't the same as well timed</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Prague - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Prague - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Between the Arches</h2>
+                    <p class="vpro-science-desc">Mind the scaffolding.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Prague starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Raw Egg</h3>
+                                <p>The right form at the right hour.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Boiled One</h3>
+                                <p>Good stuff, but useless too late.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Exact Minute</h3>
+                                <p>Calving day. Two doses, by clock.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Reckon,<br>Send, Bind</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        At five thirty-one.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Reckon</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Work out who will be at risk.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Send</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Have it there before the day.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Bind</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Give it on time, by the label.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Prague rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Prague, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>Many distributors in Prague stock our calcium products together with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, giving dairy farmers one complete solution for milk production and herd health.</p>
+                <h2>Raw or Boiled?</h2>
+                <p>You can send the best eggs, and they won't bind. A calcium liquid manufacturer in Prague's market sees it with calcium given for weeks in the dry period: that's boiled. It lulls the hormone system, and on the day she needs it she can't fetch any out of the bone. So little calcium and potassium beforehand, enough magnesium, or acidic salts with urine tests, as your vet advises.</p>
+                <p>On the day itself some cows can have it raw: older, high-yielding, with a history. By mouth, if she's standing and swallowing well, at calving and some twelve hours after, or as it says on the label. If she's lying down with cold ears it's got to go in the vein, by the vet.</p>
+                <p>For hens the hour's in the afternoon. Coarse limestone from three o'clock, then it's in the gut when the shell's being made at night. The liquid's for a few poor days, if the label allows hens.</p>
+                <p>Lucerne for dry cows is a cart full of boiled eggs.</p>
+                <p>There are 6000 mg per 100 ml in Calcium Gold, 3000 mg in Calcium Xtrapower, along with D3, B12, phosphorus, Shatavari, Jivanti. Whether the two plants can go into feed here the importer has to clear beforehand.</p>
+                <p>Build it. Two chairs, between them there's a gap, that's the river, and the uncle's laying bricks out of shoeboxes. Mortar! From all the rooms people come carrying eggs. The girl's got hers in a bowl, raw, wobbling along, yolk on her sleeve. The nephew's brought a whole box, clean, warm, he's as proud as anything. He knocks one against the wall. It rolls off. Again. It rolls off as well. Everybody looks at it. When did you boil them? Three weeks ago, so they'd be ready. That was the dry period, says the grandmother, and takes one for her sandwich. Now a raw one, splat, that sticks. The vet's got the kitchen clock: five thirty-one, that's when she's calving. One. Then at half past five in the evening the other. No more. For which stone? For this one only, it's the fourth arch, she had it last year as well. The young ones at the edge are holding by themselves. The uncle's already got a third in his hand, he puts it behind his back. Later, with a microscope, chemists went looking for the egg in the old mortar. There's something there, they say, it could be protein. It could also be wine, or milk. The village has had to hear about it for six hundred and seventy years. On the square there they've put up a monument to the egg.</p>
+                <p>The raw stuff's at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a matter of the minute. Who's boiled theirs?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Prague</li>
+                    <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Added Shatavari and Jivanti</li>
+                    <li><i class="fas fa-check-circle"></i> Range from 500 ml to 20 litres</li>
+                    <li><i class="fas fa-check-circle"></i> Made in certified units</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Prague</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Prague. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Prague means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>What do the dry cows get, how many go down? A calcium liquid supplier in Prague asks for potassium and calving numbers. For hens: weeks of age and grit size.</p>
+                <p>Wholesalers have boluses, gels, bottles. Calcium liquid from us has to fit into that range and into the law.</p>
+                <p>Not below freezing, not in the sun.</p>
+                <p>On other carts:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Prague, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Wholesalers might lay <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a stone of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Prague</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Prague for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Prague keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>First the plants, then the category, then species and Czech text. If you need a calcium liquid exporter in Prague, let the importer say yes to the first before you ask about the rest.</p>
+                <p>Over the bridge to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Splat? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>Why is calcium wrong before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>A high supply makes the body slow to release its own. Ask your vet for a dry-cow plan.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>How far apart are the doses?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>Often about twelve hours, but the label counts.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Should heifers have it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Prague, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Prague, we plan every delivery so your stock reaches you on time.</p>
+                        <p>As a rule no. A calcium liquid supplier in Prague should keep to older cows on a vet's list.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you have data on the two herbs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Prague, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Botanical names and amounts, yes. Contact us as a calcium liquid exporter in Prague and pass them to your importer.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "Why is calcium wrong before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "A high supply makes the body slow to release its own. Ask your vet for a dry-cow plan."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "How far apart are the doses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "Often about twelve hours, but the label counts."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Should heifers have it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Prague, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Prague, we plan every delivery so your stock reaches you on time."
+        "text": "As a rule no. A calcium liquid supplier in Prague should keep to older cows on a vet's list."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you have data on the two herbs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Prague, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Botanical names and amounts, yes. Contact us as a calcium liquid exporter in Prague and pass them to your importer."
       }
     }
   ]
