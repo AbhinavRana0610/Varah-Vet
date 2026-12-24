@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Panama City | Varah";
-  $description = "Looking for calcium liquid in Panama City? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Supplier in Panama City | Varah";
+  $description = "Calcium liquid from India for Panama City dairy farms, layer farms, vets, farm stores and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Panama City,Calcium Liquid supplier in Panama City,Calcium Liquid exporter in Panama City,Third party manufacturing of calcium liquid in Panama City,Private label calcium liquid in Panama City";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Panama City - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Panama City - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Panama City - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Panama City</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">At Noon the Boats Are Floating, and at Six They Are Standing on the Mud, Leaning on Each Other</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Panama City, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>On this side the sea goes up and down by five metres, on the other by hardly a hand's breadth. In front of the fish market there's a harbour, and then there isn't one: mud, herons, an old tyre, hulls propped up with sticks. The fishermen look at a card with columns of figures. If you don't know the time you'll wait six hours. For dairy farms, layer farms, vets, stores and importers that need a calcium liquid manufacturer in Panama City, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Know the hour of low water</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Panama City - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Panama City - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Beside the Leaning Boats</h2>
+                    <p class="vpro-science-desc">Mind the mud.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Panama City starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Tide</h3>
+                                <p>Blood calcium. It falls at calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Sticks</h3>
+                                <p>A dose, to hold her up.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Table</h3>
+                                <p>Your records. They foretell it.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Consult,<br>Prop, Refloat</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        What time is it?
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Consult</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Read last year's calving notes.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Prop</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Support risk cows on time.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Refloat</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Diet brings the water back.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Panama City rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Panama City, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>For complete care of high-yielding cows in Panama City, buyers pair this product with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> during lactation and a daily <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to keep calcium and phosphorus in the right balance.</p>
+                <h2>When Is Low Water?</h2>
+                <p>It's never a surprise. The first twenty-four hours after calving are ebb tide, in every cow. A calcium liquid manufacturer in Panama City's market asks about the table: which of them grounded last year, how many calves have they had, how many litres do they give? The ones up in the cool highlands with thirty litres and more are at risk. The crossbreds down below with a calf at foot nearly never.</p>
+                <p>What makes the ebb shallower happens beforehand. Three weeks before calving not too much potassium, enough magnesium, no unlimited minerals with lots of calcium. Heavily manured grass by the shed isn't the place for dry cows.</p>
+                <p>For those at risk the vet can plan calcium by mouth, standing and swallowing, at the times on the label. If one's lying there with cold ears an infusion from the vet's what she needs, and nothing in her mouth.</p>
+                <p>Layers: in humid heat they pant their shell away, so wind and cool water, coarse lime in the late afternoon, fresh feed. A liquid's a stick for a few days, by the poultry label.</p>
+                <p>Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari and Jivanti. The importer gets class and herbs cleared.</p>
+                <p>Go aground. The yard's the harbour, somebody's got a hose, that's the flood, and there are five boats in it, washtubs with a cow painted on each. The water's falling. Tub one settles down gently on its keel. Heifer. Tub two as well. Tub three's an old one, with a deep belly, thirty-four litres, she's starting to lean. Creak. Sticks! calls the nephew, and he runs and props up all five. All five? The heifers look offended, there are poles in their ribs. Have a look at the table first, says the girl, she's got an exercise book: number three, two years ago, aground. Last year, aground. The others never. So two sticks for number three, one right away, one at twelve hours, by the label, and take the others away again. She's standing. Now you wait. You can't do anything about the moon, says the uncle. But you can about the harbour, says the vet, and she's looking at where number three stood for three weeks: in the good grass behind the dung heap, dark green. That's as if you'd dredged a hole there. Next year she'll go up to the thin slope. Glug, glug, the hose, she's lifting. You can pull out the sticks. In the evening couples sit on the sea wall and guess whether it's coming in or going out. There's a tyre you can go by.</p>
+                <p>The harbour's dredged at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a stick for number three. What does it say in the exercise book?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Panama City</li>
+                    <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Added Shatavari and Jivanti</li>
+                    <li><i class="fas fa-check-circle"></i> Range from 500 ml to 20 litres</li>
+                    <li><i class="fas fa-check-circle"></i> Made in certified units</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Panama City</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Panama City. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Panama City means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>The exercise book, please: calvings, litres, cases, and where dry cows graze. A calcium liquid supplier in Panama City needs nothing else to begin with. For hens it's age, lime, heat.</p>
+                <p>Dairies in the mountains and egg farms by the city need different packs. Calcium liquid comes from half a litre up to twenty.</p>
+                <p>Keep it shut and shaded, or the ants will be there first.</p>
+                <p>Other boats:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Panama City, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Distributors may launch <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle under their own flag</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Panama City</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Panama City for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Panama City keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Registration, herbs, species, Spanish directions: importer. If you need a calcium liquid exporter in Panama City, ask about one of the two first, that's half the paperwork.</p>
+                <p>With the tide to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>In or out? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>Which cows are at risk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>Older ones with high yields and those that went down before. Your vet makes the list.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>Where should dry cows graze?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>On moderate grass without heavy manure, with magnesium. Not on the lushest field by the shed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Should I dose every cow to be safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Panama City, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Panama City, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No. A calcium liquid supplier in Panama City should ask for your records.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>How much should a layer farm order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Panama City, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Dose times birds times days. Contact us as a calcium liquid exporter in Panama City and we do the sum.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "Which cows are at risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "Older ones with high yields and those that went down before. Your vet makes the list."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "Where should dry cows graze?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "On moderate grass without heavy manure, with magnesium. Not on the lushest field by the shed."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Should I dose every cow to be safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Panama City, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Panama City, we plan every delivery so your stock reaches you on time."
+        "text": "No. A calcium liquid supplier in Panama City should ask for your records."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "How much should a layer farm order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Panama City, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Dose times birds times days. Contact us as a calcium liquid exporter in Panama City and we do the sum."
       }
     }
   ]
