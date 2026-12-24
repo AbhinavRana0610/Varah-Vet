@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Nicosia | Varah";
-  $description = "Looking for animal feed supplements in Nicosia? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Nicosia | Varah";
+  $description = "Animal feed supplements from India for Nicosia importers, feed mills, sheep, goat, dairy, cattle and poultry farms, made by Varah Healthcare to an order.";
   $keyword = "Animal feed supplements manufacturer in Nicosia,Animal feed supplements supplier in Nicosia,Animal feed supplements exporter in Nicosia,Third party manufacturing of animal feed supplements in Nicosia,Private label animal feed supplements in Nicosia,Veterinary feed supplements Nicosia";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Nicosia - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Nicosia</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">From Above the Old Town Is a Snowflake With Eleven Points, and They Built It in a Tearing Hurry</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Nicosia, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>A ring of honey-coloured stone, five kilometres round, and out of it stick eleven arrowheads, all exactly alike. An engineer drew it with a pair of compasses. From each point you can see the flank of the next, so nobody can creep up. Today there are car parks in the moat, football pitches, orange trees. For importers, feed mills and farms that need an animal feed supplements manufacturer in Nicosia, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For importers, feed mills and farm shops</li>
+                            <li><i class="fas fa-check"></i> For dairy sheep and goats, cows, calves, layers and broilers</li>
+                            <li><i class="fas fa-check"></i> Made in India, with EU feed rules checked by the importer</li>
+                            <li><i class="fas fa-check"></i> Every point covers the next one</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">On the Rampart Walk</h2>
+                    <p class="vpro-science-desc">Eleven, count them.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Nicosia starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>The Ring</h3>
+                                <p>Feed and water, without a gap.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>The Points</h3>
+                                <p>Checks that watch each other.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>The Gate</h3>
+                                <p>A supplement. It opens on request.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Draw,<br>Look, Close</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        With compasses.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Draw</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Sketch the farm as it is.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Look</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Find the flank nobody sees.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Close</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Fill that gap and no other.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Nicosia need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Nicosia, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Many buyers in Nicosia combine our range with targeted <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and amino acid support, and with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> made for the daily needs of cattle, goats and sheep, so every animal on the farm gets complete care.</p>
+                <h2>Which Flank Is Blind?</h2>
+                <p>Attackers don't come where the wall's thickest. An animal feed supplements manufacturer in Nicosia's market can thicken the thick bit for you again, and people like buying that, but it's of no use. The blind corner's what counts: the trough in the far pen, the water tank on the roof in August, the sack with the opened top.</p>
+                <p>The island lives on its sheep and goats, for the cheese they give their milk to. Then there are cow dairies on the plain, poultry houses, pigs, which our range has nothing for. Barley, straw, a lot of imported grain and soya. Rain falls from November to March, if it falls.</p>
+                <p>The importer's responsible for the legal side. Is the item a complementary feed? Is every additive authorised for this species? Are the totals for zinc, copper and selenium within the limits? Does the producing establishment meet the conditions for imports? Is the label in the official language? We hand over the composition and answer questions; we don't call anything approved ourselves.</p>
+                <p>Goods also need a clear place of sale. Tell us and the importer exactly where they're meant to go, as that settles which rules hold.</p>
+                <p>For disease there's a vet.</p>
+                <p>Walk round once. In the yard there are eleven buckets in a ring, and beside each stands somebody from the family with a hand on their forehead, looking left. Can you see your neighbour's bucket? Yes! Yes! Yes! That's how it goes round, until it's the uncle's turn. He sees the aunt, but between them there's the tractor. Is there anything behind it? Don't know. So over there there's a hole in the fortress, and of course that's where the nephew's crawling up, he's the summer, with a hot water bottle under his jumper. He's in! What had been standing behind the tractor? The drinker for the hoggets, dry since noon. Tractor away, bucket there, hand on forehead: now I can see. The girl's drawing the ring on the ground with a string and a nail and writes on each point what's being guarded. Hay, water, feet, udders, worms, lambs. On point nine there's nothing. Minerals, says the vet, you haven't got anybody there. So there one sack may go in through the gate. Not eleven. The real walls were finished in three years, and in the rush churches and palaces outside were pulled down, so the gunners could see. Three years later it was needed. It held for seven weeks, and hadn't got a roof on some of the points.</p>
+                <p>Mostly at point nine: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are one bucket out of eleven. What's behind your tractor?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Nicosia</li>
+                    <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
+                    <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
+                    <li><i class="fas fa-check-circle"></i> Moisture-proof, tamper-evident packs</li>
+                    <li><i class="fas fa-check-circle"></i> New and existing formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Clear quotation and dispatch updates</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Nicosia</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Nicosia. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Nicosia means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Which point has nobody on it? An animal feed supplements supplier in Nicosia needs that, with species, numbers, place of sale and importer.</p>
+                <p>Feed mills ask for data they can put straight in their system. Animal feed supplements for shops need small packs and plain directions.</p>
+                <p>We prepare drafts, and the importer signs the final label.</p>
+                <p>Through the gate:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Nicosia, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>With your own coat of arms above it, that's <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Nicosia</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Nicosia for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Nicosia keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Production, tests and coding are in India, the importer's inside the ring. If you need an animal feed supplements exporter in Nicosia, bring both of them together before the first quotation.</p>
+                <p>Over the moat lies <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Hand on your forehead? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Do you make anything in Cyprus?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>No. All goods are produced at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Are the products authorised in the EU?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>We do not state that. The importer checks each item, additive and claim before ordering.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Do you have something for pigs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Nicosia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Nicosia, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No product is offered for them here. An animal feed supplements supplier in Nicosia should say it at once.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>What must the first message contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Nicosia, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Species, gap, volume, place of sale, importer. Write to us as an animal feed supplements exporter in Nicosia with these.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Do you make anything in Cyprus?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "No. All goods are produced at Pilkhani, Saharanpur, Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Are the products authorised in the EU?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "We do not state that. The importer checks each item, additive and claim before ordering."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Do you have something for pigs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Nicosia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Nicosia, we plan every delivery so your stock reaches you on time."
+        "text": "No product is offered for them here. An animal feed supplements supplier in Nicosia should say it at once."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "What must the first message contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Nicosia, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Species, gap, volume, place of sale, importer. Write to us as an animal feed supplements exporter in Nicosia with these."
       }
     }
   ]
