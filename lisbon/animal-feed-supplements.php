@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Lisbon | Varah";
-  $description = "Looking for animal feed supplements in Lisbon? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Lisbon | Varah";
+  $description = "Animal feed supplements from India for Lisbon importers, mills, dairy, sheep, goat, cattle and poultry farms, made by Varah Healthcare to an agreed order.";
   $keyword = "Animal feed supplements manufacturer in Lisbon,Animal feed supplements supplier in Lisbon,Animal feed supplements exporter in Lisbon,Third party manufacturing of animal feed supplements in Lisbon,Private label animal feed supplements in Lisbon,Veterinary feed supplements Lisbon";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Lisbon - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Lisbon</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">The Yellow Tram Squeezes Round a Corner With Two Fingers to Spare</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Lisbon, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>It rattles up a lane so narrow that people press themselves into the doorways. The driver cranks, brakes, rings the bell, and knows every wing mirror by its first name. A modern one, thirty metres long, would get stuck at the first bakery. For importers, mills and farms that need an animal feed supplements manufacturer in Lisbon, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For feed importers, mills and farm suppliers</li>
+                            <li><i class="fas fa-check"></i> For dairy, beef, sheep, goats and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, European feed rules checked by the importer</li>
+                            <li><i class="fas fa-check"></i> It has to fit round your corner</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">At the Tram Stop</h2>
+                    <p class="vpro-science-desc">Hold on tight.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Lisbon starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>The Rail</h3>
+                                <p>Rules. You ride on them.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>The Corner</h3>
+                                <p>Your farm, with its limits.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>The Bell</h3>
+                                <p>Say what you need, loudly.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Measure,<br>Ring, Ride</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Exact change.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          How narrow is it there?
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Ring</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Ask before you load.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Ride</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Small wagon, right route.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Lisbon need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Lisbon, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Distributors in Lisbon often stock our feed range alongside our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, giving their customers one trusted source for complete farm animal nutrition.</p>
+                <h2>Two Fingers to Spare</h2>
+                <p>There isn't one kind of livestock farming in this country. In the green north-west dairies stand wall to wall, on the islands cows graze behind hydrangeas, and in the south sheep and brown cattle walk under oaks. An animal feed supplements manufacturer in Lisbon's market shouldn't drive a thirty-metre tram into all of these lanes. It ought to ask how wide the corner is.</p>
+                <p>With products from outside the Union the rails are laid already. The importer established here examines how a product's classed, whether each additive's authorised for that species, whether the establishment of origin may supply, and what the Portuguese label must contain. We send the data for it. We don't call anything approved that hasn't been approved.</p>
+                <p>In the dry south the lean time isn't winter but August to October. Stubble, straw, acorns later on. In the north grass and maize decide. So please tell us the region and month along with the species.</p>
+                <p>Suspicion of bluetongue, lumpy skin disease or tuberculosis is a matter for the vet and authority.</p>
+                <p>A supplement's never a medicine, and with us never advertised as one.</p>
+                <p>Drive a tram through the house. Take a carton as large as the product range you've been thinking of, all the tins and sacks you'd like to have, and carry it from the front door to the feed store, without tilting it. In the hall it's all right. At the first corner, by the coat rack, it gets stuck: that's the budget. Take out two things. Next corner, the stairs, that's working time: who's supposed to mix nine products every morning? Three more out. By now the carton's half its size, and you're holding it in front of your belly. The door to the shed's low, that's the regulations, and there's one in there that isn't permitted for sheep at all. Out. When you're standing in front of the feed bin at last, there are three things left. You look at them. That's the mineral for the heifers, the thing for the week when they come off the stubble, and something for hens which really belongs to the neighbour. So two. Two that have got round all the corners! Mark the places where you got stuck with chalk on the wall, budget, time, rules, and next year go down the same route before you order. And if a salesman turns up with a long, gleaming wagon, walk ahead of him politely through the hall. The real driver leans out at the bakery without stopping. Someone hands him a roll. That's how much room there is.</p>
+                <p>Next stops: milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks and beef at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, eggs and broilers at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Which of your animal feed supplements will get past the coat rack?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Lisbon</li>
+                    <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
+                    <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
+                    <li><i class="fas fa-check-circle"></i> Moisture-proof, tamper-evident packs</li>
+                    <li><i class="fas fa-check-circle"></i> New and existing formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Clear quotation and dispatch updates</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Lisbon</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Lisbon. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Lisbon means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>Region, month, species, importer: with those four an animal feed supplements supplier in Lisbon can say if there's something that'll fit round the corner.</p>
+                <p>Mills enclose the label of the current premix. Animal feed supplements shouldn't ride the same line twice.</p>
+                <p>The Portuguese text goes through the importer's hands before it's printed.</p>
+                <p>All stops:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef cattle.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Lisbon, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Would you rather have your own number on the wagon? <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">Private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Lisbon</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Lisbon for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Lisbon keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Whoever brings the goods into the Union is responsible for their being allowed there. If you need an animal feed supplements exporter in Lisbon, name this company in your first message.</p>
+                <p>The timetable hangs at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Where did you get stuck? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Are your products approved for the EU?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>We do not claim that. The importer has to check category, additives, species and establishment for each one.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Do you have an office here?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>No. We work from Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is one product enough to begin with?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Lisbon, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Lisbon, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Usually it is wiser. An animal feed supplements supplier in Lisbon should help you cut a list and not lengthen it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>Which papers do you send first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Lisbon, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Composition, specification and a label draft. Contact us as an animal feed supplements exporter in Lisbon with the name of the item.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Are your products approved for the EU?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "We do not claim that. The importer has to check category, additives, species and establishment for each one."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Do you have an office here?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "No. We work from Pilkhani, Saharanpur, Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is one product enough to begin with?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Lisbon, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Lisbon, we plan every delivery so your stock reaches you on time."
+        "text": "Usually it is wiser. An animal feed supplements supplier in Lisbon should help you cut a list and not lengthen it."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "Which papers do you send first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Lisbon, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Composition, specification and a label draft. Contact us as an animal feed supplements exporter in Lisbon with the name of the item."
       }
     }
   ]

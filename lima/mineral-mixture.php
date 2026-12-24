@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Lima | Varah";
-  $description = "Looking for mineral mixture in Lima? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Lima | Varah Healthcare";
+  $description = "Mineral mixture from India for Lima farm shops, dairy, cattle, sheep and goat keepers, highland farms and importers from Varah Healthcare: calcium, zinc.";
   $keyword = "Mineral Mixture manufacturer in Lima,Mineral Mixture supplier in Lima,Mineral Mixture exporter in Lima,Third party manufacturing of mineral mixture in Lima,Private label mineral mixture in Lima";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Lima - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Lima - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Lima - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Lima</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">Islands White With Bird Droppings Once Made a Whole Country Rich</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Lima, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>Off the coast lie rocks on which millions of seabirds sit. What they leave behind was once scraped off, bagged and shipped halfway round the world, for fields everywhere were hungry. Men with shovels are still up there, every few years, and wait for the birds to finish. For farm shops, dairy, cattle, sheep and goat keepers, highland farms and importers that need a mineral mixture manufacturer in Lima, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
+                            <li><i class="fas fa-check"></i> For highland grass, straw, alfalfa and maize stover</li>
+                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
+                            <li><i class="fas fa-check"></i> Fish, bird, field, grass, cow</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Lima - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Lima - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">On the Bird Island</h2>
+                    <p class="vpro-science-desc">Hold your nose.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Lima starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Field</h3>
+                                <p>Does the grass get enough?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Grass</h3>
+                                <p>Does she find enough in it?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Tin</h3>
+                                <p>The last link in the chain.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>Follow,<br>Find, Mend</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Link by link.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Follow</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          From soil to milk.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Find</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Where does the chain break?
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Mend</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          There, and in grams.
         </p>
       </div>
     </div>
@@ -205,16 +204,21 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Lima increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Lima, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>Minerals work best with the right support. Along with this product, buyers in Lima choose our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> to help prevent milk fever and our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> to keep the whole herd healthy.</p>
+                <h2>Where Does the Chain Break?</h2>
+                <p>Phosphorus travels: out of the sea into the fish, out of the fish into the bird, on to the field, into the grass, into the cow, into the milk. A mineral mixture manufacturer in Lima's market stands right at the end of this chain, with a tin in its hand. It's worth looking first at whether it's torn further forward. A field that never gets anything back grows grass that has nothing to give.</p>
+                <p>Dung belongs on the field and not in the river. With that a good part's mended, only slowly. Meanwhile the cow needs hers today.</p>
+                <p>In the highlands' dry season grass is short of phosphorus and protein. On the coast with a lot of alfalfa there's calcium in abundance, and phosphorus and zinc have to be looked at.</p>
+                <p>Our mixture: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. Normally 40 to 50 grams for adult cattle, 20 to 25 for calves, sheep and goats, per day, by label. Subtract what's in concentrates.</p>
+                <p>Never feed guano or fertiliser. There can be germs and harmful amounts of nitrogen in them. Fertiliser phosphate can also contain fluorine and heavy metals.</p>
+                <p>Sheep: count the copper. Poultry has a different mineral. Camelids aren't on the label.</p>
+                <p>Play chain. Seven people stand in a row and hold hands: sea, fish, bird, field, grass, cow, milk. The sea's got a basket with seven oranges, that's the phosphorus, and passes them on, one after another. Fish to bird, that works, bird to field, plop, that works very well indeed, everybody laughs. Now field to grass. Field holds on to the oranges. I'm acid, he says, I'm not letting them go. Ah. Grass gets two. Cow gets two, and really needs five, for milk's holding out both hands and calling. What does cow do? She takes some out of her own pocket, that's her bones, for a while. Then her pockets are empty. Look at her face. Where would you like to step in? One says at field, with lime and dung, that's right, but field thinks it over for three years. So somebody stands next to cow with a small tin and puts three mandarins into her hand, today, and tomorrow, and the day after. She passes them on, everyone breathes a sigh of relief. But field's not to be let off! He's got to promise something. In the end each person says what he'll pass on this year, and to whom. Bird says nothing, bird's already supplied. Then eat the oranges, and peel and all goes on the compost, that is, back to field. The birds out there have been doing it for thousands of years, with nobody ever holding a meeting about it.</p>
+                <p>Milk's further along at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's the last link. Who isn't letting go?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Lima</li>
+                    <li><i class="fas fa-check-circle"></i> For highland grass, straw and irrigated fodder</li>
+                    <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
+                    <li><i class="fas fa-check-circle"></i> 12.75% phosphorus and 9000 mg zinc per kg</li>
+                    <li><i class="fas fa-check-circle"></i> Vitamins and lactobacillus added</li>
+                    <li><i class="fas fa-check-circle"></i> 1 to 20 kg packs</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +230,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Lima</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Lima. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Lima means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Draw the chain for a mineral mixture supplier in Lima: soil, manure, grass, concentrate, animals, milk. And write next to it where it hurts.</p>
+                <p>Shops up in the mountains sell one and five kilos. Mineral mixture for coastal dairies goes out by the pallet.</p>
+                <p>Keep it dry in the foggy season.</p>
+                <p>More links:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Lima, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Dealers may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral bag of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Lima</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Lima for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Lima keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Levels, culture, species, registration and label are checked by the importer. If you need a mineral mixture exporter in Lima, name region, pack and yearly volume.</p>
+                <p>The chain continues with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Who ate the last orange? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Can I feed fertiliser phosphate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>No. It may contain fluorine and heavy metals. Use only feed-grade products.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>Do I need calcium with a lot of alfalfa?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>Often less of it, while phosphorus and zinc become more important. A mineral mixture supplier in Lima should check the balance.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Does manure improve the grass minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Lima, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Lima, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes, over years and together with lime where the soil is acid. Have the soil tested.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>How much do I need for forty ewes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Lima, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>At 20 to 25 grams a day about one kilo daily, if copper and label agree. Contact us as a mineral mixture exporter in Lima for packs.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Can I feed fertiliser phosphate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "No. It may contain fluorine and heavy metals. Use only feed-grade products."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "Do I need calcium with a lot of alfalfa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "Often less of it, while phosphorus and zinc become more important. A mineral mixture supplier in Lima should check the balance."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Does manure improve the grass minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Lima, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Lima, we plan every delivery so your stock reaches you on time."
+        "text": "Yes, over years and together with lime where the soil is acid. Have the soil tested."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "How much do I need for forty ewes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Lima, we provide export-grade packaging and the documentation international buyers need."
+        "text": "At 20 to 25 grams a day about one kilo daily, if copper and label agree. Contact us as a mineral mixture exporter in Lima for packs."
       }
     }
   ]
