@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Oregon | Varah";
-  $description = "Looking for calcium liquid in Oregon? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Supplier in Oregon | Varah Healthcare";
+  $description = "Calcium liquid from India for Oregon dairies, ranches, egg farms and importers from Varah Healthcare: Gold and Xtrapower with vitamin D3 and herbs.";
   $keyword = "Calcium Liquid manufacturer in Oregon,Calcium Liquid supplier in Oregon,Calcium Liquid exporter in Oregon,Third party manufacturing of calcium liquid in Oregon,Private label calcium liquid in Oregon";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Oregon - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Oregon - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Oregon - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Oregon</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">Raincoat, Flashlight, Calving Pen</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Oregon, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>At two in the morning in a coastal barn, the rain drums on the roof, the coffee is cold, and a Jersey is looking at her side as if it had spoken. For dairies, egg farms and importers that need a calcium liquid manufacturer in Oregon, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For fresh cows chosen by the herd vet</li>
+                            <li><i class="fas fa-check"></i> For Jerseys and older cows at higher risk</li>
+                            <li><i class="fas fa-check"></i> For labelled use in goats and layers</li>
+                            <li><i class="fas fa-check"></i> Two strengths, 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Oregon - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Oregon - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">The Weather Report From the Pen</h2>
+                    <p class="vpro-science-desc">Updated hourly.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Oregon starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Bright Spells</h3>
+                                <p>She eats, drinks and nags the calf.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Clouds Building</h3>
+                                <p>Slow, cool ears, unsteady turn.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Storm Warning</h3>
+                                <p>Down and dull. Vet, now.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Forecast,<br>Prepare, Shelter</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        The rain does not negotiate.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Forecast</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          List cows at risk before they calve.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Dry-cow diet, clean pen, phone number.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Shelter</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Straw, wind protection and quiet.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Oregon rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Oregon, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>For complete care of high-yielding cows in Oregon, buyers pair this product with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> during lactation and a daily <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to keep calcium and phosphorus in the right balance.</p>
+                <h2>Calcium at Calving in Oregon Herds</h2>
+                <p>Jerseys give rich milk and, occasionally, a thorough fright. A calcium liquid manufacturer in Oregon's market can offer oral support for certain fresh cows. The herd vet should decide which ones, using age, breed, history and perhaps blood tests. Treating all from habit can hide a diet problem, as an umbrella hides a hole in the roof until you look up.</p>
+                <p>Coastal pasture tends to be high in potassium, notably where manure is generous. That can disturb calcium control around calving. Keep close-up dry cows on suitable forage and let a nutritionist balance the ration. The greenest paddock is not a present to a cow in her last three weeks.</p>
+                <p>If she is down, asleep on her feet or can't swallow, nothing goes into her mouth. Pneumonia from a badly given drench can kill a cow that might have been saved. Set her upright on her breastbone, get her dry and call. Lights on, gate open, dog inside.</p>
+                <p>Calcium Gold has 6000 mg in 100 ml and Calcium Xtrapower 3000 mg. Decide on one in the calving protocol and put the dose where wet gloves can't smear it. Laminated paper is one of civilization's quiet triumphs.</p>
+                <p>Range cows rarely need such products, and a weak beef cow deserves an examination instead of an assumption. For hens, feed, oyster shell, light and age should be checked before any liquid with an approved poultry label is considered.</p>
+                <p>Broadcast the forecast. Give the youngest member of the family a wooden spoon for a microphone and have them stand before a drawing of the calving pens each evening. Tonight in pen one, clear skies with scattered chewing. A front is moving over pen three, where Buttercup is due, with temperatures falling at the ears. Listeners are advised to carry a flashlight. The performance takes two minutes, forces somebody to look closely at every cow and tells the night shift where to go first. If the forecaster was wrong, they must explain it at breakfast, as professionals do. In time the predictions become uncannily good. One young woman went on to study meteorology. Her mother still telephones to ask about pen three.</p>
+                <p>Read on at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for energy and udder, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the general ration and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shells. Hang up the raincoat, return the calcium liquid to its shelf and pour fresh coffee. The outlook is improving.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Oregon</li>
+                    <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Added Shatavari and Jivanti</li>
+                    <li><i class="fas fa-check-circle"></i> Range from 500 ml to 20 litres</li>
+                    <li><i class="fas fa-check-circle"></i> Made in certified units</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Oregon</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Oregon. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Oregon means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>Report expected calvings, number of older cows and Jerseys, and previous cases. A calcium liquid supplier in Oregon can talk about quantity from that, though never about which cow. That is for your vet.</p>
+                <p>Let the US adviser review the vitamins, herbs, species and claims. Calcium liquid may sound simple, but it has a longer ingredient list than coffee.</p>
+                <p>Hold a small reserve before the main calving months. Roads flood and passes close with little regard for cows.</p>
+                <p>When the front has passed:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in early milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For total mineral balance.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For laying hens.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Oregon, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Dairy suppliers might ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calving product under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Oregon</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Oregon for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Oregon keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Before a bottle crosses the ocean, its label must satisfy people who have never met Buttercup. If you need a calcium liquid exporter in Oregon, send your adviser's questions for one strength and one species.</p>
+                <p>Shipping is discussed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>What is tonight's forecast? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>Why avoid rich green pasture before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>It can be high in potassium, which may make calcium control harder. A nutritionist should plan close-up forage and minerals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>Should every Jersey be given calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>Let your vet decide from herd history and tests. Breed raises suspicion, but it is not a prescription.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How much stock is sensible?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Oregon, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Oregon, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Enough for expected at-risk cows within shelf life. Ask a calcium liquid supplier in Oregon for sizes and storage limits.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can beef cows receive it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Oregon, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Not without a reason and suitable advice. Contact us as a calcium liquid exporter in Oregon for facts about species and directions.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "Why avoid rich green pasture before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "It can be high in potassium, which may make calcium control harder. A nutritionist should plan close-up forage and minerals."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "Should every Jersey be given calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "Let your vet decide from herd history and tests. Breed raises suspicion, but it is not a prescription."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How much stock is sensible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Oregon, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Oregon, we plan every delivery so your stock reaches you on time."
+        "text": "Enough for expected at-risk cows within shelf life. Ask a calcium liquid supplier in Oregon for sizes and storage limits."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can beef cows receive it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Oregon, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Not without a reason and suitable advice. Contact us as a calcium liquid exporter in Oregon for facts about species and directions."
       }
     }
   ]

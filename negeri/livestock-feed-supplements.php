@@ -1,8 +1,7 @@
-<?php $page_title = "Livestock Feed Supplements Manufacturer in Negeri | Varah";
-  $description = "Looking for livestock feed supplements in Negeri? Varah Healthcare offers reliable third-party manufacturing for cattle, goats, sheep and pigs.";
+<?php $page_title = "Livestock Feed Supplement Supplier in Negeri Sembilan | Varah";
+  $description = "Livestock feed supplement range from India for Negeri Sembilan cattle, buffalo and goat keepers from Varah Healthcare: rumen, bloat, iron, stress care.";
   $keyword = "Livestock Feed Supplements manufacturer in Negeri,Livestock Feed Supplements supplier in Negeri,Livestock Feed Supplements exporter in Negeri,Third party manufacturing of livestock feed supplements in Negeri,Private label livestock feed supplements in Negeri";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Negeri Sembilan - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Negeri Sembilan - VARAH Calcium Granules for livestock" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Negeri Sembilan - VARAH Calcium Granules for livestock thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
@@ -68,23 +67,23 @@
                 <div class="vpro-product-details">
                     <div class="vpro-details-bg"></div>
 
-                    <h1 class="vpro-product-title">Livestock Feed Supplements Manufacturer in Negeri</h1>
-                    <p class="vpro-product-subtitle">Everyday Nutrition for Healthier, More Productive Livestock</p>
+                    <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Negeri Sembilan</h1>
+                    <p class="vpro-product-subtitle">Cattle Under the Rubber Trees, Doing the Weeding</p>
 
                     <div class="vpro-product-features">
-                        <p>Cattle, buffaloes, goats, sheep and pigs all need balanced nutrition to stay healthy and productive. VARAH HEALTHCARE develops supplements for every type of livestock. As a trusted livestock feed supplements manufacturer in Negeri, we produce calcium granules, mineral, vitamin and digestive formulas that support growth, fertility, milk yield and resistance to disease across the herd.</p>
+                        <p>Between rows of rubber and oil palm walks a team of gardeners who arrive early, need no petrol and leave fertiliser behind. They do sometimes sample the young trees. For cattle, buffalo and goat keepers, dealers and importers that need a livestock feed supplement manufacturer in Negeri Sembilan, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better growth and body condition</li>
-                            <li><i class="fas fa-check"></i> Improved fertility and reproduction</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity and disease resistance</li>
-                            <li><i class="fas fa-check"></i> Healthier digestion and feed use</li>
+                            <li><i class="fas fa-check"></i> For plantation herds and village cattle</li>
+                            <li><i class="fas fa-check"></i> For goats, sheep and buffaloes by label</li>
+                            <li><i class="fas fa-check"></i> For movement, feasts and feed changes</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress items</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/livestock-feed-supplements.webp" alt="VARAH Calcium Granules for livestock" title="VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
+                    <img src="../images/livestock-feed-supplements.webp" alt="Livestock Feed Supplement Manufacturer in Negeri Sembilan - VARAH Calcium Granules for livestock" title="Livestock Feed Supplement Manufacturer in Negeri Sembilan - VARAH Calcium Granules for livestock" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Terms of Employment for a Weeding Cow</h2>
+                    <p class="vpro-science-desc">To be read aloud to her.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a livestock feed supplements manufacturer in Negeri starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Hours</h3>
+                                <p>Morning and evening, shade at noon.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Meals</h3>
+                                <p>Weeds, water and a proper supplement of feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Safety</h3>
+                                <p>No entry after spraying.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Livestock Feed Supplements</h2>
+      <h2>Rotate,<br>Rest, Return</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        The grass has terms as well.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Rotate</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Move before the ground is bare.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Rest</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Let useful plants grow again.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Return</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          After checking what has changed.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock owners in Negeri, from smallholders to large farms, need dependable supplements they can trust season after season. As an experienced livestock feed supplements manufacturer in Negeri, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Every livestock product comes with clear dosage guidance for cattle, buffaloes, sheep and goats, so farmers give the right amount and see steady results in growth, fertility and productivity.</p>
-                <p>For complete herd care in Negeri, our livestock range works well with a daily <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for strong bones and fertility, and with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows and buffaloes in milk.</p>
+                <h2>Integrated Livestock in Negeri Sembilan</h2>
+                <p>Plantation grazing looks free, since no one sends a bill for weeds. A livestock feed supplement manufacturer in Negeri Sembilan's market should remind you of the hidden costs: shade-grown plants can be thin in energy, ticks are busy and distances long. Yeast, enzymes and herbs may support the rumen, but a cow that has walked all day for poor leaves needs feed.</p>
+                <p>Keep a calendar of herbicide, fertiliser and harvest work, and share it with the herder in plain words. Urea spilled from a sack can poison cattle quickly. So can some sprays. A gate that stays closed on the right days is worth a cupboard of tonics.</p>
+                <p>Goats belong where young trees do not. They browse higher than you think and regard a tree guard as wrapping paper. Provide cut leaves, fibre and dry floors, and check for worms in the wet months. For iron, let the vet prove a need first.</p>
+                <p>Buying cattle for feasts means trucks, strangers and new feed. Rest them, isolate newcomers and increase concentrates slowly. A livestock feed supplement for stress can help by the label while people behave as if they had more time than they do.</p>
+                <p>Learn the difference between a full rumen and dangerous bloat. A tight, high swelling on the left with distress is an emergency. An alert animal with mild gas might be given a suitable product. Practise on healthy animals, so that you know what normal feels like.</p>
+                <p>Draw up a contract. On a proper sheet with a stamp, write the terms between the plantation and the herd. The herd shall remove weeds from block seven. The plantation shall provide water, shade, a closed store for urea and three days' notice of spraying. In the event of young palms being eaten, the parties shall repair the fence before exchanging words. Read it to manager, herder and the lead cow, and have each sign, the last with a muddy hoof. Pin copies at both ends of the field. Everyone will laugh and then actually look at it, which cannot be said of the previous forty-page manual. After a season, renegotiate. The cow generally asks for a better water point. She is usually right, and legally very well prepared.</p>
+                <p>Daily minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Provide a livestock feed supplement as one clause in a fair contract. The gardeners will be there at six.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Negeri</li>
+                    <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
+                    <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
+                    <li><i class="fas fa-check-circle"></i> Bloat support in a 100 ml bottle</li>
+                    <li><i class="fas fa-check-circle"></i> Packs for cautious home use</li>
+                    <li><i class="fas fa-check-circle"></i> Quality checks and batch code</li>
                 </ul>
             </div>
         </div>
@@ -219,18 +222,20 @@
     <section class="vwb-section">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Supplier in Negeri</h2>
-                <p>We keep ready stock of our most popular livestock formulas for distributors, veterinary marketing companies, cooperatives and large farms across Negeri. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your livestock feed supplements supplier in Negeri means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our livestock range works well alongside:</p>
+                <h2>Livestock Feed Supplement Supplier in Negeri Sembilan</h2>
+                <p>Estates and smallholders use different amounts and different excuses. Tell a livestock feed supplement supplier in Negeri Sembilan about herd size, blocks, forage, mineral use and who carries the product into the field.</p>
+                <p>A pack for herders should be light, closed and easy to measure. A livestock feed supplement that needs a table and a scale will be given at the office, where there are no cattle.</p>
+                <p>Ask whether each item covers buffaloes, goats or sheep before writing those words on a price list.</p>
+                <p>Other clauses:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For grazing cattle and goats.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving cows on advice.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk production.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds on the same farm.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible livestock feed supplements supplier in Negeri, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Estate suppliers may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a field pack in their colours</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +245,10 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Livestock Feed Supplements Exporter in Negeri</h2>
-                <p>Livestock farmers in many countries face the same challenges: poor fodder quality, mineral gaps and disease pressure. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable livestock feed supplements exporter in Negeri for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced livestock feed supplements exporter in Negeri keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <h2>Livestock Feed Supplement Exporter in Negeri Sembilan</h2>
+                <p>Please have ingredients, evidence and species checked before the herd signs anything. If you need a livestock feed supplement exporter in Negeri Sembilan, state whether use is on an estate, in a village or before a feast.</p>
+                <p>More about the work is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>What did the lead cow demand? <a href="../contact-us.php" title="Contact Us">Send us the clause</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which livestock feed supplements do you produce?</span>
+                        <span>How long must cattle stay out after spraying?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs.</p>
+                        <p>Follow the chemical's label and the estate's adviser. Close gates and tell the herder the exact day of return.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one supplement be used for all livestock?</span>
+                        <span>Why is spilled urea so dangerous?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species.</p>
+                        <p>It can release ammonia in the rumen and kill quickly. Store it locked away and call a vet at once if animals have eaten it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Which pack suits herders?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Negeri, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Negeri, we plan every delivery so your stock reaches you on time.</p>
+                        <p>A small, sealed one with a measure. Ask a livestock feed supplement supplier in Negeri Sembilan about field handling.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can weeds alone fatten cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>How long do your supplements stay fresh?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply livestock supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a livestock feed supplements exporter in Negeri, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Rarely. Contact us as a livestock feed supplement exporter in Negeri Sembilan about rumen support, after a nutritionist has planned extra feed.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which livestock feed supplements do you produce?",
+      "name": "How long must cattle stay out after spraying?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce calcium granules and liquids, mineral mixtures, multivitamins, liver tonics and digestive supplements for cattle, buffaloes, goats, sheep and pigs."
+        "text": "Follow the chemical's label and the estate's adviser. Close gates and tell the herder the exact day of return."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one supplement be used for all livestock?",
+      "name": "Why is spilled urea so dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some of our formulas suit several species, but cattle, small ruminants and pigs have different needs. The label shows the right dose for each species."
+        "text": "It can release ammonia in the rumen and kill quickly. Store it locked away and call a vet at once if animals have eaten it."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Which pack suits herders?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Negeri, covering major cities as well as rural areas, through trusted transport partners. Being a reliable livestock feed supplements supplier in Negeri, we plan every delivery so your stock reaches you on time."
+        "text": "A small, sealed one with a measure. Ask a livestock feed supplement supplier in Negeri Sembilan about field handling."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can weeds alone fatten cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long do your supplements stay fresh?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply livestock supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a livestock feed supplements exporter in Negeri, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Rarely. Contact us as a livestock feed supplement exporter in Negeri Sembilan about rumen support, after a nutritionist has planned extra feed."
       }
     }
   ]
