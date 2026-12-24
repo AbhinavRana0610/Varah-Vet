@@ -1,8 +1,7 @@
-<?php $page_title = "Mineral Mixture Manufacturer in Colorado | Varah";
-  $description = "Looking for mineral mixture in Colorado? Varah Healthcare offers reliable third-party manufacturing of balanced minerals for cattle and goats.";
+<?php $page_title = "Mineral Mixture Supplier in Colorado | Varah Healthcare";
+  $description = "Mineral mixture from India for Colorado cattle, sheep, goat and family cow owners from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Colorado,Mineral Mixture supplier in Colorado,Mineral Mixture exporter in Colorado,Third party manufacturing of mineral mixture in Colorado,Private label mineral mixture in Colorado";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Colorado - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Colorado - VARAH Mineral Mixture buckets" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches" title="VARAH Mineral Mixture 5 kg pouches" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Colorado - VARAH Mineral Mixture buckets thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/mineral-mixture-pouch.webp" alt="VARAH Mineral Mixture 5 kg pouches thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Colorado</h1>
-                    <p class="vpro-product-subtitle">Balanced Minerals for Stronger, More Productive Animals</p>
+                    <p class="vpro-product-subtitle">Gold, Silver, Molybdenum and a Hungry Cow</p>
 
                     <div class="vpro-product-features">
-                        <p>Most farm rations lack the calcium, phosphorus and trace minerals that animals need to stay healthy and productive. VARAH HEALTHCARE fills this gap with balanced formulas. As a trusted mineral mixture manufacturer in Colorado, we produce chelated and standard mineral powders that support milk yield, fertility, bone strength and growth in cattle, buffaloes, goats and poultry.</p>
+                        <p>Colorado's hills made fortunes in minerals, and none of them ended up in a feed bunk on purpose. A cow standing over a rich vein can still be short of phosphorus. For ranches, feed stores and importers that need a mineral mixture manufacturer in Colorado, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Better fertility and regular heat cycles</li>
-                            <li><i class="fas fa-check"></i> Higher milk yield and quality</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and hooves</li>
-                            <li><i class="fas fa-check"></i> Faster growth in young animals</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats, sheep, buffaloes and calves</li>
+                            <li><i class="fas fa-check"></i> For hay, winter range and mountain pasture</li>
+                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
+                            <li><i class="fas fa-check"></i> Sizes from 1 kg to 20 kg</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/mineral-mixture.webp" alt="VARAH Mineral Mixture buckets" title="VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
+                    <img src="../images/mineral-mixture.webp" alt="Mineral Mixture Manufacturer in Colorado - VARAH Mineral Mixture buckets" title="Mineral Mixture Manufacturer in Colorado - VARAH Mineral Mixture buckets" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">What the Ground Will Not Tell You</h2>
+                    <p class="vpro-science-desc">Ask a laboratory instead.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a mineral mixture manufacturer in Colorado starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Hay</h3>
+                                <p>Meadow, alfalfa and grass hay all differ.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Water</h3>
+                                <p>Sulphate or salt can tie up other minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Molybdenum</h3>
+                                <p>In some areas it interferes with copper.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Mineral Mixture</h2>
+      <h2>Sample,<br>Sum, Supply</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        No pickaxe required.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Core several bales and bottle some water.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Sum</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Add feed, water and tubs together.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Supply</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Give what is missing, by species.
         </p>
       </div>
     </div>
@@ -205,16 +204,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers in Colorado increasingly understand that mineral deficiencies quietly cut milk yield, fertility and growth. As an experienced mineral mixture manufacturer in Colorado, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Clear dosage guidance for cattle, buffaloes, heifers, calves, sheep and goats is printed on every pack, so farmers give the right amount and see better fertility and milk production.</p>
-                <p>For cows in milk, farmers in Colorado often add our <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for quick calcium support after calving, and use our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for daily nutrition of cattle, goats and sheep.</p>
+                <h2>Mineral Balance on Colorado Ranches</h2>
+                <p>Local geology makes mineral feeding more interesting than most people want it to be. A mineral mixture manufacturer in Colorado's market offers a general balance. It cannot know that your creek carries sulphate or that the meadow below an old mine tests high in molybdenum. Both can affect copper in cattle. Start with your extension office and a lab, then see whether a general mix is the right tool.</p>
+                <p>This one has 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, with vitamins. The measure is 40 to 50 grams a day for a cow or buffalo and 20 to 25 grams for a calf, goat or sheep. It is designed to be mixed and measured. It is not a free-choice loose mineral to be thrown in a tub on the mountain and forgotten.</p>
+                <p>That matters on range. Cattle spread over ten sections will not line up for a level scoop, and intake from a tub varies from nothing to nonsense. For those herds a product made for free-choice use is likely to suit better. We say so plainly. Small herds, family cows, goats and hand-fed groups are a more natural fit.</p>
+                <p>Vitamin A comes from green feed and fades in old hay. By February, brown bales from the year before last offer mostly fibre and memories. Check dates, consider the whole ration and speak with your vet before calving, when shortages tend to send their bill.</p>
+                <p>Sheep need separate thinking because of copper. Goats need more respect than they get. Read the entire composition for each, and do not let anybody pour the leftovers together because the bucket was handy.</p>
+                <p>Hold a claim-staking contest. Give each family member a flag and send them out to mark the place on the ranch where they think the best feed comes from. Then sample hay or grass at every flag and send it off. When results come back, read them out at supper. The prettiest meadow may turn out to be poor, and the weedy corner behind the shop may strike it rich. The winner names the meadow for a year. You will end up with a map of real numbers and a field called Grandma's Bonanza, and both are likely to outlive the contest.</p>
+                <p>Milk cows near calving belong with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, dairies with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and rumen trouble with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Use a mineral mixture where it can be weighed, mixed and seen to be eaten. The old miners would have told you to assay first.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Colorado</li>
+                    <li><i class="fas fa-check-circle"></i> Best for hand-fed and smaller herds</li>
+                    <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
+                    <li><i class="fas fa-check-circle"></i> 12.75% phosphorus and 9000 mg zinc per kg</li>
+                    <li><i class="fas fa-check-circle"></i> For cattle and small ruminants, by label</li>
+                    <li><i class="fas fa-check-circle"></i> 1 to 20 kg packs</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Colorado</h2>
-                <p>We keep ready stock of our most popular mineral formulas for distributors, veterinary marketing companies, dairy cooperatives and large farms across Colorado. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your mineral mixture supplier in Colorado means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our mineral mixture works well alongside:</p>
+                <p>Ask customers how they feed before asking how many they own. A mineral mixture supplier in Colorado should hear whether powder will be mixed into a daily ration or left out in weather, because only the first suits this product.</p>
+                <p>Small packs match goat barns and family cows. Keep mineral mixture dry, closed and above the mouse line, and tell buyers not to combine it with a tub, a block and a fortified feed without adding up the total.</p>
+                <p>Work with extension staff. They know local problems, and they will send you thoughtful customers if you do not oversell to the others.</p>
+                <p>Other claims to stake:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, weaning and stress.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vet-guided vitamins and iron.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy and family cows.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk herds.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, on their own diet.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible mineral mixture supplier in Colorado, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Feed stores may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small-farm mineral with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Colorado</h2>
-                <p>Livestock in many countries suffer from the same hidden problem: rations that do not supply enough minerals. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable mineral mixture exporter in Colorado for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced mineral mixture exporter in Colorado keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Your adviser will look at each element, vitamin and microbe before this can be sold here. If you need a mineral mixture exporter in Colorado, include hay and water results when a different balance is on the table.</p>
+                <p>Our side of the work is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Did Grandma strike it rich? <a href="../contact-us.php" title="Contact Us">Send us the assay</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does your mineral mixture contain?</span>
+                        <span>Can this be put out free choice on range?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants.</p>
+                        <p>It is meant to be measured and mixed into feed. For scattered range cattle, ask about a mineral designed for free-choice use.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much mineral mixture should be fed?</span>
+                        <span>Why does molybdenum matter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack.</p>
+                        <p>High levels can reduce the copper available to cattle. Test forage and water, and let a vet or nutritionist adjust the plan.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Is a small pack enough for a family cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Colorado, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Colorado, we plan every delivery so your stock reaches you on time.</p>
+                        <p>At 40 to 50 grams a day, a kilogram lasts about three weeks. A mineral mixture supplier in Colorado can discuss the next size up.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Can a special balance be made for our hay?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Is chelated mineral mixture better than standard mineral mixture?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply mineral mixture to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a mineral mixture exporter in Colorado, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>It can be discussed for a suitable quantity. Contact us as a mineral mixture exporter in Colorado with test reports and approved limits.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does your mineral mixture contain?",
+      "name": "Can this be put out free choice on range?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our formulas contain calcium, phosphorus, zinc, copper, manganese, cobalt, iodine and other trace minerals, with vitamins and probiotics in selected variants."
+        "text": "It is meant to be measured and mixed into feed. For scattered range cattle, ask about a mineral designed for free-choice use."
       }
     },
     {
       "@type": "Question",
-      "name": "How much mineral mixture should be fed?",
+      "name": "Why does molybdenum matter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The dose depends on the species, body weight and production level. Cows and buffaloes need more than goats or sheep, so always follow the mixing ratio printed on the pack."
+        "text": "High levels can reduce the copper available to cattle. Test forage and water, and let a vet or nutritionist adjust the plan."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Is a small pack enough for a family cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Colorado, covering major cities as well as rural areas, through trusted transport partners. Being a reliable mineral mixture supplier in Colorado, we plan every delivery so your stock reaches you on time."
+        "text": "At 40 to 50 grams a day, a kilogram lasts about three weeks. A mineral mixture supplier in Colorado can discuss the next size up."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Can a special balance be made for our hay?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is chelated mineral mixture better than standard mineral mixture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chelated minerals are absorbed more efficiently, so they suit high-yielding animals. Standard formulas offer good value for routine use. We can produce both to suit your market."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply mineral mixture to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a mineral mixture exporter in Colorado, we provide export-grade packaging and the documentation international buyers need."
+        "text": "It can be discussed for a suitable quantity. Contact us as a mineral mixture exporter in Colorado with test reports and approved limits."
       }
     }
   ]

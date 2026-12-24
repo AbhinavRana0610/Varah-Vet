@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Chattogram | Varah";
-  $description = "Looking for poultry feed supplements in Chattogram? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Chattogram | Varah";
+  $description = "Poultry feed supplements from India for Chattogram broiler, Sonali and layer farms from Varah Healthcare: toxin, gut, liver, shell and vitamin care.";
   $keyword = "Poultry Feed Supplements manufacturer in Chattogram,Poultry Feed Supplements supplier in Chattogram,Poultry Feed Supplements exporter in Chattogram,Third party manufacturing of poultry feed supplements in Chattogram,Private label poultry feed supplements in Chattogram";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Chattogram - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Chattogram - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Chattogram - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Chattogram</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">Every Lane Has a Chicken Shop</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Chattogram, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>A cage outside, a scale inside and a queue that knows what it wants. Chattogram's chicken shops are the final examiners of everything a grower has done for a month. For farms, mills and importers that need a poultry feed supplements manufacturer in Chattogram, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For broiler, Sonali and layer growers</li>
+                            <li><i class="fas fa-check"></i> For small mills and hand-mixed feed</li>
+                            <li><i class="fas fa-check"></i> For damp maize, heat and gut upset</li>
+                            <li><i class="fas fa-check"></i> Feed and water products, clearly marked</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Chattogram - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Chattogram - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">The Shopkeeper's Examination</h2>
+                    <p class="vpro-science-desc">He marks quickly and without mercy.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Chattogram starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>Lifts the Bird</h3>
+                                <p>Weight and firmness take one second.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>Checks the Vent</h3>
+                                <p>A dirty tail tells of the past week.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>Looks at the Legs</h3>
+                                <p>Colour, strength and burns are all noticed.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Shed Diary,<br>Feed Check, Shop Report</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Close the circle every batch.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Shed Diary</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Losses, feed, water, weather, each day.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Feed Check</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Source, smell, moisture and mixing.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Shop Report</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Ask what the examiner really thought.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Chattogram need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Chattogram, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>For a strong start, poultry farmers in Chattogram can use our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> during the first weeks, and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> to support faster and healthier weight gain in broilers.</p>
+                <h2>Growing Chickens for Chattogram Markets</h2>
+                <p>Prices move with festivals, weather and gossip, so a grower's profit may vanish in a week. A poultry feed supplements manufacturer in Chattogram's market should be useful in such weeks. That means advising a farmer to stop unnecessary products as readily as proposing a needed one. Five bottles on a shelf are not five kinds of safety.</p>
+                <p>Maize landed or stored in damp conditions deserves suspicion. Buy from a dealer who allows checking, open sacks from the middle and keep them off the floor. A toxin binder can support a sensible plan. If grain is blue, sour or warm to the hand, the plan is to refuse it, loudly if required.</p>
+                <p>Antibiotics are sometimes used here like seasoning. Please do not. Use them only on a vet's prescription and respect withdrawal times, because people eat the result. Gut and liver products are nutritional. They are not secret antibiotics, and we would be uncomfortable with any dealer who hinted that they were.</p>
+                <p>Hot, wet afternoons press on birds near selling weight. Thin the flock, raise the curtains, fan the floor and give cool, clean water. Electrolytes and vitamins may help by label. Catch at night, load loosely and get the van moving. Heat stress in a parked van has undone many excellent months.</p>
+                <p>Layers around the city need steady light, balanced calcium and protection from sudden noise. When shells weaken, study age and feed before blaming the last visitor. Poultry feed supplements for shells work with the ration, not in revolt against it.</p>
+                <p>Spend one morning behind the scale at a chicken shop. Wear old clothes and say little. Hear why customers choose one cage and avoid another. You may learn that they avoid pale legs, that they pay more for lively Sonali or that nobody trusts the bird sitting down. Write each remark next to something in your shed: litter, density, feed, age, catching. The shopkeeper will tease you for a week. Then your next batch will arrive clean and calm, he will lift one, pause and say nothing at all. That silence is a very high mark.</p>
+                <p>See <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the first days and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for broiler amino acids. Keep <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for cattle and goats. Choose poultry feed supplements that improve a line in your diary, and let the examiner decide the rest.</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Chattogram</li>
+                    <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
+                    <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
+                    <li><i class="fas fa-check-circle"></i> Products for feed or water</li>
+                    <li><i class="fas fa-check-circle"></i> For farms, mills and dealers</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Chattogram</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Chattogram. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Chattogram means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>A dealer with sixty small growers is running a medium-sized company in disguise. Use their diaries when speaking with a poultry feed supplements supplier in Chattogram, and you will know which support is truly needed and which is only fashionable.</p>
+                <p>Label shelves feed, water and not today. The third is for poultry feed supplements that a customer asks for but the bird does not require. It starts honest conversations.</p>
+                <p>Hand-mixing small amounts into a large heap gives uneven feed. Teach growers to blend a premix first with a little maize, then build up. The arithmetic is easy and the shovel work is good exercise.</p>
+                <p>Before the next examination:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For brooding support.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler growth nutrition.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers when suitable.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants only.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Chattogram, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Feed mills and dealers may want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry range with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Chattogram</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Chattogram for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Chattogram keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Bangladesh has rules on feed and on what may be added to it. If you need a poultry feed supplements exporter in Chattogram, ask the importer to check each ingredient, and send us the exact wording that the authority requires.</p>
+                <p><a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">Our export page</a> explains how we respond.</p>
+                <p>What did the shopkeeper not say? <a href="../contact-us.php" title="Contact Us">Tell us anyway</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>Do your poultry products contain antibiotics?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>They are offered as nutritional support. Ask for the composition of the exact item, and use antibiotics only on a vet's prescription.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>How can small amounts be mixed evenly by hand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>Blend the measured product with a little ground maize first, then mix that into larger portions step by step.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can a dealer get help choosing a small range?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Chattogram, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Chattogram, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Yes. Share common problems and flock sizes with a poultry feed supplements supplier in Chattogram, and begin with few items.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>What if birds are dying suddenly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Chattogram, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Call a vet or livestock office at once. Contact us as a poultry feed supplements exporter in Chattogram for nutrition questions, not for diagnosis.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "Do your poultry products contain antibiotics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "They are offered as nutritional support. Ask for the composition of the exact item, and use antibiotics only on a vet's prescription."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "How can small amounts be mixed evenly by hand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "Blend the measured product with a little ground maize first, then mix that into larger portions step by step."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can a dealer get help choosing a small range?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Chattogram, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Chattogram, we plan every delivery so your stock reaches you on time."
+        "text": "Yes. Share common problems and flock sizes with a poultry feed supplements supplier in Chattogram, and begin with few items."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "What if birds are dying suddenly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Chattogram, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Call a vet or livestock office at once. Contact us as a poultry feed supplements exporter in Chattogram for nutrition questions, not for diagnosis."
       }
     }
   ]
