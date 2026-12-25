@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Damascus | Varah Healthcare";
-  $description = "Calcium liquid from India for Damascus dairy farms, vets, layer farms, pharmacies and importers from Varah Healthcare: Calcium Gold and Xtrapower, D3.";
+  $description = "Calcium liquid from India for Damascus vets, pharmacies, dairies and layer farms. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Damascus,Calcium Liquid supplier in Damascus,Calcium Liquid exporter in Damascus,Third party manufacturing of calcium liquid in Damascus,Private label calcium liquid in Damascus";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Damascus</h1>
-                    <p class="vpro-product-subtitle">The Barada Splits Into Seven Arms So That Everyone Gets Some</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Chosen Cows and Egg-Laying Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>It comes out of the mountains, not a big river, and long before the city people taught it to divide itself. Seven channels, for seven quarters, and the right hour for each garden. Too much for one means dust for the others. For dairies, vets, layer farms, pharmacies and importers that need a calcium liquid manufacturer in Damascus, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A modest-yielding family cow and a high-yielding Holstein do not face the same calcium demand at calving. Treating them alike wastes product and may miss the animal that needs help. For dairies, vets, pharmacies and importers that need a calcium liquid manufacturer in Damascus, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India in several pack sizes.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For the one cow that a vet has marked</li>
-                            <li><i class="fas fa-check"></i> For layers, by label, after a look at the feed</li>
+                            <li><i class="fas fa-check"></i> For dairy cows that a vet considers at risk</li>
+                            <li><i class="fas fa-check"></i> For layers, where the product label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Divided fairly: where it is needed, nowhere else</li>
+                            <li><i class="fas fa-check"></i> 500 ml packs for small farms, up to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Water Warden</h2>
-                    <p class="vpro-science-desc">He has the key.</p>
+                    <h2 class="vpro-science-title">Who Needs Special Attention</h2>
+                    <p class="vpro-science-desc">Age and history are useful guides.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>This Garden</h3>
-                                <p>Yes. It is on the list.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Older, heavy-milking cows and those with an earlier case of milk fever.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>That Garden</h3>
-                                <p>No. It has had rain.</p>
+                                <h3>Lower Risk</h3>
+                                <p>First-calf heifers and many low-yielding local cows.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hour</h3>
-                                <p>Not earlier and not longer.</p>
+                                <h3>Needs Diagnosis</h3>
+                                <p>A weak ewe or goat may have low calcium, low energy or an infection.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>List,<br>Open, Close</h2>
+      <h2>Plan, Check<br>and Respond</h2>
       <p>
-        Turn it gently.
+        Prepare before the calving date.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: List</h3>
+        <h3>Step 1: Plan</h3>
         <p>
-          Which cows are at risk?
+          Discuss dry feeding, risk cows and emergency contact with a vet.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Open</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          At the right time, by label.
+          Look at posture, ears, appetite and swallowing after calving.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Close</h3>
+        <h3>Step 3: Respond</h3>
         <p>
-          And note that it was done.
+          Support a suitable standing cow or call the vet without delay.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Right Hour for the Right Cow</h2>
-                <p>If you water every garden equally, half of them are drowned and the others are still thirsty. A calcium liquid manufacturer in Damascus's market thinks the same about bottles. Most cows with eight or ten litres don't need any at calving. A Holstein with thirty litres, from the third calf on, or one that lay down last year does belong on a list. The vet writes it, and the bottle's placed next to it.</p>
-                <p>It's given to a cow on her feet, bright, that swallows, slowly and with her head not too high. A cow that's lying down, cold, with her neck to one side, gets the vet and nothing in her mouth. Prop her up with straw bales, cover her, keep people away.</p>
-                <p>Before that the dry period counts: straw and hay, little alfalfa, no salt excess, and she shouldn't get fat. That costs hardly anything and spares more cows than a crate of bottles.</p>
-                <p>For layers check: coarse limestone in the evening, light, heat, age, disease. In summer they eat too little of everything. The liquid can assist for a few days if the label permits. Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg.</p>
-                <p>Sheep before lambing that are weak might lack calcium or energy, or be ill. They look much alike. So: vet, not guesswork.</p>
-                <p>Divide the river. In the yard someone's scratched seven little channels in the sand, from the tap to seven flowerpots, and at the mouth of each there's a stone. Each pot has a cow's name on it. The warden, eleven years old, very serious, has the stones under him. Who gets some? The vet reads out. Warda, second calf, nine litres. Stone stays. Najma, first calf. Stays. Sultana, sixth calf, twenty-eight litres, went down last year. The warden looks up. Open? Open. He lifts the stone away, and it runs, a bright thread, exactly as far as the pot. The other six pots stand there, and one of the uncles feels sorry for them. Just a little bit for all of them, he says, so there's no jealousy. The warden looks at the vet. She lets him do it. The uncle takes away all the stones. Now the thread divides into seven, soaks into the sand on the way, and not one single pot gets anything, Sultana included. There's a silence with sand in it. I see, says the uncle, and puts the stones back himself. In the week after next Sultana calves, at half past four, standing. The bottle's ready, with her name on it, opened at the right hour, closed, and on the list there's a tick in a child's handwriting.</p>
-                <p>Afterwards <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> take over, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Put the stone back on calcium liquid. Do you hear it? It's running to the next garden.</p>
+                <h2>Targeted Calcium Use for Cows and Hens</h2>
+                <p>Many low-yielding cows calve without needing a calcium drench. A calcium liquid manufacturer in Damascus's market should explain this openly and help the buyer select the exceptions. A mature Holstein with high milk or a cow that went down last year deserves a place in the vet's plan. The amount, strength and timing should follow the label and that advice.</p>
+                <p>Dry-cow feeding is affordable prevention. Straw and suitable hay should form a large part of the ration, with alfalfa restricted when calcium or potassium is high. The cow should be neither fat nor thin. Fresh water, some exercise and adequate magnesium are also important. Mineral intended for milking cows may be wrong for this short period.</p>
+                <p>A cow can receive an oral liquid only if she is awake, upright and able to swallow. Use small amounts and do not force the head high. If she lies on her side, feels cold or bends her neck back, stop all oral products. Support her on the chest, shield her from the weather and get veterinary treatment.</p>
+                <p>Ewes and goats that collapse late in pregnancy need urgent examination. Low calcium and pregnancy toxaemia can look alike but require different treatment. Record when the animal last ate, how many young she carries and which feed was given. These details save time when speaking with the vet and are more useful than trying several bottles.</p>
+                <p>Hens form most of the shell during the night. Coarse limestone in the afternoon, enough feed and regular lighting usually have priority. Hot weather lowers intake, while cold nights raise the energy requirement. A layer farm may use a labelled liquid for a short period after examining the feed, drinking water, age and health of the flock.</p>
+                <p>Calcium Gold supplies 6000 mg per 100 ml. Calcium Xtrapower supplies 3000 mg in the same volume. In both formulas, calcium is accompanied by phosphorus, vitamins D3 and B12, Shatavari and Jivanti. The importer should request the full label, storage range and shelf life before choosing between the two.</p>
+                <p>Read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily feeding, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for early milk and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shell problems. Calcium liquid should be kept for selected animals, with clear directions and a vet available for emergencies.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Damascus</h2>
-                <p>Send a list with stones and openings to a calcium liquid supplier in Damascus: cows, calvings, litres, vet's opinion. From that comes a number of bottles, probably a small one.</p>
-                <p>Pharmacies ask if she's standing before they hand it over. Calcium liquid sold for a cow lying down is sold wrongly.</p>
-                <p>Keep it cool, dark and closed, even when the power's off.</p>
-                <p>Further channels:</p>
+                <p>Tell us how many cows have a known risk and whether layers are also kept. A calcium liquid supplier in Damascus can recommend a realistic number of packs instead of a quantity for the entire herd.</p>
+                <p>Pharmacies should add one sentence to every sale: an animal that cannot swallow gets no liquid. Calcium liquid used in poultry also needs a separate calculation for drinking water.</p>
+                <p>Store bottles between the temperatures printed on the pack.</p>
+                <p>See also for calving and laying:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Pharmacies could look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their name</a>.</p>
+                <p>Veterinary groups can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">custom labels for liquids</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Damascus</h2>
-                <p>Law, permit, herbs, species and Arabic text come first. If you need a calcium liquid exporter in Damascus, attach the vet's list to the importer's papers.</p>
-                <p>It flows on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Which stone stays put? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquid products add weight, and leaking caps can damage a full carton. If you need a calcium liquid exporter in Damascus, agree on pack size, closure test and maximum storage temperature before asking for the final quotation.</p>
+                <p>General steps are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To check a possible quantity, <a href="../contact-us.php" title="Contact Us">share your calving list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Should every cow get calcium at calving?</span>
+                        <span>Is calcium liquid needed for the whole herd at calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Only those a vet considers at risk, standing and swallowing normally. The rest need good dry-period feeding.</p>
+                        <p>No. It is for cows that a vet considers at risk, provided they stand and swallow normally. Good dry-period feeding matters for all of them.</p>
                     </div>
                 </div>
 
@@ -294,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps one bottle for one risk cow. A calcium liquid supplier in Damascus should not talk you into more.</p>
+                        <p>Only enough for the cows that a vet has listed. A calcium liquid supplier in Damascus can suggest a pack that avoids leftover product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can layers have it in the drinking water?</span>
+                        <span>Can layers receive it in drinking water?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By label, fresh each day, after checking lime and heat. Contact us as a calcium liquid exporter in Damascus for the rate.</p>
+                        <p>If the label includes layers, prepare it fresh after checking limestone and heat. Contact us as a calcium liquid exporter in Damascus for the stated rate.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Should every cow get calcium at calving?",
+      "name": "Is calcium liquid needed for the whole herd at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Only those a vet considers at risk, standing and swallowing normally. The rest need good dry-period feeding."
+        "text": "No. It is for cows that a vet considers at risk, provided they stand and swallow normally. Good dry-period feeding matters for all of them."
       }
     },
     {
@@ -338,15 +338,15 @@
       "name": "How much should a small farm keep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps one bottle for one risk cow. A calcium liquid supplier in Damascus should not talk you into more."
+        "text": "Only enough for the cows that a vet has listed. A calcium liquid supplier in Damascus can suggest a pack that avoids leftover product."
       }
     },
     {
       "@type": "Question",
-      "name": "Can layers have it in the drinking water?",
+      "name": "Can layers receive it in drinking water?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By label, fresh each day, after checking lime and heat. Contact us as a calcium liquid exporter in Damascus for the rate."
+        "text": "If the label includes layers, prepare it fresh after checking limestone and heat. Contact us as a calcium liquid exporter in Damascus for the stated rate."
       }
     }
   ]

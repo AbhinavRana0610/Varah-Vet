@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Beirut | Varah Healthcare";
-  $description = "Mineral mixture from India for Beirut dealers, dairy, sheep and goat farms and importers from Varah Healthcare: calcium, phosphorus, zinc, vitamins.";
+  $description = "Mineral mixture for Beirut dairies, goat and sheep keepers, mills and importers from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Beirut,Mineral Mixture supplier in Beirut,Mineral Mixture exporter in Beirut,Third party manufacturing of mineral mixture in Beirut,Private label mineral mixture in Beirut";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Beirut</h1>
-                    <p class="vpro-product-subtitle">Za'atar Has a Secret Ratio in Every Village</p>
+                    <p class="vpro-product-subtitle">A Measured Mineral Supply for Cattle, Goats and Sheep on Mixed Lebanese Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Thyme, sumac, sesame, salt. Four things, and yet families have stopped speaking over how much sumac. The recipe is inherited, guarded and never written down, which is charming on bread and unwise in a trough. For dairy, sheep, goat and cattle farms, dealers and importers that need a mineral mixture manufacturer in Beirut, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Barley, alfalfa, straw and stubble differ greatly in calcium and phosphorus, so the same mineral amount does not suit every herd. A short ration check prevents both shortage and excess. For dairies, goat and sheep keepers, mills and importers that need a mineral mixture manufacturer in Beirut, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For straw, barley, alfalfa, stubble and olive cake</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> With a ratio that is printed, not whispered</li>
+                            <li><i class="fas fa-check"></i> For straw, barley, alfalfa and stubble diets</li>
+                            <li><i class="fas fa-check"></i> 9000 mg zinc per kg, with vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> 1 kg packs for small keepers, up to 20 kg for farms</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">A Recipe Without Secrets</h2>
-                    <p class="vpro-science-desc">You may read it aloud.</p>
+                    <h2 class="vpro-science-title">Calcium and Phosphorus by Feed</h2>
+                    <p class="vpro-science-desc">Use this as a first guide, not as an analysis.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Calcium</h3>
-                                <p>25.5 per cent.</p>
+                                <h3>Barley and Wheat Bran</h3>
+                                <p>Supply phosphorus but very little calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Phosphorus</h3>
-                                <p>12.75 per cent.</p>
+                                <h3>Alfalfa</h3>
+                                <p>Supplies much calcium and usually needs less added.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Zinc</h3>
-                                <p>9000 mg in each kilogram.</p>
+                                <h3>Straw and Old Stubble</h3>
+                                <p>Contain low levels of both, with little protein.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Weigh,<br>Mix, Sprinkle</h2>
+      <h2>Weigh, Balance<br>and Feed Daily</h2>
       <p>
-        On feed, not on bread.
+        Accuracy matters more than extra minerals.
       </p>
     </div>
 
@@ -160,7 +160,7 @@
         </div>
         <h3>Step 1: Weigh</h3>
         <p>
-          With scales, not with family pride.
+          Measure one day's feed and mark a scoop on the scale.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Mix</h3>
+        <h3>Step 2: Balance</h3>
         <p>
-          Evenly into the daily portion.
+          Ask an adviser to compare intake with the animal's needs.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sprinkle</h3>
+        <h3>Step 3: Feed Daily</h3>
         <p>
-          Every day, the same amount.
+          Mix the amount evenly and give each animal enough trough space.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Goes on Top of Straw and Barley</h2>
-                <p>Barley brings phosphorus and hardly any calcium, alfalfa the exact opposite, straw little of either. So everything depends on what's being mixed with what. A mineral mixture manufacturer in Beirut's market can't recommend an amount before knowing this. Send us the plate, and we'll tell you if the sumac's missing.</p>
-                <p>The figures: 25.5% calcium, 12.75% phosphorus, 9000 mg of zinc per kilogram, vitamins and lactobacillus. For cows a general rate is 40 to 50 grams a day, for calves, sheep and goats 20 to 25 grams. Forty goats would need 800 grams to 1 kilo daily, so a 5 kg pack is finished in five or six days. For a tight budget pick the animals in late pregnancy and in milk first, on advice.</p>
-                <p>Male lambs on barley are at risk of urinary stones. A calcium source that suits the ration, salt, and water that isn't freezing are the right precautions. More phosphorus would be the wrong one.</p>
-                <p>Sheep collect copper in the liver until one day it's too much. Check the whole diet, including poultry litter where people still use it, which is a bad idea for other reasons too.</p>
-                <p>Winter on the plateau and damp by the sea both cause lumps. Close the inner bag, use a lid, and keep a scoop inside that belongs there.</p>
-                <p>Settle the village dispute. Invite four people who each swear by a different thyme mixture, put four bowls before them and have them mix it from memory, by the handful. Now weigh what each has taken. The gentleman who said a pinch of salt took nineteen grams. The lady who's been doing it like this for sixty years is within one gram at the second attempt, and receives a round of applause. The remaining two contradict not only each other but themselves. All four mixtures taste delicious, that isn't the issue. Then bring in a bowl of barley and straw and the mineral tin, and ask the four to add forty-five grams by feel. Twelve. Eighty. Sixty-one. Forty-four, by the lady, naturally. A cow would have got four different days out of that. So take a yoghurt cup, weigh the proper amount, draw a line with a waterproof pen and hang it on a string beside the tin. If the lady's present you don't need the cup. But she can't be everywhere. She's writing nothing down, by the way. You might ask her, but she'll only smile.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Sprinkle mineral mixture up to the line and no further. As for the sumac, we're neutral. We have relatives on both sides.</p>
+                <h2>Adding Minerals According to the Ration</h2>
+                <p>Begin with the feed list. A mineral mixture manufacturer in Beirut's market cannot give a sound recommendation without knowing how much barley, bran, alfalfa and straw each animal receives. A cow on plenty of alfalfa may already have enough calcium. A goat on barley and straw probably does not. The same bag can therefore be helpful on one farm and unnecessary on another.</p>
+                <p>Each kilogram contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc, with added vitamins and lactobacillus. General daily amounts are 40 to 50 grams for an adult cow and 20 to 25 grams for a calf, sheep or goat. Forty goats would need 800 grams to one kilogram each day. Adjust this with a nutritionist when feed tests are available.</p>
+                <p>If the budget covers only part of the herd, start with animals that have the highest need. Late-pregnant goats, growing young stock and females in milk normally come before dry adults. Dairy cows close to calving are an exception. A calcium-rich product is often unsuitable for them, and a vet should plan the final three weeks.</p>
+                <p>Male lambs and kids on grain are at risk of urinary stones. Too much phosphorus, too little calcium and low water intake all contribute. The adviser may prefer limestone and salt over a product that adds more phosphorus. Unfrozen water in winter is an important part of prevention and is often overlooked.</p>
+                <p>Copper needs special attention in sheep because it collects in the liver and may cause sudden illness months later. Add up the copper from concentrate, minerals and other products before use. Poultry litter must not be fed to ruminants, since it can bring excess copper, disease agents and drug residues.</p>
+                <p>Damp coastal air and winter condensation in the Bekaa both cause caking. Keep the inner bag closed, place it in a lidded bin and use a dry scoop. Break up small lumps and discard material that smells mouldy. The mixture is intended for ruminants, while laying hens and broilers require a different balance.</p>
+                <p>For grain and pasture changes, see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Cows in milk are covered by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and weak animals by <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture should be measured by weight and reviewed whenever the main forage changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For barley, straw and alfalfa rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Beirut</h2>
-                <p>Write to a mineral mixture supplier in Beirut with animals, kilos of barley, straw and alfalfa, and any concentrate label. Then the gap can be calculated, not inherited.</p>
-                <p>Dealers can give a marked cup with every first pack. Mineral mixture that's measured lasts as long as it's supposed to.</p>
-                <p>Choose 1 and 5 kg for small flocks, 20 kg for dairies.</p>
-                <p>Also in the spice cupboard:</p>
+                <p>A list of feeds with approximate weights is the most helpful starting point. A mineral mixture supplier in Beirut can compare it with the standard formula and discuss a custom blend where volume allows.</p>
+                <p>Village keepers may need only a kilogram or two at a time. Mineral mixture in small packs should still show batch, expiry, species and grams per day.</p>
+                <p>Never refill an old medicine or fertiliser bag with minerals.</p>
+                <p>Continue with these ruminant products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk around calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Dealers could offer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack bearing their name</a>.</p>
+                <p>Dairy groups and mills can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Beirut</h2>
-                <p>The importer has to clear limits, vitamins, live bacteria, species and Arabic text. If you need a mineral mixture exporter in Beirut, add an average winter ration to the letter.</p>
-                <p>How it goes on is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How heavy was the pinch? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer may ask for mineral sources, heavy metal results and batch analysis. If you need a mineral mixture exporter in Beirut, tell us the required tests before production so that samples can be arranged.</p>
+                <p>Loading, papers and responsibilities are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To check amounts for your herd, <a href="../contact-us.php" title="Contact Us">send your feed list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,11 +280,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How far does 5 kg go?</span>
+                        <span>How long does a 5 kg pack last for forty goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For forty goats at 20 to 25 grams about five to six days. Fewer animals or a calculated lower dose stretch it.</p>
+                        <p>At 20 to 25 grams each per day, about five to six days. A smaller herd uses it more slowly.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, handfuls differ widely. Mark a cup on scales, and contact us as a mineral mixture exporter in Beirut for the labelled amount.</p>
+                        <p>No, handfuls differ widely. Mark a cup on a scale, and contact us as a mineral mixture exporter in Beirut for the labelled amount.</p>
                     </div>
                 </div>
             </div>
@@ -327,10 +327,10 @@
     },
     {
       "@type": "Question",
-      "name": "How far does 5 kg go?",
+      "name": "How long does a 5 kg pack last for forty goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For forty goats at 20 to 25 grams about five to six days. Fewer animals or a calculated lower dose stretch it."
+        "text": "At 20 to 25 grams each per day, about five to six days. A smaller herd uses it more slowly."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "Is a handful accurate enough?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, handfuls differ widely. Mark a cup on scales, and contact us as a mineral mixture exporter in Beirut for the labelled amount."
+        "text": "No, handfuls differ widely. Mark a cup on a scale, and contact us as a mineral mixture exporter in Beirut for the labelled amount."
       }
     }
   ]

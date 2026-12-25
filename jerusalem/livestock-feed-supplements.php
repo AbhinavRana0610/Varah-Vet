@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Jerusalem | Varah";
-  $description = "Livestock feed supplement range from India for Jerusalem shepherds, goat and cattle farms, merchants, vets, importers from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement range for Jerusalem sheep, goat and cattle farms from Varah Healthcare, India: rumen, bloat, iron and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Jerusalem,Livestock Feed Supplements supplier in Jerusalem,Livestock Feed Supplements exporter in Jerusalem,Third party manufacturing of livestock feed supplements in Jerusalem,Private label livestock feed supplements in Jerusalem";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Jerusalem</h1>
-                    <p class="vpro-product-subtitle">Whoever Wanted a Field in These Hills First Had to Build a Wall</p>
+                    <p class="vpro-product-subtitle">Support for Hill Flocks and Cattle During Pasture, Weaning and Feed Changes</p>
 
                     <div class="vpro-product-features">
-                        <p>Terrace above terrace, dry stone, laid by hand. Without them the winter rain would have carried off the soil long ago. Every year a piece falls down, and every year somebody puts it back. For shepherds, goat and cattle farms, merchants, vets and importers that need a livestock feed supplement manufacturer in Jerusalem, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Winter rain brings a limited period of green grazing to the hills, followed by months of dry plants, stubble and stored feed. Problems are easier to prevent when each change is planned early. For flock owners, cattle farms, vets and importers that need a livestock feed supplement manufacturer in Jerusalem, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For sheep, goats, cattle and calves</li>
-                            <li><i class="fas fa-check"></i> For hill grazing, stubble, hay, straw and barley</li>
-                            <li><i class="fas fa-check"></i> For mating, lambing, weaning and the dry season</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats, cattle and calves, by label</li>
+                            <li><i class="fas fa-check"></i> For hill pasture, stubble, straw, hay and barley</li>
+                            <li><i class="fas fa-check"></i> For weaning, lambing and dry-season changes</li>
+                            <li><i class="fas fa-check"></i> Copper and species checked before purchase</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Along the Wall</h2>
-                    <p class="vpro-science-desc">Look for the bulge.</p>
+                    <h2 class="vpro-science-title">Early Signs in a Flock</h2>
+                    <p class="vpro-science-desc">Small changes deserve a prompt check.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Footing</h3>
-                                <p>Fodder for the whole year.</p>
+                                <h3>Falling Condition</h3>
+                                <p>Feel the back and compare the group every few weeks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Courses</h3>
-                                <p>Water, health, shelter.</p>
+                                <h3>Changed Dung</h3>
+                                <p>Loose or grainy dung may show a feed or parasite problem.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wedge</h3>
-                                <p>A supplement, small and tight.</p>
+                                <h3>Slow Animals</h3>
+                                <p>Check feet, breathing, eyelids and access to water.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Walk,<br>Find, Refit</h2>
+      <h2>Predict, Prepare<br>and Change</h2>
       <p>
-        Gloves help.
+        Begin before the old feed has finished.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Walk</h3>
+        <h3>Step 1: Predict</h3>
         <p>
-          Go along the flock each week.
+          Estimate when pasture or stubble will no longer meet needs.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Find</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Where is it starting to bulge?
+          Buy roughage and test new feeds in advance.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Refit</h3>
+        <h3>Step 3: Change</h3>
         <p>
-          Repair small, and early.
+          Overlap old and new feed for two to three weeks.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Mend It While It Is Still Small</h2>
-                <p>A terrace doesn't collapse overnight. First there's a bulge, then a stone lies on the path, and after the next heavy rain the entire bed is down in the valley. Flocks go the same way. A livestock feed supplement manufacturer in Jerusalem's market has products for the small places: a rumen in a change of feed, a run of stress, a need for iron that a vet has confirmed. The big stones are fodder and water.</p>
-                <p>Green pasture lasts from January to April, roughly. Then it's stubble, straw, bought hay and barley, and each change needs about two weeks. Barley above all is only raised in steps, with fibre alongside. Yeast, enzymes and herbs may go with it by label.</p>
-                <p>First green growth can bring trouble as well: bloat, pulpy kidney, and lush leaves with little fibre. Vaccinate on the vet's plan, and never turn out hungry animals.</p>
-                <p>Goats climb and browse and yet pick up worms at the water hole. Check eyelids monthly and test dung before treating.</p>
-                <p>Copper: sheep tolerate little, goats somewhat more. So one trough for both is a risk. If bloat goes with gasping, call the vet, and keep the 100 ml bottle for mild cases by the label.</p>
-                <p>Build a wall. Bring stones into the yard, each as big as two fists, and pile up a dry stone wall, knee-high and three paces long, without mortar. Each stone is something the flock lives on: winter grass, stubble, hay, water, shade, salt, ram, dog, shepherd. The heavy ones go at the bottom. You'll see at once whose job it was last year. When it's standing, give it a good push with your hip, that's August. Where does it bulge? Every time it's at the same place, between stubble and hay, as in that gap there is nothing at all for three weeks, and everyone knew. Now somebody arrives with a small flat stone, says supplement, and wants to press it into the bulge from outside. Try it. It holds as long as you're holding it. A mason would do it differently, would take out the two courses above, put the hay further forward, so that it overlaps the stubble by two hands, and then lay everything back again. Now there's just a little rattling between two stones. For that the flat one is ideal: tap, tap, wedged in tight, date on it. Give it another push. It's grumbling, but it stands. Leave the wall there in the yard, it makes a good seat for the midday break. Next year in July, before the hay's bought, somebody ought to push against it with their hip once more. If a stone falls off the top during the winter, don't leave it lying in the path. That's how it always begins.</p>
-                <p>Minerals are under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak ones under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milk cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is a wedge. Is it still rattling?</p>
+                <h2>Managing Seasonal Feed Changes in Hill Areas</h2>
+                <p>Green pasture should be used while it is available, but planning cannot stop there. A livestock feed supplement manufacturer in Jerusalem's market can support rumen function during a change of feed. The farm must still secure enough straw, hay and grain for the dry months. Without that supply, enzymes or yeast have little material to work on.</p>
+                <p>Lush early growth can cause bloat or loose dung when hungry animals enter it. Give hay first, limit grazing time and keep water nearby. Vaccination against clostridial disease should follow a veterinary plan. A mild bloat case needs prompt advice and the 100 ml product may be used by label. Gasping or severe swelling is an emergency.</p>
+                <p>As pasture dries, energy and protein fall while coarse fibre rises. Late-pregnant and milking females are affected first. Examine body condition by hand because wool can hide weight loss. A small protein or grain addition may be needed, introduced slowly with roughage. Rumen support can be considered after this ration has been set.</p>
+                <p>Goats often browse a wider range of plants than sheep, yet they still carry parasites and need minerals. Inspect eyelids, dung and condition instead of assuming that thin goats only need vitamins. Dung testing guides treatment and helps avoid repeated use of an ineffective dewormer. Iron belongs to a recovery plan, not in place of parasite control.</p>
+                <p>Mixed sheep and goat groups create a mineral safety problem. Sheep tolerate less copper, so a goat product may be unsuitable for a shared trough. Use separate feeding places or select a ration that is safe for the more sensitive species. Confirm label species and total copper every time the feed changes.</p>
+                <p>Weaning is easier when young animals already eat starter and drink well. Avoid combining separation, transport, vaccination and a new grain ration on one day where possible. Stress support may be offered according to its label after rest and water. Coughing, fever or refusal to eat requires a vet.</p>
+                <p>See <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for dry-season minerals, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> after illness and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. A livestock feed supplement should begin shortly before a known change and be reviewed once appetite and dung are stable.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Jerusalem</h2>
-                <p>Tell a livestock feed supplement supplier in Jerusalem the species, flock size, feed by month and the weeks when nothing is there.</p>
-                <p>Merchants can hang up a yearly calendar. A livestock feed supplement is bought in time only if somebody can see the gap coming.</p>
-                <p>Keep sheep and goat products clearly apart.</p>
-                <p>Stones in the heap:</p>
+                <p>Tell us the current pasture stage, reserve feed, species and expected date of change. A livestock feed supplement supplier in Jerusalem can suggest timing and point out where more roughage is required.</p>
+                <p>Merchants can prepare seasonal lists for green pasture, stubble and housing. Each livestock feed supplement on those lists should have a species, purpose and maximum period of use.</p>
+                <p>Hang feeding instructions beside the correct bin.</p>
+                <p>For the wider flock plan:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Shepherds' groups could think of <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a summer pack of their own</a>.</p>
+                <p>Farm groups may order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a seasonal product under their label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Jerusalem</h2>
-                <p>Strains, herbs, evidence, species and label are checked by the importer for the area of sale. If you need a livestock feed supplement exporter in Jerusalem, send your monthly plan.</p>
-                <p>One terrace higher lies <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Where did it bulge? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should receive the names and sources of all herbs, enzymes, yeast and carriers. If you need a livestock feed supplement exporter in Jerusalem, include the intended species and feeding stage with that request.</p>
+                <p>Further steps can be found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To plan the next feed change, <a href="../contact-us.php" title="Contact Us">send the dates and feeds</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I bridge the gap after stubble?</span>
+                        <span>How can the feed gap after stubble be managed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Buy hay early and let it overlap by two weeks. A supplement does not replace missing fodder.</p>
+                        <p>Buy hay early and overlap it with stubble for two to three weeks. A supplement does not replace missing fodder.</p>
                     </div>
                 </div>
 
@@ -284,21 +284,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What about bloat on young green pasture?</span>
+                        <span>How can bloat on young pasture be prevented?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Offer hay beforehand, let them out for short periods and watch. An animal gasping for air needs a vet at once.</p>
+                        <p>Give hay first, allow short grazing periods and watch closely. An animal gasping for air needs a vet at once.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there anything for stress at weaning?</span>
+                        <span>Is there a product for stress at weaning?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>There is a stress line, used by label after rest and water. Contact us as a livestock feed supplement exporter in Jerusalem for details.</p>
+                        <p>The range includes stress support, used by label after rest and water. Contact us as a livestock feed supplement exporter in Jerusalem for details.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I bridge the gap after stubble?",
+      "name": "How can the feed gap after stubble be managed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Buy hay early and let it overlap by two weeks. A supplement does not replace missing fodder."
+        "text": "Buy hay early and overlap it with stubble for two to three weeks. A supplement does not replace missing fodder."
       }
     },
     {
@@ -329,18 +329,18 @@
     },
     {
       "@type": "Question",
-      "name": "What about bloat on young green pasture?",
+      "name": "How can bloat on young pasture be prevented?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Offer hay beforehand, let them out for short periods and watch. An animal gasping for air needs a vet at once."
+        "text": "Give hay first, allow short grazing periods and watch closely. An animal gasping for air needs a vet at once."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there anything for stress at weaning?",
+      "name": "Is there a product for stress at weaning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "There is a stress line, used by label after rest and water. Contact us as a livestock feed supplement exporter in Jerusalem for details."
+        "text": "The range includes stress support, used by label after rest and water. Contact us as a livestock feed supplement exporter in Jerusalem for details."
       }
     }
   ]

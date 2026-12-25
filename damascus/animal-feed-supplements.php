@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Damascus | Varah";
-  $description = "Animal feed supplements from India for Damascus importers, vet shops, sheep, goat, cattle, horse and poultry keepers, supplied by Varah Healthcare.";
+  $description = "Animal feed supplements from India for Damascus importers, vet pharmacies and farms with sheep, goats, cattle and poultry, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Damascus,Animal feed supplements supplier in Damascus,Animal feed supplements exporter in Damascus,Third party manufacturing of animal feed supplements in Damascus,Private label animal feed supplements in Damascus,Veterinary feed supplements Damascus";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Damascus</h1>
-                    <p class="vpro-product-subtitle">Jasmine Over the Wall, and You Know Whose House It Is</p>
+                    <p class="vpro-product-subtitle">Essential Supplements for Sheep, Goat, Cattle and Poultry Keepers in Syria</p>
 
                     <div class="vpro-product-features">
-                        <p>In the old city you see only a plain door in a plain wall. Behind it there is a courtyard with a fountain, a lemon tree and somebody who is just putting the coffee on. Good things do not have to shout out into the street. For importers, vet shops and farms that need an animal feed supplements manufacturer in Damascus, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
+                        <p>Farms that buy through Damascus include orchard smallholdings with a few cows, wheat and livestock farms in the south, and Awassi flocks on dry rangeland. Most want a small number of dependable products with a clear cost. For importers, veterinary pharmacies and farms that need an animal feed supplements manufacturer in Damascus, VARAH HEALTHCARE makes ruminant and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For lawful importers, vet pharmacies and farms</li>
-                            <li><i class="fas fa-check"></i> For sheep, goats, cattle, horses and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, contents stated openly</li>
-                            <li><i class="fas fa-check"></i> A plain door with something useful behind it</li>
+                            <li><i class="fas fa-check"></i> For authorised importers, pharmacies and farm shops</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats, cattle and poultry</li>
+                            <li><i class="fas fa-check"></i> Contents, daily amount and pack life shown clearly</li>
+                            <li><i class="fas fa-check"></i> Law, bank and permits checked by the buyer first</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Through the Door</h2>
-                    <p class="vpro-science-desc">Duck your head.</p>
+                    <h2 class="vpro-science-title">What Farms Should Check First</h2>
+                    <p class="vpro-science-desc">Low-cost corrections often come before a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Wall</h3>
-                                <p>Packaging. It should be plain.</p>
+                                <h3>Water</h3>
+                                <p>Is it clean, close by and offered often enough in summer?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Courtyard</h3>
-                                <p>Contents. Room and light.</p>
+                                <h3>Roughage</h3>
+                                <p>Is there enough straw, hay or grazing before grain is raised?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fountain</h3>
-                                <p>Water. Always first.</p>
+                                <h3>Health</h3>
+                                <p>Have vaccination, parasites and lameness been reviewed by a vet?</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Knock,<br>Enter, Sit</h2>
+      <h2>Compare, Approve<br>and Store</h2>
       <p>
-        Coffee without sugar?
+        Keep the process short and documented.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Knock</h3>
+        <h3>Step 1: Compare</h3>
         <p>
-          Tell us who you look after.
+          Calculate how many animal days each pack provides.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Enter</h3>
+        <h3>Step 2: Approve</h3>
         <p>
-          See what is really inside.
+          Obtain written clearance for product, payment and transport.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sit</h3>
+        <h3>Step 3: Store</h3>
         <p>
-          Decide without hurry.
+          Use a dry, shaded room and sell the oldest stock first.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Counts Is Behind the Door</h2>
-                <p>Many farms are being built up again, with fewer animals than before and prices that change between morning and evening. An animal feed supplements manufacturer in Damascus's market shouldn't come with a long list then. What's needed is an open account of what a product contains, what it does, how many days it lasts, and an equally open word when straw, water or a vaccine would be the better purchase.</p>
-                <p>Before any order the buyer and the importer check what applies today: registration, veterinary permit, label, duties, and, with a lawyer, bank, insurer and carrier, whether goods, payment and transport are lawful and covered. Such rules have changed in recent times. We don't interpret them, and we go by written answers.</p>
-                <p>Around the city there's the Ghouta with its orchards and cows, to the south Hauran with wheat and stubble, to the east the steppe with Awassi flocks. A shop at the fruit market will have different customers from one at the livestock market. Ask who's coming in before you order.</p>
-                <p>Summers are dry and hot, winters can bring frost. Store in the shade, off the floor, with the oldest at the front.</p>
-                <p>Supplements are no medicine. A sick flock belongs in the hands of a vet.</p>
-                <p>Open up the courtyard. On Thursday evening the shopkeeper takes everything down from the shelves and carries it out into the courtyard behind the shop, there's a lemon tree, a table and six chairs. The packs are turned with their backs to the guests, no pictures, no names. Come in, come in, sit down. The first guest's a woman with nine ewes. She's handed three backs and reads. With this one she nods: species, grams, days, date. With the second she turns it over twice, as she can't find the amount. With the third she laughs, for it says for all animals and for blessing. Coffee. The second guest's the vet, who puts on his glasses and pushes two towards each other: they're the same, he says, but this one costs double. The shopkeeper hadn't known that. It's the one with the golden lid. Now it's getting dark, somebody lights a lamp, the jasmine's beginning, and on the table there are five packs left, all with good backs. Only now may they be turned round. One's as plain as a wall. That one was the best, says the woman, and strokes it as if it were a cat. On Saturday the five are at eye level, and beside them a chair. Customers sit down now. They stay longer and buy less wrongly. The golden lid's lying in the box in the corner, and the cat really does sleep in it.</p>
-                <p>Shepherds go on to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, dairy farmers to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, poultry keepers to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Read animal feed supplements from the back. Another cup? Turn it over if you've had enough.</p>
+                <h2>Selecting Supplements With Limited Farm Budgets</h2>
+                <p>When feed is expensive, a supplement has to earn its place. An animal feed supplements manufacturer in Damascus's market should state how many animals one pack covers and for how many days. That allows a keeper to compare two offers fairly. A cheap pack with a weak concentration may cost more per day than a larger one, and the label should make this visible.</p>
+                <p>Customers differ from district to district. The orchards and gardens around the capital support small dairy units. Hauran, further south, is known for wheat, stubble grazing and mixed farms. Eastern rangeland is used by sheep that depend on rainfall and purchased barley. A pharmacy should learn which of these groups it serves before it fills a shelf.</p>
+                <p>Before an order, the buyer and importer need current written answers on applicable law, sanctions, banking, insurance and transport from their own advisers. The competent authority must also confirm registration, veterinary permission, ingredients and Arabic labelling. We provide technical information for that process. We do not interpret legal rules or claim that a product already has approval in Syria.</p>
+                <p>Summers are hot and dry, and winter nights inland can fall to freezing point. Powders should stay off the floor and away from walls that collect moisture. Liquids need protection from both extremes. If the store has no dependable cooling, choose products whose printed storage limits suit normal room conditions and buy amounts that sell quickly.</p>
+                <p>Ask customers about feed before discussing additives. A flock on straw and barley may lack protein or calcium, while a family cow may simply need more water. A good pharmacist can write down the ration, estimate the gap and suggest one item. Selling three products for the same uncertain problem helps nobody.</p>
+                <p>Disease must be separated from nutrition. Sudden deaths, fever, blisters around the mouth, abortion or animals unable to stand need a veterinarian. No feed supplement prevents these conditions. Halal evidence, where a customer asks for it, should be checked for the individual formula and not assumed for a full range.</p>
+                <p>Flock owners can read <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, families with cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and poultry keepers <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements give useful results when basic feed and water are already secure and one missing nutrient has been identified.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Damascus</h2>
-                <p>For an animal feed supplements supplier in Damascus what matters at the beginning is who the customers are, which animals, which feed, who's importing, and how far the checks have got.</p>
-                <p>Aid projects and cooperatives might plan a day of training along with the goods. Animal feed supplements without explanation are only a bag from far away.</p>
-                <p>Halal evidence has to be requested for the exact item and ingredient.</p>
-                <p>In the courtyard:</p>
+                <p>Write to us with the main species, typical herd size, preferred pack and importer details. An animal feed supplements supplier in Damascus can then narrow the range to products with a clear local use.</p>
+                <p>Cooperatives may combine the needs of several villages in one list. Animal feed supplements ordered this way can still be packed in small units for individual keepers.</p>
+                <p>Check delivered cartons for heat damage, broken seals and matching batch codes.</p>
+                <p>Begin with one of these groups:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                 </div>
-                <p>Traders with a name of their own can see <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Established suppliers can also examine <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-brand production</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Damascus</h2>
-                <p>Production, tests and codes are our part, clearances, permits, port and sale yours. If you need an animal feed supplements exporter in Damascus, begin with the clearances.</p>
-                <p>All the steps are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Which back was the best? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Manufacturing and batch testing take place in India. If you need an animal feed supplements exporter in Damascus, the importer should first confirm that the product, the payment and the transport are lawful and possible at the time of the order.</p>
+                <p>The sequence is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For composition data, <a href="../contact-us.php" title="Contact Us">send your product list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What has to be checked before we order?</span>
+                        <span>What has to be checked before ordering?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Permits, registration, sanctions, bank, insurance and transport, through your own advisers and in writing, at the current date.</p>
+                        <p>Permits, registration, sanctions, bank, insurance and transport. Obtain current written answers through your own advisers.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India, and have no office or store there.</p>
+                        <p>No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India. The authorised importer manages local storage and sale.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Few and clear ones. An animal feed supplements supplier in Damascus should ask about feed, water and vaccination first.</p>
+                        <p>A few with a clear purpose. An animal feed supplements supplier in Damascus should ask about feed, water and vaccination first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products halal?</span>
+                        <span>Are the products halal?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask for evidence on each item, because we make no general claim. Contact us as an animal feed supplements exporter in Damascus with your importer's requirements.</p>
+                        <p>Evidence has to be requested for each item, as we make no general claim. Contact us as an animal feed supplements exporter in Damascus with your importer's requirements.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What has to be checked before we order?",
+      "name": "What has to be checked before ordering?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Permits, registration, sanctions, bank, insurance and transport, through your own advisers and in writing, at the current date."
+        "text": "Permits, registration, sanctions, bank, insurance and transport. Obtain current written answers through your own advisers."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "Is there a Varah office in Syria?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India, and have no office or store there."
+        "text": "No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India. The authorised importer manages local storage and sale."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Which products make sense for small flocks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Few and clear ones. An animal feed supplements supplier in Damascus should ask about feed, water and vaccination first."
+        "text": "A few with a clear purpose. An animal feed supplements supplier in Damascus should ask about feed, water and vaccination first."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products halal?",
+      "name": "Are the products halal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask for evidence on each item, because we make no general claim. Contact us as an animal feed supplements exporter in Damascus with your importer's requirements."
+        "text": "Evidence has to be requested for each item, as we make no general claim. Contact us as an animal feed supplements exporter in Damascus with your importer's requirements."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Jerusalem | Varah Healthcare";
-  $description = "Mineral mixture from India for Jerusalem merchants, dairy, sheep, goat and cattle farms and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture for Jerusalem dairies, sheep and goat farms, mills and importers from Varah Healthcare, India: calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Jerusalem,Mineral Mixture supplier in Jerusalem,Mineral Mixture exporter in Jerusalem,Third party manufacturing of mineral mixture in Jerusalem,Private label mineral mixture in Jerusalem";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Jerusalem</h1>
-                    <p class="vpro-product-subtitle">Limestone Wherever You Look, Even Inside the Kettle</p>
+                    <p class="vpro-product-subtitle">Mineral Planning for Dry Hill Grazing, Stored Feeds and Mixed Ruminant Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>The hills are made of it, the houses, the kerbs. In the kettle it settles as a white crust, and people scratch it out with vinegar once a month. One would think that nobody up here could be short of minerals. For merchants, dairy, sheep, goat and cattle farms and importers that need a mineral mixture manufacturer in Jerusalem, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>A limestone hillside can supply plants with calcium while dry grazing remains poor in phosphorus and protein. Soil, plant and complete ration must be considered separately. For dairies, sheep and goat farms, feed mills and importers that need a mineral mixture manufacturer in Jerusalem, VARAH HEALTHCARE offers calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For hill grazing, stubble, straw, hay and barley</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A crust in the kettle is not a ration</li>
+                            <li><i class="fas fa-check"></i> For dry pasture, stubble, straw, hay and barley</li>
+                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus with the main minerals</li>
+                            <li><i class="fas fa-check"></i> Standard formula or a custom mineral enquiry</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Kettle</h2>
-                    <p class="vpro-science-desc">Let it cool first.</p>
+                    <h2 class="vpro-science-title">Evidence for a Mineral Decision</h2>
+                    <p class="vpro-science-desc">Use more than one source where possible.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Crust</h3>
-                                <p>Calcium. Enough to scratch.</p>
+                                <h3>Feed Test</h3>
+                                <p>Shows the minerals present in hay, straw or concentrate.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>Hard, though no feed.</p>
+                                <h3>Animal Test</h3>
+                                <p>Helps a vet assess selected minerals and disease signs.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>What Is Missing</h3>
-                                <p>Phosphorus, zinc. Invisible.</p>
+                                <h3>Ration Sheet</h3>
+                                <p>Shows the total from water, premix, feed and supplements.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Boil,<br>Scratch, Think</h2>
+      <h2>Add Up, Adjust<br>and Record</h2>
       <p>
-        Vinegar helps.
+        Change one amount at a time.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Boil</h3>
+        <h3>Step 1: Add Up</h3>
         <p>
-          Look at water and forage.
+          Total the minerals already supplied each day.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Scratch</h3>
+        <h3>Step 2: Adjust</h3>
         <p>
-          What is there already?
+          Correct the confirmed gap for the animal's stage.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Think</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          What does it lack?
+          Write the new amount, date and batch in the feeding log.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Lime Everywhere, Phosphorus Nowhere</h2>
-                <p>On limestone there's plenty of calcium, and just for that reason phosphorus becomes scarce: the soil holds on to it, and dry grass contains hardly any. A mineral mixture manufacturer in Jerusalem's market has to ask first, though, what is being fed. Flocks on stubble and straw need something else than cows on a computed ration, and clover hay with a lot of calcium is different from barley, which has nearly none.</p>
-                <p>Our mixture has 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, plus vitamins and lactobacillus. As general amounts adult cattle get 40 to 50 grams a day, and calves, sheep and goats 20 to 25. The label counts, and everything already in the premix. Where only phosphorus is short, let a nutritionist decide if another mineral fits better.</p>
-                <p>Dairies with a premix rarely need anything on top. Please don't let anyone talk you into it, us included.</p>
-                <p>Rams and male goats on concentrate can get bladder stones. The ratio of calcium to phosphorus matters, and water does even more. Ask the vet.</p>
-                <p>For sheep add up copper before each new product.</p>
-                <p>Descale the ration. Put three kettles on the table, or three jars with labels: hill flock in August, goats at the farm, dairy cows. In each you drop pebbles for whatever they get from their feed, white for calcium, yellow for phosphorus, a small dark one for zinc. The figures come out of feed tables, and an adviser or a patient daughter with a phone can help. For the hill flock in August there's a rattle: a few white ones, one single yellow one, and that's a small one. For the goats on clover hay the white ones pile up to the rim, and you could hide the yellow ones under them. For the dairy cows it's all nicely mixed, for somebody has been doing sums for a long time. Now take a measured portion of our mixture, in pebbles as well, two white to one yellow, plus a dark one, and hold it over the first jar. In it goes. That looks better. Over the second? There's no more room for white, it's running over on to the table, so put it away and ask for something else. Over the third you don't even open your hand. That was honest advice for three customers, and only one of them has bought anything, but he will come back, and the others too, though for something else. Finally, take a look into the real kettle in the staff room. How long has that been there? Vinegar, half an hour, rinse well. With cows it's not so simple. And anyone who thinks that the lime out of it could be fed is welcome to tell the nutritionist.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture goes in the jar that rattles. Which one's yours?</p>
+                <h2>Planning Mineral Intake on Dry Grazing and Hay</h2>
+                <p>Limestone soil does not guarantee that a grazing animal receives a balanced mineral supply. A mineral mixture manufacturer in Jerusalem's market should ask about plants, stage of growth and purchased feed. Dry herbage usually contains less phosphorus than young growth. It may also lack protein, which limits performance even when a mineral lick or mixture is available.</p>
+                <p>Dairies using a complete premix often need no extra mineral. Another product can disturb a carefully calculated ration and increase waste. Compare the full premix label with milk yield, forage and any top-dressed feed. Our mixture should be discussed only if the nutritionist finds a gap that its nutrients can sensibly correct.</p>
+                <p>The listed composition is 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, plus vitamins and lactobacillus. General guidance is 40 to 50 grams each day for adult cattle. Calves, sheep and goats have a guide of 20 to 25 grams. These figures are a starting point and must be adjusted to the complete ration.</p>
+                <p>Clover and lucerne hay can provide plenty of calcium. Straw and dry grass provide less of several nutrients, while barley adds more phosphorus than calcium. A flock may eat all four in one season. Recalculate when the main feed changes instead of using the winter amount throughout summer.</p>
+                <p>Male sheep and goats on concentrate need attention because poor mineral balance and low water intake can lead to urinary stones. A vet should assess straining animals immediately. For prevention, check calcium, phosphorus, salt and water together. The standard mixture may not suit every fattening group, and limestone alone may be preferred in some cases.</p>
+                <p>Copper should be totalled for sheep before any new feed or mineral is introduced. A shared trough for sheep and goats can create a hidden risk. Cows approaching calving also require a separate mineral plan, since extra calcium may be unsuitable. This ruminant mixture should not be placed in poultry feed.</p>
+                <p>For related decisions, read <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> on seasonal feeding, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> on herd rations and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> on recovery. Mineral mixture should be included only after existing minerals have been counted and a real gap remains.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, stubble and barley rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Jerusalem</h2>
-                <p>Write to a mineral mixture supplier in Jerusalem with forage by month, concentrate and premix labels, species and numbers, and say who has done the sums.</p>
-                <p>Merchants might keep the three jars on the counter. Mineral mixture then sells to those it suits.</p>
-                <p>Close the pack each time, even in the dry season.</p>
-                <p>More jars:</p>
+                <p>Send feed weights, premix label, animal stage and any laboratory report. A mineral mixture supplier in Jerusalem can compare these figures with the standard composition and answer questions about a custom blend.</p>
+                <p>Hill flocks may need portable packs, while mills may require product for measured mixing. Mineral mixture directions should be suited to the scale and equipment of the person using them.</p>
+                <p>Keep a small sealed sample from each batch until the feed is finished.</p>
+                <p>Compare before adding minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-operatives can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own name</a>.</p>
+                <p>Mills can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product with their trade name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Jerusalem</h2>
-                <p>Levels, culture, species, evidence and languages are matched by the importer with the rules of the sales area. If you need a mineral mixture exporter in Jerusalem, mention which jar rattled.</p>
-                <p>Keep going up the hill to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>When did you last descale? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mineral source, analysis, heavy metal data and label amount should be part of the importer's review. If you need a mineral mixture exporter in Jerusalem, provide the authority's required test list in its original wording.</p>
+                <p>Goods, papers and packing are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For a ration comparison, <a href="../contact-us.php" title="Contact Us">send feed and premix labels</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Does hard water cover the calcium need?</span>
+                        <span>Does hard water cover the calcium requirement?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It adds a little, though rations have to be balanced with feed and minerals.</p>
+                        <p>No. It adds some calcium, but the ration still has to be balanced from feed and minerals.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a danger of bladder stones?</span>
+                        <span>Is there a risk of urinary stones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For males on concentrate, yes. Ask your vet, then contact us as a mineral mixture exporter in Jerusalem for the calcium and phosphorus figures.</p>
+                        <p>Yes, for males on concentrate. Ask your vet, then contact us as a mineral mixture exporter in Jerusalem for the calcium and phosphorus figures.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does hard water cover the calcium need?",
+      "name": "Does hard water cover the calcium requirement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It adds a little, though rations have to be balanced with feed and minerals."
+        "text": "No. It adds some calcium, but the ration still has to be balanced from feed and minerals."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "Is there a danger of bladder stones?",
+      "name": "Is there a risk of urinary stones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For males on concentrate, yes. Ask your vet, then contact us as a mineral mixture exporter in Jerusalem for the calcium and phosphorus figures."
+        "text": "Yes, for males on concentrate. Ask your vet, then contact us as a mineral mixture exporter in Jerusalem for the calcium and phosphorus figures."
       }
     }
   ]

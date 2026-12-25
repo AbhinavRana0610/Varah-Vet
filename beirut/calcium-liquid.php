@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Beirut | Varah Healthcare";
-  $description = "Calcium liquid from India for Beirut distributors, dairy farms, vets, layer farms and importers from Varah Healthcare: Calcium Gold, Xtrapower with D3.";
+  $description = "Calcium liquid from India for Beirut vets, importers, dairies and egg farms. Varah Healthcare offers Calcium Gold and Calcium Xtrapower to 20 litres.";
   $keyword = "Calcium Liquid manufacturer in Beirut,Calcium Liquid supplier in Beirut,Calcium Liquid exporter in Beirut,Third party manufacturing of calcium liquid in Beirut,Private label calcium liquid in Beirut";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Beirut</h1>
-                    <p class="vpro-product-subtitle">The Generator Hums, the Lamp Steadies, the Calf Arrives</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for At-Risk Dairy Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>First the light goes. Then there is a click across the yard, a cough, a deep hum, and the bulb comes back a little yellower than before. The cow has not stopped for any of it. For dairies, vets, layer farms, distributors and importers that need a calcium liquid manufacturer in Beirut, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever usually appears within about two days of calving, often at night when help is far away. Farms that select at-risk cows in advance can react sooner. For Bekaa dairies, egg farms, vets, shops and importers that need a calcium liquid manufacturer in Beirut, VARAH HEALTHCARE supplies Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For older, high-yielding cows on a vet's list</li>
-                            <li><i class="fas fa-check"></i> For layer hens as the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in 100 ml</li>
-                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, no fridge within stated limits</li>
+                            <li><i class="fas fa-check"></i> For older, high-yielding cows chosen with a vet</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label permits</li>
+                            <li><i class="fas fa-check"></i> 6000 mg and 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Ready for the Dark</h2>
-                    <p class="vpro-science-desc">Have it by the door.</p>
+                    <h2 class="vpro-science-title">Equipment for a Calving Pen</h2>
+                    <p class="vpro-science-desc">Prepare it before the first cow is due.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>A Torch</h3>
-                                <p>With batteries, not with promises.</p>
+                                <h3>Care Items</h3>
+                                <p>Torch, clean gloves, towels, bucket, blanket and disinfected ropes.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>A List</h3>
-                                <p>Which cows, which dose, who decides.</p>
+                                <h3>Information</h3>
+                                <p>List of at-risk cows, calving dates and the veterinarian's number.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>A Number</h3>
-                                <p>The vet's, on paper, not in the phone.</p>
+                                <h3>Products</h3>
+                                <p>Only the items and amounts the vet has planned for the herd.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Prepare,<br>Check, Act</h2>
+      <h2>Select, Watch<br>and Act</h2>
       <p>
-        In whatever light there is.
+        Each cow gets the response she needs.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Prepare</h3>
+        <h3>Step 1: Select</h3>
         <p>
-          Three weeks before the date.
+          Mark older cows, heavy milkers and past milk fever cases.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Check</h3>
+        <h3>Step 2: Watch</h3>
         <p>
-          Standing? Alert? Swallowing?
+          Look at each fresh cow every few hours for two days.
         </p>
       </div>
 
@@ -192,7 +192,7 @@
         </div>
         <h3>Step 3: Act</h3>
         <p>
-          By plan, or call.
+          Use the plan for standing cows and call a vet for any that are down.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Being Prepared for the One Night</h2>
-                <p>Milk fever keeps no office hours. A calcium liquid manufacturer in Beirut's market would rather talk about May in March: which cows are old, which gave most, which had trouble last time? A vet draws up the list, chooses the strength and says how often. For all the others the bottle stays shut.</p>
-                <p>Give it only to a cow that's on her feet, looking at you and able to swallow. If she's down, cold, wobbly or has her head turned into her flank, there's nothing to be poured. The vet comes, or tells you over the phone what to do till then: chest down, legs folded, blanket on, dry.</p>
-                <p>Prevention begins in the dry period. Much alfalfa and little else can bring too much calcium and potassium at the wrong moment. Ask for the dry-cow ration to be calculated on its own.</p>
-                <p>Egg farmers think of calcium when shells get thin. Coarse lime in the afternoon, cool water, sleep, vaccinated and healthy hens: those come first. After that the labelled liquid can be used for a set period in a clean line.</p>
-                <p>Calcium Gold contains 6000 mg in 100 ml, Calcium Xtrapower 3000 mg. Plateau frost and coastal heat are both bad for a bottle, so choose a cupboard on an inside wall.</p>
-                <p>Switch off the light. In the middle of an ordinary Tuesday afternoon, with the shutters closed, somebody pulls the fuse without warning, and everyone has two minutes to bring to the calving pen whatever's needed for a birth. Go! There's a clatter. Someone comes back with a rope, someone with a bucket that has a hole in it. The torch is in the car. The car is in town. The bottle's found, but which one is it, 6000 or 3000? Nobody can read that by the glow of a cigarette lighter. Fuse back in. Look at what's lying there and laugh, briefly. Then get a box with a lid: head torch, gloves, towel, clean rope, the list in large type, and the vet's number painted on the inside of the lid. Tie red wool round the stronger bottle, so that fingers can tell them apart. On Thursday the fuse is pulled again. Forty seconds, in silence. It was almost disappointing. Put the box beside the pen, and tell the children that nobody, really nobody, is to borrow the head torch. They nod. Buy a second one straight away.</p>
-                <p>By daylight <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> carry on, for hens it's <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Return calcium liquid to its box, red wool outwards. A click, a cough. The hum stops, the mains are back, and he's on his feet.</p>
+                <h2>Preparing Dairy Cows and Layers for Calcium Demand</h2>
+                <p>Good planning starts several weeks before calving. A calcium liquid manufacturer in Beirut's market should first ask how many cows are at risk and what they eat in the dry period. Routine dosing of every animal adds cost and work without improving the diet. A vet can choose the cows, strength and timing from the farm's own calving records.</p>
+                <p>Alfalfa is valuable for milking cows but can cause difficulty in the last weeks of pregnancy. It contains much calcium and often much potassium. The dry group therefore needs its own ration, usually with less alfalfa and more suitable straw or grass hay. Magnesium supply should be checked at the same time, because it helps the cow regulate calcium.</p>
+                <p>Offer liquid by mouth only to an alert cow that can stand and swallow. Keep her head in a natural position and give small amounts without hurry. Coughing means stop. If a cow is cold, wobbly, down or turning her head to the flank, call the vet immediately and pour nothing into her mouth.</p>
+                <p>While waiting, bring a fallen cow onto her chest, support her with straw and protect her from cold wind or strong sun. Treatment with calcium into a vein can affect the heart and belongs in veterinary hands. After she stands, watch closely, since a relapse during the next day is possible.</p>
+                <p>Egg farms should look first at shell thickness by hen age and house. Coarse limestone, enough vitamin D3, a correct phosphorus level and an undisturbed dark period support shell formation. Sudden soft or wrinkled eggs may point to disease. A labelled liquid can be used for a limited period when the main feed has been checked.</p>
+                <p>There are two strengths. Calcium Gold has 6000 mg calcium in every 100 ml, and Calcium Xtrapower has 3000 mg. Their formulas also list phosphorus, vitamin D3, vitamin B12, Shatavari and Jivanti. Plateau frost and coastal heat can both harm a liquid, so an inside cupboard is a better place than a shed shelf.</p>
+                <p>Compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for early lactation, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the daily ration and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for laying flocks. Calcium liquid belongs beside a proper dry-cow diet and a veterinary emergency plan.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Beirut</h2>
-                <p>Vets should tell a calcium liquid supplier in Beirut how many cows per year are really on their lists. From this comes an order that won't expire.</p>
-                <p>Distributors can keep one strength in depth, and the other on request. Calcium liquid in two strengths next to each other calls for two colours and one explanation.</p>
-                <p>Egg farms order by daily water and number of days.</p>
-                <p>In the box and beside it:</p>
+                <p>Count the cows due in the next season and mark those with earlier problems. A calcium liquid supplier in Beirut can work out from this list how many packs a dairy or shop may need.</p>
+                <p>Veterinary shops should ask whether the cow is standing before completing a sale. Calcium liquid is unsuitable for a cow that is flat, and the buyer needs a vet's telephone number instead.</p>
+                <p>Check seals and expiry dates at the beginning of each calving season.</p>
+                <p>Related items for cows and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily balance.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Dealers may think about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Vet suppliers may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Beirut</h2>
-                <p>Have the importer classify species, herbs, strength and claims separately. If you need a calcium liquid exporter in Beirut, state yearly need, storage and the vet's chosen strength.</p>
-                <p>What follows is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where was the torch? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles and cans should be tested for leaks and packed upright in strong cartons. If you need a calcium liquid exporter in Beirut, also agree on protection from frost if the goods will be stored on the plateau during winter.</p>
+                <p>Information about packing and papers is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For label data and pack sizes, <a href="../contact-us.php" title="Contact Us">contact Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Torch, gloves, towels, clean ropes, the risk list, the vet's number and only those products the vet has planned.</p>
+                        <p>A torch, gloves, towels, clean ropes, the list of at-risk cows, the vet's number and only those products the vet has planned.</p>
                     </div>
                 </div>
 
@@ -294,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Enough for the listed cows until the next delivery. A calcium liquid supplier in Beirut can help with the sum.</p>
+                        <p>Enough for the listed cows until the next delivery. A calcium liquid supplier in Beirut can help calculate the quantity.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, never pour anything. Call a vet at once, and contact us as a calcium liquid exporter in Beirut only for planned use.</p>
+                        <p>No. Give nothing by mouth and call a vet at once. Contact us as a calcium liquid exporter in Beirut for planned use in standing cows.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "What belongs in a calving box?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Torch, gloves, towels, clean ropes, the risk list, the vet's number and only those products the vet has planned."
+        "text": "A torch, gloves, towels, clean ropes, the list of at-risk cows, the vet's number and only those products the vet has planned."
       }
     },
     {
@@ -338,7 +338,7 @@
       "name": "How many bottles should a small dairy hold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Enough for the listed cows until the next delivery. A calcium liquid supplier in Beirut can help with the sum."
+        "text": "Enough for the listed cows until the next delivery. A calcium liquid supplier in Beirut can help calculate the quantity."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "Is it safe for a cow lying flat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, never pour anything. Call a vet at once, and contact us as a calcium liquid exporter in Beirut only for planned use."
+        "text": "No. Give nothing by mouth and call a vet at once. Contact us as a calcium liquid exporter in Beirut for planned use in standing cows."
       }
     }
   ]

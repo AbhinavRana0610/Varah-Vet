@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Jerusalem | Varah";
-  $description = "Animal feed supplements from India for Jerusalem importers, feed merchants, dairy, sheep, goat and poultry farms, supplied by Varah Healthcare to order.";
+  $description = "Animal feed supplements from India for Jerusalem importers, feed merchants, dairies, hill flocks and poultry farms, supplied by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Jerusalem,Animal feed supplements supplier in Jerusalem,Animal feed supplements exporter in Jerusalem,Third party manufacturing of animal feed supplements in Jerusalem,Private label animal feed supplements in Jerusalem,Veterinary feed supplements Jerusalem";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Jerusalem</h1>
-                    <p class="vpro-product-subtitle">The Cats Here Know Which Fishmonger Closes First</p>
+                    <p class="vpro-product-subtitle">Nutritional Products for Dairies, Hill Flocks and Poultry Farms in the Region</p>
 
                     <div class="vpro-product-features">
-                        <p>On every wall sits one, eyes half shut, apparently asleep. At ten to four she gets up, stretches, crosses three alleys and sits down again in exactly the right doorway. She does not visit all the shops. For importers, feed merchants and farms that need an animal feed supplements manufacturer in Jerusalem, VARAH HEALTHCARE supplies cattle, sheep, goat and poultry products made at Saharanpur, India.</p>
+                        <p>Buyers in and around Jerusalem may supply intensive dairies on lower ground, sheep and goats on dry hills, and poultry houses in several climates. These customers need different advice, even when they ask for the same mineral. For importers, merchants and farm groups that need an animal feed supplements manufacturer in Jerusalem, VARAH HEALTHCARE makes ruminant and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, merchants and farm groups</li>
-                            <li><i class="fas fa-check"></i> For dairy cows, sheep, goats and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, local rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> One doorway, at the right time</li>
+                            <li><i class="fas fa-check"></i> For importers, feed merchants and farm groups</li>
+                            <li><i class="fas fa-check"></i> For dairy cattle, sheep, goats and poultry</li>
+                            <li><i class="fas fa-check"></i> Composition, directions and batch data in writing</li>
+                            <li><i class="fas fa-check"></i> Competent authority confirmed by your importer</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">A Cat's Timetable</h2>
-                    <p class="vpro-science-desc">Do not follow too closely.</p>
+                    <h2 class="vpro-science-title">Information That Guides the Choice</h2>
+                    <p class="vpro-science-desc">Three details narrow the range quickly.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Watch</h3>
-                                <p>What happens here, and when?</p>
+                                <h3>Farm System</h3>
+                                <p>Intensive dairy, grazing flock, layer house or mixed holding.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Wait</h3>
-                                <p>Most doorways can be skipped.</p>
+                                <h3>Season</h3>
+                                <p>Wet winter growth, dry summer pasture or a change to stored feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Walk</h3>
-                                <p>Straight to the useful one.</p>
+                                <h3>Existing Ration</h3>
+                                <p>Minerals and vitamins already supplied by premix or complete feed.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Observe,<br>Choose, Go</h2>
+      <h2>Describe, Check<br>and Decide</h2>
       <p>
-        On soft paws.
+        Avoid paying twice for the same nutrient.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Observe</h3>
+        <h3>Step 1: Describe</h3>
         <p>
-          Look at stock and feed for a week.
+          Send the animal, feed, problem and quantity.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Choose</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          One need for one species.
+          Compare our composition with everything now being fed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Buy for that, and nothing else.
+          Choose a product, a custom option or no addition at all.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Not Every Doorway</h2>
-                <p>Within an hour's drive of the city there are dairies with a computer in every collar, hill flocks that walk for their living, and poultry houses between stony fields. An animal feed supplements manufacturer in Jerusalem's market cannot use one speech for them all. The large dairy wants an analysis. The shepherd wants to know whether his goats will eat it, and what it costs per head.</p>
-                <p>Rules come before all that. The importer finds out which authority is responsible for the place of import and sale, how the product is classed, which registration, veterinary papers and label languages are needed, and whether a customer expects kosher or halal evidence. We state facts about composition and batch, and we claim neither approval nor certification in advance.</p>
-                <p>The year has a wet green winter and a long dry summer. Hill pasture feeds a flock for a few months and then turns to straw with a view. Buy for the month that's coming.</p>
-                <p>Summer heat in a tin store is bad for vitamins. Shade, a floor pallet and closed bags are the minimum.</p>
-                <p>A supplement does not treat disease. Abortions, fever, blisters or sudden deaths belong to the vet and the veterinary service.</p>
-                <p>Follow the cat. Not a real one, she would notice. Appoint a colleague to be the cat for a day, with a notebook and permission to sit anywhere on the farm without helping. From early morning they watch from a wall, a gate or an upturned crate. When do the ewes come to the water, and which stand at the back? At what hour is there nothing left in the trough? Who gets pushed away? When does the person feeding look at the clock, and when at the animals? Everything is noted with a time, and nothing is commented on, however hard that may be. In the evening the cat tells you what it saw. At ten past five the last goats had no hay, on both days. At noon the dog lay in the only shade there was, and the lambs lay round about it, in the sun. And the tin of powder on the shelf was opened at seven, a handful went into the first trough, and the other three got none. Now you know which doorway you need to be sitting in and at what time. Two of the three findings cost a rake and a tarpaulin. The third costs a measuring scoop. Only then does it make sense to ask whether the powder was the right one at all. Give the cat a plate of sardines, as wages. Tomorrow someone else can be the cat. You will be surprised by how differently people look at things when they aren't allowed to help.</p>
-                <p>Dairies go to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, hill flocks to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, bird houses to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Take your time over animal feed supplements, and then walk straight there.</p>
+                <h2>Matching Supplements to Different Farm Systems</h2>
+                <p>A large dairy usually works with a nutritionist, a computer and a mixed ration. A hill flock may depend on grazing, straw and a small amount of barley. An animal feed supplements manufacturer in Jerusalem's market must give both customers accurate information in a suitable form. The dairy needs analysis and inclusion rates, while the shepherd may need grams per head and the number of days in one pack.</p>
+                <p>Rain falls mainly in the cooler half of the year. Natural pasture grows, ripens and then loses protein during a long dry season. Plan products for the feeding period in which they will be used, not for the month in which they are ordered. An item suited to spring grass may be of little value beside summer straw.</p>
+                <p>Many farms already use a premix or fortified pellet. Adding another mineral or vitamin can waste money or create an excess. Ask for the label of the existing feed and add up calcium, phosphorus, zinc, copper and vitamins. If the ration is already complete, a responsible supplier should say that no extra product is needed.</p>
+                <p>Before ordering, the importer identifies the competent authority for the place of import and sale. That authority or the importer's adviser confirms product class, registration, ingredients, veterinary papers, claims and label languages. We provide manufacturing and composition facts. We do not claim approval in any market or decide which rules apply to a transaction.</p>
+                <p>Some buyers may ask for kosher or halal evidence. Each request must name the product and the type of evidence required. Ingredients, production and certification can differ between formulas, so a general statement for the full range would be unreliable. Settle this point before approving a label or arranging transport.</p>
+                <p>Heat, moisture and sunlight reduce the value of vitamins, yeast and liquids. Use a shaded store, raise cartons from the floor and keep opened packs closed. A supplement should not be sold for unexplained fever, abortion, blisters or sudden deaths. Those signs need a veterinarian and may need to be reported.</p>
+                <p>Milk farms can compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, grazing flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and flock managers <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are worth adding when the present ration, the missing nutrient and the expected benefit are all understood.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Jerusalem</h2>
-                <p>An animal feed supplements supplier in Jerusalem gets further with a week's observations, the species, numbers, pack size and the importer's details than with a long wish list.</p>
-                <p>Merchants who serve both big dairies and small flocks should keep two shelves. Animal feed supplements in twenty-kilo tubs are useless to a man with thirty goats.</p>
-                <p>Check each label language with a native reader who farms.</p>
-                <p>More doorways:</p>
+                <p>Please provide the farm system, species, number of animals, present feed and importer. An animal feed supplements supplier in Jerusalem can then prepare a reply that contains useful figures instead of a general catalogue.</p>
+                <p>Merchants may group products by dairy, grazing and poultry use. Animal feed supplements arranged in this way are easier for customers to compare than a long list in alphabetical order.</p>
+                <p>Record the highest and lowest store temperature once a week.</p>
+                <p>Product pages by farm type:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers, broilers and others by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Merchants with their own name over the door can see <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Merchants with their own trade name may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label products</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Jerusalem</h2>
-                <p>The goods are made, tested and coded in India. The importer is responsible for entry, class, label and sale. If you need an animal feed supplements exporter in Jerusalem, tell us what the cat saw.</p>
-                <p>The steps are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Ten to four? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>We produce in India against an agreed specification. If you need an animal feed supplements exporter in Jerusalem, the importer should first establish the place of entry, the area of sale and the documents required there.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for a detailed order sequence.</p>
+                <p>For a product comparison, <a href="../contact-us.php" title="Contact Us">send your present feed label</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,31 +264,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which authority approves the products?</span>
+                        <span>Which authority reviews the products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on where they are imported and sold. Your importer must establish this and obtain the answer in writing.</p>
+                        <p>That depends on the place of import and sale. Your importer should identify the competent authority and obtain its answer in writing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you hold kosher or halal certificates?</span>
+                        <span>Is kosher or halal evidence available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We make no general claim. Ask about each item and say which evidence your customer needs.</p>
+                        <p>We make no general claim. Ask about each item and state which evidence your customer needs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a local plant?</span>
+                        <span>Does Varah have a factory in Jerusalem?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India. An animal feed supplements supplier in Jerusalem would buy from there through an importer.</p>
+                        <p>No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India. An animal feed supplements supplier in Jerusalem would buy through an authorised importer.</p>
                     </div>
                 </div>
 
@@ -313,26 +313,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which authority approves the products?",
+      "name": "Which authority reviews the products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on where they are imported and sold. Your importer must establish this and obtain the answer in writing."
+        "text": "That depends on the place of import and sale. Your importer should identify the competent authority and obtain its answer in writing."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you hold kosher or halal certificates?",
+      "name": "Is kosher or halal evidence available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We make no general claim. Ask about each item and say which evidence your customer needs."
+        "text": "We make no general claim. Ask about each item and state which evidence your customer needs."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a local plant?",
+      "name": "Does Varah have a factory in Jerusalem?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India. An animal feed supplements supplier in Jerusalem would buy from there through an importer."
+        "text": "No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India. An animal feed supplements supplier in Jerusalem would buy through an authorised importer."
       }
     },
     {

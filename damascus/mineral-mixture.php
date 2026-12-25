@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Damascus | Varah Healthcare";
-  $description = "Mineral mixture from India for Damascus sheep, goat and cattle farms, dairies, vet shops and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture for Damascus dairies, goat keepers, cooperatives and importers from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Damascus,Mineral Mixture supplier in Damascus,Mineral Mixture exporter in Damascus,Third party manufacturing of mineral mixture in Damascus,Private label mineral mixture in Damascus";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Damascus</h1>
-                    <p class="vpro-product-subtitle">Steel With Waves in It, and the Recipe Is Lost</p>
+                    <p class="vpro-product-subtitle">Mineral Support for Dairy Cows, Goats, Calves and Checked Sheep Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>The blades from here could cut a silk scarf that was floating down on them. On the surface you saw water, frozen in metal. Researchers have been puzzling over it for two hundred years, and it seems to have come down to tiny traces of something nobody had known about. For sheep, goat and cattle farms, dairies, shops and importers that need a mineral mixture manufacturer in Damascus, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Barley and straw can carry a flock through a dry period, but they leave an uneven supply of calcium and phosphorus. The correction may be a complete mineral, plain limestone or both, depending on the ration. For farms, cooperatives, mills and importers that need a mineral mixture manufacturer in Damascus, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For barley, straw, stubble, alfalfa and steppe grass</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> The recipe is not lost: it is on the pack</li>
+                            <li><i class="fas fa-check"></i> For straw, stubble, dry grass and measured grain</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium, 12.75% phosphorus and zinc</li>
+                            <li><i class="fas fa-check"></i> Powder for daily mixing, in 1 to 20 kg packs</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Smithy</h2>
-                    <p class="vpro-science-desc">Mind the sparks.</p>
+                    <h2 class="vpro-science-title">Choosing the Right Correction</h2>
+                    <p class="vpro-science-desc">Look at the full diet before buying.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Iron</h3>
-                                <p>Feed. Without it, no blade.</p>
+                                <h3>Mostly Barley</h3>
+                                <p>Calcium is usually short, and limestone may be enough for some groups.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Heat</h3>
-                                <p>Time and care.</p>
+                                <h3>Mostly Straw or Dry Grass</h3>
+                                <p>Both minerals may be low, together with protein and vitamin A.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Trace</h3>
-                                <p>Grams that change everything.</p>
+                                <h3>Plenty of Alfalfa</h3>
+                                <p>Calcium is already high, so other needs should guide the choice.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Heat,<br>Fold, Temper</h2>
+      <h2>Review, Mix<br>and Observe</h2>
       <p>
-        Hiss.
+        Give the ration time to work.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Heat</h3>
+        <h3>Step 1: Review</h3>
         <p>
-          Start with a sound ration.
+          List feeds, water source, animal weight and stage.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fold</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Work the grams in evenly.
+          Spread the daily amount evenly through feed.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Temper</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Every day, in small doses.
+          Check leftovers, condition, lameness and milk over several weeks.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Small Traces, Strong Animals</h2>
-                <p>Barley and straw keep a flock alive in a dry year. But barley's got plenty of phosphorus and hardly any calcium, straw has next to nothing. A mineral mixture manufacturer in Damascus's market has to take a close look. For a barley ration calcium in the form of limestone's often the first and cheapest answer. If the phosphorus in the mixture's added to that, it can turn out too much for rams, with stones in the bladder. So calculate first, then buy.</p>
-                <p>The mixture's got 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. As a rule a cow's given 40 to 50 grams a day, a calf, sheep or goat 20 to 25. It fits best with straw, dry steppe grass, cows in milk, and goats without much grain.</p>
-                <p>Salt has to be there, and water twice a day in summer. Without water animals don't eat minerals, or anything else.</p>
-                <p>Swayback lambs, weak in the back, may point to a lack of copper, and too much copper kills their mothers. Between the two there's nothing but a blood test.</p>
-                <p>Lick stones hung in the pen are convenient, but one animal takes a lot and the other nothing. Mixed into feed it's fairer.</p>
-                <p>Forge a blade. The blacksmith's still got a hearth, and he lets the farmers take turns. Each brings a horseshoe nail, that's the ewe, he says, and now you're going to make something out of it. First attempt: straight into the fire, one blow, bang. Bent. That's what it looks like when you give everything at once, says the smith. Second go: he takes a new nail, heats it red, and lets it glow for a while. That's the straw and the barley, without that you needn't even begin. Now he scatters something on it, dark, from a small tin, a pinch between two fingers, folds the iron, hammers it, scatters, folds. What's that? He grins. My father never told me. The vet, who's there because she needed a new hoof knife, says that with us it's written on the pack, thank goodness. Calcium, phosphorus, zinc, a pinch per ewe, twelve or twenty grams, depending on what the barley leaves open, and not once but folded in, every day. The smith nods. Every day, he says, that's the secret, there isn't any other. He dips the blade in water. Hiss. Out of a nail there's come a tiny knife, as long as a finger, and if you hold it at an angle there are waves on it, really. It goes from hand to hand. The oldest of them takes a silk scarf from his wife's shoulder, just for a moment, and lets it fall. It stays hanging on the knife. Everybody laughs. The ewes have done quite well this year, he says.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for thin ones <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Fold mineral mixture in daily. Can you see the waves? You have to tilt it.</p>
+                <h2>Correct Mineral Feeding on Dry Rations</h2>
+                <p>Sheep on much barley already receive phosphorus from the grain. A mineral mixture manufacturer in Damascus's market should say when limestone is the simpler and cheaper choice. Extra phosphorus may increase the risk of urinary stones in males. Have the full ration checked before adding any combined mineral, particularly for rams and wethers in fattening pens.</p>
+                <p>Where straw, dry grass and small amounts of grain form the diet, a wider correction may be useful. The mixture lists 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. The general guide is 40 to 50 grams daily for adult cattle and 20 to 25 grams for calves, sheep and goats, adjusted to the ration.</p>
+                <p>Copper is a difficult mineral for sheep. A shortage during pregnancy can contribute to swayback in lambs, while an excess can kill adult sheep. The outward signs do not reveal the correct amount. Ask a vet to interpret blood, liver or feed tests and add copper only when a shortage has been confirmed.</p>
+                <p>Water and salt influence whether animals eat enough mineral. Hot weather can limit intake if the water point is distant or empty for part of the day. Clean the trough and give each animal access. Salt is still needed in many diets, but salty groundwater should be tested before an extra block is provided.</p>
+                <p>Powder mixed through feed gives a more even intake than a block used freely by a group. Weigh the daily total once, mark the scoop and mix it with a carrier such as bran. Give enough trough length so that timid animals can eat. Never pour dry mineral directly into the mouth.</p>
+                <p>Near calving, dairy cows need a separate plan. A high-calcium product in the final weeks may work against milk fever prevention. After calving, demand changes again. Store the powder in its original pack with the batch code, away from fertiliser and poison, and do not use this ruminant mixture for hens.</p>
+                <p>See <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for barley feeding, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery. Mineral mixture should answer a confirmed gap and be recalculated when barley replaces fodder or green feed returns.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, dry grass and milking animals</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Damascus</h2>
-                <p>Grams of barley, straw, alfalfa, number and species: a mineral mixture supplier in Damascus can use these to work out whether you need the mixture or only limestone.</p>
-                <p>Shops might stock both and explain the difference. Mineral mixture sold honestly brings people back.</p>
-                <p>The importer first clears law, registration, live bacteria and label.</p>
-                <p>More from the smithy:</p>
+                <p>For a useful answer, list barley, straw, hay and other feeds in kilograms per day. A mineral mixture supplier in Damascus can then compare the product with limestone or a possible custom formula.</p>
+                <p>Small keepers may share a larger bag only if each portion keeps a proper label. Mineral mixture without species, dose and batch information is easily confused with other powders.</p>
+                <p>Weigh again whenever a different scoop or carrier is used.</p>
+                <p>For animals on the same feeds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Cooperatives can have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack with their stamp</a>.</p>
+                <p>Mills can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">minerals packed for their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Damascus</h2>
-                <p>Only when route, bank and permits are certain do we get out the hammer. If you need a mineral mixture exporter in Damascus, enclose the ration with the clearances.</p>
-                <p>What comes next is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did the scarf get cut? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Buyers should request batch figures for calcium, phosphorus, zinc and copper as well as the source of each material. If you need a mineral mixture exporter in Damascus, your importer can use these data for the first review.</p>
+                <p>Order steps are given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For help reading a ration, <a href="../contact-us.php" title="Contact Us">send the daily amounts</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,11 +280,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do some rams get bladder stones?</span>
+                        <span>Why do some rams develop urinary stones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Much grain, a poor calcium to phosphorus ratio and little water are common causes. Ask a vet for a plan.</p>
+                        <p>Much grain, a poor calcium to phosphorus ratio and too little water are common causes. Ask a vet for a prevention plan.</p>
                     </div>
                 </div>
 
@@ -294,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A copper shortage in pregnancy is one cause. A mineral mixture supplier in Damascus would tell you to test before giving any copper.</p>
+                        <p>Copper shortage in pregnancy is one cause. A mineral mixture supplier in Damascus should advise testing before any copper is given.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Lick stone or powder?</span>
+                        <span>Is a lick block or powder better?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Powder mixed into feed is more even. Contact us as a mineral mixture exporter in Damascus for the daily amount by species.</p>
+                        <p>Powder mixed into feed gives more even intake. Contact us as a mineral mixture exporter in Damascus for the daily amount by species.</p>
                     </div>
                 </div>
             </div>
@@ -327,10 +327,10 @@
     },
     {
       "@type": "Question",
-      "name": "Why do some rams get bladder stones?",
+      "name": "Why do some rams develop urinary stones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Much grain, a poor calcium to phosphorus ratio and little water are common causes. Ask a vet for a plan."
+        "text": "Much grain, a poor calcium to phosphorus ratio and too little water are common causes. Ask a vet for a prevention plan."
       }
     },
     {
@@ -338,15 +338,15 @@
       "name": "What causes swayback in lambs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A copper shortage in pregnancy is one cause. A mineral mixture supplier in Damascus would tell you to test before giving any copper."
+        "text": "Copper shortage in pregnancy is one cause. A mineral mixture supplier in Damascus should advise testing before any copper is given."
       }
     },
     {
       "@type": "Question",
-      "name": "Lick stone or powder?",
+      "name": "Is a lick block or powder better?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Powder mixed into feed is more even. Contact us as a mineral mixture exporter in Damascus for the daily amount by species."
+        "text": "Powder mixed into feed gives more even intake. Contact us as a mineral mixture exporter in Damascus for the daily amount by species."
       }
     }
   ]

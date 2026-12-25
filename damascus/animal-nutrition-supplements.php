@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Damascus | Varah";
-  $description = "Animal nutrition supplements from India for Damascus vets, vet pharmacies, sheep, cattle and horse keepers and importers from Varah Healthcare: iron.";
+  $description = "Animal nutrition supplements supplier in Damascus: Varah Healthcare, India, offers iron, liver, vitamin and energy support for vets and farms.";
   $keyword = "Animal Nutrition Supplements manufacturer in Damascus,Animal Nutrition Supplements supplier in Damascus,Animal Nutrition Supplements exporter in Damascus,Third party manufacturing of animal nutrition supplements in Damascus,Private label animal nutrition supplements in Damascus";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Damascus</h1>
-                    <p class="vpro-product-subtitle">The Storyteller Stops at the Most Exciting Part, on Purpose</p>
+                    <p class="vpro-product-subtitle">Vitamin, Iron, Liver, Energy and Immunity Support Following Veterinary Advice</p>
 
                     <div class="vpro-product-features">
-                        <p>In the coffee house behind the great mosque the hakawati sits on a high chair and reads aloud, waving a sword. When the hero is in chains he shuts the book. Come back tomorrow. It is said that people once knocked on his door at night. For vets, vet pharmacies, farms, horse owners and importers that need an animal nutrition supplements manufacturer in Damascus, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>A weak ewe in late winter may be hungry, carrying twins, anaemic from worms or infected. Giving a tonic before finding the reason can cost valuable time. For vets, veterinary pharmacies, cooperatives and importers that need an animal nutrition supplements manufacturer in Damascus, VARAH HEALTHCARE supplies vitamin, iron, liver, energy and immunity products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For vets, pharmacies, cooperatives and keepers</li>
-                            <li><i class="fas fa-check"></i> For sheep, goats, cattle and horses by label</li>
-                            <li><i class="fas fa-check"></i> For the chapter after an illness</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy, immunity</li>
+                            <li><i class="fas fa-check"></i> For vets, pharmacies and livestock cooperatives</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats, cattle and poultry, by label</li>
+                            <li><i class="fas fa-check"></i> For recovery after illness, lambing or poor feeding</li>
+                            <li><i class="fas fa-check"></i> Diagnosis first, then a suitable course</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">To Be Continued</h2>
-                    <p class="vpro-science-desc">No skipping pages.</p>
+                    <h2 class="vpro-science-title">Three Common Causes of Weakness</h2>
+                    <p class="vpro-science-desc">A vet can tell them apart.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Chapter One</h3>
-                                <p>The animal falls ill.</p>
+                                <h3>Lack of Energy</h3>
+                                <p>Poor body condition after months of dry fodder or heavy pregnancy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Chapter Two</h3>
-                                <p>Someone finds out why.</p>
+                                <h3>Parasites</h3>
+                                <p>Pale eyelids, scouring, rough wool or swelling under the jaw.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Chapter Three</h3>
-                                <p>It recovers. We come in here.</p>
+                                <h3>Infection</h3>
+                                <p>Fever, cough, abortion or several animals sick together.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Open,<br>Read, Close</h2>
+      <h2>Observe, Consult<br>and Recover</h2>
       <p>
-        The sword is only for show.
+        Write the plan down for the next shift.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Open</h3>
+        <h3>Step 1: Observe</h3>
         <p>
-          Begin at the beginning.
+          Note appetite, temperature, gums, dung and time of onset.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Read</h3>
+        <h3>Step 2: Consult</h3>
         <p>
-          What did the vet write?
+          Give the vet these details and follow the treatment.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Close</h3>
+        <h3>Step 3: Recover</h3>
         <p>
-          On the day agreed.
+          Provide better feed, rest and an approved supplement.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Third Chapter</h2>
-                <p>Most tonics are bought in chapter one, when nobody knows yet what the story's about. An animal nutrition supplements manufacturer in Damascus's market asks people to turn the pages in order. First the signs, then the vet with a test and treatment, and then iron, liver, vitamins or energy, if the animal's out of danger but still weak. This way the product has a role in it, and one that can be told in a single sentence.</p>
-                <p>With Awassi sheep in spring it's often worms, pregnancy toxaemia before lambing, or simply hunger after a dry winter. Two lambs in the belly and only straw: she needs energy from feed, and at once. A vet can say if something for drenching should go with it.</p>
-                <p>Arabian horses, proud and lean, hide a lot. Colic, a bad tooth, a hoof. Let someone feel the pulse at the hoof before you feel for your purse.</p>
-                <p>Drugs may be scarce or of doubtful origin. Buy where there's a label and a batch, and don't replace them with a supplement.</p>
-                <p>Whoever's got a flock with abortions, mouth blisters or sudden deaths informs the service, and washes their hands.</p>
-                <p>Read aloud. On three evenings there's a session at the farmers' cooperative, on a high chair the vet, in her hand a wooden spoon in place of a sword. First evening. There was once a ewe called Rimal, she says, and she was the best in the flock. One morning she was standing with her head against a wall. The room goes quiet. She doesn't eat. Her sister, who's also in lamb, is watching her. And her breath smells sweet, like pears. The vet shuts the book. Tomorrow. Protest! Somebody throws a cushion. What's she got? Tell us! But she's already getting her coat. That night seven farmers go out with torches to the pen, for each of them has a Rimal, and one finds her: head against the wall, pears. He rings at one o'clock. The vet's still up, she'd been expecting it. On the second evening she tells of the energy that two lambs draw out of a mother, of drench, barley in small portions, molasses, of the injection, and how things were touch and go until morning. The farmer in the third row's nodding, his eyes are red. She closes it again at the point where Rimal lifts her head. On the third evening there are twins, one with a black ear. And afterwards? Afterwards she's given good hay, and for ten days something from a bottle, by the spoon. That's a rather boring chapter, says the vet. I like that one best. On the eleventh day it says: end. She waves the spoon. They clap for a long time.</p>
-                <p>In quiet times see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Close animal nutrition supplements on day ten. And then what happened? Come back tomorrow.</p>
+                <h2>Supporting Recovery Without Delaying Treatment</h2>
+                <p>The first question at a pharmacy counter should concern the diagnosis. An animal nutrition supplements manufacturer in Damascus's market can support responsible sales with short leaflets that state species, purpose, daily amount and warning signs. A keeper then leaves with either an appropriate product or a clear recommendation to call a vet. Both outcomes are better than a guess.</p>
+                <p>Pregnancy toxaemia is a serious risk for ewes and goats carrying more than one young. They stop eating, stand apart and may grind their teeth. A sweet or fruity smell on the breath can be a sign. Call a vet at once, because low calcium may look similar. Energy drenches are for animals that can swallow and only as advised.</p>
+                <p>Prevention begins about six weeks before lambing. Offer better hay, divide small grain meals through the day and give thin ewes their own space. Scanning for twins helps to allocate limited feed. A supplement can fill a vitamin or mineral gap, but it cannot provide the energy missing from an empty trough.</p>
+                <p>Anaemia in spring often follows heavy worm burdens. Treatment must be based on a dung test or a veterinary examination, since resistance to dewormers is possible. Iron may assist blood formation after the parasites have been controlled. Without that step, the animal continues to lose blood and the improvement will be brief.</p>
+                <p>Medicines should come from a lawful source with a label, batch number and expiry date. If a prescribed drug is unavailable, ask the veterinarian for another approved choice. A vitamin or herbal supplement is not a replacement. Mixing human medicines, leftover antibiotics and tonics can harm the animal and leave residues in milk or meat.</p>
+                <p>Flocks with abortions, mouth blisters or unexplained deaths need isolation and a report to the veterinary service. Wear gloves, wash hands and keep children away from birth material. Recovering animals can return to normal grazing only after the vet agrees. Good notes help to identify how the problem entered the flock.</p>
+                <p>Daily shortages are discussed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, feed changes under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and dairy cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements belong to a planned recovery and should stop when the animal is eating and gaining condition again.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Damascus</h2>
-                <p>Vets, write to an animal nutrition supplements supplier in Damascus which third chapter you're after: blood, liver, appetite, strength. We'll send composition and dose, no legends.</p>
-                <p>Pharmacies would do well to ask to see the second chapter before they sell. Animal nutrition supplements aren't the hero.</p>
-                <p>For horses the list of ingredients comes beforehand.</p>
-                <p>In the same volume:</p>
+                <p>Pharmacies can tell us which species and recovery cases they see each month. An animal nutrition supplements supplier in Damascus can then prepare a small list with ingredient sheets and directions.</p>
+                <p>A counter form with five questions helps new staff to give consistent advice. Animal nutrition supplements should be recorded by batch when they are supplied to larger flocks.</p>
+                <p>Keep bottles closed, shaded and separate from cleaning products.</p>
+                <p>Products for the next stage:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Pharmacies can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a series in their own name</a>.</p>
+                <p>Pharmacy groups may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a joint product label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Damascus</h2>
-                <p>The importer clears class, claims and law, the vet the need. If you need an animal nutrition supplements exporter in Damascus, tell the story in order.</p>
-                <p>More tomorrow, at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Where did you stop reading? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>An importer has to decide with the authority whether a formula is feed or a veterinary product. If you need an animal nutrition supplements exporter in Damascus, send us the classification questions together with the species.</p>
+                <p>What the file should contain is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Vets may <a href="../contact-us.php" title="Contact Us">ask for ingredient sheets</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does breath smelling of pears mean in a ewe?</span>
+                        <span>What can a fruity smell on a ewe's breath mean?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can point to pregnancy toxaemia. That is an emergency before lambing, so call a vet at once.</p>
+                        <p>It can point to pregnancy toxaemia, which is an emergency before lambing. Call a vet at once.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How can it be prevented?</span>
+                        <span>How can pregnancy toxaemia be prevented?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Enough energy in the last six weeks, small grain portions and scanning for twins if possible. A vet can advise.</p>
+                        <p>Provide enough energy in the last six weeks, feed grain in small portions and scan for twins if possible. A vet can advise.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do pharmacies sell responsibly?</span>
+                        <span>How can pharmacies sell responsibly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask for the diagnosis first. An animal nutrition supplements supplier in Damascus can add a question card to the packs.</p>
+                        <p>Ask for the diagnosis first. An animal nutrition supplements supplier in Damascus can provide clear directions and warnings for each pack.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May a supplement replace a missing drug?</span>
+                        <span>Can a supplement replace an unavailable medicine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Ask the vet for a lawful alternative, and contact us as an animal nutrition supplements exporter in Damascus for later recovery.</p>
+                        <p>No. Ask the vet for a lawful alternative, and contact us as an animal nutrition supplements exporter in Damascus for later recovery support.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does breath smelling of pears mean in a ewe?",
+      "name": "What can a fruity smell on a ewe's breath mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can point to pregnancy toxaemia. That is an emergency before lambing, so call a vet at once."
+        "text": "It can point to pregnancy toxaemia, which is an emergency before lambing. Call a vet at once."
       }
     },
     {
       "@type": "Question",
-      "name": "How can it be prevented?",
+      "name": "How can pregnancy toxaemia be prevented?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Enough energy in the last six weeks, small grain portions and scanning for twins if possible. A vet can advise."
+        "text": "Provide enough energy in the last six weeks, feed grain in small portions and scan for twins if possible. A vet can advise."
       }
     },
     {
       "@type": "Question",
-      "name": "How do pharmacies sell responsibly?",
+      "name": "How can pharmacies sell responsibly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask for the diagnosis first. An animal nutrition supplements supplier in Damascus can add a question card to the packs."
+        "text": "Ask for the diagnosis first. An animal nutrition supplements supplier in Damascus can provide clear directions and warnings for each pack."
       }
     },
     {
       "@type": "Question",
-      "name": "May a supplement replace a missing drug?",
+      "name": "Can a supplement replace an unavailable medicine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Ask the vet for a lawful alternative, and contact us as an animal nutrition supplements exporter in Damascus for later recovery."
+        "text": "No. Ask the vet for a lawful alternative, and contact us as an animal nutrition supplements exporter in Damascus for later recovery support."
       }
     }
   ]

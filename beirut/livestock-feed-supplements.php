@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Beirut | Varah";
-  $description = "Livestock feed supplement range from India for Beirut dealers, sheep, goat and cattle farms, vets and importers from Varah Healthcare: rumen and bloat.";
+  $description = "Livestock feed supplement range for Beirut dealers, goat, sheep and cattle farms from Varah Healthcare, India: rumen, bloat, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Beirut,Livestock Feed Supplements supplier in Beirut,Livestock Feed Supplements exporter in Beirut,Third party manufacturing of livestock feed supplements in Beirut,Private label livestock feed supplements in Beirut";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Beirut</h1>
-                    <p class="vpro-product-subtitle">Black Goats, White Rocks, a Very Old Argument With a Cedar</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Mountain and Plateau Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>The goat says it was only a small shoot. The cedar says that is how it always begins. They have been before the same mountain with this case for about four thousand years. For sheep, goat and cattle farms, dealers, vets and importers that need a livestock feed supplement manufacturer in Beirut, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Goats browse mountain scrub, sheep follow stubble on the plateau and cattle are fattened on bought grain. Rich spring growth is followed by a long dry season, and supplements must fit into that cycle. For farms, vets, dealers and importers that need a livestock feed supplement manufacturer in Beirut, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For mountain goats, plateau sheep and fattening cattle</li>
                             <li><i class="fas fa-check"></i> For scrub, stubble, barley, straw and olive cake</li>
-                            <li><i class="fas fa-check"></i> For moving uphill, downhill and into winter pens</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For seasonal moves and feed changes</li>
+                            <li><i class="fas fa-check"></i> Species and copper content checked for every use</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Case Is Heard</h2>
-                    <p class="vpro-science-desc">Both sides, please.</p>
+                    <h2 class="vpro-science-title">The Feeding Year in Lebanon</h2>
+                    <p class="vpro-science-desc">Plan support before the season changes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Goat</h3>
-                                <p>I was hungry. There was a leaf.</p>
+                                <h3>Spring</h3>
+                                <p>Fresh growth is rich and wet, with some risk of loose dung and bloat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cedar</h3>
-                                <p>There were eleven leaves.</p>
+                                <h3>Summer and Autumn</h3>
+                                <p>Dry grazing and stubble lose protein while spilled grain can cause acidosis.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mountain</h3>
-                                <p>Feed her before she leaves home.</p>
+                                <h3>Winter</h3>
+                                <p>Housed animals rely on stored hay, straw, grain and clean water.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Move,<br>Rest, Feed</h2>
+      <h2>Inspect, Limit<br>and Adjust</h2>
       <p>
-        Four seasons, two houses.
+        A routine for new grazing or feed.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Move</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          With the grass, not after it.
+          Walk the field and remove or fence off piles of grain.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Rest</h3>
+        <h3>Step 2: Limit</h3>
         <p>
-          Where water and shade are.
+          Allow short grazing periods after animals have eaten roughage.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Feed</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          What the slope no longer gives.
+          Increase time or grain slowly while watching dung and appetite.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Feeding Flocks Between Coast and Heights</h2>
-                <p>Spring on the slopes is a banquet, October a bill. A livestock feed supplement manufacturer in Beirut's market can help in between, once hay, straw and barley are already there in sensible amounts. Yeast, enzymes and herbs support a rumen that's busy. They can't make a meal of bare rock.</p>
-                <p>Stubble fields are a good meeting place, for sheep and for spilt grain. An animal that finds a heap of wheat won't stop by itself. Walk the field first, limit the hours, provide straw beforehand and vaccinate against enterotoxaemia as your vet advises.</p>
-                <p>Olive cake's a cheap filler that's low in usable protein and hard to digest, and it goes rancid. A modest share, fresh or well ensiled, may work. An adviser should say how much. The colour of the oil is of no help here.</p>
-                <p>Fattened calves and lambs want slow steps. When dung turns grey and runny, and they stop chewing, step back, more fibre, and ask a vet if any of them's dull. For slight bloat in an alert animal our 100 ml product may be used by label. Severe bloat is a matter of minutes and a professional.</p>
-                <p>Foot-and-mouth, PPR and sheep pox travel with traders. Keep new arrivals apart for some weeks. No livestock feed supplement protects against a lorry.</p>
-                <p>Hold court. The herder plays the mountain and sits on an upturned crate, with a serious expression. One plays the goat, one the cedar, or, if you haven't a cedar, the neighbour's apricot. The goat's to be questioned first: what did you have before you went out this morning? A handful of straw, Your Honour. And yesterday? The same, though more of it was dust. A murmur goes through the audience. The apricot states that it was attacked between eight and nine, precisely when the flock passes on its way to the hill. The mountain considers. The verdict: it isn't the goat that's guilty but breakfast. The herder's sentenced to give hay before leaving, for thirty days, and to choose the upper path. The apricot receives a fence, to be paid for by the person who's been laughing loudest. All this is written on a piece of cardboard and hung up in the pen, with the date and a hoofprint for a signature. A month later the case is reviewed. The apricot has new leaves. The goat has a rounder belly, and appeals on principle.</p>
-                <p>For minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for weak animals <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, for milk cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is called as a witness only after breakfast has been heard. The court rises. The goat's eating the file.</p>
+                <h2>Feeding Ruminants Through a Dry Mediterranean Year</h2>
+                <p>Dry-season feeding should be planned when spring grass is still growing. A livestock feed supplement manufacturer in Beirut's market can provide rumen support, but it cannot supply missing fodder. Estimate how many kilograms of hay, straw and grain each animal needs until the next green season. Yeast, enzymes or herbs become useful only when enough roughage is in the trough.</p>
+                <p>Wheat and barley stubble can be a good resource for sheep. The danger lies in spilled grain, which hungry animals eat too quickly. Acidosis and enterotoxaemia may follow. Feed straw first, restrict the first days to short periods and have the flock vaccinated according to a veterinarian's plan. Remove any animal that is dull, bloated or scouring.</p>
+                <p>Olive cake is available in many districts and can replace a small part of other roughage. It contains little usable protein, its fibre is hard to digest and the remaining oil turns rancid. Use fresh or properly ensiled material in a limited share worked out by an adviser. Never rely on it as the main feed for pregnant or milking animals.</p>
+                <p>Goats moving between altitudes meet changes in temperature, plants and water within a day or two. Rest them after the journey and offer hay before new browse. Stress or vitamin support can be given for a few days if the label covers goats. Check feet and coughs during the first week, when problems are easiest to separate.</p>
+                <p>Fattening calves and lambs need gradual grain increases over two to three weeks. Grey, runny dung and less chewing show that the rumen is under pressure. Return to the previous level and add long fibre. Mild bloat in a bright animal can be discussed with a vet. Severe swelling or difficult breathing requires immediate emergency help.</p>
+                <p>Animals bought at market should stay apart for several weeks as a vet recommends. Foot-and-mouth disease, PPR and sheep pox can spread with apparently healthy stock. Nutritional products do not prevent these infections. Quarantine, vaccination, clean vehicles and prompt reporting provide the actual protection.</p>
+                <p>Mineral needs are treated under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement makes most sense at a known point of change, such as the start of stubble grazing or grain feeding.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Beirut</h2>
-                <p>Shepherds can describe the year in four lines, one per season, with what's eaten in each. A livestock feed supplement supplier in Beirut will find the thin season in it straight away.</p>
-                <p>Dealers should stock before the flocks come down. A livestock feed supplement for the change of feed is of little use after the change.</p>
-                <p>Always mention sheep and goats separately, on account of copper.</p>
-                <p>Other witnesses:</p>
+                <p>Describe the herd, altitude, present grazing and the next planned feed. A livestock feed supplement supplier in Beirut can then judge which product, if any, fits the change.</p>
+                <p>Mountain keepers often carry supplies by hand, while feedlots receive pallets. A livestock feed supplement in light, resealable packs suits the first group better.</p>
+                <p>Use a separate, labelled bin for each species.</p>
+                <p>Other products for ruminant keepers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Dealers in the mountains can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock pack of their own</a>.</p>
+                <p>Dealers with regular flock customers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand for small ruminants</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Beirut</h2>
-                <p>Yeast, enzymes, herbs and species have to be cleared one after the other by the importer. If you need a livestock feed supplement exporter in Beirut, begin with flock, season and feed.</p>
-                <p>More on the route at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How did the appeal go? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbs, enzymes and live yeast each need a stated name and source for the importer's review. If you need a livestock feed supplement exporter in Beirut, ask for this list before choosing the pack design.</p>
+                <p>Order handling is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For advice on a seasonal order, <a href="../contact-us.php" title="Contact Us">send your feeding plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,11 +274,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do sheep die on stubble?</span>
+                        <span>Why can sheep die on stubble?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Spilt grain can cause acidosis or enterotoxaemia. Limit grazing time, give straw first and vaccinate on a vet's advice.</p>
+                        <p>Spilled grain can cause acidosis or enterotoxaemia. Limit grazing time, give straw first and vaccinate on a vet's advice.</p>
                     </div>
                 </div>
 
@@ -321,10 +321,10 @@
     },
     {
       "@type": "Question",
-      "name": "Why do sheep die on stubble?",
+      "name": "Why can sheep die on stubble?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Spilt grain can cause acidosis or enterotoxaemia. Limit grazing time, give straw first and vaccinate on a vet's advice."
+        "text": "Spilled grain can cause acidosis or enterotoxaemia. Limit grazing time, give straw first and vaccinate on a vet's advice."
       }
     },
     {

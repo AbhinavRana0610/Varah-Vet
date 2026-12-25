@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Damascus | Varah";
-  $description = "Livestock feed supplement range from India for Damascus vet shops, sheep, goat and cattle farms, cooperatives and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for Damascus sheep, goat and cattle keepers from Varah Healthcare, India: rumen, bloat, iron and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Damascus,Livestock Feed Supplements supplier in Damascus,Livestock Feed Supplements exporter in Damascus,Third party manufacturing of livestock feed supplements in Damascus,Private label livestock feed supplements in Damascus";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Damascus</h1>
-                    <p class="vpro-product-subtitle">A Goat With Ears So Long That She Steps on Them</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Products for Dryland Sheep, Goats and Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>The Damascus goat has a nose like a Roman bridge, ears down to her knees and a look as if she were about to inherit something. She gives up to four litres and is regarded as the most beautiful in the world. By some. For sheep, goat and cattle farms, shops, cooperatives and importers that need a livestock feed supplement manufacturer in Damascus, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>In years of low rainfall, Awassi flocks depend heavily on purchased barley and straw. Careful management of that ration saves more animals than any additive. For flock owners, vets, cooperatives and importers that need a livestock feed supplement manufacturer in Damascus, VARAH HEALTHCARE supplies rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For Awassi sheep, Shami goats and cattle</li>
-                            <li><i class="fas fa-check"></i> For barley, straw, stubble, steppe grass and olive leaves</li>
-                            <li><i class="fas fa-check"></i> For drought, lambing, new flocks and transport</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For barley, straw, stubble, rangeland and olive leaves</li>
+                            <li><i class="fas fa-check"></i> For dry years, lambing and transport</li>
+                            <li><i class="fas fa-check"></i> Directions checked for the species being fed</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beauty Tips</h2>
-                    <p class="vpro-science-desc">From the ears down.</p>
+                    <h2 class="vpro-science-title">Feeding Points for Dry Seasons</h2>
+                    <p class="vpro-science-desc">Protect the rumen and the most valuable females.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Ears</h3>
-                                <p>Out of the trough. Tie them up.</p>
+                                <h3>Fibre First</h3>
+                                <p>Offer straw or hay before barley, particularly to hungry sheep.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Belly</h3>
-                                <p>Roughage first.</p>
+                                <h3>Small Portions</h3>
+                                <p>Split grain into meals and provide space for every animal.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gaze</h3>
-                                <p>Clear eyes, pink lids.</p>
+                                <h3>Priority Groups</h3>
+                                <p>Reserve better feed for late-pregnant and milking females.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Admire,<br>Check, Feed</h2>
+      <h2>Separate, Feed<br>and Observe</h2>
       <p>
-        She likes the order.
+        Use this order for bought-in flocks.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Admire</h3>
+        <h3>Step 1: Separate</h3>
         <p>
-          Ten seconds. She insists.
+          Keep new animals apart for two to three weeks or as the vet advises.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Check</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Lids, udder, feet, dung.
+          Begin with roughage and water, then add grain slowly.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Feed</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Slowly on to anything new.
+          Check cough, feet, dung, appetite and skin every day.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>From the Steppe to the Yard</h2>
-                <p>In dry years the steppe's a table without a cloth. Flocks are fed on bought barley, and that's precisely where the danger lies: hungry ewes at a full sack. A livestock feed supplement manufacturer in Damascus's market has rumen products with yeast, enzymes and herbs in its range, but it begins with the sentence that costs nothing. Straw before barley, barley in small amounts, whole rather than ground, more every two or three days, space at the trough for all.</p>
-                <p>Anyone putting a flock together again buys animals from all directions. Two to three weeks separate, vaccinate on the vet's advice, look at their feet, test for brucellosis. In that time a stress product in the water might make sense, if they're eating and drinking.</p>
-                <p>Stubble in Hauran in June is wonderful for the first ten days, and after that it's exercise. Look for spilt heaps before you let them in.</p>
-                <p>Shami goats with a lot of milk need real feed: alfalfa, barley, minerals. Olive and vine leaves are a good addition, after the spray interval.</p>
-                <p>In the case of slight bloat follow the label of the 100 ml bottle. A sheep that's gasping, swollen tight on the left, needs a vet within minutes. Copper for sheep after calculation only.</p>
-                <p>Enter for the prize. The village has got one Shami goat, Malika, and there's a beauty contest in the next town but one. Everyone's getting her ready. One's brushing, one's polishing her horns with olive oil, one's washing her ears, separately, in two bowls. Only the shepherd's sitting to one side with a stick, saying: open her mouth. Why, she's got beautiful teeth. Open it. Teeth fine. Pull down her eyelid. Pale pink, more pale than pink. Turn round, everybody, and look at what's lying there. It's soft. Since when's she been getting the barley? Since Monday, says the mayor proudly, two kilos, so she'll shine! The shepherd closes his eyes. Take it away, all but a handful. Good hay, clean water, walk her, and get the vet to look at a sample. That isn't good for the shine, says the mayor. It's good for Malika, says the shepherd. For nine days it goes hay, a handful, a bit more, a wormer after the test, and to help with the change something for the rumen, for as long as it's written there. On the day of the contest she isn't the biggest one, nor the shiniest. But she strides through the arena, looks at the jury from above as if they'd been kept waiting for her, and in the middle of the mayor's speech she starts to chew the cud, slowly, with relish. Second place. First went to one with ribbons in her ears.</p>
-                <p>For minerals <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for weak ones <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, for milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can't polish what's upset inside. She's looking at you. Say something nice.</p>
+                <h2>Managing Barley, Stubble and Rangeland</h2>
+                <p>Hungry sheep should never have free access to a barley store. A livestock feed supplement manufacturer in Damascus's market can offer yeast, enzymes and herbs for rumen support, but the increase in grain still takes two to three weeks. Whole barley usually ferments more slowly than ground barley. Give straw first and stop increasing the amount if dung becomes loose.</p>
+                <p>Stubble in Hauran and other cereal areas provides useful feed soon after harvest. Quality falls when the leaves and fallen ears have gone. Inspect the field for spilled grain, keep the first grazing periods short and return to water. Later, animals may need a protein source because dry stems alone will not maintain a milking ewe.</p>
+                <p>Rangeland condition depends on rain, stocking and rest between grazing periods. Moving a thin flock to dry ground does not create feed. Estimate the number of days available, retain the animals that can be fed properly and separate priority groups. Rumen products help digestion only when enough plant material is entering the rumen.</p>
+                <p>Shami goats can give much milk and need more than leaves and scrub. Alfalfa or good hay, measured grain, minerals and water form the base of their ration. Olive and vine leaves may add variety if they are free from recent sprays. Check condition and milk before deciding whether iron, bone or another support is needed.</p>
+                <p>Rebuilding a flock with animals from several sources increases health risk. Quarantine them, inspect feet and skin, discuss vaccination and test for brucellosis as advised. Stress support can be considered for animals that drink and eat after transport. Fever, abortion or breathing problems call for a vet instead of a supplement.</p>
+                <p>Bloat needs a fast decision. The 100 ml product may be used for a mild case according to its label and veterinary guidance. A tightly swollen left side, distress or gasping is an emergency. Copper is another safety point: calculate the full diet before giving a mineral or supplement to sheep.</p>
+                <p>Related topics are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for calcium and phosphorus, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows. A livestock feed supplement should support a planned ration and should never be used to hide a shortage of fodder.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Damascus</h2>
-                <p>Cooperatives: let a livestock feed supplement supplier in Damascus know ewes, barley per head, straw, water, and weeks to lambing.</p>
-                <p>Shops should sell a small feeding plan along with the product. A livestock feed supplement without the sentence straw first is only half advice.</p>
-                <p>Buy live yeast in amounts for one season, keep it cool.</p>
-                <p>More of Malika's friends:</p>
+                <p>Please state the flock size, weight, stage and number of feeding days available. A livestock feed supplement supplier in Damascus can judge whether rumen support is sensible or whether roughage must come first.</p>
+                <p>Traders who keep animals for only a few days need different advice from breeders. Any livestock feed supplement should be chosen for the actual length of stay.</p>
+                <p>Tie sacks closed and keep dogs, rodents and birds away.</p>
+                <p>Next pages for flock owners:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Shops can have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sheep or goat pack with their mark</a>.</p>
+                <p>Cooperatives can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock product under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Damascus</h2>
-                <p>Law and route, live microbes, herbs, Arabic label: the importer goes through it one by one. If you need a livestock feed supplement exporter in Damascus, tell us sheep, goats or cattle, and in which month.</p>
-                <p>The parade moves on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who came first? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The ingredient file should identify yeast, enzymes, herbs and carriers separately. If you need a livestock feed supplement exporter in Damascus, provide this file to the importer and ask which claims may appear on the label.</p>
+                <p>Dispatch and responsibilities are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For product suitability, <a href="../contact-us.php" title="Contact Us">describe your flock</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,11 +274,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long should bought sheep be kept apart?</span>
+                        <span>How long should purchased sheep be kept apart?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About two to three weeks, with vet checks, before joining your flock.</p>
+                        <p>About two to three weeks, or longer if a vet advises, with health checks before they join the flock.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Leaves in moderate amounts, if not freshly sprayed. Contact us as a livestock feed supplement exporter in Damascus about what the rest of the ration lacks.</p>
+                        <p>Leaves can be fed in moderate amounts if not recently sprayed. Contact us as a livestock feed supplement exporter in Damascus about gaps in the remaining ration.</p>
                     </div>
                 </div>
             </div>
@@ -321,10 +321,10 @@
     },
     {
       "@type": "Question",
-      "name": "How long should bought sheep be kept apart?",
+      "name": "How long should purchased sheep be kept apart?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About two to three weeks, with vet checks, before joining your flock."
+        "text": "About two to three weeks, or longer if a vet advises, with health checks before they join the flock."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Can goats eat olive prunings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Leaves in moderate amounts, if not freshly sprayed. Contact us as a livestock feed supplement exporter in Damascus about what the rest of the ration lacks."
+        "text": "Leaves can be fed in moderate amounts if not recently sprayed. Contact us as a livestock feed supplement exporter in Damascus about gaps in the remaining ration."
       }
     }
   ]

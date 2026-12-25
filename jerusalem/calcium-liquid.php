@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Jerusalem | Varah Healthcare";
-  $description = "Calcium liquid from India for Jerusalem dairies, vets, layer farms, merchants and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Jerusalem dairies, vets, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Jerusalem,Calcium Liquid supplier in Jerusalem,Calcium Liquid exporter in Jerusalem,Third party manufacturing of calcium liquid in Jerusalem,Private label calcium liquid in Jerusalem";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Jerusalem</h1>
-                    <p class="vpro-product-subtitle">Under Each Old Courtyard Lies a Cistern With Last Winter's Rain</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for Selected Fresh Cows and Labelled Use in Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>It rained from November to March, on roofs, down gutters, through a hole in the paving. After that not a drop until autumn. Families lived all summer on what was down there in the dark, and the bucket told them how much was left. For dairies, vets, layer farms, merchants and importers that need a calcium liquid manufacturer in Jerusalem, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A cow stores a large amount of calcium in her bones, but she may not release it quickly enough when milk begins. Oral support can help some standing cows for a short time. For dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Jerusalem, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For fresh cows a vet considers at risk</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A bucket from next door, until your own rope reaches</li>
+                            <li><i class="fas fa-check"></i> For fresh cows selected by the herd vet</li>
+                            <li><i class="fas fa-check"></i> For laying hens when included on the label</li>
+                            <li><i class="fas fa-check"></i> Calcium Gold: 6000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Calcium Xtrapower: 3000 mg per 100 ml</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Looking Down</h2>
-                    <p class="vpro-science-desc">Do not lean too far.</p>
+                    <h2 class="vpro-science-title">Before Any Liquid Is Given</h2>
+                    <p class="vpro-science-desc">All three points must be satisfied.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Cistern</h3>
-                                <p>Bones. A big store.</p>
+                                <h3>Correct Animal</h3>
+                                <p>The cow is on the vet's risk list and the species is on the label.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rope</h3>
-                                <p>Her body's own regulation.</p>
+                                <h3>Safe Condition</h3>
+                                <p>She stands or sits upright, is alert and swallows well.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bucket</h3>
-                                <p>A bottle, for one or two days.</p>
+                                <h3>Clear Plan</h3>
+                                <p>Amount, interval, follow-up and emergency contact are written down.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill,<br>Lower, Draw</h2>
+      <h2>Prepare, Assess<br>and Support</h2>
       <p>
-        Listen for the splash.
+        Oral calcium belongs in a calving protocol.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Good minerals in lactation.
+          Use a suitable transition ration in the last weeks.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lower</h3>
+        <h3>Step 2: Assess</h3>
         <p>
-          Practise before calving.
+          Check the cow soon after calving and again later.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Draw</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Help out only if she cannot.
+          Use the planned amount or call the vet for abnormal signs.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Full Store and a Short Rope</h2>
-                <p>A cow has several kilos of calcium in her skeleton. At calving she needs a few dozen grams quickly, and it's just then that some can't get at them. The cistern's full, but the rope's too short. A calcium liquid manufacturer in Jerusalem's market sells a bucket from the neighbour. It bridges a day or two until her own regulation has got going, in older and high-yielding cows above all.</p>
-                <p>The rope is lengthened in the dry period. Nutritionists do so with special rations in the last three weeks and check the result in the urine. Those who only fill in more calcium at that time make the rope shorter still.</p>
-                <p>Give it to standing cows that swallow, slowly into the cheek, in the amount and intervals on the label. A cow lying down, cold and dull needs the vet immediately, a prop at her side and shade, and nothing by mouth.</p>
-                <p>Goats and sheep can also run short of calcium, often before the birth. It looks like other illnesses, so ask the vet and check whether the label names the species at all.</p>
-                <p>With thin eggshells, look at heat, age, disease and coarse lime. Calcium Gold contains 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, and both have D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Draw water. You need a deep bin, half full of water, a small bucket, and four ropes of different lengths. The bin's the cow. Each volunteer draws a rope from a bag and has to fetch a glass of water, leaning over, without falling in. The first one has a long rope: splash, up, done. That's a heifer after her first calf. The second has to stretch a bit. The third lies on their stomach with their arm in up to the shoulder, and the bucket's dangling a hand's breadth above the surface. The water's there! You can see it, it's shining! It's no use. This is number 212, fifth calf, at three in the morning. Now somebody passes a glass from outside, that's the bottle, and it does its job, she drinks and has some time. But what do you do about the rope? Ask everyone. More water in the bin, somebody says, and pours in a whole can. It rises by two centimetres. The next time tie another length on to the rope, three weeks earlier, with the nutritionist holding one end of it. At the end lay the four ropes side by side on the floor and write cows' numbers on them. In most herds the short ones can be named without a computer. For those, and only for those, there's a glass ready on the edge. The others would just be getting wet. Tip the water on the garden afterwards.</p>
-                <p>With a long rope you go on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for shells to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is a borrowed bucket. Please give it back.</p>
+                <h2>Calcium Management at Calving and in Egg Production</h2>
+                <p>Milk fever is mainly a problem of rapid adjustment, not of empty bones. A calcium liquid manufacturer in Jerusalem's market should explain this difference before recommending a pack. Older and high-producing cows are more likely to need support. The herd vet can use age, calving history and blood calcium results to decide which animals are included.</p>
+                <p>Transition feeding prepares the cow to regulate calcium. Diets with controlled potassium, adequate magnesium and, in some herds, anionic salts are used before calving. These diets require calculation and monitoring. Adding ordinary calcium supplements during the same weeks may oppose the plan. Ask the nutritionist to examine every mineral given to dry cows.</p>
+                <p>Give labelled liquid slowly to an alert cow and allow time for swallowing. Follow the interval and maximum amount stated for the product. Coughing, distress or poor swallowing means that the attempt must stop. A cow that is down, cold or dull requires a vet immediately, with nothing given by mouth.</p>
+                <p>While help is on the way, support the cow on her chest and move hazards away. Provide shade in heat and dry bedding in cold weather. Do not combine several calcium products because the first seems slow. Injected calcium can affect the heart and should be given under veterinary direction.</p>
+                <p>Sheep and goats can suffer low calcium before or after birth. The signs may resemble pregnancy toxaemia or another illness. Do not transfer a cow dose to a smaller animal. Check whether the species is named on the label and ask a vet to diagnose the condition and advise treatment.</p>
+                <p>In layers, eggshell quality depends on the whole diet and the hen's age. Review coarse limestone, phosphorus, vitamin D3, heat, lighting and disease. Calcium Gold and Calcium Xtrapower also list B12, phosphorus, Shatavari and Jivanti. Any use in drinking water must follow the poultry section of the label, with equipment cleaned afterwards.</p>
+                <p>Compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for fresh cow care, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for regular mineral planning and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for layer feeding. Calcium liquid should fill a defined role in a protocol that staff understand before calving begins.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Jerusalem</h2>
-                <p>Give a calcium liquid supplier in Jerusalem the number of cows by lactation, cases last year, the dry cow ration and the pack you prefer.</p>
-                <p>Merchants should ask whether it's for cows, goats or hens. Calcium liquid has a different line on the label for each, or none.</p>
-                <p>Keep bottles below summer store temperatures.</p>
-                <p>Round the courtyard:</p>
+                <p>Send the number of older cows due, recent milk fever cases and any blood results. A calcium liquid supplier in Jerusalem can use this information to estimate stock while the vet decides which animals receive it.</p>
+                <p>Keep separate instructions for cows and hens at the point of sale. Calcium liquid must never be measured from memory or from a dose meant for another species.</p>
+                <p>Store it closed, clean and within the printed temperature range.</p>
+                <p>Information for the same protocol:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Merchants may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Clinics can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their approved liquid label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Jerusalem</h2>
-                <p>Vitamins, herbs, species, evidence and claims are cleared by the importer beforehand. If you need a calcium liquid exporter in Jerusalem, state strength, size and number.</p>
-                <p>It goes deeper at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Whose rope is short? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Request both composition sheets, directions and pack drawings before selecting a strength. If you need a calcium liquid exporter in Jerusalem, the importer should review the herbal ingredients, label languages and permitted claims.</p>
+                <p>Packing and shipping are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For either data sheet, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why does a cow with strong bones run short of calcium?</span>
+                        <span>Why can a cow with strong bones run short of calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Because she cannot release it fast enough at calving. Age, yield and dry cow feeding play the main part.</p>
+                        <p>She may not release it fast enough at calving. Age, milk yield and dry-cow feeding are the main influences.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I use it for goats?</span>
+                        <span>Can it be used for goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if the label names goats, and with your vet's advice. A calcium liquid supplier in Jerusalem should not guess a dose.</p>
+                        <p>Only if the label names goats and a vet advises it. A calcium liquid supplier in Jerusalem should not estimate a dose from cow directions.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Should dry cows get more calcium?</span>
+                        <span>Should dry cows receive more calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually not in the last weeks. Ask a nutritionist for a suitable pre-calving ration.</p>
+                        <p>Usually not in the last weeks before calving. Ask a nutritionist for a suitable transition ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which product is meant for layers?</span>
+                        <span>Which product can be used for layers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Check the poultry line on the label. Contact us as a calcium liquid exporter in Jerusalem for both sheets.</p>
+                        <p>Check the poultry directions on each label. Contact us as a calcium liquid exporter in Jerusalem for both product sheets.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why does a cow with strong bones run short of calcium?",
+      "name": "Why can a cow with strong bones run short of calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Because she cannot release it fast enough at calving. Age, yield and dry cow feeding play the main part."
+        "text": "She may not release it fast enough at calving. Age, milk yield and dry-cow feeding are the main influences."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use it for goats?",
+      "name": "Can it be used for goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if the label names goats, and with your vet's advice. A calcium liquid supplier in Jerusalem should not guess a dose."
+        "text": "Only if the label names goats and a vet advises it. A calcium liquid supplier in Jerusalem should not estimate a dose from cow directions."
       }
     },
     {
       "@type": "Question",
-      "name": "Should dry cows get more calcium?",
+      "name": "Should dry cows receive more calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually not in the last weeks. Ask a nutritionist for a suitable pre-calving ration."
+        "text": "Usually not in the last weeks before calving. Ask a nutritionist for a suitable transition ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Which product is meant for layers?",
+      "name": "Which product can be used for layers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check the poultry line on the label. Contact us as a calcium liquid exporter in Jerusalem for both sheets."
+        "text": "Check the poultry directions on each label. Contact us as a calcium liquid exporter in Jerusalem for both product sheets."
       }
     }
   ]

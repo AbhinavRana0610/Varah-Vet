@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Jerusalem | Varah";
-  $description = "Animal nutrition supplements from India for Jerusalem vets, clinics, shepherds, farms and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements supplier in Jerusalem: Varah Healthcare, India, offers iron, liver, vitamin and energy support for vets and farms.";
   $keyword = "Animal Nutrition Supplements manufacturer in Jerusalem,Animal Nutrition Supplements supplier in Jerusalem,Animal Nutrition Supplements exporter in Jerusalem,Third party manufacturing of animal nutrition supplements in Jerusalem,Private label animal nutrition supplements in Jerusalem";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Jerusalem</h1>
-                    <p class="vpro-product-subtitle">This City Consists of Stairs, and All of Them Go Up</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for a Defined Recovery Stage</p>
 
                     <div class="vpro-product-features">
-                        <p>Whoever asks the way hears: just up here, not far. After two hundred steps there is a corner with a bench, polished by all the people who also believed it. An old man sits there and moves over a little. For vets, clinics, shepherds, farms and importers that need an animal nutrition supplements manufacturer in Jerusalem, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Recovery has several stages: the disease is treated, appetite returns and lost condition is rebuilt. Nutrition can support the later stages when the cause and treatment are clear. For veterinary practices, clinics, farms and importers that need an animal nutrition supplements manufacturer in Jerusalem, VARAH HEALTHCARE supplies iron, liver, vitamin, energy and immunity products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary practices, clinics and farms</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, horses and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After illness, lambing, parasites or dry months</li>
-                            <li><i class="fas fa-check"></i> A bench on the stairs, not a lift</li>
+                            <li><i class="fas fa-check"></i> For veterinary practices, clinics and farm shops</li>
+                            <li><i class="fas fa-check"></i> For ruminants, poultry and other species named on labels</li>
+                            <li><i class="fas fa-check"></i> For recovery after illness, parasites or lambing</li>
+                            <li><i class="fas fa-check"></i> Written composition for the responsible vet</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Stairs</h2>
-                    <p class="vpro-science-desc">Take a breath.</p>
+                    <h2 class="vpro-science-title">Choose by Recovery Need</h2>
+                    <p class="vpro-science-desc">The vet confirms the need before use.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The First Step</h3>
-                                <p>Temperature and examination.</p>
+                                <h3>After Blood Loss</h3>
+                                <p>Iron may help rebuild blood once bleeding or parasites are controlled.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Landing</h3>
-                                <p>Treatment, properly finished.</p>
+                                <h3>After Illness</h3>
+                                <p>Palatable feed, water and rest come before liver or vitamin support.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bench</h3>
-                                <p>Support, for a while.</p>
+                                <h3>During Low Intake</h3>
+                                <p>Energy may be advised for an animal that swallows normally.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Climb,<br>Rest, Go On</h2>
+      <h2>Treat, Rebuild<br>and Recheck</h2>
       <p>
-        No racing.
+        Do not lose sight of the final check.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Climb</h3>
+        <h3>Step 1: Treat</h3>
         <p>
-          Let the vet find the reason.
+          Complete the course and withdrawal period set by the vet.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Rest</h3>
+        <h3>Step 2: Rebuild</h3>
         <p>
-          Offer food, water and quiet.
+          Provide a balanced ration and one suitable supplement.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go On</h3>
+        <h3>Step 3: Recheck</h3>
         <p>
-          End support on the due date.
+          Compare weight, appetite and test results with the first visit.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Recovery Goes Step by Step</h2>
-                <p>Animals don't get well by lift. After an illness there's first a day without fever, then one with a few mouthfuls, then one on which the ears go up again. An animal nutrition supplements manufacturer in Jerusalem's market can place a bench on this staircase. It carries nobody up. And if someone is lying at the bottom with a broken leg, a bench is no use to them at all.</p>
-                <p>At the bottom stands the vet. In hill flocks it's worms, ticks with their blood parasites, pregnancy toxaemia and plain lack of feed that make animals weak, and in dairies ketosis, wombs and hooves. They're told apart by examination and tests and not by a photo in a chat group.</p>
-                <p>Then support: iron after loss of blood, liver care after illness, energy for a ewe that is starting to eat again, vitamins for a set period. The label names species and amount.</p>
-                <p>A ewe carrying twins who stands apart, blind-looking, grinding her teeth, needs help within hours. Prevention is better feed in the last six weeks, by scan and condition score.</p>
-                <p>Some sheep and goat diseases also make people ill. After abortions use gloves and a mask, no raw milk, and tell the vet and the veterinary service.</p>
-                <p>Climb some stairs. Find a staircase with at least twenty steps and stand a group at the bottom, each with a slip of paper on which there's an animal: ewe after a difficult lambing, goat with worms, cow after milk fever, horse with a cough. On every step lies a card. The first says fever measured. You may only step up if you can say yes. The second, vet was here. The third, cause known. On the fourth, medicine given to the last day, half of the group get stuck, as they stopped when the goat looked cheerful again. So they stay on the fourth step and think about it. Further up it gets easier: drinks by herself, eats hay, has a dry bed. At the twelfth there's a chair. This is where support is handed out, one product, one slip with a start and an end, and one can sit for a bit. But others are coming up from below, so no one stays sitting there for ever. That's the rule on narrow stairs. What about the horse with the cough? He's still at the bottom. Nobody had listened to his chest, and one of them had a syrup in their pocket. Give it here. When all have arrived at the top, turn round and look down. How many steps were there before the chair, and how many after? This is roughly the share that a tonic has in a recovery. The view's lovely from up here, by the way. And over there, not far, it goes on up.</p>
-                <p>Those who are already at the top live from <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements are a bench. Budge up a little.</p>
+                <h2>Planning Nutrition After Veterinary Treatment</h2>
+                <p>Two animals can look equally thin for very different reasons. An animal nutrition supplements manufacturer in Jerusalem's market should help vets by providing facts on composition, species, amount and duration. One ewe may need treatment for parasites, while the next needs more feed because she carries twins. The same product should not be recommended to both without an examination.</p>
+                <p>Ticks can transmit blood parasites to cattle and small ruminants, and worms can cause similar pale gums. Blood and dung tests help the vet select treatment. Iron alone will not remove either cause. After treatment, a measured course may be considered while feed quality and access to water are improved for the group.</p>
+                <p>Late pregnancy raises energy demand as the space for bulky feed becomes smaller. Ewes with twins need planned feeding during the last six weeks. An animal that separates from the flock, appears blind or grinds its teeth needs a vet within hours. Preventive feeding for the others should begin on the same day.</p>
+                <p>In dairy cows, poor appetite after calving may come from ketosis, infection, lameness or low calcium. Treatment differs for each condition. Do not drench a cow that is lying flat, coughing or swallowing poorly. Once she is alert, a veterinarian can decide whether energy, vitamins or liver support would help her recovery.</p>
+                <p>Some causes of abortion and illness in ruminants can infect people. Use gloves, follow the vet's advice on masks and keep pregnant or vulnerable people away. Do not consume raw milk. Arrange samples and reporting through the veterinary service, and clean equipment before it is used in another pen.</p>
+                <p>Several vitamin mixtures used together can exceed the amount an animal needs. Record brand, batch, dose and dates, including injections and fortified feed. A practice can then see overlap before advising another item. Unused bottles should be discarded according to their label instead of being saved for an unknown future case.</p>
+                <p>For long-term minerals, visit <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Feed changes are explained in <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and milking herds in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements should have a named patient group, a reason for use and a date when the vet will review progress.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Jerusalem</h2>
-                <p>Practices write to an animal nutrition supplements supplier in Jerusalem with species, typical recovery cases, pack size and required evidence for ingredients.</p>
-                <p>Clinic staff should write the end date on the pack. Animal nutrition supplements without one are given until the tin is empty.</p>
-                <p>Store vitamins away from the window.</p>
-                <p>On neighbouring steps:</p>
+                <p>Practices can send the species, recovery purpose, desired form and expected use per month. An animal nutrition supplements supplier in Jerusalem can then compare relevant composition sheets without suggesting a diagnosis.</p>
+                <p>Farm shops should keep a list of nearby veterinary contacts. Animal nutrition supplements must not be used to delay a visit when animals have fever, collapse or breathing difficulty.</p>
+                <p>Separate stock by species label and check expiry dates every month.</p>
+                <p>Related nutritional topics:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics that want their own small line will find <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a> useful.</p>
+                <p>Practice groups may explore <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a jointly branded product</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Jerusalem</h2>
-                <p>Feed or medicine is decided by the authority responsible, and the importer asks. If you need an animal nutrition supplements exporter in Jerusalem, name species and cases.</p>
-                <p>A few steps further on is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>On which step did you get stuck? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The authorised importer must establish whether each formula is a feed item or a veterinary product in the area of sale. If you need an animal nutrition supplements exporter in Jerusalem, request ingredient amounts and proposed claims together.</p>
+                <p>Preparation after that review appears under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>For a selected composition sheet, <a href="../contact-us.php" title="Contact Us">write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,11 +274,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What helps ewes with twins?</span>
+                        <span>What helps ewes with twins before lambing?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better feed in the last six weeks, based on scanning and condition. A sick ewe needs a vet within hours.</p>
+                        <p>Better feed during the last six weeks, guided by scanning and body condition. A sick ewe needs a vet within hours.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which facts can a clinic get?</span>
+                        <span>Which facts can a clinic request?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Composition, dose, storage and batch data. Contact us as an animal nutrition supplements exporter in Jerusalem for a chosen item.</p>
+                        <p>Composition, label amount, storage and batch data. Contact us as an animal nutrition supplements exporter in Jerusalem for a chosen item.</p>
                     </div>
                 </div>
             </div>
@@ -321,10 +321,10 @@
     },
     {
       "@type": "Question",
-      "name": "What helps ewes with twins?",
+      "name": "What helps ewes with twins before lambing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better feed in the last six weeks, based on scanning and condition. A sick ewe needs a vet within hours."
+        "text": "Better feed during the last six weeks, guided by scanning and body condition. A sick ewe needs a vet within hours."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "Which facts can a clinic get?",
+      "name": "Which facts can a clinic request?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Composition, dose, storage and batch data. Contact us as an animal nutrition supplements exporter in Jerusalem for a chosen item."
+        "text": "Composition, label amount, storage and batch data. Contact us as an animal nutrition supplements exporter in Jerusalem for a chosen item."
       }
     }
   ]
