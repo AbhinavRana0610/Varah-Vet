@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Nutrition Supplements Manufacturer in Wellington | Varah";
-  $description = "Looking for animal nutrition supplements in Wellington? Varah Healthcare makes vitamins, minerals and tonics for livestock and poultry.";
+<?php $page_title = "Animal Nutrition Supplements Supplier in Wellington | Varah";
+  $description = "Animal nutrition supplements from India for Wellington vets, clinics, rural stores and importers from Varah Healthcare: iron, liver, vitamins, energy.";
   $keyword = "Animal Nutrition Supplements manufacturer in Wellington,Animal Nutrition Supplements supplier in Wellington,Animal Nutrition Supplements exporter in Wellington,Third party manufacturing of animal nutrition supplements in Wellington,Private label animal nutrition supplements in Wellington";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Wellington - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Wellington - VARAH animal nutrition tonic bottles" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement" title="VARAH Water Soluble Vitamin supplement" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Wellington - VARAH animal nutrition tonic bottles thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/water-soluble-vitamin.webp" alt="VARAH Water Soluble Vitamin supplement thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Wellington</h1>
-                    <p class="vpro-product-subtitle">Complete Nutrition for Healthier Animals</p>
+                    <p class="vpro-product-subtitle">Under the Museum There Are a Hundred and Fifty Fat Cushions of Rubber With a Core of Lead, so That When the Ground Shakes the House Just Sways Along</p>
 
                     <div class="vpro-product-features">
-                        <p>Even well-fed animals can miss out on vitamins, amino acids and trace minerals that their rations do not fully supply. VARAH HEALTHCARE closes these gaps. As a trusted animal nutrition supplements manufacturer in Wellington, we produce multivitamins, liver tonics, water-soluble vitamins and amino acid formulas that support immunity, growth, fertility and overall health in livestock and poultry.</p>
+                        <p>You can go down into the cellar and look through a pane of glass: gray blocks like layer cake, the whole building's sitting on them. Somebody here thought it up. The earth can move by half a yard, and up there the cups stay on the shelf. You can't stop a quake. But you can see to it that not everything breaks. For vets, clinics, rural stores and importers that need an animal nutrition supplements manufacturer in Wellington, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Fills common vitamin and mineral gaps</li>
-                            <li><i class="fas fa-check"></i> Supports immunity and recovery</li>
-                            <li><i class="fas fa-check"></i> Better growth and productivity</li>
-                            <li><i class="fas fa-check"></i> Healthier liver and digestion</li>
+                            <li><i class="fas fa-check"></i> For veterinary clinics, rural stores, co-ops and importers</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
+                            <li><i class="fas fa-check"></i> After calving, lambing, parasites, trucking or a hard winter</li>
+                            <li><i class="fas fa-check"></i> The cups stay on the shelf</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/animal-nutrition-supplements.webp" alt="VARAH animal nutrition tonic bottles" title="VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
+                    <img src="../images/animal-nutrition-supplements.webp" alt="Animal Nutrition Supplements Manufacturer in Wellington - VARAH animal nutrition tonic bottles" title="Animal Nutrition Supplements Manufacturer in Wellington - VARAH animal nutrition tonic bottles" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">In the Cellar Behind Glass</h2>
+                    <p class="vpro-science-desc">It's swaying.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal nutrition supplements manufacturer in Wellington starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Quake</h3>
+                                <p>Illness. That's a matter for the vet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Cushions</h3>
+                                <p>Condition, reserves, calm. Laid beforehand.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Cups</h3>
+                                <p>Milk, lambs, fertility. They ought to survive.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Nutrition Supplements</h2>
+      <h2>Lay,<br>Sway, Check</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Hold the shelf.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Lay</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Build condition before the hard weeks.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Sway</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Support her while the vet's treating.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Check</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Afterwards go over what's been cracked.
         </p>
       </div>
     </div>
@@ -199,16 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Farmers and veterinarians in Wellington increasingly use targeted nutrition to prevent problems instead of treating them later. As an experienced animal nutrition supplements manufacturer in Wellington, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our team also helps you choose the right mix of vitamins, minerals and amino acids for each species, so your product range matches what local farmers and pet owners actually need.</p>
-                <p>Along with our nutrition range, buyers in Wellington can choose our <a href="animal-feed-supplements.php" title="Animal Feed Supplements">animal feed supplements</a> for daily feed improvement and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for young and growing animals that need an extra boost.</p>
+                <h2>What Are They Standing On?</h2>
+                <p>A ewe with twins in a storm in September: whether she gets through was settled in June. An animal nutrition supplements manufacturer in Wellington's market puts cushions first: condition three by scanning, more for multiples, shelter belts, booster vaccines before lambing, feet.</p>
+                <p>If it does shake: sleepy sickness, staggers, milk fever in ewes, facial eczema in autumn with a liver that's burnt out. That's for a vet, straight away. For eczema you prevent with spore counts and zinc given at an exact rate, and zinc in excess is itself a poison, so never two sources at once.</p>
+                <p>Afterwards comes the inspection. What's broken? The liver? Blood, because of barber's pole worm up north? Then by advice and by the label something that helps with rebuilding: energy, vitamins, liver support, iron with proven anaemia. For days, and then look again.</p>
+                <p>Selenium, copper, cobalt: only by test. A vet knows what's been injected already.</p>
+                <p>They're feeds and not remedies. Whether they need registering there the importer asks.</p>
+                <p>It's swaying! The kitchen's got the hiccups. The uncle's standing in the doorway with eleven cups in his arms, he's saving them. Crash. Ten. Crash. The ewe, that's the nephew in a fleece hat, lies down in front of the stove, she's got twins in her and hasn't eaten since yesterday. And you're looking after cups! The grandmother's under the table with the girl, she's got the phone. The vet comes through the rain, that's sweet stuff first, right away, she says, and that's medicine. All night. In the morning the ground's still. Two lambs. She's standing on wobbly legs. Now let's see what's cracked, says the vet, and she goes over her with her hands. So: that bottle, for the energy, ten days, as it says. And next year? The grandmother's sawing up an old tyre. Cushions, she says. Better grass from June, a hedge, a needle before lambing. She puts bits of rubber under the dresser too. The uncle glues ten cups. An engineer had thought out those blocks at his desk, with pads of rubber he'd cut up himself. Many years later he was visiting friends at the other end of the country when the earth began to shake at night. Everybody ran out. He sat on the stairs with his hand on the wall. Come on! they shouted. In a moment, he said. I just want to know if she's nervous.</p>
+                <p>Cushions: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements come after the quake. What have you laid down there?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Wellington</li>
+                    <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
+                    <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
+                    <li><i class="fas fa-check-circle"></i> Suitable for clinic and distributor shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Checked and batch-coded</li>
+                    <li><i class="fas fa-check-circle"></i> Manufactured in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Wellington</h2>
-                <p>We keep ready stock of our most popular nutrition formulas for distributors, veterinary marketing companies, clinics and large farms across Wellington. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal nutrition supplements supplier in Wellington means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our nutrition range works well alongside:</p>
+                <p>What was it, what's been treated, what has she had already this year? An animal nutrition supplements supplier in Wellington goes over the walls with that. Species, weight.</p>
+                <p>Clinics see farms in autumn for scanning and bloods. Animal nutrition supplements for spring could be decided on then, calmly.</p>
+                <p>Dark, cool, dry.</p>
+                <p>In the same cellar:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal nutrition supplements supplier in Wellington, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Clinics might cushion <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Wellington</h2>
-                <p>Animals in many countries face the same hidden nutrient gaps, especially in hot climates and intensive farming. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal nutrition supplements exporter in Wellington for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal nutrition supplements exporter in Wellington keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Oral nutrition products can fall under the same act as veterinary medicines there, or be exempt from registration on conditions. If you need an animal nutrition supplements exporter in Wellington, your importer asks which.</p>
+                <p>Well padded: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Swaying? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which animal nutrition supplements do you produce?</span>
+                        <span>My ewe's stopped eating before lambing. What now?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry.</p>
+                        <p>Ring a vet at once. It may be sleepy sickness or a lack of calcium, and hours count.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the difference between feed and nutrition supplements?</span>
+                        <span>Can I give zinc against facial eczema from your mix?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses.</p>
+                        <p>No. That needs an exact rate and plan. An animal nutrition supplements supplier in Wellington has to send you to a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How long do I support her afterwards?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Wellington, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Wellington, we plan every delivery so your stock reaches you on time.</p>
+                        <p>The days on the label, then have her checked again. Don't just carry on.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you supply clinics?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can nutrition supplements be used during illness or recovery?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply nutrition supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal nutrition supplements exporter in Wellington, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Through an importer. Contact us as an animal nutrition supplements exporter in Wellington.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which animal nutrition supplements do you produce?",
+      "name": "My ewe's stopped eating before lambing. What now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce multivitamins, water-soluble vitamins, liver tonics, amino acid formulas and energy boosters for cattle, goats, sheep, pigs and poultry."
+        "text": "Ring a vet at once. It may be sleepy sickness or a lack of calcium, and hours count."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between feed and nutrition supplements?",
+      "name": "Can I give zinc against facial eczema from your mix?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed provides most of the energy and protein. Nutrition supplements add the vitamins, minerals and amino acids that daily feed often lacks, in small, precise doses."
+        "text": "No. That needs an exact rate and plan. An animal nutrition supplements supplier in Wellington has to send you to a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How long do I support her afterwards?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Wellington, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal nutrition supplements supplier in Wellington, we plan every delivery so your stock reaches you on time."
+        "text": "The days on the label, then have her checked again. Don't just carry on."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you supply clinics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can nutrition supplements be used during illness or recovery?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Vitamins and liver tonics are often used to support recovery alongside treatment. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply nutrition supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal nutrition supplements exporter in Wellington, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Through an importer. Contact us as an animal nutrition supplements exporter in Wellington."
       }
     }
   ]
