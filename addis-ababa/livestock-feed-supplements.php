@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Addis Ababa | Varah";
-  $description = "Livestock feed supplement range from India for Addis Ababa sheep, goat, cattle and fattening farms from Varah Healthcare: rumen, bloat, iron, stress.";
+  $description = "Livestock feed supplement range from India for Addis Ababa sheep, goat, cattle and fattening farms. Varah Healthcare offers rumen and bloat support.";
   $keyword = "Livestock Feed Supplements manufacturer in Addis Ababa,Livestock Feed Supplements supplier in Addis Ababa,Livestock Feed Supplements exporter in Addis Ababa,Third party manufacturing of livestock feed supplements in Addis Ababa,Private label livestock feed supplements in Addis Ababa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Addis Ababa</h1>
-                    <p class="vpro-product-subtitle">A Sheep on the Bus Roof, Enjoying the View</p>
+                    <p class="vpro-product-subtitle">Rumen and Recovery Support for Sheep, Goats, Oxen and Fattening Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>In the week before a great feast the roads into the city fill with sheep: on foot, on shoulders, in car boots and on top of buses, chewing calmly at sixty kilometres an hour. For fatteners, shepherds, cattle keepers, dealers and importers that need a livestock feed supplement manufacturer in Addis Ababa, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Demand for sheep, goats and cattle rises sharply before the major holidays, and many farmers prepare animals over the preceding months. Good results depend on a steady ration change and healthy stock. For fatteners, shepherds, cattle keepers, dealers and importers that need a livestock feed supplement manufacturer in Addis Ababa, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feast-time sheep and cattle fattening</li>
                             <li><i class="fas fa-check"></i> For highland flocks and lowland goats</li>
                             <li><i class="fas fa-check"></i> For teff straw, hay, bran, noug cake and residues</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress groups</li>
+                            <li><i class="fas fa-check"></i> For slow feed changes and short stress periods</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What a Sheep Would Change</h2>
-                    <p class="vpro-science-desc">If asked at the bus station.</p>
+                    <h2 class="vpro-science-title">Stages of a Fattening Period</h2>
+                    <p class="vpro-science-desc">The risks change from month to month.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Seat</h3>
-                                <p>Inside, please, with some shade.</p>
+                                <h3>Arrival</h3>
+                                <p>Rest, water, hay, health check and separation from other stock.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Timing</h3>
-                                <p>Three weeks earlier, to settle in.</p>
+                                <h3>Adaptation</h3>
+                                <p>Slow introduction of bran, cake and grain over two to three weeks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Menu</h3>
-                                <p>Hay first. The grain can wait.</p>
+                                <h3>Finishing</h3>
+                                <p>Steady feeding, regular weighing and close attention to males.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bring Home,<br>Calm Down, Build Up</h2>
+      <h2>Start Slowly<br>and Stay Regular</h2>
       <p>
-        Fat follows peace.
+        Sudden changes cost more than they gain.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bring Home</h3>
+        <h3>Step 1: Roughage First</h3>
         <p>
-          Early, gently and not too many.
+          Keep hay or straw available before concentrate is offered.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Calm Down</h3>
+        <h3>Step 2: Raise in Steps</h3>
         <p>
-          Water, hay, two days without a plan.
+          Add a little concentrate every few days while dung stays firm.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Build Up</h3>
+        <h3>Step 3: Check Weight</h3>
         <p>
-          Bran and cake by the handful.
+          Weigh or tape a few animals every two weeks.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Fattening and Flock Care on the Plateau</h2>
-                <p>A thin highland sheep can turn into a fine one in about three months, if it's not killed with kindness in the first week. A livestock feed supplement manufacturer in Addis Ababa's market may offer yeast, enzymes or herbs that support the rumen through the change. But the change itself has to be slow. Straw and hay remain the floor of the ration. Bran, oilcake and grain are the furniture and are moved in piece by piece.</p>
-                <p>Watch the dung and the chewing. Soft, sour or silent means you've gone too fast. Step back for a few days. The animal will lose nothing but your impatience, and that has no market value.</p>
-                <p>Flocks in the cool wet mountains are plagued by flukes and lungworm, and lowland goats by thirst and ticks. A livestock feed supplement with iron belongs after a diagnosis. Ask the vet for the seasonal plan too, for parasites in this country read the calendar better than most officials.</p>
-                <p>Cattle bound for markets and quarantine yards walk far and travel hard. Rest, water, clean hay, shade and separation by origin are the main things. Watch for fever, sores and coughing, and report them. A support product for stress has a modest place at the edge of the picture.</p>
-                <p>Lush green after the first rains and piles of spilled grain can both cause bloat. If an animal is lively and only slightly round, a labelled mild-use product might do. If it's gasping with a drum for a flank, a vet is needed at once.</p>
-                <p>Print a boarding pass. When buying sheep for fattening tie a card round each neck with name of the seat, date of boarding, weight, and stops. Seat one, roof of the Debre Birhan bus, nineteen kilos, arrived thirsty, no luggage. Every ten days there's a stop. The sheep gets off on to the scale, the conductor writes down kilos, remarks and any complaints about the service. Twenty-two, appetite good. Twenty-two again, conductor frowns, looks at teeth and dung, finds worms. Twenty-five, journey resumed. Passengers who gain nothing at two stops running go to the vet, or else they should be sold and not hoped over. At the terminus, a week before the feast, you add up what every passenger ate and gained. Seat four paid for three others. Seat seven travelled free. Next year you'll know which bus, which market and which seller to look for.</p>
-                <p>For minerals go to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for sick animals to <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for milk to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Give a livestock feed supplement a seat by the window and let hay do the driving. All aboard. Mind the horns.</p>
+                <h2>Safe Feeding for Fattening and Highland Flocks</h2>
+                <p>The first two weeks usually decide whether a fattening group does well. Animals arrive tired, thin and unused to concentrate. A livestock feed supplement manufacturer in Addis Ababa's market should recommend water, hay and rest before any product. Yeast, enzymes or herbs may support the rumen during adaptation, but the speed of the feed change remains the main safeguard.</p>
+                <p>Bran and oilseed cake are valuable parts of the ration, yet they should not replace roughage. Too much concentrate can cause acidosis, soft dung and lameness. Rations high in bran also have more phosphorus than calcium, which raises the risk of urinary stones in male sheep, goats and cattle. Limestone, salt and plenty of water should be included on advice.</p>
+                <p>Highland sheep face liver fluke, lungworm and stomach worms, particularly after wet months. A vet can plan treatment by season and check a dung sample. Iron or liver products can be considered when an animal is recovering from blood loss confirmed by a vet. Giving them before the parasite is controlled will not restore condition.</p>
+                <p>Lowland goats and cattle have other needs. Distance to water, heat, ticks and poor dry-season browse limit growth. Shade at resting points, tick control and a mineral trough near the water place are practical steps. Animals moved to the cool highlands need shelter for the first nights and time to adjust to a new diet.</p>
+                <p>Purchased stock can bring disease into a healthy group. Keep new animals apart, and look for fever, mouth sores, skin lumps, coughing or diarrhoea. Sheep and goat plague and lumpy skin disease must be reported to the animal health service. Vaccination should be arranged with a veterinarian and not delayed until sickness appears.</p>
+                <p>Bloat may follow wet green pasture or access to spilled grain. Mild cases can be supported with a 100 ml bloat product as directed by a vet. An animal with a drum-tight flank and difficult breathing needs immediate professional help. Sheep also need a copper check whenever a new mineral or concentrate is introduced.</p>
+                <p>See <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for balancing straw and bran, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk cows. A livestock feed supplement should cover the period of change and then be withdrawn when animals eat and ruminate normally.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Addis Ababa</h2>
-                <p>Fatteners can count backwards from the feast: ninety days, number of sheep, starting weight, feeds to hand. A livestock feed supplement supplier in Addis Ababa will say what helps in the first fortnight and what's superfluous in the last.</p>
-                <p>Shepherds, tell us altitude and rainy months. A livestock feed supplement for a flock at three thousand metres meets other troubles than one for goats at eight hundred.</p>
-                <p>Buy sealed packs, in amounts for one round of fattening.</p>
-                <p>Fellow passengers:</p>
+                <p>Give the purchase date, planned sale date, number of animals, average weight and available feeds. A livestock feed supplement supplier in Addis Ababa can then discuss a course for the adaptation period.</p>
+                <p>Flocks at high altitude and herds in the lowlands need separate plans. A livestock feed supplement should be selected by feed and health risk, not only by species.</p>
+                <p>Buy enough sealed packs for one fattening round and keep them dry.</p>
+                <p>Products for ruminant farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For the cows behind the gate.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, as labelled.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
                 </div>
-                <p>Fattening groups and dealers could have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack for their season</a>.</p>
+                <p>Dealers can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a fattening range in their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Addis Ababa</h2>
-                <p>Live yeast, enzymes and plant ingredients need checking one by one for registration. If you need a livestock feed supplement exporter in Addis Ababa, give the species, the purpose and the date of the feast.</p>
-                <p>The road is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How did seat seven do? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer examines yeast cultures, enzymes, herbs and target species. Companies that need a livestock feed supplement exporter in Addis Ababa should place enquiries well before the holiday season for which the goods are intended.</p>
+                <p>Production and shipping steps are given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To plan for your next group of animals, <a href="../contact-us.php" title="Contact Us">contact Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Nairobi | Varah";
-  $description = "Dairy cattle feed supplements from India for Nairobi smallholder dairies, cooperatives, vets, agrovets and importers from Varah Healthcare: energy, udder.";
+  $description = "Dairy cattle feed supplements supplier in Nairobi: Varah Healthcare, India, offers energy, calcium, udder and breeding items for farms and cooperatives.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Nairobi,Dairy Cattle Feed Supplements supplier in Nairobi,Dairy Cattle Feed Supplements exporter in Nairobi,Third party manufacturing of dairy cattle feed supplements in Nairobi,Private label dairy cattle feed supplements in Nairobi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Nairobi</h1>
-                    <p class="vpro-product-subtitle">Tea Is Not Made With Milk Here, It Is Boiled in Milk, and It Must Rise Three Times</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Cut-and-Carry and Commercial Dairies</p>
 
                     <div class="vpro-product-features">
-                        <p>Half water, half milk, leaves in it, a mountain of sugar. Now stand by it. It climbs, lift it off, it sinks. It climbs again. After the third time it's the colour of a good saddle and goes in the flask for the entire morning. Without milk that isn't tea, it's an accident. For smallholder dairies, cooperatives, vets, agrovets and importers that need a dairy cattle feed supplements manufacturer in Nairobi, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Much of the milk sold in Nairobi comes from highland families who keep a few cows in stalls and carry every meal to them. Yield depends on the amount of chopped fodder, water and dairy meal that reaches the trough. For smallholder dairies, cooperatives, vets, agrovets and importers that need a dairy cattle feed supplements manufacturer in Nairobi, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For stall-fed cows, cooperatives and larger dairies</li>
                             <li><i class="fas fa-check"></i> For Napier grass, maize stover, silage, hay and dairy meal</li>
                             <li><i class="fas fa-check"></i> For calving, peak milk, breeding and dry months</li>
-                            <li><i class="fas fa-check"></i> Stand by it, or it boils over</li>
+                            <li><i class="fas fa-check"></i> Works beside good fodder, clean water and dairy meal</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Saucepan</h2>
-                    <p class="vpro-science-desc">Lift it now!</p>
+                    <h2 class="vpro-science-title">What Limits Milk in a Zero-Grazing Unit</h2>
+                    <p class="vpro-science-desc">Look at these points before buying a new product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Milk</h3>
-                                <p>What she gives, in litres.</p>
+                                <h3>Water</h3>
+                                <p>A cow in milk needs clean water day and night, not two buckets a day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fire</h3>
-                                <p>What she eats, in kilos.</p>
+                                <h3>Fodder</h3>
+                                <p>Old Napier is tall and bulky, yet low in protein and energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Three Rises</h3>
-                                <p>Calving, peak, in calf again.</p>
+                                <h3>Concentrate</h3>
+                                <p>Equal amounts for every cow waste money and underfeed fresh cows.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Heat,<br>Lift, Pour</h2>
+      <h2>Feed by Stage<br>of Lactation</h2>
       <p>
-        Do not walk away.
+        Each stage has its own priority.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Heat</h3>
+        <h3>Step 1: Before Calving</h3>
         <p>
-          Fill the trough, then add meal.
+          Rest the udder, watch condition and plan minerals with advice.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lift</h3>
+        <h3>Step 2: First 100 Days</h3>
         <p>
-          Ease off when milk falls.
+          Raise concentrate slowly while fodder stays available all day.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pour</h3>
+        <h3>Step 3: Later Lactation</h3>
         <p>
-          Weigh milk and write it down.
+          Reduce meal as milk falls and confirm that the cow is in calf.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Is Standing by the Pot?</h2>
-                <p>Milk that nobody's watching ends up on the stove. A dairy cattle feed supplements manufacturer in Nairobi's market sees cows in stalls who depend on one person for everything: every blade of grass, every bucket. If that person's away on Thursday, there's no Thursday for the cow.</p>
-                <p>Most cows in the highlands could give twice as much with what's already been bought, if they had water day and night and forty or fifty kilos of green fodder, chopped. Napier that's taller than you is bamboo. Cut it at a metre.</p>
-                <p>Dairy meal goes by milk: roughly a kilo for each one and a half to two litres above what the grass covers, and more in the first weeks, with care. Not two kilos flat for everyone all year long.</p>
-                <p>Bypass fat's only for high yielders in a calculated ration. For the others it's minerals, legumes such as desmodium or calliandra, and silage for February.</p>
-                <p>Ticks, East Coast fever, mastitis: vet. Clean towel per cow, strip cup, dip. Our udder product's not an antibiotic, and milk under treatment doesn't go to the cooperative.</p>
-                <p>Make tea, and while you're at it feed the cow. On the stove there's the saucepan, next to it a stool, and whoever's sitting there has to say what's just happening in the stall. It's rising! That's calving, the milk's shooting up. Quick, lift it off. How? With more in the trough, says the mother, half a kilo of meal more every two days, and lots of green. It sinks. Good. Back on. Now the uncle, he's got his phone in his hand. It's rising, uncle! Yes, yes. Tsss, over it goes, brown foam, it stinks. That was week six. She was giving eighteen litres, there was Napier like broomsticks, and at noon the drum was empty, because he thought his brother... And the brother thought he... She gave twelve the next day, and never came back up. Wipe the stove. Third time it's the girl's turn. She doesn't take her eyes off it, not even when someone calls her. It climbs, she lifts it, and in week ten she's on heat, at five in the morning, bellowing, and the girl's seen that as well and it's down in the exercise book. The inseminator comes at ten. That's the third rise. Now pour. In offices in town there's a tea lady, and at ten and four everything stops when she comes with her trolley. Contracts worth millions have to wait. Nobody's ever complained.</p>
-                <p>The day of birth's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and calliandra and hay at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the pinch of ginger. Who's by the pot on Thursday?</p>
+                <h2>Getting More From Stall-Fed Cows</h2>
+                <p>A stalled cow cannot walk to better grass or to a stream. A dairy cattle feed supplements manufacturer in Nairobi's market has to consider what is carried to her each day before suggesting a powder. A medium or large crossbred cow may need forty to fifty kilos or more of fresh green fodder daily, chopped and spread over several feeds, with some left in the trough overnight.</p>
+                <p>Napier is best cut at about one metre, while leaves still make up much of the plant. Taller stems fill the rumen without feeding the cow well. Legumes such as desmodium, calliandra or lucerne add protein and can reduce the need for bought concentrate. Maize silage made after the long rains helps to cover the dry weeks early in the year.</p>
+                <p>Dairy meal should follow milk production. A common guide in the highlands is about one kilo for every one and a half to two litres above the milk that forage alone supports. Increase it gradually after calving and divide it between milkings. Large sudden amounts can upset the rumen, reduce butterfat and lead to sore feet.</p>
+                <p>Bypass fat has a place in a calculated ration for high-yielding cows, usually during early lactation. A cow giving eight or ten litres will normally gain more from better fodder, water and minerals. An extension officer or animal nutritionist can compare the cost of each option before the farmer decides.</p>
+                <p>Udder health depends on clean hands, a separate cloth for each cow, a strip cup and teat dipping after milking. Clots, swelling or watery milk should be examined by a veterinarian. The udder item in our range is a feed supplement only and is not a treatment for mastitis. Milk from cows under medicine must be kept back for the full withdrawal period.</p>
+                <p>Heat detection is a frequent weak point when one person looks after the cows alongside other work. Early morning and late evening checks, written dates and quick contact with the inseminator shorten the gap between calvings. A cow that does not return to heat may be thin, short of minerals or unwell, so the reason should be found first.</p>
+                <p>The calving period is covered under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, daily minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and rumen support under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Used at the right stage, dairy cattle feed supplements can support a feeding plan that is already based on enough forage.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to one cow or two hundred</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Nairobi</h2>
-                <p>Morning and evening litres, calving date, armfuls of grass, kilos of meal: write that to a dairy cattle feed supplements supplier in Nairobi, straight from the exercise book.</p>
-                <p>Cooperatives can deduct goods from the milk money. Dairy cattle feed supplements they hand out should come with a word from the extension officer.</p>
-                <p>One-kilo packs, with the dose for one cow.</p>
-                <p>Also in the flask:</p>
+                <p>Please share the milk per cow, calving dates, type of fodder and kilos of dairy meal fed. A dairy cattle feed supplements supplier in Nairobi can use these figures to separate real gaps from guesses.</p>
+                <p>Cooperatives that sell inputs against milk payments can add a short feeding note. Dairy cattle feed supplements are used more accurately when members receive a scoop and a written dose.</p>
+                <p>Close powder bags after each use and store liquids in the shade.</p>
+                <p>Items often planned together:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Cooperatives may have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own name</a>.</p>
+                <p>Cooperatives can also arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">dairy products under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Nairobi</h2>
-                <p>Standards, registration and permit are the importer's work. If you need a dairy cattle feed supplements exporter in Nairobi, pool orders so that a full container comes about.</p>
-                <p>The next cup's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did it boil over? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Importers may combine the needs of several cooperatives in one shipment. If you need a dairy cattle feed supplements exporter in Nairobi, provide the combined quantity and the pack sizes that members prefer.</p>
+                <p>Documents and packing are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Share your herd details with us. <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much dairy meal should my cow get?</span>
+                        <span>How much dairy meal should a cow receive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By milk, about a kilo per one and a half to two litres above what forage covers, raised slowly. Ask your extension officer.</p>
+                        <p>A common guide is one kilo per one and a half to two litres above what forage supports, raised slowly. An extension officer can adjust it.</p>
                     </div>
                 </div>
 
@@ -278,21 +278,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is bypass fat for a cow with ten litres?</span>
+                        <span>Does a cow giving ten litres need bypass fat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly ever. A dairy cattle feed supplements supplier in Nairobi should point to fodder, water and minerals first.</p>
+                        <p>Usually not. A dairy cattle feed supplements supplier in Nairobi should look at fodder, water and minerals first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply cooperatives?</span>
+                        <span>Do you supply dairy cooperatives?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through an importer. Contact us as a dairy cattle feed supplements exporter in Nairobi with members and cows.</p>
+                        <p>Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Nairobi with the number of members and cows.</p>
                     </div>
                 </div>
             </div>
@@ -307,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much dairy meal should my cow get?",
+      "name": "How much dairy meal should a cow receive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By milk, about a kilo per one and a half to two litres above what forage covers, raised slowly. Ask your extension officer."
+        "text": "A common guide is one kilo per one and a half to two litres above what forage supports, raised slowly. An extension officer can adjust it."
       }
     },
     {
@@ -323,18 +323,18 @@
     },
     {
       "@type": "Question",
-      "name": "Is bypass fat for a cow with ten litres?",
+      "name": "Does a cow giving ten litres need bypass fat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly ever. A dairy cattle feed supplements supplier in Nairobi should point to fodder, water and minerals first."
+        "text": "Usually not. A dairy cattle feed supplements supplier in Nairobi should look at fodder, water and minerals first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply cooperatives?",
+      "name": "Do you supply dairy cooperatives?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through an importer. Contact us as a dairy cattle feed supplements exporter in Nairobi with members and cows."
+        "text": "Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Nairobi with the number of members and cows."
       }
     }
   ]

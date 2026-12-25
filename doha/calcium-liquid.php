@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Doha | Varah Healthcare";
-  $description = "Calcium liquid from India for Doha dairy farms, vets, layer farms, pharmacies and importers from Varah Healthcare: Calcium Gold and Xtrapower with D3.";
+  $description = "Calcium liquid from India for Doha dairy farms, vets, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Doha,Calcium Liquid supplier in Doha,Calcium Liquid exporter in Doha,Third party manufacturing of calcium liquid in Doha,Private label calcium liquid in Doha";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Doha</h1>
-                    <p class="vpro-product-subtitle">The Tide Goes Out and Leaves a White Edge of Salt</p>
+                    <p class="vpro-product-subtitle">Oral Calcium Support at Calving, With Separate Directions for Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Where the desert runs down into the sea at Khor Al Adaid, the water comes in twice a day and leaves again. For an hour the channel is deep, then you can walk through it. Anyone who drives through needs to know the timetable. For dairies, vets, layer farms, pharmacies and importers that need a calcium liquid manufacturer in Doha, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Calcium demand rises sharply when milk production begins. Most cows adjust, but older, high-yielding or previously affected animals may need a prepared plan. For dairies, vets, layer farms, pharmacies and importers that need a calcium liquid manufacturer in Doha, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For fresh cows on the vet's risk list</li>
-                            <li><i class="fas fa-check"></i> For layers by label, after lime and cooling</li>
+                            <li><i class="fas fa-check"></i> For layers by label, after limestone and cooling checks</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A crossing at the right hour, nothing more</li>
+                            <li><i class="fas fa-check"></i> Oral use only in animals that can swallow</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Timetable</h2>
-                    <p class="vpro-science-desc">Watch the water.</p>
+                    <h2 class="vpro-science-title">Calcium Before, During and After Calving</h2>
+                    <p class="vpro-science-desc">The need changes within days.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>High Tide</h3>
-                                <p>Late dry period. All is calm.</p>
+                                <h3>Late Dry Period</h3>
+                                <p>Avoid unnecessary calcium and follow the close-up ration.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ebb</h3>
-                                <p>Calving. Blood calcium drops.</p>
+                                <h3>Day of Calving</h3>
+                                <p>Blood calcium falls, and at-risk cows need observation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Flood</h3>
-                                <p>Two days on, it is back.</p>
+                                <h3>Following Two Days</h3>
+                                <p>Appetite, standing and milk intake show how well she recovers.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wait,<br>Cross, Park</h2>
+      <h2>List, Watch<br>and Respond</h2>
       <p>
-        Low gear.
+        Prepare before the first cow calves.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wait</h3>
+        <h3>Step 1: List</h3>
         <p>
-          No calcium weeks beforehand.
+          Ask the veterinarian to mark cows with a higher risk.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Cross</h3>
+        <h3>Step 2: Watch</h3>
         <p>
-          At calving, for the marked cow.
+          Check standing, swallowing, ear temperature and appetite.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Park</h3>
+        <h3>Step 3: Respond</h3>
         <p>
-          Bottle away, cow at the hay.
+          Use the label dose or call for treatment without delay.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Knowing the Tide</h2>
-                <p>At calving the calcium in the blood falls. In most cows it's back within two days without anyone noticing. In a third-calver with forty litres it can fall so far that she can't stand. A calcium liquid manufacturer in Doha's market is concerned with this one low tide in these particular cows, and you can plan for it as you'd plan for the sea.</p>
-                <p>In large barns there's a fixed scheme by the vet: dry cow ration with the minerals balanced, a risk list, oral product at calving for standing cows, blood samples from a few of them. A small herd needs the same in short form. Which one had it last year?</p>
-                <p>If she's lying with cold ears, not getting up, head turned to her flank, it's a job for the vet, at any hour. Don't drench. In heat, get her shade, a fan and wet cloths at once, since a cow on hot ground overheats rapidly.</p>
-                <p>Layers in the hot months eat less, pant, and lose what's needed for the shell. Cold water, cooling pads, feeding at night, coarse limestone. If the hens are named on the label, the liquid may help for some days. Calcium Gold offers 6000 mg per 100 ml, Calcium Xtrapower 3000 mg.</p>
-                <p>Also in the bottle are D3, B12, phosphorus, Shatavari and Jivanti. So check with the total ration that vitamin D isn't doubled up.</p>
-                <p>Read the tide. With a stick you draw a long line in the sand, that's time, and across it you mark today in the middle. To the left lie the weeks before calving, to the right those after it. Now a volunteer's the water. They walk along the line and bend their knees as they feel the calcium's going: three weeks before, upright. One week before, still upright. On the day, down, down, almost sitting, and by the second day after it slowly up again. Do that a few times until it's fluent. Then the others get a cup each and have to place it on the line where they'd give calcium. The keen ones put it three weeks ahead. Look at the water: standing upright there, and who needs a drink at high tide? Worse, it goes lazy, and on the day it'll sink even deeper. Take that cup away. Some place it a week later. Too late, the flood's back, you're only making the sand wet. One single cup's standing right beside the day itself. That's it. Finally, ask the water which cows it's been acting. If the answer's all of them, send it off to fetch the risk list. Then wipe the line away with your foot, or wait. The sea does that too, twice a day, and it's free.</p>
-                <p>What follows is <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. One cup of calcium liquid, by the day itself. The water's rising. Drive on!</p>
+                <h2>Using Calcium at the Right Time</h2>
+                <p>Calcium given weeks before calving can work against the cow. A calcium liquid manufacturer in Doha's market should explain that her body needs to activate its own supply from bone and intestine. A suitable close-up diet encourages this process. Rich mineral mixes and calcium drenches during the dry period may delay it, unless a nutritionist has planned a specific programme.</p>
+                <p>The risk list should include cows from their third lactation, high producers, overconditioned cows and those that had milk fever before. A small herd can write the names on one card. Larger farms may take blood samples from selected fresh cows to see whether the transition diet needs adjustment. The veterinarian interprets these results. Keep the card where evening and weekend staff can see it.</p>
+                <p>A cow that stands and swallows may receive an oral product in line with its directions. Give it slowly, keep the head in a natural position and pause if she coughs. Record the time and amount. Oral calcium supports prevention in selected cows. It is not a treatment for a cow already lying down with cold ears.</p>
+                <p>A down cow in extreme heat is in double danger. Call the veterinarian, prop her on her breastbone and provide shade, a fan and wet cloths. Move her from a hot surface only if this can be done safely. Pour nothing into her mouth, because fluid can enter the lungs when swallowing is poor.</p>
+                <p>In laying flocks, high temperatures lower feed intake and disturb shell formation. Look at house climate, cool water, limestone particle size, vitamin D3, bird age and disease. A liquid can be considered for a limited time when hens appear on the label. It should not hide a cooling fault that continues throughout summer.</p>
+                <p>Calcium Gold supplies 6000 mg calcium in 100 ml. Calcium Xtrapower supplies 3000 mg in the same volume. The formulas also contain vitamin D3, B12, phosphorus, Shatavari and Jivanti. Count vitamin D from all sources before use and let the importer review herbs, claims and Arabic directions.</p>
+                <p>Transition feeding is covered at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, daily minerals at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and shells at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is most helpful when the animal, the time and the dose have been chosen in advance.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Doha</h2>
-                <p>For a quotation a calcium liquid supplier in Doha needs calvings per month, risk share, the vet's scheme and storage temperature.</p>
-                <p>Layer farms add bird numbers, age, water use and what the shells looked like in winter. Calcium liquid shouldn't have to pay for a broken cooler.</p>
-                <p>Keep bottles in a cooled room, not in the pick-up.</p>
-                <p>At high tide:</p>
+                <p>Tell us how many cows calve each month and how many are normally at risk. A calcium liquid supplier in Doha can estimate volume from that number and the label directions.</p>
+                <p>Layer farms should add bird count, age, shed temperature and water use. Calcium liquid for poultry and for cattle must never be exchanged because the directions differ.</p>
+                <p>Store it indoors and avoid leaving bottles in vehicles.</p>
+                <p>Products for cows and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Pharmacies can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles carrying their brand</a>.</p>
+                <p>Pharmacies can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Doha</h2>
-                <p>Species, strength, herbs and Arabic label go to the importer to be checked. If you need a calcium liquid exporter in Doha, tell us cow or hen first.</p>
-                <p>More awaits on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where did your cup stand? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Before shipping a liquid, both sides should agree on caps, cartons, temperature and season. If you need a calcium liquid exporter in Doha, state clearly whether the enquiry is for cattle or layers.</p>
+                <p>Packing information is available on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you have a calving list? <a href="../contact-us.php" title="Contact Us">Discuss it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Cooling and coarse lime matter more, and the label limits the days. Contact us as a calcium liquid exporter in Doha for the rate.</p>
+                        <p>No. Cooling and coarse limestone matter more, and the label limits the days. Contact us as a calcium liquid exporter in Doha for the directions.</p>
                     </div>
                 </div>
             </div>
@@ -346,7 +346,7 @@
       "name": "Do hens need it all summer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Cooling and coarse lime matter more, and the label limits the days. Contact us as a calcium liquid exporter in Doha for the rate."
+        "text": "No. Cooling and coarse limestone matter more, and the label limits the days. Contact us as a calcium liquid exporter in Doha for the directions."
       }
     }
   ]

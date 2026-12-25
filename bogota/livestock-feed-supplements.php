@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Bogotá | Varah";
-  $description = "Livestock feed supplement range from India for Bogotá traders, beef ranches, sheep and goat farms and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range for Bogotá dealers serving cattle, sheep and goat farms: rumen, bloat, iron and stress support by Varah Healthcare.";
   $keyword = "Livestock Feed Supplements manufacturer in Bogota,Livestock Feed Supplements supplier in Bogota,Livestock Feed Supplements exporter in Bogota,Third party manufacturing of livestock feed supplements in Bogota,Private label livestock feed supplements in Bogota";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Bogotá</h1>
-                    <p class="vpro-product-subtitle">On the Plains They Sing to the Cattle at Dusk</p>
+                    <p class="vpro-product-subtitle">Rumen and Transport Support for Plains Cattle, Highland Sheep and Dry-Zone Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>A rider goes ahead, another behind, and the first one sings a long, sad line until the herd falls into step. It is not a performance. A herd that hears a familiar voice does not run at night. For ranches, sheep and goat farms, traders and importers that need a livestock feed supplement manufacturer in Bogotá, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>From Bogotá, livestock businesses reach the plains of Meta and Casanare, the Magdalena valley, Boyacá and Santander. The change in altitude is matched by a change in grass, parasites and working methods. For cattle, sheep and goat farms, vets, dealers and importers that need a livestock feed supplement manufacturer in Bogotá, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For Brahman and crossbreds, sheep and goats</li>
+                            <li><i class="fas fa-check"></i> For Brahman and crossbred cattle, sheep and goats</li>
                             <li><i class="fas fa-check"></i> For Brachiaria, savanna grass, sugar cane and silage</li>
-                            <li><i class="fas fa-check"></i> For floods, dry months, long drives and trucks</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For dry months, floods, weaning and long transport</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Songs for a Herd</h2>
-                    <p class="vpro-science-desc">Low, slow and repeated.</p>
+                    <h2 class="vpro-science-title">Regional Feeding Challenges</h2>
+                    <p class="vpro-science-desc">The main limit is not the same everywhere.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Morning Song</h3>
-                                <p>Where the good grass is.</p>
+                                <h3>Plains in the Dry Season</h3>
+                                <p>Mature grass is low in protein, and distance to water increases.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>River Song</h3>
-                                <p>Everyone across, no hurry.</p>
+                                <h3>Plains in the Rains</h3>
+                                <p>Flooding, insects and foot problems reduce grazing time.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Night Song</h3>
-                                <p>Nothing is wrong. Lie down.</p>
+                                <h3>Dry Goat Country</h3>
+                                <p>Shrubs vary in quality, and animals may walk far for feed.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sing,<br>Ride, Count</h2>
+      <h2>Prepare Before<br>the Season Turns</h2>
       <p>
-        Off key is allowed.
+        Late action is expensive in remote areas.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sing</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Calm handling costs nothing.
+          Store forage and supplements while roads are passable.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ride</h3>
+        <h3>Step 2: Move</h3>
         <p>
-          See every group each week.
+          Bring herds to suitable pasture and water in calm stages.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Count</h3>
+        <h3>Step 3: Monitor</h3>
         <p>
-          Heads, calves and empty cows.
+          Follow body condition, dung, feet and trough consumption.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>From Flooded Plain to Dry Savanna</h2>
-                <p>Six months of water, six months of dust: the plains don't do things by halves. A livestock feed supplement manufacturer in Bogotá's market should know in which month a customer's asking. In the wet there's grass that contains more water than food. In the dry there's straw on the stem, with hardly any protein. A rumen product helps in the latter case only if some protein comes too, from legumes, meal or urea under an adviser's supervision.</p>
-                <p>Urea is useful and deadly. Never dissolve it by feel, never let hungry animals at it, keep it out of the rain. If you're not certain, leave it alone.</p>
-                <p>Young Brachiaria can cause photosensitivity in calves and sheep: swollen ears, peeling skin, liver trouble. Shade, a different pasture, and a vet. Herbs for the liver can't undo that spore toxin.</p>
-                <p>Before long drives and lorries: rest, water, no sticks, no dogs. An animal that arrives quiet weighs more. Stress products by label can support, the driver's still more important.</p>
-                <p>Ticks, flies, worms, foot-and-mouth vaccination: that's a calendar and not a product. On clover up in the cold country bloat's added to it. An animal in distress needs a vet at once, for mild cases the label on our 100 ml bottle applies.</p>
-                <p>Learn a song. Choose something with few notes, about the river, say, or about a woman who didn't write, and sing it every evening when you put salt in the trough. Always the same one, at the same spot, at the same time. In the first week they'll look at you as anyone would. In the second an old cow comes at the first verse, since she's worked out that salt follows. In the third the whole lot are walking, in single file, without a horse, without a whip. Now you can do things that used to take three men and half a day: count, look at navels, pull out one with a limp, move them across to the next pasture. Keep a record for a month of how long the round-up takes and how many get hurt. Then calculate what four hours less running, twice a week, means in kilos. It'd be a very good product, if one could bottle it. The melody needn't be good. A neighbour who heard it asked if somebody had died. The cows, though, have lain down, all facing the same way, and are chewing. They request an encore.</p>
-                <p>Minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak animals at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, dairy cows at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can join in the chorus. It should learn the song first.</p>
+                <h2>Feeding Livestock Beyond the Capital</h2>
+                <p>A herd in Casanare may stand in floodwater for part of the year and search for green feed a few months later. A livestock feed supplement manufacturer in Bogotá's market must know which season is being planned. During the dry period, protein and digestible forage usually need attention first. In the rains, access, foot health and safe storage become more important.</p>
+                <p>Urea supplements are used with mature forage, but a mixing error can kill cattle within hours. Animals need gradual adaptation, sufficient roughage and full access to clean water. Rain must not dissolve urea in the trough. An experienced adviser has to calculate and supervise it. Our rumen products must not be used as a base for home-made urea licks.</p>
+                <p>Sugar cane provides energy but little protein or mineral. Chop it fresh and combine it with a balanced source of protein, sulphur and minerals. Large amounts of easily fermented feed can upset the rumen. Farmers should introduce it slowly and look at dung, intake and body condition instead of judging the ration by sweetness.</p>
+                <p>Photosensitivity may occur on some Brachiaria pastures. Calves can develop swelling, damaged skin and avoidance of sunlight after their liver is affected. Move them to shade and another feed, then call the vet. A liver supplement alone is not enough while the animals stay on the same pasture.</p>
+                <p>Transport from the plains to a market or feedlot can cross high mountains. Animals should be fit, watered and loaded at the correct density. Rest and long forage are required after arrival. Stress products may be considered under the label, but lameness, laboured breathing and exhaustion require examination.</p>
+                <p>Sheep in highland areas may need fluke control, and goats in Santander need protection from sudden changes to grain. Check copper for sheep before using any mineral. For bloat, keep hungry animals away from young legumes. Our 100 ml product is for suitable mild cases. Severe swelling calls for immediate veterinary action.</p>
+                <p>Everyday needs are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Recovering animals may require <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and milking herds can use <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement works alongside forage reserves, water planning and calm handling.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Bogotá</h2>
-                <p>Ranches ought to tell a livestock feed supplement supplier in Bogotá the pasture, month, stocking rate and distance to water. Water comes last in most letters, and first in our reply.</p>
-                <p>Traders can divide the year into two orders. A livestock feed supplement for the dry season must be in the shed before the last ferry.</p>
-                <p>For sheep and goats ask separately, since cattle labels don't always include them.</p>
-                <p>Other verses:</p>
+                <p>A livestock feed supplement supplier in Bogotá needs the region, altitude, season, pasture, species and animal number. For urea or cane rations, attach the plan prepared by your nutrition adviser.</p>
+                <p>Remote cattle farms may prefer sacks that can be carried by hand from a boat or vehicle. A livestock feed supplement should arrive in a size that can be used before moisture enters.</p>
+                <p>Protect troughs from rain and check them after strong winds.</p>
+                <p>More products for grazing animals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Regional traders can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ranch pack of their own</a>.</p>
+                <p>Cattle groups can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a regional product under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Bogotá</h2>
-                <p>Yeasts, enzymes and herbs have to be cleared by the importer one at a time. If you need a livestock feed supplement exporter in Bogotá, say plains, coast or highlands, then the species.</p>
-                <p>More at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What is the song about? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast and enzymes should be assessed for storage in warm country as well as on the plateau. If you require a livestock feed supplement exporter in Bogotá, ask for temperature directions and expiry data before ordering.</p>
+                <p>The import sequence is discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Planning for the dry season? <a href="../contact-us.php" title="Contact Us">Share your region and herd size</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do calves peel on Brachiaria?</span>
+                        <span>Why do some calves lose skin on Brachiaria pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A fungal toxin on some pastures can damage the liver and cause photosensitivity. Give shade, move them and call a vet.</p>
+                        <p>Substances linked with some pastures can injure the liver and cause photosensitivity. Provide shade, change the pasture and call a vet.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does calm handling really pay?</span>
+                        <span>Does calm handling influence production?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through fewer injuries and less weight loss. Contact us as a livestock feed supplement exporter in Bogotá about stress support beside it.</p>
+                        <p>Yes, through fewer injuries and better intake. Contact us as a livestock feed supplement exporter in Bogotá for suitable transport support.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do calves peel on Brachiaria?",
+      "name": "Why do some calves lose skin on Brachiaria pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A fungal toxin on some pastures can damage the liver and cause photosensitivity. Give shade, move them and call a vet."
+        "text": "Substances linked with some pastures can injure the liver and cause photosensitivity. Provide shade, change the pasture and call a vet."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "Does calm handling really pay?",
+      "name": "Does calm handling influence production?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through fewer injuries and less weight loss. Contact us as a livestock feed supplement exporter in Bogotá about stress support beside it."
+        "text": "Yes, through fewer injuries and better intake. Contact us as a livestock feed supplement exporter in Bogotá for suitable transport support."
       }
     }
   ]

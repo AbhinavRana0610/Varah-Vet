@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Dakar | Varah Healthcare";
-  $description = "Mineral mixture from India for Dakar cattle, goat and sheep keepers, dairies, pharmacies and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture for Dakar cooperatives, dairies and cattle, goat and sheep keepers from Varah Healthcare, India: calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Dakar,Mineral Mixture supplier in Dakar,Mineral Mixture exporter in Dakar,Third party manufacturing of mineral mixture in Dakar,Private label mineral mixture in Dakar";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,10 +74,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Dakar</h1>
-                    <p class="vpro-product-subtitle">A Pink Lake, White Mounds of Salt, and Shea Butter on the Skin</p>
+                    <p class="vpro-product-subtitle">Measured Minerals for Sahel Herds, Dairy Cows, Goats and Selected Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>At Lac Rose men stand up to their chests in the water, scrape salt off the bottom and pile it into boats. In some months the lake glows like a strawberry drink. There is salt here for generations. There is hardly any phosphorus. For cattle, goat and sheep keepers, dairies, pharmacies and importers that need a mineral mixture manufacturer in Dakar, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Sandy Sahel soils often produce forage with too little phosphorus, while city dairies may use mineral-rich concentrates and haulms. The correct mineral plan depends on the whole ration. For farms, cooperatives, pharmacies and importers that need a mineral mixture manufacturer in Dakar, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For zebu, dairy cows, goats, calves and checked sheep</li>
                             <li><i class="fas fa-check"></i> For Sahel grass, groundnut hay, millet stalks and bran</li>
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the Lake Gives</h2>
-                    <p class="vpro-science-desc">And what it does not.</p>
+                    <h2 class="vpro-science-title">Minerals in Common Local Feeds</h2>
+                    <p class="vpro-science-desc">A calculation should include every source.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Salt</h3>
-                                <p>As much as you like. Cheap.</p>
+                                <h3>Dry Sahel Grass</h3>
+                                <p>Usually low in phosphorus and protein, especially late in the season.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Calcium</h3>
-                                <p>From shells, for hens.</p>
+                                <h3>Groundnut Haulms</h3>
+                                <p>Provide more calcium and make a valuable dry-season roughage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Phosphorus, Zinc</h3>
-                                <p>The mounds are silent.</p>
+                                <h3>Cereal Bran</h3>
+                                <p>Contains much phosphorus and little calcium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Scrape,<br>Pile, Weigh</h2>
+      <h2>Plan the Daily<br>Mineral Supply</h2>
       <p>
-        Butter your skin first.
+        Measure actual intake after the first week.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Scrape</h3>
+        <h3>Step 1: Assess</h3>
         <p>
-          Collect facts about the feed.
+          List forage, bran, salt and concentrates for each group.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pile</h3>
+        <h3>Step 2: Balance</h3>
         <p>
-          What is plentiful, what is short?
+          Compare total minerals with animal needs and copper limits.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Weigh</h3>
+        <h3>Step 3: Distribute</h3>
         <p>
-          The missing part, daily.
+          Give the daily portion in feed at a regular stop.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Salt Is Only Half the Story</h2>
-                <p>In the Sahel bone chewing's called pica, and botulism kills whole herds as a result of it. The reason behind it is phosphorus, of which the sandy soils contain too little. A mineral mixture manufacturer in Dakar's market can help close this gap together with a vaccination plan and the collecting of old bones. Salt from the lake belongs with it, as a carrier and because it tastes good. But on its own it only makes them thirsty.</p>
-                <p>Ours has per kilogram 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, as well as vitamins and lactobacillus. General daily amounts are 40 to 50 grams for a cow, 20 to 25 for a calf, goat or sheep. A yard with three goats will get by for a couple of weeks with one kilo. For a herd of eighty it's a question of money and transport: start with the cows in calf and the ones in milk.</p>
-                <p>On transhumance blocks are more practical than powder. We supply powder, so make it clear with your adviser how it'll be given, in bran in the evening at the well for example.</p>
-                <p>Groundnut hay's rich in calcium, bran in phosphorus. City dairies which feed both, plus concentrate, may already be covered. Calculate.</p>
-                <p>Copper check for sheep, above all for expensive rams. No bones from the bush, no eggshell powder as a miracle cure, no hens.</p>
-                <p>Row out on to the lake. A plastic tub's the boat, and it's standing on a pink cloth. Two people get in, two stay on the bank with scales. The ones in the boat bring up whatever they can scrape together at home: salt, a whole bucketful. Ash. A handful of bran. Groundnut hay. The bank calls out what's in each of them. Salt, sodium! On the pile. Hay, calcium, some! On the pile. Bran, phosphorus, but how much are they getting? A handful for four goats. The scales laugh. A small pile, very small. And zinc? They dive. They really do dive, in the cloth, and come up with nothing except a sandal. So now there are three mounds, one as tall as a child, one like a cap, one like a thimble, and where the fourth ought to be there's a sandal. You don't need to have studied to see it. The agent, who's been cleaning his glasses, says: twenty grams to each goat, in the bran, in the evening, and that evens it out. They weigh. It's not even a mound. It's what stays on your hand after you've been digging salt all day. The next evening the goats eat their bran and lick the dish as if they'd waited years for it. They may have.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for rams and herds <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for thin ones <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Give mineral mixture with a pinch of the lake, each evening. Whose sandal is this?</p>
+                <h2>Mineral Nutrition From Dakar to the Ferlo</h2>
+                <p>Cattle that chew bones may be showing a phosphorus shortage. The habit is dangerous because bones from dead animals can carry botulism toxin. A mineral mixture manufacturer in Dakar's market should connect mineral supply with veterinary diagnosis, removal of old bones and vaccination advice. Minerals alone cannot protect a herd that continues to eat contaminated material.</p>
+                <p>The declared composition of our product is 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. General daily guidance is 40 to 50 grams for adult cattle and 20 to 25 grams for calves, sheep and goats. The final amount depends on forage, milk yield, stage of pregnancy and other mineral sources.</p>
+                <p>Lake or sea salt supplies sodium and chloride. It can encourage animals to eat a mixed mineral, but salt by itself does not correct phosphorus or zinc shortage. Provide enough clean water whenever salt is used. Do not mix large extra amounts into a finished product, since this changes intake and may lead to an incorrect dose.</p>
+                <p>Moving herds need a practical method. Our product is a powder, so it can be mixed with a small amount of bran at boreholes or evening stops. Give weaker cows enough trough space and place the feed out of the wind. If the full herd cannot be covered, pregnant and milking cows should be discussed first with a livestock agent.</p>
+                <p>Peri-urban dairies should avoid adding the same minerals several times. Concentrate, groundnut haulms and a premix may already supply enough calcium. Dry cows close to calving often need a different plan from cows in milk, as calcium-rich mineral is frequently unsuitable for them at that stage. An adviser can compare all labels and calculate the total before another bag is purchased.</p>
+                <p>Every sheep ration requires a copper review. Valuable Ladoum rams should not receive a general cattle mineral without checking composition and other feeds. Male animals on bran-rich diets also need correct calcium and phosphorus levels to reduce urinary stone risk. This ruminant product must not be used for poultry, which need a complete feed with their own mineral levels.</p>
+                <p>Continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for fattening, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk production and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery. Mineral mixture gives useful results when daily intake is known and the larger ration has been corrected.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For sandy soils and long dry seasons</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Dakar</h2>
-                <p>Which animals, which hay, what bran, what water, and on foot or in a yard? A mineral mixture supplier in Dakar can turn this into days per bag.</p>
-                <p>Pharmacies may sell the kilo pack with a spoon holding twenty grams. Mineral mixture that's measured with a coffee cup's gone in a week.</p>
-                <p>Projects should put bone collection and vaccination in the same plan.</p>
-                <p>More mounds:</p>
+                <p>Useful information includes grazing area, water points, animal groups and present salt or concentrate. A mineral mixture supplier in Dakar can estimate monthly quantity from these details.</p>
+                <p>Families with a few goats may choose a small pack, while organised herds can use larger bags. Mineral mixture should be stored in a dry place and closed after each daily measure.</p>
+                <p>Mark one scoop after weighing the correct amount for each species.</p>
+                <p>Compare the rest of the livestock and poultry range:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Associations can look into <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack of their own</a>.</p>
+                <p>Cooperatives can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">mineral packs with their own French label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Dakar</h2>
-                <p>Live bacteria, minerals, species and French details are checked by the importer. If you need a mineral mixture exporter in Dakar, tell us yard, herd or dairy.</p>
-                <p>The boat goes on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How big was your fourth mound? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should review phosphorus source, vitamins, lactobacillus and species directions. If you need a mineral mixture exporter in Dakar, request the complete specification before planning delivery to the regions.</p>
+                <p>Packing and shipping information is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For help with monthly quantities, <a href="../contact-us.php" title="Contact Us">share your herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

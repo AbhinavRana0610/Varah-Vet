@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Tbilisi | Varah Healthcare";
-  $description = "Mineral mixture from India for Tbilisi dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture for Tbilisi importers, feed mills and cattle, sheep and goat farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Tbilisi,Mineral Mixture supplier in Tbilisi,Mineral Mixture exporter in Tbilisi,Third party manufacturing of mineral mixture in Tbilisi,Private label mineral mixture in Tbilisi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Tbilisi</h1>
-                    <p class="vpro-product-subtitle">In the Old Lemonade Shop There Are Glass Cones Full of Syrup, Green, Yellow, Brown, a Dash in the Glass, a Jet of Bubbles on Top, and Nobody Knows How Much a Dash Is</p>
+                    <p class="vpro-product-subtitle">Accurate Daily Minerals for Hay, Maize Stalks, Bran, Lucerne and Grazing</p>
 
                     <div class="vpro-product-features">
-                        <p>Marble, brass taps, a lady with a paper cap. Tarragon, please. She doesn't even look, a quarter turn of her wrist, zip, two fingers of green, then pssst. It foams up to the rim and not one drop over. Without the dash it's water that's pricking you. With three of them your teeth stick together. She's been doing it for thirty-eight years. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Tbilisi, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Winter rations in Georgia are often built from whatever a farm has available: mountain hay, maize stalks, bran, lucerne or cereal straw. Their minerals differ widely, so the same handful does not suit every animal. For farms, feed mills, vets and importers that need a mineral mixture manufacturer in Tbilisi, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For mountain hay, maize stalks, bran, lucerne, stubble and pasture</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A dash, but the right one</li>
+                            <li><i class="fas fa-check"></i> A weighed daily amount for each group</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Marble Counter</h2>
-                    <p class="vpro-science-desc">Tarragon, please.</p>
+                    <h2 class="vpro-science-title">Mineral Strengths and Gaps in Local Feeds</h2>
+                    <p class="vpro-science-desc">Forage type gives the first clue, and testing gives the figure.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bubbles</h3>
-                                <p>Fodder and water. Without them it's just syrup.</p>
+                                <h3>Maize Stalks</h3>
+                                <p>Usually poor in several minerals and also low in protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Glass Cones</h3>
-                                <p>Calcium, phosphorus, zinc. Each on its own.</p>
+                                <h3>Bran</h3>
+                                <p>Plenty of phosphorus with very little calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wrist</h3>
-                                <p>The dose. Measured until you've got it.</p>
+                                <h3>Mature Hay</h3>
+                                <p>Phosphorus, sodium and some trace elements may be low.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Choose,<br>Turn, Top Up</h2>
+      <h2>Replace the Handful<br>With a Measure</h2>
       <p>
-        Pssst.
+        A marked scoop makes feeding repeatable.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Choose</h3>
+        <h3>Step 1: Weigh Once</h3>
         <p>
-          See what flavour the hay's missing.
+          Put the calculated amount on a kitchen scale.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Mark the Scoop</h3>
         <p>
-          Give a measured dash, by the scoop.
+          Draw a line at that level for the same product.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Top Up</h3>
+        <h3>Step 3: Mix Evenly</h3>
         <p>
-          Then plenty of forage and clean water.
+          Blend it with bran or chopped feed for the group.
         </p>
       </div>
     </div>
@@ -204,15 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Much Is a Dash?</h2>
-                <p>Forty to fifty grams. That's how a mineral mixture manufacturer in Tbilisi's market puts it when somebody shows with his hand: about so much. Hands vary. One gives a hundred and it's in the dung, another twenty and wonders why nothing changes. So a scoop with a line.</p>
-                <p>Which cone? Mountain hay, cut late: phosphorus is short, zinc, copper, often sodium and selenium. The highlands are an iodine-poor area besides. Maize stalks: short of nearly everything. Bran: phosphorus in plenty, no calcium. Lucerne: the reverse. A feed test tells you in figures.</p>
-                <p>In our mixture there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide for adult cattle 40 to 50 grams a day, for calves, goats and sheep 20 to 25. Salt separately. Whether iodine or selenium's in it the analysis shows, not hope.</p>
-                <p>For the summer pasture: a trough with a small roof, checked by the shepherd every few days.</p>
-                <p>Sheep: copper, look it up. Dry cows: a mixture of their own. Hens, pigs, horses: no.</p>
-                <p>The importer clears the culture, phosphate source, heavy metals and label.</p>
-                <p>Pssst. Under the plum tree there's a counter, the uncle's got a paper cap on and three funnels, he's in his element. A green one for the cow! Zzzzzip. He's not turning it off. It's up to here. Then no room for bubbles. The cow, that's the nephew in a brown jumper, takes a sip, her lips are stuck together. Mmf, she says. Tip it out, says the grandmother. She takes hold of his wrist: a quarter turn. That's all? That's all. But which one? The vet's got the sheet from the hay: a dash of the yellow, that's the phosphorus, less of the white, there was some lucerne in it, and of the small brown one, she squints, that's the zinc, just what stays on the rim. For the sheep a cone of their own at the far end, without red. Now top up: hay, hay, water. Pssst. Up to the brim, and not a drop over. The girl's scratched a line on the scoop, in case his wrist's on holiday. A man had come back after forty years abroad. The shop was still there. He sat down at the counter, he wasn't quite sure about the language any more. He pointed. She was old now. She looked at him with her head on one side, a quarter turn, and then, before the bubbles, a tiny bit more. You always liked it sweet, she said.</p>
-                <p>First grass: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's a quarter turn, every day. Is there a line on your scoop?</p>
+                <h2>Getting the Daily Mineral Dose Right</h2>
+                <p>Two people can take very different amounts with one hand. A mineral mixture manufacturer in Tbilisi's market should therefore recommend weighing. The general guide for our mixture is 40 to 50 grams daily for an adult cow or bull and 20 to 25 grams for calves, sheep and goats. More does not mean better, and some elements are harmful in excess.</p>
+                <p>The product contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. These values help an adviser to include it in the ration. Common salt should be planned separately, since a mineral mixture and a salt lick have different purposes.</p>
+                <p>Maize stalks fill the rumen but leave many nutritional gaps. A daily mineral can cover part of them, while protein and energy must come from other feeds. Rations with a great deal of bran need attention to calcium. Those with plenty of lucerne may require less of it.</p>
+                <p>Mountain areas can be low in iodine or selenium. Neither is among the listed main values of the standard mixture. Newborn animals with swollen necks, stiff muscles or weakness should be examined. A veterinarian can arrange tests and choose a measured correction if one is needed.</p>
+                <p>Sheep need a separate copper calculation. Add up copper from feed, mineral, drench and any lick before choosing a product. Never give them a cattle product because it happens to be in the same shed. Late dry cows also require a different plan, as extra calcium may disturb their adjustment at calving.</p>
+                <p>On summer pasture, a covered feeder protects minerals from rain. Place it on firm ground where timid animals can reach it. Check what has been eaten every few days. If one area is crowded, add another feeding point instead of increasing the amount in the first.</p>
+                <p>The importer should request details about the phosphate source, culture, vitamins and heavy metal results. Batch analysis and the checked Georgian label must refer to the same product. Arrival before October helps shops to prepare for the housing season.</p>
+                <p>For spring turnout, continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Milking rations are explained in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, and recovery in <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture is intended for ruminants, with separate products available for poultry.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For mountain hay, stalks, bran and pasture</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Tbilisi</h2>
-                <p>Hay from which height, bran or lucerne with it? A mineral mixture supplier in Tbilisi turns the right cone by that. Species, head, summer pasture.</p>
-                <p>Village shops could give a scoop away with it. Mineral mixture without a scoop gets measured by hand, and hands vary.</p>
-                <p>Dry, lid on, not beside the stove.</p>
-                <p>At the same counter:</p>
+                <p>Please send a list of winter feeds, daily quantities, species and number of animals. A mineral mixture supplier in Tbilisi can compare it with the analysis and estimate use for the season.</p>
+                <p>A free measuring scoop is a useful service in village shops. Mineral mixture can then be given in the same amount by every member of the family.</p>
+                <p>Keep the bag dry, closed and well away from the stove.</p>
+                <p>Pages that complete the feeding plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +242,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might mix <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flavour of their own</a>.</p>
+                <p>Mills may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral formula in their own packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Tbilisi</h2>
-                <p>A dry item, heavy, in demand from October to April: have it over the pass by the end of September. If you need a mineral mixture exporter in Tbilisi, we work out pallets per hundred cows for you.</p>
-                <p>With bubbles: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Tarragon? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Heavy goods should be planned by pallet and unloading method. A distributor who needs a mineral mixture exporter in Tbilisi can send animal numbers and months of use, and we will calculate the approximate weight.</p>
+                <p>Shipping details are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the page for export orders</a>.</p>
+                <p>For a seasonal estimate, <a href="../contact-us.php" title="Contact Us">send your animal numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I measure without scales?</span>
+                        <span>How can I measure minerals without a scale every day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With a scoop that's been weighed once with this very product, and has a line on it.</p>
+                        <p>Weigh the correct amount once, pour it into a scoop and mark the level. Repeat this if you change product or pack.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does too much do any harm?</span>
+                        <span>Can too much mineral mixture be harmful?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It costs money, and some elements are harmful. Keep to the guide or the ration sum.</p>
+                        <p>Yes. Excess calcium, phosphorus or trace elements can disturb health. Follow the label or a calculated ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is iodine included?</span>
+                        <span>Does the standard mixture contain iodine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The current analysis shows it. A mineral mixture supplier in Tbilisi should send it to you.</p>
+                        <p>Iodine is not a listed main value. A mineral mixture supplier in Tbilisi should provide the current analysis and advise a vet test.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for fifteen cows until spring?</span>
+                        <span>What do fifteen cows need each month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 18 to 23 kilos a month by the general guide. Contact us as a mineral mixture exporter in Tbilisi.</p>
+                        <p>About 18 to 23 kilograms by the general guide. Contact us as a mineral mixture exporter in Tbilisi for a seasonal quantity.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I measure without scales?",
+      "name": "How can I measure minerals without a scale every day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With a scoop that's been weighed once with this very product, and has a line on it."
+        "text": "Weigh the correct amount once, pour it into a scoop and mark the level. Repeat this if you change product or pack."
       }
     },
     {
       "@type": "Question",
-      "name": "Does too much do any harm?",
+      "name": "Can too much mineral mixture be harmful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It costs money, and some elements are harmful. Keep to the guide or the ration sum."
+        "text": "Yes. Excess calcium, phosphorus or trace elements can disturb health. Follow the label or a calculated ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Is iodine included?",
+      "name": "Does the standard mixture contain iodine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The current analysis shows it. A mineral mixture supplier in Tbilisi should send it to you."
+        "text": "Iodine is not a listed main value. A mineral mixture supplier in Tbilisi should provide the current analysis and advise a vet test."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for fifteen cows until spring?",
+      "name": "What do fifteen cows need each month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 18 to 23 kilos a month by the general guide. Contact us as a mineral mixture exporter in Tbilisi."
+        "text": "About 18 to 23 kilograms by the general guide. Contact us as a mineral mixture exporter in Tbilisi for a seasonal quantity."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Abuja | Varah Healthcare";
-  $description = "Mineral mixture from India for Abuja cattle, goats, dairy cows and checked sheep from Varah Healthcare: calcium, phosphorus, zinc, vitamins, 1-20 kg.";
+  $description = "Mineral mixture for Abuja cattle, goat and dairy farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins in 1 to 20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Abuja,Mineral Mixture supplier in Abuja,Mineral Mixture exporter in Abuja,Third party manufacturing of mineral mixture in Abuja,Private label mineral mixture in Abuja";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,10 +74,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Abuja</h1>
-                    <p class="vpro-product-subtitle">Kanwa in the Soup, Kanwa for the Cow</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle, Goats and Checked Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>In northern kitchens a lump of potash softens the beans, and in the pen a similar lump is licked by the cattle. Tradition had noticed that animals need more than grass. It simply had no laboratory. For cattle, goat and dairy farms, dealers and importers that need a mineral mixture manufacturer in Abuja, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Dry-season grass and cereal stover fill the stomach but supply little phosphorus and a variable amount of trace minerals. Many herders already offer natural salts, although their content is rarely known. For cattle, goat and dairy farms, dealers and importers that need a mineral mixture manufacturer in Abuja, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, goats, calves and checked sheep</li>
                             <li><i class="fas fa-check"></i> For stover, haulms, bran, browse and dry grass</li>
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the Lump Can and Cannot Do</h2>
-                    <p class="vpro-science-desc">With respect to our elders.</p>
+                    <h2 class="vpro-science-title">Natural Licks and Measured Minerals</h2>
+                    <p class="vpro-science-desc">Both can have a place when intake is known.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>It Has Salt</h3>
-                                <p>Animals like it, and need some.</p>
+                                <h3>Natural Salts</h3>
+                                <p>Kanwa and similar licks supply sodium, but composition changes between sources.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>It Has Something Else</h3>
-                                <p>Which varies from lump to lump.</p>
+                                <h3>Plain Salt</h3>
+                                <p>It covers sodium and chloride, but no calcium, phosphorus or zinc.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>It Has No Label</h3>
-                                <p>So nobody can do the sum.</p>
+                                <h3>Mineral Mixture</h3>
+                                <p>Declared values allow a daily amount to be calculated.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Respect,<br>Measure, Complete</h2>
+      <h2>List, Calculate<br>and Feed Daily</h2>
       <p>
-        Tradition plus a scale.
+        Small, regular amounts give the best control.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Respect</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Ask what the family already gives.
+          Write down forage, bran, oilcake and licks already in use.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Feeds, animals and grams.
+          Find the missing nutrients with a livestock adviser.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Complete</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Only the part that is missing.
+          Give the measured amount in damp bran or chopped haulms.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Minerals for Herds Around the Capital</h2>
-                <p>A herder who gives natural salts knows something true: that dry grass is not enough. A mineral mixture manufacturer in Abuja's market should start from this knowledge and add numbers to it. Licks supply sodium and a changing mixture of other things. They generally provide little phosphorus, and nobody can say how much zinc. In the late dry season, when stover is all there is, it's worth knowing.</p>
-                <p>The numbers in ours are these: 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc in every kilogram, plus vitamins and lactobacillus. Usual daily amounts are 40 to 50 grams for a cow and 20 to 25 grams for a goat, sheep or calf. A family with five goats and one cow gets through about 160 grams a day. That's a small tin. Weigh it once, scratch a mark on the inside and trust the mark.</p>
-                <p>Do sheep eat with the cattle? Then add up copper from every source before they get a mineral. Does a ram live on bran and grain? Then check calcium against phosphorus on account of stones. Both rules are short because the animals who taught them didn't live to make them longer.</p>
-                <p>Mix it into damp bran or chopped haulms, and give it where every animal can reach. Tossed on the ground, the powder feeds the ground. Left in the rain, it feeds the gutter.</p>
-                <p>Moving herds are harder. A week's portion in a tight container, given in the evening at the resting place, is more realistic than any plan made in an office. Begin with cows in calf and in milk, if there is not enough for all.</p>
-                <p>Hold a tasting with the elders. Lay out on a mat the lump of kanwa, a block of salt, a handful of bone meal, if somebody still uses it, and a dish of mineral mixture, and ask the oldest herder to explain them. Do not interrupt. You'll hear which one his father gave, in which month, to which cow, and what happened. Write it down, for some of it is found in no book. Then it's your turn. Put a kitchen scale on the mat and weigh out what one cow would need of phosphorus in a day, and from which of the four it might come. The old man leans forward. He asks an excellent question, and then a better one. In the end the mat holds an agreement: salt remains, the measured dish is added, and the bone meal is retired because of the disease risk. Knowledge has been exchanged in both directions.</p>
-                <p>Milk herds go on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, fattening and goats to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and weak animals to <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Use mineral mixture daily and by the scratched mark. And ask the old man again next year.</p>
+                <h2>Mineral Feeding for Herds Around Abuja</h2>
+                <p>Herders have used natural licks for generations because animals clearly need more than dry grass. A mineral mixture manufacturer in Abuja's market can add what those licks lack, which is a declared composition. Natural potash and rock salts mainly provide sodium and may contain very little phosphorus. Without an analysis, nobody can know how much calcium or zinc an animal receives from them.</p>
+                <p>Our mixture lists 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, together with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day, and calves, sheep and goats 20 to 25 grams. A 50 gram serving supplies about 12.8 grams of calcium, 6.4 grams of phosphorus and 450 mg of zinc. Check these figures against the complete ration.</p>
+                <p>Pack planning is simple once the daily amount is known. Ten adult cattle at 50 grams use half a kilogram a day, so a 20 kg pack lasts about 40 days. A household with one cow and five goats may use around 160 grams daily and will manage better with a small pack. Buy only what can be finished while the contents remain dry and free-flowing.</p>
+                <p>Low phosphorus often shows as poor appetite, slow growth, weak fertility or a habit of chewing bones. These signs also occur with other problems, therefore a veterinarian should confirm the cause. Remove old bones from grazing areas because of the danger of botulism. Raw or poorly processed bone meal can carry disease and should not be used as a home remedy.</p>
+                <p>Sheep need an extra check. Add up copper from concentrates, licks and minerals before offering any product made for several species. Rams on bran and grain also need enough calcium in relation to phosphorus to lower the risk of urinary stones. Pregnant dairy cows close to calving may require a different mineral plan, since a calcium-rich supplement is often unsuitable in the last weeks.</p>
+                <p>Mix the powder evenly into moist feed and use troughs with enough space for weaker animals. For herds on the move, prepare weekly portions in closed containers and feed them at the evening resting place. Protect open bags from rain and dust. A mineral that has turned hard or smells sour should not be given.</p>
+                <p>Milk producers can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, fatteners with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and owners of weak animals with <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture shows its value over months of regular feeding and not after a single large serving.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For residues, browse and dry-season grass</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Abuja</h2>
-                <p>Dealers should find out which licks and salts are being used now. A mineral mixture supplier in Abuja who ignores them will either double the dose or lose the argument.</p>
-                <p>Small packs move faster in the villages. Mineral mixture in one-kilogram bags, sealed and dated, reaches the cow in the state in which it left us.</p>
-                <p>Tell us your dry season months, so stock can arrive while people are still thinking ahead.</p>
-                <p>Also laid on the mat:</p>
+                <p>Tell us which salts, licks and concentrates are already used. A mineral mixture supplier in Abuja needs this information to avoid supplying the same nutrient twice.</p>
+                <p>One-kilogram packs suit households, while larger sizes serve dairies and organised herds. Mineral mixture should always stay in its original bag with the batch code visible.</p>
+                <p>Order ahead of the dry season so that stock is ready when grazing declines.</p>
+                <p>Products for other needs on the farm:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milking cows.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, under a different formula.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Dealers and cooperatives may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small packs with their name</a>.</p>
+                <p>Dealers and cooperatives can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small packs with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Abuja</h2>
-                <p>The importer has to confirm registration, limits, vitamins, lactobacillus and species wording. If you need a mineral mixture exporter in Abuja, list the licks already in use together with your volumes.</p>
-                <p>The way forward is shown at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What did the elder ask you? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should confirm how vitamins, lactobacillus and species directions are treated during registration. If you need a mineral mixture exporter in Abuja, include pack sizes and yearly volume with your questions.</p>
+                <p>The complete route is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For a quantity estimate, <a href="../contact-us.php" title="Contact Us">send your herd size</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

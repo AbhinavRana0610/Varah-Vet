@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Hanoi | Varah Healthcare";
-  $description = "Calcium liquid from India for Hanoi milk farms, vets, layer farms, dealers and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Hanoi dairy farms, vets, egg producers and dealers. Varah Healthcare offers Calcium Gold and Xtrapower in two strengths.";
   $keyword = "Calcium Liquid manufacturer in Hanoi,Calcium Liquid supplier in Hanoi,Calcium Liquid exporter in Hanoi,Third party manufacturing of calcium liquid in Hanoi,Private label calcium liquid in Hanoi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Hanoi</h1>
-                    <p class="vpro-product-subtitle">The King Gave Back the Sword, and the Turtle Swam Off</p>
+                    <p class="vpro-product-subtitle">Two Strengths of Oral Calcium for Selected Dairy Cows and Labelled Use in Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>A king had borrowed a magic sword to win a war. When it was over, a golden turtle rose from the lake in the middle of town and asked for it back. He returned it, and that is the part worth remembering. For milk farms, vets, layer farms, dealers and importers that need a calcium liquid manufacturer in Hanoi, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Low blood calcium can appear within hours of calving, often in older cows with a good milk record. Families with only a few animals feel such a case severely, so preparation matters. For dairy farms, vets, egg producers, dealers and importers that need a calcium liquid manufacturer in Hanoi, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, containing vitamin D3, B12, phosphorus, Shatavari and Jivanti.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Borrowed for a short time, then given back</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Lake</h2>
-                    <p class="vpro-science-desc">Early, before the joggers.</p>
+                    <h2 class="vpro-science-title">Cows at Higher Risk</h2>
+                    <p class="vpro-science-desc">Use the herd book instead of treating every cow alike.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Borrow</h3>
-                                <p>At calving, for a reason.</p>
+                                <h3>Older Milking Cows</h3>
+                                <p>Risk usually increases from the third lactation onwards.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Use</h3>
-                                <p>By mouth, standing, by label.</p>
+                                <h3>Previous Cases</h3>
+                                <p>A cow with milk fever last year deserves a plan this year.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Return</h3>
-                                <p>Stop on the day it says.</p>
+                                <h3>Unsuitable Dry Feed</h3>
+                                <p>High calcium or potassium before calving slows the body's adjustment.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Choose,<br>Give, Give Back</h2>
+      <h2>Before, During<br>and After Calving</h2>
       <p>
-        No keeping the sword.
+        Keep the vet's number beside the pen.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Choose</h3>
+        <h3>Step 1: Before</h3>
         <p>
-          Which cow has a history?
+          Review the dry cow ration and prepare clean, non-slip bedding.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Give</h3>
+        <h3>Step 2: During</h3>
         <p>
-          Small swallows, head level.
+          Watch quietly and call for help if calving does not progress.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Give Back</h3>
+        <h3>Step 3: After</h3>
         <p>
-          Back to the normal ration.
+          See that she stands, eats, passes dung and accepts the calf.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Loan for the Days Around Calving</h2>
-                <p>When milk comes in, a cow has to find a large amount of calcium overnight. Young cows usually manage. Older, heavier milkers sometimes do not, and then the ears go cold. A calcium liquid manufacturer in Hanoi's market can offer a support product for those days. It is a loan, taken for a good reason, and it should go back into the lake when the danger has passed.</p>
-                <p>Give it only to a cow that stands, is alert and swallows well. Hold the head level, pour slowly into the side of the mouth, and pause when she coughs. The label sets the amount and the interval.</p>
-                <p>A cow lying down with a twisted neck and a cold muzzle needs a vet immediately. Prop her on her chest, keep her out of the rain and put nothing in her mouth, because liquid in the lungs can kill her.</p>
-                <p>Several cases in one season point to the dry period. Look at body condition, at minerals before calving and at how much rice straw has replaced everything else.</p>
-                <p>Layer farms ask about soft shells most often in the hot months, when hens pant and eat less. Cool the house first, offer coarse limestone in the afternoon and check age and disease. Calcium Gold carries 6000 mg per 100 ml and Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Play the turtle. Place a large bowl of water on the table and float a bottle cap in it for each cow that will calve in the next two months. Cut a small sword out of silver paper, only one, and put it beside the bowl. Now each cow's keeper has to come to the lake and ask for the sword, giving three things: her age in calvings, what happened last time, and what the vet said. If the reasons are good, the sword is lent, and a date for its return is written on the cap. If the reason is that the neighbour gives it to all of his, the turtle sinks without a word. How many swords do you need at the same time? In a herd of twenty it is seldom more than two. That number is your order, with one bottle in reserve. Leave the bowl on the table for the whole season. When a date arrives, somebody must bring the sword back, in front of witnesses, and say how the cow is eating. You will see that lending is easy and returning is hard, since a person who has seen a cow do well wants to continue for luck.</p>
-                <p>For the months that follow use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, and for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. The calcium liquid goes back. The turtle is waiting.</p>
+                <h2>Safe Calcium Support in the Days Around Calving</h2>
+                <p>A calcium drink is suitable only for a cow that is conscious, standing and able to swallow. A calcium liquid manufacturer in Hanoi's market should put that rule ahead of any description of strength. The herd veterinarian can decide which cows qualify and whether they need one dose or a labelled repeat. Healthy heifers usually do not need the same attention as older high producers.</p>
+                <p>The dry period offers the best chance of prevention. Bran, legumes and mineral products may add more calcium or phosphorus than the owner realises, while well-fertilised grass can be rich in potassium. A nutritionist should assess the ration during the last three weeks. Regular minerals high in calcium are often stopped or replaced at this point on professional advice.</p>
+                <p>Early milk fever may show as restlessness, trembling, weak steps or loss of appetite. Later the cow becomes quiet, cold at the ears and unable to rise. Prop her on her chest, turn her away from wind and contact the veterinarian immediately. Fluid in the mouth can reach the lungs when swallowing is weak, so all drenching must stop.</p>
+                <p>On cold nights, a cow that has just calved needs a dry place and lukewarm drinking water. Offer palatable roughage before large amounts of concentrate. Check her temperature if she is dull, because infection and low calcium can look alike to an untrained person. Note the time of calving, since that detail helps the veterinarian judge the risk.</p>
+                <p>Laying hens need a steady calcium source in the ration. Fine and coarse limestone, enough vitamin D3 and normal feed intake provide the foundation. Thin shells in summer may follow heat and low appetite, while sudden shell changes can indicate disease. A liquid product for layers should be used only according to a label that names them.</p>
+                <p>The declared strength is 6000 mg calcium per 100 ml for Calcium Gold and 3000 mg for Calcium Xtrapower. A stronger liquid is not automatically better for every case. Compare the dose supplied, animal weight, number of days and other calcium sources. Herbal ingredients should be included in the Vietnamese import review.</p>
+                <p>Follow the cow into lactation with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and review her daily ration with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Egg farms can continue to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. The value of calcium liquid lies in selecting the right animal at the right time, supported by a better plan for the next dry period.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Hanoi</h2>
-                <p>Before you order from a calcium liquid supplier in Hanoi, count the cows at risk by calving month and decide between single bottles and larger cans.</p>
-                <p>Dealers should ask one question at the counter: is she standing? Calcium liquid is sold only if the answer is yes.</p>
-                <p>Store it away from sun and close the cap after each use.</p>
-                <p>Around the shore:</p>
+                <p>Send expected calvings by month, the breed or cross and any milk fever history. A calcium liquid supplier in Hanoi can then help estimate which strength and container size to keep.</p>
+                <p>Dealers may display the warning about cows lying down beside the product. Calcium liquid should never be sold as a home remedy for a cow that cannot rise.</p>
+                <p>Protect containers from strong sunlight in summer and freezing conditions in the hills.</p>
+                <p>Useful products before and after:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the newborn calf, by label.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                 </div>
-                <p>Dealers may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Dairy groups can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium pack</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Hanoi</h2>
-                <p>Vitamins, herbs, species and claims are checked by the Vietnamese importer before anything is shipped. If you need a calcium liquid exporter in Hanoi, state strength, bottle size and season.</p>
-                <p>The route continues at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who returned the sword? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should receive full details of strength, herbs, directions and target species. If you need a calcium liquid exporter in Hanoi, also ask for carton dimensions and stacking limits before booking freight.</p>
+                <p>Export packing is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our export process</a>.</p>
+                <p>For cow or layer enquiries, <a href="../contact-us.php" title="Contact Us">send your requirement</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

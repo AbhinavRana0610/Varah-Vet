@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Armenia | Varah";
-  $description = "Dairy cattle feed supplements from India for Armenia dairy farms, co-ops, vets and importers from Varah Healthcare: energy, calcium, udder, breeding.";
+  $description = "Dairy cattle feed supplements for Armenia farms, co-ops, vets and importers from Varah Healthcare, India: energy, calcium, udder and breeding support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Armenia,Dairy Cattle Feed Supplements supplier in Armenia,Dairy Cattle Feed Supplements exporter in Armenia,Third party manufacturing of dairy cattle feed supplements in Armenia,Private label dairy cattle feed supplements in Armenia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Armenia</h1>
-                    <p class="vpro-product-subtitle">The Big Lake Up in the Mountains Was Once Let Down by Twenty Metres Because Water Was Needed Everywhere, an Island Became a Hill, and Now They're Filling It Again, a Few Centimetres a Year</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support From Winter Calving to Summer Pasture</p>
 
                     <div class="vpro-product-features">
-                        <p>You used to take a boat to the monastery, today you go on foot and buy ice cream. Letting it out went fast, a tunnel, a turbine, everyone was thirsty. Filling it takes generations. They've dug a tunnel forty-eight kilometres long, just so that a small river runs in at the back. Fishermen look at a post with lines on it. For dairy farms, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Armenia, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Armenian milk comes from small village herds in the mountains as well as larger dairies on the plain. Many cows calve in late winter, when the best hay is already used up and milk production asks for more energy than the ration supplies. For dairy farms, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Armenia, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For highland family cows, valley dairies, co-ops and cheese makers</li>
                             <li><i class="fas fa-check"></i> For mountain hay, lucerne, barley, beet pulp, silage and straw</li>
                             <li><i class="fas fa-check"></i> For winter, transition, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Look at the post with the lines</li>
+                            <li><i class="fas fa-check"></i> Products chosen by stage of lactation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Shore by the Post</h2>
-                    <p class="vpro-science-desc">Down two centimetres.</p>
+                    <h2 class="vpro-science-title">Body Condition as a Working Tool</h2>
+                    <p class="vpro-science-desc">Scores from one to five show whether the ration covers the milk.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Lake</h3>
-                                <p>Her body reserves. They took a year to fill.</p>
+                                <h3>At Calving</h3>
+                                <p>A score a little above three gives her reserves without the risks of an overfat cow.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Turbine</h3>
-                                <p>Milk. It takes out more than runs in.</p>
+                                <h3>At Eight Weeks</h3>
+                                <p>A loss of half a point is usual. A full point calls for action.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Small River</h3>
-                                <p>Feed in the first weeks. Keep it flowing.</p>
+                                <h3>At Drying Off</h3>
+                                <p>She should already be close to her calving score.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Read,<br>Fill, Hold</h2>
+      <h2>Score, Correct<br>and Record</h2>
       <p>
-        Generations.
+        The same person should judge each time.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Read</h3>
+        <h3>Step 1: Score</h3>
         <p>
-          Judge her back fat at four fixed points.
+          Feel the spine, ribs, hips and tail head once a month.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fill</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Put it back in late milk, not in the dry weeks.
+          Improve forage, water and feeding frequency for cows that fall.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Hold</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Slow the loss down after calving.
+          Note milk, score, service date and any product used.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How High's the Water?</h2>
-                <p>Look along her spine and hips: one to five, three and a bit at calving's right. Two months later no more than half a point lower. A dairy cattle feed supplements manufacturer in Armenia's market asks for this line on the post, for if she falls by a whole one she won't be in calf before next year.</p>
-                <p>The turbine can't be switched off, and with twenty litres she takes out more than she can eat. So make the river bigger: the best hay, cut before mid-June in the mountains, lucerne from the plain, barley in small servings, warm water, a trough that's never bare.</p>
-                <p>On top a trickle, if it still falls: protected fat for the first eight weeks, for the few with real milk, by calculation.</p>
-                <p>Filling up is done in the last months of lactation. In the dry period you only hold it.</p>
-                <p>In winter many cows stand tied up in the dark for five months. A window, a walk outside, hooves trimmed. Udder: a cloth each, strip cup, dip. The udder item we make is a feed. Brucellosis tests, and heat the milk for cheese.</p>
-                <p>Down two centimetres! The girl's standing by the post, that's the cow, that's the nephew in a spotted jumper, she's drawn lines on him in chalk. He calved in January, he's giving milk like a fire hose. The uncle's selling it at the gate, eleven cans, he's jolly pleased. In March one can see the island. The uncle hangs his hat on it. Get that off, says the grandmother. She's looking at the line. It took him all summer to fill that, she says, and you've sold it by Easter. She unlocks the back hayloft, where the green hay is. The vet reckons on the back of the calendar: this much hay, a scoop of barley five times a day, and for that one there a ladle of something till Whitsun. The uncle stands by the post every evening with a ruler. In August it's gone up by a centimetre. An old fisherman had known as a boy where the island was. When they'd let the water out he'd left his boat lying there, a hundred metres up the slope, thistles were growing in it. He painted it every spring. What for? people asked. His granddaughter's a hydrologist, she comes with instruments. This year she walked straight up the slope with a folding rule, from the water to the keel. She didn't say how much it was. She only fetched a second brush.</p>
-                <p>In the river: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Rumen: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are a trickle for eight weeks. What does your post say?</p>
+                <h2>Feeding Dairy Cows Through an Armenian Year</h2>
+                <p>Local cattle, including the Caucasian Brown and its crosses, cope well with steep pasture and simple rations. Their needs differ from those of high-yielding Holsteins on the plain. A dairy cattle feed supplements manufacturer in Armenia's market has to separate these two groups. A cow giving ten litres can often live on good hay, a little barley, salt and minerals. One giving thirty needs a calculated ration.</p>
+                <p>Early lactation is the hardest period for both. Milk rises faster than appetite, and the cow uses her own fat to fill the difference. If she loses too much, she will be slow to come into heat and may miss a year. Regular scoring shows the trend weeks before fertility records do.</p>
+                <p>The first correction is always better intake. Offer leafy hay several times a day, keep the manger from standing empty and take the chill off drinking water in a frozen barn. Barley should be divided into small meals, because a large bucket at once can upset the rumen.</p>
+                <p>Some cows still fall behind after these steps. Protected fat can raise the energy content of the diet for the first weeks of milk without adding starch. It makes sense for selected high producers and should be included by a nutritionist. For a low-yielding house cow the money is better spent on forage.</p>
+                <p>Body reserves are rebuilt during the last months of lactation. Trying to fatten a dry cow invites difficult calving, poor appetite and ketosis. During the dry period the aim is a steady score, coarse hay with controlled calcium, and enough magnesium.</p>
+                <p>Long housing affects udders and feet. Provide daylight, dry bedding, exercise in the yard and hoof trimming before turnout. Clean each udder with its own cloth, check the first milk and dip teats afterwards. The udder product we make is nutritional, so clinical mastitis still needs a vet. Milk for fresh cheese should be pasteurised, since brucellosis can infect people.</p>
+                <p>Everyday balance comes from <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> is reserved for cows at risk around calving. Spring turnout is covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Applied at the right stage, dairy cattle feed supplements help a sound ration to work; they cannot replace one.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to highland and valley dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Armenia</h2>
-                <p>Condition at calving, condition now, hay in store: a dairy cattle feed supplements supplier in Armenia reads the lines first. Litres, dates.</p>
-                <p>Cheese makers buying in spring could pay for condition in autumn. Dairy cattle feed supplements can only slow what's running out.</p>
-                <p>Dry, shut, frost-free.</p>
-                <p>On the same shore:</p>
+                <p>Tell us the herd size, usual calving months, average milk and winter forage. A dairy cattle feed supplements supplier in Armenia can then point to products for transition, early milk or breeding.</p>
+                <p>Milk collectors and cheese makers know which farms lose volume in February. Dairy cattle feed supplements could be offered to those farms together with advice on hay and water.</p>
+                <p>Store bags off the floor, and keep liquid products above freezing.</p>
+                <p>Related products for dairy herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might fill <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Co-ops may also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Armenia</h2>
-                <p>Calving's mostly from January to April, and mountain roads close. If you need a dairy cattle feed supplements exporter in Armenia, let it be in the village shop by November.</p>
-                <p>Centimetre by centimetre: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Two down? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Stock for late winter calving should be in the country before snow slows mountain roads. When you compare a dairy cattle feed supplements exporter in Armenia's supply chain, ask for composition, origin of fats and shelf life in writing.</p>
+                <p>Packing and documents are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Tell us your calving season: <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I score a cow's condition?</span>
+                        <span>How is body condition scored?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Look and feel along spine, ribs, hips and tail head, one to five. Always the same person, once a month.</p>
+                        <p>Look at and feel the spine, ribs, hips and tail head, then give a score from one to five. Use the same person every month.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much may she lose after calving?</span>
+                        <span>How much condition may a cow lose after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About half a point, not more. If it's a whole one check feed, health and milk yield.</p>
+                        <p>About half a point is normal. If she loses a full point, review feed intake, health and milk yield with your vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I fatten her in the dry period?</span>
+                        <span>Should a thin cow be fattened when dry?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better not, that causes trouble at calving. A dairy cattle feed supplements supplier in Armenia would do it earlier.</p>
+                        <p>It is safer to do this in late lactation. A dairy cattle feed supplements supplier in Armenia should advise steady condition during the dry period.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply co-ops?</span>
+                        <span>Can a co-op place one joint order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, yes. Contact us as a dairy cattle feed supplements exporter in Armenia.</p>
+                        <p>Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Armenia with the combined volume.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I score a cow's condition?",
+      "name": "How is body condition scored?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Look and feel along spine, ribs, hips and tail head, one to five. Always the same person, once a month."
+        "text": "Look at and feel the spine, ribs, hips and tail head, then give a score from one to five. Use the same person every month."
       }
     },
     {
       "@type": "Question",
-      "name": "How much may she lose after calving?",
+      "name": "How much condition may a cow lose after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About half a point, not more. If it's a whole one check feed, health and milk yield."
+        "text": "About half a point is normal. If she loses a full point, review feed intake, health and milk yield with your vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I fatten her in the dry period?",
+      "name": "Should a thin cow be fattened when dry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better not, that causes trouble at calving. A dairy cattle feed supplements supplier in Armenia would do it earlier."
+        "text": "It is safer to do this in late lactation. A dairy cattle feed supplements supplier in Armenia should advise steady condition during the dry period."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply co-ops?",
+      "name": "Can a co-op place one joint order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, yes. Contact us as a dairy cattle feed supplements exporter in Armenia."
+        "text": "Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Armenia with the combined volume."
       }
     }
   ]

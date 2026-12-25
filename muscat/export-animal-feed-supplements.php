@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Muscat</h1>
-                    <p class="vpro-product-subtitle">Not One Nail Is in the Ship, Only Rope From Coconut Fibre and a Lot of Patience</p>
+                    <p class="vpro-product-subtitle">From Product Classification to Arabic Labels and Heat-Safe Delivery Into Oman</p>
 
                     <div class="vpro-product-features">
-                        <p>Plank against plank, hole beside hole, and through these a cord's pulled, tight, tighter, till it sings. Fish oil on it. So they crossed the sea to India for a thousand years, with frankincense there and teak back. If she hits a rock, she gives. A nailed ship breaks. For companies that need an export animal feed manufacturer in Muscat, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>India and Oman are linked by an established sea trade, yet a nearby market still needs complete preparation. Product class, ingredient evidence and label approval should be settled before freight is booked. For companies that need an export animal feed manufacturer in Muscat, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, distributors and feed mills</li>
-                            <li><i class="fas fa-check"></i> An old route across the Arabian Sea</li>
+                            <li><i class="fas fa-check"></i> Sea freight across the Arabian Sea</li>
                             <li><i class="fas fa-check"></i> Registration, Arabic label and halal evidence settled beforehand</li>
-                            <li><i class="fas fa-check"></i> Stitched, not nailed</li>
+                            <li><i class="fas fa-check"></i> Agreed duties for maker, importer and forwarder</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Shipyard</h2>
-                    <p class="vpro-science-desc">Pull harder!</p>
+                    <h2 class="vpro-science-title">Who Is Responsible for Each Task</h2>
+                    <p class="vpro-science-desc">Clear roles prevent late surprises.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Planks</h3>
-                                <p>Buyer, maker, forwarder, authority.</p>
+                                <h3>Manufacturer</h3>
+                                <p>Agreed formula, production, testing, coding and factory documents.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cord</h3>
-                                <p>Papers. They run through all.</p>
+                                <h3>Importer</h3>
+                                <p>Registration, permits, label release, customs and local sale.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Knot</h3>
-                                <p>A signature under each stage.</p>
+                                <h3>Forwarder</h3>
+                                <p>Route, container, transport papers and handling information.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bore,<br>Thread, Pull</h2>
+      <h2>Classify, Confirm<br>and Load</h2>
       <p>
-        Till it sings.
+        Complete one stage before starting the next.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bore</h3>
+        <h3>Step 1: Classify</h3>
         <p>
-          Find where two sides must meet.
+          Check whether the item is feed or a veterinary product.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Thread</h3>
+        <h3>Step 2: Confirm</h3>
         <p>
-          Run one set of facts through.
+          Approve ingredients, evidence, label, shelf life and pack.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pull</h3>
+        <h3>Step 3: Load</h3>
         <p>
-          Test it before you launch.
+          Inspect goods and container, then release the final documents.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Is It Still Loose?</h2>
-                <p>A stitched ship's as good as its weakest stitch. An export animal feed manufacturer in Muscat's trade network has a short way over the water, a few days with a direct ship, and precisely because of that people start too quickly: the goods are there before the paper is.</p>
-                <p>First stitch: the importer, with a licence, asks the ministry about registration of maker and product, about class, about import permit and health documents.</p>
-                <p>Second: evidence. Animal ingredients, alcohol, gelatine, enzymes. For each item what's in it and where it comes from. If there's a halal certificate wanted by the buyer, it has to be clear which body's recognised before we begin.</p>
-                <p>Third: label in Arabic and English, dates for production and expiry the way it's required here, printed on and not stuck over.</p>
-                <p>Fourth: heat. Containers on the quay in June get to over sixty degrees inside. So send by night, unload quickly, cool store. We don't guarantee a day of arrival.</p>
-                <p>Our own planks: formula, analysis per batch, packing list, code.</p>
-                <p>Sew with us. Two boards, eight holes, a cord, and at every hole there are two people, one on this side and one on that. What do you hand through? A fact. The first calls out: product name! From over there comes the answer, and it isn't the same one, there's a Plus on the end. The cord's hanging in a loop. Pull it out, agree, once more: name without Plus. Tight. Second hole: expiry date. We say two years. They say, here the goods have to have at least so-and-so much left when they come in. Has anybody done the sum with the voyage and the registration? No. The cord stays loose until somebody's got a calendar. Third: enzyme, from what? From a fungus, not from a stomach, here's the sheet. Tight, it's singing already. At the sixth hole the nephew's lost patience and fetched a hammer. A nail, bang, and that's that! The old shipbuilder doesn't say a word, he puts the boards in the water trough and rocks it. Creak. Crack, along the grain, exactly from the nail. Everything out, new board. By evening it's floating, a tiny bit's dripping in, that's normal, the wood's got to swell first. A few years ago a ship like that was really built again, after an old wreck, and sailed to Singapore. On the way she needed two new masts. The stitches held.</p>
-                <p>Good first cargo: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Which hole's still loose in your export animal feed plan?</p>
+                <h2>Building a Clear Supply Process for Oman</h2>
+                <p>A short voyage can encourage buyers to ship first and ask questions later. An export animal feed manufacturer in Muscat's trade network should advise against this. The importer needs time to check whether the maker, product or both require registration. If a permit or health document is necessary, its wording must match the approved product details. Starting with one complete product file is quicker than sending several unfinished ones. The file should contain the formula, specification, draft label, pack size and intended species.</p>
+                <p>Ingredients should be reviewed in the finished formula and also in carriers, coatings or capsules. Buyers may ask about animal sources, alcohol, gelatine and enzymes. If a halal certificate is required, the importer should first find out which certifying body is accepted. We can then confirm whether suitable evidence is available for that product.</p>
+                <p>Arabic and English label content must carry the same facts. Species, amount, warnings, origin, batch code and dates should be checked against the approved file. Avoid planning extra stickers after arrival unless the responsible authority has allowed them. A corrected proof costs less than sorting printed bags in a warehouse.</p>
+                <p>Containers for northern Oman commonly use Sohar, while Salalah serves the south. The final route depends on the shipping line, warehouse location and cargo. Your forwarder can compare current services. The buyer should also arrange unloading staff, pallets and a suitable store before the container reaches the port. Clarify who inspects the seals and counts the cartons at delivery, and take photographs if anything appears damaged. Reports made on the same day are much easier to follow up.</p>
+                <p>High temperatures affect many feed products during waiting and road transport. Ask for the storage range of vitamins, liquids, fats and live cultures. Cooler months are preferable for these items. Night delivery and quick unloading may reduce exposure, but they cannot replace temperature control when the product specification requires it.</p>
+                <p>Our responsibility covers the agreed product, batch testing and documents from our side. The importer handles permission, duty, storage and sale. For possible resale in neighbouring countries, prepare a separate list of requirements. Clearance in Oman does not automatically mean that the same pack can be sold elsewhere. The contract should repeat this division in plain words and name the agreed delivery term.</p>
+                <p>A focused start may include <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After the first delivery, compare transit condition, paperwork and storage with the plan. These notes improve the next export animal feed order.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Muscat</h2>
-                <p>What does the ministry want, what do your buyers want? Two lists, and an export animal feed supplier in Muscat's trade network can begin threading. Along with item, species, volume.</p>
-                <p>If you send goods on to neighbours in the Gulf, ask about their registration as well. Export animal feed cleared here isn't automatically cleared there.</p>
-                <p>Avoid landing from May to September if you can.</p>
-                <p>In the hold:</p>
+                <p>Provide the importer, product, pack, quantity and expected documents. An export animal feed supplier in Muscat's trade network can identify missing information before production is scheduled.</p>
+                <p>Buyers in different regions of Oman may share one shipment. Export animal feed should then be marked clearly by product and batch, so that local delivery remains simple.</p>
+                <p>Keep approved labels and test reports in the same file.</p>
+                <p>Items for your import plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>Under a sail with your own sign on it: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>For branded bags or bottles, visit <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Muscat</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Muscat's trade network, we answer for product, tests and papers from our side. Permits, duty, storage and sale are the importer's side.</p>
-                <p>You get news after every stitch until dispatch.</p>
-                <p>Is it singing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We receive interest from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Muscat's trade network, we prepare agreed goods for dispatch and keep the buyer informed of production progress.</p>
+                <p>The importer remains the contact for local approval and clearance.</p>
+                <p>Are your product and importer already chosen? <a href="../contact-us.php" title="Contact Us">Send the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -299,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often short, yet clearance takes time too. Contact us as an export animal feed exporter in Muscat's trade network and your forwarder will give current figures.</p>
+                        <p>It depends on route, port and shipping line. Contact us as an export animal feed exporter in Muscat's trade network, and ask your forwarder for current figures.</p>
                     </div>
                 </div>
             </div>
@@ -341,7 +340,7 @@
       "name": "How long is the sea voyage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often short, yet clearance takes time too. Contact us as an export animal feed exporter in Muscat's trade network and your forwarder will give current figures."
+        "text": "It depends on route, port and shipping line. Contact us as an export animal feed exporter in Muscat's trade network, and ask your forwarder for current figures."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Nairobi | Varah";
-  $description = "Animal nutrition supplements from India for Nairobi vets, agrovets, stables, farms and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements from India for Nairobi vets, agrovets, farms and importers. Varah Healthcare offers iron, liver, vitamin and energy items.";
   $keyword = "Animal Nutrition Supplements manufacturer in Nairobi,Animal Nutrition Supplements supplier in Nairobi,Animal Nutrition Supplements exporter in Nairobi,Third party manufacturing of animal nutrition supplements in Nairobi,Private label animal nutrition supplements in Nairobi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Nairobi</h1>
-                    <p class="vpro-product-subtitle">At Eleven the Baby Elephants Come Running, a Blanket on Their Backs, Straight to the Bottle</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support During Recovery Under Veterinary Advice</p>
 
                     <div class="vpro-product-features">
-                        <p>Trumpeting, ears flapping, a stampede of toddlers who weigh two hundred kilos. Each drinks three bottles in one go and holds them with its trunk. Behind each stands a man in a green coat. He sleeps beside it at night, on a bunk in the stall, since a small elephant doesn't like to be alone. For vets, agrovets, stables, farms and importers that need an animal nutrition supplements manufacturer in Nairobi, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Tick-borne fevers, worms after the rains, difficult calvings and drought leave animals thin and slow to eat. Nutritional support can help them rebuild once the cause has been treated. For vets, agrovets, stables, farms and importers that need an animal nutrition supplements manufacturer in Nairobi, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India, each with its own species and dose.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For clinics, agrovet shops, stables and farms</li>
                             <li><i class="fas fa-check"></i> For cattle, goats, sheep, horses and poultry by label</li>
                             <li><i class="fas fa-check"></i> After tick fevers, worms, hard calving, drought or transport</li>
-                            <li><i class="fas fa-check"></i> Someone who stays the night</li>
+                            <li><i class="fas fa-check"></i> For a limited recovery period with a clear end date</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Night Stall</h2>
-                    <p class="vpro-science-desc">Hush, he is asleep.</p>
+                    <h2 class="vpro-science-title">Warning Signs That Need a Vet First</h2>
+                    <p class="vpro-science-desc">These animals should not be left with a tonic.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Blanket</h3>
-                                <p>Warmth, shelter, a dry bed.</p>
+                                <h3>Swollen Glands and Fever</h3>
+                                <p>East Coast fever progresses fast, and early treatment matters.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bottle</h3>
-                                <p>The right thing, at the right hour.</p>
+                                <h3>Red Urine or Yellow Gums</h3>
+                                <p>Babesiosis, anaplasmosis or liver disease must be considered.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Man in Green</h3>
-                                <p>One person who is there.</p>
+                                <h3>Pale Eyelids in Goats</h3>
+                                <p>Heavy worm burdens cause blood loss, mainly after wet weather.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Rescue,<br>Feed, Release</h2>
+      <h2>Diagnosis, Treatment<br>and Support</h2>
       <p>
-        Every three hours.
+        Keep the three steps separate and written down.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Rescue</h3>
+        <h3>Step 1: Diagnosis</h3>
         <p>
-          Get a vet to name the trouble.
+          Let the vet examine the animal and take samples where needed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Feed</h3>
+        <h3>Step 2: Treatment</h3>
         <p>
-          Give what is ordered, on time.
+          Complete the prescribed medicine and observe withdrawal times.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Release</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          End it, back to the herd.
+          Add feed, water and one suitable supplement for set days.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Sleeps Beside Her?</h2>
-                <p>The formula in the bottle's important, but on its own no calf would live from it. An animal nutrition supplements manufacturer in Nairobi's market makes a bottle, and nothing but a bottle. The man in the green coat, that's you.</p>
-                <p>First, what is it? High fever, swollen glands below the ear, cough: East Coast fever, and there every hour counts. Red urine: redwater. Sheep and goats with pale eyelids after the long rains: worms. A horse off its feed in tsetse or tick country: blood test. For all of them the vet's word comes first.</p>
-                <p>When treatment's begun, an iron product can support after proven anaemia, and vitamin, liver and energy products can during recovery, for the species and days on the label.</p>
-                <p>In a drought in the north it's too late for tonics when they can't stand any more. Sell early, water, hay for breeding stock.</p>
-                <p>Antibiotics from an agrovet without a diagnosis cost money and breed resistance. Milk and meat have waiting times.</p>
-                <p>Take a night shift. In the stall there's a camp bed, and on straw lies the calf, that's the cousin with a horse blanket over him, and he's shivering quite well. The vet was here at six. He's left a sheet of paper: medicine at seven and at seven. Fluid every three hours. From day four the brown bottle, ten days, one measure. Lamp, thermometer, good night. Nine: the uncle's reading the paper. Ten: he brings the fluid. Good. Midnight, he's snoring, and the blanket's slid down. The cousin coughs. Nothing. He coughs more loudly. Outside the door the girl's standing in her nightdress, she's heard it. She goes in, puts the blanket back, holds the bottle in front of him, and strokes him behind the ear, and says a word. Which one? She won't tell. At one she's asleep on the straw next to him, and the uncle's standing there with the bottle in his hand, and is ashamed. In the morning the paper's got four ticks on it, all of them in felt pen. The brown bottle's still shut. It's not needed till Friday. But he's lifting his head! After years they let the elephants out into the big park. Some come back when they've had a calf of their own, walk up to the fence, and show it. To whom? To the man in the green coat. He knows its mother's name.</p>
-                <p>Those that sleep well eat <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements come on Friday. Who's got the night shift?</p>
+                <h2>Using Recovery Products Correctly</h2>
+                <p>Agrovet staff are often asked for something to make a weak animal strong. An animal nutrition supplements manufacturer in Nairobi's market should help them answer responsibly. The first question is how long the animal has been unwell, and the second is whether a veterinarian has seen it. A sale can wait, while an animal with a high temperature may not have much time.</p>
+                <p>East Coast fever is spread by the brown ear tick. Fever and enlarged glands below the ear are typical early signs, followed by laboured breathing. Specific medicine works best at the beginning. Vitamins given on the first day in place of a vet visit can cost the life of the animal, however good the product is.</p>
+                <p>Anaemia also has several causes. Worms, ticks, blood parasites and poor nutrition can all make the gums pale. An iron product supports blood formation only after the loss of blood has been stopped. Goat and sheep keepers can learn to compare eyelid colour and treat the animals that need it, which also slows resistance to dewormers.</p>
+                <p>Liver and energy support may be considered for cows that eat poorly after illness or calving. Appetite, dung, temperature and milk should be recorded each day. If there is no improvement within the period advised by the vet, the animal needs another examination and not a second bottle of the same product.</p>
+                <p>Drought calls for early decisions. Selling part of the herd while animals still have value, buying hay for breeding stock and keeping water points working do more than any drench. Animals that are too weak to stand need individual veterinary attention and must not have liquids poured into the mouth.</p>
+                <p>Medicines should not be bought without advice. Using antibiotics for every cough wastes money, encourages resistance and can leave residues in milk and meat. A supplement is no substitute for a medicine, and a medicine is not a routine feed additive. Shops can help by storing and explaining the two groups separately.</p>
+                <p>Healthy animals are better served by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> as part of normal feeding. Animal nutrition supplements should be kept for a defined recovery stage, with the start date, dose and last day marked on the pack.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Nairobi</h2>
-                <p>Read out the vet's sheet to an animal nutrition supplements supplier in Nairobi: species, finding, medicine, days. We'll tell you if anything of ours fits, or that nothing does.</p>
-                <p>Agrovets want small bottles that a boda rider can carry. Animal nutrition supplements in glass are a bad idea there.</p>
-                <p>Write the start day on each bottle in felt pen.</p>
-                <p>For the day shift:</p>
+                <p>Tell us the species, the vet's finding and the medicine already in use. An animal nutrition supplements supplier in Nairobi can then say whether a product in the range is relevant.</p>
+                <p>Agrovets that deliver by motorbike usually prefer small, unbreakable bottles. Animal nutrition supplements in such packs should still carry the complete label and batch code.</p>
+                <p>Store bottles in a cool, dark place with the earliest expiry date in front.</p>
+                <p>For everyday feeding and prevention:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics could order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles in their own green</a>.</p>
+                <p>Clinics can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a recovery range in their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Nairobi</h2>
-                <p>Whether an item's a veterinary medicine is for the authority to say, and the importer files the question. If you need an animal nutrition supplements exporter in Nairobi, wait for the reply before you print price lists.</p>
-                <p>At eleven it goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who heard the cough? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Some formulas may be classed as veterinary products because of ingredients or claims. If you need an animal nutrition supplements exporter in Nairobi, let the importer obtain this decision before price lists are printed.</p>
+                <p>Later steps are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Clinics and importers can <a href="../contact-us.php" title="Contact Us">request product data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I recognise East Coast fever early?</span>
+                        <span>What are the early signs of East Coast fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>High fever and swollen glands under the ear, a week or two after ticks. Call the vet the same hour.</p>
+                        <p>High fever and swollen glands below the ear are typical, usually one to three weeks after infected ticks attach. Call a vet the same day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can the brown bottle be started together with the medicine?</span>
+                        <span>Can a supplement start together with the medicine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if the vet says so. Often it comes some days later.</p>
+                        <p>Only when the vet agrees. In many cases support is more useful a few days later, when the animal begins to eat.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there anything for elephants or wildlife?</span>
+                        <span>Can horses receive these products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. An animal nutrition supplements supplier in Nairobi should leave wildlife to its specialists.</p>
+                        <p>Only if horses are named on the label. An animal nutrition supplements supplier in Nairobi should confirm the species for each item.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How should agrovets store bottles?</span>
+                        <span>How should agrovets store the bottles?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cool, dark, oldest in front. Contact us as an animal nutrition supplements exporter in Nairobi for each item's limits.</p>
+                        <p>Keep them cool, dark and upright. Contact us as an animal nutrition supplements exporter in Nairobi for the storage range of each item.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I recognise East Coast fever early?",
+      "name": "What are the early signs of East Coast fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "High fever and swollen glands under the ear, a week or two after ticks. Call the vet the same hour."
+        "text": "High fever and swollen glands below the ear are typical, usually one to three weeks after infected ticks attach. Call a vet the same day."
       }
     },
     {
       "@type": "Question",
-      "name": "Can the brown bottle be started together with the medicine?",
+      "name": "Can a supplement start together with the medicine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if the vet says so. Often it comes some days later."
+        "text": "Only when the vet agrees. In many cases support is more useful a few days later, when the animal begins to eat."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there anything for elephants or wildlife?",
+      "name": "Can horses receive these products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. An animal nutrition supplements supplier in Nairobi should leave wildlife to its specialists."
+        "text": "Only if horses are named on the label. An animal nutrition supplements supplier in Nairobi should confirm the species for each item."
       }
     },
     {
       "@type": "Question",
-      "name": "How should agrovets store bottles?",
+      "name": "How should agrovets store the bottles?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cool, dark, oldest in front. Contact us as an animal nutrition supplements exporter in Nairobi for each item's limits."
+        "text": "Keep them cool, dark and upright. Contact us as an animal nutrition supplements exporter in Nairobi for the storage range of each item."
       }
     }
   ]

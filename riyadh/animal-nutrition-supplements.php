@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Riyadh | Varah";
-  $description = "Animal nutrition supplements from India for Riyadh vets, wholesalers, farm shops and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements supplier in Riyadh: Varah Healthcare, India, offers iron, liver, vitamin and energy support for sheep, goats and cattle.";
   $keyword = "Animal Nutrition Supplements manufacturer in Riyadh,Animal Nutrition Supplements supplier in Riyadh,Animal Nutrition Supplements exporter in Riyadh,Third party manufacturing of animal nutrition supplements in Riyadh,Private label animal nutrition supplements in Riyadh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Riyadh</h1>
-                    <p class="vpro-product-subtitle">The Toothbrush Grows in the Ground: You Dig Up a Root, Chew One End Until It Turns Into Bristles, and Cut It Off Again Tomorrow</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support After Illness, Heat, Transport or Lambing</p>
 
                     <div class="vpro-product-features">
-                        <p>Men sit in front of the market with bundles of them, damp, wrapped in cloth, as long as a pencil. It tastes sharp, a bit like cress. Peel a centimetre, chew, brush, crosswise. When the bristles go soft you snip them off and start afresh. It fits in every breast pocket. It doesn't fill a tooth, though. For vets, wholesalers, farm shops and importers that need an animal nutrition supplements manufacturer in Riyadh, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Weak sheep, goats and calves are often given vitamins before anyone has looked for the reason. Worms, worn teeth, pneumonia, heat and poor feed can all produce the same thin animal. For vets, wholesalers, farm shops and importers that need an animal nutrition supplements manufacturer in Riyadh, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India for use alongside proper care.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary wholesalers, practices, mills and farm shops</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> After parasites, heat, lambing, transport or illness</li>
-                            <li><i class="fas fa-check"></i> Good for brushing, not for filling</li>
+                            <li><i class="fas fa-check"></i> Short, defined use with a clear stop date</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Market Gate</h2>
-                    <p class="vpro-science-desc">Peel it first.</p>
+                    <h2 class="vpro-science-title">What the Veterinarian Checks First</h2>
+                    <p class="vpro-science-desc">Simple findings narrow down the cause.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Fresh End</h3>
-                                <p>A tonic with days left on its label.</p>
+                                <h3>Mouth and Teeth</h3>
+                                <p>Older ewes with worn teeth cannot chew coarse straw and lose weight.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Worn End</h3>
-                                <p>Too long in use. Cut it off.</p>
+                                <h3>Eyelids and Dung</h3>
+                                <p>Pale membranes and a worm count point towards parasites.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dentist</h3>
-                                <p>A vet. No twig replaces one.</p>
+                                <h3>Lungs and Lumps</h3>
+                                <p>Coughing, fever or swollen glands need examination and separation.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Peel,<br>Chew, Cut</h2>
+      <h2>Diagnose, Treat<br>and Rebuild</h2>
       <p>
-        A centimetre a day.
+        Supplements belong to the third step.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Peel</h3>
+        <h3>Step 1: Diagnose</h3>
         <p>
-          Take off guesses till you see it.
+          Record weight, temperature, appetite and laboratory results.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Chew</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Use support in the right amount.
+          Complete the veterinarian's treatment and keep withdrawal times.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cut</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          Stop on the day that is printed.
+          Give soft, good feed with a labelled product for a set number of days.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Plaque or a Hole?</h2>
-                <p>You can brush a hole as long as you like, it'll be a clean hole. An animal nutrition supplements manufacturer in Riyadh's market often hears about brushing: vitamins for three weeks and the ewes are still coughing. Then there's a hole. The lungs, worms, mites under the wool, an abscess in the gland, which is contagious and spreads from the shearing blade.</p>
-                <p>The vet has got the drill. Dung sample, eyelids, temperature, a look in the mouth. With old ewes you'll quite often find it's really the teeth, they're worn down by sand and coarse barley straw, and what looks like illness is hunger. For her there's soft feed, or an end.</p>
-                <p>Imported sheep come off long journeys, thirsty, stressed, with germs from four countries. Three weeks apart from the rest. Water, hay, quiet. Then by all means vitamins and energy for the days that are on the label.</p>
-                <p>Iron only for proven anaemia. Liver support when the vet says so. Immunity products replace no vaccine.</p>
-                <p>No feed may claim to heal. If it's sold as feed or as a veterinary product the importer finds out, along with halal evidence.</p>
-                <p>Brush. The uncle's got a carrot, he's chewed the end into fringes, and he's polishing a cow. She's made of two armchairs. Front teeth, back teeth, horns while he's at it. For three weeks! She's gleaming, and she's getting thinner. Open wide, says the vet, and has the girl hold the torch. Well, there. In the third armchair cushion there's a hole, with a sock in it. That's worms, says the vet, and gets a different tool out of her bag, one that's weighed out by the kilo. Pop. Sock's out. And now? Now you can brush, she says. The uncle comes with his old carrot. It's brown and limp, it's got three weeks on it. Yuck, says the nephew. Cut that off. Fresh end: iron and vitamins, for ten days, the days are on the wall, one gets crossed out each evening. On the eleventh the uncle's standing there with the carrot raised. Finished, says the grandmother. But she likes it! She'd like hay, says the grandmother, and eats the carrot. Researchers have looked at the root, and found a whole list of things in it, salts, sulphur, something against germs. The man at the gate had it read out to him. He nodded politely at each word. Then he asked if there was anything on the list about how to tell which ones are sweet.</p>
-                <p>Fewer holes: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are for afterwards, ten days, snip. What's behind your cushion?</p>
+                <h2>Recovery Feeding for Sheep, Goats, Cattle and Poultry</h2>
+                <p>Three weeks of vitamins will not cure pneumonia or remove mites. An animal nutrition supplements manufacturer in Riyadh's market should state this openly, because many weak animals still have an active disease when the first bottle is opened. Money spent on an examination, a dung sample or a skin scraping usually saves the cost of several unsuitable products.</p>
+                <p>Imported sheep need special attention. After a long journey they arrive thirsty, tired and exposed to germs from other groups. Keep them away from the resident flock for about three weeks, with shade, clean water and hay. The veterinarian decides on vaccines and parasite control. Vitamin or energy support can accompany the first days if the label covers the species.</p>
+                <p>Abscesses in the glands of sheep and goats may be contagious. The material inside can spread the infection through shearing tools, troughs and bedding. Affected animals should be separated and seen by a veterinarian. No liver tonic or immunity product removes this disease, and opening a swelling in the pen makes the situation worse.</p>
+                <p>Iron has a clear role after blood loss or in confirmed anaemia. Given without need, it can be harmful, and several products may contain it at once. Liver support is chosen for a definite reason, such as recovery after a diagnosed problem. Ask for composition per dose and add up everything the animal already receives. Pregnant and very young animals need particular care with every dose.</p>
+                <p>Heat stress requires immediate cooling. An animal that pants with an open mouth, staggers or lies apart from the flock should be moved into moving air and shade, wetted and offered water if it can drink. Call the veterinarian. Energy and vitamin products may be useful later, once normal eating has returned.</p>
+                <p>Shops and wholesalers can support good use by attaching a simple card to each sale. It should name the species, daily amount, last day of use and storage limit. The importer reviews claims, product class and halal evidence, since statements about healing may place an item under veterinary rules. Staff should also know which signs mean that a customer must call a veterinarian instead of buying a product.</p>
+                <p>Healthy herds are better served by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements should cover a limited recovery period and end when the animal eats and gains weight normally.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Riyadh</h2>
-                <p>What did the vet see, what was given, how many kilos? An animal nutrition supplements supplier in Riyadh peels that off first. Species and number follow.</p>
-                <p>Wholesalers ask about shelf life at forty degrees. Animal nutrition supplements belong in cooled stores, and vans at night.</p>
-                <p>Small bottles for small keepers, with a cup.</p>
-                <p>In the breast pocket:</p>
+                <p>Tell us the diagnosis, species, average weight and number of animals. An animal nutrition supplements supplier in Riyadh can then send composition and directions for one or two relevant items.</p>
+                <p>Wholesalers should ask for the storage range before filling a summer order. Animal nutrition supplements need a temperature-controlled room and quick transfer from the truck.</p>
+                <p>Small bottles with a measuring cup suit keepers who own only a few animals.</p>
+                <p>Other products to consider:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might bundle <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Veterinary wholesalers may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Riyadh</h2>
-                <p>Class, registration, wording, Arabic directions, halal evidence: importer. If you need an animal nutrition supplements exporter in Riyadh, two items with simple formulas are a sensible start.</p>
-                <p>Round the corner of the market: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Brush or hole? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Simple formulas are easier to review than long ones. If you need an animal nutrition supplements exporter in Riyadh, choose two items and let the importer confirm class, wording and Arabic directions.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a> for the usual sequence.</p>
+                <p>Would you like a composition sheet? <a href="../contact-us.php" title="Contact Us">Ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,21 +284,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I carry on if it does them good?</span>
+                        <span>Can use continue after the labelled period?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not beyond the label's days. An animal nutrition supplements supplier in Riyadh should ask why they still need it.</p>
+                        <p>Not without advice. An animal nutrition supplements supplier in Riyadh should first ask why the animal still needs support.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do bottles stand the heat?</span>
+                        <span>How should bottles be protected from summer heat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only within the printed limit. Contact us as an animal nutrition supplements exporter in Riyadh about cool transport.</p>
+                        <p>Keep them within the printed limit at every stage. Contact us as an animal nutrition supplements exporter in Riyadh about suitable transport.</p>
                     </div>
                 </div>
             </div>
@@ -329,18 +329,18 @@
     },
     {
       "@type": "Question",
-      "name": "Can I carry on if it does them good?",
+      "name": "Can use continue after the labelled period?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not beyond the label's days. An animal nutrition supplements supplier in Riyadh should ask why they still need it."
+        "text": "Not without advice. An animal nutrition supplements supplier in Riyadh should first ask why the animal still needs support."
       }
     },
     {
       "@type": "Question",
-      "name": "Do bottles stand the heat?",
+      "name": "How should bottles be protected from summer heat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only within the printed limit. Contact us as an animal nutrition supplements exporter in Riyadh about cool transport."
+        "text": "Keep them within the printed limit at every stage. Contact us as an animal nutrition supplements exporter in Riyadh about suitable transport."
       }
     }
   ]

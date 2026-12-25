@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Bogotá | Varah";
-  $description = "Dairy cattle feed supplements from India for Bogotá savanna dairies, cooperatives, vets and importers from Varah Healthcare: energy, calcium, udder care.";
+  $description = "Dairy cattle feed supplements for Bogotá highland herds on kikuyu and ryegrass: energy, calcium, udder and fertility support by Varah Healthcare.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Bogota,Dairy Cattle Feed Supplements supplier in Bogota,Dairy Cattle Feed Supplements exporter in Bogota,Third party manufacturing of dairy cattle feed supplements in Bogota,Private label dairy cattle feed supplements in Bogota";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Bogotá</h1>
-                    <p class="vpro-product-subtitle">Cheese in the Hot Chocolate. Yes, In It.</p>
+                    <p class="vpro-product-subtitle">Energy, Mineral, Udder and Fertility Support for High-Altitude Grazing Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>Visitors watch in horror as the locals drop cubes of white cheese into their cup, wait, and fish out the strings with a spoon. A minute later they order a second one. It takes good chocolate, but above all it takes milk from the savanna. For dairies, cooperatives, vets and importers that need a dairy cattle feed supplements manufacturer in Bogotá, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Holstein and Normande herds around Bogotá, Ubaté and Boyacá make milk from green pasture throughout most of the year. Kikuyu gives good volume, but its nutrient balance does not always match a productive cow. For dairies, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Bogotá, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For Holstein herds on kikuyu and ryegrass</li>
-                            <li><i class="fas fa-check"></i> For grazing with concentrate, silage or potatoes</li>
-                            <li><i class="fas fa-check"></i> For frosty mornings, wet months and steep fields</li>
-                            <li><i class="fas fa-check"></i> Matched to stage and grams, not to habit</li>
+                            <li><i class="fas fa-check"></i> For Holstein, Normande and crossbred dairy herds</li>
+                            <li><i class="fas fa-check"></i> For kikuyu, ryegrass, concentrate and silage</li>
+                            <li><i class="fas fa-check"></i> For early lactation, frost periods and wet months</li>
+                            <li><i class="fas fa-check"></i> Selected by stage and measured in grams</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How to Drink It Properly</h2>
-                    <p class="vpro-science-desc">There is a method.</p>
+                    <h2 class="vpro-science-title">Limits of a Green Pasture Diet</h2>
+                    <p class="vpro-science-desc">Plenty of grass does not mean a complete ration.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Hot Chocolate</h3>
-                                <p>The ration. Warm it first.</p>
+                                <h3>Energy</h3>
+                                <p>Rapid rumen protein can exceed the energy available to use it.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Cheese</h3>
-                                <p>The extra. Small cubes.</p>
+                                <h3>Minerals</h3>
+                                <p>Potassium is often high, while sodium and calcium may be modest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Patience</h3>
-                                <p>Then the strings appear.</p>
+                                <h3>Fibre</h3>
+                                <p>Very young ryegrass can pass quickly and lower milk fat.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Heat,<br>Drop, Fish Out</h2>
+      <h2>Read the Pasture,<br>Then the Cow</h2>
       <p>
-        With a long spoon.
+        Milk results explain much of the ration.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Heat</h3>
+        <h3>Step 1: Pasture</h3>
         <p>
-          Sort out grass and water.
+          Measure height, regrowth days and forage quality.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Drop</h3>
+        <h3>Step 2: Milk</h3>
         <p>
-          Add one thing at a time.
+          Follow litres, fat, protein and urea across the herd.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fish Out</h3>
+        <h3>Step 3: Balance</h3>
         <p>
-          Look at what it became.
+          Adjust concentrate before choosing an added product.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Milk From Cold Green Meadows</h2>
-                <p>Kikuyu grows here as though it were being paid for it, all year, thick and green. A dairy cattle feed supplements manufacturer in Bogotá's market must know its habits: plenty of protein that escapes quickly, moderate energy, much potassium, little sodium. A cow full of kikuyu isn't automatically a well-fed cow. Rest period, grazing height and the right concentrate are worth more than any tub.</p>
-                <p>Frost at dawn burns the grass, and by midday the sun does the same with your neck. After a night of frost feed intake drops for days. Farms with some silage or hay in reserve don't notice much. Farms without it notice in the tank.</p>
-                <p>Potatoes are cheap when the harvest's good. Sound ones, chopped, in limited amounts, introduced slowly. Green or sprouted ones contain solanine and stay out. Whole ones can stick in the throat, and that's an emergency.</p>
-                <p>Fresh cows on steep paddocks lose weight, as walking uphill costs energy. Dairy cattle feed supplements with energy may be useful for them if a nutritionist finds a gap, but a paddock closer to the parlour costs nothing.</p>
-                <p>In the rainy months teats are muddy and cell counts rise. Clean tracks, dry wipes, sound liners, and a vet for treatment. Udder products can accompany, not cure.</p>
-                <p>Make chocolate for the whole team. Everyone's given a cup and one cube of cheese, and must wait. The impatient fish theirs out after twenty seconds: hard, squeaky, a disappointment. The forgetful look in after a quarter of an hour, and the cheese has vanished into the depths. Around minute three it's perfect. It pulls a string as far as your ear! Now put the question: how long did we wait with the last product we gave the cows? Someone remembers four days, then something else was bought. Someone else thinks it's been going in since the year before last, nobody quite knows why. So, too early and too late. Write on the feed store door, in chocolate for all we care: product, group, start, day on which we'll look, day on which it ends. Three weeks for milk and solids, perhaps, longer for fertility, the adviser says how long. On that day the entire team comes and pulls the string together. If there isn't one, no more cheese of that kind. Then a second cup, for reasons of science.</p>
-                <p>For minerals go to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, for the rumen <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Drop in dairy cattle feed supplements when the cup is hot. Wait. Now. Look at that.</p>
+                <h2>Balancing Kikuyu and Ryegrass for Milk</h2>
+                <p>Heavy nitrogen fertiliser can produce lush kikuyu with a high protein content. Cows then use energy to remove the surplus, and milk urea rises. A dairy cattle feed supplements manufacturer in Bogotá's market should look at that figure before suggesting more protein. An energy-rich concentrate, better grazing intervals and suitable fibre may improve the balance at lower cost.</p>
+                <p>Caution is needed after fertilising followed by cloudy, cold weather. Young grass may accumulate nitrate, which can become life-threatening once converted in the rumen. Dark brown gums, weakness or fast breathing need emergency veterinary care. Respect the interval after fertilising and have doubtful pasture tested instead of relying on an additive.</p>
+                <p>Frost usually comes on clear nights during drier months. Leaves turn brown and grazing value falls within days. Farms with hay or silage can feed cows without sending them back too early to weak regrowth. An energy product may help selected fresh cows, but it cannot fill the whole forage gap. Calculate the reserve before the dry months begin.</p>
+                <p>Potatoes and vegetables rejected by markets are common alternative feeds on the plateau. Use only sound potatoes, cut them to reduce choking and introduce them slowly. Green or sprouted tubers contain harmful substances. Include their starch in the concentrate calculation, otherwise the risk of acidosis rises.</p>
+                <p>Steep lanes and wet pastures are hard on feet. Udder hygiene is also difficult where cows are milked in the field. Clean hands, suitable teat disinfection, dry cloths for single use and prompt culture of infected quarters are essential. Our udder supplement gives nutritional support and is not a mastitis medicine.</p>
+                <p>Fertility depends on body condition, heat detection, minerals and healthy recovery after calving. Cows that lose much weight in the first weeks deserve attention before another breeding product is bought. The veterinarian should examine animals with discharge or repeated returns, and the nutritionist can check energy and phosphorus supply. Good heat records make both visits more productive.</p>
+                <p>The mineral side is explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen products under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should follow a pasture and milk analysis. Under highland conditions, that often prevents extra protein from being bought by mistake.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to highland grazing dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Bogotá</h2>
-                <p>Dairies can send grazing rotation, kilos of concentrate, litres, solids and milk urea. A dairy cattle feed supplements supplier in Bogotá sees from the last figure whether protein is running straight through.</p>
-                <p>Cooperatives could compare ten farms on the same grass. Dairy cattle feed supplements then have something to be measured against.</p>
-                <p>Start outside the frost weeks, or the weather will take the credit.</p>
-                <p>Also on the breakfast table:</p>
+                <p>Useful data are pasture type, fertiliser interval, concentrate per cow, litres and milk urea. With them, a dairy cattle feed supplements supplier in Bogotá can discuss whether energy, minerals or another change should be examined first.</p>
+                <p>Milk collection groups can compare several farms at the same altitude. Dairy cattle feed supplements should be tested on similar cows before being recommended to all members.</p>
+                <p>Close bags at once during foggy or rainy weather.</p>
+                <p>Other products for highland dairies:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals beside kikuyu.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For high yielders after calving, on advice.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Cooperatives may want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs carrying their own name</a>.</p>
+                <p>Milk groups can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy line with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Bogotá</h2>
-                <p>Send the ration, stage of the cows and the importer's list, and you'll get contents and grams. If you need a dairy cattle feed supplements exporter in Bogotá, please mention the altitude as well.</p>
-                <p>What follows is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How long was the string? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Energy fats, herbs and breeding ingredients need to be checked separately by the importer. A company choosing a dairy cattle feed supplements exporter in Bogotá should ask for their origin and directions in Spanish draft form.</p>
+                <p>For the next steps, see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Share your pasture and milk figures through <a href="../contact-us.php" title="Contact Us">our enquiry page</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Vienna | Varah Healthcare";
-  $description = "Mineral mixture from India for Vienna dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Vienna importers, feed mills and cattle, sheep and goat farms by Varah Healthcare: calcium, phosphorus, zinc, vitamins.";
   $keyword = "Mineral Mixture manufacturer in Vienna,Mineral Mixture supplier in Vienna,Mineral Mixture exporter in Vienna,Third party manufacturing of mineral mixture in Vienna,Private label mineral mixture in Vienna";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Vienna</h1>
-                    <p class="vpro-product-subtitle">In the Old Coffee House the Waiter Used to Bring a Card With Twenty Shades of Brown Painted on It, You'd Point at One, and That's Exactly How Your Coffee Came</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Maize, Grain, Grass and Hay Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>From black to almost white, all of them with numbers. Fourteen, please. In a cup, on a silver tray, a glass of water beside it. If it was a thirteen it went back. The waiter knew the regulars: the judge an eight, the widow a seventeen, on Sundays a nineteen. Just saying coffee, that got you a pitying look. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Vienna, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Beef cattle on maize near the Danube and dairy cows on grass in the Waldviertel do not need the same mineral. The ration decides, and one bag rarely suits every group. For cattle, sheep, goat and dairy farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Vienna, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India, with custom blends open for discussion.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For grass silage, hay, pasture, maize and grain</li>
+                            <li><i class="fas fa-check"></i> For maize silage, grain, grass silage, hay and pasture</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Fourteen, please. Not just coffee</li>
+                            <li><i class="fas fa-check"></i> Custom blends calculated from your ration</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Marble Table With a Card</h2>
-                    <p class="vpro-science-desc">A fourteen.</p>
+                    <h2 class="vpro-science-title">Typical Gaps by Ration</h2>
+                    <p class="vpro-science-desc">Confirm each one with an analysis.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Card</h3>
-                                <p>Different rations need different minerals.</p>
+                                <h3>Maize and Grain</h3>
+                                <p>Calcium and sodium are usually low, while phosphorus is often sufficient.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Number</h3>
-                                <p>Grams per head per day, worked out.</p>
+                                <h3>Grass Silage and Hay</h3>
+                                <p>Sodium, selenium and zinc may be low, and copper for cattle. Potassium can be high.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Glass of Water</h3>
-                                <p>Salt and water. They always come with it.</p>
+                                <h3>Spring Pasture</h3>
+                                <p>Magnesium needs attention, especially for older cows with calves.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Point, Pour</h2>
+      <h2>From Analysis<br>to Daily Amount</h2>
       <p>
-        On a silver tray.
+        Three figures are enough to begin.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Supply</h3>
         <p>
-          Find out what the ration already holds.
+          Add up minerals from forage, concentrate and licks.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Point</h3>
+        <h3>Step 2: Demand</h3>
         <p>
-          Pick the blend and gram figure that fit.
+          Set the need by weight, growth, milk and stage.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pour</h3>
+        <h3>Step 3: Gap</h3>
         <p>
-          Give exactly that, daily, to each group.
+          Feed only the difference, mixed evenly each day.
         </p>
       </div>
     </div>
@@ -204,13 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Number Do Your Cows Take?</h2>
-                <p>Mineral feed, please, says someone at the counter. A mineral mixture manufacturer in Vienna's market gives them that pitying look, quite kindly, and brings the card. Maize silage and grain for bulls: calcium's missing, sodium too, and phosphorus there's enough of. Grass silage and hay: calcium's there, often lots of potassium, phosphorus can be short, selenium nearly always. Pasture in spring: magnesium. Suckler cows in winter on straw: a bit of everything.</p>
-                <p>So one sack can't suit everybody. Ours has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, with vitamins and lactobacillus. Whether that's a fourteen or a six for you your ration decides, and if phosphorus isn't needed another blend's better, since the surplus lands in the streams.</p>
-                <p>The general guide's 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep. Upper limits for zinc, copper, selenium count everything together.</p>
-                <p>Salt extra, water always. Sheep: watch copper. Dry cows before calving: another one. Horses, hens, pigs: no.</p>
-                <p>Coffee! calls the uncle, he's got a tray and tails on, the barn's a coffee house. He pours the same for all of them, out of an eleven-litre pot: the bull, the suckler cow, the sheep. The bull, that's the nephew in a brown jumper, spits it out. Too much of that one. The sheep, that's the aunt, sniffs and goes back a pace. The grandmother brings the card, she painted it herself, with tea, beetroot and soot. What are you eating? she asks. Maize, says the nephew. Then you're a six. The girl writes it on his table. Hay from the hill? Fourteen. The vet reads what's in the sack, does the sum and pours: a spoonful there, half a one there, and for the lady with the wool a different pot, there's no red in it. A glass of water for everyone. Silence. They're slurping. The uncle's going round with the bill. A waiter had served one old gentleman for thirty years, a seventeen, at the window. Lately he couldn't see the card any more, he couldn't taste much either, and every day he asked for it all the same, and pointed somewhere. A three. A nine. Very good, sir, said the waiter. He brought a seventeen. The old man drank, and looked out of the window. Exactly right, he said.</p>
-                <p>New grass: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's got a number. What's yours?</p>
+                <h2>Matching Minerals to Eastern Austrian Rations</h2>
+                <p>Farmers sometimes ask for mineral feed as if there were only one kind. A mineral mixture manufacturer in Vienna's market needs to answer with a question about the ration. Fattening bulls on maize silage and grain usually need calcium and sodium. Dairy cows on young grass may have enough calcium but too little sodium or selenium. Both groups are cattle, but they need different products.</p>
+                <p>Our standard product contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, together with vitamins and lactobacillus. General guidance is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, sheep and goats. The real amount follows from the ration and from EU maximum levels.</p>
+                <p>Phosphorus deserves a second look. Grain and oilseed meals already contain plenty, so rations built on them may need little or none from a mineral. The surplus leaves with the manure and can reach streams and lakes. In such cases a custom blend with less phosphorus is the more sensible choice.</p>
+                <p>The same thinking applies to trace elements. Zinc, copper and selenium from concentrate, mineral, bolus and lick must be added together, and the importer compares the total with the legal limits. Our product does not list selenium as a main value. Where a shortage is confirmed, the veterinarian or nutritionist should name the source.</p>
+                <p>Some groups need special care. Sheep are sensitive to copper, so composition must be checked before use. Dry cows close to calving normally need a mineral low in calcium. The mixture is not intended for horses, pigs or poultry, which have different requirements.</p>
+                <p>Feeding technique decides whether the calculation reaches the animal. In a mixer wagon, add the mineral with other dry parts and mix long enough. Without a wagon, spread it over concentrate for each animal instead of leaving an open bag. Salt and clean water should always be available.</p>
+                <p>During feed changes, compare <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Milking cows are covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, and animals in recovery under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture gives good value when it closes a calculated gap and adds nothing that is already there.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For grass, hay, maize and grain rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -228,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Vienna</h2>
-                <p>Maize or grass, bulls or cows, what's already in there? A mineral mixture supplier in Vienna holds out the card for that. Head, analysis.</p>
-                <p>Feed mills could number their blends by ration and not by price. Mineral mixture would then be ordered as people order coffee.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>On the same tray:</p>
+                <p>Send the ration, group, number of animals and any analysis. A mineral mixture supplier in Vienna can then compare our standard values with the gap you have calculated.</p>
+                <p>Mills could name their blends by ration, for example maize, grass or pasture. Mineral mixture sold in this way is easier for farmers to choose correctly.</p>
+                <p>Keep bags closed, dry and off the ground, with the batch code visible.</p>
+                <p>Products used beside minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -240,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Mills might paint <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a card of their own</a>.</p>
+                <p>Feed mills can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">minerals under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -251,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Vienna</h2>
-                <p>Is it a mineral feed or a complementary feed, and what may it hold of each trace element? If you need a mineral mixture exporter in Vienna, let the importer decide that with our analysis.</p>
-                <p>On a tray: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Fourteen? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer decides whether the product is handled as a mineral feed or in another category, and checks the lactobacillus strain. To support that work, a mineral mixture exporter in Vienna should send complete values in milligrams per kilogram.</p>
+                <p>Next steps are shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>What is in your ration now? <a href="../contact-us.php" title="Contact Us">Send us the figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which minerals go with maize silage?</span>
+                        <span>Which minerals are needed with maize silage?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly calcium and sodium with trace elements, and seldom much phosphorus. Work out the ration.</p>
+                        <p>Mostly calcium, sodium and trace elements. Phosphorus is often covered by grain and protein feeds, so calculate it first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>And with grass silage?</span>
+                        <span>Can bulls and dairy cows use the same product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often selenium, zinc, copper for cattle, sodium. Mind potassium and magnesium in spring.</p>
+                        <p>Sometimes, but it is rarely ideal. A mineral mixture supplier in Vienna should ask for both rations.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can bulls and cows share a sack?</span>
+                        <span>How much would sixty adult cattle use in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely ideal. A mineral mixture supplier in Vienna should ask about both rations.</p>
+                        <p>About 72 to 90 kg by the general guide of 40 to 50 grams a day, before any correction for the ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for sixty cows a month?</span>
+                        <span>Can the standard formula be changed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 72 to 90 kilos by the general guide, corrected by your ration. Contact us as a mineral mixture exporter in Vienna.</p>
+                        <p>Yes, a custom blend can be discussed. Contact us as a mineral mixture exporter in Vienna with the ration details.</p>
                     </div>
                 </div>
             </div>
@@ -318,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which minerals go with maize silage?",
+      "name": "Which minerals are needed with maize silage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly calcium and sodium with trace elements, and seldom much phosphorus. Work out the ration."
+        "text": "Mostly calcium, sodium and trace elements. Phosphorus is often covered by grain and protein feeds, so calculate it first."
       }
     },
     {
       "@type": "Question",
-      "name": "And with grass silage?",
+      "name": "Can bulls and dairy cows use the same product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often selenium, zinc, copper for cattle, sodium. Mind potassium and magnesium in spring."
+        "text": "Sometimes, but it is rarely ideal. A mineral mixture supplier in Vienna should ask for both rations."
       }
     },
     {
       "@type": "Question",
-      "name": "Can bulls and cows share a sack?",
+      "name": "How much would sixty adult cattle use in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely ideal. A mineral mixture supplier in Vienna should ask about both rations."
+        "text": "About 72 to 90 kg by the general guide of 40 to 50 grams a day, before any correction for the ration."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for sixty cows a month?",
+      "name": "Can the standard formula be changed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 72 to 90 kilos by the general guide, corrected by your ration. Contact us as a mineral mixture exporter in Vienna."
+        "text": "Yes, a custom blend can be discussed. Contact us as a mineral mixture exporter in Vienna with the ration details."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Argentina | Varah";
-  $description = "Livestock feed supplement range from India for Argentina cattle, sheep, goat and dairy farms, feedlots, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for Argentina ranches, feedlots, sheep and goat farms. Varah Healthcare offers rumen, bloat, iron and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Argentina,Livestock Feed Supplements supplier in Argentina,Livestock Feed Supplements exporter in Argentina,Third party manufacturing of livestock feed supplements in Argentina,Private label livestock feed supplements in Argentina";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Argentina</h1>
-                    <p class="vpro-product-subtitle">In Front of Twenty Loose Horses Walks an Old Mare With a Bell Round Her Neck, She's Neither Fast Nor Pretty, but Where She Goes They All Go, and Where She Stops They Sleep</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Pasture and Feedlot Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>No rope, no fence, eight hundred kilometres. Clonk, clonk. At night the drover lies down with his head on the saddle and listens: as long as it's clonking slowly they're grazing. If it's quick something's wrong. If you take the bell off her the twenty are in twenty different valleys by dawn. For cattle, sheep, goat and dairy farms, feedlots, vets and importers that need a livestock feed supplement manufacturer in Argentina, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Beef production in Argentina often begins on natural grass and ends on maize, with lucerne, oats or stubble in between. Every move changes the rumen, and the first days carry the greatest risk. For cattle, sheep, goat and dairy farms, feedlots, vets and importers that need a livestock feed supplement manufacturer in Argentina, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For ranches, feedlots, sheep and goat farms, dairies and calves</li>
-                            <li><i class="fas fa-check"></i> For natural pasture, lucerne, oats, maize, stubble, hay and silage</li>
-                            <li><i class="fas fa-check"></i> For weaning, feedlot entry, lucerne, winter oats and transport</li>
-                            <li><i class="fas fa-check"></i> Clonk, clonk</li>
+                            <li><i class="fas fa-check"></i> For ranches, feedlots, sheep and goat farms, and dairies</li>
+                            <li><i class="fas fa-check"></i> For natural pasture, lucerne, oats, maize, stubble and silage</li>
+                            <li><i class="fas fa-check"></i> For weaning, feedlot entry and seasonal feed changes</li>
+                            <li><i class="fas fa-check"></i> Directions written for each species</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Ground With Your Head on the Saddle</h2>
-                    <p class="vpro-science-desc">It's clonking slowly.</p>
+                    <h2 class="vpro-science-title">Feed Changes That Need Planning</h2>
+                    <p class="vpro-science-desc">Risk depends on the feed the animal is leaving and the feed ahead.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bell Mare</h3>
-                                <p>Hay. She goes in front, everything follows.</p>
+                                <h3>Grass to Feedlot</h3>
+                                <p>New calves face transport, unfamiliar troughs and a richer diet at once.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Twenty</h3>
-                                <p>Rumen microbes. Lose them and you've lost.</p>
+                                <h3>Hay to Lucerne</h3>
+                                <p>Rapid intake of young growth can produce dangerous bloat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fast Clonking</h3>
-                                <p>Bloat, acid, scours. Get up and look.</p>
+                                <h3>Pasture to Winter Oats</h3>
+                                <p>Low magnesium and very wet forage affect lactating cows most.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lead,<br>Follow, Listen</h2>
+      <h2>Settle, Step<br>and Observe</h2>
       <p>
-        Without a rope.
+        Allow two to three weeks for a full change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lead</h3>
+        <h3>Step 1: Settle</h3>
         <p>
-          Put long hay in front of each change.
+          Provide rest, water and long hay after arrival.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Follow</h3>
+        <h3>Step 2: Step</h3>
         <p>
-          Raise grain or green at walking pace.
+          Raise grain in small stages, keeping enough fibre in the diet.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Listen</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Check cud and dung night and morning.
+          Check rumination, dung, lameness and empty trough space daily.
         </p>
       </div>
     </div>
@@ -198,13 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Wearing the Bell?</h2>
-                <p>Calves off their mothers on Tuesday, lorry on Wednesday, maize on Thursday. There's no mare in front, and they're running off into twenty valleys: coughing, acid, bloat, hooves. A livestock feed supplement manufacturer in Argentina's market hangs the bell round good hay's neck. First three days in the feedlot: hay, water, rest, a trough they all fit at. Then the ration, in three to four steps over three weeks, with less and less hay but never none.</p>
-                <p>Other drives: on to lucerne in October, filled beforehand, not wet, watching for the first two hours. On to oats in June, with magnesium and dry stuff beside it. On to maize stubble, where they pick up the cobs first, so not hungry. From summer to winter range with sheep in the south, no more than their feet can take.</p>
-                <p>In between yeast, enzymes, herbs can walk along at the side, by the label. For slight bloat a 100 ml bottle, on advice. If the left flank's higher than her back it's a vet or a trocar by somebody who can do that.</p>
-                <p>Medicated feed additives for cattle kill horses, keep them apart. Ours isn't for horses either. Sheep: copper.</p>
-                <p>Clonk, clonk. In front walks the grandmother, she's got a cowbell round her neck and a bale of hay on her shoulder. Behind her there are twenty calves, one's the nephew in a brown jumper, he was still with his mother yesterday, he's sniffling. The uncle's overtaking on the right. Follow me! He's got maize, eleven sacks, and a trumpet. Tarara! Ten of them run after him. In the evening there are ten lying there with blown-up tummies. Not a sound from the bell. The vet's kneeling, a tube, a small bottle, that took all night. In the morning the grandmother goes on ahead again. A wisp of hay each. Clonk. In the hay there's a handful of maize. Clonk. Three days. Two handfuls. From the second to the fifth step the girl throws in a pinch from the tin. The nephew's walking with his nose on the bale. He's stopped sniffling. The uncle brings up the rear, he's blowing the trumpet very softly. The old mare of a drover had gone blind, in her last year. He noticed it, the others didn't. She walked more slowly, she put down each hoof as if she were asking. They followed her all the same. He'd ridden up beside her and tied a second bell to his own stirrup. Clonk, it went on the left. Clonk, on the right. She'd turned her ear and walked towards it.</p>
-                <p>All the way: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement walks beside them from step two to five. Is it clonking slowly?</p>
+                <h2>Safer Transitions for Cattle, Sheep and Goats</h2>
+                <p>A calf that was weaned on Monday, transported on Tuesday and given a full maize ration on Wednesday has had no chance to adapt. The first advice from a livestock feed supplement manufacturer in Argentina's market should be a calendar. Two or three days of good hay, water and rest are followed by a starter ration, with grain raised in several steps over the next weeks.</p>
+                <p>Trough space is often forgotten. If shy calves cannot reach the feed, the average intake looks normal although some eat too much and others almost nothing. Sort animals by size, provide enough length for all of them and offer the ration at regular hours. Loose grey dung, sore feet or sudden refusal may indicate acidosis.</p>
+                <p>Lucerne supports excellent gains but needs respect. The danger of bloat is highest when hungry cattle enter young, moist growth. Fill them with roughage beforehand, begin with short periods and inspect them often in the first hours. Our 100 ml bloat product is intended for mild cases on veterinary advice. Marked swelling or laboured breathing is an emergency.</p>
+                <p>Winter oats bring a different problem. The young plant can be low in magnesium and dry matter, and lactating cows may show staggers after cold, cloudy weather. Hay and a magnesium plan agreed with the vet are needed before turnout. Rumen herbs or yeast do not prevent this deficiency.</p>
+                <p>Cattle on maize stubble first look for fallen ears. After a harvest with heavy losses they can eat a dangerous amount of grain in one day. Check the field, limit the time on it and offer other feed first. Similar care is needed in sorghum regrowth, where drought or frost can raise prussic acid.</p>
+                <p>Sheep in Patagonia and Corrientes need their own instructions because excess copper is toxic to them. Goats in the dry west and north eat shrubs that vary greatly in quality. Neither should receive a cattle product unless the label includes them. Medicated cattle feeds with ionophores must also be kept away from horses.</p>
+                <p>Continuous mineral feeding is covered in <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery after parasites in <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should support the planned transition and be reviewed once dung, appetite and rumination are normal.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, sheep and goats</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -222,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Argentina</h2>
-                <p>Days since weaning, kilometres, what's the first meal? A livestock feed supplement supplier in Argentina listens for the bell. Weight, head.</p>
-                <p>Feedlots could pay a bonus for calves that already know a trough. A livestock feed supplement does less than that.</p>
-                <p>Dry, yeast cool.</p>
-                <p>On the same drive:</p>
+                <p>Share the arrival weight, origin, first ration and target ration. A livestock feed supplement supplier in Argentina needs this sequence to judge which product fits and on which day it should start.</p>
+                <p>Feedlots may ask for larger packs suited to a mixer, whereas goat keepers want small measured amounts. A livestock feed supplement for each group needs its own feeding table.</p>
+                <p>Store live yeast at the temperature on the label and keep powders dry.</p>
+                <p>Other items for ruminant farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -234,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might lead with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant line under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -245,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Argentina</h2>
-                <p>Weaning's from February to April. If you need a livestock feed supplement exporter in Argentina, count back: registration, ship, port, and you'll see it's a job for the year before.</p>
-                <p>Eight hundred kilometres: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Clonk? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Autumn weaning creates a sharp peak in demand. If your business needs a livestock feed supplement exporter in Argentina, place product review and registration questions well before that season.</p>
+                <p>Yeast, enzymes and herbs are listed individually in the file for <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you receive calves for finishing? <a href="../contact-us.php" title="Contact Us">Tell us about the ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -263,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What do calves need on day one in the feedlot?</span>
+                        <span>What should calves receive on arrival at a feedlot?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Long hay, clean water, rest, space at the trough. Grain comes in small steps from day three or four.</p>
+                        <p>Clean water, long hay, rest and enough trough space come first. Grain is then introduced in small steps under a feeding plan.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I prevent bloat on lucerne?</span>
+                        <span>When is lucerne most dangerous for bloat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Never hungry, never wet, watch the first hours, and ask your vet about anti-bloat measures.</p>
+                        <p>Risk is high when hungry cattle enter young or wet growth. Feed roughage first and watch them closely.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does yeast replace the three weeks?</span>
+                        <span>Can yeast shorten the change to grain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in Argentina can walk beside the change, but not in front.</p>
+                        <p>It cannot replace gradual adaptation. A livestock feed supplement supplier in Argentina should still recommend two to three weeks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have larger packs?</span>
+                        <span>Are larger packs available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned. Contact us as a livestock feed supplement exporter in Argentina.</p>
+                        <p>They can be discussed for feedlots and mills. Contact us as a livestock feed supplement exporter in Argentina with your monthly use.</p>
                     </div>
                 </div>
             </div>
@@ -312,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What do calves need on day one in the feedlot?",
+      "name": "What should calves receive on arrival at a feedlot?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Long hay, clean water, rest, space at the trough. Grain comes in small steps from day three or four."
+        "text": "Clean water, long hay, rest and enough trough space come first. Grain is then introduced in small steps under a feeding plan."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I prevent bloat on lucerne?",
+      "name": "When is lucerne most dangerous for bloat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Never hungry, never wet, watch the first hours, and ask your vet about anti-bloat measures."
+        "text": "Risk is high when hungry cattle enter young or wet growth. Feed roughage first and watch them closely."
       }
     },
     {
       "@type": "Question",
-      "name": "Does yeast replace the three weeks?",
+      "name": "Can yeast shorten the change to grain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in Argentina can walk beside the change, but not in front."
+        "text": "It cannot replace gradual adaptation. A livestock feed supplement supplier in Argentina should still recommend two to three weeks."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have larger packs?",
+      "name": "Are larger packs available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned. Contact us as a livestock feed supplement exporter in Argentina."
+        "text": "They can be discussed for feedlots and mills. Contact us as a livestock feed supplement exporter in Argentina with your monthly use."
       }
     }
   ]

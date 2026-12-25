@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Australia | Varah";
-  $description = "Animal feed supplements from India for Australia importers, feed mills, cattle, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Australia importers, feed mills, cattle, sheep, goat and poultry farms, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Australia,Animal feed supplements supplier in Australia,Animal feed supplements exporter in Australia,Third party manufacturing of animal feed supplements in Australia,Private label animal feed supplements in Australia,Veterinary feed supplements Australia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">

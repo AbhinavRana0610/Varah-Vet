@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Manila | Varah";
-  $description = "Animal nutrition supplements from India for Manila vets, farm shops, livestock owners and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements for Manila vets, livestock offices, shops and importers from Varah Healthcare, India: iron, liver and vitamin support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Manila,Animal Nutrition Supplements supplier in Manila,Animal Nutrition Supplements exporter in Manila,Third party manufacturing of animal nutrition supplements in Manila,Private label animal nutrition supplements in Manila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Manila</h1>
-                    <p class="vpro-product-subtitle">An Island in a Lake on an Island in a Lake on an Island</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support After Disease, Parasites or Severe Weather</p>
 
                     <div class="vpro-product-features">
-                        <p>From the ridge you see a big lake. In it is a volcano. In the volcano there's another lake, and in that a tiny rock. Someone who only looks at the rock doesn't know that everything round about is hot. For vets, farm shops, livestock owners and importers that need an animal nutrition supplements manufacturer in Manila, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Storms, floods, parasites and transport can leave farm animals weak and short of feed. Extra nutrition may help recovery, but only after urgent illness has been treated and safe feed has been restored. For vets, livestock offices, clinics, shops and importers that need an animal nutrition supplements manufacturer in Manila, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For vets, municipal livestock offices, shops and farms</li>
-                            <li><i class="fas fa-check"></i> For cattle, goats, sheep, horses and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After flukes, worms, typhoons, ash or transport</li>
-                            <li><i class="fas fa-check"></i> The cause has a cause</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats, sheep and poultry by label</li>
+                            <li><i class="fas fa-check"></i> After flukes, worms, typhoons or transport</li>
+                            <li><i class="fas fa-check"></i> Diagnosis first, supplement second</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Up on the Ridge</h2>
-                    <p class="vpro-science-desc">Bring a jacket.</p>
+                    <h2 class="vpro-science-title">Priorities After a Typhoon or Flood</h2>
+                    <p class="vpro-science-desc">Work in this order to prevent further losses.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rock</h3>
-                                <p>She is pale. You can see that.</p>
+                                <h3>Safety</h3>
+                                <p>Move people and animals to dry ground, away from loose roofing and wires.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Inner Lake</h3>
-                                <p>Blood loss, by worm or fluke.</p>
+                                <h3>Water and Feed</h3>
+                                <p>Provide clean water and discard feed that was soaked or contaminated.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Outer Lake</h3>
-                                <p>Wet pasture. It goes on and on.</p>
+                                <h3>Health</h3>
+                                <p>Treat wounds, look for fever and report unusual illness or deaths.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Zoom Out,<br>Ask, Zoom In</h2>
+      <h2>Support Recovery<br>With Clear Records</h2>
       <p>
-        Then have some soup.
+        One page per animal or group is enough.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Zoom Out</h3>
+        <h3>Step 1: Diagnose</h3>
         <p>
-          What lies round the symptom?
+          Note the veterinarian's findings and any laboratory result.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ask</h3>
+        <h3>Step 2: Dose</h3>
         <p>
-          The vet, the lab, the season.
+          Calculate the labelled amount from species and body weight.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Zoom In</h3>
+        <h3>Step 3: Discontinue</h3>
         <p>
-          Help one animal, for days.
+          End the course on time and assess whether the animal has improved.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>And What Is Round That?</h2>
-                <p>A pale goat's the rock. Around it's a lake: worms are sucking her blood. Around that's an island: twenty goats on a quarter of a hectare. And round this again a lake: rain for six months. An animal nutrition supplements manufacturer in Manila's market sells something for the rock. If nobody looks further out, it'll be selling it again next month.</p>
-                <p>With cattle and carabaos on paddy fields, liver fluke's the usual suspect. Dung tests, the right drug, the right time, and feed cut above the waterline. After that liver support and iron can help recovery, for species named on the label.</p>
-                <p>After a typhoon animals stand in dirty water, get leptospirosis, foot rot, pneumonia. Dry ground, clean water, vet. People can catch leptospirosis too, so boots on.</p>
-                <p>Ash from the volcano grinds teeth and irritates lungs. Wash the feed, cover the water.</p>
-                <p>Vitamins, energy, immunity support: for the days on the label, for a reason, with an end.</p>
-                <p>Draw circles. In the sand by the house somebody draws a little ring with a stick, as big as a plate, and writes in it: kid goat, cough. A second person draws one round it and asks: what's round that? Wet bedding. A third, further out: and round that? The roof's leaking. Next ring, now they're already standing by the fence: since the typhoon. And round that? Nobody mended it, because father's working on a ship and only comes at Christmas. Silence. Everybody's inside the outermost ring, and the kid goat's a dot in the middle. So where do we begin? One wants to run to the shop for something for coughs. He's got to jump over all the rings, and lands on the dot, wobbling on one leg, and round him it's still raining in. The grandmother says, ring three. There are two sheets of tin behind the kitchen. Everyone goes along ring three, someone's holding the ladder. Then ring two, dry litter. And only then somebody walks into the middle, slowly, with the vet on the phone, and if she says so, with a bottle as well, five days. The father gets a photo of the circles. He writes back that he'll do ring five at Christmas, the gutter. On the ridge they sell hot beef soup to the people who are looking down. After the third spoonful you can see the rock better, they claim.</p>
-                <p>Those standing on dry ground are fine with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements belong in the innermost ring. Which one's leaking?</p>
+                <h2>Helping Animals Regain Condition in the Tropics</h2>
+                <p>Recovery is easier to manage when medicine and nutrition have separate roles. An animal nutrition supplements manufacturer in Manila's market should explain that iron, vitamins, liver and energy items support the body, whereas a veterinarian treats infection or parasites. Mixing these roles leads to delay. Farm staff should know who made the diagnosis, what was prescribed and when the supplement ends.</p>
+                <p>Liver flukes affect cattle and carabaos in wet grazing areas, including land used for rice. Poor growth, pale tissues or swelling below the jaw may occur, although other diseases can look similar. The local veterinarian can advise on testing and treatment months. Keeping animals away from snail-infested wet ground, where possible, helps to reduce repeated infection.</p>
+                <p>Goats often lose condition because pasture is short, contaminated with worm larvae or both. Moving them to a raised house with cut feed can reduce exposure. Check eyelid colour and dung before choosing treatment. Iron alone does not remove the worms, and repeated deworming without testing may leave the farm with drugs that no longer work.</p>
+                <p>Volcanic ash can irritate eyes and airways and cover pasture and water sources. Bring animals under cover, wash feed troughs and provide clean stored forage. A cough or poor appetite that continues needs examination. Vitamin or energy support may be suitable for a short period, but it cannot remove ash from feed or repair a breathing problem.</p>
+                <p>Flood exposure increases the danger of wounds, foot infection and leptospirosis, which can also affect people. Workers should wear boots and gloves and wash well after handling animals. Fever, jaundice, dark urine or abortions call for veterinary investigation. A supplement must not be used to cover signs while an infectious disease spreads through the group.</p>
+                <p>Local offices preparing emergency supplies need products with long enough shelf life, sealed packs and directions that volunteers can read. Feed, water containers and access to a veterinarian should have priority in the budget. A smaller number of relevant supplements can be added after the health team has reviewed species, doses and storage.</p>
+                <p>As animals return to normal feeding, use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> where the ration needs it and see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for gradual feed changes. Flocks are covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements work within a recovery plan and should not become a permanent replacement for sufficient feed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Manila</h2>
-                <p>Tell an animal nutrition supplements supplier in Manila the rock and at least two rings round it. Then sizes and numbers.</p>
-                <p>Municipal vets and shops often work together. Animal nutrition supplements on the shelf should be those that the vet knows too.</p>
-                <p>Closed, cool, above flood level: that's how bottles survive the season.</p>
-                <p>In other rings:</p>
+                <p>State the animal, diagnosis, age or weight and treatment already given. An animal nutrition supplements supplier in Manila can then provide product information for the attending veterinarian to assess.</p>
+                <p>Livestock offices should ask for composition and shelf life before planning a purchase. Animal nutrition supplements for emergency stores need regular checks and rotation.</p>
+                <p>Never decant liquids into unmarked drink bottles.</p>
+                <p>See products for the next feeding stage:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics might plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a few bottles in their own name</a>.</p>
+                <p>Clinics can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">supplements under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Manila</h2>
-                <p>Whether an item's registered as a feed or a veterinary product is up to the importer and the authority. If you need an animal nutrition supplements exporter in Manila, we'll send contents and draft text.</p>
-                <p>The boat goes on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>How many rings? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer needs to decide with a qualified adviser whether each item belongs to the feed or veterinary category. If you need an animal nutrition supplements exporter in Manila, send the proposed claim and species for review.</p>
+                <p>Preparation and packing are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>Veterinary buyers can <a href="../contact-us.php" title="Contact Us">request composition and pack data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why does my goat keep getting pale again?</span>
+                        <span>Why does my goat become pale again after treatment?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Probably because the pasture stays infected. Ask a vet about testing, fewer animals and rested ground.</p>
+                        <p>It may be picking up new worms from the same pasture. Ask a vet about testing, resistance, lower stocking and rested ground.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What must I do after a flood?</span>
+                        <span>What should I do for animals after a flood?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dry place, clean water, check feet and wounds, wear boots, and call a vet about fever.</p>
+                        <p>Move them to dry ground, give clean water, check feet and wounds, wear boots and call a vet if any animal has fever.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can a barangay buy a common box?</span>
+                        <span>Can a livestock office order for several farms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer or shop, with a vet's advice. Contact us as an animal nutrition supplements exporter in Manila for a list.</p>
+                        <p>Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Manila for species and composition details.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why does my goat keep getting pale again?",
+      "name": "Why does my goat become pale again after treatment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Probably because the pasture stays infected. Ask a vet about testing, fewer animals and rested ground."
+        "text": "It may be picking up new worms from the same pasture. Ask a vet about testing, resistance, lower stocking and rested ground."
       }
     },
     {
       "@type": "Question",
-      "name": "What must I do after a flood?",
+      "name": "What should I do for animals after a flood?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry place, clean water, check feet and wounds, wear boots, and call a vet about fever."
+        "text": "Move them to dry ground, give clean water, check feet and wounds, wear boots and call a vet if any animal has fever."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can a barangay buy a common box?",
+      "name": "Can a livestock office order for several farms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer or shop, with a vet's advice. Contact us as an animal nutrition supplements exporter in Manila for a list."
+        "text": "Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Manila for species and composition details."
       }
     }
   ]

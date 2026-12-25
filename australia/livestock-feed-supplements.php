@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Australia | Varah";
-  $description = "Livestock feed supplement range from India for Australia cattle, sheep, goat and dairy farms, feedlots, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for Australia cattle, sheep and goat farms from Varah Healthcare, India: rumen, bloat, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Australia,Livestock Feed Supplements supplier in Australia,Livestock Feed Supplements exporter in Australia,Third party manufacturing of livestock feed supplements in Australia,Private label livestock feed supplements in Australia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">

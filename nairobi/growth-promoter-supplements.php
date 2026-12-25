@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Nairobi | Varah";
-  $description = "Growth promoter supplements from India for Nairobi broiler growers, calf rearers, vets, agrovets and importers from Varah Healthcare: liquid, Calf Expert.";
+  $description = "Growth promoter supplements supplier in Nairobi: Varah Healthcare, India, offers a poultry nutrient liquid and Calf Expert for growers and importers.";
   $keyword = "Growth Promoter Supplements manufacturer in Nairobi,Growth Promoter Supplements supplier in Nairobi,Growth Promoter Supplements exporter in Nairobi,Third party manufacturing of growth promoter supplements in Nairobi,Private label growth promoter supplements in Nairobi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Nairobi</h1>
-                    <p class="vpro-product-subtitle">They Get Up at Five, It Is Cold and Dark, and They Run Uphill While Others Are Still Dreaming</p>
+                    <p class="vpro-product-subtitle">A Nutrient Liquid for Poultry and the Separate Herbal Product Calf Expert</p>
 
                     <div class="vpro-product-features">
-                        <p>A red dirt road, breath in the light of a single lamp, thirty pairs of shoes that all touch the ground at the same moment. Nobody speaks. It's an easy day today, only twenty kilometres. On Sunday one of them will be running in a big city overseas, and the reporter will ask what his secret is. For broiler growers, calf rearers, vets, agrovets and importers that need a growth promoter supplements manufacturer in Nairobi, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Broilers grow on good starter feed and warm, dry houses. Heifer calves grow on milk, clean water and early solid feed. Supplements can support both groups, but each needs its own product. For broiler growers, calf rearers, vets, agrovets and importers that need a growth promoter supplements manufacturer in Nairobi, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> The secret is getting up</li>
+                            <li><i class="fas fa-check"></i> Separate directions for birds and for calves</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Red Road</h2>
-                    <p class="vpro-science-desc">Keep to the group.</p>
+                    <h2 class="vpro-science-title">Two Products With Different Uses</h2>
+                    <p class="vpro-science-desc">Check the species before opening a bottle.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Easy Days</h3>
-                                <p>Milk, feed, water, sleep.</p>
+                                <h3>For Poultry</h3>
+                                <p>A drinking-water liquid with soya protein hydrolysate, vitamins and amino acids.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hill</h3>
-                                <p>Weaning, cold rain, crowding.</p>
+                                <h3>For Calves</h3>
+                                <p>Calf Expert, a herbal product with vitamins and minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Water Cup</h3>
-                                <p>A bottle at the roadside.</p>
+                                <h3>For Neither</h3>
+                                <p>Goats, lambs, pigs and rabbits are not covered by these two products.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Rise,<br>Run, Rest</h2>
+      <h2>Basic Care, Support<br>and Measurement</h2>
       <p>
-        Tomorrow again.
+        Growth has to be measured to be managed.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Rise</h3>
+        <h3>Step 1: Basic Care</h3>
         <p>
-          Feed at the same early hour.
+          Provide enough feed, water, warmth and dry bedding every day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Run</h3>
+        <h3>Step 2: Support</h3>
         <p>
-          Weigh each week, note it.
+          Use the right product for the days given on its label.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Rest</h3>
+        <h3>Step 3: Measurement</h3>
         <p>
-          Dry bed, quiet, no crowding.
+          Weigh birds weekly and tape calves once a month.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is the Secret?</h2>
-                <p>The reporter's hoping for a root, a drink, a trick. A growth promoter supplements manufacturer in Nairobi's market is asked the same thing. The runner says: I get up at five. It's a disappointing answer, and it's the right one for calves too.</p>
-                <p>What we've got is a cup by the roadside. For poultry a liquid with soya protein hydrolysate, amino acids and vitamins. For calves the herbal Calf Expert, with vitamins and minerals, in 500 ml and 1 litre. There's neither antibiotic nor hormone on the lists. The category's called what it's called on our site, and the importer decides what goes on the label.</p>
-                <p>With smallholders the calf's the poorest member of the family. The milk's sold, it gets a litre and grass. A tenth of its birth weight in milk every day, for two months at least, good hay, calf pellets, clean water, no ticks: then a heifer calves at two and not at four.</p>
-                <p>Broilers: buy feed with a declared protein content, don't stretch it with maize. Five and a half weeks, dry litter.</p>
-                <p>Pigs, goats, lambs and rabbits have no place on either label.</p>
-                <p>Go for a run. Five in the morning, all of them, in pyjamas and gumboots, once round the shed, and at each corner something's got to be done, and only then do you go on. First corner: milk, two litres, warm, for the small one. Who's measuring? The uncle's puffing, he's forgotten the jug. Wait for him! You run in a group. Second corner: water bucket, tip out the old, fresh in. Third: bed. A knee in it, dry. Fourth: check the ears for ticks, two, off. And round again tomorrow. And the day after. After a week the uncle asks, when's the secret coming? There at the second corner somebody's standing with a cup, isn't he? Yes, that's the vet, with a bottle, but he's only holding it out to number three, who had scours, and it's for twelve days, it says on it. The rest of you run on past. After eight weeks the tape goes round the chest. The girl reads it out loud: sixty kilos more than... no, than nothing. She's doubled. She's what? Doubled! Nobody's got a medal ready. The uncle's lying on the straw and says he's got a stitch. In the high villages children run to school, ten kilometres, home for lunch and back. Not to become anything. Because it starts at eight. A good few champions say that was the entire secret: they'd been late.</p>
-                <p>Corners one to four: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for birds, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for calves after milk. Growth promoter supplements are a cup in passing. Who's up at five?</p>
+                <h2>Raising Broilers and Heifer Calves Well</h2>
+                <p>Farmers often hope that one bottle will shorten the time to market. A growth promoter supplements manufacturer in Nairobi's market should set realistic expectations. Growth depends mainly on breed, feed quality, temperature, space and health. The liquid can add amino acids and vitamins at selected times, and it cannot make up for weak feed or wet litter.</p>
+                <p>The liquid for birds is made with soya protein hydrolysate, amino acids and vitamins. Calf Expert is a different product with herbs, vitamins and minerals, packed in 500 ml and 1 litre. No antibiotics or hormones are listed in either formula. The importer decides with the authorities how each product should be classified, named and described on the label.</p>
+                <p>On small dairy farms the calf often receives little milk because each litre can be sold. As a guide, a calf needs about a tenth of its body weight in milk each day, divided into at least two feeds. A 35-kilo calf would therefore receive around three and a half litres, together with clean water.</p>
+                <p>Colostrum should be given as soon as possible after birth and in good quantity during the first day. Introduce fresh calf pellets and good hay early, so that the rumen can develop. Wean according to how much solid feed the calf eats, not only by age. Well-grown heifers can be bred earlier and join the milking group sooner.</p>
+                <p>Scours, coughing and tick fevers set calves back more than any missing supplement. Give oral fluids promptly, keep the sick calf warm and call a vet if it is weak, feverish or not drinking. Check ears for ticks during daily feeding. Calf Expert may be considered afterwards for the period on its label.</p>
+                <p>Broiler keepers should buy starter and finisher feed with a declared protein level and avoid stretching it with extra maize. Birds need space, dry shavings and clean drinkers. Use the liquid only for the stated days and flush the water system after the course. Compare average weight, feed used and losses with the previous batch.</p>
+                <p>Early care for birds is explained under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Weaned calves can move on to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are worth using only when daily feeding and hygiene are already in place.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Nairobi</h2>
-                <p>Litres of milk to the calf, honestly: that's the first number for a growth promoter supplements supplier in Nairobi. For broilers the protein on the sack and the age.</p>
-                <p>Agrovets are asked for pig boosters all the time. Growth promoter supplements from us have nothing for them.</p>
-                <p>Bird bottle here, calf bottle there.</p>
-                <p>Along the route:</p>
+                <p>Say whether you need the poultry liquid, Calf Expert or both. A growth promoter supplements supplier in Nairobi should quote them separately, with a composition sheet for each.</p>
+                <p>Agrovets can place the two bottles on different shelves. Growth promoter supplements are then less likely to be sold for the wrong species.</p>
+                <p>Record the opening date and keep liquids away from heat.</p>
+                <p>Further products by age group:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>With a more modest name on it, by way of <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>If another product name is preferred, it can be planned through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Nairobi</h2>
-                <p>Both items go to the importer separately, for name, class, contents, claims. If you need a growth promoter supplements exporter in Nairobi, start with the one you've got more questions about.</p>
-                <p>The road goes uphill to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Has the uncle arrived? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Each formula needs its own review of ingredients, name and claims. If you need a growth promoter supplements exporter in Nairobi, decide with your importer which product should be examined first.</p>
+                <p>The process is outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For either composition sheet, <a href="../contact-us.php" title="Contact Us">write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does selling that milk pay better?</span>
+                        <span>Should a farmer sell the calf's milk instead?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely. A well-reared heifer calves up to two years earlier.</p>
+                        <p>A small saving now can delay the first calving by many months. Enough milk in the early weeks gives heifers a better start.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can broilers be ready faster with the liquid?</span>
+                        <span>Will the liquid make broilers ready for market sooner?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not if feed, space or litter are poor. A growth promoter supplements supplier in Nairobi should look at those first.</p>
+                        <p>We do not promise this. A growth promoter supplements supplier in Nairobi should check feed, space, litter and temperature first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is Calf Expert a milk replacer?</span>
+                        <span>Can Calf Expert replace milk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it is a supplement beside milk. Contact us as a growth promoter supplements exporter in Nairobi for the label.</p>
+                        <p>No, it is a supplement given beside milk. Contact us as a growth promoter supplements exporter in Nairobi for its composition and directions.</p>
                     </div>
                 </div>
             </div>
@@ -321,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "Does selling that milk pay better?",
+      "name": "Should a farmer sell the calf's milk instead?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely. A well-reared heifer calves up to two years earlier."
+        "text": "A small saving now can delay the first calving by many months. Enough milk in the early weeks gives heifers a better start."
       }
     },
     {
       "@type": "Question",
-      "name": "Can broilers be ready faster with the liquid?",
+      "name": "Will the liquid make broilers ready for market sooner?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not if feed, space or litter are poor. A growth promoter supplements supplier in Nairobi should look at those first."
+        "text": "We do not promise this. A growth promoter supplements supplier in Nairobi should check feed, space, litter and temperature first."
       }
     },
     {
       "@type": "Question",
-      "name": "Is Calf Expert a milk replacer?",
+      "name": "Can Calf Expert replace milk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it is a supplement beside milk. Contact us as a growth promoter supplements exporter in Nairobi for the label."
+        "text": "No, it is a supplement given beside milk. Contact us as a growth promoter supplements exporter in Nairobi for its composition and directions."
       }
     }
   ]

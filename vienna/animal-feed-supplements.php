@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Vienna | Varah";
-  $description = "Animal feed supplements from India for Vienna importers, feed mills, dairy, beef, sheep and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Vienna importers, wholesalers, feed mills and the farms they supply in eastern Austria, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Vienna,Animal feed supplements supplier in Vienna,Animal feed supplements exporter in Vienna,Third party manufacturing of animal feed supplements in Vienna,Private label animal feed supplements in Vienna,Veterinary feed supplements Vienna";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Vienna</h1>
-                    <p class="vpro-product-subtitle">At the Opera There Are Standing Places for the Price of a Sandwich, You Tie Your Scarf Round the Rail, and Then It's Yours for the Whole Evening</p>
+                    <p class="vpro-product-subtitle">A Ruminant and Poultry Range for Vienna Traders and the Farms of Eastern Austria</p>
 
                     <div class="vpro-product-features">
-                        <p>They queue from the afternoon on, with folding stools and a thermos. Doors open, up the stairs, nobody runs, everybody walks very fast. A blue scarf, a red one, a shoelace. After that you can go and eat something. In five hours nobody'd ever touch a stranger's scarf. The seats down there cost fifty times as much, and up here they know every note. For importers, feed mills and farms that need an animal feed supplements manufacturer in Vienna, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Few farm animals are kept in Vienna itself, but many decisions about feed are made there. Importers, wholesalers and head offices in the capital supply Lower Austria, Burgenland and markets across the border. For businesses that need an animal feed supplements manufacturer in Vienna, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India, and shares the composition before an order is placed.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
-                            <li><i class="fas fa-check"></i> For dairy, beef, sheep, goats and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> First the scarf, then the sandwich</li>
+                            <li><i class="fas fa-check"></i> For importers, wholesalers, feed mills and farm suppliers</li>
+                            <li><i class="fas fa-check"></i> For dairy, beef, sheep, goat and poultry farms</li>
+                            <li><i class="fas fa-check"></i> Made in India, with EU checks left to the importer</li>
+                            <li><i class="fas fa-check"></i> Composition of each product shared for review</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Stairs, Walking Very Fast</h2>
-                    <p class="vpro-science-desc">That one's mine.</p>
+                    <h2 class="vpro-science-title">Three Supply Areas Around the Capital</h2>
+                    <p class="vpro-science-desc">Each one asks for a different part of the range.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rail</h3>
-                                <p>Feed and water. That's what you hold on to.</p>
+                                <h3>Marchfeld and Weinviertel</h3>
+                                <p>Dry arable land with cereals, maize and beet. Grain-based rations usually lack calcium and sodium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Scarf</h3>
-                                <p>The sum. It marks where something's missing.</p>
+                                <h3>Waldviertel and Mostviertel</h3>
+                                <p>Cooler country with grass, clover and cattle. Forage minerals decide what is missing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sandwich</h3>
-                                <p>A supplement. Small, cheap, for a long act.</p>
+                                <h3>Burgenland</h3>
+                                <p>Warm summers, maize, soya and poultry. Heat and grain quality need more attention.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Queue,<br>Tie, Stay</h2>
+      <h2>How Traders Can<br>Build a Range</h2>
       <p>
-        With a thermos.
+        Begin with demand that already exists.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Queue</h3>
+        <h3>Step 1: List the Requests</h3>
         <p>
-          Get your facts together in good time.
+          Note what farm customers asked for during the past year.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tie</h3>
+        <h3>Step 2: Check the Rules</h3>
         <p>
-          Mark the one gap that matters most.
+          Have the importer review formula, category and label.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stay</h3>
+        <h3>Step 3: Order in Season</h3>
         <p>
-          Hold on to a plan for the whole season.
+          Plan arrival a few weeks before the main feeding period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where's Your Scarf Hanging?</h2>
-                <p>You don't need the dearest seat in order to hear well. An animal feed supplements manufacturer in Vienna's market would like to look at what's holding you up: grass silage, maize, hay, grain from the plain. Most farms have an analysis lying in a drawer. Get it out. Many regions have advisers who'll do the ration with you.</p>
-                <p>Then tie a scarf round one spot. For maize-based beef that's often calcium and sodium, for hay dairies selenium, for hens in the second half of lay the shell. One spot, one product, and then stay there for some weeks and count.</p>
-                <p>Many farms are organic here, or they deliver under a quality mark. Those lists are shorter than the law. We've got no organic certificate, so ask before ordering.</p>
-                <p>For goods from outside the Union the importer clarifies class, additives, limits, establishment, representative and label with the authority. Until that's done there isn't a price that means anything.</p>
-                <p>Horses, pigs, rabbits, dogs: not on our labels.</p>
-                <p>Doors open! In the barn there's a performance tonight, five hours, the uncle's brought scarves, eleven of them. He's running along the feed fence and tying: here, here, there as well. Now everything's his. The cow, that's the nephew in a brown jumper, can't get her head through any more. The grandmother takes down ten. Which one do you really need? He doesn't know. The girl's got the paper out of the drawer, she's reading it aloud, it's from May. Hay, all right. Maize, all right. There, that number's thin. The vet nods. So that's where the last scarf goes, on the third post, the red one. One tin stands below it. A spoonful each evening before the curtain goes up. The uncle's sulking behind a pillar. By the second act he's humming. In the third he's eating the nephew's sandwich. An old lady had stood on the same spot for sixty years, on the left, by the second pillar. One winter she wasn't there. The hall was sold out, the students were squeezed together like sardines. Somebody'd tied an old green scarf there. Whose is that? whispered a new one. Nobody knew exactly. But there was a gap there as wide as an old lady, all evening long, and at the end they clapped in its direction as well.</p>
-                <p>For the third post: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements need one scarf. What colour's yours?</p>
+                <h2>Supplying Different Farms From One City</h2>
+                <p>A Vienna wholesaler may serve a dairy farm in the hills and a broiler unit on the plain during the same week. An animal feed supplements manufacturer in Vienna's market has to respect that difference. Ruminant minerals, rumen products, poultry vitamins and calcium liquids belong to separate groups, with separate labels and advice. Sorting the catalogue by animal and purpose helps sales staff give a clear answer.</p>
+                <p>The lowlands east and north of the city are among the driest farming areas in Austria. Hay and silage yields can fall sharply in a hot year, and farms then feed more straw, maize and by-products such as beet pulp. A ration changed in this way needs a new mineral calculation. Traders who ask about the current forage will recommend fewer unsuitable products.</p>
+                <p>Many Austrian eggs and dairy products are sold as produced without genetic engineering. Farms in these programmes need feed that meets the programme rules, and that includes supplements. Buyers should request the status of soya materials, carriers and vitamins in writing, then show it to the control body. We supply product data for the check and make no claim of acceptance.</p>
+                <p>European feed law applies to every item, whatever its size. The importer confirms the feed category, authorised additives, trace element totals, the status of our manufacturing site and the German label. Nothing on this page means that a product is already cleared for sale in Austria.</p>
+                <p>Good storage protects the margin. Vitamins lose strength in heat, powders cake when they take up moisture, and liquids can be damaged by frost in an unheated hall. Ask for the shelf life of each product and match it with expected monthly sales.</p>
+                <p>Sales staff should also know where the range ends. An animal with fever, breathing trouble or a sudden drop in milk needs a veterinarian. A supplement may support feeding afterwards, at the labelled amount.</p>
+                <p>Cattle, sheep and goat keepers can start with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Milk producers will find more under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, and egg or broiler farms under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements sell best when each pack has one purpose that the buyer can explain.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Vienna</h2>
-                <p>Analysis, head, quality mark: an animal feed supplements supplier in Vienna queues up with those. Then species and importer.</p>
-                <p>Feed mills could supply a small extra bag for each ration they calculate. Animal feed supplements then hang where the scarf is.</p>
-                <p>Dry, dated, off the floor.</p>
-                <p>On the same rail:</p>
+                <p>Send us the product group, animal species, pack size and yearly volume, together with the name of the importer. An animal feed supplements supplier in Vienna can then prepare a focused offer.</p>
+                <p>Mills usually want powders in larger bags, and rural shops want sealed packs that a customer can carry. Tell us how your animal feed supplements will be sold so that the format fits.</p>
+                <p>Keep stock dry, closed and between frost and strong heat.</p>
+                <p>Compare these product groups:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With a scarf in your colours: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Wholesalers with a known name may prefer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Vienna</h2>
-                <p>Everything's made in one place in India and tested by batch. If you need an animal feed supplements exporter in Vienna, bring the authority's answers with you, and we'll bring the data for them.</p>
-                <p>Down the stairs: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Which post? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>All goods are produced, tested and packed at Pilkhani, India. Companies looking for an animal feed supplements exporter in Vienna should name their EU importer first, because that business is responsible for entry and compliance.</p>
+                <p>The order stages are set out on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which farms do you supply? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you have a plant in Austria?</span>
+                        <span>Do you have a plant or office in Vienna?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and we have no office in Austria.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May organic farms use your products?</span>
+                        <span>Can the products be used under a quality mark or on organic farms?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not without asking. We hold no organic certificate, so your inspection body has to decide.</p>
+                        <p>Only after the programme office or control body has accepted the full composition. We do not hold organic certification.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I look at first?</span>
+                        <span>Which products suit a wholesaler with mixed customers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Your last feed analysis. An animal feed supplements supplier in Vienna should ask for it before naming a product.</p>
+                        <p>A ruminant mineral and a small poultry group are a practical start. An animal feed supplements supplier in Vienna can then add items that farms request.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for an offer?</span>
+                        <span>What information do you need for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Vienna with those.</p>
+                        <p>Species, product, pack size, volume and importer. Write to us as an animal feed supplements exporter in Vienna with these points.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you have a plant in Austria?",
+      "name": "Do you have a plant or office in Vienna?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and we have no office in Austria."
       }
     },
     {
       "@type": "Question",
-      "name": "May organic farms use your products?",
+      "name": "Can the products be used under a quality mark or on organic farms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not without asking. We hold no organic certificate, so your inspection body has to decide."
+        "text": "Only after the programme office or control body has accepted the full composition. We do not hold organic certification."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I look at first?",
+      "name": "Which products suit a wholesaler with mixed customers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your last feed analysis. An animal feed supplements supplier in Vienna should ask for it before naming a product."
+        "text": "A ruminant mineral and a small poultry group are a practical start. An animal feed supplements supplier in Vienna can then add items that farms request."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for an offer?",
+      "name": "What information do you need for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Vienna with those."
+        "text": "Species, product, pack size, volume and importer. Write to us as an animal feed supplements exporter in Vienna with these points."
       }
     }
   ]

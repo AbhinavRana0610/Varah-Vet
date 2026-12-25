@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Armenia</h1>
-                    <p class="vpro-product-subtitle">Here Chess Is a School Subject Like Maths, From the Second Class, With Marks and Homework, and the First Rule on the Board Is, Whatever You've Touched You've Got to Move</p>
+                    <p class="vpro-product-subtitle">Documents, Labels and Transport Planning for a Landlocked Market</p>
 
                     <div class="vpro-product-features">
-                        <p>Thirty seven-year-olds, fifteen boards, it's as quiet as in a library. One's got her hand over the knight. She takes it back and sits on it. The teacher walks past and says nothing. Think of his move first, then of yours. Castle early. Don't bring the queen out because you're bored. For companies that need an export animal feed manufacturer in Armenia, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Goods for Armenia have to cross at least one other country after leaving the sea port. That makes complete papers, strong packing and realistic timing more important than on a direct route. For companies that need an export animal feed manufacturer in Armenia, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, dealers and distributors</li>
-                            <li><i class="fas fa-check"></i> No coast: through other countries, by the buyer's forwarder</li>
-                            <li><i class="fas fa-check"></i> Union rules, national rules, conformity, Armenian label</li>
-                            <li><i class="fas fa-check"></i> Sit on your hand</li>
+                            <li><i class="fas fa-check"></i> Landlocked market, with transit arranged by the buyer's forwarder</li>
+                            <li><i class="fas fa-check"></i> National and Eurasian Economic Union rules to be checked</li>
+                            <li><i class="fas fa-check"></i> Production begins after written approval</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Board With a Hand on the Knight</h2>
-                    <p class="vpro-science-desc">Touched is moved.</p>
+                    <h2 class="vpro-science-title">Decisions Before a Deposit Is Paid</h2>
+                    <p class="vpro-science-desc">Settle these points while changes are still cheap.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Opening</h3>
-                                <p>Questions to the authorities. Known moves, in order.</p>
+                                <h3>Classification</h3>
+                                <p>Find out whether the item is a feed, a feed additive or a veterinary product.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Queen</h3>
-                                <p>Money and goods. Don't bring them out early.</p>
+                                <h3>Responsibility</h3>
+                                <p>Name the company that will hold any registration and answer for the label.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Castling</h3>
-                                <p>Contract, insurance, papers. Safe behind them.</p>
+                                <h3>Transit</h3>
+                                <p>Ask the forwarder which route is open, insured and suitable for the season.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Think,<br>Touch, Move</h2>
+      <h2>An Order in<br>Three Stages</h2>
       <p>
-        First his, then yours.
+        No stage should start until the last is complete.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Think</h3>
+        <h3>Step 1: Clarify</h3>
         <p>
-          Go through three moves ahead on paper.
+          The importer gets written answers for each product.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Touch</h3>
+        <h3>Step 2: Approve</h3>
         <p>
-          Only order what you can carry through.
+          Both sides sign the sample, specification and Armenian label.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Move</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Ship, with every document in its square.
+          The batch is tested, packed, coded and released with its papers.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's the Other Side's Move?</h2>
-                <p>Paying a deposit is touching. After that you've got to move. An export animal feed manufacturer in Armenia's trade network sits on its hand with the importer until they've thought it through.</p>
-                <p>First move: is this item a feed, an additive or a veterinary product, by the rules of the economic union and by national ones? Second: does it have to be registered, in which register, on which dossier, does our site have to be known? Third: which declarations or certificates of conformity, which veterinary certificate, does each additive stand on a permitted list, at which maximum? Fourth: the label, Armenian, with what?</p>
-                <p>The road's a game of its own. There's no sea, and not every neighbouring border's open. Which way, through which port, how insured, that's for the buyer's forwarder to judge on the present position, we don't suggest one.</p>
-                <p>From our side you've got composition, specification, batch analysis, origin, invoice, packing list. Pawns, but they stand well.</p>
-                <p>Time's a piece too: a long date, winter on the passes, a week at a border. Whoever plans tightly's in check.</p>
-                <p>Touched is moved! says the girl. She's sitting opposite the uncle. He's got his hand on the crate, that's the nephew in cardboard, he's the queen. Before that he's touched everything on the board, eleven pieces, because they're so nicely smooth. Now he's got to. He pushes the nephew right into the middle. There he stands, with no label, no papers, it's snowing on him. Check, says the girl. The grandmother sits down beside the uncle. Take your hand away, sit on it. What does the other side do, if you do that? He thinks. That can be heard. Then he'll ask what the nephew is, he says. And what is he? The vet's got a sheet, a feed, she says, for sheep, and it's on this list here. Pawn forward. Then he'll ask who's answerable. The importer, there she is, she's nodding. Knight. Then where he's coming along. That's what the forwarder says. Castle. Now the queen. The nephew walks across the board, in long straight steps, no one can do him any harm. An old teacher had taught the whole valley, grandmothers, ministers, the baker. When he was very old he played with a boy of eight who was losing. The boy reached for his bishop, he'd touched it, he saw too late what was going to happen, his lip was trembling. The old man looked out of the window, for quite a while, at the snow. Did you touch something just now? he asked. I wasn't looking.</p>
-                <p>Pawns first: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. What square is your export animal feed on?</p>
+                <h2>How to Prepare a Shipment for Armenia</h2>
+                <p>The importer is the key person in this process. An export animal feed manufacturer in Armenia's trade network can describe a product fully, but it cannot decide how the authorities will treat it. Membership of the Eurasian Economic Union means that common requirements on feed, additives and veterinary control may apply together with Armenian law.</p>
+                <p>Four questions should go to the competent authority. Which category does the product fall into? Is registration needed, and in whose name? Are all additives permitted for the species, at the stated level? Which certificates or declarations must travel with the goods? Written replies protect both companies if an officer later asks for proof.</p>
+                <p>Labels need the same preparation. Armenian text should show the product name, species, composition, directions, batch, dates and responsible company, in the form the rules require. A person who knows both the language and feed terms should read the proof. We print only from final files that the buyer has signed.</p>
+                <p>Transport usually combines sea and road. Many cargoes for the country pass through Georgian Black Sea ports, but the forwarder must judge the current position and choose the route. We do not recommend one. Transit papers, insurance and the point where risk passes should be written into the contract.</p>
+                <p>Winter needs a margin. Snow can slow the mountain roads, and liquids may freeze and split their containers. Water-based products are better moved in the milder months, whereas dry powders travel well if they are protected from damp. Plan the remaining shelf life from the day goods reach the shop.</p>
+                <p>Our own responsibility is clear. We supply the agreed specification, batch analysis, origin information, invoice and packing list, and we make sure that names, weights and batch numbers match. Registration, clearance, duties and local sale are handled by the importer.</p>
+                <p>Before loading, compare every document line by line. A different net weight, an old company address or a batch code with one wrong digit can hold up a truck at the border. We send drafts for the importer to check, and changes are easiest while the goods are still at our factory.</p>
+                <p>The market is small, so a mixed consignment often makes sense. <a href="mineral-mixture.php" title="Mineral Mixture">Mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> can share one load if each has its own papers. A first export animal feed order with a few well-documented items is easier to manage than a wide range.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Armenia</h2>
-                <p>An export animal feed supplier in Armenia's trade network asks about the other side's move. Importer, forwarder, item, species, volume, pack.</p>
-                <p>Small market, so mix the items in one load. Export animal feed for three dealers can be one game.</p>
-                <p>Think, then touch.</p>
-                <p>On the same board:</p>
+                <p>An export animal feed supplier in Armenia's trade network needs the importer's name, the products, species, volume, pack size and preferred delivery terms.</p>
+                <p>Dealers in different regions can combine their needs through one importer. Export animal feed costs less per bag to move when a load is well filled.</p>
+                <p>Order printed packs only after the label text is final.</p>
+                <p>Products available for export:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies and co-ops.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>With your colour on the pieces: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A shipment can also carry <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">your own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Armenia</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Armenia's trade network, we answer for goods and papers as far as dispatch. Registration, route, insurance, border, duty and sale are the importer's pieces.</p>
-                <p>We don't move out of boredom.</p>
-                <p>Your move? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We receive enquiries from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Armenia's trade network, we prepare the goods and documents up to the agreed handover point in India.</p>
+                <p>Seasonal products should be ordered several months ahead, with time allowed for questions at the border.</p>
+                <p>To begin a document review, <a href="../contact-us.php" title="Contact Us">send your product list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which rules count, union or national?</span>
+                        <span>Do national or union rules apply?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often both. Your importer asks for each item and gets the answer in writing.</p>
+                        <p>Both may apply. The importer should ask about each product separately and keep the reply in writing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which way do goods come?</span>
+                        <span>Which route will the goods take?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That's decided by the forwarder on the current position. An export animal feed supplier in Armenia's trade network doesn't recommend routes.</p>
+                        <p>The buyer's forwarder decides on the basis of current conditions. An export animal feed supplier in Armenia's trade network should not choose it alone.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should I pay a deposit?</span>
+                        <span>When should a deposit be paid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>When registration, label and transport are clear. Before that ask for drafts and samples.</p>
+                        <p>Once classification, registration, label and transport are clear. Drafts and samples can be reviewed before that point.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you do small loads?</span>
+                        <span>Can several products be combined?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, combined if possible. Contact us as an export animal feed exporter in Armenia's trade network.</p>
+                        <p>Yes, if each has complete papers. Contact us as an export animal feed exporter in Armenia's trade network with the planned mix.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which rules count, union or national?",
+      "name": "Do national or union rules apply?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often both. Your importer asks for each item and gets the answer in writing."
+        "text": "Both may apply. The importer should ask about each product separately and keep the reply in writing."
       }
     },
     {
       "@type": "Question",
-      "name": "Which way do goods come?",
+      "name": "Which route will the goods take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That's decided by the forwarder on the current position. An export animal feed supplier in Armenia's trade network doesn't recommend routes."
+        "text": "The buyer's forwarder decides on the basis of current conditions. An export animal feed supplier in Armenia's trade network should not choose it alone."
       }
     },
     {
       "@type": "Question",
-      "name": "When should I pay a deposit?",
+      "name": "When should a deposit be paid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When registration, label and transport are clear. Before that ask for drafts and samples."
+        "text": "Once classification, registration, label and transport are clear. Drafts and samples can be reviewed before that point."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you do small loads?",
+      "name": "Can several products be combined?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, combined if possible. Contact us as an export animal feed exporter in Armenia's trade network."
+        "text": "Yes, if each has complete papers. Contact us as an export animal feed exporter in Armenia's trade network with the planned mix."
       }
     }
   ]

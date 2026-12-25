@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Addis Ababa | Varah Healthcare";
-  $description = "Calcium liquid from India for Addis Ababa dairies, vets, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower with vitamin D3.";
+  $description = "Calcium liquid from India for Addis Ababa dairies, vets, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Addis Ababa,Calcium Liquid supplier in Addis Ababa,Calcium Liquid exporter in Addis Ababa,Third party manufacturing of calcium liquid in Addis Ababa,Private label calcium liquid in Addis Ababa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Addis Ababa</h1>
-                    <p class="vpro-product-subtitle">Cold Stars, Warm Straw, a Cow Looking at Her Tail</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for High-Yielding Crossbreds and Laying Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>At this height the nights are clear and sharp, even near the equator. In a yard in Kolfe a woman in a white shawl sits on an upturned crate, sipping tea and watching a cow think about it. For urban dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Addis Ababa, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Crossbred and Holstein cows in city dairies may give several times more milk than local breeds. Their calcium balance can fail within hours of calving, especially after a dry period on straw and bran. For urban dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Addis Ababa, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For high-yielding crossbreds on a vet's list</li>
                             <li><i class="fas fa-check"></i> For layers if included on the label</li>
                             <li><i class="fas fa-check"></i> Two strengths: 6000 mg and 3000 mg per 100 ml</li>
-                            <li><i class="fas fa-check"></i> From a 500 ml bottle to a 20-litre can</li>
+                            <li><i class="fas fa-check"></i> Bottles of 500 ml up to canisters of 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the Woman on the Crate Knows</h2>
-                    <p class="vpro-science-desc">She has done this eleven times.</p>
+                    <h2 class="vpro-science-title">Read the Signs Correctly</h2>
+                    <p class="vpro-science-desc">Cold weather can make the picture less clear.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>It Takes Time</h3>
-                                <p>Do not pull because you are cold.</p>
+                                <h3>Normal on a Cold Night</h3>
+                                <p>Cool ears in a cow that stands, eats and looks around.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>It Has Signs</h3>
-                                <p>Restless, down, up, down again.</p>
+                                <h3>Needs Attention</h3>
+                                <p>Weak steps, poor appetite, dry muzzle and little dung after calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>It Has Limits</h3>
-                                <p>An hour of pushing with nothing? Call.</p>
+                                <h3>Emergency</h3>
+                                <p>Lying down, neck turned to the side or poor response to people.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit,<br>Watch, Stand Up in Time</h2>
+      <h2>Plan by<br>Calving Date</h2>
       <p>
-        Tea helps with the first two.
+        Prepare for each cow and not for the average.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit</h3>
+        <h3>Step 1: Six Weeks Before</h3>
         <p>
-          Near enough to see and not to bother.
+          Review the dry-cow ration with an adviser.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Watch</h3>
+        <h3>Step 2: One Week Before</h3>
         <p>
-          The cow, the clock, the calf's feet.
+          Move her to a clean, dry pen and confirm her risk level.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stand Up in Time</h3>
+        <h3>Step 3: After Calving</h3>
         <p>
-          For the vet, the straw or the dose.
+          Check her every few hours and follow the vet's plan.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Calving in Cool City Yards</h2>
-                <p>The big black-and-white cow in a small yard is the one that runs into trouble. She gives a lot of milk, eats what's carried to her and can't choose a sunny hillside. A calcium liquid manufacturer in Addis Ababa's market should ask a vet to mark her in advance, by yield, age and past calvings. When she's standing, awake and swallowing, the labelled product can be used by plan. When she isn't, it can't.</p>
-                <p>Cold ears are a sign of low calcium. In the highlands at four in the morning they're also a sign of four in the morning. Look at everything together: does she rise, eat, look around, stand steadily? If she wobbles, lies with her neck turned or seems far away, call at once and leave her mouth alone.</p>
-                <p>Local cows with modest milk seldom need it. Save your money, and spend it on hay for her.</p>
-                <p>Six weeks before the date ask about the dry-cow ration. Straw and bran by themselves make a poor preparation. Bran is rich in phosphorus and poor in calcium. An adviser can shift the balance for less than the price of a night call.</p>
-                <p>Our two bottles aren't interchangeable. Calcium Gold has 6000 mg in 100 ml, and Calcium Xtrapower 3000 mg. Layer farms with weak shells must first check limestone, age and intake, then use a permitted liquid for a limited number of days, with dates in the book.</p>
-                <p>Lend out the crate. In a neighbourhood with a dozen little dairies there's always one woman whom everybody fetches at night, so make it official. Paint an old crate white, tie a lamp to it and a card with the vet's number and the list of risky cows in the lane. Whoever has a cow near her time gets the crate, and together with it the right to knock on one neighbour's door. The person sitting on it notes the times on a slate: restless, waters, feet, calf, standing, cleansing. No one has to be alone with a cow and a doubt any more. If the vet has to be rung, the slate can be read out in under a minute. Expect the fringe of your shawl to be chewed by several calves.</p>
-                <p>When milk is flowing, turn to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and for shells to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Put the calcium liquid back out of reach of frost and sun, finish the tea and hand on the crate. Somebody down the lane is already restless.</p>
+                <h2>Calcium Support Before and After Calving</h2>
+                <p>Only part of the herd is at real risk. A calcium liquid manufacturer in Addis Ababa's market should ask about breed, number of calvings, milk yield and past cases of milk fever. Local zebu cows with modest production seldom need extra calcium at calving. High-yielding crossbreds from the third calving onwards should be discussed with a vet well before the date.</p>
+                <p>Dry cows are often given what is left after the milking group has been fed. Straw and bran alone are a weak preparation. Bran is high in phosphorus and low in calcium, and protein is usually short as well. An adviser can correct the ration at reasonable cost and decide which minerals to use in the last three weeks.</p>
+                <p>When oral calcium is part of the plan, check first that the cow is standing, alert and swallowing. Give the measured dose slowly, with the bottle at the side of the mouth and the head almost level. Do not exceed the labelled dose. Offer water and good hay afterwards and look at her again within a few hours.</p>
+                <p>A recumbent cow must not be drenched. Fluid can run into the lungs and cause fatal pneumonia. Support her on her chest with bags of straw, cover her on a cold night and call a veterinarian. Calcium injections into a vein can stop the heart if they are given too fast, so they are not a job for untrained people.</p>
+                <p>Egg farms should examine the feed before buying a liquid. Check the calcium level, limestone particle size, flock age and daily intake. Cold nights increase feed use, while disease and old age can weaken shells. A liquid may support layers for a limited time when they are listed on the label and the dose fits their water intake.</p>
+                <p>The two products differ in strength. Calcium Gold provides 6000 mg calcium per 100 ml, and Calcium Xtrapower provides 3000 mg per 100 ml. Both contain vitamin D3, B12, phosphorus and the herbs Shatavari and Jivanti. The importer must review species, ingredients and claims before they are sold in Ethiopia.</p>
+                <p>Continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for early lactation, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the daily ration and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg farms. Calcium liquid belongs in a written calving plan, beside the vet's number and the correct dose.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Addis Ababa</h2>
-                <p>A lane of small dairies can order as a group. A calcium liquid supplier in Addis Ababa needs the number of high yielders, their months and the vet's chosen strength, and a dozen households can share one plan.</p>
-                <p>Vets' shops should keep the list of customers' risky cows next to the calcium liquid. Whoever buys without being on it deserves a friendly question.</p>
-                <p>Check the date on your emergency bottle at New Year. In Ethiopia you have two chances to remember.</p>
-                <p>When the crate moves on:</p>
+                <p>Several small dairies can place one combined request through a dealer. A calcium liquid supplier in Addis Ababa needs the number of at-risk cows, the calving months and the chosen strength.</p>
+                <p>Clinics can keep a calving list for regular customers. Calcium liquid can then be handed out for a known cow, with directions written for her.</p>
+                <p>Check the expiry date of stored bottles before each calving season.</p>
+                <p>Also relevant for cows and layers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in early milk.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For steady balance in the ration.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For laying hens.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Vet suppliers might look into <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium pack</a>.</p>
+                <p>Clinics and unions may order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles bearing their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Addis Ababa</h2>
-                <p>Your importer should present strength, species, herbs and claims exactly as on the label. If you need a calcium liquid exporter in Addis Ababa, name the strength the vets prefer and the smallest useful pack.</p>
-                <p>The rest is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How often did your crate move? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Closures should be tested against pressure changes on the climb from the coast to the highlands. If you need a calcium liquid exporter in Addis Ababa, confirm bottle size, carton strength and temperature limits with us and your freight agent.</p>
+                <p>Preparation for transport is included in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export process</a>.</p>
+                <p>For strengths, sizes and composition, <a href="../contact-us.php" title="Contact Us">ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

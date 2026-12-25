@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Manila | Varah";
-  $description = "Poultry feed supplements from India for Manila feed mills, layer and broiler farms, vets, farm shops and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements for Manila feed mills, broiler farms and egg producers from Varah Healthcare, India: toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Manila,Poultry Feed Supplements supplier in Manila,Poultry Feed Supplements exporter in Manila,Third party manufacturing of poultry feed supplements in Manila,Private label poultry feed supplements in Manila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Manila</h1>
-                    <p class="vpro-product-subtitle">The Karaoke Machine Gives Points, and Grandma Gets a Hundred</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Philippine Broiler and Egg Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>It stands in the yard, as big as a wardrobe, for hire by the evening. The neighbour bellows with his eyes shut and gets seventy-one. Grandma hits every note softly, holding a baby, and trumpets sound. A hundred! No one knows how the thing works it out. For feed mills, layer and broiler farms, vets, farm shops and importers that need a poultry feed supplements manufacturer in Manila, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry farms in the Philippines work with high temperatures, imported and local grain, seasonal storms and constant disease pressure. Nutrition can support performance only when feed, water, air and biosecurity are managed together. For mills, broiler farms, egg producers, dealers and importers that need a poultry feed supplements manufacturer in Manila, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For tunnel houses, open sheds, layers and yard hens</li>
                             <li><i class="fas fa-check"></i> For corn, soya, rice bran, copra and imported wheat</li>
                             <li><i class="fas fa-check"></i> For toxins, damp heat, litter, gut and shells</li>
-                            <li><i class="fas fa-check"></i> Loud is not the same as right</li>
+                            <li><i class="fas fa-check"></i> A clear reason for each product used</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Machine</h2>
-                    <p class="vpro-science-desc">Pass the microphone.</p>
+                    <h2 class="vpro-science-title">Useful Numbers on Every Farm</h2>
+                    <p class="vpro-science-desc">A trend is easier to manage than a sudden loss.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tune</h3>
-                                <p>The feed standard for the breed.</p>
+                                <h3>Water to Feed</h3>
+                                <p>A change in this ratio may signal heat, leakage or illness.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Voice</h3>
-                                <p>Your house. Is it in tune?</p>
+                                <h3>Weekly Weight</h3>
+                                <p>Compare a fair sample with the guide for the same breed and age.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Score</h3>
-                                <p>Weights, eggs, deaths, feed.</p>
+                                <h3>Egg Quality</h3>
+                                <p>Track dirty, cracked, pale and misshapen eggs separately.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Sing, Score</h2>
+      <h2>Solve the Problem<br>in the Right Order</h2>
       <p>
-        One song each.
+        Avoid several changes on the same day.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Know what it should be like.
+          Confirm the size of the problem and when it began.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sing</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Run the house by that.
+          Repair feed, water, temperature, litter or disease control.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Score</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Compare it at the end.
+          Use the relevant product and measure the same figure again.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Were You Off Key?</h2>
-                <p>Every breed comes with sheet music: weight per day, feed per day, lights, temperature. A poultry feed supplements manufacturer in Manila's market often meets keepers who've never seen it and only sing louder, with more and more in the water. The score doesn't get better with volume.</p>
-                <p>Corn's harvested in the rains here and dried on the road. That's a paradise for moulds. Moisture, smell, test, ventilated store. A binder can help against some toxins, by amount and type. It doesn't save a lot that should've been refused.</p>
-                <p>Rice bran and copra are good and local, and turn rancid. Ask when they were milled.</p>
-                <p>Damp heat: air speed over the birds, no wet litter under drinkers, feed in the cool hours. In open sheds a roof of palm leaves beats tin by five degrees.</p>
-                <p>Shells: age, heat, bronchitis, coarse lime, then a product. Antibiotics only on prescription and with withdrawal time. Bird flu: control visitors, no ducks next door, report.</p>
-                <p>Hold a competition. The machine's a cardboard box, inside sits the cousin with a list, and he's strict. Everybody gets the microphone, a corn cob, and sings his flock, day one to thirty-five, to the tune of whatever he likes. The first one starts mightily: day one, all well! Day seven, all we-ell! Beep. From the box comes, how heavy on day seven? He doesn't know. Four points off. Day fourteen, I gave them something for their liver! Beep. Why? Dramatic pause. Because, because, oh because. Sixty-two. He bows, his mates clap like mad. Then the aunt from the end house takes the cob, doesn't even stand up, and hums: day seven, one hundred and eighty-five, as in the book. Day ten, drinker dripped, mended it. Day fourteen, four hundred and sixty, a bit light. Day fifteen, saw that the fan belt was loose. Day twenty-one, back in tune. In the box it's quite quiet. Then tatata! A hundred. What did she put in the water, everyone wants to know. She thinks. On day eleven, vitamins, two days, after the vaccine, it was on the plan. That's one note in the whole song. Now each gets out his own list and looks for the place where he was flat. For most people it's the second verse, day ten to twenty. In real life the box says a hundred at some point to everyone, or else nobody'd hire it. The scales aren't as polite.</p>
-                <p>First verse: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Muscle: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Calcium: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are one note, at the right moment. What did you weigh on day seven?</p>
+                <h2>Keeping Flocks Productive in Heat and Humidity</h2>
+                <p>The cause of poor weight is not always in the feed bag. A poultry feed supplements manufacturer in Manila's market should ask about chick source, house temperature, water, disease and the breed standard. Weigh enough birds from different areas to obtain a fair average. If only one part of the house is behind, inspect fans, feeders and drinkers there first.</p>
+                <p>Corn harvested during rain or dried on the ground can contain moisture, dirt and fungal toxins. Buy by tested quality, dry it promptly and prevent rain from entering the store. Rice bran and copra meal need checks for smell, fat quality and insects. A toxin binder may have a place in the plan, although severely contaminated feed has to be rejected.</p>
+                <p>During a hot afternoon, birds pant to release heat and may stop eating. Fast air movement, cool water and quiet handling are the first measures. Avoid heavy feeding just before the most dangerous hours. Electrolytes and vitamins can be offered for a short time, provided their salts have been considered together with the water and ration.</p>
+                <p>Typhoon preparation belongs in the farm calendar. Secure roof sheets, test the generator, protect feed and store enough clean water. After the storm, remove wet litter and look for injured birds. Do not use water from a flooded well without suitable testing and treatment. Vitamin support can follow once safe basic conditions have returned.</p>
+                <p>Intestinal disease reduces nutrient use and wets the litter. Coccidiosis, bacteria, worms and poor feed can look alike from outside, so a post-mortem is valuable. Medicines must be prescribed and withdrawal periods recorded. Gut or liver supplements may support the following stage when the veterinarian finds no conflict with treatment.</p>
+                <p>Egg farms should group records by house and hen age. Thin shells may come from heat, low intake, unsuitable limestone or age, while breathing signs and a sharp egg drop suggest disease. Keep wild birds and rodents away from feed. Vaccination and controlled entry protect the farm in ways that a nutritional item never can.</p>
+                <p>Early vitamins are covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, broiler amino acids under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and layer calcium under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Good poultry feed supplements have a stated use and a measurable reason. Continue only when farm records show that the expense remains worthwhile.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Manila</h2>
-                <p>Weights on day seven, fourteen, twenty-one: a poultry feed supplements supplier in Manila hears from that where it's flat. For layers eggs per hundred, week by week.</p>
-                <p>Integrators check everything centrally, so let them have our data first. Poultry feed supplements for yards come in sachets with drawings.</p>
-                <p>Mills want rate, stability in pelleting, and a certificate.</p>
-                <p>More songs in the book:</p>
+                <p>Let us know bird type, number, age, house system, feed ingredients and the exact concern. A poultry feed supplements supplier in Manila can then suggest feed or water formats for discussion with your veterinarian.</p>
+                <p>Independent mills should share batch size and mixing equipment. Poultry feed supplements used at low levels may need a carrier or premix for uniform distribution.</p>
+                <p>Reject broken seals and keep the damaged pack for inspection.</p>
+                <p>Products by age and function:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills can put out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line with their own tune</a>.</p>
+                <p>Mills and egg brands can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own supplement packs</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Manila</h2>
-                <p>Registration, class, claims and species go through the importer. If you need a poultry feed supplements exporter in Manila, add your corn's last toxin result.</p>
-                <p>The next singer, please: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Sixty-two or a hundred? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Every active ingredient and proposed claim should be included in the importer's review. If you need a poultry feed supplements exporter in Manila, state whether products will be mixed into feed, given in water or sold to small farms.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">how orders are packed and documented</a>.</p>
+                <p>To discuss mill or farm requirements, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Where do I get the target weights?</span>
+                        <span>Where do I find target weights?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>From the breed's guide, through your hatchery. Hang it up in the house.</p>
+                        <p>Use the breed guide supplied by your hatchery. Compare birds of the same age and weigh samples from several parts of the house.</p>
                     </div>
                 </div>
 
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Where do I get the target weights?",
+      "name": "Where do I find target weights?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From the breed's guide, through your hatchery. Hang it up in the house."
+        "text": "Use the breed guide supplied by your hatchery. Compare birds of the same age and weigh samples from several parts of the house."
       }
     },
     {

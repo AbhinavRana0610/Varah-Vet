@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Manila | Varah";
-  $description = "Dairy cattle feed supplements from India for Manila importers, dairy cooperatives, farms, vets and mills from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements for Manila importers, cooperatives and small dairies from Varah Healthcare, India: energy, calcium and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Manila,Dairy Cattle Feed Supplements supplier in Manila,Dairy Cattle Feed Supplements exporter in Manila,Third party manufacturing of dairy cattle feed supplements in Manila,Private label dairy cattle feed supplements in Manila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Manila</h1>
-                    <p class="vpro-product-subtitle">A Glass of Shaved Ice With Eleven Things in It, and You Must Dig From the Bottom</p>
+                    <p class="vpro-product-subtitle">Feeding Support for Small Dairy Herds and Cooperatives in a Tropical Climate</p>
 
                     <div class="vpro-product-features">
-                        <p>Beans, jelly, palm seeds, sweet banana, a mountain of ice, milk over it, a scoop of purple yam on top, and flan. It looks like a carnival. Beginners eat from the top and end up with icy water. The rule's in the name: mix, mix. For dairy cooperatives, farms, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Manila, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Local milk production in the Philippines is small compared with demand, and much of it comes from cooperatives and family herds. Fresh milk therefore has a clear place, but cows must produce it in heat, rain and changing forage conditions. For dairy farms, cooperatives, vets and importers that need a dairy cattle feed supplements manufacturer in Manila, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For crossbred cows and small cooperative herds</li>
-                            <li><i class="fas fa-check"></i> For napier, corn silage, rice straw, copra meal and brewers' waste</li>
-                            <li><i class="fas fa-check"></i> For heat, calving, breeding and cooled milk</li>
-                            <li><i class="fas fa-check"></i> Mix, mix, from the bottom up</li>
+                            <li><i class="fas fa-check"></i> For napier, corn silage, rice straw, copra meal and brewers' grain</li>
+                            <li><i class="fas fa-check"></i> For heat, calving, breeding and udder nutrition</li>
+                            <li><i class="fas fa-check"></i> Purpose, dose and lactation stage explained</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With the Long Spoon</h2>
-                    <p class="vpro-science-desc">Dig right down.</p>
+                    <h2 class="vpro-science-title">The Basis of a Workable Dairy Ration</h2>
+                    <p class="vpro-science-desc">Each part supports the next.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bottom</h3>
-                                <p>Grass, silage, straw. Fibre.</p>
+                                <h3>Forage</h3>
+                                <p>Young napier, corn silage or good grass provides fibre and energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Middle</h3>
-                                <p>Copra, soya, brewers' waste.</p>
+                                <h3>Protein</h3>
+                                <p>Soya, legume leaves or tested by-products help rumen microbes use that fibre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Scoop on Top</h3>
-                                <p>A supplement. It melts fast.</p>
+                                <h3>Water</h3>
+                                <p>Clean, shaded drinkers allow cows to keep eating during hot hours.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Layer,<br>Mix, Taste</h2>
+      <h2>Improve One Farm<br>at a Time</h2>
       <p>
-        Before it melts.
+        A cooperative can learn from each result.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Layer</h3>
+        <h3>Step 1: Visit</h3>
         <p>
-          See what you really have.
+          See the cows, feed, floor, water and milking routine.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Mix</h3>
+        <h3>Step 2: Agree</h3>
         <p>
-          Balance it, chop it evenly.
+          Choose the change that offers the clearest benefit first.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Taste</h3>
+        <h3>Step 3: Share</h3>
         <p>
-          Look at what she leaves.
+          Compare milk, cost and health records with other members.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Not From the Top Down</h2>
-                <p>It's tempting to begin with the purple yam. A dairy cattle feed supplements manufacturer in Manila's market makes such things for the top. But a cow whose glass has nothing but water and rice straw at the bottom gets no more out of it than you do from a spoonful of ice.</p>
-                <p>The milk the country drinks is mostly imported. The few dairies there are sell freshness, to schools, cafés, neighbours. That's a good market, and an unforgiving one, because a sour can speaks for itself. So clean, cool, quick.</p>
-                <p>Forage: napier cut at six weeks and not at twelve, corn silage in drums or bags, for the months when it only rains or never does. Copra meal's cheap and brings energy and some protein, but goes rancid and can hold aflatoxin. Rice straw's filler.</p>
-                <p>Damp heat day and night: fans, showers, roof, washing down before milking, feeding after dark. A half-bred Holstein suffers at temperatures that you find pleasant.</p>
-                <p>Fresh cows with a high yield may need energy, calcium at calving or help for the uterus after a hard birth, on the advice of vet and nutritionist. Udders: dry them before milking, dip, no wet floor. Our udder product isn't an antibiotic.</p>
-                <p>Mix a glass for a cow. A bucket, transparent if possible, and everybody brings what she gets, in the order in which it lands in the trough. Someone tips in rice straw, up to halfway. Next comes grass, long as noodles, a handful. A ladle of brewers' waste. On the very top somebody puts a pretty white powder, with a smile, and sticks a paper umbrella in it. Now who's the cow? The tallest one, with a long spoon, tied hands, only the mouth. She licks off the powder, one, two, gone. After that she tries the noodles. Then she's down to straw, and looks up reproachfully. The rest stays there. That's what your trough looks like at four in the afternoon, go and see. So tip it out. Chop the grass as long as a finger, that's one person's job. Straw only a quarter. The waste in the middle, with corn silage, and now everything's turned over with both hands, mix, mix, till each spoonful looks the same. The tall one tastes. She eats down to the bottom. And the umbrella? Put it back in. The powder's stirred in as well, a spoonful for the cow that calved ten days ago and is losing weight, and not for the other six. By now the real glasses are standing on the table, for the ice doesn't wait. The smallest's eating from the top anyway.</p>
-                <p>More about calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, about grams at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, about straw and rumen at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements get mixed in and don't sit on top. What's at the bottom?</p>
+                <h2>Improving Milk Output Without Overlooking Cow Health</h2>
+                <p>Small herds cannot afford to give an expensive item to every animal. A dairy cattle feed supplements manufacturer in Manila's market should help the farmer decide which cow, which stage and which need comes first. Calving date, milk volume, body condition and present ration are the minimum facts. If they are missing, start by keeping a simple card for each cow.</p>
+                <p>Napier grows quickly during the rains and soon becomes coarse. Cutting smaller areas in rotation gives a more regular supply than harvesting everything at once. Corn silage can carry the herd through dry months when it has been compacted and covered properly. Farms without silage equipment may combine good grass, legume leaves and limited dry straw.</p>
+                <p>Copra meal, rice bran, brewers' spent grain and pineapple waste can be useful where they are fresh and fairly priced. None of them is a complete feed. High-fat rice bran and copra may turn rancid, and wet by-products spoil within days in tropical heat. Change the amount slowly and ask a nutritionist to calculate protein, fat and minerals.</p>
+                <p>Heat stress lowers milk even when a cow looks healthy. Build high roofs, plant or provide shade and direct moving air across the animals. Feeding a larger share at night helps them eat during cooler hours. Electrolyte and rumen products can be discussed, but clean water and ventilation have to be working before their effect can be judged fairly.</p>
+                <p>Preparation before calving is more useful than a large stock of bottles. Dry cows should stay in moderate body condition and receive a suitable mineral plan. A cow that is weak, unable to stand or has a retained afterbirth should be seen by a veterinarian. Oral calcium must never be given to a cow that cannot swallow safely.</p>
+                <p>Milk quality starts with a healthy udder and rapid cooling. Clean teats, dry hands or towels and sound equipment reduce contamination. Clots, pain, heat or fever suggest mastitis and need diagnosis. The VARAH udder product is a feed supplement. It cannot replace a milk test, antibiotic decision or withdrawal period.</p>
+                <p>Mineral feeding is explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, low calcium risk under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and calf rearing under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Dairy cattle feed supplements can support a cooperative programme when all members use the same directions and record milk before and during use.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to cooperative and family herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Manila</h2>
-                <p>From the bottom to the top, with kilos: that's how a dairy cattle feed supplements supplier in Manila would like to have your glass described. Then cows, litres, calving dates.</p>
-                <p>Cooperatives can store and share out. Dairy cattle feed supplements last longer in small bags than in one that's always open in this damp air.</p>
-                <p>Mills say how much copra they use.</p>
-                <p>More toppings:</p>
+                <p>Cooperatives can send herd numbers, calving months, forage types and average milk. A dairy cattle feed supplements supplier in Manila can then suggest products for a defined group instead of a mixed list.</p>
+                <p>Carabao dairies should mention the species at once. Dairy cattle feed supplements are suitable for carabaos only when the label or a veterinarian confirms it.</p>
+                <p>Keep a dated notebook in the milking area and store feed products somewhere dry.</p>
+                <p>Other support for cooperative herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairies that sell to cafés may like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">feed packs with their own name</a> for member farms.</p>
+                <p>Cooperatives may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs printed with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Manila</h2>
-                <p>Registration, class and claims are checked by the importer. If you need a dairy cattle feed supplements exporter in Manila, name herds and the item wanted first.</p>
-                <p>More spoons are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who got the umbrella? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Import review should cover fat source, minerals, vitamins and herbs before the order is confirmed. If you need a dairy cattle feed supplements exporter in Manila, ask for full composition and storage conditions first.</p>
+                <p>Details of the order route appear under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss a herd or cooperative programme, <a href="../contact-us.php" title="Contact Us">send us the basic figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -262,7 +262,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It depends on quality and the rest of the ration. It must smell fresh. Your nutritionist sets a limit.</p>
+                        <p>The limit depends on its fat, freshness and the other feeds. Use only fresh-smelling meal and let a nutritionist set the amount.</p>
                     </div>
                 </div>
 
@@ -272,7 +272,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually at about six to eight weeks, before it gets woody. Younger is more nutritious, older gives more bulk.</p>
+                        <p>Usually after about six to eight weeks, before it becomes woody. Younger grass has more feeding value, while older grass gives more bulk.</p>
                     </div>
                 </div>
 
@@ -310,7 +310,7 @@
       "name": "How much copra meal can a cow have?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on quality and the rest of the ration. It must smell fresh. Your nutritionist sets a limit."
+        "text": "The limit depends on its fat, freshness and the other feeds. Use only fresh-smelling meal and let a nutritionist set the amount."
       }
     },
     {
@@ -318,7 +318,7 @@
       "name": "At what age should napier be cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually at about six to eight weeks, before it gets woody. Younger is more nutritious, older gives more bulk."
+        "text": "Usually after about six to eight weeks, before it becomes woody. Younger grass has more feeding value, while older grass gives more bulk."
       }
     },
     {

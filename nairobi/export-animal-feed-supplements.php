@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Nairobi</h1>
-                    <p class="vpro-product-subtitle">They Were Building a Railway to a Lake, and Where the Swamp Was They Stopped to Rest</p>
+                    <p class="vpro-product-subtitle">Documents, Labels and Packing for Shipments Through Mombasa to Nairobi</p>
 
                     <div class="vpro-product-features">
-                        <p>Mile 327. Cold water, a flat place, and behind it the climb up the escarpment. So the engineers put up tents to get their breath back, with a store for rails, a kitchen, a stable. It was only supposed to be for a while. Now there are millions living round that store. For companies that need an export animal feed manufacturer in Nairobi, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>A container for Nairobi normally arrives by sea at Mombasa and then travels inland by rail or road. The product must be classified, documented and labelled correctly before it leaves India. For companies that need an export animal feed manufacturer in Nairobi, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, distributors and regional traders</li>
                             <li><i class="fas fa-check"></i> By sea to the coast, then uphill by rail or road</li>
                             <li><i class="fas fa-check"></i> For Kenya, or onward with each neighbour's approval</li>
-                            <li><i class="fas fa-check"></i> A stop before the climb</li>
+                            <li><i class="fas fa-check"></i> Written approval of formula and label before production</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At Mile 327</h2>
-                    <p class="vpro-science-desc">Catch your breath.</p>
+                    <h2 class="vpro-science-title">Points to Settle Before Shipping</h2>
+                    <p class="vpro-science-desc">Each open point can delay a container.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Coast</h3>
-                                <p>Port, papers, first inspection.</p>
+                                <h3>Product Class</h3>
+                                <p>The importer confirms whether the item is a feed or a veterinary product.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Swamp</h3>
-                                <p>Here most plans get stuck.</p>
+                                <h3>Inspection</h3>
+                                <p>Many goods need a conformity check in the country of origin.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Escarpment</h3>
-                                <p>Registration. Steep, but passable.</p>
+                                <h3>Label</h3>
+                                <p>Importer details, language, batch code and expiry date must be agreed.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Survey,<br>Lay, Climb</h2>
+      <h2>Prepare, Approve<br>and Dispatch</h2>
       <p>
-        Sleeper by sleeper.
+        Production begins only when the papers are clear.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Survey</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Find each authority's demands.
+          Collect the requirements of each authority in writing.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lay</h3>
+        <h3>Step 2: Approve</h3>
         <p>
-          Put down papers in order.
+          Sign off the sample, specification, label and quotation.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Climb</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Produce, ship, clear, store.
+          Manufacture, test, seal, code and hand over the shipping documents.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Lies Before the Climb?</h2>
-                <p>They called it the lunatic line because someone had begun it before anybody knew how to get down the valley. An export animal feed manufacturer in Nairobi's trade network would like to have the drawings before the first rail's laid.</p>
-                <p>The first drawing's a map of the offices. In this country there are several who may have a say with feed, veterinary products, standards, and plant or animal substances, and which of them it is for your item is something your importer finds out in writing. Often there's an inspection in the country of origin before shipping, for a certificate of conformity.</p>
-                <p>The second's ours: composition, specification, analysis, process, packing list, batch codes. The third's the money: price, terms, who pays for which stretch.</p>
-                <p>Then it's up, five hundred kilometres and seventeen hundred metres in height. Air cushions in pouches swell, lids lift. So test packs for altitude.</p>
-                <p>Goods for Uganda, Rwanda or South Sudan are cleared separately in each. East African rules are getting closer to one another, but they aren't the same yet. We promise no day of arrival.</p>
-                <p>Lay the line. Forks are the sleepers, string's the rails, and it runs from the kitchen, that's the coast, up the stairs to the attic. On every third stair somebody's sitting with a stamp. The nephew's the locomotive, he's puffing, and he's got a sack on his back. All right, kitchen: ship's docked. First stamp, inspection certificate from India? He's got it. Puff, puff. Third stair: standards, says the aunt, show me the label. There's no importer on it. Oh dear! Locomotive, reverse. He's cursing, on the stairs, with that sack. Why did nobody say so in the kitchen? Because nobody'd asked. So now one of them goes on ahead with no sack at all, a girl with a notebook, light as a feather, and asks at every stair: what do you need? She's at the top in five minutes, and down again, with a list. That's what a survey is. Second attempt, everything on the list in his bag, and the train goes up without stopping: stamp, stamp, stamp. At the top he drops down on the mattress. And the bag? It's as round as a football, that's the altitude, open the valve. Tents were put up at the real place in 1899. A doctor said more than once that the swamp was unhealthy and the whole lot ought to be moved. They thought about it for so long that by then there was a city.</p>
-                <p>First goods wagon: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Has anyone gone ahead with a notebook for your export animal feed order?</p>
+                <h2>Planning a Shipment to the Kenyan Capital</h2>
+                <p>Several public bodies may have a say when feed products enter Kenya, including those responsible for standards, veterinary products and plant or animal materials. An export animal feed manufacturer in Nairobi's trade network needs to know which of them applies to each item. The importer asks these questions, because a local licence holder can obtain a reliable written answer.</p>
+                <p>We provide the technical side of the file. This can include the composition, product specification, batch analysis, manufacturing outline, packing list and draft label. If a requested document is not available, we say so at the beginning. It is easier to change a plan on paper than after the goods are packed.</p>
+                <p>Conformity inspection before shipment is required for many regulated goods. The importer confirms whether it applies, which inspection company is accepted and what the inspector will want to see. Labels must already match the approved text at that stage. A missing importer address or an unclear expiry date can lead to correction and extra cost.</p>
+                <p>The route climbs from sea level to about 1,700 metres. Sealed pouches filled with air can swell as pressure falls, and poorly closed lids may lift. Suitable pouch filling, strong cartons and firm pallet wrapping reduce this risk. Liquids need leak checks, and all goods should be protected from heat and rain at the port.</p>
+                <p>Some importers in the capital also trade with Uganda, Rwanda or Tanzania. Each country makes its own decision about registration, labels and permits. Goods for several destinations should be separated clearly by item and batch, with a full document set for each. Permission in one state must not be assumed to cover the next.</p>
+                <p>The quotation should name the delivery term, currency, validity, freight responsibility and insurance. Inland transport, port charges, inspection and duty need to be included in the buyer's own calculation. Shelf life should be checked against sea transit, clearance, storage and the time a pack may spend in a rural shop.</p>
+                <p>Many buyers begin the review with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Completing the file for one product gives the importer a clear pattern, and the next export animal feed order becomes simpler to prepare.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Nairobi</h2>
-                <p>The girl's list, please: an export animal feed supplier in Nairobi's trade network can start with that, plus item, species, volume, final country.</p>
-                <p>Regional distributors run stores in three countries. Export animal feed meant for all of them needs three clearances and often three labels.</p>
-                <p>The importer's name goes on the label before it's printed.</p>
-                <p>In the goods wagon:</p>
+                <p>An export animal feed supplier in Nairobi's trade network should receive the item, species, pack size, annual volume and final country of sale in the first message.</p>
+                <p>Regional traders may need different label versions. Export animal feed for more than one country should be planned as separate projects with a shared production schedule.</p>
+                <p>Final artwork should be printed only after the importer has approved every line.</p>
+                <p>Products to include in the review:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics.</span></a>
                 </div>
-                <p>A wagon painted your way: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Brand owners can add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label packing</a> to the same plan.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Nairobi</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Nairobi's trade network, our track ends at dispatch with proper papers. Permits, duty and distribution belong to the importer.</p>
-                <p>You'll hear a whistle at every stage until then.</p>
-                <p>Which stair are you on? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We answer enquiries from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Nairobi's trade network, we prepare agreed goods and papers for dispatch. The importer remains responsible for permits, clearance, duty and local sale.</p>
+                <p>We share progress updates from production until the goods leave.</p>
+                <p>If you already have a list of requirements, <a href="../contact-us.php" title="Contact Us">send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For many goods, yes. Your importer confirms the scheme and the inspector, and we prepare the goods for it.</p>
+                        <p>It is required for many goods. The importer confirms the scheme and the accepted inspection company, and we prepare the goods and papers for it.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Sometimes, with separate papers for each. An export animal feed supplier in Nairobi's trade network should plan that with the forwarder.</p>
+                        <p>Sometimes, with separate papers and marked batches for each. An export animal feed supplier in Nairobi's trade network should plan this with the forwarder.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does it take from order to store?</span>
+                        <span>What decides the total time for an order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Several stages decide that, not only the ship. Contact us as an export animal feed exporter in Nairobi's trade network for a stage plan.</p>
+                        <p>Registration, label approval, production, inspection, sea freight and clearance all count. Contact us as an export animal feed exporter in Nairobi's trade network to list the stages.</p>
                     </div>
                 </div>
             </div>
@@ -316,7 +316,7 @@
       "name": "Is an inspection needed before shipping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For many goods, yes. Your importer confirms the scheme and the inspector, and we prepare the goods for it."
+        "text": "It is required for many goods. The importer confirms the scheme and the accepted inspection company, and we prepare the goods and papers for it."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Can one container serve three countries?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sometimes, with separate papers for each. An export animal feed supplier in Nairobi's trade network should plan that with the forwarder."
+        "text": "Sometimes, with separate papers and marked batches for each. An export animal feed supplier in Nairobi's trade network should plan this with the forwarder."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does it take from order to store?",
+      "name": "What decides the total time for an order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Several stages decide that, not only the ship. Contact us as an export animal feed exporter in Nairobi's trade network for a stage plan."
+        "text": "Registration, label approval, production, inspection, sea freight and clearance all count. Contact us as an export animal feed exporter in Nairobi's trade network to list the stages."
       }
     }
   ]

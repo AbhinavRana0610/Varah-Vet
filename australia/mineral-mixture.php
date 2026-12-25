@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Australia | Varah Healthcare";
-  $description = "Mineral mixture from India for Australia cattle, sheep, goat and dairy farms, stations, mills and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture for Australia cattle, sheep, goat and dairy farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins in 1-20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Australia,Mineral Mixture supplier in Australia,Mineral Mixture exporter in Australia,Third party manufacturing of mineral mixture in Australia,Private label mineral mixture in Australia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">

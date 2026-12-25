@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Prague | Varah Healthcare";
-  $description = "Mineral mixture from India for Prague feed firms, dairy, beef, sheep and goat farms, wholesalers and importers from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture from India for Prague importers, dealers and Czech cattle, sheep and goat farms by Varah Healthcare: calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Prague,Mineral Mixture supplier in Prague,Mineral Mixture exporter in Prague,Third party manufacturing of mineral mixture in Prague,Private label mineral mixture in Prague";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Prague</h1>
-                    <p class="vpro-product-subtitle">She Had Cut Her Finger on the Sugar Loaf, and Said at Table That Somebody Ought to Make It in Pieces</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Hill Pasture, Hay, Straw and Silage</p>
 
                     <div class="vpro-product-features">
-                        <p>In those days sugar was a cone as hard as rock, with pliers, a hammer, chips flying into the soup. Her husband ran the refinery. He said nothing. Three months later he put a little box in front of her. In it lay three hundred and fifty small white and pink cubes. One for a cup. Nobody had to guess any more. For feed firms, dairy, beef, sheep and goat farms, wholesalers and importers that need a mineral mixture manufacturer in Prague, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Some Czech cattle receive minerals from four sources at once, while others on hill pasture or winter straw receive almost none. Counting comes before feeding in both cases. For cattle, sheep, goat and dairy farms, dealers, feed firms and importers that need a mineral mixture manufacturer in Prague, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in one product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For pasture, hay, lucerne, silage, straw and cereals</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> One lump, two lumps, never a hammer</li>
+                            <li><i class="fas fa-check"></i> 1 to 20 kg packs, with values per kilogram</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Coffee Table</h2>
-                    <p class="vpro-science-desc">One or two?</p>
+                    <h2 class="vpro-science-title">Count Every Mineral Source</h2>
+                    <p class="vpro-science-desc">Double supply is as common as shortage.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Loaf</h3>
-                                <p>A bag without a scoop. A guess.</p>
+                                <h3>In the Concentrate</h3>
+                                <p>Purchased dairy and beef feeds usually contain added minerals already.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cube</h3>
-                                <p>One day, one animal, one amount.</p>
+                                <h3>In Licks and Boluses</h3>
+                                <p>These work for weeks or months and are easily forgotten.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cup</h3>
-                                <p>The ration. Is it sweet already?</p>
+                                <h3>In the Forage</h3>
+                                <p>Lucerne and clover add calcium, and grass can be high in potassium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Taste,<br>Count, Drop</h2>
+      <h2>Three Steps to<br>the Right Amount</h2>
       <p>
-        Plop.
+        The label gives a guide, the ration gives the answer.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Taste</h3>
+        <h3>Step 1: Add Up</h3>
         <p>
-          See what the feed contains.
+          List milligrams and grams from every feed for one animal.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Set Limits</h3>
         <p>
-          Work out what is missing.
+          Compare the total with needs and with legal maximum levels.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Drop</h3>
+        <h3>Step 3: Weigh Out</h3>
         <p>
-          Give that, and nothing on top.
+          Measure the dose with a scale before trusting the scoop.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Sweet Is It Already?</h2>
-                <p>With the hammer you get either too much or a cut finger. A mineral mixture manufacturer in Prague's market finds a few cubes in nearly every cup: in the dairy concentrate, in the bought premix, in the lick, in the bolus. Whoever drops in another two is above the legal ceiling for zinc or selenium.</p>
-                <p>The other way round there are cups with nothing in them: suckler cows on hay and straw, goats behind the cottage, heifers on a hill pasture with acid soil. In parts of the country the soil's short of selenium and iodine, so your vet will take some blood.</p>
-                <p>In our mixture there's 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, as well as vitamins and lactobacillus. As a general guide 40 to 50 grams a day for adult cattle and 20 to 25 for calves, goats and sheep. Here the total for the ration goes first, that may mean less. With lucerne there's enough calcium.</p>
-                <p>Whether the culture and additives are authorised is for the importer to clear. Zinc and phosphorus end up in the soil, and the authority counts along.</p>
-                <p>Copper with sheep: read it. Hens, horses, rabbits: no.</p>
-                <p>Have coffee. On the garden table there are seven cups, those are the groups, and in the middle stands a white cone, as tall as the cat, that's the bag. The uncle's got a hammer. One for the dairy cows! Whack, a lump the size of a fist flies past the aunt and into the hedge. Whack, dust. Is that forty grams? Nobody knows. The girl's fetched the scales and a little wooden tray with compartments. Fill, smooth over, press, turn out. Cubes! All the same. The uncle's touched. Now everyone tries first. Dairy cows: sips, sweet enough, there's a premix in it. None. He doesn't like that, he'd made them so nicely. Heifers on lucerne: a different one, more phosphorus, less white. Sucklers on straw: pfui, tastes of water. One. Plop. The goats behind the cottage: a half one. The sheep: the vet reads the back of the bag, twice, runs her finger along the line with copper, and then says: a half as well. The nephew's eating one himself. It tastes awful. In the little town where it all took place there's a monument, a cube, white, shiny, on a plinth of granite. It hasn't got a face on it, or a name you could read from afar. Under it somebody puts a sticking plaster now and then.</p>
-                <p>Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Change of feed: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture gets counted. One, a half, or none?</p>
+                <h2>Minerals for Hill Herds and Mixed Farms</h2>
+                <p>A dairy cow may meet zinc in her concentrate, premix, lick and bolus on the same day. A mineral mixture manufacturer in Prague's market would add to that total without helping her. The real demand is more likely to be found in suckler herds, in goats on hay and in heifers on distant pasture. Ask what these animals receive now before you suggest a pack.</p>
+                <p>Winter rations with straw are cheap and filling but poor in many minerals and vitamins. Suckler cows in the last third of pregnancy need better supply, because the calf depends on it. Feed the mineral every day in a small amount of concentrate, or in a trough that all cows can reach.</p>
+                <p>The declared values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. Adult cattle generally receive 40 to 50 grams a day. Calves, sheep and goats receive 20 to 25 grams. In the EU, total zinc in the ration may require a lower dose, and the importer or nutritionist decides that.</p>
+                <p>Lucerne-based rations often contain enough calcium already. In that situation our standard mixture is not the obvious choice, and a blend with other proportions may be better. Too much calcium also disturbs the balance with phosphorus, which matters especially for male sheep and goats on grain.</p>
+                <p>Czech soils in many areas are short of selenium, and iodine can be low as well. Our main values do not include these two elements. Veterinarians can test blood or milk and recommend a suitable source, which must then be counted with everything else the animal eats.</p>
+                <p>Copper has to be read on the label before sheep receive any mineral. For cows shortly before calving, choose a special dry cow product instead of a calcium-rich one. Hens, horses and rabbits need different minerals, so keep the bag away from their feed.</p>
+                <p>Dairies can combine this page with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, hill farms with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and weak animals, after diagnosis, with <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture earns its cost when it fills a gap that the sum on paper has shown.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For hay, straw and hill-pasture diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Prague</h2>
-                <p>Seven cups, seven labels: send a mineral mixture supplier in Prague what's in each already. Forage analysis, species, stage, head.</p>
-                <p>Feed firms may have a formula of their own made. Mineral mixture for small keepers comes in one-kilo tubs, and the scoop's in the lid.</p>
-                <p>Write the zinc on the front, please.</p>
-                <p>Also on the table:</p>
+                <p>Please list the feeds, licks and boluses already in use, with the animal type and number. A mineral mixture supplier in Prague can then judge whether our standard values make sense for that group.</p>
+                <p>Dealers serving goat and sheep keepers need smaller packs, while hill farms ask for 20 kg. Mineral mixture for both should carry the same clear table of values.</p>
+                <p>Close the pack tightly after use, as damp powder is hard to measure.</p>
+                <p>Compare before adding minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Dealers may press <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a cube of their own</a>.</p>
+                <p>Feed firms can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with adjusted values</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Prague</h2>
-                <p>Authorisations, ceilings, culture, copper, Czech label: importer and adviser. If you need a mineral mixture exporter in Prague, begin with the specification in milligrams, not with the brochure.</p>
-                <p>Stir, and on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Plop? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Start the review with the specification in milligrams, not with the brochure. From a mineral mixture exporter in Prague you should expect data on zinc source, phosphorus source, vitamins and the bacterial culture, so that the importer can examine each one.</p>
+                <p>The order of work is given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Would you like to compare your totals? <a href="../contact-us.php" title="Contact Us">Send the list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Does the mixture contain enough selenium for poor soils?</span>
+                        <span>How do I know whether my cattle already get enough minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Look at the specification and your blood results together. Never add selenium by feel.</p>
+                        <p>Add up concentrate, forage, licks and boluses for one animal. A nutritionist can compare the total with needs and limits.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can goats and sheep have the same tub?</span>
+                        <span>Is the product suitable with a lucerne ration?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if the copper is safe for sheep. A mineral mixture supplier in Prague should show you the figure.</p>
+                        <p>Often another blend is better, since lucerne supplies plenty of calcium. Calculate the ration first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a cube or lick?</span>
+                        <span>Can sheep and goats share one mineral?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is a powder with a scoop.</p>
+                        <p>Be careful with copper. A mineral mixture supplier in Prague should confirm the level and the species on the label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for eleven goats a month?</span>
+                        <span>Do you change the formula on request?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About seven to eight kilos at 20 to 25 grams. Contact us as a mineral mixture exporter in Prague for tubs.</p>
+                        <p>Yes, custom blends can be discussed. Contact us as a mineral mixture exporter in Prague with your target values.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does the mixture contain enough selenium for poor soils?",
+      "name": "How do I know whether my cattle already get enough minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Look at the specification and your blood results together. Never add selenium by feel."
+        "text": "Add up concentrate, forage, licks and boluses for one animal. A nutritionist can compare the total with needs and limits."
       }
     },
     {
       "@type": "Question",
-      "name": "Can goats and sheep have the same tub?",
+      "name": "Is the product suitable with a lucerne ration?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if the copper is safe for sheep. A mineral mixture supplier in Prague should show you the figure."
+        "text": "Often another blend is better, since lucerne supplies plenty of calcium. Calculate the ration first."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a cube or lick?",
+      "name": "Can sheep and goats share one mineral?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is a powder with a scoop."
+        "text": "Be careful with copper. A mineral mixture supplier in Prague should confirm the level and the species on the label."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for eleven goats a month?",
+      "name": "Do you change the formula on request?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About seven to eight kilos at 20 to 25 grams. Contact us as a mineral mixture exporter in Prague for tubs."
+        "text": "Yes, custom blends can be discussed. Contact us as a mineral mixture exporter in Prague with your target values."
       }
     }
   ]

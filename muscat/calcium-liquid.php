@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Muscat | Varah Healthcare";
-  $description = "Calcium liquid from India for Muscat layer farms, dairies, vets, farm shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Muscat layer farms, dairies, vets and importers. Varah Healthcare supplies Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Muscat,Calcium Liquid supplier in Muscat,Calcium Liquid exporter in Muscat,Third party manufacturing of calcium liquid in Muscat,Private label calcium liquid in Muscat";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Muscat</h1>
-                    <p class="vpro-product-subtitle">At Night She Heaves Herself up the Beach, Digs, and Lays a Hundred Soft White Balls in the Sand</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Laying Flocks and At-Risk Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>The turtle weighs as much as two men. She pulls herself over the sand with her flippers, rests, weeps salty tears, goes on digging. Then they fall into the pit, one after the other, soft as leather, and they don't break. She covers them up, and by morning only a wide track leads to the water. For layer farms, dairies, vets, farm shops and importers that need a calcium liquid manufacturer in Muscat, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Thin eggshells and calving weakness both involve calcium, but they need different decisions. Hens require a review of heat, feed and flock age, while a fresh cow may need rapid attention. For layer farms, dairies, vets, farm shops and importers that need a calcium liquid manufacturer in Muscat, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Hens are no turtles: shells must be hard</li>
+                            <li><i class="fas fa-check"></i> Species directions checked before every use</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Night Beach</h2>
-                    <p class="vpro-science-desc">No torches.</p>
+                    <h2 class="vpro-science-title">Finding the Cause of Weak Shells</h2>
+                    <p class="vpro-science-desc">Count and compare for several days.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Soft Egg</h3>
-                                <p>Fine in sand. Not in a tray.</p>
+                                <h3>Hot Birds</h3>
+                                <p>Panting and lower feed intake can quickly reduce shell quality.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Heat</h3>
-                                <p>She pants, and shells thin out.</p>
+                                <h3>Feed and Limestone</h3>
+                                <p>Check calcium level, particle size, vitamin D3 and storage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Track</h3>
-                                <p>Records that lead to the cause.</p>
+                                <h3>Age or Disease</h3>
+                                <p>Old age and infections such as bronchitis can also weaken shells.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wait,<br>Watch, Help</h2>
+      <h2>Count, Investigate<br>and Correct</h2>
       <p>
-        Quietly, from behind.
+        Use the same method each day.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wait</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Count shells for a week first.
+          Record soft, cracked and thin-shelled eggs by house area.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Watch</h3>
+        <h3>Step 2: Investigate</h3>
         <p>
-          See heat, lime, age, water.
+          Compare temperature, water, feed, light and flock health.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Help</h3>
+        <h3>Step 3: Correct</h3>
         <p>
-          Then use the label's days.
+          Repair the cause and consider a labelled liquid for a short period.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Soft as Leather, Again?</h2>
-                <p>For a turtle that's how it's meant to be. For a hen it's an alarm. A calcium liquid manufacturer in Muscat's market hears of leathery eggs from May on, when the sheds go over thirty-five degrees, and the first question's not about the bottle, it's about breathing: panting hens lose carbon dioxide, and with that the shell gets thin, even if there's enough lime.</p>
-                <p>So cool them: pads that work, air speed, water below twenty-five degrees, feed at night. Coarse grit in the evening. Is the D3 in the feed still good after its summer in a silo? Is there bronchitis? How old are they?</p>
-                <p>After that a liquid may help for some days, by the poultry label, in the cool part of the day, fresh.</p>
-                <p>Dairy cows: the vet picks out who's at risk, older ones with high yield. She gets it by mouth, standing, swallowing, as printed. If she's down and cold: vet, nothing by mouth. Goats with twins that go down before kidding may have something else, namely ketosis. Get it examined.</p>
-                <p>Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari and Jivanti. The importer clears class, herbs and evidence.</p>
-                <p>Keep watch. Everyone lies on their stomach on the roof, where it's cooler, lights out, and looks down at the hen house through the opening. Not a word! What do you see? Beaks open. Everybody. At eleven at night? The nephew slides down the ladder and puts his hand on the pipe: you could make tea with it. So the tank's in the sun all day long. Palm branches over it, tomorrow a white sheet and insulation. On. At two you hear plop. Soft. The aunt's holding up one finger. Plop, two. By four there are seven, and she's made a line for each on her arm with a biro, with the place. Six out of seven are in the far left corner. What's there? The fan. It's turning, but backwards! Since the electrician was here on Sunday. In the morning you've got four things on your list, and only one of them's a bottle: five days, when the rest's been done, so it doesn't take so long till the trays are full again. Out on the real beach the wardens lie like that every night, and whisper to the visitors that they should stay behind her. She comes back to the same beach where she once hatched, thirty years later, across half an ocean. How she finds it nobody knows. The hens don't find their way out of the corner on the left.</p>
-                <p>Shells, gut, liver: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Cows and goats: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's one of four things on the arm. Plop?</p>
+                <h2>Calcium for Hens and Cows in Hot Weather</h2>
+                <p>When hens pant, their blood chemistry changes and shell formation becomes harder. A calcium liquid manufacturer in Muscat's market should therefore ask about house temperature before recommending more calcium. Good airflow, working pads, shaded water tanks and evening feeding can give a better result than an additive used in an overheated building. Humid days may need extra air movement because pads cool less effectively.</p>
+                <p>Map weak eggs by location. If most come from one corner, look for poor airflow, low water flow or damaged equipment. If they appear across the house, review feed and age. Coarse limestone in the later part of the day provides a slower supply while the shell is formed overnight. Repeat the count after each correction, so that staff can see whether the change has helped before another product is added.</p>
+                <p>A liquid can be considered when hens are included on the label and the veterinarian or nutritionist agrees. Use fresh water, measure the dose and finish on time. Check whether the liquid leaves deposits in pipes. Never combine several calcium, phosphorus or vitamin D products without calculating the full intake.</p>
+                <p>For dairy cows, the veterinarian should identify older, productive or previously affected animals before calving. Close-up feeding and magnesium supply deserve attention first. An at-risk cow that stands and swallows normally may receive oral calcium as directed. A cold, dull or lying cow needs emergency treatment and nothing should be poured into her mouth. Write the time, product and amount on her card for the next shift.</p>
+                <p>A goat that becomes weak before kidding may have pregnancy toxaemia, low calcium or another serious problem. The signs can look similar, especially in goats carrying twins. Do not guess with a bottle intended for cows. Call a veterinarian, keep the goat upright if possible and protect her from heat until help arrives.</p>
+                <p>Each 100 ml of Calcium Gold provides 6000 mg calcium, compared with 3000 mg in Calcium Xtrapower. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are present in both formulas. Importers should confirm class, herbs, ingredient evidence and the species printed in Arabic.</p>
+                <p>Flock support is described under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, while cow feeding is covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid should follow a clear finding and never delay emergency care.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Muscat</h2>
-                <p>Count for one night, and tell a calcium liquid supplier in Muscat how many were soft, and where. Then age, shed temperature, water temperature.</p>
-                <p>Egg companies take canisters by the pallet. Calcium liquid has to go into a cool store straight after landing.</p>
-                <p>Bottles for cows and for hens don't belong in one carton.</p>
-                <p>Also on the beach:</p>
+                <p>For hens, send age, flock size, house temperature, egg records and feed data. A calcium liquid supplier in Muscat needs a separate calving list when the enquiry is for cows.</p>
+                <p>Egg companies may prefer larger containers, while small dairies often choose bottles. Calcium liquid should be measured with clean equipment kept only for that product.</p>
+                <p>Move new stock from the vehicle into a cool room without delay.</p>
+                <p>Products linked to shell and calving care:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Egg brands might have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle of their own</a>.</p>
+                <p>Egg companies can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Muscat</h2>
-                <p>The importer clears species, plants, evidence on ingredients, and the Arabic directions. If you need a calcium liquid exporter in Muscat, order in winter.</p>
-                <p>The track leads down to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How many lines on your arm? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquid orders need suitable containers, secure cartons and a review of temperature on the route. If you need a calcium liquid exporter in Muscat, plan the shipment for cooler months where possible.</p>
+                <p>Learn more about preparation on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Is your question about eggs or cows? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why are shells thin in heat although lime is in the feed?</span>
+                        <span>Why are shells thin in heat although limestone is in the feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hens eat less and pant, and that disturbs shell building. Cooling works faster than any bottle.</p>
+                        <p>Hens eat less and pant, and both disturb shell formation. Cooling the house comes before any supplement.</p>
                     </div>
                 </div>
 
@@ -294,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not by mouth. Call the vet. A calcium liquid supplier in Muscat should say it may be ketosis.</p>
+                        <p>Not by mouth. Call the vet. A calcium liquid supplier in Muscat should explain that pregnancy toxaemia or another illness may be the cause.</p>
                     </div>
                 </div>
 
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why are shells thin in heat although lime is in the feed?",
+      "name": "Why are shells thin in heat although limestone is in the feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hens eat less and pant, and that disturbs shell building. Cooling works faster than any bottle."
+        "text": "Hens eat less and pant, and both disturb shell formation. Cooling the house comes before any supplement."
       }
     },
     {
@@ -338,7 +338,7 @@
       "name": "Can I give it to a goat that is down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not by mouth. Call the vet. A calcium liquid supplier in Muscat should say it may be ketosis."
+        "text": "Not by mouth. Call the vet. A calcium liquid supplier in Muscat should explain that pregnancy toxaemia or another illness may be the cause."
       }
     },
     {

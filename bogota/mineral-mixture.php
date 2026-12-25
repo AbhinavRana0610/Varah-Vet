@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Bogotá | Varah Healthcare";
-  $description = "Mineral mixture from India for Bogotá dairies, ranches, sheep and goat farms, agro shops and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Bogotá dairies, cattle farms and mills: calcium, phosphorus, zinc and vitamins for highland and lowland diets, by Varah.";
   $keyword = "Mineral Mixture manufacturer in Bogota,Mineral Mixture supplier in Bogota,Mineral Mixture exporter in Bogota,Third party manufacturing of mineral mixture in Bogota,Private label mineral mixture in Bogota";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Bogotá</h1>
-                    <p class="vpro-product-subtitle">A Cathedral Made of Salt, 180 Metres Underground</p>
+                    <p class="vpro-product-subtitle">Mineral Support for Highland Forage and Lowland Savanna Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>In Zipaquirá miners carved out altars, naves and a cross from the salt, down where it is always night. The cows on the meadow above would have found a simpler use for it. For dairies, ranches, sheep and goat farms, agro shops and importers that need a mineral mixture manufacturer in Bogotá, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>A mineral that suits grazing cattle in Meta may be wrong for a dry dairy cow near Bogotá. Soil acidity, fertiliser, grass species and altitude create different feed values. For cattle, sheep, goat and dairy farms, mills and importers that need a mineral mixture manufacturer in Bogotá, VARAH HEALTHCARE supplies a calcium, phosphorus and zinc product with vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For kikuyu, ryegrass, Brachiaria, cane and silage</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Salt is calculated separately, on purpose</li>
+                            <li><i class="fas fa-check"></i> Salt planned separately in the ration</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Down Into the Ration</h2>
-                    <p class="vpro-science-desc">Mind your head.</p>
+                    <h2 class="vpro-science-title">Forage Shows Where to Start</h2>
+                    <p class="vpro-science-desc">Take samples from the grass that animals really eat.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Chamber</h3>
-                                <p>Salt. Known for centuries.</p>
+                                <h3>Highland Pasture</h3>
+                                <p>Potassium can be high, with calcium and sodium below requirement.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Chamber</h3>
-                                <p>Calcium and phosphorus.</p>
+                                <h3>Savanna Grass</h3>
+                                <p>Acid soils often limit phosphorus and several other nutrients.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Deepest</h3>
-                                <p>Zinc and other quiet ones.</p>
+                                <h3>Cane and Silage</h3>
+                                <p>Energy feeds need a calculated source of protein and minerals.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Descend,<br>Light, Measure</h2>
+      <h2>Test, Mix<br>and Count</h2>
       <p>
-        Bring a lamp.
+        Good distribution is part of the dose.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Descend</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          Look below the green surface.
+          Analyse forage at normal grazing height and note its age.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Light</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Forage and water analysis.
+          Spread the measured mineral evenly through feed or suitable salt.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Measure</h3>
+        <h3>Step 3: Count</h3>
         <p>
-          The gap, in grams per head.
+          Check weekly use against the number of animals.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Lies Under Green Grass</h2>
-                <p>Lush meadows look complete. Beneath the surface there's often sodium, zinc or magnesium missing on the savanna, while phosphorus and copper are scarce on the acid soils of the plains. A mineral mixture manufacturer in Bogotá's market can't know that from a photograph. A forage test for each region, once or twice a year, is the lamp you take down with you.</p>
-                <p>In one kilogram of our product there are 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, along with vitamins and lactobacillus. General amounts: 40 to 50 grams daily for cows, 20 to 25 for calves, goats and sheep. Sixty cows need 2.4 to 3 kilos per day. So a 20 kg pack is finished after about a week, if the calculation confirms that amount.</p>
-                <p>It isn't mineralised salt. Do not offer it freely beside the trough and assume each cow will take what's right. It's mixed into feed by weight. If your ranch works with salt licks only, ask an adviser about a suitable formula.</p>
-                <p>Dairies feeding compound concentrate already get minerals from it. Read the label, multiply by the kilos, and subtract. What's left over is the order.</p>
-                <p>On fresh, cold, wet grass magnesium is the thing to think of, and there our mixture isn't the solution. Sheep need the copper check, every time.</p>
-                <p>Go down with a lamp. Draw a cross-section of a meadow on a big sheet of paper, on top the grass and two contented cows, and below it a mine with five levels. On each level there's a mineral, and you hang up a small lamp, or a yellow sticker, wherever you have a figure for it. Not an opinion, a figure. Sodium? There's one, from the water test. Calcium? From the feed label. Phosphorus? Hm, the adviser said something. That isn't a lamp. Zinc? Dark. Copper? Pitch dark, and someone's grumbling down there. Stand back. You've been feeding minerals for eleven years and three out of five levels are unlit. Now take a bucket, scissors, and collect grass in twenty spots, in the way they graze, not lawn cuttings. Send it off. Two weeks later the letter arrives, and you hang up lamps, one after another. It's a solemn moment. On level four stands a number that's half what it ought to be. There's the gap, there's the altar. Now you may calculate grams. The cows on top haven't changed their expression. They had known it all along, from licking the gatepost.</p>
-                <p>For milk continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for ranches <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Measure out mineral mixture by lamplight. Mind the steps on your way up. The light's very green today.</p>
+                <h2>Mineral Choices for the Plateau and the Plains</h2>
+                <p>Cattle on acid savanna soils may receive too little phosphorus during growth and lactation. Slow development, long calving intervals and bone chewing can be signs, although other causes exist. A mineral mixture manufacturer in Bogotá's market should combine these observations with pasture tests. More phosphorus is useful only when animals also have enough protein and digestible feed.</p>
+                <p>The plateau raises another question. Kikuyu and ryegrass can supply generous potassium, while sodium and calcium may be modest for a high-yielding cow. Fertiliser history can change the picture from farm to farm. The mineral in the concentrate should therefore be calculated together with salt, magnesium and the grass itself.</p>
+                <p>We list 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram in this product. Vitamins and lactobacillus are included. The usual guide is 40 to 50 grams daily for adult cattle, with 20 to 25 grams for calves, sheep and goats. Your adviser should fit this to the full ration.</p>
+                <p>This is not the same as finished mineralised salt. The product label and mixing plan must show how much sodium will come from another source. Pouring an unmeasured handful over salt can leave some animals with too much and others with none. Use a clean mixer and prepare only what can be kept dry.</p>
+                <p>Dry cows close to calving need a separate calculation, particularly on potassium-rich grass. A mineral with substantial calcium may not suit them at that stage. Grass staggers is linked with low magnesium and needs veterinary planning. The listed values of our mixture should not be presented as protection against it.</p>
+                <p>In the eastern plains, a trough must stand above floodwater and under a roof. Place it where cattle pass, but avoid a muddy crowding point. On sloping dairy farms, feeding a weighed amount at milking gives better control. Sheep require a copper check before sharing any cattle mineral.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk herds, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for forage changes and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery cases. Mineral mixture provides the best guidance for repeat orders when forage results and actual intake are kept in the same record.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For highland and lowland forage</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Bogotá</h2>
-                <p>Send a forage analysis, concentrate label, water test and herd to a mineral mixture supplier in Bogotá. If there's just the photo of a green meadow, we'll admire it and ask for the rest.</p>
-                <p>Shops should place a sign between salt and minerals. Mineral mixture replaces neither the lick nor the adviser.</p>
-                <p>In damp storage choose small packs that are used up within a few weeks.</p>
-                <p>Neighbouring chambers:</p>
+                <p>A mineral mixture supplier in Bogotá should receive the altitude, grass type, soil or forage results, species and feeding method. We can then compare our listed nutrients with the shortage your adviser has identified.</p>
+                <p>Shops serving plains and plateau farms may separate their product shelves by zone. Mineral mixture for cattle should also carry a visible note that sheep require a copper check.</p>
+                <p>Keep bags raised and under cover throughout the rainy months.</p>
+                <p>Products connected with mineral feeding:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef, sheep and goats.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk around calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Cooperatives can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a regional mineral pack</a>.</p>
+                <p>Feed mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a highland or lowland mineral label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Bogotá</h2>
-                <p>Limits, vitamin forms, live bacteria and label need approval in Colombia. If you need a mineral mixture exporter in Bogotá, attach the importer's requirements together with a ration.</p>
-                <p>Up and onwards at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Which level was dark? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Zinc concentration, live bacteria and mineral origin should be reviewed before import. Buyers looking for a mineral mixture exporter in Bogotá can ask for these points in one technical file and compare them with local requirements.</p>
+                <p>Moisture protection and inland transport are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>To match the product with your forage results, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

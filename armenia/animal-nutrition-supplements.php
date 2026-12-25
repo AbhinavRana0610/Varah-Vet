@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Armenia | Varah";
-  $description = "Animal nutrition supplements from India for Armenia vets, clinics, dealers and importers from Varah Healthcare: iron, liver, vitamin and energy items.";
+  $description = "Animal nutrition supplements for Armenia vets, clinics, dealers and importers from Varah Healthcare, India: iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Armenia,Animal Nutrition Supplements supplier in Armenia,Animal Nutrition Supplements exporter in Armenia,Third party manufacturing of animal nutrition supplements in Armenia,Private label animal nutrition supplements in Armenia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Armenia</h1>
-                    <p class="vpro-product-subtitle">In a Monastery Yard Stands a Stone Column Eight Metres High That Swings, the Monks Built It Like That a Thousand Years Ago, It Tilts a Little When the Earth Trembles, Before a Person Feels Anything</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support After the Cause Has Been Found</p>
 
                     <div class="vpro-product-features">
-                        <p>They'd put a glass of water at its foot. If it rippled everyone went outside and looked at the mountains. Earthquakes, but also riders, when there were many of them. A child may push it, it gives way and comes back. How it was done isn't written down anywhere. The next one who tried built one that stands perfectly still. For vets, clinics, dealers and importers that need an animal nutrition supplements manufacturer in Armenia, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Weak animals are most common at the end of the housing season, when stores run low and lambing begins. Good results come from early observation, a veterinary diagnosis and feeding support that fits the case. For vets, clinics, dealers and importers that need an animal nutrition supplements manufacturer in Armenia, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support for livestock and poultry from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary clinics, dealers, co-ops and importers</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> After winter, lambing, parasites, transport or fever</li>
-                            <li><i class="fas fa-check"></i> Is the water in the glass rippling?</li>
+                            <li><i class="fas fa-check"></i> Directions by species, weight and number of days</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Yard in Front of a Glass of Water</h2>
-                    <p class="vpro-science-desc">There was something.</p>
+                    <h2 class="vpro-science-title">Early Signs Worth Checking</h2>
+                    <p class="vpro-science-desc">Small changes appear before an animal goes down.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Glass</h3>
-                                <p>Small signs: a crumb left, one ear, less cud.</p>
+                                <h3>Feed Left Behind</h3>
+                                <p>An animal that leaves grain in the morning needs its temperature taken.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mountain</h3>
-                                <p>The illness. It's further off than you think.</p>
+                                <h3>Changed Behaviour</h3>
+                                <p>Watch for less chewing, standing apart, drooping ears or slow drinking.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Column</h3>
-                                <p>A herd in good shape. It tilts and comes back.</p>
+                                <h3>Several Sick Together</h3>
+                                <p>Blisters, abortions or sudden deaths must be reported at once.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Notice,<br>Go Out, Steady</h2>
+      <h2>From First Sign<br>to Recovery</h2>
       <p>
-        Give it a push.
+        Each step depends on the one before it.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Notice</h3>
+        <h3>Step 1: Examine</h3>
         <p>
-          Take the small signs seriously, today.
+          Check temperature, dung, breathing, udder, feet and eyelids.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Go Out</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Find the cause with a vet and a sample.
+          Let the veterinarian identify the cause and prescribe.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Steady</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Support her until she swings back.
+          Give suitable feed and one supplement for a fixed period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Did You See It Ripple?</h2>
-                <p>An animal nutrition supplements manufacturer in Armenia's market would like to be asked early. On Monday she left a handful of barley. On Tuesday she was the last at the water. On Wednesday she's lying there. The glass had been rippling since Monday.</p>
-                <p>What to do on Monday? A thermometer. Over 39.5 in a cow, over 40 in a sheep, then a vet. Look: dung, breath, udder, feet, eyelids. Ewes in the last weeks grinding their teeth: energy, urgently. Lambs stiff in spring: selenium, the vet injects. Bottle jaw in autumn: fluke or worms. Several with blisters, lumps, abortions: gloves, distance, report.</p>
-                <p>Then the column. Good hay, dry bedding, light, not too many in one shed: with that they tilt and come back by themselves.</p>
-                <p>And if it was a hard shake a supplement may steady them, after the treatment. Iron with proven anaemia, energy, vitamins at the end of a dark winter, liver after fluke. The days on the label, and then let go.</p>
-                <p>They're feeds and don't cure anything. How they're classed by national and union rules the importer finds out.</p>
-                <p>There was something, says the girl. In the yard there's a glass of water in front of the ewe, that's the nephew in a wool hat. It only quivered. That was me, says the uncle, he's building a column, out of eleven bottles of tonic, one on top of another, eight metres high. It isn't swinging. It's leaning. Everyone stand back! Crash. The nephew doesn't even look round. That's what's wrong, says the grandmother. She's noticed: he left his barley. One ear's colder. The vet's come while it was still only an ear, she's got time for a cup of tea. Temperature. A sample. Aha, she says, that one, quite at the beginning. A small dose of medicine, by weight. Then good hay by the window. From the broken heap she picks out one bottle that's whole: ten days, a spoonful. On Sunday the girl gives the nephew a little push. He tilts, he comes back. He's cross. That's good. An old monk used to fill the glass every morning. He'd lived through one, as a boy, further north, he didn't talk about it. Schoolchildren were jumping up and down in the yard so that it'd ripple. The teacher wanted to forbid it. Leave them, he said. He was looking at the water, it was dancing, there were rings on it. It's never done that for such a nice reason.</p>
-                <p>So it only quivers: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements steady her afterwards. What did she leave this morning?</p>
+                <h2>Recovery Feeding After Winter, Lambing and Parasites</h2>
+                <p>Time is lost when a weak animal is given a bottle before anyone has examined it. An animal nutrition supplements manufacturer in Armenia's market should say so plainly. A thermometer costs little. Readings above about 39.5 degrees in an adult cow or 40 degrees in a sheep suggest fever, and a vet should see the animal the same day.</p>
+                <p>Ewes in late pregnancy need particular attention in cold barns. Those carrying two lambs may stop eating, grind their teeth or stand apart from the group. This can be pregnancy toxaemia, which becomes fatal quickly. Treatment is urgent. The ration of the other pregnant ewes should be reviewed the same day, with any extra grain introduced gradually.</p>
+                <p>Lambs that walk stiffly in spring may be suffering from white muscle disease, linked to a lack of selenium and vitamin E. The amount of selenium that helps is close to the amount that harms. For that reason a veterinarian should confirm the case and choose the treatment.</p>
+                <p>Swelling below the jaw, pale eyelids and poor condition in autumn can point to liver fluke or worms. Wet meadows and stream banks increase the danger. A dung test guides the choice of medicine. After treatment, iron may support blood formation where anaemia has been shown, and liver products may have a place during recovery.</p>
+                <p>Vitamins deserve the same care. Stored hay loses vitamin A over winter, so a short course can be reasonable for housed animals in February or March. Giving several vitamin products together can lead to excess, particularly with vitamins A and D. Add up what the feed, the mineral and the tonic already supply.</p>
+                <p>Clinics also need clear legal limits. A feed supplement must not be sold with statements about treating disease. The importer should confirm how each item is classified under national and union rules before labels are printed.</p>
+                <p>Regular feeding is covered by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements belong in the recovery period, with a start date, an end date and a second look at the patient.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Armenia</h2>
-                <p>When did it begin to ripple, what's her temperature? An animal nutrition supplements supplier in Armenia asks for Monday, not for Wednesday. Species, weight.</p>
-                <p>Vet shops could sell thermometers at cost price. Animal nutrition supplements are then fetched later, and for the right animal.</p>
-                <p>Dark, dry, frost-free.</p>
-                <p>In the same yard:</p>
+                <p>Describe the species, body weight, diagnosis and treatment already given. An animal nutrition supplements supplier in Armenia can then provide the composition of the products that suit that stage.</p>
+                <p>Dealers in the regions could keep a thermometer and a list of warning signs at the counter. Animal nutrition supplements are then sold for the right animal and at the right moment.</p>
+                <p>Keep bottles in the dark, above freezing and tightly closed.</p>
+                <p>Other products vets ask about:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics might raise <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Clinics can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a recovery range under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Armenia</h2>
-                <p>For veterinary goods and for feeds there are separate registers. If you need an animal nutrition supplements exporter in Armenia, let your importer show both offices our composition, before anyone prints a label.</p>
-                <p>Eight metres: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Rippling? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Feeds and veterinary medicines are handled separately by regulators. A buyer who needs an animal nutrition supplements exporter in Armenia should have the importer classify the formula first, using the full ingredient list we provide.</p>
+                <p>Read more about <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">preparing an export order</a>.</p>
+                <p>For composition data, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What temperature is a fever?</span>
+                        <span>What temperature counts as fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Roughly over 39.5 in cattle and over 40 in sheep. Measure in the morning, and compare with a healthy one.</p>
+                        <p>Roughly above 39.5 degrees in adult cattle and above 40 degrees in sheep. Hot weather, exercise and young age also raise the reading.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She left some feed. Is that serious?</span>
+                        <span>Is it serious if an animal leaves some feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It's a sign. Look at her closely, take her temperature, and check again in the evening.</p>
+                        <p>It is an early sign. Take the temperature, look at dung and breathing, and check the animal again a few hours later.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give a supplement at once?</span>
+                        <span>Can a supplement be given straight away?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>First find out why. An animal nutrition supplements supplier in Armenia shouldn't cover up a sign.</p>
+                        <p>Find the cause first. An animal nutrition supplements supplier in Armenia should not encourage anyone to hide symptoms with a tonic.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply clinics?</span>
+                        <span>Do you supply veterinary clinics?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as an animal nutrition supplements exporter in Armenia.</p>
+                        <p>Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Armenia with your product list.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What temperature is a fever?",
+      "name": "What temperature counts as fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Roughly over 39.5 in cattle and over 40 in sheep. Measure in the morning, and compare with a healthy one."
+        "text": "Roughly above 39.5 degrees in adult cattle and above 40 degrees in sheep. Hot weather, exercise and young age also raise the reading."
       }
     },
     {
       "@type": "Question",
-      "name": "She left some feed. Is that serious?",
+      "name": "Is it serious if an animal leaves some feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It's a sign. Look at her closely, take her temperature, and check again in the evening."
+        "text": "It is an early sign. Take the temperature, look at dung and breathing, and check the animal again a few hours later."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give a supplement at once?",
+      "name": "Can a supplement be given straight away?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First find out why. An animal nutrition supplements supplier in Armenia shouldn't cover up a sign."
+        "text": "Find the cause first. An animal nutrition supplements supplier in Armenia should not encourage anyone to hide symptoms with a tonic."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply clinics?",
+      "name": "Do you supply veterinary clinics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as an animal nutrition supplements exporter in Armenia."
+        "text": "Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Armenia with your product list."
       }
     }
   ]

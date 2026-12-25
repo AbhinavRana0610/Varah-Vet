@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Yerevan | Varah";
-  $description = "Animal feed supplements from India for Yerevan importers, feed mills, cattle, sheep, goat, dairy and poultry farms, made by Varah Healthcare to order.";
+  $description = "Animal feed supplements from India for Yerevan importers, feed mills, vet shops and dealers, with cattle, sheep and poultry lines by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Yerevan,Animal feed supplements supplier in Yerevan,Animal feed supplements exporter in Yerevan,Third party manufacturing of animal feed supplements in Yerevan,Private label animal feed supplements in Yerevan,Veterinary feed supplements Yerevan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Yerevan</h1>
-                    <p class="vpro-product-subtitle">On Every Street Corner There's a Small Stone Fountain That Never Stops Running, Ice Cold, Straight From the Mountains, and You Have to Bow to It in Order to Drink</p>
+                    <p class="vpro-product-subtitle">A Practical Product Range for Traders, Vet Shops and Farms Around the Capital</p>
 
                     <div class="vpro-product-features">
-                        <p>No tap, no cup. The water stands up in the middle like a short white candle. Generals bow, schoolboys bow, brides hold on to their veils. Many were put up in memory of somebody, there's a name on them. In August, at forty degrees, there's a queue, and nobody drinks for longer than they need. For importers, feed mills and farms that need an animal feed supplements manufacturer in Yerevan, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Yerevan is the main trading centre for Armenian agriculture, and much of what farmers buy passes through its importers and shops. Customers range from lucerne and dairy farms in the Ararat valley to sheep owners several hours away in the mountains. For importers, feed mills and dealers that need an animal feed supplements manufacturer in Yerevan, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and vet shops</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairies and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Bow down first, to the water</li>
+                            <li><i class="fas fa-check"></i> A range planned around your customer groups</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Street Corner at Forty Degrees</h2>
-                    <p class="vpro-science-desc">After you.</p>
+                    <h2 class="vpro-science-title">Who Buys Through the Capital</h2>
+                    <p class="vpro-science-desc">Each customer group needs its own selection.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>Everything begins there. It costs the least.</p>
+                                <h3>Valley Farms</h3>
+                                <p>Irrigated forage, by-products and hot summers shape their feeding.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bow</h3>
-                                <p>Look from down there: trough, hooves, dung.</p>
+                                <h3>Regional Shops</h3>
+                                <p>They order for villages where hay is the winter ration.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Name on the Stone</h3>
-                                <p>A supplement. Only with a reason carved on it.</p>
+                                <h3>Poultry Businesses</h3>
+                                <p>They want feed and water products with documented contents.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bow,<br>Drink, Look Up</h2>
+      <h2>Set Up a<br>Product Shelf</h2>
       <p>
-        Hold your veil.
+        Order it by animal and purpose.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bow</h3>
+        <h3>Step 1: Group</h3>
         <p>
-          Check water and trough at animal height.
+          Place ruminant, calf and poultry items on separate shelves.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Drink</h3>
+        <h3>Step 2: Explain</h3>
         <p>
-          Taste it, measure it, clean it out.
+          Add a short card with purpose, dose and species.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look Up</h3>
+        <h3>Step 3: Rotate</h3>
         <p>
-          Then see to feed, and last to extras.
+          Sell the oldest batch first and check dates every month.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Did You Last Bow?</h2>
-                <p>In winter there's ice on the trough, in August algae, and the cow's supposed to give milk. An animal feed supplements manufacturer in Yerevan's market first asks you to go down on one knee. How does it taste? How far's the walk to it? In the mountains a cow drinks half as much if the water's freezing, and then she eats less hay as well.</p>
-                <p>After that the hay. From the high meadows it can be splendid, if it was cut before it turned to straw. Barley, bran, sugar beet pulp, a bit of lucerne. What's missing is often phosphorus, salt, and in some valleys selenium or iodine, white muscles and goitres in lambs tell you that. A vet can test.</p>
-                <p>Then a name goes on the stone: this bag for this animal for this reason. If you can't think of a reason leave it.</p>
-                <p>Imports are governed by national rules and also by those of the economic union the country belongs to. The importer asks which registration's needed. We've got none and don't claim any.</p>
-                <p>Pigs, horses, rabbits, bees: not on our labels.</p>
-                <p>After you. In the yard the uncle's built a fountain, with eleven pipes, coloured lamps, and music. There's nothing coming out of it. The sheep, that's the nephew in a wool hat, is standing in front of it with his tongue out. It's still being tuned, says the uncle. The grandmother gets down on her knees at the old trough. She looks from below. Green, she says, and there's a sock in it. She scrubs. The girl brings buckets till it's so clear that you can see the nephew twice. He drinks. He drinks a long time, his legs apart. Now he's hungry. Hay, this lot here smells of tea. The vet feels under his chin: a little lump. Aha. That's what one's missing here in the valley, she says, and so a spoon of this one each day, and she writes the reason on the bag. The other ten? They're for the fountain. A father had set up a stone like that for his son, at a crossroads, with the boy's name on it. In the mornings he'd sweep round it. He never told anybody who he was. A cyclist drank there every day, wiped his mouth, and said the name out loud, quite cheerfully, thanks, Aram, as you'd say to a friend. The old man leaned on his broom. You're welcome, he said, very quietly.</p>
-                <p>With a reason: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements come after the water. What does yours taste like?</p>
+                <h2>Building a Range for Yerevan Buyers</h2>
+                <p>A dealer in the capital sees more variety than a village shop. An animal feed supplements manufacturer in Yerevan's market should therefore help to match products with customers. Ask each buyer where the animals are kept, what they eat and how long they stay indoors. Three answers are usually enough to rule out half of the shelf.</p>
+                <p>Farms on the irrigated plain often have good lucerne, vegetable residues and grain. Their stock may lack energy or the right mineral ratio, while protein can be sufficient. Heat is the second concern. In July and August animals eat less, drink far more and need shade before any product is added.</p>
+                <p>Buyers from the mountain regions bring different questions. Their animals depend on meadow hay for months, and water may be close to freezing. A cow that drinks too little also eats too little. Free access to unfrozen water is one of the cheapest improvements a dealer can recommend.</p>
+                <p>Staff should learn when to refuse a sale. Swelling at the throat of newborn lambs, stiff legs, abortions or sudden deaths need a veterinarian and sometimes a laboratory. A note with local veterinary contacts beside the till is a useful service. The owner of an animal with fever should not leave with only a tonic.</p>
+                <p>Storage in the city has its own risks. A metal shed can become very hot in summer, and stock near an outside wall may freeze in January. Measure the temperature where goods are kept. Vitamins, live yeast and liquids suffer first, so give them the most stable room.</p>
+                <p>Before a range is advertised, the importer must check it against national law and the rules of the Eurasian Economic Union. Product class, registration and label content should be confirmed for each item. No Armenian registration is claimed for our goods.</p>
+                <p>Order size should follow the farming calendar. Demand for ruminant minerals usually grows before animals are housed in autumn, and chick products are needed in spring. A simple record of monthly sales for each item will show after one year how much to order and when.</p>
+                <p>A sensible core selection combines <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for ruminants and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for layers and broilers. Animal feed supplements sell steadily when customers understand the purpose and see the same quality at every purchase.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Yerevan</h2>
-                <p>Water, hay, altitude, head: an animal feed supplements supplier in Yerevan kneels down with you. Then species and importer.</p>
-                <p>Vet shops in the valleys know which lambs are born with a lump. Animal feed supplements can be ordered by valley there.</p>
-                <p>Dry, frost-free if liquid, off the floor.</p>
-                <p>By the same fountain:</p>
+                <p>Describe your sales area, customer groups, storage and expected volumes. An animal feed supplements supplier in Yerevan can then help to plan a core list and suitable pack sizes.</p>
+                <p>Many shops sell to people who keep only a few animals. Animal feed supplements in resealable packs are easier for them to store and dose correctly.</p>
+                <p>Use a cool, dry room and keep a thermometer on the wall.</p>
+                <p>Categories for a city dealer:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your name on the stone: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Traders with a known name can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Yerevan</h2>
-                <p>Our goods are all made at one place in India, each batch tested. If you need an animal feed supplements exporter in Yerevan, the importer should ask about registration before we talk about sacks.</p>
-                <p>From the mountains: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>After you? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Goods come from one production site in India and each batch is tested. An importer comparing an animal feed supplements exporter in Yerevan should request specifications first, then discuss prices and quantities.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">how an order moves from draft to dispatch</a>.</p>
+                <p>For a product list, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you have a plant in Armenia?</span>
+                        <span>Is there a Varah plant or store in Yerevan?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India. Import and local sales have to be handled by an authorised importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does cold water matter in winter?</span>
+                        <span>Does very cold water affect animals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. If it's icy they drink and eat less. Keep it running or take the chill off.</p>
+                        <p>Yes. They drink less when it is icy and then eat less. Keep water flowing or take the chill off it in winter.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My lambs have a lump at the throat. What is it?</span>
+                        <span>What if newborn lambs have a swelling at the throat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It may be a lack of iodine. An animal feed supplements supplier in Yerevan should send you to a vet for a test.</p>
+                        <p>It may be a sign of iodine deficiency. An animal feed supplements supplier in Yerevan should refer the owner to a vet for confirmation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a quote?</span>
+                        <span>How can a dealer request an offer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Yerevan with those.</p>
+                        <p>Send products, pack sizes, volumes and importer details. Contact us as an animal feed supplements exporter in Yerevan for a written quotation.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you have a plant in Armenia?",
+      "name": "Is there a Varah plant or store in Yerevan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India. Import and local sales have to be handled by an authorised importer."
       }
     },
     {
       "@type": "Question",
-      "name": "Does cold water matter in winter?",
+      "name": "Does very cold water affect animals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. If it's icy they drink and eat less. Keep it running or take the chill off."
+        "text": "Yes. They drink less when it is icy and then eat less. Keep water flowing or take the chill off it in winter."
       }
     },
     {
       "@type": "Question",
-      "name": "My lambs have a lump at the throat. What is it?",
+      "name": "What if newborn lambs have a swelling at the throat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It may be a lack of iodine. An animal feed supplements supplier in Yerevan should send you to a vet for a test."
+        "text": "It may be a sign of iodine deficiency. An animal feed supplements supplier in Yerevan should refer the owner to a vet for confirmation."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a quote?",
+      "name": "How can a dealer request an offer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Yerevan with those."
+        "text": "Send products, pack sizes, volumes and importer details. Contact us as an animal feed supplements exporter in Yerevan for a written quotation."
       }
     }
   ]

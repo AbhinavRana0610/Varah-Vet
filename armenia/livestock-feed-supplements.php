@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Armenia | Varah";
-  $description = "Livestock feed supplement range from India for Armenia cattle, sheep, goat and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for Armenia cattle, sheep and goat farms from Varah Healthcare, India: rumen, bloat, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Armenia,Livestock Feed Supplements supplier in Armenia,Livestock Feed Supplements exporter in Armenia,Third party manufacturing of livestock feed supplements in Armenia,Private label livestock feed supplements in Armenia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Armenia</h1>
-                    <p class="vpro-product-subtitle">Walnut Halves Get Threaded on a String, Dipped in Thick Grape Juice, Hung Up, Left to Dry, and Dipped Again, Five Times, Seven Times, and if You're Impatient It All Slides Off on to Your Shoes</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Pasture, Housing and Fattening</p>
 
                     <div class="vpro-product-features">
-                        <p>In October there are brown candles hanging on every balcony. Drip, drip, on newspaper. She touches one: still sticky, so not yet. The skin has to be dry before the next one sticks to it. In between she does the washing. A boy bit into one after the second dip, that's a wet nut, he said, disappointed. For cattle, sheep, goat and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Armenia, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Cattle and sheep in Armenia change feed several times a year: from hay to fresh mountain grass, from pasture back to the barn and from grazing to a fattening ration. Problems tend to appear in the days around these changes. For cattle, sheep, goat and dairy farms, vets and importers that need a livestock feed supplement manufacturer in Armenia, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairies, calves and lambs</li>
                             <li><i class="fas fa-check"></i> For mountain pasture, hay, lucerne, straw, barley and beet pulp</li>
-                            <li><i class="fas fa-check"></i> For the drive up, housing, fattening, weaning and transport</li>
-                            <li><i class="fas fa-check"></i> Is it still sticky?</li>
+                            <li><i class="fas fa-check"></i> For spring turnout, housing, fattening, weaning and transport</li>
+                            <li><i class="fas fa-check"></i> Used with a two to three week feed change</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Balcony Over Newspaper</h2>
-                    <p class="vpro-science-desc">Not yet.</p>
+                    <h2 class="vpro-science-title">Three Critical Moments in the Year</h2>
+                    <p class="vpro-science-desc">Prepare for each one at least a month ahead.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Nut</h3>
-                                <p>Hay. Everything holds on to that.</p>
+                                <h3>Spring Turnout</h3>
+                                <p>Young grass is wet, rich in protein and low in fibre and magnesium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dip</h3>
-                                <p>A thin layer of new feed.</p>
+                                <h3>Autumn Housing</h3>
+                                <p>Stock move from frosty grazing to dry hay and closed air.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drying</h3>
-                                <p>Days in between. Without them it slides off.</p>
+                                <h3>Lamb Finishing</h3>
+                                <p>Barley or maize brings energy quickly and can cause acidosis.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Dip,<br>Hang, Touch</h2>
+      <h2>Change Feed<br>in Small Steps</h2>
       <p>
-        Do the washing meanwhile.
+        Let the animals set the speed.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Dip</h3>
+        <h3>Step 1: Base</h3>
         <p>
-          Add a thin layer, no more.
+          Keep hay available before and during every change.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hang</h3>
+        <h3>Step 2: Increase</h3>
         <p>
-          Leave it at that for some days.
+          Add a little of the new feed every third day.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Touch</h3>
+        <h3>Step 3: Pause</h3>
         <p>
-          See if dung and cud are firm. Then on.
+          Hold the amount if dung loosens or chewing slows.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Dry Yet?</h2>
-                <p>In November into the barn, from frosty grass to hay and barley. In May up, two thousand five hundred metres, to grass that's all water and protein. In September lambs for sale, with corn, quickly. Three times a year it's hanging on the balcony. A livestock feed supplement manufacturer in Armenia's market touches it first.</p>
-                <p>Dip: a hundred grams of barley. Hang: three days. Dung in beads, chewing? Dry. Dip. Five to seven layers, then you've got two or three weeks and a candle that holds.</p>
-                <p>The nut has to be sound for that: hay before every new thing, never less than half in the ration. Before pasture vaccinate against pulpy kidney, dung test, feet. On the first days up there only half the day, then in to dry stuff. Milkers with magnesium.</p>
-                <p>Beet pulp soaked, or it swells in the gullet. No frosted lucerne.</p>
-                <p>Between layers yeast, enzymes or herbs may help it to stick, by the label, if they're permitted. Slight bloat: a 100 ml bottle, on advice. Tight as a drum: a vet, right now.</p>
-                <p>Sheep: count the copper. Horses, donkeys, pigs: no.</p>
-                <p>Not yet! says the grandmother. The uncle's got eleven strings and one big pot, he's impatient. Dip dip dip dip, seven times in one minute. Slllp. It slides off, all of it, on to his shoes, he's sticking to the balcony. Below in the yard he's done the same: the ram, that's the nephew in a wool hat, came down from the mountain yesterday, he got barley, corn, pulp, dip dip dip, now he's lying there with a stitch in his side. The vet comes with hay and a small bottle, and a stern face. Wash off, start again. A thread. One dip. And now? asks the uncle. Now the washing, says the grandmother. They hang up sheets. Second dip. From the third to the fifth there's a pinch from the tin in it. In three weeks he's got a coat like a glazed bun. An old woman had made them for each of her grandchildren, seven dips, on every string there was a paper with a name. One string she always made though there was no one to go with it. It hung there on its own, without a paper. For whom's that? they asked. You never know, she said. In the year of the big snow a bus got stuck in the village, there was a family sitting in it, from somewhere else, with a boy who wasn't saying anything. She'd already taken it off the hook.</p>
-                <p>In every layer: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After parasites: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement sticks from dip three to five. Have you touched it?</p>
+                <h2>Rumen Care From Barn to Mountain Pasture</h2>
+                <p>Rumen microbes need time to adapt, whatever the season. A livestock feed supplement manufacturer in Armenia's market should start with the calendar of feed changes on the farm. The product may help during those weeks. The schedule and the hay do most of the work.</p>
+                <p>Spring turnout brings animals to pastures that may lie above 2,000 metres. Give hay in the morning and limit grazing to a few hours on the first days. Milking cows may need extra magnesium, as young grass often contains little that they can absorb. Hooves, ticks and clostridial vaccination should be dealt with before the move, in time for immunity to develop.</p>
+                <p>Lambs brought down for finishing need a careful start on grain. After several days on hay, begin with around 100 grams of barley a head and raise it gradually for two to three weeks. Forage should still make up a good part of the diet. Calcium has to be corrected as well, because grain-heavy rations promote urinary stones in male lambs.</p>
+                <p>By-products can stretch winter feed. Dried beet pulp swells strongly in water and should be soaked before feeding, otherwise it may block the gullet. Lucerne that is wet or freshly frosted can cause bloat. Straw fills the animal but supplies little protein, so it needs a suitable partner in the ration.</p>
+                <p>Bloat must be judged by its severity. A mild case in an alert animal may be supported with our 100 ml product when a vet agrees. A tight left flank with difficult breathing is an emergency that needs a vet immediately. Afterwards, find out which field, feed or trough caused it.</p>
+                <p>Species differences cannot be ignored. Copper accumulates in sheep, and products made for cattle may contain too much for them. Read the analysis of every feed and supplement they receive. Horses, donkeys and other species need an item whose label names them.</p>
+                <p>Daily minerals are described at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, support after parasites at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking rations at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement with yeast, enzymes or herbs has its best place in the short period while the rumen is adjusting.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, sheep and goats</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Armenia</h2>
-                <p>Down since when, on what so far, how many days till sale? A livestock feed supplement supplier in Armenia counts the dips. Weight, head.</p>
-                <p>Traders buying lambs in September could ask for a week's hay with them. A livestock feed supplement comes on top of that.</p>
-                <p>Dry, yeast cool, not frozen.</p>
-                <p>On the same string:</p>
+                <p>Write to us with the present ration, the planned ration, body weights and head count. A livestock feed supplement supplier in Armenia can then say whether support is useful and for how many days.</p>
+                <p>Lamb traders could provide each buyer with a feeding plan for the first two weeks. Any livestock feed supplement would be added to that plan and not sold in place of it.</p>
+                <p>Store yeast products cool and dry, and keep them from freezing.</p>
+                <p>Items for cattle, sheep and goat farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might thread <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own ruminant products</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Armenia</h2>
-                <p>Two seasons, May and November, and between them half a year of papers. If you need a livestock feed supplement exporter in Armenia, order the autumn goods in spring.</p>
-                <p>Seventh dip: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Sticky? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Demand rises before turnout in May and before housing in November. Buyers who need a livestock feed supplement exporter in Armenia should leave several months for registration questions, production and transit.</p>
+                <p>The working order is shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Planning a feed change? <a href="../contact-us.php" title="Contact Us">Send us your schedule</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I bring sheep off the mountain on to barley?</span>
+                        <span>How should lambs be moved from pasture to barley?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay for some days, then about a hundred grams a head, more every third day, over two to three weeks.</p>
+                        <p>Feed hay for a few days, then start with about 100 grams of barley a head. Increase it every third day over two to three weeks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do I have to soak beet pulp?</span>
+                        <span>Why must dried beet pulp be soaked?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dry pulp swells and can block the gullet. Soak it well and feed it fresh.</p>
+                        <p>It swells when wet and can block the gullet. Soak it thoroughly and feed it the same day, especially in warm weather.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I do it faster with your product?</span>
+                        <span>Can a product shorten the adaptation period?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in Armenia can help a layer stick, not replace the drying.</p>
+                        <p>No. A livestock feed supplement supplier in Armenia should advise the full change of two to three weeks in every case.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have small packs?</span>
+                        <span>Are small packs available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned. Contact us as a livestock feed supplement exporter in Armenia.</p>
+                        <p>They can be discussed in the quotation. Contact us as a livestock feed supplement exporter in Armenia and state the herd size.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I bring sheep off the mountain on to barley?",
+      "name": "How should lambs be moved from pasture to barley?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay for some days, then about a hundred grams a head, more every third day, over two to three weeks."
+        "text": "Feed hay for a few days, then start with about 100 grams of barley a head. Increase it every third day over two to three weeks."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do I have to soak beet pulp?",
+      "name": "Why must dried beet pulp be soaked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry pulp swells and can block the gullet. Soak it well and feed it fresh."
+        "text": "It swells when wet and can block the gullet. Soak it thoroughly and feed it the same day, especially in warm weather."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I do it faster with your product?",
+      "name": "Can a product shorten the adaptation period?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in Armenia can help a layer stick, not replace the drying."
+        "text": "No. A livestock feed supplement supplier in Armenia should advise the full change of two to three weeks in every case."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have small packs?",
+      "name": "Are small packs available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned. Contact us as a livestock feed supplement exporter in Armenia."
+        "text": "They can be discussed in the quotation. Contact us as a livestock feed supplement exporter in Armenia and state the herd size."
       }
     }
   ]

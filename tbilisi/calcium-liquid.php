@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Tbilisi | Varah Healthcare";
-  $description = "Calcium liquid from India for Tbilisi dairies, egg farms, vets, pharmacies and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Tbilisi dairy farms, egg farms, vets and dealers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Tbilisi,Calcium Liquid supplier in Tbilisi,Calcium Liquid exporter in Tbilisi,Third party manufacturing of calcium liquid in Tbilisi,Private label calcium liquid in Tbilisi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Tbilisi</h1>
-                    <p class="vpro-product-subtitle">Beside the Puppet Theatre Stands a Little Crooked Tower That Looks as if It's Just About to Fall, With an Iron Girder Leaning Against It, Quite Casually</p>
+                    <p class="vpro-product-subtitle">Recognising Cows at Risk and Using Oral Calcium Within Safe Limits</p>
 
                     <div class="vpro-product-features">
-                        <p>Bricks, tiles, a bit of old column, a tree growing out at the top. On the hour a door opens and an angel strikes a bell with a small hammer. It leans to the left, it leans to the right, no wall goes with the other. Children take a step back. The puppet master built it himself. The girder's the only thing about it that's straight. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Tbilisi, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>On Georgian farms far from a clinic, the owner is often the first person to notice trouble after calving. Knowing the difference between a cow that is only stiff and one that is losing strength can save valuable time. For dairy and egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Tbilisi, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> One girder, in the right place</li>
+                            <li><i class="fas fa-check"></i> For selected animals under a clear plan</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Crooked Tower</h2>
-                    <p class="vpro-science-desc">Is it moving?</p>
+                    <h2 class="vpro-science-title">Changes to Watch After Calving</h2>
+                    <p class="vpro-science-desc">Compare the cow with her behaviour on the day before.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bricks</h3>
-                                <p>Bone. Old ones, new ones, all in use.</p>
+                                <h3>Early Changes</h3>
+                                <p>Cold ears, poor appetite, shifting weight and an unsteady walk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Leaning</h3>
-                                <p>A stagger after calving. Look closely.</p>
+                                <h3>Clear Warning</h3>
+                                <p>She lies down often, cannot rise easily or turns her head to her side.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Girder</h3>
-                                <p>A dose. Plain, straight, at one spot.</p>
+                                <h3>Emergency</h3>
+                                <p>She is flat, dull or cannot swallow. Call a vet without delay.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Build,<br>Watch, Lean</h2>
+      <h2>Make a Risk<br>List in Advance</h2>
       <p>
-        On the hour.
+        Keep it where every helper can see it.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Build</h3>
+        <h3>Step 1: Mark</h3>
         <p>
-          Feed the dry cow with care and measure.
+          Older cows, high producers and earlier cases go on the list.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Watch</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Check ears, gait, feed every hour.
+          Set out blanket, straw, light, dosing device and vet's number.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Lean</h3>
+        <h3>Step 3: Check</h3>
         <p>
-          Put the support where it's needed, briefly.
+          See each listed cow several times during the first day.
         </p>
       </div>
     </div>
@@ -204,15 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is She Leaning, or Is She Falling?</h2>
-                <p>Many old cows stand crooked and are quite all right. A calcium liquid manufacturer in Tbilisi's market would like you to know the difference. Crooked's when she's always walked like that. Falling's when she was straight this morning. Cold ears, she's treading from one leg to the other, she's left her bran. That's within a day of calving, usually with the fifth or sixth calf.</p>
-                <p>The vet's put such cows on a list beforehand. For them there's the girder: a dose by mouth, while she's standing and swallowing, and a second by the label. If she's lying down and looking round at her own flank then only a vet and a drip will do, slowly.</p>
-                <p>The bricks are laid earlier. In the last three weeks hay from the hill rather than lucerne, a little bran, magnesium, not fat. Straight after calving lucerne again.</p>
-                <p>Village cows with ten litres seldom fall. Say so, even if you're selling the stuff.</p>
-                <p>Hens: feed, lime in coarse grains in the evening, D3, light. The liquid only for days, if the label names them.</p>
-                <p>There are 6000 mg per 100 ml in Calcium Gold and 3000 mg in Calcium Xtrapower. D3, B12, phosphorus, Shatavari and Jivanti are in both. The importer clears how the authorities look on the two plants.</p>
-                <p>Ding. The uncle's got a tower in the yard, out of suitcases, chairs, a cello. He's sitting on top, he's the angel, he's got a soup ladle. It leans to the left. That's how it's meant to be, he says, that's art! The girl's lying on her stomach, with one eye shut, with a string and a stone on it. Yesterday: so. Today: so. That's not art, she says, that's Thursday. He strikes. Ding. It creaks. She calved this morning, number six, she's on the slip, says the vet, and now fetch something straight. The grandmother comes with a beam. There? No, higher. There! Against the second suitcase, on the slant, and once more this evening, by the label. It's quiet. The stone on the string's hanging still. The uncle would like eleven beams now, one from every side. Then you wouldn't see the tower any more, says the grandmother, and she takes it away again the day after tomorrow. It holds by itself. Ding, very softly. When it was finished they'd sent an engineer from the city. He walked round it three times. The puppet master was sitting on the step, sewing a button on a king. Well? Officially, said the engineer, I wasn't here. On the hour he took off his hat.</p>
-                <p>The bricks: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's one beam for a day. Have you got a string with a stone on it?</p>
+                <h2>Calcium Planning for Village and Commercial Herds</h2>
+                <p>The history of a cow helps to interpret what you see. Some older animals always walk stiffly. A calcium liquid manufacturer in Tbilisi's market should advise owners to look for a change that began around calving. Cold ears, a drop in appetite and unsteady steps within the first day deserve prompt attention.</p>
+                <p>Milk fever is linked to the sudden need for calcium when milk production starts. Cows from their third calving onwards, very productive cows and overfat cows have a higher risk. A village cow with a modest yield is less likely to need support, and routine use in every animal has little purpose.</p>
+                <p>Preparation starts three weeks before the due date. Grass hay often suits dry cows better than a ration based on lucerne, although testing gives a more reliable answer. Do not add a calcium-rich mineral on your own initiative. Ask an adviser to check magnesium, potassium and body condition as well.</p>
+                <p>If the vet recommends an oral product, the cow must be standing and swallowing normally. Give it slowly, keep her head level and stop if she coughs. The label states whether and when another dose may follow. Afterwards, observe her instead of assuming that the problem has passed.</p>
+                <p>A cow that is down needs help from a veterinarian. Prop her on her chest with straw, turn her regularly if the vet advises it and protect her from cold. Pouring liquid into her mouth can send it to the lungs. A calcium injection can affect the heart and must be controlled professionally.</p>
+                <p>In laying flocks, review shell quality by age, feed intake and temperature. Coarse calcium in the afternoon and enough vitamin D3 in the complete feed are usual foundations. The liquid may be considered for a short period if hens appear on the label.</p>
+                <p>Per 100 ml, Calcium Gold contains 6000 mg calcium and Calcium Xtrapower contains 3000 mg. Vitamin D3, B12 and phosphorus are included, as are the plants Shatavari and Jivanti. The importer needs to confirm that ingredients and wording are acceptable.</p>
+                <p>Dry cow minerals and milking rations are covered in <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, with shell topics in <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid fits into the plan as one limited measure for cows chosen in advance.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Tbilisi</h2>
-                <p>How did she walk yesterday, how today, how many calves? A calcium liquid supplier in Tbilisi looks along the string. For hens cracks, age, lime.</p>
-                <p>In the mountains the vet's sometimes two hours off. Calcium liquid isn't a substitute, though a list and a telephone number on the barn door are a help.</p>
-                <p>Frost-free, dark.</p>
-                <p>Leaning on the same wall:</p>
+                <p>Useful information includes herd size, calving dates, dry cow feed and distance to a vet. A calcium liquid supplier in Tbilisi can then discuss both product strength and staff instructions.</p>
+                <p>Dealers should ask whether the cow is standing before they sell a bottle. Calcium liquid for emergencies gives false security if the owner delays a professional call.</p>
+                <p>Store it frost-free, upright and out of children's reach.</p>
+                <p>Pages to read with this one:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +242,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Pharmacies might prop up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Dairy suppliers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium packs under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Tbilisi</h2>
-                <p>Crossing a pass in January with a water-based product is no good idea. If you need a calcium liquid exporter in Tbilisi, let it arrive in October.</p>
-                <p>On the hour: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Ding? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Autumn delivery gives liquid products a safer journey before hard frost. If you need a calcium liquid exporter in Tbilisi, ask how bottles are sealed, packed and protected on pallets.</p>
+                <p>Export cartons and papers are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">this page</a>.</p>
+                <p>For product data, <a href="../contact-us.php" title="Contact Us">send an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What are the first signs?</span>
+                        <span>What are early signs of low blood calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cold ears, treading about, leaving feed, a wobble, usually within a day of calving.</p>
+                        <p>Cold ears, less appetite, shifting weight and unsteady walking near calving are common signs. A vet should confirm the cause.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Should I support every cow?</span>
+                        <span>Should all cows receive calcium after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, just the ones on the vet's list. The others need a proper dry ration.</p>
+                        <p>No. Use a risk list prepared with your vet and give attention to the diet of every dry cow.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's down. I've got the bottle here. Do I pour?</span>
+                        <span>Can I pour calcium into the mouth of a cow that is down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Tbilisi has to tell you: ring the vet, sit her upright, keep her warm.</p>
+                        <p>No. A calcium liquid supplier in Tbilisi must advise you to call a vet, prop her up and keep her warm.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes do you have?</span>
+                        <span>How large are the containers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Tbilisi.</p>
+                        <p>They range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tbilisi for the current options.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What are the first signs?",
+      "name": "What are early signs of low blood calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cold ears, treading about, leaving feed, a wobble, usually within a day of calving."
+        "text": "Cold ears, less appetite, shifting weight and unsteady walking near calving are common signs. A vet should confirm the cause."
       }
     },
     {
       "@type": "Question",
-      "name": "Should I support every cow?",
+      "name": "Should all cows receive calcium after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, just the ones on the vet's list. The others need a proper dry ration."
+        "text": "No. Use a risk list prepared with your vet and give attention to the diet of every dry cow."
       }
     },
     {
       "@type": "Question",
-      "name": "She's down. I've got the bottle here. Do I pour?",
+      "name": "Can I pour calcium into the mouth of a cow that is down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Tbilisi has to tell you: ring the vet, sit her upright, keep her warm."
+        "text": "No. A calcium liquid supplier in Tbilisi must advise you to call a vet, prop her up and keep her warm."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes do you have?",
+      "name": "How large are the containers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Tbilisi."
+        "text": "They range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tbilisi for the current options."
       }
     }
   ]

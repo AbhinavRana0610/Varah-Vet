@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Budapest | Varah Healthcare";
-  $description = "Calcium liquid from India for Budapest dairy farms, vets, layer farms, traders and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Budapest importers, vets, dairy farms and egg producers: Calcium Gold and Calcium Xtrapower by Varah Healthcare, India.";
   $keyword = "Calcium Liquid manufacturer in Budapest,Calcium Liquid supplier in Budapest,Calcium Liquid exporter in Budapest,Third party manufacturing of calcium liquid in Budapest,Private label calcium liquid in Budapest";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Budapest</h1>
-                    <p class="vpro-product-subtitle">The Children Run the Railway, and It Is Never Late</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower Within a Planned Calving Routine</p>
 
                     <div class="vpro-product-features">
-                        <p>Up in the Buda hills there is a real railway on which the conductors are twelve years old. They salute, punch tickets, shut the barrier, and take the whole business terribly seriously. You would trust them with a calving at once. For dairies, vets, layer farms, traders and importers that need a calcium liquid manufacturer in Budapest, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Hungarian dairy farms calve throughout the year, and in July a fresh cow has to cope with heat and calcium demand together. Preparation before calving makes emergencies less frequent. For dairy farms, egg producers, vets, wholesalers and importers that need a calcium liquid manufacturer in Budapest, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows the vet has marked as at risk</li>
                             <li><i class="fas fa-check"></i> For layers, where rules and label permit</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in 100 ml</li>
-                            <li><i class="fas fa-check"></i> From 500 ml bottles up to 20 litre cans</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Platform</h2>
-                    <p class="vpro-science-desc">Please stand behind the line.</p>
+                    <h2 class="vpro-science-title">Three Levels of Response</h2>
+                    <p class="vpro-science-desc">Agree on them with your veterinarian.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Signal Green</h3>
-                                <p>She stands, eats, looks at you.</p>
+                                <h3>Normal</h3>
+                                <p>The cow stands, eats and drinks. Continue to observe her.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Signal Yellow</h3>
-                                <p>Slow, unsteady, cold ears.</p>
+                                <h3>Caution</h3>
+                                <p>She sways, has cold ears or stops eating. Telephone the veterinarian.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Signal Red</h3>
-                                <p>Lying flat. Call the vet now.</p>
+                                <h3>Emergency</h3>
+                                <p>She is down or cannot swallow. Give nothing by mouth and get help now.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Salute,<br>Check, Depart</h2>
+      <h2>What to Do While<br>Waiting for the Vet</h2>
       <p>
-        Cap on straight.
+        Calm, simple actions protect a down cow.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Salute</h3>
+        <h3>Step 1: Position</h3>
         <p>
-          That is, greet her calmly.
+          Support her upright on her breastbone, not flat on her side.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Check</h3>
+        <h3>Step 2: Protect</h3>
         <p>
-          Signal, list, label.
+          Keep other cows away, and give shade in summer or cover in winter.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Depart</h3>
+        <h3>Step 3: Stay</h3>
         <p>
-          Only if everything is green.
+          Watch breathing and note when the first signs appeared.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Running to Timetable</h2>
-                <p>Calvings can't be scheduled, but help can. A calcium liquid manufacturer in Budapest's market would like to see a timetable on the wall: which cow's due, does she have a risk mark from the vet, what's planned, who's on duty? For marked cows an oral product may be intended around calving, if the importer has confirmed that it's allowed for this use in the EU. For the others the platform stays empty.</p>
-                <p>Give it to a standing cow, wide awake, who's swallowing well, slowly, with her head level. With yellow you call, with red you call immediately and pour nothing. Prop her up on her breastbone, keep other cows away, stay there.</p>
-                <p>On big farms milk fever's often a question of the dry-cow ration: potassium from alfalfa, magnesium, acid salts, intake, body condition. The nutritionist sets the points weeks beforehand. In heat waves dry cows eat less, so they need fans as well.</p>
-                <p>If red signals pile up, stop buying bottles and call a meeting. Four in a month isn't bad luck.</p>
-                <p>Laying hens have their own line: coarse limestone in the evening, vitamin D3, phosphorus, light, health. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg. Which one's suitable for whom is on the label and in the importer's file.</p>
-                <p>Play railway. The children of the farm get caps, a whistle and one round disc each, green on one side, red on the other. The calving pen's the station. On the platform there's a board, and on it the arrivals for the week: 412, on time, risk mark yes. 377, first calving, no mark. 290, delayed, as always. Now practise. A grown-up plays cow 412 and stands there chewing. The conductor steps up, salutes and works through the list aloud: standing, yes. Looking at me, yes. Ears warm, yes. Swallowing, yes. Disc green, bottle by the plan, whistle! Now the grown-up lies down flat in the straw and doesn't react. The smallest one's hand has already gone to the bottle, since practising with the bottle's fun. The big sister whistles so loudly that the pigeons take off from the roof. Red! Nobody pours! Telephone! They ring the vet, who's been told about the game, and ask for number, position, temperature. The smallest has got it down on the board in crooked digits. This goes on until dinner. That night, at a quarter to three, it's real: 412, on time. The father goes through the list and catches himself saluting. She's green. Next to the board, somebody's hung up a cap for him. It's a bit small.</p>
-                <p>After departure see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for eggs <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid goes back to the signal box, closed. Tickets, please. Yes, you too.</p>
+                <h2>Preventing and Managing Low Calcium</h2>
+                <p>The number of milk fever cases says something about the dry cow ration. A calcium liquid manufacturer in Budapest's market should ask for that number first. If several cows go down in one month, the farm needs a meeting with its nutritionist and veterinarian, not a larger order of bottles. Potassium, magnesium, intake and body condition are the main subjects.</p>
+                <p>Lucerne is widely grown in Hungary and is excellent for cows in milk. For close-up cows it often supplies too much calcium and potassium. Grass hay, straw and measured amounts of maize silage are usually easier to balance. If acid salts are used, urine pH has to be checked, because a diet that looks right on paper may not work in the barn.</p>
+                <p>Heat adds another risk. Dry cows in a hot pen eat less and lie down longer, and their preparation for calving suffers. Fans, shade and enough water belong in the dry barn as well as in the milking barn. This investment helps cow and calf alike.</p>
+                <p>For marked cows, an oral dose near calving may be part of the veterinary plan. She must stand, be fully alert and swallow without difficulty. Give small portions slowly with her head at a natural height. A first-calf heifer usually needs none, and a cow with clear milk fever needs veterinary treatment instead.</p>
+                <p>Laying hens follow a daily rhythm. They take up coarse limestone in the afternoon and use it during the night. Check vitamin D3, phosphorus, light, age and disease when shells are weak. In hot weeks, low feed intake is often the reason. A liquid may be added briefly if its label includes layers.</p>
+                <p>Calcium Gold has 6000 mg calcium per 100 ml and Calcium Xtrapower 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are listed for both. The importer has to settle the status of the herbs and any claim about calving before the liquids can be sold in Hungary.</p>
+                <p>Ration work continues under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while egg farms can read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has a narrow use, and a farm that respects this will need fewer emergency calls.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Budapest</h2>
-                <p>Number of risk cows a year times planned doses: that's the calculation a calcium liquid supplier in Budapest would like to receive, signed by the vet.</p>
-                <p>Traders have to know if it's compound feed, a dietetic feed or nothing permitted. Calcium liquid with the wrong status stays in the depot.</p>
-                <p>No frost, no sun, no open cans from last season.</p>
-                <p>Connecting trains:</p>
+                <p>Please provide yearly calvings, milk fever cases, close-up ration and housing in summer. A calcium liquid supplier in Budapest can then discuss strength and quantity on a sound basis.</p>
+                <p>Wholesalers should stock both strengths only if customers understand the difference. Calcium liquid labels need large figures for concentration, dose and species, because they are often read at night.</p>
+                <p>Keep cans out of hot vans and away from frost.</p>
+                <p>Pages for calving and laying:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For a calculated gap.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Traders could check <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own mark</a>.</p>
+                <p>Clinics may want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calving product under their label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Budapest</h2>
-                <p>Status, claims, herbs and strength are settled before the whistle. If you need a calcium liquid exporter in Budapest, attach the vet's plan and the importer's questions.</p>
-                <p>The timetable goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who whistled? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Status, claims, herbs and strength should all be settled before an order. When you contact a calcium liquid exporter in Budapest, attach the importer's questions and the planned use.</p>
+                <p>Protection of liquids in transit is discussed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you have calving figures from last year? <a href="../contact-us.php" title="Contact Us">Send them</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which cows should get an oral calcium product?</span>
+                        <span>What should I do with a cow that is down after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Those a vet has marked as at risk, standing and swallowing normally. It is not meant for every calving.</p>
+                        <p>Call the vet, support her upright on her breastbone and give nothing by mouth. Stay with her until help arrives.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if there are several milk fever cases?</span>
+                        <span>Why does summer heat matter for dry cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Have the dry-cow ration, forage minerals and body condition checked. The cause usually lies weeks before calving.</p>
+                        <p>They eat less and prepare poorly for calving. Shade, fans and water reduce that risk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is liquid calcium enough for thin eggshells?</span>
+                        <span>When should a farm review its dry cow ration?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely alone. A calcium liquid supplier in Budapest will ask about lime, phosphorus, vitamin D3, age and health first.</p>
+                        <p>When several cases occur close together. A calcium liquid supplier in Budapest should advise this before offering more product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I store large cans?</span>
+                        <span>Do the two products contain the same extras?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Closed, frost-free and shaded, with the opening date on them. Contact us as a calcium liquid exporter in Budapest for shelf life.</p>
+                        <p>Yes, both list D3, B12, phosphorus, Shatavari and Jivanti. Contact us as a calcium liquid exporter in Budapest for full labels.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which cows should get an oral calcium product?",
+      "name": "What should I do with a cow that is down after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Those a vet has marked as at risk, standing and swallowing normally. It is not meant for every calving."
+        "text": "Call the vet, support her upright on her breastbone and give nothing by mouth. Stay with her until help arrives."
       }
     },
     {
       "@type": "Question",
-      "name": "What if there are several milk fever cases?",
+      "name": "Why does summer heat matter for dry cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Have the dry-cow ration, forage minerals and body condition checked. The cause usually lies weeks before calving."
+        "text": "They eat less and prepare poorly for calving. Shade, fans and water reduce that risk."
       }
     },
     {
       "@type": "Question",
-      "name": "Is liquid calcium enough for thin eggshells?",
+      "name": "When should a farm review its dry cow ration?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely alone. A calcium liquid supplier in Budapest will ask about lime, phosphorus, vitamin D3, age and health first."
+        "text": "When several cases occur close together. A calcium liquid supplier in Budapest should advise this before offering more product."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I store large cans?",
+      "name": "Do the two products contain the same extras?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Closed, frost-free and shaded, with the opening date on them. Contact us as a calcium liquid exporter in Budapest for shelf life."
+        "text": "Yes, both list D3, B12, phosphorus, Shatavari and Jivanti. Contact us as a calcium liquid exporter in Budapest for full labels."
       }
     }
   ]

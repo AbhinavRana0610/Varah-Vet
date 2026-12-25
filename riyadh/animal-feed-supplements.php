@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Riyadh | Varah";
-  $description = "Animal feed supplements from India for Riyadh importers, feed mills, dairy, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Riyadh importers, feed mills, dairies, sheep, goat and poultry farms, made to specification by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Riyadh,Animal feed supplements supplier in Riyadh,Animal feed supplements exporter in Riyadh,Third party manufacturing of animal feed supplements in Riyadh,Private label animal feed supplements in Riyadh,Veterinary feed supplements Riyadh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Riyadh</h1>
-                    <p class="vpro-product-subtitle">If It Thunders Early in the Season, People Drive Out in February and Look for Cracks in the Sand</p>
+                    <p class="vpro-product-subtitle">Supplements for Bought-In Rations, Cooled Dairies, Barley-Fed Sheep and Closed Poultry Houses</p>
 
                     <div class="vpro-product-features">
-                        <p>Nobody sows them. After the first storms of autumn something under the crust begins to swell, as big as a potato, pale, smelling of rain. The ground above it lifts by the thickness of a fingernail. Those who know walk towards the low sun, because then the crack throws a shadow. A stick, a twist, and there's a truffle in your hand. For importers, feed mills and farms that need an animal feed supplements manufacturer in Riyadh, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Farms around Riyadh depend on feed that arrives by ship and truck, on deep well water and on cooling through a very long summer. Grazing contributes little, so any gap in the ration has to be closed at the trough. For importers, feed mills and farms that need an animal feed supplements manufacturer in Riyadh, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
                             <li><i class="fas fa-check"></i> For dairy herds, sheep, goats, layers and broilers</li>
                             <li><i class="fas fa-check"></i> Made in India, registration and entry checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Look for the crack, then dig there</li>
+                            <li><i class="fas fa-check"></i> Composition and samples available for review</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Walking Into the Low Sun</h2>
-                    <p class="vpro-science-desc">Mind your feet.</p>
+                    <h2 class="vpro-science-title">Three Farm Types, Three Different Needs</h2>
+                    <p class="vpro-science-desc">The right product depends on what is already in the trough.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Flat Sand</h3>
-                                <p>Most animals. There is nothing to find.</p>
+                                <h3>Large Dairies</h3>
+                                <p>A premix is normally in the ration, so additions must be calculated against it.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Crack</h3>
-                                <p>A sign: skin, dung, appetite, yield.</p>
+                                <h3>Sheep and Goats</h3>
+                                <p>Barley and straw provide energy and bulk but leave clear mineral gaps.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stick</h3>
-                                <p>One product, put in at one spot.</p>
+                                <h3>Poultry Houses</h3>
+                                <p>Birds rely fully on the mill's formula, the water line and the cooling system.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Walk,<br>Bend, Lift</h2>
+      <h2>From Farm Data<br>to Product Choice</h2>
       <p>
-        Not with a shovel.
+        Collect the facts before comparing prices.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Walk</h3>
+        <h3>Step 1: List the Feeds</h3>
         <p>
-          Go through the herd slowly.
+          Write down every feed, premix and additive with the daily amount.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Bend</h3>
+        <h3>Step 2: Test the Water</h3>
         <p>
-          Look at what is a little raised.
+          Measure total salts, sodium and sulphate at the well.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Lift</h3>
+        <h3>Step 3: Fill One Gap</h3>
         <p>
-          Deal with that, leave the rest.
+          Choose a product for a named shortage and set a review date.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Is the Ground Lifting?</h2>
-                <p>With a digger you'd find them all, and there'd be none next year. An animal feed supplements manufacturer in Riyadh's market gets asked for something for everything: one bag for cows, sheep, hens. We'd rather go for a walk first. Where's something a finger's breadth different from usual?</p>
-                <p>In this climate almost everything's bought in. Dairies feed hay from overseas under roofs with fans and mist. Sheep and goats live on barley and a little straw. Hens sit in closed houses, and depend on whatever the mill's mixed. Nobody can graze their way out of a mistake. So the ration sheet's the first map, and the water analysis the second, as well water can be very salty.</p>
-                <p>The importer clarifies with the authority responsible for feed whether the establishment and product have to be registered, which certificates go with them, what the Arabic label must say, how cultures, herbs and animal ingredients are treated, and what halal evidence is asked for each item. From us come composition, specification and batch analysis.</p>
-                <p>Camels, horses and falcons aren't on our labels. We say that early, as the question always comes.</p>
-                <p>Fever, abortions, lameness in many at once, sudden deaths: a vet and the authority, no bag.</p>
-                <p>Go and look. The lawn's been covered with a beige sheet, tight, and under it the girl's hidden six potatoes. The uncle's come with a spade and a wheelbarrow. He's going to start on the left, and dig up everything, till evening, he's got time! After two spadefuls the sheet's torn and he's found a garden hose. Stop, says the grandmother, lie down. Lie down? On your stomach, cheek on the ground, face to the sun. He grumbles, he lies there. And now he sees it. Over there it's a bit higher, a shadow like an eyelash. That's the ewes chewing on wood, says the vet: salt and minerals, find out which. There's another, by the hedge: eggs with thin shells since the feed came from a new lorry. The nephew's crawling along with a teaspoon. Four they find. For the other two the vet shakes her head, she's felt them through the cloth: one's a stone, that's an old cow that's just thin because she's old. The last one's hot. That's a fever, hands off, that one's mine. In the market they lie on lorry beds in February, heaped by size, and are sold by calling out. The seller's asked where he found them. Far, he says. Which direction? He looks at the sun, thinks about it, and draws a large circle.</p>
-                <p>Often found: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal feed supplements go where the ground's lifting. Which way's the sun?</p>
+                <h2>Selecting Supplements for Farms in the Riyadh Region</h2>
+                <p>One bag for cows, sheep and hens sounds convenient, but it would be wrong for all three. An animal feed supplements manufacturer in Riyadh's market should sort enquiries by species and by ration before naming a product. A dairy cow on imported lucerne, a ram on barley and a layer on compound feed receive very different amounts of calcium, phosphorus and vitamins.</p>
+                <p>Reading the ration sheet is therefore the first job. Dairies usually have a nutritionist and an analysis of each delivery. Smaller keepers may only know how many sacks they open each day, which is still a useful start. With the number of animals and the weight of a sack, daily intake per head can be estimated in a few minutes.</p>
+                <p>Water deserves equal attention. Supplies from deep wells can carry high levels of salt and sulphate, and animals drink much more in summer. Salty water changes how much salt a mineral product may contain. Sulphate can reduce the use of copper. A laboratory report costs little compared with a year of unsuitable supplements.</p>
+                <p>Heat affects products as well as animals. Vitamins, fats and live cultures lose quality in a hot metal container or a parked vehicle. Distributors should plan cool storage before the goods arrive and move older stock first. Farm shops can help their customers by repeating the storage limit printed on the pack.</p>
+                <p>The authorised importer confirms whether the product and the producing establishment need registration, which certificates are required and what the Arabic label must state. Halal evidence has to be requested and checked for each item. We provide composition, specification and batch analysis, and we make no claim that our range is registered in Saudi Arabia.</p>
+                <p>Camels and horses may receive only items whose label gives a quantity for them, with advice from a veterinarian who knows these animals. The same applies to illness. Fever, abortions, sudden deaths or lameness in several animals call for a diagnosis and, where required, a report to the authorities.</p>
+                <p>Ruminant farms can begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, dairies with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and poultry units with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are most useful when the shortage is known, the dose is weighed and somebody checks the result.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Riyadh</h2>
-                <p>What's a little different, and since when? An animal feed supplements supplier in Riyadh gets down on the ground with that. Species, head, ration, water, importer follow.</p>
-                <p>Big farms buy by tender and small keepers buy by the bag. Animal feed supplements for both means two pack sizes and one specification.</p>
-                <p>Nothing keeps in a closed car in July, so plan storage first.</p>
-                <p>Under the crust:</p>
+                <p>Species, head count, daily ration and a water report tell us most of what we need. An animal feed supplements supplier in Riyadh can then propose a short list instead of a full catalogue.</p>
+                <p>Large farms often buy against a tender, while small keepers buy one bag at a time. Animal feed supplements for both groups can follow a single specification in two pack sizes.</p>
+                <p>Arrange a cool, dry store before ordering for the summer months.</p>
+                <p>Popular starting points:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>A find under your own name: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Traders with their own brand can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Riyadh</h2>
-                <p>All of it's made and tested in India, and an authorised importer brings it in. If you need an animal feed supplements exporter in Riyadh, begin with the registration question for one item.</p>
-                <p>A shadow further on: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Found a crack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production and testing take place in India, and an authorised importer brings the goods into the Kingdom. If you need an animal feed supplements exporter in Riyadh, let the importer clarify registration for one item first.</p>
+                <p>The order process is set out on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you have a ration sheet at hand? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, our labels carry no camel dose. Please ask a vet who knows camels.</p>
+                        <p>Selected catalogue items list a quantity for camels, while most do not. Check the label and ask a vet who knows camels.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do we start?</span>
+                        <span>What should a first enquiry contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With species, ration, monthly volume and importer. Contact us as an animal feed supplements exporter in Riyadh with those four.</p>
+                        <p>Species, ration, monthly volume and the importer's name. Contact us as an animal feed supplements exporter in Riyadh with these details.</p>
                     </div>
                 </div>
             </div>
@@ -324,7 +324,7 @@
       "name": "Do you have anything for camels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, our labels carry no camel dose. Please ask a vet who knows camels."
+        "text": "Selected catalogue items list a quantity for camels, while most do not. Check the label and ask a vet who knows camels."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "How do we start?",
+      "name": "What should a first enquiry contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With species, ration, monthly volume and importer. Contact us as an animal feed supplements exporter in Riyadh with those four."
+        "text": "Species, ration, monthly volume and the importer's name. Contact us as an animal feed supplements exporter in Riyadh with these details."
       }
     }
   ]

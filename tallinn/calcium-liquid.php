@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Tallinn | Varah";
-  $description = "Calcium liquid from India for Tallinn dairies, egg farms, vets, farm shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid supplier in Tallinn: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for dairy units, egg farms, vets and importers.";
   $keyword = "Calcium Liquid manufacturer in Tallinn,Calcium Liquid supplier in Tallinn,Calcium Liquid exporter in Tallinn,Third party manufacturing of calcium liquid in Tallinn,Private label calcium liquid in Tallinn";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Tallinn</h1>
-                    <p class="vpro-product-subtitle">In the Wall of the Fat Tower There Are Still Cannonballs From 1577, Stuck Like Raisins, and the Wall Is Four Metres Thick</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for Calving Cows and Laying Hens Under Label Directions</p>
 
                     <div class="vpro-product-features">
-                        <p>Grey limestone, layer upon layer, from the cliff by the sea. They came with everything they had, boom, for weeks. There was one hole, as big as a door, they mended that. The rest just stuck. Children count them today. They'd begun building the wall a hundred years before, when no one was shooting, every summer a bit. For dairies, egg farms, vets, farm shops and importers that need a calcium liquid manufacturer in Tallinn, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever is mainly prevented through dry cow feeding in the weeks before calving. An oral calcium product has a smaller role, for selected cows immediately around the birth. For dairy units, egg farms, vets and importers that need a calcium liquid manufacturer in Tallinn, VARAH HEALTHCARE makes Calcium Gold and Calcium Xtrapower in India, both with vitamin D3, B12, phosphorus and plant ingredients.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Build in summer, when no one's shooting</li>
+                            <li><i class="fas fa-check"></i> Use planned with the herd veterinarian</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With a Finger on the Cannonball</h2>
-                    <p class="vpro-science-desc">It's still in there.</p>
+                    <h2 class="vpro-science-title">Prevention, Support and Emergency</h2>
+                    <p class="vpro-science-desc">These three situations need different action.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Wall</h3>
-                                <p>Bone and body. Laid down long before.</p>
+                                <h3>Weeks Before Calving</h3>
+                                <p>Correct potassium, magnesium, energy and body condition.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Shot</h3>
-                                <p>Calving. It comes, you know the week.</p>
+                                <h3>Day of Calving</h3>
+                                <p>Consider oral calcium for a standing cow on the risk list.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mended Hole</h3>
-                                <p>A dose at the right spot, that same day.</p>
+                                <h3>Cow Unable to Rise</h3>
+                                <p>Call the vet immediately and give nothing by mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lay,<br>Watch, Mend</h2>
+      <h2>Prepare the<br>Calving Pen</h2>
       <p>
-        Every summer a bit.
+        Everyone on the shift should know the routine.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lay</h3>
+        <h3>Step 1: Post the List</h3>
         <p>
-          Build reserves in late lactation and dry.
+          Show cow number, lactation, earlier cases and the vet's instructions.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Watch</h3>
+        <h3>Step 2: Check Swallowing</h3>
         <p>
-          Look for the first crack at calving.
+          Give liquid only to an alert, standing cow with a level head.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mend</h3>
+        <h3>Step 3: Hand Over</h3>
         <p>
-          Dose at once, at-risk cows only.
+          Tell the next shift what was given and when to look again.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Thick Is Your Wall?</h2>
-                <p>In the week of calving you can't build any more, only mend. A calcium liquid manufacturer in Tallinn's market therefore talks about July when you ask about March. Is she getting her minerals in late lactation? Is she coming to dry-off neither fat nor thin? Then in the last three weeks a ration of its own, with straw, low in potassium, magnesium in it, perhaps acidic salts with urine tests.</p>
-                <p>High yields, older cows, one that was down last year: the vet puts them on a list. They get a dose by mouth when they've calved, standing, head level, and another as the label says. The heifer on her first calf doesn't need one.</p>
-                <p>If there's a hole as big as a door, she's lying there, cold ears, drowsy, then it's a vet and a slow drip.</p>
-                <p>Hens: complete layers' feed, coarse limestone for the night, there's enough of it in the cliff, though it's got to be feed grade. D3. Light. The liquid for days, if hens are on it.</p>
-                <p>6000 mg per 100 ml are in Calcium Gold, 3000 mg in Calcium Xtrapower, with D3, B12, phosphorus, Shatavari and Jivanti in both. In the Union there are fixed conditions for feeds that address milk fever, so the importer checks purpose, plants and wording.</p>
-                <p>Fire! The uncle's built a tower, of cardboard, for show, it's as high as the shed. Over there stands the nephew with a catapult and a boiled potato. Boom. In at the front, out at the back, the aunt's soup's gone. Oh, says the uncle. When did you build that? Yesterday evening. The grandmother's fetching stones. It's summer, nobody's shooting, it's hot, everybody'd rather go swimming. A row. Another row, straw in between, says the vet, that's drier, and that mortar there with less potassium. The girl marks the thickness on her arm. In autumn it's up to her shoulder. Then it's the ninth of March, she's calving, number five, she's on the list. Boom! The potato sticks. Boom! At the third a stone's coming loose, she sways a bit. Now quickly: a bucket of something white, into that gap, smooth it off, tonight once more. It's holding. The uncle's knocking on it. He wants to go on pouring to be on the safe side. That's enough, says the vet, the wall's behind it. A watchman of old had scratched a line into the stone, inside, on the stairs, you can only see it with a torch. An expert deciphered it, it took her two winters. Everybody had hoped for something about the siege. It said: again nothing today. Thanks be. Built a bit more.</p>
-                <p>In summer: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's for the gap on the ninth of March. When did you last lay a row?</p>
+                <h2>Reducing Milk Fever in High-Yielding Herds</h2>
+                <p>Large herds have calvings throughout the year, so the routine must work on every shift. A calcium liquid manufacturer in Tallinn's market should provide directions that are short enough for a barn wall. They need to show which cows are eligible, how much is given, when it may be repeated and when a veterinarian has to be called.</p>
+                <p>Forage from intensively fertilised or slurry-treated leys can be high in potassium. Blending it with straw and lower-potassium hay may improve the dry cow ration. Magnesium supply is equally important. Farms that use anionic salts should test urine regularly, because the salts only help when the entire ration is suitable.</p>
+                <p>Older cows, animals with an earlier case and those in heavy condition usually carry more risk. First-calf heifers are seldom affected and normally do not need the same routine. A herd list agreed with the vet helps staff to avoid missed cows and unnecessary doses. Review it when the number of cases changes.</p>
+                <p>Cold ears, weak muscles, drowsiness or an unusual neck position are warning signs. A cow that is lying flat may inhale liquid. Support her in an upright resting position, provide bedding and protection, and call for help. Intravenous treatment has to be given under veterinary direction, since fast infusion can harm the heart.</p>
+                <p>Laying hens need a complete feed with the right level of calcium, vitamin D3 and phosphorus. Coarse limestone supports shell formation overnight, and it must be feed grade. If shells weaken, check hen age, light, feed intake and disease. A liquid may help for a few days where layers appear on the label.</p>
+                <p>The strength per 100 ml is 6000 mg calcium for Calcium Gold and 3000 mg for Calcium Xtrapower. Shatavari and Jivanti are included in both formulas. The EU has specific conditions for feeds intended to reduce the risk of milk fever, so the importer must review purpose, composition and wording.</p>
+                <p>Year-round prevention is linked to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Shell problems in layers can be compared under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid belongs beside a written calving plan, never in place of dry cow feeding or emergency treatment.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Tallinn</h2>
-                <p>Dry-cow ration, last year's cases, calving dates: a calcium liquid supplier in Tallinn feels the wall with those. For hens age, light, grain size.</p>
-                <p>On big farms there's a trolley for the calving pen. Calcium liquid belongs on it next to the list, not without it.</p>
-                <p>Frost-free, dark, dated.</p>
-                <p>Inside the same wall:</p>
+                <p>Please give the herd size, monthly calvings, milk fever cases and dry cow ration. A calcium liquid supplier in Tallinn can use this information to discuss the right strength and container.</p>
+                <p>Large farms may keep supplies on a trolley near the calving pen. Calcium liquid should stand next to the cow list and a clean dosing tool, with the emergency number clearly visible.</p>
+                <p>Protect containers from frost and strong sunlight.</p>
+                <p>Read together with these products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Farm shops might mortar <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Veterinary businesses may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Tallinn</h2>
-                <p>What's it for, says the authority, and it means the exact nutritional purpose from the Union's list. If you need a calcium liquid exporter in Tallinn, the importer should find that line first.</p>
-                <p>Through the gate: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Boom? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The intended nutritional purpose must be defined before import. Businesses seeking a calcium liquid exporter in Tallinn should ask their importer to check that purpose against Union rules and then confirm label wording with us.</p>
+                <p>Packing stages can be found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>Would you like to compare both strengths? <a href="../contact-us.php" title="Contact Us">Request the data sheets</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do first-calf heifers need it?</span>
+                        <span>Do first-calf heifers need oral calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As a rule no. They free calcium more easily. The list's for older cows.</p>
+                        <p>Normally not. They are at lower risk than older cows, and your vet can identify any exception.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I use local limestone for hens?</span>
+                        <span>Can local limestone be fed to hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only feed-grade, tested, in the right size. Quarry dust isn't suitable.</p>
+                        <p>Only if it is feed grade, tested and of the correct particle size. Quarry dust is not suitable.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I pour if she's lying down?</span>
+                        <span>May I dose a cow that is lying flat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If she's flat or drowsy, no. A calcium liquid supplier in Tallinn should send you to the vet.</p>
+                        <p>No. A calcium liquid supplier in Tallinn should advise you to call a vet, because she may inhale the liquid.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What sizes do you make?</span>
+                        <span>Which sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Tallinn.</p>
+                        <p>Packs range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tallinn with your expected use.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do first-calf heifers need it?",
+      "name": "Do first-calf heifers need oral calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As a rule no. They free calcium more easily. The list's for older cows."
+        "text": "Normally not. They are at lower risk than older cows, and your vet can identify any exception."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use local limestone for hens?",
+      "name": "Can local limestone be fed to hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only feed-grade, tested, in the right size. Quarry dust isn't suitable."
+        "text": "Only if it is feed grade, tested and of the correct particle size. Quarry dust is not suitable."
       }
     },
     {
       "@type": "Question",
-      "name": "May I pour if she's lying down?",
+      "name": "May I dose a cow that is lying flat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If she's flat or drowsy, no. A calcium liquid supplier in Tallinn should send you to the vet."
+        "text": "No. A calcium liquid supplier in Tallinn should advise you to call a vet, because she may inhale the liquid."
       }
     },
     {
       "@type": "Question",
-      "name": "What sizes do you make?",
+      "name": "Which sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Tallinn."
+        "text": "Packs range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tallinn with your expected use."
       }
     }
   ]

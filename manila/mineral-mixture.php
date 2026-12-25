@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Manila | Varah Healthcare";
-  $description = "Mineral mixture from India for Manila farm shops, cattle, dairy, goat and sheep keepers, feedlots, mills and importers from Varah Healthcare: calcium.";
+  $description = "Mineral mixture for Manila farm shops, feedlots, cattle, goat and dairy farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Manila,Mineral Mixture supplier in Manila,Mineral Mixture exporter in Manila,Third party manufacturing of mineral mixture in Manila,Private label mineral mixture in Manila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Manila</h1>
-                    <p class="vpro-product-subtitle">You Measure the Water for the Rice With the First Joint of Your Finger</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle, Goats and Copper-Checked Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>Wash it, tip the water away, wash it again. Then you put a fingertip on the rice and pour until the water's at the first line. It works in a small pot and a big one, for two people and for twenty. No one's ever needed a cup. For farm shops, cattle, dairy, goat and sheep keepers, feedlots, mills and importers that need a mineral mixture manufacturer in Manila, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Grass, corn stover, rice straw and tree leaves do not supply the same minerals. The difference matters most in growing, pregnant and milking animals that eat one main feed for many weeks. For cattle, goat and dairy farms, feedlots, shops and importers that need a mineral mixture manufacturer in Manila, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in 1 to 20 kg packs from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For napier, straw, corn stover, leaves and copra</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A measure you always have with you</li>
+                            <li><i class="fas fa-check"></i> Measured by weight for each species</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Rice Pot</h2>
-                    <p class="vpro-science-desc">Clean fingers.</p>
+                    <h2 class="vpro-science-title">Minerals in Everyday Philippine Feeds</h2>
+                    <p class="vpro-science-desc">Use these points as a guide and test when possible.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rice</h3>
-                                <p>Forage. That is what fills her.</p>
+                                <h3>Mature Grass</h3>
+                                <p>Phosphorus and protein usually fall as the plant grows older.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Line</h3>
-                                <p>The right amount, on a scoop.</p>
+                                <h3>Legume Leaves</h3>
+                                <p>They often bring more calcium than grass, but the balance still needs checking.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Steam</h3>
-                                <p>Heats, hooves, milk, calves.</p>
+                                <h3>Copra and Bran</h3>
+                                <p>Both contain phosphorus and supply much less calcium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wash,<br>Measure, Cover</h2>
+      <h2>Set Up Daily<br>Mineral Feeding</h2>
       <p>
-        Do not lift the lid.
+        Make the correct amount easy for everyone.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wash</h3>
+        <h3>Step 1: Know the Animal</h3>
         <p>
-          Clean the trough first.
+          Record species, weight, pregnancy, milk and present feed.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Know the Amount</h3>
         <p>
-          To the line, never by eye.
+          Weigh a level cup and write its grams on the outside.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cover</h3>
+        <h3>Step 3: Know the Intake</h3>
         <p>
-          Keep the bag dry and shut.
+          Feed it in a mixed portion and check that each animal eats it.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Up to the First Line</h2>
-                <p>The trick with the finger's brilliant because everybody can do it, always, without thinking. A mineral mixture manufacturer in Manila's market would like to have something like that for the trough: a scoop with a line, tied on, same time each day. The best analysis is no help if people sprinkle it on by feeling.</p>
-                <p>What's short here? Soils that have been rained on for thousands of years are leached. Grass has a lot of water in it and little phosphorus, sodium, copper and zinc. Rice straw has silica and hardly anything else. Copra has phosphorus, though not much calcium. Goats that are tied up can't look for what they need.</p>
-                <p>Our mixture brings 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. As a guide 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep. Salt's given with it.</p>
-                <p>Copper's checked for sheep. Hens need another mineral, and pigs aren't on the label.</p>
-                <p>In this air an open bag turns into a stone in two weeks. Buy what gets used in a month.</p>
-                <p>Measure with your finger. On the table there are five pots of different sizes, and everyone pours in rice and water, by the finger rule, and then they're all lined up on the stove. Meanwhile the others do the same thing with minerals, but by feeling: each fetches what they think a goat needs, on a leaf. The leaves are weighed. Eight grams. Sixty. Twenty-two, not bad! A hundred and ten, from the uncle, who means well by everybody. The goat would've had something different each day, depending on who's at home. Now you look for a line. A bottle cap? Too small. A sardine tin, a milk tin, the lid of the shampoo. Try each on the scales till one of them holds exactly twenty-four when it's level. It's the little coffee cup with no handle. A stroke is made round it with nail varnish, and next to it, for the cow, two cups. It's hung on a string at goat height, no, higher, they've already eaten one string. Then the lids are lifted. Rice in five pots, and it's perfect in each, fluffy, not a grain burnt. How does the finger do that? A physics student has once worked it out, says the cousin, it's got to do with evaporation. Grandmother eats and doesn't listen. She's cooked rice something like thirty thousand times. Not once has she measured. She's only always done the same thing.</p>
-                <p>Dairy cows are at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, goats and beef cattle at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture goes up to the line. What's your cup?</p>
+                <h2>Matching Minerals to Tropical Forage and By-Products</h2>
+                <p>A backyard cow, a feedlot steer and a milking cow should not receive the same plan without a check. A mineral mixture manufacturer in Manila's market should ask for body weight, production stage and all feeds in use. Commercial concentrate may already contain added minerals. Reading its tag can save money and prevent an oversupply that offers no benefit.</p>
+                <p>The declared content is 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc in each kilogram, along with vitamins and lactobacillus. Adult cattle generally need 40 to 50 grams per day according to our standard guide. The range for calves, sheep and goats is 20 to 25 grams. A nutritionist may set another amount after reviewing the diet.</p>
+                <p>Napier, corn stover and rice straw can be low in several minerals, and their value changes with soil and maturity. Oxalate in some tropical grasses may reduce the calcium that an animal can use. Legume leaves help to vary the diet. A feed test gives the clearest answer, particularly for a cooperative with many similar farms.</p>
+                <p>Minerals work best when intake is regular. Mix the daily amount with a palatable portion instead of placing a full bag beside the pen. Dominant animals can overeat from an open tray, while timid ones receive none. Feedlots should mix small ingredients through a larger carrier and check whether the batch is even.</p>
+                <p>Humidity can turn powder into hard lumps. Choose a pack that will be used within a reasonable time, press out excess air and close it after feeding. A caked product within its shelf life may still be usable if it smells normal and shows no mould. If there is doubt, compare the batch with an unopened sample and ask before feeding it.</p>
+                <p>Some groups need special caution. A calcium-rich mineral is often unsuitable for dairy cows close to calving, sheep require a full copper check, and male animals on heavy bran diets may be at risk of urinary stones. The mixture is not a poultry product. Professional advice is worthwhile when several of these conditions occur on one farm.</p>
+                <p>For feed changes see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for milking cows see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and for recovery see <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture should have a known daily weight, a dry place in the store and a ration review whenever the main feed changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For grass, straw, stover, leaves and copra</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Manila</h2>
-                <p>For a mineral mixture supplier in Manila it's enough if you give heads by species, main feeds and how many weeks a bag's supposed to last.</p>
-                <p>One-kilo packs go best in shops, twenty-kilo ones to feedlots and mills. Mineral mixture needs a tight inner bag here, whatever the size.</p>
-                <p>Put a scoop with a line on it in every bag, if you can.</p>
-                <p>In the other pots:</p>
+                <p>Send photographs of current feed tags and list the daily grass, bran and concentrate in kilograms. A mineral mixture supplier in Manila can then compare the standard formula with the likely gap.</p>
+                <p>Shops should offer sizes that suit two animals as well as a small herd. Mineral mixture kept open for months in humid air may lose quality.</p>
+                <p>Mark the feeding cup clearly and never use it for medicines or chemicals.</p>
+                <p>Choose related ruminant products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Cooperatives might order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own cup</a>.</p>
+                <p>Farm shops and mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Manila</h2>
-                <p>Registration, culture, species and copper statement are the importer's homework. If you need a mineral mixture exporter in Manila, count pallets for each island separately.</p>
-                <p>Second helpings are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who weighed out a hundred and ten? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Phosphorus source, trace minerals, vitamins and live bacteria may all be reviewed. If you need a mineral mixture exporter in Manila, request the complete specification and confirm species wording with the importer.</p>
+                <p>Export packs and documents are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our export guide</a>.</p>
+                <p>For help with a ration or pack size, <a href="../contact-us.php" title="Contact Us">send the feed details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,11 +280,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I measure 24 grams without scales every day?</span>
+                        <span>How do I measure 24 grams without weighing every day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Weigh once, find a cup that holds it level, mark a line, and always use that one.</p>
+                        <p>Weigh the amount once, mark its level in a dry cup and use the same cup. Weigh again when a new batch is opened.</p>
                     </div>
                 </div>
 
@@ -294,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It helps with minerals, but she needs leaves or protein too. A mineral mixture supplier in Manila should tell you both.</p>
+                        <p>It can help with minerals, but she also needs protein and better forage. A mineral mixture supplier in Manila should explain both.</p>
                     </div>
                 </div>
 
@@ -327,10 +327,10 @@
     },
     {
       "@type": "Question",
-      "name": "How do I measure 24 grams without scales every day?",
+      "name": "How do I measure 24 grams without weighing every day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Weigh once, find a cup that holds it level, mark a line, and always use that one."
+        "text": "Weigh the amount once, mark its level in a dry cup and use the same cup. Weigh again when a new batch is opened."
       }
     },
     {
@@ -338,7 +338,7 @@
       "name": "Is it right for a tethered cow on rice straw?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It helps with minerals, but she needs leaves or protein too. A mineral mixture supplier in Manila should tell you both."
+        "text": "It can help with minerals, but she also needs protein and better forage. A mineral mixture supplier in Manila should explain both."
       }
     },
     {

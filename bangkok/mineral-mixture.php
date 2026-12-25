@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Bangkok | Varah Healthcare";
-  $description = "Mineral mixture from India for Bangkok distributors, dairies, beef, buffalo and goat farms from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
+  $description = "Mineral mixture for Bangkok distributors and Thai cattle, buffalo and goat farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Bangkok,Mineral Mixture supplier in Bangkok,Mineral Mixture exporter in Bangkok,Third party manufacturing of mineral mixture in Bangkok,Private label mineral mixture in Bangkok";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Bangkok</h1>
-                    <p class="vpro-product-subtitle">Sweet, Sour, Salty, Hot, and 9000 mg of Zinc</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle, Buffalo and Goat Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>A Thai cook tastes, thinks, adds three drops of fish sauce, tastes again and nods. The whole art lies in the last tiny amount. A ration for cows is no different, though the nodding is done by a laboratory. For dairies, beef, buffalo and goat farms, distributors and importers that need a mineral mixture manufacturer in Bangkok, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Tropical grasses, rice straw and cassava by-products can fill an animal without meeting its mineral needs. The gap differs between a dairy near Saraburi and a village herd in the north-east. For dairies, beef, buffalo and goat farms, distributors and importers that need a mineral mixture manufacturer in Bangkok, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in one product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dairy and beef cattle, buffalo, goats and calves</li>
                             <li><i class="fas fa-check"></i> For Napier, rice straw, cassava pulp and bran</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> For sheep once copper has been checked</li>
+                            <li><i class="fas fa-check"></i> For sheep only after a copper check</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Seasoning a Ration</h2>
-                    <p class="vpro-science-desc">The last grams decide.</p>
+                    <h2 class="vpro-science-title">Mineral Profile of Common Thai Feeds</h2>
+                    <p class="vpro-science-desc">Every ingredient shifts the balance.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Taste</h3>
-                                <p>What is in the bowl already?</p>
+                                <h3>Rice Straw</h3>
+                                <p>Low in phosphorus and available calcium, and difficult to digest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Think</h3>
-                                <p>Which flavour is missing?</p>
+                                <h3>Cassava Pulp</h3>
+                                <p>Supplies energy but contributes very little mineral or protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Add a Little</h3>
-                                <p>You cannot take it out again.</p>
+                                <h3>Rice Bran</h3>
+                                <p>High in phosphorus, much of it bound, with little calcium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Taste,<br>Correct, Nod</h2>
+      <h2>Calculate the<br>Daily Amount</h2>
       <p>
-        Laboratory spoons provided.
+        Use kilograms and grams, not handfuls.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Taste</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Analyse grass, pulp and tag.
+          Write down every feed and its weight per animal.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Correct</h3>
+        <h3>Step 2: Subtract</h3>
         <p>
-          By calculated grams.
+          Count the minerals already supplied by concentrate or premix.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Nod</h3>
+        <h3>Step 3: Weigh</h3>
         <p>
-          When milk and coat agree.
+          Measure one level scoop and train everyone to use it.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Getting Tropical Rations Right by the Gram</h2>
-                <p>Grass, pulp and rice straw make a filling bowl with little flavour. Calcium, phosphorus, zinc, copper and sodium are often on the short side, in proportions that vary by province. A mineral mixture manufacturer in Bangkok's market should ask for the ration before reaching for the bottle. If the dairy pellets contain a premix already, one more spoon might ruin the soup.</p>
-                <p>In one kilogram of ours there's 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, plus vitamins and lactobacillus. A usual amount is 40 to 50 grams a day for cows and buffalo, and 20 to 25 for calves, goats and sheep. Thirty dairy cows use 1.2 to 1.5 kilos daily. That's about two bags of twenty per month, if the calculation says so.</p>
-                <p>Cassava pulp has almost no protein and few minerals. Rice bran, by contrast, is full of phosphorus, although part of it is tied up. If you feed a great deal of bran to fattening males, watch out for stones, and raise calcium instead of phosphorus.</p>
-                <p>Rice straw contains oxalate and silica, and Napier too can bind calcium. An adviser will take that into account. A calculator without this knowledge gives very precise nonsense.</p>
-                <p>In the wet season minerals cake and vitamins fade. Buy packs for a month, fold them closed, and store them up high. Sheep are to be fed only after the copper check, and goats aren't sheep, even if the salesman's in a hurry.</p>
-                <p>Cook for the cow. In the office kitchen prepare a clear soup without any salt, and set out little bowls of sweet, sour, salty, hot and bitter. Everyone gets a bowl and has to season it till it's right, noting down each pinch. Now read out the notes. One used two of salt, one needed six, one put in chilli straight away and is coughing. All had the same soup. And that's what we do with thirty cows, only that we don't taste it beforehand, but take a handful of powder, since that's how we've always done it. So next to the pot lay the ration sheet and season this one too, pinch by pinch, with the calculator in place of the spoon: calcium, a bit missing. Phosphorus, right. Zinc, clearly missing. Salt, plenty. Add precisely that, and nothing just for the look of it. The person who coughed may read out the result. Then go for lunch. The cook at the corner will sprinkle something over your noodles without looking, perfectly, to the grain. She's had forty years. You have a laboratory.</p>
-                <p>For milk go to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for beef and goats <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Add mineral mixture drop by drop, so to speak. Taste. Think. And nod.</p>
+                <h2>Balancing Minerals in Tropical Rations</h2>
+                <p>The concentrate label should be read before any mineral is bought. A mineral mixture manufacturer in Bangkok's market ought to ask whether the dairy pellets already contain a premix, because two sources can exceed the required level. Herds fed mainly on grass, straw and unmixed by-products are more likely to need an addition. The decision should come from the whole ration, not from one ingredient.</p>
+                <p>Our mixture provides 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, together with vitamins and lactobacillus. Adult cattle are generally given 40 to 50 grams a day, and for calves, sheep and goats the usual range is 20 to 25 grams. A herd of 30 cows would therefore use about 1.2 to 1.5 kilograms daily if the full amount were needed.</p>
+                <p>Some tropical grasses contain oxalate, which ties up part of the calcium. Napier and similar fodders are examples, and the amount changes with variety, age and fertiliser. An adviser can account for this when the ration is balanced. Signs such as poor bone strength or slow growth have several possible causes, so testing is more reliable than judging by appearance.</p>
+                <p>Fattening bulls and male goats on large amounts of bran can receive too much phosphorus in relation to calcium. This raises the risk of urinary stones. Plenty of clean water, enough roughage and a corrected calcium level are important. A male that strains, passes little urine or shows belly pain needs veterinary help without delay.</p>
+                <p>Dry cows close to calving should not automatically receive the same mineral as cows in milk. High calcium intake during this period can increase the risk of milk fever in some herds. Ask the herd adviser for a separate plan. Once the cow has calved and is eating, the regular mineral supply can be reviewed again.</p>
+                <p>Sheep are more sensitive to copper than cattle, so the batch composition and all other feeds need checking first. The product is not intended for poultry, which require a different mineral balance. Keep bags closed and above floor level during the rains. Hard lumps, an unusual smell or visible mould are reasons to stop using a bag.</p>
+                <p>Milking cows can be planned with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, beef and goats with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and cows at risk after calving with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture gives steady value when each animal receives the calculated amount every day and the ration is reviewed whenever a main feed changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For tropical grass, straw and pulp rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Bangkok</h2>
-                <p>Send a mineral mixture supplier in Bangkok the recipe of a normal day in kilos, together with the pellet tag. We'll say which spice is missing and which is in there twice.</p>
-                <p>Distributors should have three facts ready for shops: which animals, how many grams, not on top of a complete premix. Mineral mixture sells better with a warning than with a bull.</p>
-                <p>Order pack sizes by herd, and deliveries by the rains.</p>
-                <p>More on the spice rack:</p>
+                <p>Send us a typical daily ration in kilograms, the species, head count and a copy of the concentrate label. A mineral mixture supplier in Bangkok can then calculate whether an addition is reasonable.</p>
+                <p>Shops should be able to state the species, the daily grams and the caution about complete feeds. Mineral mixture customers benefit more from these facts than from general promises.</p>
+                <p>Choose a pack that will be finished within a few weeks of opening in humid months.</p>
+                <p>Products to consider with minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef, buffalo and goats.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For high yielders at calving, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with separate minerals.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Cooperatives and distributors can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack with their label</a>.</p>
+                <p>Cooperatives and distributors can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Bangkok</h2>
-                <p>Registration, upper limits, live bacteria, vitamins and Thai text come before the first pinch. If you need a mineral mixture exporter in Bangkok, send the importer's questions with a sample ration.</p>
-                <p>How it's served is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who coughed? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mineral levels, vitamins and live bacteria should all be included in the importer's review. If you need a mineral mixture exporter in Bangkok, send the Thai requirements together with a sample ration.</p>
+                <p>Packing and documents are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To check a ration or pack size, <a href="../contact-us.php" title="Contact Us">send us the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

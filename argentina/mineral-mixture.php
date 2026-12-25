@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Argentina | Varah Healthcare";
-  $description = "Mineral mixture from India for Argentina cattle, sheep, goat and dairy farms, ranches, feed mills and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture for Argentina ranches, dairies, sheep and goat farms with calcium, phosphorus, zinc and vitamins, made in India by Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Argentina,Mineral Mixture supplier in Argentina,Mineral Mixture exporter in Argentina,Third party manufacturing of mineral mixture in Argentina,Private label mineral mixture in Argentina";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Argentina</h1>
-                    <p class="vpro-product-subtitle">Behind the Village Stands a Hill in Seven Colours, Pink Clay, White Lime, Red Iron, Green Copper, Brown Manganese, Yellow Sulphur, and the Children Say They Painted It Themselves, One Night a Week</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Grazing and Grain-Fed Ruminants</p>
 
                     <div class="vpro-product-features">
-                        <p>Early on, when the sun's coming, that's when you have to be there. At ten it's only a hill again. A geologist needs an hour for it, six hundred million years, sea, volcano, river. The children need a minute: it was boring, so we went out with buckets. Each colour lies in its own layer, and none's any use to a cow up there. For cattle, sheep, goat and dairy farms, ranches, feed mills and importers that need a mineral mixture manufacturer in Argentina, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Mineral shortages in Argentina follow soil, water and season. A cow in Corrientes, a steer finished on maize and a dairy cow eating lucerne do not need the same supplement. For cattle, sheep, goat and dairy farms, ranches, feed mills and importers that need a mineral mixture manufacturer in Argentina, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For natural pasture, lucerne, oats, stubble, maize and hay</li>
+                            <li><i class="fas fa-check"></i> For natural pasture, stubble, maize, silage and hay</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Which colour's missing at yours?</li>
+                            <li><i class="fas fa-check"></i> Regional blends open for discussion</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Hill at Sunrise</h2>
-                    <p class="vpro-science-desc">Seven. I've counted.</p>
+                    <h2 class="vpro-science-title">Common Mineral Questions by Region</h2>
+                    <p class="vpro-science-desc">A test should confirm the need on each farm.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Layers</h3>
-                                <p>Each district has some, and lacks others.</p>
+                                <h3>North-East Grassland</h3>
+                                <p>Low phosphorus and sodium can affect growth and calving rate.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bucket</h3>
-                                <p>A mixture that carries the missing colour.</p>
+                                <h3>Salado Basin</h3>
+                                <p>Copper shortage may occur when molybdenum and sulphur are high.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Ten O'Clock</h3>
-                                <p>Too late in the season. Bring it before.</p>
+                                <h3>Maize Finishing</h3>
+                                <p>Grain contains very little calcium, so the ration needs a correction.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Test, Paint</h2>
+      <h2>Analyse, Calculate<br>and Supply</h2>
       <p>
-        One night a week.
+        Work with numbers from your own land.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Analyse</h3>
         <p>
-          Know your soil, grass and the month.
+          Test forage and water, with blood or liver samples if advised.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Have blood, liver or forage analysed.
+          Subtract what the diet supplies from what the animals need.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Paint</h3>
+        <h3>Step 3: Supply</h3>
         <p>
-          Add the lacking colour, and no other.
+          Provide the measured amount and record actual consumption.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Colour Is Your Paddock?</h2>
-                <p>White's plenty on lucerne, that's calcium. On the natural grass of Corrientes white and brown are both pale, there it's phosphorus that's short, and salt, cows eat bones and calve every other year. In the Salado basin green's missing in spring, copper, because the soil holds it back. On winter oats in the province of Buenos Aires it's magnesium, that isn't even in the hill. With maize finishing it's white. A mineral mixture manufacturer in Argentina's market can't paint all that with one bucket.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, plus vitamins and lactobacillus. In general 40 to 50 grams per adult cow daily, 20 to 25 for calves, sheep, goats. For copper or magnesium trouble it's not the right tool, for that there's your vet, with injections or a special lick.</p>
-                <p>On ranches: covered troughs by the water, one for every fifty or so, mix with salt, count the bags monthly.</p>
-                <p>Sheep: copper adds up, be careful.</p>
-                <p>Dairy cows before calving: another one. Horses, hens, pigs: no.</p>
-                <p>Seven, I've counted! says the girl. The uncle's got a ladder and eleven tins of paint. He's painting the cow, that's the nephew in a brown jumper, in stripes, from top to bottom, so that he'll have everything. The nephew looks like a deckchair. He's chewing a bone. That's all on the outside, says the grandmother. They wash him in the stream, it runs seven colours. The vet's been out with a knife, she's got grass in bags, a small tube of blood. That one's there, she says, and that one, plenty. This one isn't. She points at a stripe in the hill, a thin one. So one spoon of that, with salt, in the trough, under a roof. The girl puts it in at sunrise. The uncle's hanging about with his brushes. You can paint the roof, she says. In spring the nephew's got a coat that shines, one colour, his own. A woman had been selling the same picture postcard of the hill for forty years. A blind man had come with his wife, he bought one. She wanted to give him his money back. He shook his head. Tell me, he said. She'd never had to say it before. She looked up. Pink, she began, that's what my mother's hands looked like when she'd been washing. White, that's flour. She needed over an hour. By then it was ten o'clock.</p>
-                <p>On lucerne and oats: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture carries the colour that's missing. How many have you counted?</p>
+                <h2>Mineral Planning for Argentine Herds and Flocks</h2>
+                <p>One formula cannot answer every shortage between Formosa and Tierra del Fuego. A mineral mixture manufacturer in Argentina's market should say where its product fits and where it does not. Ours supplies mainly calcium, phosphorus and zinc. It suits diets that lack those nutrients, while copper, magnesium or selenium problems need a specific solution from a veterinarian.</p>
+                <p>Cattle on phosphorus-poor grass in the north-east may grow slowly, conceive late and chew old bones. Bone chewing also exposes them to botulism, so carcasses should be removed. Phosphorus is used best while pasture is green and supplies enough protein. For a very low-phosphorus area, a blend with less calcium and more phosphorus may be preferable.</p>
+                <p>Our listed values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with added vitamins and lactobacillus. The general daily guide is 40 to 50 grams for adult cattle and 20 to 25 grams for calves, sheep and goats. The final amount depends on the complete ration.</p>
+                <p>Lucerne already contains plenty of calcium, so additional calcium may be unnecessary in that diet. Finishing rations based on maize are the opposite case. Dairy cows close to calving need a separate mineral programme, because a calcium-rich product is often unsuitable for them. Feeding one bag to all groups can hide these differences.</p>
+                <p>Winter oats and other lush cool-season forage can lead to low magnesium in cows with young calves. This condition develops quickly and our mixture is not designed to prevent it. In the Salado lowlands, cattle that graze duraznillo should not receive extra vitamin D or calcium without veterinary advice.</p>
+                <p>Troughs work best under a roof, on firm ground and within reach of regular walking routes. Count bags and animals every month, then divide to find average intake. If consumption is low, check salt levels in water and the position of the trough. For sheep, compare all copper sources before introducing any mineral.</p>
+                <p>Animals changing to grain may also need <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Those recovering from illness are covered under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and milking herds under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture gives reliable value when the shortage, daily intake and cost per animal are all known.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For natural pasture, lucerne, oats and maize</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Argentina</h2>
-                <p>District, month, forage, blood tests: a mineral mixture supplier in Argentina looks at the hill first. Species, head, troughs.</p>
-                <p>Breeders' groups could put their tests on one map. Mineral mixture gets ordered by colour then and not by advertisement.</p>
-                <p>Dry, shut, on pallets.</p>
-                <p>In the same layers:</p>
+                <p>We ask for the province, class of stock, main forage and any laboratory results. A mineral mixture supplier in Argentina can compare them with the standard formula and tell you when a different blend would be more suitable.</p>
+                <p>Breeding farms generally buy for a season, and mills buy for continuous production. Mineral mixture can be packed from 1 to 20 kg, with larger project needs discussed in the quotation.</p>
+                <p>Protect opened bags from rain, manure and ground moisture.</p>
+                <p>Products that complement minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Ranch groups might paint <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Ranch groups and mills may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a regional mineral brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Argentina</h2>
-                <p>Minerals are heavy and there are local makers, so freight's what decides. If you need a mineral mixture exporter in Argentina, have us quote a full container and compare it per cow and month.</p>
-                <p>At sunrise: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Which stripe? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Minerals are heavy, so freight has a strong influence on the final cost. A company that needs a mineral mixture exporter in Argentina should compare full landed cost per animal per month with local alternatives.</p>
+                <p>Origin of phosphorus and batch analysis can be included in the documents for <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Have forage or blood results available? <a href="../contact-us.php" title="Contact Us">Send them for comparison</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Does your mixture solve copper shortage?</span>
+                        <span>Will this mixture correct copper deficiency?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, that takes a test and a treatment by a vet. A mineral mixture supplier in Argentina shouldn't blur that.</p>
+                        <p>No. Copper treatment needs testing and veterinary guidance. A mineral mixture supplier in Argentina should make that limit clear.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What about staggers on oats?</span>
+                        <span>Does it prevent staggers on winter oats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That's a lack of magnesium and an emergency. Ask your vet for a prevention plan before June.</p>
+                        <p>No. Staggers is linked with low magnesium and is an emergency. Ask your vet for a prevention plan before turnout.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many troughs do I need?</span>
+                        <span>Where should mineral troughs be placed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About one for every fifty cattle, covered, near water, and moved now and then.</p>
+                        <p>Choose covered, well-drained points that cattle visit every day, with enough space for timid animals to eat.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for five hundred cows a month?</span>
+                        <span>How much is needed for 500 adult cattle per month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 600 to 750 kilos by the general guide. Contact us as a mineral mixture exporter in Argentina.</p>
+                        <p>About 600 to 750 kg at 40 to 50 grams a day. Contact us as a mineral mixture exporter in Argentina for a calculation.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does your mixture solve copper shortage?",
+      "name": "Will this mixture correct copper deficiency?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, that takes a test and a treatment by a vet. A mineral mixture supplier in Argentina shouldn't blur that."
+        "text": "No. Copper treatment needs testing and veterinary guidance. A mineral mixture supplier in Argentina should make that limit clear."
       }
     },
     {
       "@type": "Question",
-      "name": "What about staggers on oats?",
+      "name": "Does it prevent staggers on winter oats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That's a lack of magnesium and an emergency. Ask your vet for a prevention plan before June."
+        "text": "No. Staggers is linked with low magnesium and is an emergency. Ask your vet for a prevention plan before turnout."
       }
     },
     {
       "@type": "Question",
-      "name": "How many troughs do I need?",
+      "name": "Where should mineral troughs be placed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About one for every fifty cattle, covered, near water, and moved now and then."
+        "text": "Choose covered, well-drained points that cattle visit every day, with enough space for timid animals to eat."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for five hundred cows a month?",
+      "name": "How much is needed for 500 adult cattle per month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 600 to 750 kilos by the general guide. Contact us as a mineral mixture exporter in Argentina."
+        "text": "About 600 to 750 kg at 40 to 50 grams a day. Contact us as a mineral mixture exporter in Argentina for a calculation."
       }
     }
   ]

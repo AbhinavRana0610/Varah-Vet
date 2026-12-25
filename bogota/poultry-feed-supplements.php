@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Bogotá | Varah";
-  $description = "Poultry feed supplements from India for Bogotá feed mills, layer and broiler farms, agro shops and importers from Varah Healthcare: toxin, gut, liver.";
+  $description = "Poultry feed supplements for Bogotá feed mills, broiler growers and egg farms: toxin, gut, liver, shell and water support by Varah Healthcare, India.";
   $keyword = "Poultry Feed Supplements manufacturer in Bogota,Poultry Feed Supplements supplier in Bogota,Poultry Feed Supplements exporter in Bogota,Third party manufacturing of poultry feed supplements in Bogota,Private label poultry feed supplements in Bogota";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Bogotá</h1>
-                    <p class="vpro-product-subtitle">Ajiaco Needs Three Potatoes, One Herb and a Decent Hen</p>
+                    <p class="vpro-product-subtitle">Additive Choices for Imported Grain, Altitude Housing and Egg Production</p>
 
                     <div class="vpro-product-features">
-                        <p>One kind of potato falls apart, one stays whole, one goes creamy, and the little herb called guascas does the rest. Capers and cream come at the end, and nobody speaks until the plate is empty. For layer and broiler farms, mills, agro shops and importers that need a poultry feed supplements manufacturer in Bogotá, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Colombia imports much of the maize and soya used in poultry feed, so mills around Bogotá depend on careful buying and regular tests. Highland cold and lowland heat then affect how birds use that feed. For mills, broiler growers, egg farms, vets and importers that need a poultry feed supplements manufacturer in Bogotá, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For integrators, independent farms and yard hens</li>
-                            <li><i class="fas fa-check"></i> For imported maize and soya, sorghum, rice and palm products</li>
-                            <li><i class="fas fa-check"></i> For altitude, damp, heat and shell trouble</li>
-                            <li><i class="fas fa-check"></i> Every item with a purpose of its own</li>
+                            <li><i class="fas fa-check"></i> For integrated farms, independent growers and feed mills</li>
+                            <li><i class="fas fa-check"></i> For maize, soya, sorghum, rice and palm by-products</li>
+                            <li><i class="fas fa-check"></i> For mould toxins, litter, heat and shell quality</li>
+                            <li><i class="fas fa-check"></i> Each item supplied with a defined purpose</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Why Three Potatoes?</h2>
-                    <p class="vpro-science-desc">Each has a job to do.</p>
+                    <h2 class="vpro-science-title">From Imported Grain to Bird Performance</h2>
+                    <p class="vpro-science-desc">Follow the feed through each stage.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>One Dissolves</h3>
-                                <p>It thickens. Do not look for it.</p>
+                                <h3>Grain Receipt</h3>
+                                <p>Test moisture and mould toxins before lots are mixed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>One Holds</h3>
-                                <p>It gives you something to chew.</p>
+                                <h3>Feed Production</h3>
+                                <p>Check particle size, inclusion and even distribution.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>One Melts</h3>
-                                <p>That is the secret, more or less.</p>
+                                <h3>Poultry House</h3>
+                                <p>Compare intake with temperature, air quality and litter.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Peel,<br>Simmer, Serve</h2>
+      <h2>Trace, Compare<br>and Choose</h2>
       <p>
-        Corn on the cob goes in last.
+        Keep the feed lot linked to the flock.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Peel</h3>
+        <h3>Step 1: Trace</h3>
         <p>
-          Get down to the real problem.
+          Record the origin, storage and batch of major ingredients.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Simmer</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Give one change time to work.
+          Study houses with the same feed but different conditions.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Serve</h3>
+        <h3>Step 3: Choose</h3>
         <p>
-          Results in a deep plate.
+          Select a product for the confirmed cause and record its cost.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Each Ingredient With Its Own Task</h2>
-                <p>If a feed contains three products, all of which do a bit of everything, nobody can say later on which one helped. A poultry feed supplements manufacturer in Bogotá's market should give every article one job: this one for toxins, that one for shells. If two do the same, one of them gets left out. The soup won't be any worse for it.</p>
-                <p>Maize for the capital arrives by sea and then goes up through the clouds. That takes weeks, with warmth and moisture. Test for toxins at the mill gate, note the lot, and store it cool and dry. Poultry feed supplements against toxins are a second line of defence. The first is a no at the gate.</p>
-                <p>In cold highland houses people close everything and get ammonia, wet litter and breathing trouble along with it. In the hot valleys birds pant and drink, and don't eat. Two farms with the same feed can therefore need two different solutions, and perhaps neither comes in a bag.</p>
-                <p>Shells: coarse lime, evening feeding, vitamin D3, phosphorus, sleep, age, infectious bronchitis. Work through the list from left to right.</p>
-                <p>Newcastle disease and avian influenza are fought with vaccination as the authorities prescribe, with clean boots and closed gates. Report suspicious deaths. Liver and vitamin products are meant for the time afterwards.</p>
-                <p>Cook the soup without one ingredient. Four teams, four pots, and each has been forbidden one thing without the others knowing: no guascas here, no creamy potatoes there, only two hours for the third instead of three. The fourth has got everything. Now people taste in rounds and guess what's missing. With the herb it's obvious straight away, there's an outcry. With the potato it takes a while, somebody says thin, somebody says sad. With the time, however, nobody hits on it. They blame the hen! Remember that. For tomorrow you'll do the same with the feed formula, on paper: cross out one additive after the other, and for each ask who'd notice, by what, and after how long. For one of them it's clear, there'd be an outcry in the shell department. For two others everyone looks at the ceiling. These are given a house, five weeks and a control, and after that they stay or they go. And if something isn't right the next time, before blaming the hen, please ask first how long it was on the stove.</p>
-                <p>For the smallest go to <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, for broiler amino acids <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, for labelled calcium <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Season with poultry feed supplements by the gram. Capers? Yes. Cream? What a question.</p>
+                <h2>Using Poultry Supplements With Better Information</h2>
+                <p>Grain can change during a voyage, in port storage and in the mill. A poultry feed supplements manufacturer in Bogotá's market should ask for the lot analysis before discussing toxin control. Samples from several parts of the load are more reliable than one scoop. Separate suspicious grain until the results are known, and set limits according to bird type and age.</p>
+                <p>A binder can assist only against the toxins and levels for which it was tested. It does not kill mould, repair heated grain or act equally against all toxins. The nutritionist should compare laboratory data, dose and possible effects on nutrients. Better storage and rejection of unsafe lots come before the decision to include an additive.</p>
+                <p>Cold highland houses often become damp when ventilation is reduced to save heat. Condensation, ammonia and wet litter then place pressure on lungs, feet and gut. Improve insulation and air exchange before looking for a powder. Litter should be loose, not wet or crusted. Compare humidity in the morning and afternoon, and look for cold walls or uninsulated roofs where water collects overnight.</p>
+                <p>In warm valleys, the priority changes to air speed, shade, cool drinking water and feeding hours. Electrolytes may be planned for a short heat period, including sodium already found in the water. High stocking density leaves less room to remove body heat, regardless of the vitamin level in the feed. Bird numbers should therefore be planned for the hottest weeks.</p>
+                <p>Egg producers should identify where shells break. Thin shells suggest reviewing calcium, phosphorus, vitamin D, age, disease and heat. Cracks in otherwise strong shells may come from cage floors, collection belts or transport over rough roads. A calcium product will not correct a damaged conveyor.</p>
+                <p>Vaccines, anticoccidials and antibiotics remain under veterinary control. A post-mortem may be needed when growth, droppings or mortality changes. Report suspicious sudden deaths to ICA through the correct channel and stop movements while waiting. Supplements can be reviewed when the disease risk has been addressed and the farm has cleaned vehicles, boots and equipment.</p>
+                <p>Early care is explained in <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, broiler amino acids in <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and layer calcium in <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are easier to evaluate when the grain lot, house conditions and feeding period are recorded together.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Bogotá</h2>
-                <p>Mills can send their formula with the additives already in it. A poultry feed supplements supplier in Bogotá ought to say first what's in there twice.</p>
-                <p>Farms should include altitude, house type, age and five weeks of data. Poultry feed supplements for the valley and for the savanna aren't always the same.</p>
-                <p>Agro shops can manage with three items and three clear sentences.</p>
-                <p>Other pots:</p>
+                <p>Mills can send ingredient analyses, bird age, monthly tonnage and present inclusion levels. A poultry feed supplements supplier in Bogotá can then check which technical values are needed to assess compatibility.</p>
+                <p>Farm shops should offer smaller water-soluble items to small keepers instead of repacking mill concentrates. Poultry feed supplements must keep their original label, dose and batch code.</p>
+                <p>Keep additives away from steam, rodents and open grain dust.</p>
+                <p>Poultry items to compare:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first week.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills and chains can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own poultry line</a>.</p>
+                <p>Integrators can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own additive label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Bogotá</h2>
-                <p>Class, additives, residues and Spanish text must be examined by your importer. If you need a poultry feed supplements exporter in Bogotá, describe house, altitude and problem in three sentences.</p>
-                <p>The remaining course is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who blamed the hen? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Local authority and importer checks determine which additives and claims may be sold. To evaluate a poultry feed supplements exporter in Bogotá, request active values, carrier, recommended use and stability at normal processing temperature.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for routes, packs and documents.</p>
+                <p>To discuss a feed formula, <a href="../contact-us.php" title="Contact Us">send the basic specification</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

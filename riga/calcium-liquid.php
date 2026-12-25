@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Riga | Varah Healthcare";
-  $description = "Calcium liquid from India for Riga wholesalers, dairy farms, vets, egg producers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid supplier in Riga: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for dairy herds, layer farms, vets and importers.";
   $keyword = "Calcium Liquid manufacturer in Riga,Calcium Liquid supplier in Riga,Calcium Liquid exporter in Riga,Third party manufacturing of calcium liquid in Riga,Private label calcium liquid in Riga";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Riga</h1>
-                    <p class="vpro-product-subtitle">Before Anyone Walks Out on the Frozen Gulf He Drills a Hole and Puts In a Stick With Marks On It</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Risk Cows and Short Use in Laying Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>White as far as Estonia. Little dots on it, those are men on crates. Ten centimetres will carry one with his thermos, twenty a group, thirty a car, though you still leave the window down and your belt off. It cracks at night like a whip, that's good, that's growing. But by the river mouth it looks just the same, and it's as thin as a plate. For wholesalers, dairy farms, vets, egg producers and importers that need a calcium liquid manufacturer in Riga, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Repeated cases of milk fever usually show that the dry cow ration needs attention. Oral calcium can help selected cows through calving, but it does not correct the feeding error behind the cases. For dairy herds, laying farms, vets and importers that need a calcium liquid manufacturer in Riga, VARAH HEALTHCARE offers two strengths with vitamin D3, B12, phosphorus and herbs, produced in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Drill first, then step out</li>
+                            <li><i class="fas fa-check"></i> Two strengths for use according to label and species</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Out on the White Gulf</h2>
-                    <p class="vpro-science-desc">Did you hear that?</p>
+                    <h2 class="vpro-science-title">Information That Shows the Risk</h2>
+                    <p class="vpro-science-desc">Review it together with the herd vet.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Thickness</h3>
-                                <p>Reserves, grown over cold weeks.</p>
+                                <h3>Number of Cases</h3>
+                                <p>Compare clinical milk fever with total calvings over the last year.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The River Mouth</h3>
-                                <p>Calving day. Always thinner there.</p>
+                                <h3>Dry Cow Forage</h3>
+                                <p>Check potassium, magnesium and calcium in the feed offered.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Plank</h3>
-                                <p>A dose. Laid across one weak spot.</p>
+                                <h3>Cow History</h3>
+                                <p>Note age, body condition, milk yield and earlier cases.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Drill,<br>Read, Cross</h2>
+      <h2>Actions Before<br>and After Calving</h2>
       <p>
-        Window down.
+        Prevention starts weeks before the bottle is opened.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Drill</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          Test dry cows before the day.
+          Analyse forage and, with anionic salts, measure urine pH.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Read</h3>
+        <h3>Step 2: Select</h3>
         <p>
-          See who can carry the load.
+          Agree which older or previously affected cows need oral support.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cross</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Lay a plank only where it is thin.
+          Check fresh cows several times in the first two days.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Centimetres?</h2>
-                <p>From above you can't see a thing. A calcium liquid manufacturer in Riga's market recommends drilling: a urine test a few days before calving, if acidic salts are being fed, blood from six fresh cows, the number of cases. More than three or four in a hundred that go down, and the ice is thin everywhere, that's the ration for the dry cows: grass silage from well-dunged fields has a lot of potassium in it.</p>
-                <p>The vet and adviser thicken the ice: low-potassium forage, straw, magnesium, acidic salts or a calcium binder, not too fat.</p>
-                <p>And for the river mouth there's the plank. Older cows with a lot of milk, or who've been down before, can have a dose by mouth at calving and another later, by the label, standing, swallowing. One that's lying cold with an S in her neck gets it in the vein, now, from the vet.</p>
-                <p>Hens: coarse limestone in the afternoon, light, D3, not a too old flock. The liquid for some days, if hens are on the label.</p>
-                <p>In 100 ml Calcium Gold there's 6000 mg of calcium, in Calcium Xtrapower 3000 mg, along with D3, B12, phosphorus, Shatavari, Jivanti. If the two plants can go in EU feed the importer has to find out first of all.</p>
-                <p>Drill. The terrace is covered with a white sheet, that's the gulf, and the uncle's sitting in the middle on a crate, with a fishing rod and a flask, and is as happy as can be. How thick's that? calls the girl from the bank. Thick! he calls. Did you measure? It looks thick! The nephew's lying on his stomach with a hand drill, that's a corkscrew, and pushes a ruler in. By the uncle: twenty-two, good. By the wall: thirty. By the gutter, where the river comes in: four. Oh. And who's going across there tomorrow morning? Number 88, says the vet, she's in her sixth. And number 12, and 40. Those are three. A plank for each, exactly there, when she crosses, and one more twelve hours afterwards. And the rest? They're walking on thirty, says the grandmother, what do they want with a plank, they'll trip on it. Crack! goes the sheet. The uncle's sitting bolt upright, his flask is rolling. That was only growing, says the girl. In April the firemen come out with a megaphone. There's always one who says he's been doing it for forty years, and he's floating off on his floe, crate, rod, and all, waving, first from joy and then for other reasons. They fetch him with a hovercraft. He holds the fish up first.</p>
-                <p>Ice gets made at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's three planks. Have you drilled by the gutter?</p>
+                <h2>Dry Cow Feeding and Selected Calcium Support</h2>
+                <p>The number of cows needing help reveals a great deal about the ration. A calcium liquid manufacturer in Riga's market should ask about it before quoting for a large quantity. If cases are increasing, the vet and nutritionist need to examine the dry cow diet, body condition and trough management instead of only adding more doses.</p>
+                <p>Grass from fields that receive much slurry can contain high potassium levels. This may reduce the cow's ability to mobilise calcium. Other fields, straw or suitable hay can lower the total. Magnesium intake must also be sufficient. The changes work only if cows really eat the planned ration and do not pick out parts of it.</p>
+                <p>Diets with anionic salts require careful control. Urine pH shows whether cows respond, and the vet sets the target range. Sampling several animals at the right time gives a clearer picture than testing one cow. If intake falls after the salts are introduced, the ration should be adjusted by the adviser.</p>
+                <p>At calving, an older cow with a known risk may receive oral calcium if she is standing, alert and able to swallow. Give small swallows with the head level. Follow the label for quantity and repeat use. Do not use the product as a routine drink for all animals without a clear reason.</p>
+                <p>A cold, drowsy or lying cow needs a vet, not a bottle. Support her on her breastbone and protect her from wind, wet ground and other cattle. Nothing should be poured into her mouth. Intravenous calcium must follow veterinary direction, because the wrong dose or speed can stop the heart.</p>
+                <p>Calcium Gold has the higher strength of 6000 mg per 100 ml, and Calcium Xtrapower contains 3000 mg in the same volume. Both formulas include Shatavari and Jivanti. The importer must check these herbs, the D3 level and any milk fever claim. Layers may receive a liquid only where they are named.</p>
+                <p>Hens with weak shells need a review of feed, age, light and health, as described at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. For cows, compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid should remain a targeted aid within a prevention plan that is reviewed every season.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Riga</h2>
-                <p>Potassium in the silage, cases last year, calving numbers: a calcium liquid supplier in Riga reads the stick with you. For hens weeks, grit, breakage.</p>
-                <p>Wholesalers supply three countries from here. Calcium liquid for them comes with a label in three languages, if there's room.</p>
-                <p>It mustn't freeze, neither in the van nor in the barn.</p>
-                <p>More planks:</p>
+                <p>We need the number of risk cows, not only the size of the herd. A calcium liquid supplier in Riga can estimate volume from this figure and the repeat instructions on the label.</p>
+                <p>For winter orders, ask how the goods will be kept above freezing between port and farm. Calcium liquid that has frozen should not be used until its condition has been checked.</p>
+                <p>Write the opening date on every container.</p>
+                <p>Products connected with prevention:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers can mark <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a plank of their own</a>.</p>
+                <p>Practices and dairy suppliers may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Riga</h2>
-                <p>Plants, category, species, wording: importer, in that order. If you need a calcium liquid exporter in Riga, remember that liquids mustn't travel in hard frost.</p>
-                <p>Across to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Crack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should define the species, category and permitted claim before choosing the pack. If you need a calcium liquid exporter in Riga, tell us whether single bottles or larger containers are planned.</p>
+                <p>Cold-season packing is part of <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>How many cows are on your risk list? <a href="../contact-us.php" title="Contact Us">Ask for a suitable pack</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It may separate or burst. Do not use it until the label or we have confirmed it is all right.</p>
+                        <p>The liquid may separate or the pack may be damaged. Do not use it until its condition has been confirmed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I know if dry-cow salts are working?</span>
+                        <span>How is the effect of anionic salts checked?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By urine pH a few days before calving. Your vet names the target.</p>
+                        <p>By measuring urine pH before calving. Your vet sets the target range and the sampling time.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can every cow have a dose to be safe?</span>
+                        <span>Should every cow receive a dose as a precaution?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It costs money and helps few. A calcium liquid supplier in Riga should go by the vet's risk list.</p>
+                        <p>Usually not. A calcium liquid supplier in Riga should follow the risk list prepared by your vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which pack for eighty cows?</span>
+                        <span>Which pack suits a herd of eighty cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Count the ones at risk, two doses each. Contact us as a calcium liquid exporter in Riga for bottles.</p>
+                        <p>Count only the cows at risk and multiply by the label dose. Contact us as a calcium liquid exporter in Riga with that number.</p>
                     </div>
                 </div>
             </div>
@@ -322,31 +322,31 @@
       "name": "What happens if a bottle freezes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It may separate or burst. Do not use it until the label or we have confirmed it is all right."
+        "text": "The liquid may separate or the pack may be damaged. Do not use it until its condition has been confirmed."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I know if dry-cow salts are working?",
+      "name": "How is the effect of anionic salts checked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By urine pH a few days before calving. Your vet names the target."
+        "text": "By measuring urine pH before calving. Your vet sets the target range and the sampling time."
       }
     },
     {
       "@type": "Question",
-      "name": "Can every cow have a dose to be safe?",
+      "name": "Should every cow receive a dose as a precaution?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It costs money and helps few. A calcium liquid supplier in Riga should go by the vet's risk list."
+        "text": "Usually not. A calcium liquid supplier in Riga should follow the risk list prepared by your vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Which pack for eighty cows?",
+      "name": "Which pack suits a herd of eighty cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Count the ones at risk, two doses each. Contact us as a calcium liquid exporter in Riga for bottles."
+        "text": "Count only the cows at risk and multiply by the label dose. Contact us as a calcium liquid exporter in Riga with that number."
       }
     }
   ]

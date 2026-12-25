@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Armenia | Varah Healthcare";
-  $description = "Calcium liquid from India for Armenia dairy farms, egg farms, vets, dealers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Armenia dairy farms, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Armenia,Calcium Liquid supplier in Armenia,Calcium Liquid exporter in Armenia,Third party manufacturing of calcium liquid in Armenia,Private label calcium liquid in Armenia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Armenia</h1>
-                    <p class="vpro-product-subtitle">On a Windy Plateau Stand Two Hundred Old Stones, and Some Have a Hole Drilled Through Them as Big as an Eye, on One Morning of the Year, They Say, the Sun Comes Up Exactly in It</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for At-Risk Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>At half past four you're standing there in a blanket with your cheek against cold basalt. On the day before there's only gray in the hole. On the day after it's beside it. An old woman's brought tomatoes and salt. There, she says, and nudges you. For about a minute. Whoever's looking at a phone's got a photo of a stone. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Armenia, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Many Armenian cows calve between January and April, often in cold barns some distance from a clinic. Knowing the expected date and the level of risk helps the farmer to be present at the right time. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Armenia, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Cheek against the stone</li>
+                            <li><i class="fas fa-check"></i> Supplied in sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Plateau at Half Past Four</h2>
-                    <p class="vpro-science-desc">There!</p>
+                    <h2 class="vpro-science-title">Timing Around Calving</h2>
+                    <p class="vpro-science-desc">The same product can be useful, useless or dangerous.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Day Before</h3>
-                                <p>Dry. Calcium now only spoils your view.</p>
+                                <h3>Before Calving</h3>
+                                <p>Extra calcium is usually unsuitable. Low-calcium hay and magnesium matter more.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Minute</h3>
-                                <p>She's calved, she's up, she swallows.</p>
+                                <h3>Just After Calving</h3>
+                                <p>An at-risk cow that stands and swallows may receive an oral dose.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Day After</h3>
-                                <p>Beside it. If she's down ring the vet.</p>
+                                <h3>When She Is Down</h3>
+                                <p>Give nothing by mouth. Keep her propped up and call the vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Reckon,<br>Look, Give</h2>
+      <h2>Prepare for<br>the Due Date</h2>
       <p>
-        With a blanket.
+        A calendar is the first tool for prevention.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Reckon</h3>
+        <h3>Step 1: Calculate</h3>
         <p>
-          Work out the calving date from service.
+          Add about 283 days to the date of service.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Select</h3>
         <p>
-          Be there when it's due, day and night.
+          Ask the vet which cows belong to the risk group.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Give</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          One dose then, the next one by the label.
+          Check standing, appetite and ear temperature for two days.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Morning Is It?</h2>
-                <p>Two hundred and eighty-three days from the bull or the straw, give or take a week. Whoever's written that down knows when to stand there with a blanket. A calcium liquid manufacturer in Armenia's market finds many barns where nobody has.</p>
-                <p>In the three weeks before: mountain hay, that's got little calcium, a bit of straw. Not the lucerne from the plain, magnesium beside it. No bottle. Her bones have to get used to giving something.</p>
-                <p>Then the hole in the stone. Which cows? Older than three calves, eighteen litres and up, fat, or she went down last year. The vet says which. She's standing, she's swallowing, one dose, slowly, with her head level. One more by the label. A Caucasian brown with ten litres will manage by herself.</p>
-                <p>If she's lying with her head on her flank, cold, no reaction, then the sun's gone past. A vet, a drip, a blanket on her, straw behind her.</p>
-                <p>With hens the sun comes up every evening: coarse shell grit or limestone then. The liquid for a few hot days with cracks, if the label mentions hens.</p>
-                <p>Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg. In both of them D3, B12, phosphorus, and Shatavari and Jivanti, two herbs that the importer has checked against the lists.</p>
-                <p>There! No, that was a cow with a lamp. The uncle's been standing with his eye to the hole since the ninth. He's got eleven bottles, he's been pouring one in per sunrise, in the cow, that's the aunt in a brown spotted sheet. Gray, he reports. The grandmother's got a calendar, it's got flour on it. When was she with the bull? The girl counts with her finger, over three pages. On the twenty-second, she says. Then he can go to bed. On the twenty-first they carry out blankets, tomatoes, salt. At twenty to five there's a gold thread in the hole. In the straw something sneezes. She's up. Now, says the vet, and only now: one bottle, up to the line. In the evening the second. The uncle slept through it, sitting up, with his cheek on the stone, he's got the pattern on it for a week. An old man had come up there every year with his wife. She could never see it, she was too small, he used to lift her up. Now he came alone. There was a girl beside him, seven maybe, she was standing on tiptoe. Her father was looking for his glasses. The old man bent down. It was already getting light. May I? he asked.</p>
-                <p>On the days before: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has a minute. Is there a date on your calendar?</p>
+                <h2>Calcium Support in Mountain and Valley Herds</h2>
+                <p>Service dates are missing in many small herds, so calving comes as a surprise. A calcium liquid manufacturer in Armenia's market should recommend a simple record before any product. Pregnancy lasts about 283 days, give or take a week. With that date on the barn wall, the farmer can adjust the diet and arrange help.</p>
+                <p>The final three weeks before calving prepare the cow for sudden calcium demand. Mountain grass hay often contains less calcium and potassium than lucerne, which makes it a better basis for this period. A forage test gives certainty. Magnesium also has to be sufficient, because the cow needs it to release calcium from bone.</p>
+                <p>Risk differs from animal to animal. Older cows, heavy milkers, overfat cows and those with milk fever in the past are the usual candidates. A young mountain cow giving ten litres will generally manage without a dose. Selecting animals saves money and avoids unnecessary drenching.</p>
+                <p>Oral calcium should be given slowly to a standing cow, with her head level and time to swallow. Follow the label for a second dose. An animal that lies with her head turned to her flank, feels cold or responds poorly may choke on the liquid. She needs a veterinarian and usually an injection given with care.</p>
+                <p>Egg farms use calcium in another way. Hens build the shell mostly at night, so coarse limestone or shell grit in the afternoon forms the base. Cracked eggs may also result from age, heat, disease or rough handling. The liquid can be considered for a few days if the label includes laying hens.</p>
+                <p>Calcium Gold supplies 6000 mg of calcium per 100 ml and Calcium Xtrapower supplies 3000 mg. Each formula also contains vitamin D3, B12, phosphorus and the herbs Shatavari and Jivanti. The importer has to check whether the two herbs and all claims are acceptable under the applicable rules.</p>
+                <p>Dry cow and lactation feeding are explained further under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, and layers under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. As part of that wider plan, calcium liquid gives support during a short and well-defined period.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Armenia</h2>
-                <p>Service date, which calf, litres, hay or lucerne: a calcium liquid supplier in Armenia looks through the hole with those. For hens age, grit.</p>
-                <p>Inseminators could write the date on the barn door. Calcium liquid would be ready then, for two out of ten.</p>
-                <p>Frost-free, dark, shut.</p>
-                <p>On the same plateau:</p>
+                <p>Please give the number of calvings, main dry cow feed and earlier milk fever cases. A calcium liquid supplier in Armenia can estimate the quantity from the cows at risk instead of the whole herd.</p>
+                <p>Inseminators already record service dates and could remind owners before calving. Calcium liquid would then be in the barn when needed and not bought in a hurry.</p>
+                <p>Protect containers from frost and direct sunlight.</p>
+                <p>Products used alongside calcium:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Clinics might set up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Clinics can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Armenia</h2>
-                <p>At twenty below on a pass every bottle bursts. If you need a calcium liquid exporter in Armenia, have it come between May and October, for the calving from January on.</p>
-                <p>Once a year: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Gray? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Water-based liquids can freeze on mountain roads, so delivery between late spring and autumn is the safer plan. A company searching for a calcium liquid exporter in Armenia should agree the transport season, carton strength and leak test in advance.</p>
+                <p>More on packing is available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Share your calving months: <a href="../contact-us.php" title="Contact Us">send a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I work out the calving date?</span>
+                        <span>How is the calving date calculated?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 283 days from service. Write it down at once, and be ready a week before and after.</p>
+                        <p>Add about 283 days to the service date. Be ready from one week before, since cows can calve early or late.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is mountain hay good before calving?</span>
+                        <span>Is mountain hay suitable before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly better than lucerne, it's got less calcium and potassium. A test makes it certain.</p>
+                        <p>It is often better than lucerne because it contains less calcium and potassium. A forage test confirms this.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's lying there and doesn't react. What now?</span>
+                        <span>What should I do if a cow is lying down and cold?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A vet at once. A calcium liquid supplier in Armenia has to tell you to give nothing by mouth.</p>
+                        <p>Call a vet at once. A calcium liquid supplier in Armenia must warn you not to pour anything into her mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which pack sizes are offered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Armenia.</p>
+                        <p>The range runs from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Armenia for current specifications.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I work out the calving date?",
+      "name": "How is the calving date calculated?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 283 days from service. Write it down at once, and be ready a week before and after."
+        "text": "Add about 283 days to the service date. Be ready from one week before, since cows can calve early or late."
       }
     },
     {
       "@type": "Question",
-      "name": "Is mountain hay good before calving?",
+      "name": "Is mountain hay suitable before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly better than lucerne, it's got less calcium and potassium. A test makes it certain."
+        "text": "It is often better than lucerne because it contains less calcium and potassium. A forage test confirms this."
       }
     },
     {
       "@type": "Question",
-      "name": "She's lying there and doesn't react. What now?",
+      "name": "What should I do if a cow is lying down and cold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A vet at once. A calcium liquid supplier in Armenia has to tell you to give nothing by mouth."
+        "text": "Call a vet at once. A calcium liquid supplier in Armenia must warn you not to pour anything into her mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which pack sizes are offered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Armenia."
+        "text": "The range runs from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Armenia for current specifications."
       }
     }
   ]

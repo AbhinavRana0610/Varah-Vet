@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Manila | Varah";
-  $description = "Livestock feed supplement range from India for Manila cattle, goat and sheep keepers, feedlots, shops, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for Manila dealers, feedlots, cattle, goat and sheep farms from Varah Healthcare, India: rumen, bloat and iron care.";
   $keyword = "Livestock Feed Supplements manufacturer in Manila,Livestock Feed Supplements supplier in Manila,Livestock Feed Supplements exporter in Manila,Third party manufacturing of livestock feed supplements in Manila,Private label livestock feed supplements in Manila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Manila</h1>
-                    <p class="vpro-product-subtitle">When Someone Moved House the Neighbours Picked It Up and Carried It</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Backyard and Commercial Ruminants</p>
 
                     <div class="vpro-product-features">
-                        <p>A hut of bamboo and palm leaves, two long poles underneath, and twenty men lift. One walks in front and calls the step. The grandmother's still sitting inside. In the evening the house stands across the rice field, and there's a pot of food for everybody. For cattle, goat and sheep keepers, feedlots, farm shops, vets and importers that need a livestock feed supplement manufacturer in Manila, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Cattle, goats and sheep in the Philippines may graze under coconuts, feed on crop residues or be finished in commercial yards. Their needs change again between the dry season and months of heavy rain. For backyard raisers, feedlots, dealers and importers that need a livestock feed supplement manufacturer in Manila, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For backyard cattle, feedlots, goats and sheep</li>
                             <li><i class="fas fa-check"></i> For napier, corn stover, rice straw, leaves and copra</li>
                             <li><i class="fas fa-check"></i> For the wet season, dry season, transport and new feed</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> Species confirmed before a dose is given</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Bamboo Pole</h2>
-                    <p class="vpro-science-desc">One, two, lift.</p>
+                    <h2 class="vpro-science-title">Feeding Challenges Through the Year</h2>
+                    <p class="vpro-science-desc">Plan the next season while feed is still available.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Twenty Shoulders</h3>
-                                <p>Feed, water, shade, care.</p>
+                                <h3>Dry Months</h3>
+                                <p>Grass becomes scarce and fibrous, so protein is often the first shortage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Caller</h3>
-                                <p>Someone who sets the step.</p>
+                                <h3>Rainy Months</h3>
+                                <p>Lush grass holds much water, and wet ground carries more parasites.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>One More</h3>
-                                <p>A supplement under the pole.</p>
+                                <h3>Finishing Period</h3>
+                                <p>Energy feed must rise slowly to protect the rumen.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lift,<br>Step, Set Down</h2>
+      <h2>Start With<br>the Basic Ration</h2>
       <p>
-        Grandma, hold on tight.
+        A supplement comes after these checks.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lift</h3>
+        <h3>Step 1: Fill</h3>
         <p>
-          Get everyone under it first.
+          Provide enough clean roughage for every animal.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Step</h3>
+        <h3>Step 2: Balance</h3>
         <p>
-          Slowly, all at one pace.
+          Add protein, energy and minerals according to the feed used.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Set Down</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Gently, on dry ground.
+          Watch dung, appetite and weight, then correct the plan.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Are Under the Pole?</h2>
-                <p>One man can't carry a house, not even a strong one. One product can't carry a goat through the rainy season. A livestock feed supplement manufacturer in Manila's market offers the twenty-first shoulder. It's welcome, as long as the other twenty are there: raised slatted floor, cut and wilted feed, clean water, few animals per pen, hooves trimmed, dung tested.</p>
-                <p>In the wet months grass is mostly water, and larvae climb up it with the dew. Cut it late in the morning, higher up, and hang it in a rack. Leaves of madre de cacao and ipil-ipil bring protein, in a mix and not alone.</p>
-                <p>In the dry season there's straw and stover. With leaves or copra added a rumen makes something of that, by itself nothing. Yeast and herbs can support the change over some days.</p>
-                <p>Feedlot cattle come by ship and lorry, tired and thirsty. Rest, water, hay, and concentrate raised over two to three weeks.</p>
-                <p>Haemorrhagic septicaemia before the rains: vaccinate. Swollen left flank and gasping: vet. The 100 ml bottle's for mild bloat by its label. Copper's checked for sheep. Pigs aren't on it.</p>
-                <p>Carry a house. The table'll do, with a chair on it and the smallest on the chair, who's grandmother and has a pot in her lap. Round about, everyone puts a hand under the edge, and whoever does says what they are. Water! Slatted floor! Leaves! Vaccine! Father says: straw. Lift. It's going up on one side only, grandmother's screaming, the pot's tipping. Set it down! What's missing over there? Between Vaccine and Straw there's a gap, two metres wide. Who's supposed to be standing there? Everybody thinks. Dung test, says somebody, we were going to do that in July. A chair's put there to help, no, a chair doesn't carry. The neighbour's called, he's standing at the fence watching anyway. He's dung test now. And now lift! Straight up. And who's calling the step? Everybody's shouting. Quiet, one only, the aunt with the voice. Left. Right. Across the yard, round the well, as far as the goat pen. When they set it down grandmother's still got all the soup in the pot. And the bottle from the shop? It was allowed to join in at the last bend, when they changed direction, that's the change from grass to straw, with one hand, for ten steps. Then it said goodbye. In the old days no one was paid for carrying a house. There was food, and everyone knew: next time it'll be mine.</p>
-                <p>Grams are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, patients at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milkers at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement lends a hand for ten steps. Where's the gap?</p>
+                <h2>Better Use of Grass, Crop Residues and Finishing Feeds</h2>
+                <p>A tethered cow may look full after eating mature roadside grass and still receive too little protein. A livestock feed supplement manufacturer in Manila's market should explain this difference. Leaves from suitable legumes, copra meal or another protein source may improve the use of poor grass. A rumen product can support the change but cannot provide the missing kilos of feed.</p>
+                <p>Corn stover and rice straw are valuable when stored dry. Remove mouldy layers, chop long material and offer better leaves beside it. Urea treatment needs trained supervision because a measuring error can be fatal. Farms should not copy a mixture from a neighbour without knowing the amounts, treatment time and class of animal for which it was made.</p>
+                <p>Ipil-ipil, known elsewhere as leucaena, contains useful protein and the compound mimosine. Introduce it gradually and keep it as only part of the diet. Goats may tolerate it better after their rumen has adapted, yet problems can still occur. Loss of hair, saliva from the mouth or poor appetite means that feeding should be reviewed.</p>
+                <p>Goats and sheep suffer when muddy pens combine with short, contaminated grazing. Raise the sleeping area, keep feed in racks and avoid moving animals onto wet pasture early in the morning. Sheep also need a copper check before mineral use. Iron may help an anaemic animal once worms or other causes have been treated.</p>
+                <p>Feedlot cattle need time to settle after transport. Start them on roughage and water, separate sick arrivals and increase energy feed over two to three weeks. Corn, cassava and rice bran can upset the rumen if they rise too quickly. A shared trough must be long enough for quiet animals to eat beside dominant ones.</p>
+                <p>Bloat has more than one cause. An animal may have eaten wet legumes, swallowed an object or received too much rapidly fermented feed. With veterinary advice, the 100 ml bloat item may assist a mild case. Tight swelling and laboured breathing need urgent treatment, and waiting for a feed product to work can cost the animal its life.</p>
+                <p>Read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily minerals, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for calf support. A livestock feed supplement can be useful during transport or a planned ration change. The label must fit the species, and the course should finish once feeding has become steady.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Manila</h2>
-                <p>Say who's already carrying at your place, and where it's tilting: a livestock feed supplement supplier in Manila hears from that what the matter is. Then species, number and month.</p>
-                <p>Backyard keepers buy for three goats, feedlots for a thousand head. A livestock feed supplement needs a sachet for the one and a sack for the other.</p>
-                <p>Shops ask after floor and dung test before they reach for the shelf.</p>
-                <p>More shoulders:</p>
+                <p>Let us know the number of animals, body weight, present feed and planned change. A livestock feed supplement supplier in Manila can use this information to separate a backyard pack from a feedlot requirement.</p>
+                <p>Carabao owners should ask for written confirmation of the species. A livestock feed supplement designed for cattle is not automatically labelled for every large ruminant.</p>
+                <p>Keep products and feed above floor level when heavy rain is expected.</p>
+                <p>Useful items for grazing and finishing:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, goat and sheep minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Goat raisers' groups may like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack with their own name</a>.</p>
+                <p>Mills and dealers can prepare <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">ruminant packs with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Manila</h2>
-                <p>Micro-organisms, herbs, species and registration are the importer's to clear. If you need a livestock feed supplement exporter in Manila, order in March for June.</p>
-                <p>On the other side of the field's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did the soup stay in? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Products with yeast, enzymes, minerals and herbs should be reviewed according to every active part. If you need a livestock feed supplement exporter in Manila, share your importer's data form before requesting a final label.</p>
+                <p>Packing for the route is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Farm groups can <a href="../contact-us.php" title="Contact Us">send their ration and head count</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Slatted floor off the ground, cut feed in a rack, clean water, dung tests and few animals per pen.</p>
+                        <p>Provide a raised slatted floor, cut feed in racks, clean water and enough space, and test dung regularly for worms.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In a mixture yes, as the only feed not, because of mimosine. Increase it slowly.</p>
+                        <p>It can form part of a mixed diet when introduced slowly. It should not be the only feed, because it contains mimosine.</p>
                     </div>
                 </div>
 
@@ -316,7 +316,7 @@
       "name": "How do I keep goats healthy in the rainy season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Slatted floor off the ground, cut feed in a rack, clean water, dung tests and few animals per pen."
+        "text": "Provide a raised slatted floor, cut feed in racks, clean water and enough space, and test dung regularly for worms."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "Is ipil-ipil safe for goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In a mixture yes, as the only feed not, because of mimosine. Increase it slowly."
+        "text": "It can form part of a mixed diet when introduced slowly. It should not be the only feed, because it contains mimosine."
       }
     },
     {

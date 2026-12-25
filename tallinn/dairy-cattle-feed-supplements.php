@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements in Tallinn | Varah";
-  $description = "Dairy cattle feed supplements supplier in Tallinn: Varah Healthcare, India, offers energy, calcium and udder items for dairies, co-ops and importers.";
+  $description = "Dairy cattle feed supplements supplier in Tallinn: Varah Healthcare, India, offers energy, calcium, udder and breeding products for dairy herds.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Tallinn,Dairy Cattle Feed Supplements supplier in Tallinn,Dairy Cattle Feed Supplements exporter in Tallinn,Third party manufacturing of dairy cattle feed supplements in Tallinn,Private label dairy cattle feed supplements in Tallinn";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Tallinn</h1>
-                    <p class="vpro-product-subtitle">Every Few Years Thirty Thousand People Stand Under One Shell and Sing Together, and the Hard Part Isn't the Singing, It's the Breathing</p>
+                    <p class="vpro-product-subtitle">Transition, Energy, Udder and Fertility Products for Large and Family Dairy Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>Grandmothers in striped skirts, boys with grass stains, a whole field in front of them. The conductor's as small as a thumb up there. He lifts one hand. Quite silent. And then you hear it: thirty thousand people breathing in. The note comes after that by itself. If everybody took a breath at the end of the line there'd be a hole. So neighbours agree: you now, me then. For dairies, co-ops, cheese makers, vets and importers that need a dairy cattle feed supplements manufacturer in Tallinn, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Milk yields per cow in Estonia are among the highest in Europe, and most cows live in loose-housing barns with mixed rations. At this level, rest, intake and timing matter as much as nutrients. For dairy units, co-operatives, vets and importers that need a dairy cattle feed supplements manufacturer in Tallinn, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For large dairies, family herds, co-ops and cheese makers</li>
+                            <li><i class="fas fa-check"></i> For large dairies, family herds, co-operatives and vets</li>
                             <li><i class="fas fa-check"></i> For grass silage, clover, maize silage, barley and rapeseed cake</li>
-                            <li><i class="fas fa-check"></i> For transition, breeding, solids, housing and dry cows</li>
-                            <li><i class="fas fa-check"></i> Breathe in turn, then there's no hole</li>
+                            <li><i class="fas fa-check"></i> For transition, breeding, peak yield and dry cows</li>
+                            <li><i class="fas fa-check"></i> Product use tied to a stage of lactation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Slope in Front of the Shell</h2>
-                    <p class="vpro-science-desc">Now breathe.</p>
+                    <h2 class="vpro-science-title">What Limits a High-Yielding Cow</h2>
+                    <p class="vpro-science-desc">Nutrition is only one of the three.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Conductor</h3>
-                                <p>One plan for feed, milking and calving.</p>
+                                <h3>Lying Time</h3>
+                                <p>Cows need about twelve hours of rest a day in dry, comfortable cubicles.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Breath</h3>
-                                <p>Rest. Twelve hours' lying down a day.</p>
+                                <h3>Feed Access</h3>
+                                <p>Fresh feed and free trough space should be available day and night.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hole</h3>
-                                <p>All in one week: calving, silage, staff.</p>
+                                <h3>Workload Peaks</h3>
+                                <p>Calvings, a new silage clamp and staff changes should not coincide.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tune,<br>Breathe, Sing</h2>
+      <h2>Organise the<br>Transition Period</h2>
       <p>
-        You now, me then.
+        Six weeks around calving deserve their own plan.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tune</h3>
+        <h3>Step 1: Dry Off</h3>
         <p>
-          Bring silage, grain and hours together.
+          Aim for a moderate body condition that remains stable until calving.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Breathe</h3>
+        <h3>Step 2: Close Up</h3>
         <p>
-          Spread calvings, changes and free days.
+          Use a separate low-potassium ration during the last three weeks.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sing</h3>
+        <h3>Step 3: Fresh Pen</h3>
         <p>
-          Let the milk come as one long note.
+          Check temperature, appetite and ketones during the first days in milk.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Breathing When?</h2>
-                <p>Yields here are among the highest in Europe, and the cows are singing at the top of their voices. A dairy cattle feed supplements manufacturer in Tallinn's market listens for the breathing. Do they lie down for twelve hours? Is there a cubicle for each, a place at the trough? Or are they standing in the queue for milking for four hours? You can't pour that back in from a tin.</p>
-                <p>Silage tested by clamp. If the clamp changes a week of mixing, half and half. Not in the week in which twenty calve, and not when the feeder's on holiday.</p>
-                <p>The dry cow has her own part: straw in it, little potassium, not too fat. In the first three weeks after calving look at her every day, temperature, rumen, ketone strip. There protected fat or an energy drink may have a place, on the nutritionist's word, if the ration carries it.</p>
-                <p>In November it gets dark at half past three: light over the trough, sixteen hours.</p>
-                <p>Udder: beds, dip, culture. Antibiotics by the vet. Ours is a feed.</p>
-                <p>One, two. In the barn there are thirty in a row, that's to say twelve buckets, a hen, and the family. The uncle's conducting with a leek. LOUDER! They sing. All of them breathe in at the same place, and there it is, the hole, quite silent, you can hear a drop fall. That was the second week of November, says the vet: eleven calves, new clamp, and the milker had flu. The grandmother pulls the leek out of his hand. The girl's drawing on the wall: these three calve now, those later on. The clamp's changed on the tenth, not the first. And you, she says to the nephew, breathe when the aunt's singing. They try it. Aaaah. It goes on. It goes on and on, the uncle's waiting for the hole with his hand up, it doesn't come. For those that calved this week there's something in the trough to help their breath, for eight weeks, by the label, the others sing without. They could go on till evening. They do. An old alto had stood in the same row since she was a girl. That summer she no longer had the voice for it. She went all the same, in her striped skirt, opened her mouth at the right places, and breathed when it was her turn. Her neighbour noticed after the third song. She didn't say anything. She just came a bit closer, and left the next breath to her.</p>
-                <p>In every bar: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. New clamp: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements help with the breath for eight weeks. Where's your hole?</p>
+                <h2>Working With High-Yielding Estonian Herds</h2>
+                <p>A cow that spends several hours waiting to be milked loses time for eating and lying down. A dairy cattle feed supplements manufacturer in Tallinn's market should ask about this before suggesting an energy product. Cubicle numbers, bedding, trough space and milking time are easy to check, and improving one of them may raise intake without any new ingredient.</p>
+                <p>Large farms often store silage in several clamps with different feed values. Test each clamp separately and mix the old and new material for at least two weeks when changing over. Avoid the move during a busy calving period. Milk fat, rumination data and dung consistency show whether cows are coping with the new ration.</p>
+                <p>Fresh cows deserve daily attention for about three weeks. Temperature, rumen fill, discharge and a ketone test can reveal problems early. Protected fat or a glucose source may be useful for selected cows if the nutritionist agrees. Feeding extra fat to the entire herd can lower intake and cover up weak forage.</p>
+                <p>Dry cows should not receive the leftovers of the milking group. Lower-potassium forage, straw, measured energy and sufficient magnesium help the cow to prepare for calving. Some herds use anionic salts with regular urine checks. This needs a calculated ration and an adviser who follows the results.</p>
+                <p>Fertility records must be read together with health records. Lameness, retained membranes, uterine infection and weight loss all delay the next pregnancy. Our uterine and breeding products provide nutritional support only. The udder product follows the same rule, and it does not treat mastitis. Bacterial culture and veterinary advice decide on medicine.</p>
+                <p>Short winter days affect both cows and people. Even lighting for around sixteen hours, followed by a dark period, is used in many dairy barns. Good light at the trough also helps staff to notice cows that eat slowly. Keep cleaning and lighting routines in the same written plan as the ration.</p>
+                <p>Daily mineral supply is covered at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, oral calcium at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and clamp changes at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be scheduled by stage, with a first day, a last day and one person who reviews the figures.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to high-yielding housed herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Tallinn</h2>
-                <p>The calving calendar, clamps, hours lying down: a dairy cattle feed supplements supplier in Tallinn looks for the hole in those. Then litres, fat, protein.</p>
-                <p>Co-ops with thirty farms could draw up one calendar for deliveries. Dairy cattle feed supplements would come before the week in question, not after.</p>
-                <p>Dry and frost-free.</p>
-                <p>In the same choir:</p>
+                <p>Useful details are cow numbers, calvings per month, clamp analyses and the health problems recorded most often. A dairy cattle feed supplements supplier in Tallinn can match these with a transition, udder or breeding product.</p>
+                <p>A co-operative may supply dozens of farms with different calving patterns. Dairy cattle feed supplements can then be ordered by calendar, so that stock arrives before the period of highest use.</p>
+                <p>Store powders dry and keep liquids above freezing point.</p>
+                <p>Next steps in the dairy plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might strike up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a song of their own</a>.</p>
+                <p>Dairies and co-operatives may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded dairy range</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Tallinn</h2>
-                <p>For fat, glycerine, plants and udder claims the Union's got rules, and the importer's got the job of reading them. If you need a dairy cattle feed supplements exporter in Tallinn, ask for composition sheets first and prices second.</p>
-                <p>Next verse: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>And breathe? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Glycerine, fats, herbs and udder-related claims are examined under Union feed law by the importer. If you need a dairy cattle feed supplements exporter in Tallinn, request composition sheets first and compare prices after the legal check.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a> for documents and packing.</p>
+                <p>How is your transition group fed today? <a href="../contact-us.php" title="Contact Us">Share the ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -262,37 +262,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About twelve hours a day. Count at night, and look at beds and queueing time.</p>
+                        <p>About twelve hours a day. Check cubicles at night and measure how long cows wait for milking.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I change the silage clamp?</span>
+                        <span>When should a new silage clamp be opened?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In a quiet week, mixing for about seven days, not during a lot of calvings.</p>
+                        <p>Choose a quiet period with few calvings, and mix old and new silage for at least two weeks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a high yield always need added fat?</span>
+                        <span>Does a high yield always require added fat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A dairy cattle feed supplements supplier in Tallinn should first look at intake and silage.</p>
+                        <p>No. A dairy cattle feed supplements supplier in Tallinn should first review feed intake and silage quality.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you deliver by calendar?</span>
+                        <span>Can deliveries follow our calving calendar?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We can plan orders ahead with your importer. Contact us as a dairy cattle feed supplements exporter in Tallinn.</p>
+                        <p>Orders can be planned ahead with your importer. Contact us as a dairy cattle feed supplements exporter in Tallinn with the dates.</p>
                     </div>
                 </div>
             </div>
@@ -310,31 +310,31 @@
       "name": "How long should cows lie down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About twelve hours a day. Count at night, and look at beds and queueing time."
+        "text": "About twelve hours a day. Check cubicles at night and measure how long cows wait for milking."
       }
     },
     {
       "@type": "Question",
-      "name": "When do I change the silage clamp?",
+      "name": "When should a new silage clamp be opened?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In a quiet week, mixing for about seven days, not during a lot of calvings."
+        "text": "Choose a quiet period with few calvings, and mix old and new silage for at least two weeks."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a high yield always need added fat?",
+      "name": "Does a high yield always require added fat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A dairy cattle feed supplements supplier in Tallinn should first look at intake and silage."
+        "text": "No. A dairy cattle feed supplements supplier in Tallinn should first review feed intake and silage quality."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you deliver by calendar?",
+      "name": "Can deliveries follow our calving calendar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We can plan orders ahead with your importer. Contact us as a dairy cattle feed supplements exporter in Tallinn."
+        "text": "Orders can be planned ahead with your importer. Contact us as a dairy cattle feed supplements exporter in Tallinn with the dates."
       }
     }
   ]

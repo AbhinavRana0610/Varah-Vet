@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Addis Ababa | Varah Healthcare";
-  $description = "Mineral mixture from India for Addis Ababa dairy cows, cattle, goats and checked sheep from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
+  $description = "Mineral mixture from India for Addis Ababa dairies, fatteners, cattle, sheep and goat farms. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Addis Ababa,Mineral Mixture supplier in Addis Ababa,Mineral Mixture exporter in Addis Ababa,Third party manufacturing of mineral mixture in Addis Ababa,Private label mineral mixture in Addis Ababa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Addis Ababa</h1>
-                    <p class="vpro-product-subtitle">Salt Came by Camel. Zinc Did Not.</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins to Balance Straw, Hay, Bran and Oilseed Cake</p>
 
                     <div class="vpro-product-features">
-                        <p>For centuries bars of salt were cut in the burning Danakil and carried up to the highlands by camel, and in places they were used as money. Cattle have always been in favour of that currency. For dairies, fatteners, herders, dealers and importers that need a mineral mixture manufacturer in Addis Ababa, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Natural salt and mineral licks have long been part of Ethiopian livestock keeping. They supply sodium, yet diets based on teff straw, hay and bran can still be short of calcium, zinc or available phosphorus. For dairies, fatteners, herders, dealers and importers that need a mineral mixture manufacturer in Addis Ababa, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dairy cows, oxen, beef cattle, goats and calves</li>
                             <li><i class="fas fa-check"></i> For teff straw, hay, bran and oilcake rations</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> For sheep once copper has been checked</li>
+                            <li><i class="fas fa-check"></i> Sheep only after total copper intake has been checked</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">A Short History of the Salt Bar</h2>
-                    <p class="vpro-science-desc">As told by an ox.</p>
+                    <h2 class="vpro-science-title">Mineral Balance of Local Feeds</h2>
+                    <p class="vpro-science-desc">The right dose depends on the full ration.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>It Was Tasty</h3>
-                                <p>No argument there.</p>
+                                <h3>Teff Straw</h3>
+                                <p>Provides fibre, but few minerals in a form that meets production needs.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>It Was Money</h3>
-                                <p>He would have licked the savings.</p>
+                                <h3>Bran and Noug Cake</h3>
+                                <p>Rich in phosphorus and low in calcium, so balance is important.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>It Was Only Salt</h3>
-                                <p>And that was the gap in the story.</p>
+                                <h3>Salt Bars</h3>
+                                <p>Supply sodium and chloride and cannot replace a complete mineral.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Keep the Salt,<br>Add the Rest, Weigh Both</h2>
+      <h2>List, Balance<br>and Feed Daily</h2>
       <p>
-        History need not be thrown out.
+        Accuracy matters more than a large dose.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Keep the Salt</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Sodium is needed too.
+          Write down every feed, salt source and premix.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Add the Rest</h3>
+        <h3>Step 2: Balance</h3>
         <p>
-          Calcium, phosphorus, trace minerals.
+          Ask an adviser to compare the total with animal needs.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Weigh Both</h3>
+        <h3>Step 3: Feed Daily</h3>
         <p>
-          By animal, by day, by scale.
+          Mix the measured amount into bran or damp feed.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Salt Alone Leaves Out</h2>
-                <p>Salty soil, salt bars and mineral springs have served herders for ages, and animals walk for days to reach them. A mineral mixture manufacturer in Addis Ababa's market shouldn't sneer at that. It should add the sums. Salt gives sodium. Phosphorus, zinc and calcium in sensible amounts must come from forage, feeds or a measured product, and on straw-based diets there's usually a gap somewhere.</p>
-                <p>Ours holds 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, with vitamins and lactobacillus. General daily guidance is 40 to 50 grams for a cow and 20 to 25 for a goat, sheep or calf. Four dairy cows would use about six kilograms a month. High yielders need a proper ration calculation, and might need something else besides.</p>
-                <p>Wheat bran and noug cake bring phosphorus but little calcium. City cows and fattening bulls fed on much of them can get the balance wrong, and males may develop stones. Have the feeds added up. It costs a cup of coffee, or three.</p>
-                <p>Ploughing oxen are generally thought of only at ploughing time. Then they're thin, with cracked hooves and three hectares ahead of them. Begin with feed and minerals two months before the rains.</p>
-                <p>In parts of the Rift Valley water and soil carry a great deal of fluoride, and that harms teeth and bones. Local offices know the places. In such areas a specialist should choose any mineral, and we'd ask you to send us their limits.</p>
-                <p>Put it on the balance. Traders used to weigh salt against cloth, coffee or gold, so make a pair of scales from a stick, two bowls and a string, and invite the children to trade on the cow's behalf. In one bowl goes what she gives today: a pebble for each litre of milk, one for the calf inside her, one for the ground she ploughed. In the other what she got: hay, straw, bran, water, salt. The bowl on her side goes down with a bump. What's missing? They add a pebble for better hay. Still not level. One for noug cake. Closer. Then somebody weighs fifty grams of mineral powder, a small heap, hardly a handful, and tips it in, and the stick settles. It isn't all of the difference, you'll have to explain, just the last part of it. She's been standing behind them during the whole of the trade, and now she licks up the evidence. The bowl swings up. Tomorrow you have to pay again.</p>
-                <p>Milk is discussed at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, fattening at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Pay in mineral mixture every day, small coin and exact change. Let the salt bar stay. It has seniority.</p>
+                <h2>Using Minerals in Highland and Lowland Herds</h2>
+                <p>City cows and fattening bulls are often fed plenty of wheat bran. A mineral mixture manufacturer in Addis Ababa's market should point out what this means for the ration. Bran already supplies phosphorus, while calcium remains low. An imbalance over a long period can affect bones and milk, and in males it can contribute to urinary stones. An adviser may add limestone or change the share of bran.</p>
+                <p>Grazing animals in the highlands and herds in the lowlands present another picture. Their mineral supply depends on soil, pasture stage and access to salty water or licks. Low phosphorus may show itself through poor appetite, chewing of bones and long calving intervals. Similar signs can come from worms or hunger, so feed and health should be assessed together.</p>
+                <p>The standard product has 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram, plus vitamins and lactobacillus. Adult cattle are generally given 40 to 50 grams daily. Calves, sheep and goats are given 20 to 25 grams. Four adult cows would therefore use about five to six kilograms during a month.</p>
+                <p>Draught oxen should not be forgotten. Feeding them better only when ploughing begins is too late to rebuild condition. Improve forage and minerals about two months earlier, and check feet, yoke fit and parasites. A pair of oxen in good condition can work more steadily, although minerals alone will not provide the energy they need.</p>
+                <p>Some areas of the Rift Valley have high fluoride in groundwater. Long exposure can damage teeth and bones. Farms there should ask the local office about water tests and calculate total intake before choosing any mineral. Buyers can request the available analysis of our product and compare it with the limit set by their adviser.</p>
+                <p>Several animals need extra caution. Sheep should receive the product only after its copper content and all other sources have been checked. Cows close to calving may need a different mineral plan. Poultry and pigs should not be given this mixture. Horses and donkeys require products with directions for their own species.</p>
+                <p>Feeding by stage is explained in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, fattening in <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving support in <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture should fill a calculated gap, and the dose should be reviewed whenever the main feed changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, hay and by-product rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Addis Ababa</h2>
-                <p>Unions could collect a list of feeds in use from each district. A mineral mixture supplier in Addis Ababa needs only that, along with animal numbers, to see where salt stops and the gap begins.</p>
-                <p>Dairies with a compound feed should send its tag as well. Mineral mixture on top of a complete premix might be one coin too many.</p>
-                <p>Order one-kilogram packs for households and larger bags for farms with a dry store.</p>
-                <p>Goods from the same caravan:</p>
+                <p>Unions can collect a list of common feeds from each district. A mineral mixture supplier in Addis Ababa can use it, together with animal numbers, to compare the standard formula with a custom option.</p>
+                <p>Dairies that already buy compound feed should send its label. Mineral mixture on top of a fortified feed may supply more than the animals can use.</p>
+                <p>Keep opened bags folded and tied, and protect them from roof leaks.</p>
+                <p>Pages that explain the full ration:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For city and highland dairies.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For fattening, sheep and goats.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For high yielders at calving, on advice.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with separate minerals.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Unions and dealers may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">mineral packs of their own</a>.</p>
+                <p>Unions can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product in the name of the union</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Addis Ababa</h2>
-                <p>Mineral limits, vitamins, live bacteria and species text all need the importer's confirmation. If you need a mineral mixture exporter in Addis Ababa, add fluoride results where they are known.</p>
-                <p>The caravan's timetable is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What levelled your scales? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Phosphorus source, trace elements, culture and label are examined by the importer. If you need a mineral mixture exporter in Addis Ababa, ask for the current specification and mention any local limit for fluoride or copper.</p>
+                <p>Shipping information continues in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export section</a>.</p>
+                <p>For analysis data and pack choices, <a href="../contact-us.php" title="Contact Us">send an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

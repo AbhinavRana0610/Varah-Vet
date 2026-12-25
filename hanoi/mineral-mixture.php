@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Hanoi | Varah Healthcare";
-  $description = "Mineral mixture from India for Hanoi dealers, dairy, cattle, buffalo and goat farms and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture for Hanoi milk groups, cattle, buffalo and goat farms from Varah Healthcare, India: calcium, phosphorus, zinc, vitamins, 1-20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Hanoi,Mineral Mixture supplier in Hanoi,Mineral Mixture exporter in Hanoi,Third party manufacturing of mineral mixture in Hanoi,Private label mineral mixture in Hanoi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Hanoi</h1>
-                    <p class="vpro-product-subtitle">The Red River Is Red Because It Carries the Mountains Along</p>
+                    <p class="vpro-product-subtitle">A Daily Mineral and Vitamin Source for Forage, Straw and Mixed Winter Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>It brings iron-coloured mud from far upstream and has built the whole delta with it, spoon by spoon, over thousands of years. Behind the dykes the soil is young and rich. On the hills it came from, something is now missing. For dairy, cattle, buffalo and goat farms, dealers and importers that need a mineral mixture manufacturer in Hanoi, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Minerals are needed in small amounts every day, yet the supply from straw, grass and bran is rarely constant. Northern farms notice this most when green feed becomes scarce in winter. For cattle, buffalo, goat and sheep keepers, milk groups, dealers and importers that need a mineral mixture manufacturer in Hanoi, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in packs made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, buffaloes, calves, goats and sheep by label</li>
                             <li><i class="fas fa-check"></i> For rice straw, elephant grass, maize and cassava</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A spoon a day, like the river</li>
+                            <li><i class="fas fa-check"></i> Amount based on the complete ration</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the River Carries</h2>
-                    <p class="vpro-science-desc">Do not drink it.</p>
+                    <h2 class="vpro-science-title">Why Two Farms Need Different Amounts</h2>
+                    <p class="vpro-science-desc">Look beyond the number of animals.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Upstream</h3>
-                                <p>Hill soil, washed and thin.</p>
+                                <h3>Bought Concentrate</h3>
+                                <p>It may already contain calcium, phosphorus, trace elements and vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Midstream</h3>
-                                <p>Feed carted down by truck.</p>
+                                <h3>Home-Grown Forage</h3>
+                                <p>Soil, season and cutting age change its mineral content.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Delta</h3>
-                                <p>Straw, plenty of it, and poor.</p>
+                                <h3>Animal Stage</h3>
+                                <p>Growth, pregnancy and milk production raise some requirements.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Settle,<br>Measure, Repeat</h2>
+      <h2>Make the Dose<br>Easy to Repeat</h2>
       <p>
-        Every single day.
+        A good routine prevents both waste and excess.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Settle</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Know the basic ration.
+          Weigh the daily amount once and mark a dry cup.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          40 to 50 g for an adult.
+          Blend it with a small portion of feed before adding the rest.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Repeat</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Tomorrow as well.
+          See that every animal eats its share and note leftovers.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Small Amounts, Every Day</h2>
-                <p>A river does not build a delta in one flood. It takes a small load each day and never forgets. Minerals work in a cow in the same way, and a mineral mixture manufacturer in Hanoi's market would like that sentence printed on the bucket. A heap once a week, when somebody happens to think of it, helps far less than a level measure every morning.</p>
-                <p>Straw from the paddies is short of phosphorus, and much of its mineral content is hard to use. Elephant grass is better when it is young. Bran brings phosphorus but upsets the balance with calcium if there is too much of it. So the ration decides, and nobody can judge it from the colour of the cow.</p>
-                <p>Our mixture has 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. General amounts are 40 to 50 grams a day for adult cattle and buffaloes, and 20 to 25 grams for calves, sheep and goats. The label comes first.</p>
-                <p>Do not add a second mineral on top without comparing the two. Dairy concentrate from a mill often contains one already. For sheep, ask about copper in the entire diet.</p>
-                <p>Signs such as chewing on bones, slow heat or brittle hooves can have a mineral cause, or another one. Let a vet look before you double a dose.</p>
-                <p>Build a delta in the yard. You need a sloping board, a watering can and a bucket of red soil. First empty the entire can over the soil at once, as somebody does who gives minerals on Sundays. Everything rushes down, tears a channel, runs off the board and into the drain. What has stayed? A few pebbles. Now scoop up the soil again, fill the can and let it trickle, a cup at a time, with pauses for conversation. At the foot of the board a small fan begins to grow, layer on layer, flat and even. After a quarter of an hour you could plant rice on it. Have everyone touch both results. Next, go into the shed and check the measuring scoop: how much is in it, weighed on the kitchen scale? People say fifty grams, and the scale says eighty-five, or thirty. Scratch a line at the correct height with a nail. Then divide the bag by the number of animals and by that line, and write on it the date on which it ought to be empty. If it lasts two weeks longer, days were forgotten. If it is finished early, somebody was generous. In either case the river has been irregular. Leave the little delta in the yard until the rain takes it away. By then the date on the bag will have come round, and you will know who has been carrying the spoon.</p>
-                <p>For milk, go on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for the rumen <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture is a spoon and a habit. What date did you write?</p>
+                <h2>Regular Mineral Feeding on Small and Large Farms</h2>
+                <p>The effect of a mineral shortage is usually slow. Growth, coat, fertility or bone strength may decline without a single clear sign. A mineral mixture manufacturer in Hanoi's market should therefore start with the feed and health history. Parasites, cold and too little energy can produce similar changes, so a mineral product should not be chosen from appearance alone.</p>
+                <p>Our listed formula contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with added vitamins and lactobacillus. The general daily range is 40 to 50 grams for an adult cow or similar cattle. Calves, sheep and goats usually receive 20 to 25 grams. Body weight, label directions and other mineral sources may change the final amount.</p>
+                <p>Straw is low in several nutrients and can make up much of the winter ration. Bran adds phosphorus but little calcium, while legume leaves often supply more calcium. The aim is not to add every mineral separately. It is to calculate what the animal receives from all feeds and fill the remaining gap at a safe level.</p>
+                <p>Household farms can mix the measured amount into moist bran or chopped forage. Uneven mixing allows a dominant animal to take most of the product. Tie animals during feeding or give individual portions if needed. Farms with a mixer should add small ingredients through a premix so that the full batch contains an even level.</p>
+                <p>Pregnant dairy cows need a separate discussion before calving. Continuing a high-calcium mineral until the last day may increase milk fever risk. The veterinarian or nutritionist can set the time to stop, reduce or replace it. After calving, the plan changes again as milk output and feed intake rise.</p>
+                <p>Copper deserves special care on farms with sheep. All feed, water and mineral sources count towards the total, and signs of excess may appear late. Do not give this product to poultry or pigs, as it is planned for ruminants. Keep the original pack so that directions and batch details remain available.</p>
+                <p>Milking herds can add stage-based items from <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, while cattle and goats changing feed may need <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A mineral mixture works through correct daily use over time. Review the amount when the concentrate, forage, season or production stage changes, and stop free mixing by handful.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to straw, grass and bran rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Hanoi</h2>
-                <p>Give a mineral mixture supplier in Hanoi the number of adults and young stock, the main roughage and the label of any concentrate you buy.</p>
-                <p>Dealers can sell a marked scoop with each bucket. Mineral mixture given by handful changes with the size of the hand.</p>
-                <p>In the damp season choose small packs and close them the same minute.</p>
-                <p>Downstream:</p>
+                <p>Please send the daily weights of forage and concentrate for one typical animal. A mineral mixture supplier in Hanoi can compare them with the standard formula and discuss whether a custom blend is useful.</p>
+                <p>Dealers serving household farms may prefer smaller packs that are finished sooner. Mineral mixture in a 10 or 20 kg pack may suit farms with several cows.</p>
+                <p>Keep the scoop dry and store the bag away from the wall during damp weather.</p>
+                <p>Combine the ration with the right support:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, buffaloes and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Dairy groups can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bucket with their own name</a>.</p>
+                <p>Milk groups and dealers may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">minerals in their own packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Hanoi</h2>
-                <p>Mineral levels, the live culture, species and label are reviewed by the importer under Vietnamese rules. If you need a mineral mixture exporter in Hanoi, state pack size and yearly tonnage.</p>
-                <p>The river goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Eighty-five or thirty? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A mineral file should state nutrient levels, carriers, vitamins and the lactobacillus used. If you need a mineral mixture exporter in Hanoi, ask the importer about limits for each target species at the beginning.</p>
+                <p>Next, read about <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export documents and packing</a>.</p>
+                <p>To have a ration reviewed, <a href="../contact-us.php" title="Contact Us">share the feed list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Generally 40 to 50 grams, following the label and the rest of the ration. Weigh the scoop once so that you can trust it.</p>
+                        <p>Generally 40 to 50 grams, following the label and the rest of the ration. Weigh the filled scoop once to be sure of the amount.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is meant for ruminants. Contact us as a mineral mixture exporter in Hanoi and we will name separate products to consider.</p>
+                        <p>No, it is meant for ruminants. Contact us as a mineral mixture exporter in Hanoi if you also need separate poultry products.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "How much does a cow need per day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Generally 40 to 50 grams, following the label and the rest of the ration. Weigh the scoop once so that you can trust it."
+        "text": "Generally 40 to 50 grams, following the label and the rest of the ration. Weigh the filled scoop once to be sure of the amount."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "Does it suit poultry or pigs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is meant for ruminants. Contact us as a mineral mixture exporter in Hanoi and we will name separate products to consider."
+        "text": "No, it is meant for ruminants. Contact us as a mineral mixture exporter in Hanoi if you also need separate poultry products."
       }
     }
   ]

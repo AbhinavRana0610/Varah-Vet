@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Australia | Varah Healthcare";
-  $description = "Calcium liquid from India for Australia dairy farms, egg farms, vets, dealers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Australia dairy farms, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Australia,Calcium Liquid supplier in Australia,Calcium Liquid exporter in Australia,Third party manufacturing of calcium liquid in Australia,Private label calcium liquid in Australia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -108,7 +108,7 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Which Fresh Cows Need Attention?</h2>
+                    <h2 class="vpro-science-title">Fresh Cows That Need Attention</h2>
                     <p class="vpro-science-desc">Use age, history and behaviour together.</p>
 
                     <ul class="vpro-science-features">

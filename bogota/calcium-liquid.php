@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Bogotá | Varah Healthcare";
-  $description = "Calcium liquid from India for Bogotá savanna dairies, vets, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower with vitamin D3.";
+  $description = "Calcium liquid from India for Bogotá highland dairies, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Bogota,Calcium Liquid supplier in Bogota,Calcium Liquid exporter in Bogota,Third party manufacturing of calcium liquid in Bogota,Private label calcium liquid in Bogota";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Bogotá</h1>
-                    <p class="vpro-product-subtitle">Ruana On, Lamp Off, Listen</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Calving Cows and Commercial Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>The wool smells of smoke and rain. In the paddock below the eucalyptus something is breathing heavily, and you stand by the fence with your hands under the cloth, waiting for a second, smaller breath. For dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Bogotá, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Highland cows often graze potassium-rich grass right up to calving, which can make calcium balance more difficult. Cold rain and steep ground add to the danger when a weak cow falls. For dairies, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Bogotá, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For older cows and high yielders on a vet's list</li>
-                            <li><i class="fas fa-check"></i> For layers, as far as the label goes</li>
+                            <li><i class="fas fa-check"></i> For older and high-yielding cows on a vet's list</li>
+                            <li><i class="fas fa-check"></i> For laying hens as directed on the label</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, closures suited to altitude</li>
+                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, with closures checked for altitude</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Listening in the Dark</h2>
-                    <p class="vpro-science-desc">Three sounds you should know.</p>
+                    <h2 class="vpro-science-title">Risk Factors in Highland Herds</h2>
+                    <p class="vpro-science-desc">Several small factors can meet on the same day.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>A Deep Hum</h3>
-                                <p>She is talking to him. Lovely.</p>
+                                <h3>Lush Grass</h3>
+                                <p>High potassium may slow the release of calcium from bone.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>A Shake of Wet Ears</h3>
-                                <p>He is there.</p>
+                                <h3>Age and Yield</h3>
+                                <p>Older productive cows face a sudden demand for milk calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Nothing</h3>
-                                <p>Now turn on the lamp and go in.</p>
+                                <h3>Cold and Slopes</h3>
+                                <p>Weak cows lose heat and may slip where help cannot reach them.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stand,<br>Listen, Decide</h2>
+      <h2>Separate, Inspect<br>and Respond</h2>
       <p>
-        The fence is wet.
+        A close-up group makes supervision possible.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stand</h3>
+        <h3>Step 1: Separate</h3>
         <p>
-          At a distance, out of the wind.
+          Move cows to a level, dry paddock before calving.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Inspect</h3>
         <p>
-          For longer than feels right.
+          Check balance, ears, appetite and swallowing after birth.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Decide</h3>
+        <h3>Step 3: Respond</h3>
         <p>
-          Plan, patience or vet.
+          Use the label for suitable cows and call the vet for weak ones.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>High Grass, High Potassium, High Attention</h2>
-                <p>Well-fertilised kikuyu's full of potassium, and that's exactly what makes it hard for a cow to call up calcium from her bones round calving. A calcium liquid manufacturer in Bogotá's market should talk about that before talking about bottles. Dry cows don't belong on the best meadow beside the parlour. Give them a poorer one, with hay and a calculated mineral, and the vet will be called out less at night.</p>
-                <p>Those still at risk are the older ones, the heavy milkers and any with a history. A vet makes a list and determines strength and timing. The product is only given to a standing, attentive cow that swallows normally. Never to one lying flat, swaying, cold or with a kink in her neck. For that one it's lamp on, vet on the phone, cow on her chest and the ruana over her.</p>
-                <p>Low magnesium looks similar and is quicker: staggering, twitching, cramps, on lush grass in cold, wet weather. That's an emergency too. Which of the two it is, the vet knows. A bottle on suspicion wastes minutes.</p>
-                <p>In layer houses calcium comes from coarse lime, with phosphorus, vitamin D3 and healthy hens. If shells are thin, check these first and temperature after. A labelled liquid's possible for a certain time.</p>
-                <p>The figures: Calcium Gold 6000 mg per 100 ml, Calcium Xtrapower 3000 mg. When opening it at altitude, turn the cap slowly, since there may be some pressure under it.</p>
-                <p>Go listening one evening, when nobody's calving. Take everybody who does night duty, put on ruanas, turn the lamps off, and stand along the fence ten paces apart. Five minutes without a word. At first you hear only yourselves: stomachs, a zip. Then the meadow. Chewing, that steady grinding on the left, how many is that? A cough, dry, from further back. Somebody lying down with a groan that sounds like a pensioner in an armchair. Water, running, but there isn't any stream there: the trough valve! After five minutes each of you says what you've heard and where, and then, lamps on, you go and check. The cough was number eleven. The groan was fat Paloma, who's dry, and definitely too round. That goes in the book, as it's precisely the thing that matters in six weeks' time. Do it once a month. In the actual night you'll then know what the paddock normally sounds like, and notice when something's missing. The valve's been repaired, by the way. It had been running since Easter.</p>
-                <p>After that it's <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Hang calcium liquid's key back on the nail. A deep hum. Wet ears. Leave the lamp off.</p>
+                <h2>Calcium Management for Cows at High Altitude</h2>
+                <p>Feeding just before calving should not copy the milking diet. A calcium liquid manufacturer in Bogotá's market needs to make this clear, because young fertilised kikuyu or ryegrass can contain a great deal of potassium. Hay, a less fertilised paddock and calculated magnesium may be safer. The nutritionist should test the forage before changing the mineral programme.</p>
+                <p>Mark cows with earlier milk fever, high yield, several lactations or excess body condition. These animals should calve where staff can reach them quickly. A remote slope is a poor place for a cow that may lose strength during the night. Shelter from cold rain also protects the newborn calf.</p>
+                <p>Oral calcium suits only a conscious cow that stands and swallows normally. Give it in small amounts with her head in a natural position. If the vet advises a repeat dose, note when the first one was given. Coughing, bubbling sounds or liquid running from the nose are reasons to stop immediately. Keep the empty bottle until the record is complete.</p>
+                <p>A cow lying down with cold ears, a dull expression or a bent neck needs a veterinarian. Move her into an upright breastbone position only if this can be done safely. Provide insulation beneath her and protect her from wind. Never pour liquid, sugar or oil into her mouth during the wait.</p>
+                <p>Muscle tremors, excitement and convulsions can occur with low magnesium. Farmers cannot separate this safely from other emergencies by appearance alone. Keep people away from dangerous movements and call for help. The calcium product should not be used as a test to see whether the cow improves.</p>
+                <p>Calcium Gold provides 6000 mg calcium in each 100 ml, compared with 3000 mg in Calcium Xtrapower. Both products contain D3, B12, phosphorus, Shatavari and Jivanti. For hens, first review shell-grade limestone, phosphorus, age, water and disease. Short use is possible only when layers appear on the label.</p>
+                <p>Plan pre-calving nutrition with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and milk production with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Layer owners may read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid belongs near the calving record, where staff can see which cow is eligible and when she was checked.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Bogotá</h2>
-                <p>Dairies should send dry-cow paddock, fertiliser, age groups and cases last year. A calcium liquid supplier in Bogotá may reply first with a question about the meadow.</p>
-                <p>Vets choose one strength for their clients, that prevents mix-ups. Calcium liquid in two strengths on one shelf wants two colours.</p>
-                <p>Tell us the altitude of store and farm so that caps and fill suit.</p>
-                <p>Along the same fence:</p>
+                <p>Give the number of expected calvings, risk cows, altitude and preferred container. A calcium liquid supplier in Bogotá can use these facts to discuss both quantity and suitable closures.</p>
+                <p>Clinics should advise farmers to open bottles slowly after a climb from lower regions. Calcium liquid may be under slight pressure, and careful opening prevents waste.</p>
+                <p>Protect containers from freezing nights and direct daytime sun.</p>
+                <p>Categories to include in calving plans:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For dry and milking cows, as calculated.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Cooperatives can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium bottle with their name</a>.</p>
+                <p>Vets and shops may order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium product under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Bogotá</h2>
-                <p>Class, herbs, strength and species have to be cleared for Colombia first. If you need a calcium liquid exporter in Bogotá, attach the vet's list, without the cows' names, though we'd like to hear them.</p>
-                <p>The next steps are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What did you hear? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Leak performance should be assessed for the sea journey and the final altitude. Ask a calcium liquid exporter in Bogotá for the closure type, headspace and carton arrangement together with the ingredient list.</p>
+                <p>Packing questions are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Send your calving dates through <a href="../contact-us.php" title="Contact Us">our enquiry form</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

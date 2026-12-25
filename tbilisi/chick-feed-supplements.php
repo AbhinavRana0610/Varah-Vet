@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Tbilisi | Varah Healthcare";
-  $description = "Chick feed supplements from India for Tbilisi hatcheries, broiler growers, egg farms, yards and importers from Varah Healthcare: early vitamins.";
+  $description = "Chick feed supplements for Tbilisi hatcheries, broiler growers and farm shops from Varah Healthcare, India: early vitamins and liver support.";
   $keyword = "Chick Feed Supplements manufacturer in Tbilisi,Chick Feed Supplements supplier in Tbilisi,Chick Feed Supplements exporter in Tbilisi,Third party manufacturing of chick feed supplements in Tbilisi,Private label chick feed supplements in Tbilisi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Tbilisi</h1>
-                    <p class="vpro-product-subtitle">They Say a King's Falcon and a Pheasant Fell Into a Hot Spring Here, and the King Put His Hand In the Water, Thought It Over, and Built a Capital</p>
+                    <p class="vpro-product-subtitle">Early Vitamin Support for Commercial Houses and Village Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>That's what the name means, warm place. He'd ridden through the forest all day long, his feet were cold. The bird came down, plop, steam. Others would've been annoyed about their supper. He pulled off his glove. Ah. Here, he said. To this day the domes in the old quarter are warm on the outside, and in winter cats lie on them. For hatcheries, broiler growers, egg farms, yards and importers that need a chick feed manufacturer in Tbilisi, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Young chicks in Georgia may be placed in a modern house near the capital or in a small room on a village farm. Both need warm ground, reliable heating and quick access to water and starter. For hatcheries, broiler growers, egg farms, farm shops and importers that need a chick feed manufacturer in Tbilisi, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India, for short use in clean drinking water.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For hatcheries, broiler houses, egg farms and yards</li>
                             <li><i class="fas fa-check"></i> For broilers, layers and village hens</li>
                             <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> Guidance for large houses and village yards</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With a Glove Off</h2>
-                    <p class="vpro-science-desc">Ah. Here.</p>
+                    <h2 class="vpro-science-title">Keep the Brooding Area Safe</h2>
+                    <p class="vpro-science-desc">Prepare for normal days and for a power failure.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Warm Ground</h3>
-                                <p>Heat from underneath. That's what counts.</p>
+                                <h3>Warm Floor</h3>
+                                <p>Dry litter over boards or insulation keeps heat below the birds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hand</h3>
-                                <p>Your thermometer. Lay it flat on the litter.</p>
+                                <h3>Choice of Temperature</h3>
+                                <p>Leave a cooler edge so that chicks can move away.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cats on the Dome</h3>
-                                <p>They know the best spot. So do chicks.</p>
+                                <h3>Emergency Heat</h3>
+                                <p>Have a safe backup ready and test it before placement.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Feel,<br>Choose, Settle</h2>
+      <h2>When the<br>Power Fails</h2>
       <p>
-        Glove off.
+        Practise these steps once before the season.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Feel</h3>
+        <h3>Step 1: Reduce Space</h3>
         <p>
-          Test the floor before they arrive.
+          Bring chicks into a smaller, draught-free ring.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Choose</h3>
+        <h3>Step 2: Hold Warmth</h3>
         <p>
-          Set up where it's warm and still.
+          Use wrapped warm bottles or safe heating, with fresh air.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Settle</h3>
+        <h3>Step 3: Restart Slowly</h3>
         <p>
-          Let them find their own distance.
+          Check crops, water and temperature once power returns.
         </p>
       </div>
     </div>
@@ -198,15 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Put Your Hand on It?</h2>
-                <p>The thermometer's hanging on a nail, it says thirty-two, and they're cheeping. A chick feed manufacturer in Tbilisi's market says: take your glove off. Flat on the litter. Cold? Then it's just the air that's warm. A chick stands with its feet on the ground and it's got its tummy just above. So heat it for a day or two beforehand, litter a hand deep on dry boards or straw, not on bare concrete.</p>
-                <p>With a lamp they can choose: warm in the middle, cooler outside. If they're all in the middle hang it lower. If they're all at the edge, higher.</p>
-                <p>In winter the power goes off now and then up there. Have something ready: gas with ventilation, hot bottles wrapped up, blankets. And smaller rings.</p>
-                <p>Water at once, lukewarm. Crumbs. Full crops by evening.</p>
-                <p>The vitamins, for some days by the label, after the marshrutka or a night with no power. Not for ever: what's in the starter counts too.</p>
-                <p>Newcastle: vaccinate, even with twelve hens. New birds apart for two weeks.</p>
-                <p>Plop. The uncle's the king, he's riding a broom through the orchard, he's looking for a spot for nineteen yellow socks. Here! Wind. Here! Puddle. Here, that's got a lovely view! The socks are shivering. Take your glove off, says the grandmother. He gets down, he lays his hand on the ground: brrr. Two steps: brrr. Behind the shed, by the wall, where the stovepipe runs through: ah. He leaves his hand there. He'd like to lie down himself. So here. The girl brings boards, straw, a ring, a lamp on a chain, the cat's got to move over. The socks trot in. They spread out, each one by its own distance, one right by the lamp, one at the edge, that one's always too warm. In the water there's a little of something for four mornings, says the vet, since the power was off last night. In the evening the king goes round once more, without his crown. He puts his hand down. Ah. He's got his capital. An old bathhouse attendant had closed up at midnight, for forty years. In the hard winter she left a side door open, by mistake. In the morning there were footprints in the steam, small ones and big ones, and the benches had been wiped down. From then on she made that mistake every night until March.</p>
-                <p>When their feet are warm: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are for four mornings. Is your glove still on?</p>
+                <h2>Good Brooding in Town, Valley and Village</h2>
+                <p>A warm lamp cannot correct cold concrete. A chick feed manufacturer in Tbilisi's market should advise farmers to test the litter with a bare hand and a thermometer. Preheat the room for a day or two, then place dry shavings or chopped straw on an insulated base. The birds should feel warmth from below and above.</p>
+                <p>Air temperature near the chicks is commonly set at 32 to 33 degrees for the first days. Reduce it in small weekly steps. Birds gathered under the lamp are asking for more heat, while a circle of birds far away from it shows excess heat. Raise or lower the lamp accordingly and secure it with a chain.</p>
+                <p>Power cuts are a serious risk for small flocks. Keep a torch, spare heat source and extra bedding nearby. Any gas device must have ventilation and be protected from tipping. Never cover a ring completely, because chicks need air even when the room is cold.</p>
+                <p>Offer lukewarm water and starter as soon as the chicks arrive. By the next morning, crops should be full and pliable. Place more feed on paper if birds are slow to find it. Weak chicks can be shown the drinker, though very ill birds should not be forced to drink.</p>
+                <p>Vitamins can support chicks after transport or a cold night for a limited number of days. Measure both water and product, and prepare a fresh solution every day. The starter contains vitamins as well, so a longer course is not better. Liver or kidney support should follow veterinary advice.</p>
+                <p>Village birds often mix with neighbours' poultry and wild birds. Buy chicks from a responsible source, keep them apart from older hens and discuss Newcastle vaccination even for a small flock. Bloody droppings, breathing noise or sudden losses require a vet and may have to be reported.</p>
+                <p>In humid western areas, litter dries slowly and ammonia can rise fast. Improve ventilation, repair leaking drinkers and remove wet spots each day. Dry litter supports foot health and helps to limit coccidiosis, although medicine is still needed when a vet confirms disease.</p>
+                <p>Products for the next stage are listed at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Early chick feed vitamins have a short role, while warmth, starter and hygiene continue every day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -224,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Tbilisi</h2>
-                <p>Put your hand down and tell us. A chick feed supplier in Tbilisi trusts that more than the nail. Number, breed, heating, what happens if the power's off.</p>
-                <p>Hatcheries sell to yards in March. Chick feed vitamins could go along, with a sentence on the box: take your glove off.</p>
-                <p>Dry, dark, not on the stove.</p>
-                <p>In the same warm quarter:</p>
+                <p>Tell us the number of birds, heating method, litter, drinkers and backup arrangements. A chick feed supplier in Tbilisi can then suggest packs that avoid waste between batches.</p>
+                <p>Hatcheries selling to households could include an emergency heat card. Chick feed vitamins and this simple guide would cover two common questions in one delivery.</p>
+                <p>Close each sachet tightly and keep it dry.</p>
+                <p>When chicks become growing birds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -236,7 +236,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                 </div>
-                <p>Hatcheries might found <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
+                <p>Hatchery brands can add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small vitamin pack of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Tbilisi</h2>
-                <p>Sachets of vitamins are quickly explained to an authority: contents, amounts, species. If you want a chick feed exporter in Tbilisi, start there and add others later.</p>
-                <p>Through the forest: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Ah? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A vitamin product with a short ingredient list is often easier to review than a complex blend. An importer who wants a chick feed exporter in Tbilisi should still obtain written confirmation for composition, species and label.</p>
+                <p>Read the page on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">import and export documents</a>.</p>
+                <p>To plan the spring season, <a href="../contact-us.php" title="Contact Us">send your chick numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Where do I measure temperature?</span>
+                        <span>Where should brooder temperature be checked?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>On the litter, at chick height, in the middle and at the edge. And lay your hand on it.</p>
+                        <p>Measure on the litter and at chick height, both near the lamp and at the edge. Confirm it by watching the birds.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>The power's gone off. What do I do?</span>
+                        <span>How can chicks be kept warm in a power cut?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Smaller ring, cover it leaving air, wrapped hot bottles, tepid water. Practise it once before.</p>
+                        <p>Make the ring smaller, add dry bedding and use wrapped warm bottles or safe backup heat. Always leave fresh air.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do I give vitamins all winter?</span>
+                        <span>Should chicks receive vitamins all winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, for days, by the label. A chick feed supplier in Tbilisi should point to the starter.</p>
+                        <p>No. A chick feed supplier in Tbilisi should advise a short labelled course and a complete starter feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have packs for yards?</span>
+                        <span>Can farm shops order household packs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Small sachets can be planned. Contact us as a chick feed exporter in Tbilisi.</p>
+                        <p>Small sachets can be discussed with the importer. Contact us as a chick feed exporter in Tbilisi with the pack you need.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Where do I measure temperature?",
+      "name": "Where should brooder temperature be checked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On the litter, at chick height, in the middle and at the edge. And lay your hand on it."
+        "text": "Measure on the litter and at chick height, both near the lamp and at the edge. Confirm it by watching the birds."
       }
     },
     {
       "@type": "Question",
-      "name": "The power's gone off. What do I do?",
+      "name": "How can chicks be kept warm in a power cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Smaller ring, cover it leaving air, wrapped hot bottles, tepid water. Practise it once before."
+        "text": "Make the ring smaller, add dry bedding and use wrapped warm bottles or safe backup heat. Always leave fresh air."
       }
     },
     {
       "@type": "Question",
-      "name": "Do I give vitamins all winter?",
+      "name": "Should chicks receive vitamins all winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, for days, by the label. A chick feed supplier in Tbilisi should point to the starter."
+        "text": "No. A chick feed supplier in Tbilisi should advise a short labelled course and a complete starter feed."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have packs for yards?",
+      "name": "Can farm shops order household packs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Small sachets can be planned. Contact us as a chick feed exporter in Tbilisi."
+        "text": "Small sachets can be discussed with the importer. Contact us as a chick feed exporter in Tbilisi with the pack you need."
       }
     }
   ]

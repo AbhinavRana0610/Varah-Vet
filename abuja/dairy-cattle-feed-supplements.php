@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Abuja | Varah";
-  $description = "Dairy cattle feed supplements from India for Abuja dairies, herders, milk collectors and importers from Varah Healthcare: energy, calcium, udder care.";
+  $description = "Dairy cattle feed supplements from Varah Healthcare, India, for Abuja dairies, herders and importers: energy, calcium, udder and breeding support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Abuja,Dairy Cattle Feed Supplements supplier in Abuja,Dairy Cattle Feed Supplements exporter in Abuja,Third party manufacturing of dairy cattle feed supplements in Abuja,Private label dairy cattle feed supplements in Abuja";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Abuja</h1>
-                    <p class="vpro-product-subtitle">Fura da Nono Waits for No Permanent Secretary</p>
+                    <p class="vpro-product-subtitle">Feeding Support for Settled Dairies and Pastoral Milk Herds in Central Nigeria</p>
 
                     <div class="vpro-product-features">
-                        <p>By ten in the morning the woman with the calabash has sold her sour milk to three offices, two building sites and a bank. She has no slides, only regulars. For dairies, herders, milk collectors and importers that need a dairy cattle feed supplements manufacturer in Abuja, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Most local milk around Abuja comes from Fulani family herds that walk to grazing, while a smaller number of dairies keep crossbred cows in sheds. The two systems have very different feeding needs. For dairies, herders, milk collectors and importers that need a dairy cattle feed supplements manufacturer in Abuja, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For settled dairies and pastoral herds</li>
                             <li><i class="fas fa-check"></i> For crop residues, browse, grass, bran and oilcake</li>
                             <li><i class="fas fa-check"></i> For long dry seasons and hot afternoons</li>
-                            <li><i class="fas fa-check"></i> For white cows, crossbreds and patient owners</li>
+                            <li><i class="fas fa-check"></i> For White Fulani cattle and dairy crossbreds</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">From Cow to Calabash</h2>
-                    <p class="vpro-science-desc">The shortest supply chain in town.</p>
+                    <h2 class="vpro-science-title">What Limits Milk Yield Locally</h2>
+                    <p class="vpro-science-desc">Three causes explain many low-producing cows.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Before Sunrise</h3>
-                                <p>Milk, with the calf waiting.</p>
+                                <h3>Distance</h3>
+                                <p>Long daily walks use energy that could otherwise go into milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Mid-Morning</h3>
-                                <p>Cover it, cool it, carry it.</p>
+                                <h3>Dry-Season Forage</h3>
+                                <p>Mature grass and stover are low in protein and slow to digest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>By Noon</h3>
-                                <p>Sold, or it becomes something else.</p>
+                                <h3>Water</h3>
+                                <p>Cows that drink once a day eat less and give less milk.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Feed Her,<br>Water Her, Then Count</h2>
+      <h2>Improve the Ration<br>in the Right Order</h2>
       <p>
-        In that order, year round.
+        Supplements work better when the basics are in place.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Feed Her</h3>
+        <h3>Step 1: Water and Forage</h3>
         <p>
-          More than what the roadside offers.
+          Provide clean water often and store residues for the dry months.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Water Her</h3>
+        <h3>Step 2: Concentrate</h3>
         <p>
-          As often as she can reach it.
+          Add bran, oilcake or brewers' grain according to milk yield.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Then Count</h3>
+        <h3>Step 3: Supplement</h3>
         <p>
-          Litres sold and litres left for the calf.
+          Correct the remaining mineral, energy or vitamin gap.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Milk for a Thirsty Capital</h2>
-                <p>The city drinks more milk than its surroundings supply, and most of it comes out of a tin. A dairy cattle feed supplements manufacturer in Abuja's market sees the opportunity, and also sees the cow, who gives a litre or two because she has walked fifteen kilometres on dry grass. Rest, water and fodder will raise that figure before we do. Energy products and minerals can come in once she has something in her belly for them to work with.</p>
-                <p>White Fulani cattle are built for distance and heat. A crossbred cow in a shed is built for milk, and collapses at both. Don't feed one as though she were the other. Make a ration for each with a livestock officer, and write down who eats what.</p>
-                <p>Groundnut haulms, cowpea hay, sorghum stover, brewers' grain and cottonseed cake turn up around the capital in season. Buy early, store dry and check for mould, particularly in groundnut products. A cheap mouldy cake is a poison with a discount.</p>
-                <p>Milk travels in the sun, and bacteria adore the trip. Clean hands, clean container, a cloth on top and a cool corner on the motorcycle do more for income than any bottle. Boiling or proper processing protects the people who drink it.</p>
-                <p>Where herders and farmers share land, feed is also a question of peace. Agreed routes, bought residues and planted fodder keep cows out of someone's maize. Dairy cattle feed supplements have no opinion on politics, but they do work better where nobody is running.</p>
-                <p>Follow the calabash. Ask a milk seller for permission, pay for her time, and walk her round with her from the cow to the last customer, carrying a thermometer and a notebook and keeping your advice to yourself. Milk leaves the udder at thirty-eight degrees. Twenty minutes later it's in full sun. At the bank there is a wait, as the guard is discussing football. At the building site the spoon is rinsed in a bucket that has seen things. Draw the route with a sun wherever it warmed up, and show her the sheet. She'll already know most of it, and will tell you which two suns she'd remove if someone gave her a covered can and a shaded place by the gate. Buy the can. In a month compare the litres that were thrown away. That was the cheapest dairy project in the whole federal territory, and nobody has cut a ribbon.</p>
-                <p>Put <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> beside crop residues, ask a vet about <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for heavy milkers and read <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for the rumen. Bring in dairy cattle feed supplements after water and fodder. Then find the lady with the calabash. The bank has already sent somebody out.</p>
+                <h2>Nutrition for Cows That Supply the Capital</h2>
+                <p>Demand for milk in the city is much larger than local supply, and a large share is met with imported powder. A dairy cattle feed supplements manufacturer in Abuja's market can support local producers, but only as part of a wider feeding plan. A cow that walks many kilometres on dry grass will not respond well to an additive alone. Shorter grazing routes, stored fodder and regular water bring the first improvement.</p>
+                <p>White Fulani cattle, also called Bunaji, tolerate heat and walking and give modest amounts of milk. Friesian crosses can produce more, but they need shade, parasite control and a much richer ration. One ration cannot suit both types. Group cows by yield and stage of lactation, and ask a livestock officer or nutritionist to calculate a separate ration for each group.</p>
+                <p>Useful feeds around the territory include groundnut haulms, cowpea hay, sorghum and maize stover, wheat offal, brewers' grain and cottonseed cake. Buy them soon after harvest, when supply is good, and store them under a roof. Groundnut products need special care because mould can produce aflatoxin, and part of this toxin can pass into milk. Reject any lot that smells musty or shows green growth.</p>
+                <p>The weeks around calving carry the highest risk. High-yielding crossbreds may develop milk fever or lose weight quickly, while range cows more often suffer from general underfeeding. Keep dry cows in fair condition and increase concentrate gradually after calving. Energy products such as protected fat can be considered for good milkers when forage intake is adequate.</p>
+                <p>Clean milking protects income directly. Wash hands and containers, dry the teats, discard abnormal milk and cool the rest as fast as possible. The udder product in our range is a feed supplement and does not treat mastitis. Swelling, clots or fever in a milking cow should be examined by a veterinarian, and withdrawal times for medicines must be respected before milk is sold.</p>
+                <p>Records can stay simple. Note the calving date, litres per cow once a week, feed given and any illness. After one month the figures show whether a change in ration was worth its cost. Milk collectors can ask their member families to keep the same sheet.</p>
+                <p>Use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> with crop residues, ask a veterinarian about <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for heavy milkers, and see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen products. Dairy cattle feed supplements should enter the ration once water, fodder and hygiene are under control.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to pastoral and settled herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Abuja</h2>
-                <p>State breed, distance walked daily, litres and dry-season feed. A dairy cattle feed supplements supplier in Abuja who doesn't ask about the walking hasn't understood the cow.</p>
-                <p>Collectors should tell us how many households supply them. Dairy cattle feed supplements for a group must come in packs that one family with six cows can use up.</p>
-                <p>Start with a few cows in milk and note water, feed and litres for a month beforehand.</p>
-                <p>Also in the milk trade:</p>
+                <p>Tell us the breed, daily walking distance, average litres and main dry-season feed. A dairy cattle feed supplements supplier in Abuja can use this to separate products for range herds from those for shed-fed crossbreds.</p>
+                <p>Milk collectors should mention how many families deliver to them. Dairy cattle feed supplements for a group need packs that a household with a few cows can finish while the contents are fresh.</p>
+                <p>Begin with cows in early milk and record yield for some weeks before the change.</p>
+                <p>Related products for milk producers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cows on residues and browse.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For high yielders at calving, on advice.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress on the move.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, within the label.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For every class of stock.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk companies might consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs for their own suppliers</a>.</p>
+                <p>Milk companies can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name for supplying farms</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Abuja</h2>
-                <p>In India too, a great deal of milk begins with one family and two or three cows. If you need a dairy cattle feed supplements exporter in Abuja, send herd type, feeds and the importer's list of requirements.</p>
-                <p>The rest of the way is shown at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many suns are on your route? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should check energy sources, herbs and claims before registration work starts. If you need a dairy cattle feed supplements exporter in Abuja, send the herd type, feeds in use and the official list of requirements.</p>
+                <p>Further steps are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Share your herd details through <a href="../contact-us.php" title="Contact Us">our enquiry form</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

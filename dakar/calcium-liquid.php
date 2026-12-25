@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Dakar | Varah Healthcare";
-  $description = "Calcium liquid from India for Dakar layer farms, dairies, vets, pharmacies and importers from Varah Healthcare: Calcium Gold and Xtrapower with D3.";
+  $description = "Calcium liquid from India for Dakar egg farms, dairies, vets and pharmacies. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Dakar,Calcium Liquid supplier in Dakar,Calcium Liquid exporter in Dakar,Third party manufacturing of calcium liquid in Dakar,Private label calcium liquid in Dakar";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Dakar</h1>
-                    <p class="vpro-product-subtitle">An Island Made of Shells, and Your Feet Crunch at Every Step</p>
+                    <p class="vpro-product-subtitle">Calcium Support for Laying Hens in Heat and Dairy Cows at Calving</p>
 
                     <div class="vpro-product-features">
-                        <p>At Joal-Fadiouth the streets are white because for centuries people have been eating shellfish and putting the shells outside the door. Nowhere is there so much calcium lying about. The hens up the coast lay thin eggs all the same. For layer farms, dairies, vets, pharmacies and importers that need a calcium liquid manufacturer in Dakar, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Egg farms near the coast need strong shells during hot months, while imported and crossbred dairy cows need careful attention around calving. Calcium liquids can support selected cases within a sound feeding plan. For farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Dakar, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For layer farms, after grit and heat are sorted</li>
-                            <li><i class="fas fa-check"></i> For exotic dairy cows on a vet's list</li>
+                            <li><i class="fas fa-check"></i> For layer farms where the label includes hens</li>
+                            <li><i class="fas fa-check"></i> For dairy cows on a vet's risk list</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Not a substitute for a bucket of shells</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Walking on Shells</h2>
-                    <p class="vpro-science-desc">Crunch.</p>
+                    <h2 class="vpro-science-title">Calcium Sources for Laying Hens</h2>
+                    <p class="vpro-science-desc">Particle size changes how long calcium stays available.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Coarse</h3>
-                                <p>Good. It lasts all night.</p>
+                                <h3>Coarse Shell or Limestone</h3>
+                                <p>Remains in the gizzard and dissolves gradually during the night.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Dust</h3>
-                                <p>Gone by the evening.</p>
+                                <h3>Fine Limestone</h3>
+                                <p>Dissolves quickly and works best as only one part of the supply.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>None</h3>
-                                <p>Then we know why.</p>
+                                <h3>Liquid Calcium</h3>
+                                <p>Offers short-term support when the label and ration allow it.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Crush,<br>Offer, Watch</h2>
+      <h2>Improve Shell Quality<br>in Three Stages</h2>
       <p>
-        Wear shoes.
+        Compare egg records before and after each stage.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Crush</h3>
+        <h3>Step 1: Correct</h3>
         <p>
-          Clean shells, pea-sized.
+          Check layer feed, coarse calcium, phosphorus and vitamin D3.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Offer</h3>
+        <h3>Step 2: Cool</h3>
         <p>
-          In the late afternoon.
+          Improve airflow, shade and access to fresh water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Watch</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Eggs over the next ten days.
+          Use a labelled liquid for a limited time if still needed.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Use the Beach Before the Bottle</h2>
-                <p>In the Niayes there are sheds after sheds of layers, and in May the heat's like a wall. A calcium liquid manufacturer in Dakar's market gets rung up a lot then. Our first counter-question's: what about shells? Clean, heated, coarsely crushed seashell, offered from four in the afternoon, is good value and works in the night, when the egg gets its coat. Next: how cool's the water? Are they eating at all? How old are they? Is something going round, bronchitis or Newcastle?</p>
-                <p>If all that's been dealt with and the label allows hens, the liquid can help out for some days, fresh in the water each morning, by the amount given. Count eggs before and after. If nothing changes, stop.</p>
-                <p>With cows it depends on the breed. Gobra zebu practically never get milk fever. Holsteins and Jerseys near the city might. Here a vet names the ones for which an oral product around calving's intended, for cows that are standing, alert and swallowing. If one's down: vet, shade, prop her up, nothing in the mouth.</p>
-                <p>The strengths differ, Calcium Gold 6000 mg per 100 ml, Calcium Xtrapower 3000 mg. Phosphorus, D3, B12, Shatavari and Jivanti are in both of them.</p>
-                <p>No bottle belongs in a car in the sun, and no opened one next to the pump.</p>
-                <p>Walk to the island. That's to say, put your layers' calcium on a long table and walk along it in your socks. At one end there's a carpet of coarse shell. Crunch, crunch, you can feel every piece, it's going to be there for hours. Then a strip of limestone flour. Like walking on nothing, soft, dusty, it clings to your sole and it's gone. Next, a bare stretch. What's that? That's yesterday, says the woman who does the feeding, quietly, the bag was empty and the boy hadn't got back. And at the very end there's the bottle, on its own on a stool. So the owner goes from left to right and back again and says that his feet hurt on the left. That's exactly what a gizzard loves! They sweep the flour together, it's used for the chicks' run. The bare stretch gets a tick list so there won't be another yesterday. The carpet of shell's laid out over the entire length, four in the afternoon, each day. And they put the bottle in the cupboard with a slip that says for whom: house two, old hens, May, seven days, by label. The boy has to go to the beach on Saturdays now with a sack. There's worse. He comes back with shells, a sunburnt nose, and a crab which nobody had ordered. A week later there are fewer cracked eggs in the tray. When you walk across the yard it crunches.</p>
-                <p>Health of hens: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Cows: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid stays in the cupboard until house two needs it. Crunch. Was that an egg? No. A shell.</p>
+                <h2>Using Calcium Correctly in Dakar's Farms</h2>
+                <p>The Niayes strip is an important area for commercial egg production. When cracked eggs increase, a calcium liquid manufacturer in Dakar's market should ask for hen age, breed, feed intake, water intake and house temperature. Older hens lay larger eggs with thinner shells, and hot birds eat less feed. Infectious bronchitis and other diseases can also affect shells and need veterinary investigation.</p>
+                <p>Seashell is widely available along the coast and can be a useful calcium source. It must be clean, rinsed free of salt, heat-treated and crushed into coarse pieces. Offer it in the afternoon, when hens prepare for night-time shell formation. A feed adviser should include it in the total calcium calculation so that the ration does not become unbalanced.</p>
+                <p>Drinking water deserves attention before any liquid is added. Some coastal wells contain salt, which can reduce shell quality and affect how products dissolve. Test the water, clean the lines and prepare only the amount hens will drink within the labelled time. Record cracked eggs for a week before use and during the course.</p>
+                <p>The risk in cattle depends greatly on breed and yield. Gobra cows with low milk production rarely suffer from milk fever. Older Holstein, Montbéliarde, Jersey or crossbred cows may be at risk close to calving. A veterinarian can select them and decide on timing. High-calcium feeding before calving is often unsuitable and should not be started as a routine measure.</p>
+                <p>Use an oral liquid only for a cow that is standing, alert and swallowing normally. Give small amounts at a pace she can swallow. If she trembles, lies down or loses awareness, stop all oral dosing and call a veterinarian. Keep her on her chest with shade and soft bedding until help arrives.</p>
+                <p>Product strengths must not be confused. Calcium Gold has 6000 mg calcium in 100 ml, while Calcium Xtrapower has 3000 mg in the same volume. Each formula also lists vitamin D3, B12, phosphorus and the herbs Shatavari and Jivanti. The correct dose comes from the approved label for the species concerned.</p>
+                <p>Hen health is covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and daily ruminant minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid should support a corrected ration and stop when the planned course is complete.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Dakar</h2>
-                <p>Layer farms tell a calcium liquid supplier in Dakar number and age of hens, lime source, water intake and afternoon temperature. We'll work out litres for seven days or say: beach.</p>
-                <p>Pharmacies can sell a bag of shell along with it. Calcium liquid sold on its own often comes back as a complaint.</p>
-                <p>For cows bring along the vet's note.</p>
-                <p>Beside the path:</p>
+                <p>Layer farms can provide bird number, age, calcium source, daily water use and egg records. A calcium liquid supplier in Dakar can then calculate volume for the full labelled course.</p>
+                <p>Pharmacies should keep directions for hens and cows apart. Calcium liquid is easier to use safely when staff first ask about species, health and present feed.</p>
+                <p>Do not leave bottles in parked vehicles or beside hot machinery.</p>
+                <p>Related pages by animal and purpose:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For gut, liver and shells.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chicks, without extra calcium.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                 </div>
-                <p>Pharmacies may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle with their own label</a>.</p>
+                <p>Egg suppliers may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-label calcium packs</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Dakar</h2>
-                <p>Herbs, species, strength and French directions have to be cleared by the importer. If you need a calcium liquid exporter in Dakar, tell us hens or cows, and how many.</p>
-                <p>The rest's on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Does it crunch at yours? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Species, strength, herbs and French directions should all be checked by the importer. If you need a calcium liquid exporter in Dakar, ask for the specification of each strength separately.</p>
+                <p>Information on leak protection and cartons is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For a volume estimate, <a href="../contact-us.php" title="Contact Us">send your records</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Very rarely. A weak zebu needs a vet's diagnosis. Contact us as a calcium liquid exporter in Dakar for listed high-yielding cows or hens.</p>
+                        <p>Very rarely. A weak zebu needs a veterinary diagnosis. Contact us as a calcium liquid exporter in Dakar for product data on hens or dairy cows named on the label.</p>
                     </div>
                 </div>
             </div>
@@ -346,7 +346,7 @@
       "name": "Do zebu cows need it at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Very rarely. A weak zebu needs a vet's diagnosis. Contact us as a calcium liquid exporter in Dakar for listed high-yielding cows or hens."
+        "text": "Very rarely. A weak zebu needs a veterinary diagnosis. Contact us as a calcium liquid exporter in Dakar for product data on hens or dairy cows named on the label."
       }
     }
   ]

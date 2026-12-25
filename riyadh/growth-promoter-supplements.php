@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Riyadh | Varah";
-  $description = "Growth promoter supplements from India for Riyadh broiler farms, calf rearers, feed mills, vets and importers from Varah Healthcare: a poultry liquid.";
+  $description = "Growth promoter supplements supplier in Riyadh: Varah Healthcare, India, offers a nutrient liquid for poultry and herbal Calf Expert for calves.";
   $keyword = "Growth Promoter Supplements manufacturer in Riyadh,Growth Promoter Supplements supplier in Riyadh,Growth Promoter Supplements exporter in Riyadh,Third party manufacturing of growth promoter supplements in Riyadh,Private label growth promoter supplements in Riyadh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Riyadh</h1>
-                    <p class="vpro-product-subtitle">The Cracked Wheat Cooks for Four Hours in Yoghurt and Broth, and Somebody Has to Stand There and Stir the Whole Time</p>
+                    <p class="vpro-product-subtitle">A Nutrient Liquid for Poultry and the Separate Herbal Product Calf Expert for Calves</p>
 
                     <div class="vpro-product-features">
-                        <p>Not flour, not whole, just broken. Into the big pot in the morning, water, a bone, later on sour milk. It thickens, it blubbers, it spits on your wrist. If you stop for five minutes it burns at the bottom, and then the taste's all the way through and nothing can be done. On top at the end come onions, lemon, cumin. For broiler farms, calf rearers, feed mills, vets and importers that need a growth promoter supplements manufacturer in Riyadh, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Steady growth depends on early care, balanced feed and protection from heat. A supplement can add selected nutrients, but it cannot repair weeks of illness or underfeeding. For broiler farms, calf rearers, feed mills, vets and importers that need a growth promoter supplements manufacturer in Riyadh, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Four hours, and stir from the bottom</li>
+                            <li><i class="fas fa-check"></i> Composition sheets supplied separately for each product</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Big Pot</h2>
-                    <p class="vpro-science-desc">Do not stop now.</p>
+                    <h2 class="vpro-science-title">Two Formulas for Different Species</h2>
+                    <p class="vpro-science-desc">They must not be exchanged.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Broken Grain</h3>
-                                <p>Feed they can really digest.</p>
+                                <h3>For Poultry</h3>
+                                <p>Soya protein hydrolysate, amino acids and vitamins in liquid form.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Spoon</h3>
-                                <p>Daily care. Right to the bottom.</p>
+                                <h3>For Calves</h3>
+                                <p>Calf Expert with herbs, vitamins and minerals, in 500 ml and 1 litre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Topping</h3>
-                                <p>A product. It does not mend a burn.</p>
+                                <h3>Not Covered</h3>
+                                <p>Lambs, kids and young camels do not appear on either label.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Crack,<br>Stir, Top</h2>
+      <h2>Start Well<br>and Keep Records</h2>
       <p>
-        Four hours.
+        Growth problems are easier to prevent than to correct.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Crack</h3>
+        <h3>Step 1: Start Well</h3>
         <p>
-          Offer the right form of feed.
+          Colostrum for calves, warmth and full crops for chicks.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stir</h3>
+        <h3>Step 2: Feed Well</h3>
         <p>
-          Keep at it, evenly, every day.
+          Fresh starter, clean water and enough space every day.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Top</h3>
+        <h3>Step 3: Keep Records</h3>
         <p>
-          Add the small thing at the end.
+          Weigh at set ages and look for the cause of any delay.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Does It Taste Burnt?</h2>
-                <p>You can put on twice as many onions, everyone still notices. A growth promoter supplements manufacturer in Riyadh's market is sometimes asked for more onions. A calf had diarrhoea for ten days in its second week, now it's five months old and small. That's burnt in at the bottom. What helps then is good feed, patience, and stirring properly with the next one.</p>
-                <p>Stirring, with calves: four litres of colostrum in the first two hours, and tested. Shade and air, for calves suffer from heat, too, and then drink less. Water from day two, always, that's what's most often missing. Milk at the same hour, a clean teat, starter fresh each day. Weaning when it eats enough, not when the calendar says so.</p>
-                <p>Calf Expert's a topping for bucket-fed calves: herbal, with vitamins and minerals, 500 ml, 1 litre, by the label. For poultry there's a different one, a nutrient liquid with soya protein hydrolysate, amino acids, vitamins.</p>
-                <p>Neither has an antibiotic or a hormone on its list. The importer checks if the word growth promoter may be used, and the halal evidence too.</p>
-                <p>Broilers: evenness on day seven, crumb size, light, wind speed.</p>
-                <p>Lambs, kids, young camels: not on the labels.</p>
-                <p>Stir. On the terrace there's a paddling pool full of porridge, that's to say wet sand, and the uncle's got an oar. Round and round. How long? Four hours. After ten minutes he's found a chair. After twenty he's stirring on the surface, a bit, with two fingers, and looking at a butterfly. Blubb. It smells of something. The girl puts her arm in down to the elbow, and brings up a black crust. That's the week with diarrhoea, says the vet, you were up there with the butterfly. Onions! calls the nephew, and throws in a net full. Now it's burnt with onions. All out. A fresh start, and from the bottom this time, says the grandmother, and sets the oar in his hands like a rudder. First hour: colostrum. Scrape. Second: water, shade. Scrape. Third: starter, a fresh handful, yesterday's goes to the hens. His jumper's off. They take turns, without the oar standing still, hand over hand. Fourth hour. It's drawing threads, it's white right down to the pool's floor. Now, says the vet, and lets the nephew do it, one little spoonful on top, with a flourish, two weeks long. In the evening they all eat out of one dish, that's to say, they sit round it. It's said a groom once wrote his poem of praise to his wife's aunt because of it. The bride wanted to know what the aunt had that she hadn't. An arm, said her mother.</p>
-                <p>The first hour: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements go on top. How far down did you scrape?</p>
+                <h2>Healthy Growth for Broilers and Dairy Calves</h2>
+                <p>Slow growth is often the late result of an earlier problem. A growth promoter supplements manufacturer in Riyadh's market should ask what happened in the first weeks before offering a bottle. A calf that suffered long diarrhoea may stay small for months. Better feed, parasite control and patience can help, but no supplement restores all of the lost time.</p>
+                <p>Newborn calves need enough tested colostrum as soon as possible, usually within the first two hours, with a second feed later on the first day. The navel should be cleaned and disinfected, and the pen kept dry. Good records allow the calf manager to see which shift or which group of cows needs more support.</p>
+                <p>Heat puts calves at risk because they drink less milk and lose fluid. Hutches need shade above them and space for air to pass through. Offer fresh water from the first days, not only after weaning. A calf with diarrhoea requires oral fluids quickly and veterinary help if it becomes weak, cold or unwilling to drink.</p>
+                <p>Starter should be fresh, clean and offered in small amounts that are replaced daily. Weaning is safer when intake has been stable for several days than when a fixed date has arrived. Calf Expert can be used beside this programme in the manner stated on its label. It is not a medicine or a milk replacer. Keep groups small and similar in age, so that slower eaters are not pushed away from the starter.</p>
+                <p>Broiler performance begins with uniform chicks, correct temperature and good access to water. Weights on day seven show how well the start went. During hot periods, reduced intake may limit amino acid supply, and the poultry liquid can be considered for a short time. The nutritionist should compare it with the existing feed formula first.</p>
+                <p>Neither product lists antibiotics or hormones among its ingredients. The importer confirms whether the term growth promoter may be used in the Saudi market and which product name is suitable. Halal evidence, protein source and herb names must be reviewed for each formula. Claims should remain within normal nutrition.</p>
+                <p>Next steps for birds are under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Weaned calves may need <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements should be assessed by weight, health and cost at the end of the course.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Riyadh</h2>
-                <p>Colostrum, water, starter, diarrhoea, weight: a growth promoter supplements supplier in Riyadh puts an arm in as far as the bottom. For birds breed, seven-day weight, temperature.</p>
-                <p>Dairies that rear hundreds of heifers need the case, not a bottle. Growth promoter supplements for poultry are ordered separately.</p>
-                <p>Never a jug for both.</p>
-                <p>Round the same dish:</p>
+                <p>Mention first whether you need the calf product or the poultry liquid. A growth promoter supplements supplier in Riyadh will then ask for age, weight, number of animals and present feed.</p>
+                <p>Heifer units may order by the carton, while poultry farms need larger volumes. Growth promoter supplements for the two groups should be delivered and stored separately.</p>
+                <p>Use a clean measuring cup for each product and label it.</p>
+                <p>Next products by age group:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>The name that's allowed is dished up by <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Another product name can be prepared through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Riyadh</h2>
-                <p>Name, class, herbs, protein source, two separate registrations: importer. If you need a growth promoter supplements exporter in Riyadh, choose calf or bird for the first year.</p>
-                <p>A ladle more: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Blubb? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Two formulas mean two product reviews. If you need a growth promoter supplements exporter in Riyadh, decide with your importer which one should enter the process first.</p>
+                <p>The working sequence appears under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Do you need support for calves or birds? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My calf stayed small after diarrhoea. What now?</span>
+                        <span>My calf stayed small after diarrhoea. What can be done?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Good feed, water, worm check, time. It may catch up in part. No bottle undoes it.</p>
+                        <p>Improve feed and water, check for worms and ask a veterinarian. It may recover part of the lost growth.</p>
                     </div>
                 </div>
 
@@ -314,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My calf stayed small after diarrhoea. What now?",
+      "name": "My calf stayed small after diarrhoea. What can be done?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Good feed, water, worm check, time. It may catch up in part. No bottle undoes it."
+        "text": "Improve feed and water, check for worms and ask a veterinarian. It may recover part of the lost growth."
       }
     },
     {

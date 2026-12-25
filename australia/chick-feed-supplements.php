@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Australia | Varah Healthcare";
-  $description = "Chick feed supplements from India for Australia hatcheries, broiler growers, egg farms, backyard flocks and importers from Varah Healthcare: vitamins.";
+  $description = "Chick feed supplements for Australia hatcheries, broiler growers and backyard flocks from Varah Healthcare, India: early vitamins and liver support.";
   $keyword = "Chick Feed Supplements manufacturer in Australia,Chick Feed Supplements supplier in Australia,Chick Feed Supplements exporter in Australia,Third party manufacturing of chick feed supplements in Australia,Private label chick feed supplements in Australia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">

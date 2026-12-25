@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Tbilisi | Varah";
-  $description = "Animal nutrition supplements from India for Tbilisi vets, wholesalers, pharmacies and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements for Tbilisi vet pharmacies, clinics and importers from Varah Healthcare, India: iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Tbilisi,Animal Nutrition Supplements supplier in Tbilisi,Animal Nutrition Supplements exporter in Tbilisi,Third party manufacturing of animal nutrition supplements in Tbilisi,Private label animal nutrition supplements in Tbilisi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Tbilisi</h1>
-                    <p class="vpro-product-subtitle">Above the Town Stands a Twenty-Metre Woman, in One Hand a Bowl for Friends, in the Other a Sword for the Rest, and She Never Mixes Them Up</p>
+                    <p class="vpro-product-subtitle">Support for Anaemia, Poor Condition, Liver Recovery and Winter Weakness</p>
 
                     <div class="vpro-product-features">
-                        <p>Silver, broad-shouldered, up on the ridge. You see her from every window. Whoever comes with good intentions gets the bowl. Whoever doesn't, well. Lovers climb up in the evening and sit at her feet. A small boy asked what she'd do if she didn't know which of them somebody was. His father had never thought about that. For vets, wholesalers, pharmacies and importers that need an animal nutrition supplements manufacturer in Tbilisi, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Georgian vets see tick-borne disease after grazing begins, weak sheep at the end of winter and liver fluke on wet land. These animals may look similar, although their treatment is entirely different. For veterinary pharmacies, wholesalers, clinics, co-ops and importers that need an animal nutrition supplements manufacturer in Tbilisi, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary pharmacies, wholesalers, clinics and co-ops</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After parasites, the long walk, winter, lambing or illness</li>
-                            <li><i class="fas fa-check"></i> The sword's the vet's, the bowl's ours</li>
+                            <li><i class="fas fa-check"></i> After parasites, long journeys, winter, lambing or illness</li>
+                            <li><i class="fas fa-check"></i> Medicine and nutrition kept as separate steps</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Feet of the Big Woman</h2>
-                    <p class="vpro-science-desc">Friend or foe?</p>
+                    <h2 class="vpro-science-title">Similar Weakness, Different Causes</h2>
+                    <p class="vpro-science-desc">Appearance alone does not identify the problem.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Sword</h3>
-                                <p>Medicine. Against something, and by a vet.</p>
+                                <h3>Pale and Feverish</h3>
+                                <p>Ticks may have transmitted blood parasites. Call a vet the same day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bowl</h3>
-                                <p>Feed. For someone, after the fight.</p>
+                                <h3>Thin but Alert</h3>
+                                <p>Check teeth, feed supply, worms and competition at the trough.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Climb</h3>
-                                <p>The examination. From below you can't tell.</p>
+                                <h3>Swollen Under the Jaw</h3>
+                                <p>Liver fluke, worms or another serious disorder may be present.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Climb,<br>Look, Decide</h2>
+      <h2>Separate Treatment<br>From Support</h2>
       <p>
-        Which hand?
+        Write both parts on the same card.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Climb</h3>
+        <h3>Step 1: Diagnose</h3>
         <p>
-          Go close: temperature, eyes, dung.
+          Record temperature, weight, signs and laboratory results.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Is there an enemy, or just hunger?
+          Use prescribed medicine and keep the withdrawal period.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Decide</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Sword first, then the bowl.
+          Add a nutritional product when it is safe and useful.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Hand Does She Need?</h2>
-                <p>The most frequent mistake's the bowl for the enemy. An animal nutrition supplements manufacturer in Tbilisi's market hears it every spring: she's got red urine, she's pale, I've been giving her iron. Those are ticks, with parasites in the blood. That needs a sword, and today. Iron can come along in three weeks.</p>
-                <p>The second mistake's the sword for hunger. Antibiotics for a ewe that's come thin off the winter pasture. She hasn't got an enemy. She needs hay, barley, water, and her teeth looked at.</p>
-                <p>So climb up there: temperature, eyelids, udder, dung, cough, how many are ill, since when? With several at once report it, move nothing. A laboratory costs less than ten guesses.</p>
-                <p>If the fight's over there's a place for the bowl. Iron with proven anaemia, vitamins after the dark months, energy round lambing, liver support after fluke. On advice, for the days on the label.</p>
-                <p>What's a feed here and what's a medicine, the importer finds out from the authorities. A feed heals nothing and doesn't claim to.</p>
-                <p>Left or right? On the garden wall stands the grandmother, she's got a bedsheet on, in one hand a soup bowl, in the other a rolling pin. The uncle comes along. She looks at him. He's holding his tummy. The bowl! he calls. She doesn't move. The girl climbs up to him, thermometer, thirty-nine and a half. The vet's looking under his arm: there it sits, as fat as a pea. Aha. The rolling pin comes down, crack, on the tick. That's got to be treated, says the vet, five days, not one less. And the bowl? Later! He sulks. On the tenth day he comes by again, thin, pale, but cheerful. Left hand. There's something red in it, a small spoon with the soup, for two weeks, she's got it on her slip. And there's the nephew, he hasn't got a temperature, he hasn't got a tick, he's just missed lunch. She lifts neither. She throws him an apple. A lady who'd been cleaning the statue for years, on a rope, was asked what she looks like from close up. Tired, she said, round the eyes. And then she told them something else. You can't see it from below, but there's a sparrow's nest in the bowl, every year. And on the sword? The lady shook the water out of her cloth. That's where they dry their wings.</p>
-                <p>So you need neither hand: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are in the left one. Have you taken her temperature?</p>
+                <h2>Helping Animals Recover in the Right Order</h2>
+                <p>Red urine is a warning that cannot wait. An animal nutrition supplements manufacturer in Tbilisi's market should tell customers that ticks can transmit parasites which destroy red blood cells. Fever, pale or yellow membranes and rapid weakness may follow. The animal needs veterinary treatment on the same day, and an iron tonic does not kill the parasite.</p>
+                <p>A thin ewe without fever presents another situation. Winter grazing on dry land may not cover her needs, particularly if she is pregnant. Worn teeth can prevent her from chewing hay. In that case, separating her with suitable feed is of more value than antibiotics used without a diagnosis.</p>
+                <p>Wet pasture can expose sheep and cattle to liver fluke. A vet may recommend dung or blood tests and choose a medicine for the correct stage of the parasite. Once treatment is under way, a liver product can be considered. Drainage, fencing and grazing plans help to reduce new infection.</p>
+                <p>Iron is meant for animals with confirmed anaemia. It should not be given routinely to every pale or tired animal, because too much iron can be harmful. Vitamins also need limits. Check the diet and any injections already given before opening another bottle.</p>
+                <p>Mountain farms may be hours from a clinic. A thermometer, body weight tape, clean sample containers and the vet's number should be ready before the season begins. Photographs and accurate observations help the vet to judge urgency, although they do not replace an examination.</p>
+                <p>The words on a label can decide whether an item is viewed as feed or medicine. Claims about parasites, infection or cure should not appear on a nutritional product. The importer must have the Georgian text reviewed before printing or advertising.</p>
+                <p>Shops can support the vet by keeping good notes. Write down which product was sold, for which animal, at what dose and for how long. If the owner returns with the same animal, the history is already available. Repeated purchases for the same weakness are a clear reason to recommend a herd visit, forage test or laboratory examination.</p>
+                <p>For healthy animals, choose routine items from <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements should have a defined task in recovery and be stopped when the vet or label says so.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Tbilisi</h2>
-                <p>Temperature, colour of the urine, eyelids: an animal nutrition supplements supplier in Tbilisi asks about the enemy first. Species, weight, treatment.</p>
-                <p>Pharmacies could have two shelves, one for each hand. Animal nutrition supplements go on the left, and drugs only by prescription.</p>
-                <p>Dark, frost-free, dry.</p>
-                <p>In the same bowl:</p>
+                <p>Tell us which recovery cases your clinics handle and for which species. An animal nutrition supplements supplier in Tbilisi can send compositions for iron, liver, vitamin or energy products separately.</p>
+                <p>Pharmacies could print the treatment on one half of a card and feeding advice on the other. Animal nutrition supplements would then be seen as an addition to medicine.</p>
+                <p>Store products in a dark, dry cupboard above freezing.</p>
+                <p>Items often compared with this group:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics might hold out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bowl of their own</a>.</p>
+                <p>Vet wholesalers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">recovery products under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Tbilisi</h2>
-                <p>The wording on the label often decides which hand the authorities put it in. If you need an animal nutrition supplements exporter in Tbilisi, let the importer see the text before the printer does.</p>
-                <p>Down the hill: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Bowl? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>An importer may need to submit composition, intended use and proposed claims. When choosing an animal nutrition supplements exporter in Tbilisi, ask for these details before artwork is designed.</p>
+                <p>Order documents are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">preparing for export</a>.</p>
+                <p>To compare formulas, <a href="../contact-us.php" title="Contact Us">contact our office in India</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Red urine and pale eyelids: what's to be done?</span>
+                        <span>What does red urine with pale eyelids mean?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ring a vet at once, it may be blood parasites from ticks. Iron doesn't help against that.</p>
+                        <p>It may indicate blood parasites carried by ticks, but there are other causes. Call a vet at once and keep the animal quiet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When may I give iron?</span>
+                        <span>When is an iron product useful?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Once the cause has been treated and anaemia's been shown, for the days on the label.</p>
+                        <p>After anaemia has been confirmed and its cause is being treated. Follow the label and check which other iron sources are in use.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's just thin. Antibiotics?</span>
+                        <span>Should thin sheep receive antibiotics?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not without a finding. An animal nutrition supplements supplier in Tbilisi should ask about teeth and hay.</p>
+                        <p>Not without a diagnosis. An animal nutrition supplements supplier in Tbilisi should ask about teeth, feed, worms and pregnancy.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you deliver to clinics?</span>
+                        <span>Can clinics receive products directly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through your importer. Contact us as an animal nutrition supplements exporter in Tbilisi.</p>
+                        <p>The authorised importer arranges entry and distribution. Contact us as an animal nutrition supplements exporter in Tbilisi with your requirements.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Red urine and pale eyelids: what's to be done?",
+      "name": "What does red urine with pale eyelids mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ring a vet at once, it may be blood parasites from ticks. Iron doesn't help against that."
+        "text": "It may indicate blood parasites carried by ticks, but there are other causes. Call a vet at once and keep the animal quiet."
       }
     },
     {
       "@type": "Question",
-      "name": "When may I give iron?",
+      "name": "When is an iron product useful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the cause has been treated and anaemia's been shown, for the days on the label."
+        "text": "After anaemia has been confirmed and its cause is being treated. Follow the label and check which other iron sources are in use."
       }
     },
     {
       "@type": "Question",
-      "name": "She's just thin. Antibiotics?",
+      "name": "Should thin sheep receive antibiotics?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not without a finding. An animal nutrition supplements supplier in Tbilisi should ask about teeth and hay."
+        "text": "Not without a diagnosis. An animal nutrition supplements supplier in Tbilisi should ask about teeth, feed, worms and pregnancy."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you deliver to clinics?",
+      "name": "Can clinics receive products directly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through your importer. Contact us as an animal nutrition supplements exporter in Tbilisi."
+        "text": "The authorised importer arranges entry and distribution. Contact us as an animal nutrition supplements exporter in Tbilisi with your requirements."
       }
     }
   ]

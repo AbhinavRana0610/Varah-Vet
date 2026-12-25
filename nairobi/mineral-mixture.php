@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Nairobi | Varah Healthcare";
-  $description = "Mineral mixture from India for Nairobi agrovets, dairy, goat, sheep and beef farms, cooperatives and importers from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture from India for Nairobi agrovets, cooperatives, dairy, goat and beef farms. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Nairobi,Mineral Mixture supplier in Nairobi,Mineral Mixture exporter in Nairobi,Third party manufacturing of mineral mixture in Nairobi,Private label mineral mixture in Nairobi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Nairobi</h1>
-                    <p class="vpro-product-subtitle">A Million Beads Lie in Little Bowls, and She Reaches for the Right One Without Looking</p>
+                    <p class="vpro-product-subtitle">Daily Calcium, Phosphorus, Zinc and Vitamins for Napier, Stover and Grazing Diets</p>
 
                     <div class="vpro-product-features">
-                        <p>White first, always white. Then red, blue, green, orange, a wire, a needle, and the collar grows from the inside out. Every colour has a meaning: milk, blood, sky, grass. She talks while she does it, about her daughter-in-law, about rain. If there's one bead too many the whole disc buckles. For agrovets, dairy, goat, sheep and beef farms, cooperatives and importers that need a mineral mixture manufacturer in Nairobi, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Napier grass and maize stover fill the rumen, but they rarely supply all the minerals a cow in milk or a growing goat needs. Common salt covers only part of the gap. For agrovets, dairy, goat, sheep and beef farms, cooperatives and importers that need a mineral mixture manufacturer in Nairobi, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For Napier, stover, hay, savannah grass and lucerne</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> One too many, and it buckles</li>
+                            <li><i class="fas fa-check"></i> Easy to measure into dairy meal or damp fodder</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Among the Little Bowls</h2>
-                    <p class="vpro-science-desc">Red comes next.</p>
+                    <h2 class="vpro-science-title">Minerals and Their Main Roles</h2>
+                    <p class="vpro-science-desc">A shortage develops slowly and is easy to miss.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>White</h3>
-                                <p>Calcium. It forms the ring.</p>
+                                <h3>Calcium</h3>
+                                <p>Needed for bones, muscle function and milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Red</h3>
-                                <p>Phosphorus. Heat, calves, appetite.</p>
+                                <h3>Phosphorus</h3>
+                                <p>Supports appetite, energy use, growth and fertility.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Tiny Blue Ones</h3>
-                                <p>Zinc and others. Small, needed.</p>
+                                <h3>Zinc</h3>
+                                <p>Contributes to skin, hoof health and normal immunity.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sort,<br>Thread, Close</h2>
+      <h2>Measure, Mix<br>and Review</h2>
       <p>
-        Without looking.
+        The same routine every day gives the clearest result.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sort</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Know what the fodder holds.
+          Use a level scoop that has been weighed once.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Thread</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Give the measure every day.
+          Spread the amount through meal or slightly damp fodder.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Close</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Count results in a season.
+          Compare heat, hooves, coat and milk after several months.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Bead Is Missing?</h2>
-                <p>A collar with one gap's noticed straight away. In a cow you notice it after a year: she doesn't come on heat, her hooves are cracked, the calf's got a rough coat. A mineral mixture manufacturer in Nairobi's market meets a lot of cows who've been given salt and were thought to be provided for.</p>
-                <p>Salt's one bead. Napier grass and maize stover have potassium in heaps and too little phosphorus, zinc and sodium. Lucerne brings calcium. Soils in the Rift are short of copper and cobalt here and there, and in other places have fluorine in the water. An extension officer will know that for your ward.</p>
-                <p>Ours has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilo, vitamins and lactobacillus. A rough guide: 40 to 50 grams each day for an adult cow, 20 to 25 for calves, goats and sheep. High yielders may need more by calculation. If the dairy meal's already full of minerals, then less.</p>
-                <p>Mix it into the meal or the damp fodder. A licking stone alone rarely gives a milk cow enough.</p>
-                <p>Copper for sheep, less calcium for dry cows. Hens and pigs have mixtures of their own.</p>
-                <p>Thread one. On the mat there are eight little bowls, and the grandmother's got the wire in her hand, and calls out what your cow's had today. Napier! Potassium, that's green, a whole handful, chk, chk, chk. The wire's soon full of green. Salt: a yellow one. And white? Everyone's looking in the white bowl. It's full to the brim, nobody's taken any. Red's the same. How long has she been like this? The nephew counts on his fingers, since the co-op ran out, in August. The grandmother holds up the wire: green, green, green, yellow. That's not a collar, she says, that's a caterpillar. So start again, white first. The scoop, forty-five grams, over the meal, damp, so that it doesn't get blown away. Chk. Red follows, it's in the same bag. Tiny blue, too. Then the green's no trouble any more, it's even pretty. The nephew wants to do it properly now, and gives her two scoops of white. The disc buckles. Look, says the grandmother, and lays it on the table, it's rocking. More isn't more beautiful. Take it off. By the evening it's finished, round, flat, and it's hung on the cow for a minute. She's wearing it as if she'd never worn anything else. When a girl marries, the collars weigh so much that she walks quite differently, slowly, straight, with small steps. Every one of them comes from an aunt. You can hear her before you can see her.</p>
-                <p>The milking cow: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Goats and savannah: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. The calving night: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's white, red and tiny blue. Is yours a caterpillar?</p>
+                <h2>Mineral Feeding on Kenyan Farms</h2>
+                <p>A white salt block hanging in the stall gives many keepers the feeling that minerals are taken care of. A mineral mixture manufacturer in Nairobi's market should explain the difference. Plain salt supplies sodium and chloride, while milk removes calcium and phosphorus every day. A cow can lick salt regularly and still have weak heat signs, soft hooves or a poor appetite.</p>
+                <p>Forage type changes the need. Mature Napier and stover are usually low in phosphorus, sodium and several trace elements. Lucerne, desmodium and other legumes bring more calcium. Commercial dairy meal may already contain added minerals, so its label should be read first. The daily total matters more than the amount in any one product.</p>
+                <p>Local conditions also play a part. Parts of the Rift Valley are known for cobalt or copper shortages, and some water sources there contain high fluoride. These questions need tests or advice from the county livestock office. Our mixture should not be presented as a correction for every trace element or as protection against fluoride.</p>
+                <p>The listed values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. As a starting point, plan 40 to 50 grams a day for each adult cow and 20 to 25 grams for each calf, sheep or goat. A high-yielding cow may need more after a ration calculation, and an animal on fortified feed may need less.</p>
+                <p>Mix the measured amount into dairy meal or damp chopped fodder so that every animal gets its share. In grazing herds, use a covered trough and allow space for timid stock. Rain hardens powder and washes it away. A sudden rise in use usually means that new animals have joined, salt has run out or pasture is failing.</p>
+                <p>Two groups need special care. Dry cows close to calving are often better with less calcium, so their minerals should be planned with a vet. Sheep are sensitive to copper, and the composition of every source must be checked before use. Pigs and poultry need their own mineral products and should not receive this mixture.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows in milk, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for goats and grazing stock, and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for the days around calving. A mineral mixture shows its value over months, through steady daily use beside sufficient forage and water.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For Napier, stover, hay and grazing diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Nairobi</h2>
-                <p>Fodder, litres, dairy meal label, head: that's enough beads for a mineral mixture supplier in Nairobi to begin threading.</p>
-                <p>Cooperatives can put a bag on every member's milk account. Mineral mixture sells steadily when the pack lasts one cow exactly a month.</p>
-                <p>Agrovets, please don't weigh it out from open sacks.</p>
-                <p>In the other bowls:</p>
+                <p>Tell us the main forage, milk yield, animal numbers and any mineral already in the feed. A mineral mixture supplier in Nairobi can then check whether the standard formula is suitable.</p>
+                <p>Cooperatives may prefer a pack that lasts one cow for a month. Mineral mixture sold in a sealed bag with a scoop is easier to use correctly than powder from an open sack.</p>
+                <p>Keep the bag closed, dry and off the ground.</p>
+                <p>Products that complete the feeding plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Cooperatives may string <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own colours</a>.</p>
+                <p>Cooperatives and mills can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Nairobi</h2>
-                <p>Standard, culture, copper, fluorine and label are proven by the importer to the offices. If you need a mineral mixture exporter in Nairobi, order for a season, across several shops.</p>
-                <p>The wire goes on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Chk? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks standards, trace elements, the lactobacillus culture and label wording. If you need a mineral mixture exporter in Nairobi, request the specification and a recent batch analysis at the start.</p>
+                <p>Further steps are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To receive the full composition, <a href="../contact-us.php" title="Contact Us">send us a request</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is a salt lick enough for my dairy cow?</span>
+                        <span>Is a salt lick enough for a dairy cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. She cannot lick enough calcium and phosphorus from it. Mix a measured amount into the feed.</p>
+                        <p>No. Salt does not supply the calcium and phosphorus that milk removes. Mix a measured mineral into the feed each day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much does one cow need a month?</span>
+                        <span>How much does one cow use in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 45 grams about 1.35 kilos.</p>
+                        <p>At 45 grams a day, one adult cow uses about 1.35 kilos in thirty days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give more to get her on heat faster?</span>
+                        <span>Will a double dose bring a cow into heat faster?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, excess can harm. A mineral mixture supplier in Nairobi should send you to feed, body condition and the vet.</p>
+                        <p>No, and excess minerals can be harmful. A mineral mixture supplier in Nairobi should suggest checking feed, body condition and health with a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you test for fluorine and heavy metals?</span>
+                        <span>Can we see heavy metal and fluorine results?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask for the specification and analysis. Contact us as a mineral mixture exporter in Nairobi before you order.</p>
+                        <p>Ask for the specification and available analysis. Contact us as a mineral mixture exporter in Nairobi before the order is confirmed.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is a salt lick enough for my dairy cow?",
+      "name": "Is a salt lick enough for a dairy cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. She cannot lick enough calcium and phosphorus from it. Mix a measured amount into the feed."
+        "text": "No. Salt does not supply the calcium and phosphorus that milk removes. Mix a measured mineral into the feed each day."
       }
     },
     {
       "@type": "Question",
-      "name": "How much does one cow need a month?",
+      "name": "How much does one cow use in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 45 grams about 1.35 kilos."
+        "text": "At 45 grams a day, one adult cow uses about 1.35 kilos in thirty days."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give more to get her on heat faster?",
+      "name": "Will a double dose bring a cow into heat faster?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, excess can harm. A mineral mixture supplier in Nairobi should send you to feed, body condition and the vet."
+        "text": "No, and excess minerals can be harmful. A mineral mixture supplier in Nairobi should suggest checking feed, body condition and health with a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you test for fluorine and heavy metals?",
+      "name": "Can we see heavy metal and fluorine results?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask for the specification and analysis. Contact us as a mineral mixture exporter in Nairobi before you order."
+        "text": "Ask for the specification and available analysis. Contact us as a mineral mixture exporter in Nairobi before the order is confirmed."
       }
     }
   ]

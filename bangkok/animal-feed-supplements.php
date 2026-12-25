@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Bangkok | Varah";
-  $description = "Animal feed supplements from India for Bangkok importers, distributors, cattle, buffalo, goat, horse and poultry farms, supplied by Varah Healthcare.";
+  $description = "Animal feed supplements from India for Bangkok importers, distributors and farm suppliers. Varah Healthcare covers cattle, buffalo, goats and poultry.";
   $keyword = "Animal feed supplements manufacturer in Bangkok,Animal feed supplements supplier in Bangkok,Animal feed supplements exporter in Bangkok,Third party manufacturing of animal feed supplements in Bangkok,Private label animal feed supplements in Bangkok,Veterinary feed supplements Bangkok";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,13 +68,13 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Bangkok</h1>
-                    <p class="vpro-product-subtitle">Stuck in Traffic, With Time to Read the Label</p>
+                    <p class="vpro-product-subtitle">Cattle, Buffalo, Goat and Poultry Supplements for Thai Importers and Farm Suppliers</p>
 
                     <div class="vpro-product-features">
-                        <p>On Rama IV Road nothing has moved for eleven minutes. The driver has read the newspaper, the mango seller has done good business, and you could, for once, study the back of a feed pack in peace. For importers, distributors and farms that need an animal feed supplements manufacturer in Bangkok, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
+                        <p>Bangkok is where many feed products for Thailand are imported, stored and sent on to dealers in the provinces. The animals themselves are mostly in the north-east, the central plains and the west, so buyers need products that travel well and are easy to explain. For importers, distributors and farm groups that need an animal feed supplements manufacturer in Bangkok, VARAH HEALTHCARE makes cattle, buffalo, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For Thai importers, distributors and farm suppliers</li>
-                            <li><i class="fas fa-check"></i> For cattle, buffalo, goats, sheep, horses and poultry</li>
+                            <li><i class="fas fa-check"></i> For cattle, buffalo, goats, sheep and poultry by label</li>
                             <li><i class="fas fa-check"></i> Made in India, with composition open to inspection</li>
                             <li><i class="fas fa-check"></i> Thai text approved before printing</li>
                         </ul>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Reading at Eleven Metres an Hour</h2>
-                    <p class="vpro-science-desc">Use the red light well.</p>
+                    <h2 class="vpro-science-title">How Thai Seasons Change Feeding</h2>
+                    <p class="vpro-science-desc">Demand for each product group follows the weather.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Light</h3>
-                                <p>Which animal is it for?</p>
+                                <h3>Hot Season</h3>
+                                <p>From about March to May, heat lowers intake in dairy cows, layers and broilers.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Light</h3>
-                                <p>What is in it, and how much?</p>
+                                <h3>Rainy Season</h3>
+                                <p>Grass is plentiful but watery, floors stay wet and stored feed absorbs moisture.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Third Light</h3>
-                                <p>Until when, and stored how?</p>
+                                <h3>Cool Season</h3>
+                                <p>Conditions are easier for stock, while roughage quality falls in the drier north-east.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stop,<br>Read, Move</h2>
+      <h2>Build a Range<br>for the Provinces</h2>
       <p>
-        The horn does not help.
+        Work from the customer back to the product.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stop</h3>
+        <h3>Step 1: Map</h3>
         <p>
-          Before the purchase, not after.
+          List which species your dealers serve and in which provinces.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Read</h3>
+        <h3>Step 2: Select</h3>
         <p>
-          Front, back and small print.
+          Pick one product for each clear need and check its label.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Move</h3>
+        <h3>Step 3: Supply</h3>
         <p>
-          When the way is really clear.
+          Set reorder levels that allow for sea freight, clearance and delivery.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Supplying Farms From a City of Warehouses</h2>
-                <p>The capital keeps few cows, but almost every pack for the provinces passes through it. An animal feed supplements manufacturer in Bangkok's market therefore talks to people who have never seen the farm. They need an exact sheet: species, contents, amount per day, shelf life, storage temperature. We manufacture in India. What's on our sheet can be passed on to a shop in Korat without losing its meaning on the way.</p>
-                <p>Your importer must check with the Department of Livestock Development and other competent offices which registration, licence, ingredients, analysis and Thai label apply. We help with data. We don't call anything approved that nobody has approved.</p>
-                <p>Warehouses on the edge of the city are hot, tall and patient. Below the roof it's ten degrees warmer than on the floor, so put vitamins and live yeast at the bottom, off the concrete, and sell the oldest first. During the floods, reverse the first half of that advice.</p>
-                <p>Distributors have large product lists, and salespeople remember seven. Decide which seven. One per species, with one sentence that's true, brings more repeat orders than forty with a brochure each.</p>
-                <p>Some customers will ask whether a product is good for all animals. The polite answer is a smile, the correct one is no.</p>
-                <p>Use the jam. Give each member of your sales team a pack to take along in the taxi, with one task: by the time you arrive you must be able to explain it to the driver. He's the ideal pupil. He has time, comes from Isan, has an uncle with twelve cows, and has heard everything. So, for cattle, begins the salesperson, fifty grams a day. Fifty? asks the driver. How many spoons? Silence, and a look at the back of the pack. It isn't there. Note it down. And if she's pregnant? Look again. Around Lumphini Park the driver begins to explain how his uncle does it, and that should be noted as well. If he says at the end, I'd buy that for him, how much is it? then the training has been passed. If he turns on the radio, it hasn't. Collect the notes in the evening. Most of what's wrong with a leaflet comes to light between two traffic lights, for the price of a fare, with a receipt.</p>
-                <p>Cattle and goats go on to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, dairies to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and poultry to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Choose animal feed supplements that a driver can explain. It's green, by the way. It has been for a while.</p>
+                <h2>Supplying Thai Farms From a Bangkok Distribution Base</h2>
+                <p>Most buyers in the capital sell to people whose farms they rarely see. An animal feed supplements manufacturer in Bangkok's supply chain should therefore provide product sheets that a dealer in Khon Kaen or Ratchaburi can use without further explanation. Each sheet needs the species, contents, daily amount, storage advice and shelf life.</p>
+                <p>Livestock production differs widely between regions. Beef cattle and swamp buffalo are concentrated in the north-east, where rice straw and natural grass are common. Family dairies are found mainly in the central region and around Nakhon Ratchasima. Large poultry companies run closed houses under technical supervision. A mineral that suits a village herd has little to offer a broiler house, so the catalogue should be arranged by species.</p>
+                <p>Local by-products keep Thai rations affordable. Cassava chips and pulp, rice bran, broken rice, palm kernel cake and pineapple waste are all used, and each one leaves its own gap. Cassava supplies energy with very little protein. Rice bran brings plenty of phosphorus and goes rancid quickly. Before a supplement is chosen, the main ingredients should be listed with their approximate daily weights.</p>
+                <p>Product approval belongs to the importer. The formula, ingredients, analysis and Thai label need to be checked with the Department of Livestock Development or another competent authority before goods are ordered. We can supply composition and batch information for that work. We do not claim that any product in our range is already registered in Thailand.</p>
+                <p>Storage around Bangkok is demanding because temperature and humidity stay high for most of the year. Vitamins and live yeast should be kept on lower racks, away from the hot space beneath a metal roof. Pallets keep bags off damp concrete. In flood-prone areas, use a raised storage level.</p>
+                <p>A short list usually sells better than a long one. Five or six well-understood items allow sales staff to answer questions correctly and allow the store to rotate stock. New products can be added once dealers ask for them repeatedly.</p>
+                <p>Beef, buffalo and goat items are described under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, milking herds under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and flocks under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements should fill a known gap in the ration, in a stated amount and for a stated purpose. Sick animals need a veterinarian before any product is considered.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Bangkok</h2>
-                <p>Distributors should send their species list, provinces, warehouse temperature and yearly volume. An animal feed supplements supplier in Bangkok can then propose seven items, or, more usefully, three.</p>
-                <p>Name the licensed importer too. Animal feed supplements without one stay in a file, where they need neither shade nor rotation.</p>
-                <p>Test each item with two farm shops before it's entered in the national list.</p>
-                <p>Next exit:</p>
+                <p>Distributors can help us by sending their species list, target provinces, storage conditions and estimated yearly volume. An animal feed supplements supplier in Bangkok can then suggest a compact range with suitable pack sizes.</p>
+                <p>Name the licensed importer in the first message as well. Animal feed supplements can be quoted properly only when somebody is responsible for the Thai checks.</p>
+                <p>Rotate stock by expiry date and keep a record of the batches sent to each dealer.</p>
+                <p>Compare our main product groups:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef, buffalo and goats.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cooperatives and farms.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For day-old chicks.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Distributors with a brand of their own can take the lane to <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Distributors with an established brand can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Bangkok</h2>
-                <p>We account for manufacture, tests and codes, your importer for Thai licences, customs and sale. If you need an animal feed supplements exporter in Bangkok, send one question per red light.</p>
-                <p>The complete route is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What did the driver ask? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production, testing and batch coding take place in India, while Thai licences, customs and sale are handled by the importer. If you need an animal feed supplements exporter in Bangkok, send the product list together with the importer's questions.</p>
+                <p>Each stage of an order is set out on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss a range for your dealers, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Addis Ababa | Varah";
-  $description = "Animal nutrition supplements from India for Addis Ababa vets, horse, cattle and sheep owners and importers from Varah Healthcare: iron, liver, vitamins.";
+  $description = "Animal nutrition supplements from India for Addis Ababa vets, livestock farms and importers. Varah Healthcare offers iron, liver and vitamin support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Addis Ababa,Animal Nutrition Supplements supplier in Addis Ababa,Animal Nutrition Supplements exporter in Addis Ababa,Third party manufacturing of animal nutrition supplements in Addis Ababa,Private label animal nutrition supplements in Addis Ababa";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Addis Ababa</h1>
-                    <p class="vpro-product-subtitle">The Donkey Has Not Been Asked How She Is Since 2009</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Products for Animals Recovering Condition</p>
 
                     <div class="vpro-product-features">
-                        <p>She has carried hay, water, bricks, a wardrobe and once a bride's luggage, and has never been late. If she stands with her head low this morning, somebody might pay her the compliment of an examination. For clinics, equine projects, farms and importers that need an animal nutrition supplements manufacturer in Addis Ababa, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Working oxen, sheep, horses and dairy cows in the Ethiopian highlands can lose weight slowly, and the change is often noticed late. Parasites, poor teeth, overwork or lack of feed may be responsible. For clinics, equine projects, farms and importers that need an animal nutrition supplements manufacturer in Addis Ababa, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinary clinics and distributors</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and horses by label</li>
                             <li><i class="fas fa-check"></i> For donkeys and mules only on veterinary direction</li>
-                            <li><i class="fas fa-check"></i> For recovery, thin animals and proven shortages</li>
+                            <li><i class="fas fa-check"></i> Written species limits and course length</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Questions for a Donkey</h2>
-                    <p class="vpro-science-desc">She will answer with her body.</p>
+                    <h2 class="vpro-science-title">Reasons for Loss of Condition</h2>
+                    <p class="vpro-science-desc">Each one calls for a different first step.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Does It Hurt?</h3>
-                                <p>Look at back, girth and feet.</p>
+                                <h3>Parasites</h3>
+                                <p>Liver fluke and worms need a diagnosis and a suitable medicine.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Can You Chew?</h3>
-                                <p>Look at the teeth and the dung.</p>
+                                <h3>Workload and Teeth</h3>
+                                <p>Rest, better harness, dental care and enough feeding time are needed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>When Did You Last Rest?</h3>
-                                <p>She looks at you.</p>
+                                <h3>Shortage of Feed</h3>
+                                <p>Forage and water must be increased slowly before supplements are added.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Unload,<br>Examine, Repay</h2>
+      <h2>Restore Condition<br>With Care</h2>
       <p>
-        It has been a while.
+        Progress is measured in weeks.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Unload</h3>
+        <h3>Step 1: Examine</h3>
         <p>
-          Take off everything and give water.
+          Check temperature, teeth, feet, skin, dung and eyelid colour.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Examine</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Wounds, teeth, hooves, worms, breath.
+          Treat disease, reduce work and improve the daily feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Repay</h3>
+        <h3>Step 3: Follow</h3>
         <p>
-          Rest, feed, and treatment by a vet.
+          Score body condition every two weeks and adjust the plan.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Support for Hard-Working Animals</h2>
-                <p>Highland animals work for their living, and get thin so slowly that everybody becomes used to it. An animal nutrition supplements manufacturer in Addis Ababa's market can offer iron, vitamins, liver or energy support for the species on each label. But a sore beneath a saddle, sharp teeth, worms or a double load can't be fed away. Take off the load first. It's the only treatment that takes effect in ten seconds.</p>
-                <p>Our labels name cattle, sheep, goats or horses, depending on the item. Donkeys and mules aren't small horses in every way, and a vet has to decide whether and how anything may be used in them. Ask before pouring, however long her ears.</p>
-                <p>Sheep in the cool wet highlands may carry liver fluke and lungworm. They cough, fall behind and grow a swelling under the jaw. A vet will treat according to season and signs. Liver or iron support may follow after that. Before it, you'd be hosting the parasite.</p>
-                <p>In the dry lowlands the problem's a different one: distance, thirst and an empty rumen. A weak animal can be killed by a sudden generous meal of grain. Small amounts, good hay, water in portions and patience bring it back. Energy products need directions as strict as those for grain.</p>
-                <p>Vets here cover long distances and high passes. Make their visit count. Tie the animal in good light, collect fresh dung, write down what was given. If it was something from the market with no label, bring the bag along. It is more help than an apology.</p>
-                <p>Give her a day off, with witnesses. Pick a Sunday, and announce that the donkey isn't working. Someone in the family must do what she'd have done: fetch the water, bring the hay, carry the sack from the taxi. Hang a tag on every load with its weight and who bore it. Meanwhile the vet has a peaceful look at the guest of honour: a gall on the left shoulder, a hook on a tooth, ribs you can count, feet in need of trimming. In the evening read out the tags. Together they come to a hundred and eighty kilos, and she does that before lunch. Nothing more has to be said. Sew a softer pad the same evening. On Monday she goes to work with half the load and a proper breakfast. She walks a bit faster, and at the corner she stops, looks round and waits for you to catch up.</p>
-                <p>Daily feeding for ruminants is dealt with at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Give animal nutrition supplements to the species, for the reason and until the day that a vet has named. And ask her how she is. It doesn't need to take until 2040.</p>
+                <h2>Responsible Use of Nutritional Support</h2>
+                <p>Supplements are often requested for thin animals without any examination. An animal nutrition supplements manufacturer in Addis Ababa's market should ask how the animal lives and works. An ox that ploughs on straw, a ewe with fluke and a cow in early lactation may look equally thin. The remedy is different in each case, and only part of it can come from a bottle or bag.</p>
+                <p>Liver fluke is common in cool, wet grazing areas. Affected sheep and cattle may become pale, lose weight and develop swelling under the jaw. The veterinarian selects a medicine and the correct season for treatment. Iron or liver support may be added afterwards, when blood loss and liver damage have been considered. Grazing away from marshy ground lowers new infection.</p>
+                <p>Donkeys and mules provide much of the transport in the country and need particular care. They are not small horses, and doses cannot simply be copied. Products for horses should be given to them only when a veterinarian has checked the ingredients and amount. A saddle sore needs rest, wound care and a better pad, not a vitamin.</p>
+                <p>Severely underfed animals must return to normal feeding slowly. A large grain meal can cause acidosis, colic or death. Offer small portions of good hay several times a day, with clean water in moderate amounts, and ask a vet to set the plan. An animal that cannot stand or swallow should be given nothing by mouth.</p>
+                <p>Vitamin A may run low when animals have had no green feed for many months. Deficiency is more likely with old straw and bleached hay. A vet can judge the signs and choose the product and dose. Fat-soluble vitamins build up in the body, so repeated courses from several products should be avoided.</p>
+                <p>Good records help when a clinic is far away. Write down the age, main signs, feed, work, earlier treatments and date. Keep the empty packs of any product already used. If the animal goes for slaughter or its milk is sold, the withdrawal period of each medicine must be known.</p>
+                <p>For long-term balance see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, while <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> covers cows in milk. Animal nutrition supplements should have a short, defined task and should be reviewed as soon as the animal eats and moves normally.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Addis Ababa</h2>
-                <p>Clinics and projects should list patients by species, since that decides almost everything. An animal nutrition supplements supplier in Addis Ababa must be able to say no for donkeys as readily as yes for cattle.</p>
-                <p>Ask about contents, cold nights, warm stores and shelf life. Animal nutrition supplements cross several climates between the port and the plateau.</p>
-                <p>Order the few that you use, and leave space on the shelf for bandages. They're needed more.</p>
-                <p>For ordinary weeks:</p>
+                <p>List the species first, because it decides which formulas can be discussed. An animal nutrition supplements supplier in Addis Ababa should state openly when a product has no directions for a certain animal.</p>
+                <p>Clinics need composition, storage range and shelf life for every item. Animal nutrition supplements that cross hot lowlands on the way to the city must be packed for both heat and cool nights.</p>
+                <p>Order a moderate stock of items that are used often.</p>
+                <p>Other groups to consider:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, when advised.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Distributors who supply clinics can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own range</a>.</p>
+                <p>Clinics can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">labels carrying their practice name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Addis Ababa</h2>
-                <p>Registration will ask for the contents, the species and the claim, and so should you. If you need an animal nutrition supplements exporter in Addis Ababa, put the species first in the letter, with donkeys mentioned separately.</p>
-                <p>The path is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>What did the tags add up to? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Feed supplement or veterinary product is a decision for the authorities. If you need an animal nutrition supplements exporter in Addis Ababa, give your importer our composition sheet and proposed claims before planning a launch.</p>
+                <p>Details of the process follow in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export steps</a>.</p>
+                <p>Clinics, projects and importers can <a href="../contact-us.php" title="Contact Us">request technical sheets</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Rest, wound care and a better pad are needed. Contact us as an animal nutrition supplements exporter in Addis Ababa for nutrition only.</p>
+                        <p>No. Rest, wound care and a better pad are needed. Contact us as an animal nutrition supplements exporter in Addis Ababa for products that support general feeding.</p>
                     </div>
                 </div>
             </div>
@@ -340,7 +340,7 @@
       "name": "Do supplements heal saddle sores?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Rest, wound care and a better pad are needed. Contact us as an animal nutrition supplements exporter in Addis Ababa for nutrition only."
+        "text": "No. Rest, wound care and a better pad are needed. Contact us as an animal nutrition supplements exporter in Addis Ababa for products that support general feeding."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Armenia | Varah Healthcare";
-  $description = "Mineral mixture from India for Armenia cattle, sheep, goat and dairy farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture for Armenia cattle, sheep, goat and dairy farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins in 1-20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Armenia,Mineral Mixture supplier in Armenia,Mineral Mixture exporter in Armenia,Third party manufacturing of mineral mixture in Armenia,Private label mineral mixture in Armenia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Armenia</h1>
-                    <p class="vpro-product-subtitle">One Mountain Is Made of Black Glass, It Glitters by the Roadside, and Long Before There Was Iron People Struck Splinters Off It Sharper Than Any Razor and Carried Them for a Thousand Kilometres</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Hay-Fed Cattle, Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>A tap in the right spot, tick, a sliver as thin as an onion skin, you can read through it. A tap in the wrong spot and it's gravel. A traveller could carry a whole village's knives in one bag, and got barley for them, shells, a wife. It isn't about how much you've got. It's the edge. For cattle, sheep, goat and dairy farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Armenia, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Long feeding on stored hay makes daily minerals important in Armenia, yet the right balance changes from valley to valley. Lucerne, late-cut meadow hay and land near metal ore all lead to different answers. For farms, feed mills, vets and importers that need a mineral mixture manufacturer in Armenia, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For mountain hay, pasture, lucerne, straw, barley and pulp</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> It isn't how much. It's the edge</li>
+                            <li><i class="fas fa-check"></i> Regional blends can be discussed on request</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Black Slope With a Pebble</h2>
-                    <p class="vpro-science-desc">Tick.</p>
+                    <h2 class="vpro-science-title">How the Main Forage Changes the Need</h2>
+                    <p class="vpro-science-desc">Start with the feed that makes up most of the ration.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Mountain</h3>
-                                <p>Hay. By the tonne, and rather blunt.</p>
+                                <h3>Late Meadow Hay</h3>
+                                <p>Often short of phosphorus and sodium, with little vitamin A by spring.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Splinter</h3>
-                                <p>A few grams. It cuts through a whole winter.</p>
+                                <h3>Lucerne</h3>
+                                <p>Rich in calcium, so a lower-calcium mixture may be the better choice.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wrong Spot</h3>
-                                <p>A dose by feel. All you get is gravel.</p>
+                                <h3>Barley and Straw</h3>
+                                <p>Grain brings phosphorus, while straw supplies little of most minerals.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Turn,<br>Tap, Use</h2>
+      <h2>Test, Weigh<br>and Feed Daily</h2>
       <p>
-        In the right spot.
+        Regular small amounts work better than occasional large ones.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Turn</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          Look at soil, hay and stock from every side.
+          Send a hay sample or ask the vet about blood tests.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tap</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Choose the few grams that are missing.
+          Mark a scoop with the weighed amount for each group.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Use</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Give them daily, all through the winter.
+          Mix it evenly into slightly damp bran or ground grain.
         </p>
       </div>
     </div>
@@ -204,13 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where's the Right Spot?</h2>
-                <p>Five and a half months on hay. By February there's hardly any vitamin A left in that, phosphorus there never was much of if it was cut late, sodium neither. A mineral mixture manufacturer in Armenia's market taps there: phosphorus, salt, zinc, vitamins, from November until the grass comes, a fingertip each day.</p>
-                <p>With lucerne from the Ararat plain it's another spot, there's calcium enough and more, then a mixture with less is better. In valleys with mines, copper and molybdenum, nobody should tap at all without a test, for sheep die of copper and calves of the lack of it. Lumps on lambs' necks: iodine. Stiff lambs: selenium. Those two aren't among our main values, so ask your vet, or us about a blend, if it's allowed.</p>
-                <p>Here's what's in ours: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. As a general guide 40 to 50 grams for adult cattle a day, 20 to 25 for sheep, goats and calves, strewn on damp bran.</p>
-                <p>Dairy cows in the last three weeks: another one. Pigs, hens, horses: no.</p>
-                <p>Tick. The girl's got a sliver between her fingers, she can see the uncle through it, he's brown. He's got a sledgehammer. Boom! Eleven hundredweight of gravel, and a hole in his trousers. The sheep, that's the nephew in a wool hat, had been told he'd get something for the winter, he gets a shovelful in his bowl. He tries to chew it. It crunches. Give it to me, says the grandmother. She turns the thing round in her hand, for a long time, she holds it to her ear. What's he eating? Hay from the top meadow. Since when? Since November. And his neck? The vet's felt it, that's all right. So there, says the grandmother. Tick. A spoon, no more. On the bran, every morning, until the snow's gone from the roof. The nephew licks round the bowl. With the rest of the mountain the uncle's paving the yard, it glitters nicely. In spring there are two lambs standing on it and look at themselves. A teacher had found a splinter with her class, in a field, five hundred kilometres from the mountain. In the laboratory they could tell which slope it had come from. The children were writing essays about it. Someone had walked for forty days with this in his bag, one girl wrote. She'd underlined the last sentence twice. And then he lost it, and he'll have gone back to look, and it was getting dark.</p>
-                <p>To the summer pasture: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's a splinter a day. Where do you tap?</p>
+                <h2>Mineral Balance for Winter Barns and Summer Pasture</h2>
+                <p>Hay is the largest part of the winter diet, and its mineral content depends on soil, plants and cutting date. A mineral mixture manufacturer in Armenia's market should ask when the meadow was cut before giving advice. Phosphorus declines as grass matures. Sodium is generally low in plants, so clean salt has to be supplied as well.</p>
+                <p>The listed analysis of our mixture is 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, plus vitamins and lactobacillus. During the hay season, the general guide is 40 to 50 grams a day for each adult cow and 20 to 25 grams for each calf, sheep or goat. Your nutritionist may change these amounts after calculating the full ration.</p>
+                <p>Farms using plenty of lucerne should look at calcium first. The forage already supplies a large amount, and more may unbalance the diet. A mixture with less calcium and relatively more phosphorus can be discussed as a custom formula.</p>
+                <p>Copper needs special care in this country. Copper and molybdenum are mined in some districts, and local soil or water can affect the forage. Too much copper kills sheep, while high molybdenum can cause copper shortage in cattle. Test hay and blood before adding any copper near such areas, and keep cattle products away from sheep unless the level has been checked.</p>
+                <p>Swollen necks in newborn lambs may indicate iodine deficiency, and stiffness can be linked to selenium. Neither element is a listed main value of our mixture. A vet should confirm the shortage and choose a safe way to correct it.</p>
+                <p>Dry cows close to calving are another exception. A calcium-rich mineral is often unsuitable for them during the last three weeks, so ask for a dry cow plan. On summer pasture, place the mixture in a covered trough near the salt and check it every few days.</p>
+                <p>Further reading includes <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for turnout, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. Mineral mixture is made for ruminants and should not be given to poultry, pigs or horses.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For mountain hay, pasture, lucerne and barley</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -228,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Armenia</h2>
-                <p>Cutting date, valley, mines nearby, months on hay: a mineral mixture supplier in Armenia turns the stone round for those. Species, head.</p>
-                <p>Feed mills could offer one sort for hay and one for lucerne. Mineral mixture with a clear edge is easier to explain.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>On the same slope:</p>
+                <p>Tell us the district, hay type, species, animal numbers and length of housing. A mineral mixture supplier in Armenia can use this to compare the standard product with a regional blend.</p>
+                <p>Feed mills may wish to keep one version for meadow hay and another for lucerne. Mineral mixture sold with a clear forage guide is easier for farmers to choose correctly.</p>
+                <p>Close each bag after use and store it above the floor.</p>
+                <p>Products that complete the ration:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -240,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might strike <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Mills can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral range with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -251,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Armenia</h2>
-                <p>It has to be on the farms by the end of October. If you need a mineral mixture exporter in Armenia, allow for the register, the sea, the road and the first snow, in that order.</p>
-                <p>A thousand kilometres: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Tick? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Farms need winter minerals in store by the end of October. A company looking for a mineral mixture exporter in Armenia should ask early for the batch analysis, heavy metal results and phosphate source that the importer may have to present.</p>
+                <p>Timing and papers are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>If you have a hay test, <a href="../contact-us.php" title="Contact Us">share it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How long do I give minerals?</span>
+                        <span>For how long should minerals be fed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At least the whole hay season, better all year. Every day, and not a lot now and then.</p>
+                        <p>At least through the hay season, and preferably all year. Small daily amounts are better than a large quantity now and then.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>There's a copper mine near us. What should I look out for?</span>
+                        <span>What should farms near a copper mine do?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Have hay and blood tested before anyone gives copper, sheep above all.</p>
+                        <p>Have forage and blood tested before giving any copper. Sheep are especially sensitive, so involve a veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are iodine and selenium in it?</span>
+                        <span>Does the mixture contain iodine and selenium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They aren't main values of ours. A mineral mixture supplier in Armenia should send you to a vet for a test.</p>
+                        <p>They are not listed as main values. A mineral mixture supplier in Armenia should refer you to a vet for testing if you suspect a shortage.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for a hundred sheep a month?</span>
+                        <span>How much do 100 sheep need each month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 60 to 75 kilos by the general guide. Contact us as a mineral mixture exporter in Armenia.</p>
+                        <p>About 60 to 75 kilograms by the general guide, after a copper check. Contact us as a mineral mixture exporter in Armenia for pack options.</p>
                     </div>
                 </div>
             </div>
@@ -318,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How long do I give minerals?",
+      "name": "For how long should minerals be fed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At least the whole hay season, better all year. Every day, and not a lot now and then."
+        "text": "At least through the hay season, and preferably all year. Small daily amounts are better than a large quantity now and then."
       }
     },
     {
       "@type": "Question",
-      "name": "There's a copper mine near us. What should I look out for?",
+      "name": "What should farms near a copper mine do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Have hay and blood tested before anyone gives copper, sheep above all."
+        "text": "Have forage and blood tested before giving any copper. Sheep are especially sensitive, so involve a veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "Are iodine and selenium in it?",
+      "name": "Does the mixture contain iodine and selenium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They aren't main values of ours. A mineral mixture supplier in Armenia should send you to a vet for a test."
+        "text": "They are not listed as main values. A mineral mixture supplier in Armenia should refer you to a vet for testing if you suspect a shortage."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for a hundred sheep a month?",
+      "name": "How much do 100 sheep need each month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 60 to 75 kilos by the general guide. Contact us as a mineral mixture exporter in Armenia."
+        "text": "About 60 to 75 kilograms by the general guide, after a copper check. Contact us as a mineral mixture exporter in Armenia for pack options."
       }
     }
   ]

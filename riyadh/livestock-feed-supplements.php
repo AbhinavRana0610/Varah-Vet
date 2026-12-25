@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Riyadh | Varah";
-  $description = "Livestock feed supplement range from India for Riyadh sheep, goat and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range for Riyadh sheep, goat and cattle farms from Varah Healthcare, India: rumen, bloat, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Riyadh,Livestock Feed Supplements supplier in Riyadh,Livestock Feed Supplements exporter in Riyadh,Third party manufacturing of livestock feed supplements in Riyadh,Private label livestock feed supplements in Riyadh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Riyadh</h1>
-                    <p class="vpro-product-subtitle">The Black Tent Is Woven From Goat Hair, Full of Holes in the Sun, and When It Rains It Swells Shut</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Barley-Fed Sheep, Goats and Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>Lie down underneath at noon and you'll see stars, thousands of points of light. The heat goes out through them. Then a cloud comes, that's twice a year perhaps, and the first drops do come through. After a minute the hair's drunk its fill, the threads get fat, the holes close, and you're lying in the dry. Nobody's shut a thing. For sheep, goat and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Riyadh, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sheep brought in for fattening may move from hay or grazing to large amounts of barley within a few days. That sudden change causes many of the losses seen before the busy Eid season. For sheep, goat and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Riyadh, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For sheep and goat flocks, fatteners, calves and dairies</li>
                             <li><i class="fas fa-check"></i> For barley, straw, lucerne, bran, pellets and dates</li>
-                            <li><i class="fas fa-check"></i> For heat, barley changes, transport and the feast season</li>
-                            <li><i class="fas fa-check"></i> It opens and closes, but not at once</li>
+                            <li><i class="fas fa-check"></i> For heat, ration changes, transport and the Eid season</li>
+                            <li><i class="fas fa-check"></i> Used together with a gradual feeding plan</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Black Hair</h2>
-                    <p class="vpro-science-desc">Look up.</p>
+                    <h2 class="vpro-science-title">Main Risks in Barley Feeding</h2>
+                    <p class="vpro-science-desc">Each one can be reduced by planning.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Points of Light</h3>
-                                <p>Rumen wall. It lets things through.</p>
+                                <h3>Acidosis</h3>
+                                <p>Too much starch at once makes the rumen sour and can kill within a day or two.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The First Drops</h3>
-                                <p>New feed. It always leaks at first.</p>
+                                <h3>Bladder Stones</h3>
+                                <p>Excess phosphorus, little calcium and low water intake put rams at risk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fat Threads</h3>
-                                <p>Adapted. Now it holds.</p>
+                                <h3>Pulpy Kidney</h3>
+                                <p>Rich feed raises the danger, so vaccination should come first.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Drip,<br>Swell, Hold</h2>
+      <h2>Settle, Step Up<br>and Finish</h2>
       <p>
-        Give it its minute.
+        Allow about three weeks for the change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Drip</h3>
+        <h3>Step 1: Settle</h3>
         <p>
-          Begin a new feed with a little.
+          Give water, shade and roughage while the animals recover from travel.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Swell</h3>
+        <h3>Step 2: Step Up</h3>
         <p>
-          Give the rumen days to adjust.
+          Increase barley in small stages and split it into several meals.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Hold</h3>
+        <h3>Step 3: Finish</h3>
         <p>
-          Then keep the ration the same.
+          Keep the ration steady and avoid last-minute increases.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Did You Give It a Minute?</h2>
-                <p>If you come with a bucket you'll get wet, even in the best tent. A livestock feed supplement manufacturer in Riyadh's market sees the bucket every day: sheep that come off a ship or a lorry, hungry, thirsty, and in front of them's a trough full of barley, as much as they like. By the next night the first are dead. It's called acidosis, and the vet's got too much to do.</p>
-                <p>The rumen can learn barley. It needs about three weeks for that. Water first, then hay or straw, then barley, a hundred grams, fifty more every second or third day, in several meals. Ready-made pellets with fibre in them are safer than loose barley. For fattening rams, calcium against bladder stones, by the vet's calculation, and always water.</p>
-                <p>Clostridial vaccine before it gets rich. Shade, for in the heat they eat at night, all at once.</p>
-                <p>In those weeks yeast, enzymes or herbs may help the threads to swell, for the days on the label. For mild bloat there's a 100 ml bottle, on advice. If she's blown up and gasping: vet.</p>
-                <p>Dates that can't be sold are sugar. Few, slowly, without mould.</p>
-                <p>Camels aren't on the label, even if the owner says a little won't hurt.</p>
-                <p>Rain on them. Over four sticks there's grandmother's black shawl, a knitted one, and underneath lies the uncle, looking at the points of light, he's nearly asleep. The nephew's got the bucket ready. Now it's raining! SPLOSH. The uncle sits up like a wet cat. That was no rain, he shouts, that was a ship! Wring it out. Again. This time the girl takes the watering can with the fine rose. A few drops. One lands on his nose. Wait, says the grandmother, now it's drinking. A few more. Two still come through, one. She rubs something into the wool with her fingers, it's from a little packet, for the ten days in the middle. Then she really pours, a whole can. It's drumming. It's running off at the sides. When it's old the tent gets a new strip in the middle each year, and the outermost ones are taken off at the edge. So it wanders outwards slowly, from the ridge to the hem. After some years it's all new and still the same one. In the city some people have one on the roof, between satellite dishes. If it starts to rain they don't go in.</p>
-                <p>In every weather: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's rubbed in for ten days in the middle. Bucket or can?</p>
+                <h2>Safe Feeding Changes for Riyadh Flocks and Herds</h2>
+                <p>Most rumen trouble starts at the trough and can be avoided there. A livestock feed supplement manufacturer in Riyadh's market should explain the feeding schedule before describing any yeast or enzyme. Newly arrived sheep need clean water and roughage first. Barley can begin at about 100 grams per head and rise by roughly 50 grams every second or third day.</p>
+                <p>Loose barley is easy to overeat, particularly for strong animals that push others aside. Enough trough space allows the whole group to eat together. Pellets with a suitable fibre level can be safer, but they still require a gradual introduction. Animals that stand apart, grind their teeth or pass sour, loose dung should be examined at once.</p>
+                <p>Male lambs and rams on grain need attention to bladder stones. Barley supplies plenty of phosphorus and very little calcium. The nutritionist may add limestone, adjust salt and check that water is cool and available all day. A ram that strains without passing urine is an emergency and should not wait until morning.</p>
+                <p>Yeast, enzymes and herbal rumen products may support animals during the change of ration, for the period on the label. They do not make an unsafe amount of barley safe. Live yeast also depends on correct storage, so a distributor needs a cool room and a system for checking dates.</p>
+                <p>Heat changes feeding times. Sheep and goats eat more in the evening and early morning, and a hungry group may then rush the trough. Offer hay before grain and divide the ration. Shade and airflow lower the stress on animals that have just arrived. Stress support is a short-term addition to these measures.</p>
+                <p>The 100 ml bloat product is intended for mild cases, used according to its label and preferably on veterinary advice. A swollen animal that breathes with difficulty needs emergency help. Surplus dates can be fed in small, mould-free amounts, but their sugar must be counted in the ration. Camels may receive only an item whose label gives a camel quantity.</p>
+                <p>Daily minerals are found under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery items under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking-cow support under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should accompany a planned change of feed and stop when the group has adapted.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Riyadh</h2>
-                <p>What did they eat before, what now, how many days between? A livestock feed supplement supplier in Riyadh counts the minutes under the tent. Species, weight, head, water.</p>
-                <p>Fatteners buy in the three months before the feast. A livestock feed supplement for them has got to be registered and here by then.</p>
-                <p>Live yeast dies in a hot store. Cooled, or not at all.</p>
-                <p>Under the same roof:</p>
+                <p>Please describe the earlier ration, the new one, body weight and number of animals. A livestock feed supplement supplier in Riyadh can then check whether the planned change allows enough days.</p>
+                <p>Demand rises in the months before Eid al-Adha, and the date moves earlier each year. Every livestock feed supplement for that season should be approved and in store well ahead.</p>
+                <p>Protect live yeast from heat during delivery as well as storage.</p>
+                <p>Further products for ruminants:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills could weave in <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a strip of their own</a>.</p>
+                <p>Feed mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sheep or goat product of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Riyadh</h2>
-                <p>Yeast strain, enzymes, herbs, halal evidence, registration: that's the importer's list. If you need a livestock feed supplement exporter in Riyadh, start eight months ahead of the feast.</p>
-                <p>Out from under the tent: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Still dripping? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer needs the yeast strain, enzyme source, herb list and species directions. If you need a livestock feed supplement exporter in Riyadh, begin the review many months before the peak season.</p>
+                <p>More information is available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>When do your next animals arrive? <a href="../contact-us.php" title="Contact Us">Discuss the plan with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -289,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A few, without mould, raised step by step. A livestock feed supplement supplier in Riyadh should remind you that they are sugar.</p>
+                        <p>Yes, in small amounts, free of mould and introduced slowly. A livestock feed supplement supplier in Riyadh should remind you that dates are rich in sugar.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a pack for a hundred rams?</span>
+                        <span>How is the quantity for 100 rams calculated?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, by dose and days. Contact us as a livestock feed supplement exporter in Riyadh with weight and feast date.</p>
+                        <p>From weight, labelled dose and days of use. Contact us as a livestock feed supplement exporter in Riyadh with these figures.</p>
                     </div>
                 </div>
             </div>
@@ -333,15 +332,15 @@
       "name": "Can I feed surplus dates?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A few, without mould, raised step by step. A livestock feed supplement supplier in Riyadh should remind you that they are sugar."
+        "text": "Yes, in small amounts, free of mould and introduced slowly. A livestock feed supplement supplier in Riyadh should remind you that dates are rich in sugar."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a pack for a hundred rams?",
+      "name": "How is the quantity for 100 rams calculated?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, by dose and days. Contact us as a livestock feed supplement exporter in Riyadh with weight and feast date."
+        "text": "From weight, labelled dose and days of use. Contact us as a livestock feed supplement exporter in Riyadh with these figures."
       }
     }
   ]

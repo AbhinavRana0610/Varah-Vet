@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Riyadh | Varah";
-  $description = "Poultry feed supplements from India for Riyadh feed mills, layer and broiler farms, vets, wholesalers and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements for Riyadh feed mills, layer and broiler farms from Varah Healthcare, India: toxin, gut, liver, shell and water support.";
   $keyword = "Poultry Feed Supplements manufacturer in Riyadh,Poultry Feed Supplements supplier in Riyadh,Poultry Feed Supplements exporter in Riyadh,Third party manufacturing of poultry feed supplements in Riyadh,Private label poultry feed supplements in Riyadh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Riyadh</h1>
-                    <p class="vpro-product-subtitle">Slide Down the Right Dune on the Right Afternoon and It Begins to Hum, as Deep as an Aeroplane, Under Your Seat</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Closed Houses and Feed Mills</p>
 
                     <div class="vpro-product-features">
-                        <p>It doesn't happen everywhere. The grains have to be round, dry, and all the same size, with a fine skin on them. Then when they slide they fall into step, bump against one another in the same beat, a hundred times a second, and the entire slope turns into a cello. One shower of rain, or a bit of dust in between, and it's just sand. For feed mills, layer and broiler farms, vets, wholesalers and importers that need a poultry feed supplements manufacturer in Riyadh, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry companies around Riyadh rely on closed houses, imported grain and groundwater. Problems with any of these soon appear in feed intake, litter or shells. For feed mills, layer and broiler farms, vets, wholesalers and importers that need a poultry feed supplements manufacturer in Riyadh, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, integrators, layer houses and small farms</li>
                             <li><i class="fas fa-check"></i> For imported maize, soya, wheat, barley and oils</li>
                             <li><i class="fas fa-check"></i> For toxins, heat, salty water, gut, liver, shells and litter</li>
-                            <li><i class="fas fa-check"></i> All the same size, dry, and in step</li>
+                            <li><i class="fas fa-check"></i> Formats for feed mixing and drinking water</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Steep Side</h2>
-                    <p class="vpro-science-desc">Now slide.</p>
+                    <h2 class="vpro-science-title">Where to Look When Results Fall</h2>
+                    <p class="vpro-science-desc">Start with the basics of the house.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Round Grains</h3>
-                                <p>Even birds, from the first week on.</p>
+                                <h3>Water Quality</h3>
+                                <p>Salt, sulphate, iron and warm pipes affect intake and droppings.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dry Skin</h3>
-                                <p>Dry litter. Damp kills the tone.</p>
+                                <h3>House Climate</h3>
+                                <p>Air speed, cooling pads and stocking density decide comfort in summer.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hum</h3>
-                                <p>A calm house. You hear it at the door.</p>
+                                <h3>Feed Lots</h3>
+                                <p>Keep samples of maize and soya so a problem can be traced.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sort,<br>Dry, Slide</h2>
+      <h2>Measure, Correct<br>and Support</h2>
       <p>
-        Then listen.
+        Let house data lead the decision.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sort</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Keep size and age together.
+          Compare water, feed, weight, eggs and losses with the target.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dry</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Get litter, air and water right.
+          Repair leaks, clean lines, adjust climate and check the feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Slide</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Let the batch run, and hear it.
+          Use one product for a clear purpose and review the outcome.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Does Your House Hum?</h2>
-                <p>An experienced keeper stands at the door for a minute before he goes in. A poultry feed supplements manufacturer in Riyadh's market likes this minute. A good house has a tone. If there's coughing in it, or screeching, or nothing at all, then something's got between the grains.</p>
-                <p>Often it's water. From deep wells it comes with salt, iron, sulphate, wet droppings follow and then sore feet. Often it's heat: closed house, tunnel, pads, wind speed over their backs, night lighting in July so that they eat when it's cool. Salts in the water during a heatwave only by plan, since there's plenty in there already.</p>
-                <p>Nearly all the feed's come by ship. Maize and soya with a slip for each lot, toxins tested. A binder can catch part of certain toxins at low levels. It's no licence for bad maize.</p>
-                <p>Shells: heat makes them thin, so coarse limestone in the afternoon and D3. Liver, gut: when the vet's found something, for the days on the label.</p>
-                <p>Antibiotics on prescription, waiting times kept, everything written down.</p>
-                <p>Newcastle, bird flu, bronchitis: vaccine, gate, shower, report.</p>
-                <p>Slide. The big heap of sand from the building site next door's lying in the garden, and the uncle's sitting on top of it on a tray. Off! Ffffft. Nothing. Sounds like a broom. It has to hum! The girl puts a handful through grandmother's sieve: look, there are pebbles in it, and dust, and a clothes peg. That's birds of three ages in one house, says the vet. Sort them. The nephew sieves till it's dark. Again. Ffft... mm. Was that something? Down there it's damp. Who watered? It was the tap over there, dripping, for days, that's the nipple line on the left. Washer, dry sand on it. And in one bucket there's a sour smell, that's the maize lot from the last ship, out with it, and for those that had some there's something for the liver till Tuesday week. The sun's been on it all afternoon. The uncle gets on the tray, quite humble now. Off. Mmmmmmm. It's coming from everywhere at once, the tray's trembling, his cheeks are trembling, next door a dog looks up. In the old days travellers would say there was a drum buried under the sand, or a town. Physicists brought a bag of it home to the laboratory, tipped it down a chute, and it hummed there as well, quite softly. One of them's still got the bag on his windowsill. He gives it a shake sometimes when a student says he understands everything.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements don't make a tone, they help one that's gone wrong. What do you hear at the door?</p>
+                <h2>Poultry Management in Closed Desert Houses</h2>
+                <p>Sound, smell and bird behaviour at the door often reveal a problem before the weekly report does. A poultry feed supplements manufacturer in Riyadh's market should still ask for figures: water per bird, feed per bird, temperature by hour and losses by day. These numbers show whether a flock has a feeding problem, a climate fault or the beginning of a disease.</p>
+                <p>Groundwater should be tested for total salts, sodium, chloride, sulphate, iron, nitrate and bacteria. High mineral content can cause wet droppings, damp litter and foot damage. Extra salts in the drinking line may then make matters worse. The nutritionist can lower sodium in feed, but heavily saline water needs treatment or a different source. Repeat the test after a change of well, since results can differ within the same area.</p>
+                <p>Long summers place cooling equipment under constant load. Dirty pads, loose belts and air leaks reduce wind speed over the birds. Service them before the season and test alarms and generators. Lighting and feeding programmes can move part of the intake to cooler hours. Electrolytes may be used briefly after the water analysis has been considered.</p>
+                <p>Most maize and soya arrives by sea and is stored again on land. Test suspicious lots for mycotoxins and moisture. A binder may reduce the effect of certain toxins when mixed at the correct rate, though it does not improve spoiled grain. Mills should also check that the binder suits their formula and pelleting conditions.</p>
+                <p>Coarse limestone, vitamin D3 and sufficient feed intake form the basis of a strong shell. Age and infectious bronchitis can also affect quality. Shell, gut or liver support should follow a finding and be limited to the labelled days. One change at a time makes the result easier to judge. Collect eggs carefully as well, because damage on belts and trays is easily mistaken for a feed problem.</p>
+                <p>Biosecurity remains essential in large and small units. Control vehicles and visitors, clean footwear, keep wild birds out and follow the vaccination plan. Suspected bird flu or Newcastle disease must be reported to the responsible authority. Antibiotics are used only as prescribed, with withdrawal periods recorded.</p>
+                <p>Early care is described under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and liquid calcium under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are worth using when they answer a measured need and fit the complete formula.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Riyadh</h2>
-                <p>Stand at the door for a minute, then write: that's what a poultry feed supplements supplier in Riyadh would like. Age, number, water test, temperature, feed lot.</p>
-                <p>Integrators test for months and in several houses. Poultry feed supplements for them need a data sheet that stands up to a nutritionist.</p>
-                <p>Stores at forty degrees are ovens, not stores.</p>
-                <p>On the next dune:</p>
+                <p>Bird age, flock size, house temperature, feed lot and water report are the most helpful details. A poultry feed supplements supplier in Riyadh can study them before proposing a product.</p>
+                <p>Integrators may want to compare houses over several weeks. Poultry feed supplements for such tests need a full data sheet, a fixed dose and the same feed in every house.</p>
+                <p>Avoid uncooled containers as a long-term store.</p>
+                <p>Products for each stage of the flock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills can tune <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed mills can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">poultry products under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Riyadh</h2>
-                <p>Registration, claims, halal evidence, stability in heat, Arabic text: importer, with our data. If you need a poultry feed supplements exporter in Riyadh, send the water test along with your first question.</p>
-                <p>Slide on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Mmmm? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks additives, claims, registration, Arabic text and halal evidence. If you need a poultry feed supplements exporter in Riyadh, include your water test and pelleting temperature with the enquiry.</p>
+                <p>Shipment details are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which figure has changed in your house? <a href="../contact-us.php" title="Contact Us">Tell our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

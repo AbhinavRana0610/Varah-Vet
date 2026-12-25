@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Argentina | Varah Healthcare";
-  $description = "Calcium liquid from India for Argentina dairy farms, egg farms, vets, dealers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Argentina dairy herds, egg farms, vets and importers. Varah Healthcare offers two strengths in 500 ml to 20 litre packs.";
   $keyword = "Calcium Liquid manufacturer in Argentina,Calcium Liquid supplier in Argentina,Calcium Liquid exporter in Argentina,Third party manufacturing of calcium liquid in Argentina,Private label calcium liquid in Argentina";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Argentina</h1>
-                    <p class="vpro-product-subtitle">Every Few Years the Glacier Pushes Right Across the Lake and Dams It Up, the Water Rises, Drips Through, Gnaws, and One Night the Ice Bridge Falls, and Nobody Can Say Beforehand Which Night</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Fresh Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>People have been sitting on the wooden steps with flasks for four days. There's a crack, everyone leaps up. Only a bit the size of a bus. The ranger looks at the trickle down at the bottom, it's as thick as an arm now, yesterday it was a finger. Go to sleep, he says. No one does. At three it's thunder, it's dark, and they only hear it. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Argentina, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Many Argentine dairy herds calve in autumn, when large groups of cows move from the dry paddock to the milking herd within weeks. Oral calcium has a place in that period, but only for suitable animals. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Argentina, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Watch the trickle</li>
+                            <li><i class="fas fa-check"></i> Farm and clinic sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Wooden Steps With a Flask</h2>
-                    <p class="vpro-science-desc">That was only a bus.</p>
+                    <h2 class="vpro-science-title">Reading the Cow After Calving</h2>
+                    <p class="vpro-science-desc">Her posture tells staff what is safe to do.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Finger</h3>
-                                <p>Udder filling, tail bones soft. Days to go.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>Oral support may be considered if she is on the risk list.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Arm</h3>
-                                <p>Restless, off by herself. Tonight, maybe.</p>
+                                <h3>Unsteady or Dull</h3>
+                                <p>Call the vet early and keep her on ground with good grip.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bridge Falls</h3>
-                                <p>Calf's out, she's up. Now it's your turn.</p>
+                                <h3>Down or Flat</h3>
+                                <p>Give nothing by mouth. She needs urgent veterinary treatment.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Watch,<br>Wait, Act</h2>
+      <h2>Plan, Observe<br>and Record</h2>
       <p>
-        Go to sleep.
+        A written routine helps during busy calving weeks.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Watch</h3>
+        <h3>Step 1: Plan</h3>
         <p>
-          Check the close-up mob several times a day.
+          List older, high-yielding and previously affected cows.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wait</h3>
+        <h3>Step 2: Observe</h3>
         <p>
-          Hold back while the ice is still standing.
+          Check that each fresh cow stands, swallows and eats.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Act</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Give the dose in the first hours, by label.
+          Note product, amount, time and any veterinary visit.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Thick's the Trickle?</h2>
-                <p>Three hundred cows calve in sixty days, somebody drives through the mob with a drum in the back and drenches everything that's got a tail. A calcium liquid manufacturer in Argentina's market gets off the quad. Which ones? From the third calf, high yields, fat, down last year. The vet puts a mark on them. First-calvers seldom.</p>
-                <p>What decides it is the dam before that. Three weeks on a paddock of lucerne or heavily fertilised oats, there's calcium and potassium in heaps, and when the bridge falls her body's asleep. So maize silage, hay, magnesium, anionic salts if somebody's checking urine.</p>
-                <p>After calving, once she's up and swallowing: one dose, slowly. Then one more by the label, mostly the next milking. She mustn't gulp it down lying on her side.</p>
-                <p>Down, cold, neck twisted: a vet, a slow drip, out of the sun, prop her up. Wobbly on winter oats, twitching: that could be magnesium, that's minutes.</p>
-                <p>Layers: coarse limestone in the afternoon. The liquid on hot days with cracked eggs, for some days, if hens are on the label.</p>
-                <p>6000 mg in 100 ml with Calcium Gold, 3000 mg with Calcium Xtrapower, D3, B12, phosphorus, Shatavari, Jivanti in both. Those two herbs have to go through registration.</p>
-                <p>Crack! The uncle leaps up. Now! He's got eleven bottles in his arms, he's pouring one into the cow, that's the aunt in a black and white sheet. That was the shed door, says the grandmother. Sit down. The aunt's grazing. She hasn't even got a trickle. On the third the girl's fallen asleep on the vet's shoulder. The aunt goes off by herself to the fence, she looks at her tummy. Hm, says the vet, that's an arm. At three it thunders. That's to say, it goes flop. Something steaming, with ears. She's up, she's licking, she's swallowing. One bottle, up to there, then another at the next milking. The uncle was holding the torch, he missed it all, he had his eyes shut. A man had been to see it five times, each time he'd left on the last day, and each time it had come down that night. The sixth time he brought his grown-up son. They hadn't spoken much for years. Four days on the steps, there's not a lot to do there. On the last evening the son said, we could stay another night. The father looked at him. Yes, he said. I don't need the glacier for that.</p>
-                <p>While the ice stands: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's for the night it falls. A finger or an arm?</p>
+                <h2>Reducing Low Calcium Problems Around Calving</h2>
+                <p>Milk fever is usually prepared for in the dry period and only becomes visible after calving. A calcium liquid manufacturer in Argentina's market should say so, because a bottle given on the last day cannot correct three weeks of unsuitable feeding. Close-up cows need their own paddock or pen, a weighed ration and someone who sees them several times a day.</p>
+                <p>Lucerne is excellent for milking cows but unsuitable for this group, as it carries high calcium and often high potassium. Heavily fertilised winter oats can create a similar mineral imbalance. Maize silage and tested grass hay with sufficient magnesium are easier to balance. If anionic salts are added, the veterinarian should follow urine pH and feed intake.</p>
+                <p>Not every cow needs a drench. First-calf heifers are seldom affected, while risk rises from the third lactation, in fat cows and in those with a previous case. Marking these animals with a coloured tag keeps the decision simple at night. The label states the amount and whether a second dose is suitable.</p>
+                <p>Handling matters as much as the dose. Keep the head level, give the liquid slowly and stop if she coughs. Never use a bottle or tube on a cow lying on her side. While waiting for the vet, support her on her breastbone, offer shelter and keep other cattle away.</p>
+                <p>Not all weakness is low calcium. Twitching, excitement and sudden collapse on young oats or grass can point to magnesium deficiency, which can kill within hours. In wet lowlands of Buenos Aires province, the plant known as duraznillo causes harmful calcium deposits in cattle. Extra calcium and vitamin D would be wrong for those animals.</p>
+                <p>The difference between our two liquids is strength. Calcium Gold contains 6000 mg calcium per 100 ml and Calcium Xtrapower 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are present in both. Egg farms may consider short use in hot weather if laying hens are named on the label, alongside coarse limestone in the daily feed.</p>
+                <p>Read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the rest of the transition diet, or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shell quality. Calcium liquid is best kept as a targeted tool for listed cows, supported by careful feeding before they calve.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Argentina</h2>
-                <p>What's the close-up mob eating, which cows went down last year? A calcium liquid supplier in Argentina looks at the trickle first. For hens age, lime, heat.</p>
-                <p>Vets on big dairies could work with one coloured ear tag for risk. Calcium liquid's then used on thirty and not on three hundred.</p>
-                <p>Cool, dark, shut.</p>
-                <p>On the same steps:</p>
+                <p>How many cows calve each month, and how many went down last year? A calcium liquid supplier in Argentina can estimate a sensible quantity from those two figures and advise on container size.</p>
+                <p>Large dairies may prefer 20 litre containers with a measuring pump, while clinics handle small bottles more easily. Calcium liquid in either size should be shaken if directed and used before expiry.</p>
+                <p>Avoid storage in vehicles or metal sheds that become very hot.</p>
+                <p>Products connected with this stage:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Dealers might carve <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Dealers and clinics can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Argentina</h2>
-                <p>Twenty litres for big dairies, with a pump that measures. If you need a calcium liquid exporter in Argentina, ask your importer whether that size may be sold as well.</p>
-                <p>At three in the morning: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Crack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbal ingredients can affect how a liquid is classified. For buyers who need a calcium liquid exporter in Argentina, we provide the full list, including Shatavari and Jivanti, for the importer's review before pack sizes are fixed.</p>
+                <p>Leak checks and carton packing are part of <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Preparing for autumn calving? <a href="../contact-us.php" title="Contact Us">Share your herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Should I drench the whole mob?</span>
+                        <span>Should every fresh cow receive oral calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, those your vet has marked. Better to put work into the three weeks beforehand.</p>
+                        <p>No. Use it for cows selected with your vet, and put the main effort into feeding during the last three weeks before calving.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I tell calcium from magnesium trouble?</span>
+                        <span>How can calcium and magnesium deficiency be told apart?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Twitching and wildness on young grass or oats points to magnesium. Both are emergencies, so call the vet.</p>
+                        <p>Twitching and excitement on lush oats suggest low magnesium, while milk fever usually brings weakness and cold ears. Both are emergencies for a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it while she's lying on her side?</span>
+                        <span>May I drench a cow lying on her side?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Never. A calcium liquid supplier in Argentina has to warn you: she'd breathe it in.</p>
+                        <p>Never, because she may inhale it. A calcium liquid supplier in Argentina should direct you to immediate veterinary help.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which pack sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Argentina.</p>
+                        <p>Sizes range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Argentina with your preferred size.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Should I drench the whole mob?",
+      "name": "Should every fresh cow receive oral calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, those your vet has marked. Better to put work into the three weeks beforehand."
+        "text": "No. Use it for cows selected with your vet, and put the main effort into feeding during the last three weeks before calving."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I tell calcium from magnesium trouble?",
+      "name": "How can calcium and magnesium deficiency be told apart?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Twitching and wildness on young grass or oats points to magnesium. Both are emergencies, so call the vet."
+        "text": "Twitching and excitement on lush oats suggest low magnesium, while milk fever usually brings weakness and cold ears. Both are emergencies for a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it while she's lying on her side?",
+      "name": "May I drench a cow lying on her side?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Never. A calcium liquid supplier in Argentina has to warn you: she'd breathe it in."
+        "text": "Never, because she may inhale it. A calcium liquid supplier in Argentina should direct you to immediate veterinary help."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which pack sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Argentina."
+        "text": "Sizes range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Argentina with your preferred size."
       }
     }
   ]

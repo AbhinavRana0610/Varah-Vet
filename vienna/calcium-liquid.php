@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Vienna | Varah Healthcare";
-  $description = "Calcium liquid from India for Vienna dairy farms, egg farms, vets, clinics and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Vienna importers, vets, dairy farms and egg farms by Varah Healthcare: Calcium Gold, Calcium Xtrapower, 500 ml to 20 l.";
   $keyword = "Calcium Liquid manufacturer in Vienna,Calcium Liquid supplier in Vienna,Calcium Liquid exporter in Vienna,Third party manufacturing of calcium liquid in Vienna,Private label calcium liquid in Vienna";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Vienna</h1>
-                    <p class="vpro-product-subtitle">At Midnight on New Year's Eve the Radio Plays the Big Bell and Then at Once a Waltz, and in Kitchens, Streets and Stairwells the Whole Country Starts to Dance</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower: Timing, Dose and Safe Use</p>
 
                     <div class="vpro-product-features">
-                        <p>Boom. Everybody's counting. Then the first notes, so soft that you have to go shh. Grandfather's already got his arm out. In slippers, round the table, between the coats, on the snow outside. It lasts ten minutes. If you begin at eleven it's silly. If you look for your shoes at a quarter past you've missed it. For dairy farms, egg farms, vets, clinics and importers that need a calcium liquid manufacturer in Vienna, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Oral calcium is useful for a short period around calving and has little purpose at other times. Buyers therefore need directions that say clearly when to use it, for which cow and when to stop. For dairy farms, egg farms, vets, clinics and importers that need a calcium liquid manufacturer in Vienna, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> At midnight, not at eleven</li>
+                            <li><i class="fas fa-check"></i> Bottles and cans from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Kitchen in Slippers</h2>
-                    <p class="vpro-science-desc">Shh, now.</p>
+                    <h2 class="vpro-science-title">The Right Moment for Oral Calcium</h2>
+                    <p class="vpro-science-desc">Early use can work against the cow.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bell</h3>
-                                <p>The calf's born. That's the signal.</p>
+                                <h3>Before Calving</h3>
+                                <p>Usually no extra calcium. The dry cow ration should prepare her own regulation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Waltz</h3>
-                                <p>One dose, and a second by the label.</p>
+                                <h3>At Calving</h3>
+                                <p>A labelled dose may suit a standing cow from a risk group.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dancing Lessons</h3>
-                                <p>Three weeks of dry-cow care beforehand.</p>
+                                <h3>After Calving</h3>
+                                <p>A second dose can follow if the label and the veterinarian advise it.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Practise,<br>Listen, Dance</h2>
+      <h2>A Calving List<br>for the Barn</h2>
       <p>
-        One, two, three.
+        Everyone on duty should know the plan.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Practise</h3>
+        <h3>Step 1: Mark</h3>
         <p>
-          Get dry cows ready through their feed.
+          Write lactation number and earlier milk fever beside each due date.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Observe</h3>
         <p>
-          Be there at calving for those at risk.
+          Check standing, swallowing, ear temperature and appetite after calving.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Dance</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Dose on time, then sit down again.
+          Note the dose, the time and who gave it.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Do You Know When Midnight Is?</h2>
-                <p>Calcium given for weeks before calving is dancing at eleven: the cow gets used to being served and forgets how to fetch it for herself. A calcium liquid manufacturer in Vienna's market therefore waits for the bell. She's calved, she's standing, she's swallowing: now. The second dose at the time that's on the label. Finished.</p>
-                <p>Not everyone dances. Those at risk do: from the third calf, lots of milk, overweight, milk fever once already. Dual-purpose cows less often than others, but they get fat more easily.</p>
-                <p>A quarter past means she's lying there, cold ears, neck to one side. Then it's no longer a waltz but a vet, a drip, slowly, and never anything by mouth.</p>
-                <p>The lessons: hay and straw low in potassium, magnesium, minerals for dry cows without much calcium. Grass silage from well-manured meadows is often the culprit. Acid salts only with a vet and urine tests.</p>
-                <p>Hens dance every evening: coarse lime late in the day, light, vitamin D. The liquid now and then, if they're on the label.</p>
-                <p>Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. Whether those two plants may go in feed there's a question for the importer.</p>
-                <p>Is it time? It's nine o'clock. The uncle's got his tails on, he's dancing with the cow, that's the aunt in a brown jumper, she's not due till next week. One, two, three. He's got eleven bottles in his tailcoat. She'd like to sit down. The grandmother turns off the radio. Practise, she says, practise is allowed. So: straw, the hay from the poor meadow, a pinch from the white bag. That's for three weeks. The uncle's fallen asleep in his tails on the bench. Night after night the girl's got her ear to the door. Then, on Thursday, boom. The calf's there. Shh. The vet's got one bottle, from its neck as far as this line, she's standing, she's swallowing. One, two, three. At breakfast the other. The clock says ten past, and it's over. What, already? says the uncle, he's looking for his second shoe. Two old people lived one above the other in the same house, they'd only ever nodded on the stairs. One New Year's Eve the power went, no radio, no bell. She stood there in the dark in her good dress. Then something was knocking on her ceiling. Tock, tock-tock. Tock, tock-tock. It was his walking stick. She counted along. At the end she took the broom and thanked him.</p>
-                <p>The lessons: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is ten minutes. Who'll be listening for the bell?</p>
+                <h2>Good Timing Makes the Difference</h2>
+                <p>A cow normally draws calcium from bone and gut when milk production starts. If she receives plenty of calcium for weeks beforehand, this mechanism responds slowly. A calcium liquid manufacturer in Vienna's market should say so on the first page of its advice. The liquid is meant for the hours around calving, not for the dry period.</p>
+                <p>Forage explains many cases. Silage from meadows that receive a lot of slurry tends to be high in potassium, and lucerne from the plains is rich in calcium. Neither is ideal for cows close to calving. Straw, suitable hay, low-potassium grass and enough magnesium are safer building blocks. Diets with acidifying salts need urine tests and veterinary guidance.</p>
+                <p>Risk is not the same for every animal. Cows from the third calving onward, high producers, very fat cows and those with an earlier case deserve more attention. First-calf heifers rarely need oral calcium. A marked list saves product and keeps staff from dosing by habit.</p>
+                <p>Safety comes first with every drench. The cow must be standing, alert and able to swallow. Give the liquid slowly with her head only slightly raised. If she is lying down, has cold ears or holds her neck in a bend, give nothing by mouth and call the veterinarian at once.</p>
+                <p>Egg farms use calcium in another way. Hens build most of the shell during the night, so coarse limestone in the afternoon feed is the usual base. Vitamin D, phosphorus, light and gut health also influence shells. The liquid may be used for a limited time when hens are named on the label.</p>
+                <p>Calcium Gold supplies 6000 mg of calcium in 100 ml, and Calcium Xtrapower supplies 3000 mg. Both also contain vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer has to check whether these two herbs can be used in feed, and whether any reference to milk fever is permitted.</p>
+                <p>For cows in milk, read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and ask for a low-calcium blend for the close-up group. Other stages are covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Egg producers can read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid then remains a short, targeted aid for animals that really need it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Vienna</h2>
-                <p>Calving dates, lactation, condition, potassium in the silage: a calcium liquid supplier in Vienna practises with those first. For hens age, cracks.</p>
-                <p>Clinics could mark each list of due dates with a small bell. Calcium liquid's then in the right barn that night.</p>
-                <p>Frost-free, dark, upright.</p>
-                <p>In the same three-four time:</p>
+                <p>Let us know the number of calvings, the share of older cows and last year's cases. A calcium liquid supplier in Vienna can work out a sensible pack size and quantity from these figures.</p>
+                <p>Wholesalers might deliver a printed calving list with each carton. Calcium liquid will then be used by date and risk group, which also makes repeat orders easier to predict.</p>
+                <p>Keep containers upright, dark and free from frost.</p>
+                <p>Products for the same farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Clinics might conduct <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Veterinary groups can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Vienna</h2>
-                <p>Feeds for a particular nutritional purpose have a list with conditions of their own, milk fever's on it. If you need a calcium liquid exporter in Vienna, the importer checks if the item belongs there.</p>
-                <p>Boom: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Shh? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>EU law has a special list for feeds with particular nutritional purposes, and reducing the risk of milk fever is one of them. If you need a calcium liquid exporter in Vienna, ask the importer whether these formulas meet the conditions.</p>
+                <p>Packing and dispatch are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>When are most of your cows due? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why not give calcium before calving?</span>
+                        <span>Why is calcium not given for weeks before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Then her body gets out of practice at drawing on bone. Low calcium, then a dose at calving, is the usual idea.</p>
+                        <p>It can slow the cow's own calcium release from bone. A low-calcium dry cow ration is usually preferred.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When's the second dose?</span>
+                        <span>When may a second dose be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By the label, often some twelve hours later. Ask your vet if she's unsteady.</p>
+                        <p>Follow the label. Many oral products use a gap of about twelve hours, but ask your vet if the cow is unsteady.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's lying down. What now?</span>
+                        <span>What if the cow cannot stand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ring a vet at once. A calcium liquid supplier in Vienna mustn't advise you to pour.</p>
+                        <p>Call a veterinarian immediately. A calcium liquid supplier in Vienna must never advise pouring liquid into her mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which packs are there?</span>
+                        <span>Which strengths and packs are offered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Vienna.</p>
+                        <p>Two strengths, from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Vienna with the expected quantity.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why not give calcium before calving?",
+      "name": "Why is calcium not given for weeks before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Then her body gets out of practice at drawing on bone. Low calcium, then a dose at calving, is the usual idea."
+        "text": "It can slow the cow's own calcium release from bone. A low-calcium dry cow ration is usually preferred."
       }
     },
     {
       "@type": "Question",
-      "name": "When's the second dose?",
+      "name": "When may a second dose be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By the label, often some twelve hours later. Ask your vet if she's unsteady."
+        "text": "Follow the label. Many oral products use a gap of about twelve hours, but ask your vet if the cow is unsteady."
       }
     },
     {
       "@type": "Question",
-      "name": "She's lying down. What now?",
+      "name": "What if the cow cannot stand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ring a vet at once. A calcium liquid supplier in Vienna mustn't advise you to pour."
+        "text": "Call a veterinarian immediately. A calcium liquid supplier in Vienna must never advise pouring liquid into her mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "Which packs are there?",
+      "name": "Which strengths and packs are offered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Vienna."
+        "text": "Two strengths, from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Vienna with the expected quantity."
       }
     }
   ]

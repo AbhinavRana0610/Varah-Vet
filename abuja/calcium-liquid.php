@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Abuja | Varah Healthcare";
-  $description = "Calcium liquid from India for Abuja layer farms, dairies, vets and importers from Varah Healthcare: Calcium Gold and Xtrapower with vitamin D3 and B12.";
+  $description = "Calcium liquid from India for Abuja layer farms, dairies, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Abuja,Calcium Liquid supplier in Abuja,Calcium Liquid exporter in Abuja,Third party manufacturing of calcium liquid in Abuja,Private label calcium liquid in Abuja";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,10 +74,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Abuja</h1>
-                    <p class="vpro-product-subtitle">Thirty Trays Up the Hill, Twenty-Nine and a Half Down</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Layer Farms and Selected Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Between the farm gate and the Wuse market there are eleven speed bumps, and an egg feels every one. A sound shell is not a luxury here. It is suspension. For layer farms, dairies, vets and importers that need a calcium liquid manufacturer in Abuja, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Thin shells, cracked eggs and weak cows after calving are different problems, although calcium is linked to all of them. Finding the cause saves both product and money. For layer farms, dairies, vets and importers that need a calcium liquid manufacturer in Abuja, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying flocks where the label includes them</li>
                             <li><i class="fas fa-check"></i> For dairy cows a vet considers at risk</li>
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What Breaks an Egg</h2>
-                    <p class="vpro-science-desc">Suspects, in order of interview.</p>
+                    <h2 class="vpro-science-title">Finding the Cause of Cracked Eggs</h2>
+                    <p class="vpro-science-desc">Check transport, handling and flock separately.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Road</h3>
-                                <p>Eleven bumps and one driver.</p>
+                                <h3>Transport</h3>
+                                <p>Rough roads, worn trays and high stacks break sound shells.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tray</h3>
-                                <p>Old, soft and over-stacked.</p>
+                                <h3>Handling</h3>
+                                <p>Infrequent collection and crowded nests increase damage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hen</h3>
-                                <p>Age, heat, feed or illness.</p>
+                                <h3>Flock</h3>
+                                <p>Age, heat, illness and low calcium intake reduce shell quality.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Collect,<br>Compare, Correct</h2>
+      <h2>Count, Check<br>and Correct</h2>
       <p>
-        Before opening the can.
+        A few days of counting can guide the decision.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Collect</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Count at the cage, not in town.
+          Record cracked eggs at the house and again at the market.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Compare</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          By age, row, house and week.
+          Compare results by flock age, house and feed batch.
         </p>
       </div>
 
@@ -192,7 +192,7 @@
         </div>
         <h3>Step 3: Correct</h3>
         <p>
-          Whatever the count points at.
+          Change the ration, handling or transport as the figures suggest.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Shells, Calving and Calcium in Abuja</h2>
-                <p>Egg farmers around the city do their sums every evening, and cracked eggs are the line that hurts. A calcium liquid manufacturer in Abuja's market would like you to find out where they crack. If they're whole at the cage and broken in Garki, talk to the driver. If they come out thin, look at hen age, feed calcium, coarse particles, water intake and night heat, in that order, and preferably with a vet.</p>
-                <p>A hen forms most of her shell after dark. She needs coarse limestone or shell grit in the crop at that hour, not powder at dawn. A labelled liquid can support a flock for a stated time when the feed's right. Pour it into a wrong ration and you'll have the same thin eggs with a higher water bill.</p>
-                <p>Dairy cows are the second story. High yielders that have calved before can run low in calcium. The vet names them. If a named cow is standing, alert and able to swallow, use the oral product as planned. If she's down, don't pour. Send for the vet, keep her on her chest and give her shade.</p>
-                <p>Village cattle that calve in the bush and feed one calf rarely need any of this. If someone tells you that each cow must have a bottle, ask how many bottles he has left to sell.</p>
-                <p>Calcium Gold provides 6000 mg per 100 ml and Calcium Xtrapower 3000 mg. Keep them out of the sun, and clean every line and drinker after use. Sweet, herbal liquid in a warm pipe is a housing estate for bacteria.</p>
-                <p>Send an egg to the National Assembly. Take ten eggs from one row, write a number on each one in pencil and appoint them delegates. They're to travel by the usual van, usual driver, usual tray, along the usual road. At every stop an observer looks at each and records casualties. Suppose seven reach the market and are sworn in by the egg woman, who knocks each gently against its neighbour and listens. Then send ten from the oldest house down the same road. Only four arrive. Now you have proof, for road, driver and bumps were identical. It was the hen. Next, ten from the same old house in new trays with a slower driver. Seven. Aha, so it was both. This inquiry took two mornings and thirty eggs, and unlike certain others it published its findings.</p>
-                <p>Take shell and liver questions on to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, cows to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and daily cattle minerals to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Use calcium liquid when the inquiry points to it. And give the driver a cushion, for morale.</p>
+                <h2>Calcium for Layers and Dairy Cows in Abuja</h2>
+                <p>Commercial egg farms are a major part of livestock production around the city, and broken eggs reduce income every day. A calcium liquid manufacturer in Abuja's market should first ask where the damage occurs. Eggs that are sound at the farm and cracked in the shop point to trays, stacking or the road. Eggs that are already thin at collection call for a review of the flock and its feed.</p>
+                <p>Hens build most of the shell during the night. Coarse limestone or shell grit eaten in the afternoon releases calcium slowly while the bird rests. Layer feed must also contain the right balance of phosphorus and vitamin D3. If these basics are missing, adding a liquid to the drinking water cannot repair the ration and only raises the cost per tray.</p>
+                <p>Heat is the next factor. From about February to April, hens eat less and pant more, and shells often become thinner. Good air movement, cool drinking water and feeding in the early morning and evening are the first measures. A calcium liquid may be used for a limited period when laying hens are listed on the label and the feed has been checked.</p>
+                <p>In dairy cows, the main concern is milk fever around calving, especially in older crossbreds with high yields. Early signs include cold ears, unsteady walking and loss of appetite. A cow that is standing, alert and able to swallow may receive an oral product on veterinary advice. Give it slowly, with her head in a natural position, so that no liquid enters the lungs.</p>
+                <p>A cow that is lying down or cannot swallow must not be dosed by mouth. Prop her on her chest, provide shade and call a veterinarian at once, because she may need calcium into the vein under medical supervision. Low-yielding range cows that nurse a single calf seldom need routine calcium drenches.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml, and Calcium Xtrapower contains 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. Half a litre therefore provides about 30 g or 15 g of calcium. Sweet, mineral-rich liquids can encourage slime in drinking lines, so flush the system after each course.</p>
+                <p>Read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shell and liver support, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for early lactation and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily ruminant feeding. Calcium liquid is best reserved for a defined group, a defined period and a confirmed need.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Abuja</h2>
-                <p>Layer farms should send hen numbers, age, daily litres drunk and cracks counted at the cage. A calcium liquid supplier in Abuja can work out a period and a pack from this, or tell you to look at the limestone.</p>
-                <p>Vets who serve dairies may state calvings per month and preferred strength. Calcium liquid for cows and for hens should be stored and explained separately.</p>
-                <p>Order for the hot months in good time. Heat and poor shells arrive in the same car.</p>
-                <p>Others called to give evidence:</p>
+                <p>Layer farms should provide hen numbers, age, water use per day and cracked eggs counted at the house. A calcium liquid supplier in Abuja can then estimate the quantity for the labelled period.</p>
+                <p>Dairies and vets can state expected calvings per month and the preferred strength. Calcium liquid for hens and for cows should be stored with separate, visible instructions.</p>
+                <p>Order before the hottest months and keep containers out of direct sun.</p>
+                <p>Useful products for the same farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver in layers.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in early milk.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants every day, not for hens.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For future layers.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and recovery.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
                 </div>
-                <p>Poultry distributors may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium line of their own</a>.</p>
+                <p>Poultry distributors can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium product under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Abuja</h2>
-                <p>Registration must cover the strength, the species and the claim. If you need a calcium liquid exporter in Abuja, tell the importer to ask about hens and cows as two questions.</p>
-                <p>What comes next is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How many delegates arrived? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Registration may depend on strength, species and claim. If you need a calcium liquid exporter in Abuja, ask your importer to review the use for hens and the use for cows as two separate questions.</p>
+                <p>Packing and documents are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Send your flock or herd figures by <a href="../contact-us.php" title="Contact Us">enquiry form</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, if she is weak or cannot swallow. Get a vet. Contact us as a calcium liquid exporter in Abuja for product facts.</p>
+                        <p>No. Give nothing by mouth to a cow that is down, and call a veterinarian at once. Contact us as a calcium liquid exporter in Abuja for product facts only.</p>
                     </div>
                 </div>
             </div>
@@ -346,7 +346,7 @@
       "name": "Should a cow that is lying down be given a dose?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, if she is weak or cannot swallow. Get a vet. Contact us as a calcium liquid exporter in Abuja for product facts."
+        "text": "No. Give nothing by mouth to a cow that is down, and call a veterinarian at once. Contact us as a calcium liquid exporter in Abuja for product facts only."
       }
     }
   ]

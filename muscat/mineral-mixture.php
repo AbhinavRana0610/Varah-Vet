@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Muscat | Varah Healthcare";
-  $description = "Mineral mixture from India for Muscat goat, sheep, cattle and dairy farms, mills, farm shops and importers from Varah Healthcare: calcium, zinc, vitamins.";
+  $description = "Mineral mixture for Muscat goat, sheep, cattle and dairy farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins in 1-20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Muscat,Mineral Mixture supplier in Muscat,Mineral Mixture exporter in Muscat,Third party manufacturing of mineral mixture in Muscat,Private label mineral mixture in Muscat";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Muscat</h1>
-                    <p class="vpro-product-subtitle">The Roses Must Be Picked Before Sunrise, and Then a Clay Pot Sits on the Fire for Half a Day</p>
+                    <p class="vpro-product-subtitle">Measured Calcium, Phosphorus, Zinc and Vitamins for Goats, Sheep and Cattle in Oman</p>
 
                     <div class="vpro-product-features">
-                        <p>High up on the mountain, on terraces like stairs, it smells in April in such a way that people get out of the car. They tie the blossoms in a cloth, tip them into a copper bowl, set a pot of cold water on top, and wait. Drop by drop it collects. From a whole sack you get a small bottle. For goat, sheep, cattle and dairy farms, mills, farm shops and importers that need a mineral mixture manufacturer in Muscat, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>A few grams of minerals can influence bone, hooves, appetite and fertility, but only when they fit the rest of the ration. Browse, Rhodes grass, dates and well water each change the calculation. For goat, sheep, cattle and dairy farms, mills, farm shops and importers that need a mineral mixture manufacturer in Muscat, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For Rhodes grass, browse, straw, barley and dates</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Drops, not buckets</li>
+                            <li><i class="fas fa-check"></i> Suitable daily measure for each class of animal</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Mountain Terrace</h2>
-                    <p class="vpro-science-desc">Mind the thorns.</p>
+                    <h2 class="vpro-science-title">What Local Feeds May Lack</h2>
+                    <p class="vpro-science-desc">Use an analysis to confirm the picture.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Sack</h3>
-                                <p>Fodder. Kilos, every day.</p>
+                                <h3>Rhodes Grass and Straw</h3>
+                                <p>Phosphorus and zinc may be low, depending on soil and harvest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drop</h3>
-                                <p>Minerals. Grams, every day.</p>
+                                <h3>Dates</h3>
+                                <p>They provide sugar and energy but only small amounts of key minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cold Pot</h3>
-                                <p>The gut. It has to catch them.</p>
+                                <h3>Barley</h3>
+                                <p>It supplies phosphorus but needs a separate calcium source.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pick,<br>Distil, Fill</h2>
+      <h2>Observe, Test<br>and Measure</h2>
       <p>
-        Before sunrise.
+        Small animals need especially accurate dosing.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pick</h3>
+        <h3>Step 1: Observe</h3>
         <p>
-          Collect facts on feed and water.
+          Check hooves, coat, appetite, fertility and unusual chewing.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Distil</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Bring it down to the real gap.
+          Review forage and water, with blood tests where the vet advises.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fill</h3>
+        <h3>Step 3: Measure</h3>
         <p>
-          One measure, each day, dry.
+          Use a scale or marked scoop for the correct body size.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Whole Sack for One Little Bottle</h2>
-                <p>That's how it is with minerals as well. A goat eats a kilo and a half in dry weight a day, and in there are a few grams on which it depends whether she comes into season, whether the kid gets to its feet, whether her hooves hold. A mineral mixture manufacturer in Muscat's market deals in those drops.</p>
-                <p>What's lacking? With Rhodes grass and straw it's phosphorus and zinc quite often. With a lot of lucerne calcium's plentiful, and with a lot of barley phosphorus is. Dates bring sugar and next to nothing else. And well water brings salt, more than you'd like, so get that checked before you hang up a salt block.</p>
-                <p>In our mixture there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, with vitamins and lactobacillus. General guide: 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep. Small mountain goats get less, by the vet's advice.</p>
-                <p>Rams and bucks being fattened on barley: careful with extra phosphorus, because of stones.</p>
-                <p>Sheep's copper to be checked. Camels aren't on the label. Hens need their own mix. Evidence on vitamins and culture goes to the importer.</p>
-                <p>Distil it. In the kitchen there's a big pot, and everything that your goats get goes in, on slips of paper: straw, two armfuls. Barley, a tin. Dates, from the uncle, secretly. Well water. Bread. Leaves, on Fridays. Lid on, and now it's boiled down, that's to say the vet's sitting there with a calculator and is muttering. The nephew keeps on lifting the lid. Leave it! Half an hour later there's the first drop, he says it aloud: phosphorus, a bit short. Second drop: zinc, a lot too short. Third: calcium, it's enough, just. And then comes one that nobody wanted, plop, a fat one: salt. Out of the well! And you've got a salt block hanging in there as well, says the vet. It's taken down, and the goats look after it. So what goes in the little bottle? One measure of mineral, eighteen grams, for this breed, over the barley in the evening, for all twenty of them. The boy fetches a coffee cup, weighs it, makes a scratch on it with a nail. That's it? asks the uncle, disappointed, out of such a big pot? That's it. Nobody mentions the dates, but he goes red. The real rose water isn't clear like that from the shop, it's brownish and tastes of smoke. The families up there know whose it is with their eyes closed. A splash goes in the coffee, another behind your ear.</p>
-                <p>Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Market goats and rumen: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Weak ones: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture's what's in the little bottle. What's dripping out of yours?</p>
+                <h2>Mineral Feeding for Goats, Sheep and Cattle</h2>
+                <p>A small mountain goat should not receive the same amount as a large ewe or a growing calf. A mineral mixture manufacturer in Muscat's market needs to ask about species and body weight, not only the number of animals. The veterinarian can reduce the general daily guide where animals are small, eat little or already receive another mineral product.</p>
+                <p>The product supplies 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram, together with vitamins and lactobacillus. General use is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, goats and sheep. These figures are a starting point for a full ration check. Cows close to calving often need a different, low-calcium plan, so ask the nutritionist before feeding it in the last weeks of pregnancy.</p>
+                <p>Rhodes grass is widely grown and fed, but its mineral level changes with fertiliser, water, maturity and drying. Straw usually supplies less nutrition than well-cut hay. A mixed sample from several bales gives a more useful result than one handful. Farms should repeat the test when they change supplier or cutting stage.</p>
+                <p>Salt water can make an ordinary salt block unnecessary or even harmful. Test the well before hanging a block, and make sure animals always have enough drinking water. A very salty source may reduce intake. The importer or distributor should keep mineral mixture, salt and electrolyte products clearly separated on the shelf.</p>
+                <p>Rams and bucks on a barley ration may already receive plenty of phosphorus. Adding more can contribute to urinary stones when calcium and water are not balanced. A nutritionist may prefer limestone and a different mineral plan. Any male animal that strains, kicks at its belly or passes little urine needs immediate help.</p>
+                <p>Sheep also need a check of total copper from feed, licks and pasture. Our mixture is not intended for hens or camels. Give the measured amount with palatable feed and observe whether all animals eat it. Loose powder in an open yard is easily lost to wind, moisture or stronger animals.</p>
+                <p>Use <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for lactation support, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen changes and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> after illness. A mineral mixture should remain a measured part of the daily ration for as long as the calculation supports it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For grass hay, browse, straw and barley diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Muscat</h2>
-                <p>Write down everything that goes in the pot, dates too, and send it to a mineral mixture supplier in Muscat with number, breed and a water test.</p>
-                <p>Shops sell to keepers with five to fifty goats. Mineral mixture in one and five kilo packs suits them, with a scoop marked for goats.</p>
-                <p>Keep it in shade, shut, away from the sprinklers.</p>
-                <p>On other terraces:</p>
+                <p>List grass, browse, barley, dates and other feeds, then add animal weight and water results. A mineral mixture supplier in Muscat can compare this information with the standard formula.</p>
+                <p>Farm shops may prefer one and five kilogram packs for families with small herds. Mineral mixture for feed mills or larger farms can be supplied in bigger packs, up to 20 kg.</p>
+                <p>Place bags on a raised surface, away from irrigation and wash water.</p>
+                <p>Products for the wider feeding plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Farm shops could have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a goat mineral of their own</a>.</p>
+                <p>Shops can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small-ruminant mineral in their own pack</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Muscat</h2>
-                <p>Culture, vitamin carriers, copper, class and label are gone through by the importer. If you need a mineral mixture exporter in Muscat, reckon with head count and a cool store.</p>
-                <p>The path down leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who gave them the dates? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Copper level, bacterial culture, vitamin carrier, batch analysis and label language are normal points for review. If you need a mineral mixture exporter in Muscat, let your importer check them before packaging is chosen.</p>
+                <p>Further information is given at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you know the weight of your animals? <a href="../contact-us.php" title="Contact Us">Share the ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 20 grams each about twelve days. Contact us as a mineral mixture exporter in Muscat for a month's quantity.</p>
+                        <p>At 20 grams each, about twelve days. Contact us as a mineral mixture exporter in Muscat to calculate a month's quantity.</p>
                     </div>
                 </div>
             </div>
@@ -346,7 +346,7 @@
       "name": "How long does a five-kilo bag last twenty goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 20 grams each about twelve days. Contact us as a mineral mixture exporter in Muscat for a month's quantity."
+        "text": "At 20 grams each, about twelve days. Contact us as a mineral mixture exporter in Muscat to calculate a month's quantity."
       }
     }
   ]

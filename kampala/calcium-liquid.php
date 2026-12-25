@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Kampala | Varah Healthcare";
-  $description = "Calcium liquid from India for Kampala dairies, vets, layer farms, agro-vet shops and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Kampala dairies, vets, layer farms, shops and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Kampala,Calcium Liquid supplier in Kampala,Calcium Liquid exporter in Kampala,Third party manufacturing of calcium liquid in Kampala,Private label calcium liquid in Kampala";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Kampala</h1>
-                    <p class="vpro-product-subtitle">On the Equator Line You Have One Foot in Each Half</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Selected High-Yielding Cows and for Layers With Thin Shells</p>
 
                     <div class="vpro-product-features">
-                        <p>An hour south of town a white ring stands beside the road, and everybody has a photograph taken: left foot north, right foot south. A man with a basin shows how water drains. After five minutes you drive on, since nobody lives on the line. For dairies, vets, layer farms, agro-vet shops and importers that need a calcium liquid manufacturer in Kampala, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Holstein Friesian crosses can give far more milk than local cattle, and their need for calcium rises sharply on the day they calve. Ankole cows with modest yields rarely face the same problem. For dairies, vets, layer farms, agro-vet shops and importers that need a calcium liquid manufacturer in Kampala, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> For crossing the line, not for living on it</li>
+                            <li><i class="fas fa-check"></i> Bottles and canisters from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the White Line</h2>
-                    <p class="vpro-science-desc">Smile.</p>
+                    <h2 class="vpro-science-title">Before, During and After Calving</h2>
+                    <p class="vpro-science-desc">Each stage calls for different care.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>South Foot</h3>
-                                <p>Dry cow. Calm, well fed.</p>
+                                <h3>Before</h3>
+                                <p>Moderate condition, suitable forage and minerals planned with a vet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Line</h3>
-                                <p>Calving. A day or two.</p>
+                                <h3>During</h3>
+                                <p>A clean, dry pen with firm footing and someone to check on the cow.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>North Foot</h3>
-                                <p>Milk, meal, water.</p>
+                                <h3>After</h3>
+                                <p>Water at once, fresh fodder and a slow increase in dairy meal.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Step,<br>Stand, Step</h2>
+      <h2>Identify, Prepare<br>and Monitor</h2>
       <p>
-        Do not linger.
+        Decide on calcium before the cow calves.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Step</h3>
+        <h3>Step 1: Identify</h3>
         <p>
-          Prepare in the dry weeks.
+          List older, high-yielding, over-fat and previously affected cows.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stand</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Support by label, if at risk.
+          Keep the product, label and vet's number near the calving pen.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Step</h3>
+        <h3>Step 3: Monitor</h3>
         <p>
-          On to the milking ration.
+          Check standing, ears, appetite and dung for two days.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Line Between Dry and Milk</h2>
-                <p>At calving a cow stands with one foot in the dry period and one in milk. For most it's a step like any other. A good Friesian cross in her fourth lactation may stumble here, because calcium goes into the milk faster than it is replaced. A calcium liquid manufacturer in Kampala's market offers a hand to hold for these two days, nothing longer.</p>
-                <p>Which cow is it? Older, milky, fat, or down once before. Ask your vet to mark her card. An Ankole cow with a calf at foot steps over the line without noticing.</p>
-                <p>Give it to standing cows only, slowly at the side of the mouth, head level, as much and as often as the label says. If she's lying with her head turned to her flank, cold at the ears, ring the vet and prop her on her chest in the shade. Do not pour anything in.</p>
-                <p>A cow in a small unit can be down for other reasons too: slipped on wet concrete, injured at calving, or weak with tick fever. That's a further argument for the vet.</p>
-                <p>Hens that lay thin shells might be old, hot, ill or short of coarse lime. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Draw the equator. Paint a white line across the entrance to the calving pen, as wide as a hand, and write DRY on one side and MILK on the other. On the DRY wall hangs a list: good grass, not too much meal, minerals as advised, clean pen, ticks done, vet's number. On the MILK wall hangs a different one: water at once, fresh fodder, colostrum into the calf, meal going up slowly. And on the line itself there's a small box, that's where the bottle lives. When a cow's led across, the whole family stands there and somebody reads the first list out. If each point has been ticked, she goes in, usually with no fuss, and the box stays shut. If she's got a mark on her card, the box is opened, and the dose is read aloud by two different people, one after another, and given as it says there. Then comes the important part: after two days she steps over to the second list, and the box is closed again, even if she's looking at you nicely. Take a photo of her with one foot on either side, the children will insist on it anyway. At the end of the year you'll have a row of pictures on the wall. Look at how often the box was open. If it was at every second cow, the first list is wrong and not the box.</p>
-                <p>On the far side <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> are waiting, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid lives in a small box on the line. Step over.</p>
+                <h2>Correct Use of Calcium in Dairy and Layer Farms</h2>
+                <p>Milk fever develops when a cow cannot replace blood calcium as quickly as it moves into the milk. A calcium liquid manufacturer in Kampala's market should therefore ask about breed, age and yield. A mature cross with twenty litres or more is a different case from a local cow that feeds only her calf.</p>
+                <p>The weeks before calving offer the best chance to lower the risk. Very fat cows, sudden changes of ration and calcium-rich feeding in this period are unhelpful. Your vet or nutrition adviser can decide which mineral to give, how much and when to change to the milking ration. Clean floors matter too, since a fall on wet concrete can leave a cow unable to rise.</p>
+                <p>Use an oral product only for a cow that stands and swallows normally. Give it slowly into the side of the mouth and keep her head close to its natural level. Follow the printed dose and interval. More bottles do not give more safety, and repeated use without improvement means that the diagnosis may be wrong.</p>
+                <p>A cow that is down needs a veterinarian. The cause may be low calcium, injury, infection or tick fever, and each requires different treatment. Prop her on her chest in the shade, clear away sharp objects and offer no liquid by mouth. Intravenous treatment is a veterinary procedure because it affects the heart.</p>
+                <p>In layer flocks, thin or broken shells can result from old age, heat, disease, poor lighting or a shortage of coarse limestone. Correct the feed first. A water-soluble or liquid calcium source can then be considered for a limited time if the label includes laying hens and the water system can be cleaned afterwards.</p>
+                <p>Two strengths are available. Calcium Gold has 6000 mg calcium per 100 ml, and Calcium Xtrapower has 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are part of both products. The higher figure does not make one of them suitable for every cow, so species, dose and purpose must be read from the label.</p>
+                <p>Dairy farmers can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and egg producers with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has a clear place for certain cows and flocks, for a short and planned period.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Kampala</h2>
-                <p>A calcium liquid supplier in Kampala should ask how many marked cows calve in which months, and whether shops would like bottles or cans.</p>
-                <p>Agro-vet shops could write the vet's number on every bottle sold. Calcium liquid and that number belong together.</p>
-                <p>Store it in the shade, tightly closed.</p>
-                <p>On both sides:</p>
+                <p>Let us know the expected calvings, the share of high-yielding cows and the preferred bottle size. A calcium liquid supplier in Kampala can estimate quantities from these details.</p>
+                <p>Shops should explain the warning about cows that cannot stand. Calcium liquid sold with this advice and a vet's contact is safer for the animal and for the seller.</p>
+                <p>Store bottles upright in a shaded, ventilated room.</p>
+                <p>Pages for dairy and layer farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Shops can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Shops can also ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium product under their label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Kampala</h2>
-                <p>Vitamins, herbs, species and claims are cleared by the Ugandan importer. If you need a calcium liquid exporter in Kampala, name strength, bottle size and season.</p>
-                <p>The road continues at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How often was the box open? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbs, vitamins, species and claims must be reviewed by the importer in Uganda. If you need a calcium liquid exporter in Kampala, specify the strength, bottle size, cartons per order and season of use.</p>
+                <p>Protection of liquids during transit is part of <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export packing</a>.</p>
+                <p>For a quotation by strength and pack, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -290,11 +290,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My cow is down but alert. What now?</span>
+                        <span>What should be done with a cow that is down but alert?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Call a vet, as there are several causes. Prop her up, offer shade, and give nothing by mouth if she cannot swallow safely.</p>
+                        <p>Call a vet, as there are several causes. Prop her on her chest, provide shade and give nothing by mouth until she has been examined.</p>
                     </div>
                 </div>
 
@@ -335,10 +335,10 @@
     },
     {
       "@type": "Question",
-      "name": "My cow is down but alert. What now?",
+      "name": "What should be done with a cow that is down but alert?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call a vet, as there are several causes. Prop her up, offer shade, and give nothing by mouth if she cannot swallow safely."
+        "text": "Call a vet, as there are several causes. Prop her on her chest, provide shade and give nothing by mouth until she has been examined."
       }
     },
     {

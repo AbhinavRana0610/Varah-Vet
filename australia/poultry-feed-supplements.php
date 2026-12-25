@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Australia | Varah";
-  $description = "Poultry feed supplements from India for Australia feed mills, egg farms, broiler growers, vets and importers from Varah Healthcare: toxin, gut, liver.";
+  $description = "Poultry feed supplements for Australia feed mills, egg farms and broiler growers from Varah Healthcare, India: toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Australia,Poultry Feed Supplements supplier in Australia,Poultry Feed Supplements exporter in Australia,Third party manufacturing of poultry feed supplements in Australia,Private label poultry feed supplements in Australia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">

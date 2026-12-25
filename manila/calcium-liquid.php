@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Manila | Varah Healthcare";
-  $description = "Calcium liquid from India for Manila layer farms, dairies, vets, farm shops and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Manila egg farms, dairies, vets and farm shops. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Manila,Calcium Liquid supplier in Manila,Calcium Liquid exporter in Manila,Third party manufacturing of calcium liquid in Manila,Private label calcium liquid in Manila";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Manila</h1>
-                    <p class="vpro-product-subtitle">Storm Signal Number One Means Look, Number Three Means Tie Down the Roof</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Xtrapower for Egg Farms and Selected Cows After Calving</p>
 
                     <div class="vpro-product-features">
-                        <p>On the radio a calm voice reads out provinces and numbers. At one the children still go to school. At two the boats are pulled up. At three father's on the roof with a rope. Nobody waits for five before looking for the hammer. For layer farms, dairies, vets, farm shops and importers that need a calcium liquid manufacturer in Manila, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Egg farms notice calcium problems through thin, cracked or missing shells, while dairy farms see them in weak cows after calving. The causes are different, and each species needs its own directions. For egg producers, dairies, vets, shops and importers that need a calcium liquid manufacturer in Manila, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A signal for each step</li>
+                            <li><i class="fas fa-check"></i> Bottles and cans from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Radio</h2>
-                    <p class="vpro-science-desc">Turn it up.</p>
+                    <h2 class="vpro-science-title">When Shell Quality Changes</h2>
+                    <p class="vpro-science-desc">Check the likely cause before using a liquid.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Signal One</h3>
-                                <p>A few more cracked eggs. Look.</p>
+                                <h3>Hot Weather</h3>
+                                <p>Panting and low feed intake reduce the calcium available for shells.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Signal Two</h3>
-                                <p>Rising. Check heat and lime.</p>
+                                <h3>Older Hens</h3>
+                                <p>Eggs become larger with age, while the shell does not grow equally.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Signal Three</h3>
-                                <p>Now act, by the label.</p>
+                                <h3>Possible Disease</h3>
+                                <p>Soft eggs with coughing, dullness or a sudden drop need a vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hear,<br>Grade, Act</h2>
+      <h2>Turn Observations<br>Into a Safe Decision</h2>
       <p>
-        Rope in your hand.
+        Use farm figures instead of a quick guess.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hear</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Count eggs and calvings daily.
+          Record cracked eggs or list cows due to calve.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Grade</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          Give the trouble a number.
+          Review feed, water, age, heat and signs of illness.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Act</h3>
+        <h3>Step 3: Use</h3>
         <p>
-          Do what fits that number.
+          Follow the label for a fixed time when the product is suitable.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Number Is It?</h2>
-                <p>Most questions about calcium come to us without a number. Shells are bad! At a one or at a four? A calcium liquid manufacturer in Manila's market would recommend that you make yourself a scale, before the wind picks up.</p>
-                <p>Signal one: three cracked eggs in a hundred turn into five. Look at the nests, collect more often, see how old the flock is. Signal two: seven. Measure the heat, cool the water, offer coarse lime in the afternoon, get the feed formula out. Signal three: ten, or soft shells and coughing. Ring the vet, because it could be bronchitis, and use a liquid by its label if that fits. Signal four's a sudden drop with sick birds: report it, let no one in.</p>
-                <p>Crushed oyster shell's good and cheap on these coasts, washed and dried.</p>
-                <p>Cows: signal one's a high-yielding crossbred from the third calf on, on the calendar with a pencil. Two: calving today. If the vet's planned it she'll be given a dose by mouth, standing and swallowing. Three: trembling, cold ears. Four: she's down, and that's vet only, nothing in the mouth.</p>
-                <p>Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti. The importer clears registration.</p>
-                <p>Read the weather report. Somebody sits behind a cardboard box with a hole cut in it, that's the radio, and reads in a very calm voice: good evening. Over nest row three there's an area of low pressure. Cracked eggs, five. Signal number one is raised. The family sits in front of it, and each has got a slip with their job. At one, only the girl gets up, with her basket, she collects once more in the afternoon. The others stay sitting, though the uncle's twitching, he's got his hand on the bottle already. Sit down, that's signal three! Next bulletin: seven eggs. It's strengthening. Signal two. Now mother goes to the water pipe and feels it, ow, and brother gets a sack of shell grit from the shed. In the kitchen there's a thermometer, thirty-five. The voice doesn't change. It says: in the early evening, nine. The uncle's half standing. Hold it at two, says the voice, a cool night's expected. And really, the next morning it's six, then four, and then the area of low pressure moves off over the sea. The uncle never got his turn. He's a bit disappointed, and nobody's spent any money. In November it does get to three once, and he's up like a shot, reads out what the label says, and writes the last day on the wall. The lady on the real radio has never raised her voice in thirty years. People say that's why they listen to her.</p>
-                <p>Signal zero's at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for hens, at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for cows. Calcium liquid's got its number. What's it at today?</p>
+                <h2>Calcium Support for Tropical Egg Farms and Small Dairies</h2>
+                <p>Many cracked eggs are lost during collection and transport, so look at cages, belts and trays as well as nutrition. A calcium liquid manufacturer in Manila's market should ask when the problem began and which age group is affected. Weak shells across all houses suggest a wider feed or heat issue. Trouble in one row may have a mechanical cause.</p>
+                <p>Layers build most of the shell during the night. Coarse limestone or clean oyster shell eaten in the afternoon provides calcium over several hours, while fine material passes through more quickly. Check the ration for vitamin D3 and available phosphorus too. Adding large amounts of calcium without calculation can lower feed intake or disturb the balance of other minerals.</p>
+                <p>Heat management protects shells through better feed intake. Move air over the hens, keep water cool and feed early in the morning and late in the day. A labelled liquid may be considered during a short difficult period. Clean the water line afterwards, because vitamins and plant materials can support the growth of deposits.</p>
+                <p>In dairy cows, the main concern is low blood calcium around calving. Older cows, high producers and those with earlier milk fever should be identified in advance. The dry cow ration needs review several weeks before the due date. A high-calcium mineral may be unsuitable at that stage, even though it is useful once milk production has started.</p>
+                <p>Oral liquid is only for a cow that is alert, standing and swallowing normally, according to the label and the vet's advice. Give it slowly without lifting the head too far. A cow lying down with cold ears or a bent neck needs urgent veterinary care. Nothing should be placed in her mouth while help is on the way.</p>
+                <p>The two products differ in strength. Calcium Gold has 6000 mg of calcium in every 100 ml, and Calcium Xtrapower has 3000 mg. Vitamin D3, vitamin B12, phosphorus, Shatavari and Jivanti complete the listed formula. Importers should check whether the herbs, claims and named species meet Philippine requirements.</p>
+                <p>Further shell and heat support is found under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, while cows can be planned with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid is useful for a selected group with a known need. It should not become a daily habit that hides an incomplete ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Manila</h2>
-                <p>Report your signal to a calcium liquid supplier in Manila, with cracks per hundred, age of flock, house temperature. Dairies send calvings and lactation number.</p>
-                <p>Shops need half-litre bottles, egg farms canisters. Calcium liquid ought to stand above flood level.</p>
-                <p>Two strengths, two shelves, or the wrong one gets grabbed.</p>
-                <p>Further bulletins:</p>
+                <p>Egg farms should send hen age, housing, cracked egg rate and limestone details. A calcium liquid supplier in Manila also needs the calving dates and risk history when the enquiry concerns cows.</p>
+                <p>Shops can place separate direction cards beside the product for hens and dairy cows. Calcium liquid must not be measured with a cap of unknown size.</p>
+                <p>Keep stock below its maximum storage temperature and out of direct sun.</p>
+                <p>Related items for shells and calving:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                 </div>
-                <p>Egg brands may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own name</a>.</p>
+                <p>Egg brands and dealers may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Manila</h2>
-                <p>Species, herbs, registration and claims are looked at by the importer. If you need a calcium liquid exporter in Manila, let's have litres per quarter for hens and cows separately.</p>
-                <p>The next bulletin's at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Is the uncle sitting down? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Tell the importer whether you want approval for poultry, cattle or both, as the documents may differ. If you need a calcium liquid exporter in Manila, confirm strength and pack before artwork begins.</p>
+                <p>Liquid packing is discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For product sheets and available sizes, <a href="../contact-us.php" title="Contact Us">write to Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>From how many cracked eggs should I act?</span>
+                        <span>When should cracked eggs lead to action?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Set your own steps. A clear rise above your usual figure for two days is a good start.</p>
+                        <p>Compare with your usual figure. A clear rise lasting two days is a good reason to check feed, heat, hen age and handling.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are oyster shells enough as a source of lime?</span>
+                        <span>Is oyster shell enough as a calcium source?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With balanced feed often yes, as coarse grit in the afternoon. Wash out the salt first.</p>
+                        <p>It can be a good coarse source beside a balanced feed. Make sure it is clean, and ask your nutritionist how much to include.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Eggs are soft and the hens cough. What is it?</span>
+                        <span>What if eggs are soft and hens are coughing?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Possibly an infection. Ring a vet. A calcium liquid supplier in Manila should not offer a bottle for that.</p>
+                        <p>This may be an infection, so call a vet. A calcium liquid supplier in Manila should not offer a bottle as treatment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it before a typhoon as a precaution?</span>
+                        <span>Should calcium be given as a precaution before a typhoon?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, there is no reason to. Contact us as a calcium liquid exporter in Manila when your figures show a need.</p>
+                        <p>No. A storm alone is not a reason. Contact us as a calcium liquid exporter in Manila when records show a nutritional need.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "From how many cracked eggs should I act?",
+      "name": "When should cracked eggs lead to action?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Set your own steps. A clear rise above your usual figure for two days is a good start."
+        "text": "Compare with your usual figure. A clear rise lasting two days is a good reason to check feed, heat, hen age and handling."
       }
     },
     {
       "@type": "Question",
-      "name": "Are oyster shells enough as a source of lime?",
+      "name": "Is oyster shell enough as a calcium source?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With balanced feed often yes, as coarse grit in the afternoon. Wash out the salt first."
+        "text": "It can be a good coarse source beside a balanced feed. Make sure it is clean, and ask your nutritionist how much to include."
       }
     },
     {
       "@type": "Question",
-      "name": "Eggs are soft and the hens cough. What is it?",
+      "name": "What if eggs are soft and hens are coughing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly an infection. Ring a vet. A calcium liquid supplier in Manila should not offer a bottle for that."
+        "text": "This may be an infection, so call a vet. A calcium liquid supplier in Manila should not offer a bottle as treatment."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it before a typhoon as a precaution?",
+      "name": "Should calcium be given as a precaution before a typhoon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, there is no reason to. Contact us as a calcium liquid exporter in Manila when your figures show a need."
+        "text": "No. A storm alone is not a reason. Contact us as a calcium liquid exporter in Manila when records show a nutritional need."
       }
     }
   ]

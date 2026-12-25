@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Riyadh | Varah Healthcare";
-  $description = "Calcium liquid from India for Riyadh dairies, vets, egg farms, wholesalers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Riyadh dairies, vets, egg farms and importers. Varah Healthcare supplies Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Riyadh,Calcium Liquid supplier in Riyadh,Calcium Liquid exporter in Riyadh,Third party manufacturing of calcium liquid in Riyadh,Private label calcium liquid in Riyadh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Riyadh</h1>
-                    <p class="vpro-product-subtitle">The Plasterer Has Only Minutes to Carve His Star Into the Wet Gypsum, Because After That It Is Stone</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Fresh Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>They burn it from the ground, crush it, mix it with water, and throw it on the wall. White, smooth, like yoghurt. Then he draws with a knife, freehand, a circle, a star, a row of little triangles, he cuts deep and lifts out what's too much. If somebody calls him to the phone he doesn't go. For dairies, vets, egg farms, wholesalers and importers that need a calcium liquid manufacturer in Riyadh, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>The hours around calving leave little time for decisions, especially on large farms where cows calve day and night. A prepared list of at-risk animals and a trained night shift make oral calcium safer and more useful. For dairies, vets, egg farms, wholesalers and importers that need a calcium liquid manufacturer in Riyadh, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A few minutes, and you have to be there</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Wet Wall</h2>
-                    <p class="vpro-science-desc">Do not talk to him.</p>
+                    <h2 class="vpro-science-title">When Oral Calcium Is Suitable</h2>
+                    <p class="vpro-science-desc">Look at the cow before opening the bottle.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Wet Gypsum</h3>
-                                <p>The hours round calving. Short.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>An at-risk cow that swallows normally may receive the labelled dose.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Knife</h3>
-                                <p>A dose, at the right moment.</p>
+                                <h3>Unsteady or Cold</h3>
+                                <p>Call the veterinarian early and keep the cow under observation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dry Wall</h3>
-                                <p>Too late. Now only a vet helps.</p>
+                                <h3>Lying and Dull</h3>
+                                <p>Give nothing by mouth. She needs emergency veterinary treatment.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Mix,<br>Throw, Carve</h2>
+      <h2>Prepare, Identify<br>and Record</h2>
       <p>
-        Before it sets.
+        A short routine for every shift.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Mix</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Prepare dry cows weeks before.
+          Manage dry cow diet, cooling and water for the last three weeks.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Throw</h3>
+        <h3>Step 2: Identify</h3>
         <p>
-          Have it all beside you in time.
+          Mark older, high-yielding and previously affected cows.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Carve</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Act while it is still soft.
+          Note calving time, dose given and the cow's condition.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Were You There When It Was Wet?</h2>
-                <p>Most people who ring us have got a dry wall. A calcium liquid manufacturer in Riyadh's market hears: she calved last night, this morning she's lying down. By that point no bottle's any use, it's even dangerous, as she can't swallow properly. Vet, vein, now.</p>
-                <p>The time for a bottle's narrower. Older cows, high yield, or down last year, picked out beforehand by the vet: one dose at calving, standing, another later as it says on the label. In big herds that hangs on the night shift knowing which ones.</p>
-                <p>And the wall behind it gets built in three weeks. Dry cows need cooling as well, that's often forgotten here, and a ration with little potassium, so not the best lucerne. Magnesium, acidic salts, a calcium binder if the nutritionist's got it planned, and urine pH as a check. The water's salts count too.</p>
-                <p>Hens in closed houses: coarse limestone in the afternoon, cool water, D3, feed that isn't old. In a heatwave they pant, and the shell gets thinner because of that. A liquid's for a few days, provided hens are on the label.</p>
-                <p>Calcium Gold's got 6000 mg calcium per 100 ml, Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari, Jivanti. Registration, herbs and halal evidence are for the importer.</p>
-                <p>Carve. The garage wall's been given a patch of white, fresh, a metre wide, and the uncle's in front of it with a butter knife. A star's what he wants. Eight points. He takes a step back. Shall I start on the left? The telephone rings, he picks it up, it's his brother, they talk about a car. When he comes back he puts the knife to it: krrk. Stone. The knife's bent. That was number 212, says the vet, she calved at ten past two, and you were on the phone. This time the knife's lying there, and the drawing's on a slip next to it, three names, 212, 77, 340. The girl's got a stopwatch. Throw! Now! He cuts, quickly, without a word, tongue between his teeth, the nephew's holding the lamp. The telephone rings. Nobody moves. Point six, seven, eight. Done. It's going hard. The grandmother puts her hand flat on it. And twelve hours later once more, says the slip. In the old palaces no two stars are quite the same. The restorers used to make rubber moulds, perfect, one like another. An old plasterer walked past those for a long time. Then he took his knife, and in the last one, that was still damp, he made one point a tiny bit too long.</p>
-                <p>The three weeks beforehand: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a knife for minutes. Who's got the night shift?</p>
+                <h2>Calcium Management Around Calving and in Lay</h2>
+                <p>Requests for oral calcium often arrive after a cow has already gone down. A calcium liquid manufacturer in Riyadh's market must be clear on this point: liquid poured into a cow that cannot swallow may reach the lungs. She should be propped on her breastbone, protected from heat and seen by a veterinarian as an emergency. Intravenous calcium is given only under veterinary direction.</p>
+                <p>Prevention starts about three weeks before the due date. High-quality lucerne is rich in calcium and potassium, which makes it a poor main forage for close-up cows. A controlled ration, adequate magnesium and, where advised, anionic salts can improve calcium balance. Urine pH tests show whether an acidifying diet is working.</p>
+                <p>Cooling is part of the same plan. Close-up cows that suffer from heat eat less, and low intake raises the risk of several problems after calving. Fans, shade and cool drinking water should reach this group as reliably as the milking herd. Salts in well water also belong in the diet calculation.</p>
+                <p>On large units the night team carries much of the responsibility. A board in the calving area can show cow numbers, risk group, first dose and time of any second dose allowed by the label. Clear handover between shifts prevents missed cows as well as double dosing. Medicines should be recorded separately.</p>
+                <p>Shell quality in laying flocks depends on feed intake, coarse limestone, vitamin D3, age, health and house temperature. Hens pant in extreme heat, and shells often become thinner. Correct cooling and feeding times before considering a liquid. If hens are named on the label, a short course can be discussed with the farm's veterinarian.</p>
+                <p>Buyers can choose Calcium Gold with 6000 mg calcium per 100 ml or Calcium Xtrapower with 3000 mg. Both formulas contain the herbs Shatavari and Jivanti as well as vitamin D3, B12 and phosphorus. The importer should review the herbs, product class, label language and halal evidence before sale. Neither product is presented as a treatment for milk fever.</p>
+                <p>Related feeding advice appears under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid works as a targeted addition for the right cow at the right hour, not as a replacement for transition feeding.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Riyadh</h2>
-                <p>How many calve each night, who's there, where's the bottle? A calcium liquid supplier in Riyadh starts with the night shift. For hens weeks, grit, water temperature.</p>
-                <p>Large dairies plan by the calving list. Calcium liquid for them should come in single-dose bottles, not in canisters with a jug beside them.</p>
-                <p>Cool, never in the sun by the shed door.</p>
-                <p>More plasterwork:</p>
+                <p>Monthly calvings, past milk fever cases and the veterinarian's plan help us estimate quantity. A calcium liquid supplier in Riyadh can also discuss which strength fits the label dose you prefer.</p>
+                <p>Egg farms should give flock age, house temperature and shell records. Calcium liquid for hens must be ordered with the correct species directions.</p>
+                <p>Containers belong in a cool store, away from sunlight and hot doors.</p>
+                <p>Products for the same feeding plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers can carve <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a star of their own</a>.</p>
+                <p>Wholesalers can also ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Riyadh</h2>
-                <p>Shatavari and Jivanti with botanical names, class, species, Arabic directions: through the importer. If you need a calcium liquid exporter in Riyadh, ship liquids in the cool half of the year.</p>
-                <p>Round the corner of the wall: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Still wet? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Strong caps, leak checks and cool-season transport are important for liquids. If you need a calcium liquid exporter in Riyadh, send the importer the botanical names of all herbs together with the composition.</p>
+                <p>Packing and papers are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>How many cows calve each month? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it can run into her lungs. Call the vet, she needs it into the vein.</p>
+                        <p>No, the liquid can enter her lungs. Call a veterinarian at once, because she may need calcium by injection.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can we have single doses?</span>
+                        <span>Can packs be planned for large dairies?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That can be planned. Contact us as a calcium liquid exporter in Riyadh with calvings per month.</p>
+                        <p>Yes, sizes run up to 20 litres. Contact us as a calcium liquid exporter in Riyadh with calvings per month.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Can I drench a cow that is lying down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it can run into her lungs. Call the vet, she needs it into the vein."
+        "text": "No, the liquid can enter her lungs. Call a veterinarian at once, because she may need calcium by injection."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can we have single doses?",
+      "name": "Can packs be planned for large dairies?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That can be planned. Contact us as a calcium liquid exporter in Riyadh with calvings per month."
+        "text": "Yes, sizes run up to 20 litres. Contact us as a calcium liquid exporter in Riyadh with calvings per month."
       }
     }
   ]

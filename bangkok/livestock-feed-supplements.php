@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Bangkok | Varah";
-  $description = "Livestock feed supplement range from India for Bangkok distributors, beef, buffalo and goat farms and importers from Varah Healthcare: rumen, bloat, iron.";
+  $description = "Livestock feed supplement range for Bangkok dealers and Thai beef, buffalo and goat farms from Varah Healthcare, India: rumen, bloat and iron support.";
   $keyword = "Livestock Feed Supplements manufacturer in Bangkok,Livestock Feed Supplements supplier in Bangkok,Livestock Feed Supplements exporter in Bangkok,Third party manufacturing of livestock feed supplements in Bangkok,Private label livestock feed supplements in Bangkok";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,12 +68,12 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Bangkok</h1>
-                    <p class="vpro-product-subtitle">A Goat on the Expressway, Wearing Someone's Sunglasses</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Beef Cattle, Buffalo and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>Every few months a goat escapes on the edge of the city and becomes famous for an afternoon. She crosses four lanes, eats a garland and gives no interviews. Nobody asks what she has had for breakfast. For beef, buffalo and goat farms, dealers and importers that need a livestock feed supplement manufacturer in Bangkok, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Thai ruminants eat a wide range of feeds, from rice straw and roadside grass to cassava chips and factory by-products. The rumen can use most of them, provided changes are gradual and fibre is sufficient. For beef, buffalo and goat farms, dealers and importers that need a livestock feed supplement manufacturer in Bangkok, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For goat farms, beef fattening and buffalo</li>
+                            <li><i class="fas fa-check"></i> For goat farms, beef fattening and buffalo by label</li>
                             <li><i class="fas fa-check"></i> For Napier, leucaena, cassava, rice straw and pulp</li>
                             <li><i class="fas fa-check"></i> For housed animals, floods and transport</li>
                             <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Breakfast Interview With a Goat</h2>
-                    <p class="vpro-science-desc">She did agree in the end.</p>
+                    <h2 class="vpro-science-title">Common Feeding Problems by System</h2>
+                    <p class="vpro-science-desc">Each production system carries its own risk.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>What Did You Have?</h3>
-                                <p>Pulp. Again. In the dark.</p>
+                                <h3>Village Cattle and Buffalo</h3>
+                                <p>Dry season straw supplies bulk but little protein, phosphorus or vitamin A.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>What Would You Like?</h3>
-                                <p>Leaves, at eye level.</p>
+                                <h3>Fattening Units</h3>
+                                <p>Cassava and other starch can cause acidosis when introduced too quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Any Complaints?</h3>
-                                <p>Wet floor. See fence, hole in.</p>
+                                <h3>Housed Goats</h3>
+                                <p>Wet pulp without long forage leads to loose dung and poor appetite.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Catch,<br>Ask, Feed</h2>
+      <h2>Check Feed,<br>Animal and Floor</h2>
       <p>
-        With a garland as bait.
+        Ten minutes in the pen answers many questions.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Catch</h3>
+        <h3>Step 1: Feed</h3>
         <p>
-          Look at each animal in the hand.
+          Look for mould, sour smell, leftovers and the amount of long fibre.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ask</h3>
+        <h3>Step 2: Animal</h3>
         <p>
-          Dung, eyelids, belly, feet.
+          Check dung, eyelids, belly shape, feet and body condition.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Feed</h3>
+        <h3>Step 3: Floor</h3>
         <p>
-          Fibre before anything clever.
+          Keep lying areas dry and move weak animals to a separate pen.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Goats, Beef and Buffalo on Tropical Feeds</h2>
-                <p>Housed goats live on what they're brought, and people like to bring what's easy to shovel. A livestock feed supplement manufacturer in Bangkok's market can offer yeast, enzymes and herbs for the rumen, but a rumen without fibre is a bath tub. Hang up leaves and long grass, limit pulp and concentrate, and spread meals over the day. After this small helpers can accomplish something.</p>
-                <p>Leucaena's rich in protein and contains mimosine. Animals that aren't used to it can lose hair and appetite when they get lots of it. Mix it, increase it slowly, and ask an adviser how much is reasonable.</p>
-                <p>Beef cattle on cassava chips and cheap starch gain quickly and tip over just as quickly. Steps of several days, chopped straw, and a trough that's looked at in the mornings. A livestock feed supplement for the rumen can accompany good steps. It can't take them for you.</p>
-                <p>Worms are the goat's real employer. Slatted floors, high racks, dung tests, treatment by findings. Iron comes when eyelids are pale and the worms have been given notice.</p>
-                <p>In a flood animals stand for days. Dry places on higher ground, sacks of hay hung up, clean water, foot checks. Anyone who has planned these in May looks like a prophet in October.</p>
-                <p>Conduct the interview. Put on a serious jacket, take a microphone, a hairbrush will do, and go at seven in the morning to the first pen with a colleague who's holding the camera. Good morning, madam, what was there for breakfast? Point the camera into the trough. Aha. Yesterday's pulp, with bubbles. And how did you sleep? Pan across to the floor. The floor glistens. May our viewers see your eyes? Lift the lid: rather pale. Could we have a look at your feet? At last a comment, short and in the stomach region. By the fifth pen you've got a complete report on the state of the farm, with pictures. Show it in the evening to everyone who works there, with ice cream. There's loud laughter at the kick and none at the trough. No one had meant any harm. It just looks different when it's on television. On Friday film the follow-up: leaves at eye level, floor dry, guest still not commenting. The sunglasses, by the way, have never been claimed.</p>
-                <p>Minerals in grams are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, patients at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and dairy cows at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement shouldn't have to be the star of the show. That position's been filled, and she has just found the hole again.</p>
+                <h2>Rumen Care on Straw, Cassava and Cut Forage</h2>
+                <p>Rice straw is widely available after harvest, yet it cannot maintain growth without help. A livestock feed supplement manufacturer in Bangkok's market should explain that rumen microbes need nitrogen before they can use such fibre well. Leucaena, cassava hay or a protein concentrate may supply it. Straw treated with urea is another option, but only with correct mixing, storage and training, because excess urea is poisonous.</p>
+                <p>Cassava chips provide cheap energy for fattening cattle. The starch ferments fast, so the amount should be raised over two to three weeks while straw or grass remains available. Fresh roots and leaves can release cyanide and need proper drying or ensiling before use. Scattered dung, lameness and sudden loss of appetite suggest that the ration has been changed too quickly.</p>
+                <p>Leucaena is valued for its protein, although it contains mimosine. Animals without previous exposure should receive only a modest share, mixed with grass. Hair loss, drooling and poor intake are warning signs. An adviser can set a safe level for the farm and explain how long adaptation should take. Goats and cattle may respond differently.</p>
+                <p>Goats kept in raised houses depend completely on what people bring them. They eat better from racks than from the floor and prefer leaves to wet pulp. Dung tests should guide worm treatment, since regular dosing without a test encourages resistance. Iron support has a place when anaemia has been confirmed and its cause has been dealt with.</p>
+                <p>Buffalo work and graze in heat, but they have fewer sweat glands than cattle and rely on shade, water or mud to cool down. Moving them in the middle of the day adds serious stress. During the rains, keep their vaccination programme current and watch for foot problems. Any product must name buffalo on its label or be confirmed by a veterinarian.</p>
+                <p>Bloat can follow a sudden meal of lush legumes or fine starch, or an obstruction in the throat. A mild case may be supported with the 100 ml bloat product when a veterinarian agrees. A tight, swollen left side with difficult breathing is an emergency. The animal needs a veterinarian immediately, and time should not be lost with repeated drenches.</p>
+                <p>Regular minerals are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery items under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can accompany a careful feed change for a set period. It should not be used to excuse mouldy feed, crowded pens or a ration without enough fibre.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Bangkok</h2>
-                <p>Distributors, ask your customers for a video of the trough at seven. A livestock feed supplement supplier in Bangkok can advise more accurately on that than on the words my goats are thin.</p>
-                <p>Give species, feed and housing. A livestock feed supplement for goats on slats and one for beef on concrete are answers to two interviews.</p>
-                <p>Order ahead of the wet season, while lorries can still get everywhere.</p>
-                <p>Further guests on the programme:</p>
+                <p>Please describe the species, housing, main feeds, number of animals and planned change. A livestock feed supplement supplier in Bangkok can then compare rumen, iron, bone and stress items for that situation.</p>
+                <p>Dealers should keep cattle and goat directions visible at the shelf. A livestock feed supplement dosed for a bull must never be guessed downward for a small goat.</p>
+                <p>Order before the rainy season so that stock reaches rural stores on dry roads.</p>
+                <p>Products used beside the basic ration:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For goats, cattle, buffalo and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Dealers may create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a goat or beef pack of their own</a>.</p>
+                <p>Dealers and mills can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a beef or goat product of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Bangkok</h2>
-                <p>Yeast, enzymes and herbs are to be classified individually by your importer. If you need a livestock feed supplement exporter in Bangkok, give goat, beef or buffalo as the first word.</p>
-                <p>See the next stages at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did she comment? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast, enzymes and plant extracts may be reviewed one by one. If you need a livestock feed supplement exporter in Bangkok, ask your importer which strains, sources and declarations are required.</p>
+                <p>The process continues under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Send us the present ration through <a href="../contact-us.php" title="Contact Us">our contact page</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Worms are a common cause, along with poor feed. Test dung and treat first, then consider iron with a vet.</p>
+                        <p>Worms are a common cause, along with poor feed. Test dung and treat with a vet's advice first, then consider iron.</p>
                     </div>
                 </div>
 
@@ -324,7 +324,7 @@
       "name": "Why are housed goats often anaemic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Worms are a common cause, along with poor feed. Test dung and treat first, then consider iron with a vet."
+        "text": "Worms are a common cause, along with poor feed. Test dung and treat with a vet's advice first, then consider iron."
       }
     },
     {

@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Kampala | Varah";
-  $description = "Dairy cattle feed supplements from India for Kampala zero-grazing farms, milk co-ops, vets and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements supplier in Kampala: Varah Healthcare, India, offers energy, calcium, udder and breeding support for farms and co-ops.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Kampala,Dairy Cattle Feed Supplements supplier in Kampala,Dairy Cattle Feed Supplements exporter in Kampala,Third party manufacturing of dairy cattle feed supplements in Kampala,Private label dairy cattle feed supplements in Kampala";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Kampala</h1>
-                    <p class="vpro-product-subtitle">A Rolex Here Is an Omelette in a Chapati, and It Tells No Time</p>
+                    <p class="vpro-product-subtitle">Nutrition Support for Crossbred Cows in Zero-Grazing Units and Larger Dairies</p>
 
                     <div class="vpro-product-features">
-                        <p>Rolled eggs, said quickly, became a watch, and nobody wants to correct it. At the roadside a man cracks two eggs, throws in cabbage and tomato, and rolls it all up. Quick, filling, honest. For zero-grazing farms, milk co-operatives, vets and importers that need a dairy cattle feed supplements manufacturer in Kampala, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>A crossbred dairy cow near Kampala may never leave her stall, so her milk depends on the fodder, bran and water that people bring. Planning the whole day's ration gives better results than adding a powder at random. For zero-grazing farms, milk co-operatives, vets and importers that need a dairy cattle feed supplements manufacturer in Kampala, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cut-and-carry units and larger dairies</li>
                             <li><i class="fas fa-check"></i> For Friesian crosses, Jerseys and Ankole crosses</li>
                             <li><i class="fas fa-check"></i> For calving, early milk, breeding and drying off</li>
-                            <li><i class="fas fa-check"></i> Eggs first, then the tomato</li>
+                            <li><i class="fas fa-check"></i> Used after fodder, water and meal have been planned</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Hot Plate</h2>
-                    <p class="vpro-science-desc">Stand upwind.</p>
+                    <h2 class="vpro-science-title">The Daily Ration in Three Parts</h2>
+                    <p class="vpro-science-desc">Begin with the largest part.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Chapati</h3>
-                                <p>Napier, chopped and young.</p>
+                                <h3>Green Fodder</h3>
+                                <p>Leafy napier or other grass, chopped and offered several times a day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Eggs</h3>
-                                <p>Dairy meal and legumes.</p>
+                                <h3>Protein Source</h3>
+                                <p>Calliandra, lablab, desmodium, oilseed cake or a suitable dairy meal.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tomato</h3>
-                                <p>A supplement. One slice.</p>
+                                <h3>Minerals and Water</h3>
+                                <p>A measured mineral each day and water that is always within reach.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Crack,<br>Fry, Roll</h2>
+      <h2>Weigh, Feed<br>and Record</h2>
       <p>
-        Two minutes.
+        A spring balance and a notebook are enough.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Crack</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Check what goes into her.
+          Check one bundle of fodder and one tin of meal.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fry</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Mix it the same way daily.
+          Give amounts that suit milk yield and stage.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Roll</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Add an extra if it holds.
+          Note milk, heat, service and calving dates.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Holds the Roll Together</h2>
-                <p>In zero-grazing units a cow eats what somebody carries. One bundle of napier for a big Friesian cross isn't a meal, it's a starter. A dairy cattle feed supplements manufacturer in Kampala's market should start by weighing that bundle. She needs roughly a tenth of her weight or more in fresh fodder a day, chopped, with the leaves on, and water in front of her the whole time.</p>
-                <p>Legumes such as calliandra, desmodium or lablab grow along the fence and bring protein that is otherwise expensive. Ask the extension officer how much is right. Brewers' waste and maize bran are good company as long as they smell fresh.</p>
-                <p>Dairy meal goes by milk and stage. Giving two kilos to each cow, whether she's giving five litres or twenty, helps nobody.</p>
-                <p>Energy products and bypass fat may help certain fresh cows, with advice. They don't stretch a bundle that's too short.</p>
-                <p>Ticks bring East Coast fever, and it kills crossbreds quickly. Spray or dip on schedule, and ask the vet about immunisation. For the udder: clean water, one cloth per cow, dip, and clots to the vet. Our product isn't an antibiotic.</p>
-                <p>Fry a rolex for the cow. Put a big metal tray on the ground in front of the unit, that's the chapati. On to it goes, spread out, all that she's had since yesterday morning. The napier first. Does it cover the tray? No, half of it's bare, and it's mostly stems, with the leaves left behind in the wheelbarrow. Go and get the rest. Then the eggs, that's the dairy meal, weighed, not poured by eye. Then a handful of green from the hedge, and look how the thing's beginning to look like food. Now try to roll it up. That's to say, somebody asks: will this last from morning to night? If the tray is empty at two in the afternoon, the roll bursts and everything drips on your shoes. So a second serving at four, a third for the night, since that's when she chews best, in the cool. Only when it holds may anyone come with the slice of tomato. It's red, it's pretty, it's what the customers see. Put it on. What's it for? For the first weeks after calving, says the vet. Then on top of it write from when to when. If somebody at your stand orders a rolex with only tomato, you'd look at them strangely, wouldn't you? In the shops they order it like that every day. Next week put down the tray once more, without announcing it. She's standing behind it with her long tongue and has got an opinion. Take her seriously, she's the one paying the school fees.</p>
-                <p>The calving week is under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the daily pinch under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, the slow belly under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the tomato. Is the chapati big enough?</p>
+                <h2>Feeding Dairy Cows Around the Capital</h2>
+                <p>Fodder is often counted in bundles, and bundles differ greatly in weight. A dairy cattle feed supplements manufacturer in Kampala's market should advise farmers to weigh a few of them. A cow needs at least a tenth of her body weight in fresh fodder each day, and often more when the grass is very wet. If she cleans the trough early and waits, she has probably not had enough.</p>
+                <p>Protein is usually the next limit. Shrubs and legumes grown along the boundary can supply part of it, and brewers' waste or oilseed cake may add more. Fresh by-products should smell clean and be used quickly. Mould, sour odour or slime means the material should not be fed to any animal.</p>
+                <p>Concentrate works best when it follows production. A cow giving twenty litres and a cow giving six should not receive the same tin. Build up slowly in the weeks after calving, watch the dung and split the amount between milkings. A nutrition adviser can decide whether bypass fat or another energy source is worthwhile for the highest yielders.</p>
+                <p>Crossbred cattle are vulnerable to East Coast fever and other tick-borne diseases. Regular tick control, clean bedding and a fast call to the vet when a cow has a fever protect the investment in the animal. Ask the vet about immunisation in your area. Supplements do not lower the need for any of these steps.</p>
+                <p>Clean milk begins with dry udders and washed hands. Use one cloth for each cow, look at the first milk from every quarter and dip teats afterwards. Our udder product gives nutritional support and is not a medicine for mastitis. Painful quarters, clots or fever call for an examination and proper treatment.</p>
+                <p>Cows in small units may show heat quietly, because they have no herd mates to mount. Look for restlessness, clear mucus and a drop in milk, especially at dawn and at dusk. If a cow has not been seen in heat by about two months after calving, ask for a check of her condition, feeding and reproductive health.</p>
+                <p>Further reading is available on <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily use and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen care. Dairy cattle feed supplements bring the best return on farms where fodder is sufficient and records show which cows need attention.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to zero-grazing and larger herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Kampala</h2>
-                <p>Co-operatives can tell a dairy cattle feed supplements supplier in Kampala how many members there are, how many cows each has, and at which hours milk is collected.</p>
-                <p>One product, one poster, one scoop: that is a good first season. Dairy cattle feed supplements introduced five at a time are mixed up by the second week.</p>
-                <p>Ask for sizes that suit two cows.</p>
-                <p>More on the menu:</p>
+                <p>We work from facts such as breed cross, litres per day, days since calving and present ration. With these, a dairy cattle feed supplements supplier in Kampala can narrow the choice to one or two items.</p>
+                <p>Milk co-operatives may want one agreed product list for all members. Dairy cattle feed supplements on that list should each have a short note on stage, dose and duration.</p>
+                <p>Keep powders dry during the rainy months and seal opened packs.</p>
+                <p>More products for dairy units:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows near calving, on advice.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk co-operatives may wish for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack bearing their name</a>.</p>
+                <p>Co-operatives can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs in the colours of their organisation</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Kampala</h2>
-                <p>Registration, claims and label text are confirmed by the importer in Uganda. If you need a dairy cattle feed supplements exporter in Kampala, state herd type and pack size.</p>
-                <p>Read how it works at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did the roll hold? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The Ugandan importer handles classification, permits and labelling. For buyers who need a dairy cattle feed supplements exporter in Kampala, we prepare quotations by product, pack and total number of units.</p>
+                <p>Route and paperwork are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export details</a>.</p>
+                <p>To plan products for your herd or members, <a href="../contact-us.php" title="Contact Us">reach our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

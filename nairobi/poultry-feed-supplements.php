@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Nairobi | Varah";
-  $description = "Poultry feed supplements from India for Nairobi feed mills, layer and broiler farms, vets, agrovets and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements from India for Nairobi feed mills, layer and broiler farms and importers. Varah Healthcare offers toxin, gut and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Nairobi,Poultry Feed Supplements supplier in Nairobi,Poultry Feed Supplements exporter in Nairobi,Third party manufacturing of poultry feed supplements in Nairobi,Private label poultry feed supplements in Nairobi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Nairobi</h1>
-                    <p class="vpro-product-subtitle">The Goat Lies Over the Coals, and He Chops It on a Board So That It Rains Bits of Bone</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell, Vitamin and Water Support for Layers and Broilers</p>
 
                     <div class="vpro-product-features">
-                        <p>Saturday afternoon. You choose your piece at the hatch, half a kilo, a kilo, it gets a wire tag, and then you wait an hour and a half with something cold. Salt, nothing else. Next to it a white block of maize porridge, tomatoes with chilli. Whoever wants sauce hasn't trusted the meat. For feed mills, layer and broiler farms, vets, agrovets and importers that need a poultry feed supplements manufacturer in Nairobi, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Egg and broiler farms around Nairobi depend on maize, bran, sunflower or cotton cake, soya and small dried fish. The quality of these ingredients can vary from one delivery to the next. For feed mills, layer and broiler farms, vets, agrovets and importers that need a poultry feed supplements manufacturer in Nairobi, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For mills, egg farms, broiler growers and agrovets</li>
                             <li><i class="fas fa-check"></i> For maize, wheat bran, sunflower, soya and omena fish</li>
                             <li><i class="fas fa-check"></i> For aflatoxin, cold nights, gut, liver, shells and water</li>
-                            <li><i class="fas fa-check"></i> Good meat needs only salt</li>
+                            <li><i class="fas fa-check"></i> One product for one identified need</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Hatch</h2>
-                    <p class="vpro-science-desc">Kilo or half?</p>
+                    <h2 class="vpro-science-title">Ingredients That Need Checking</h2>
+                    <p class="vpro-science-desc">Test before mixing, not after egg numbers fall.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Meat</h3>
-                                <p>Feed. If it is good, stop here.</p>
+                                <h3>Maize</h3>
+                                <p>Moisture, broken grain, visible mould and aflatoxin level.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Coals</h3>
-                                <p>House and care. An even glow.</p>
+                                <h3>Omena and Fish Meal</h3>
+                                <p>Freshness, sand, salt and signs of poor drying.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Salt</h3>
-                                <p>A supplement. A pinch, no sauce.</p>
+                                <h3>Oilseed Cakes</h3>
+                                <p>Fibre content, rancid smell and correct protein value.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Choose,<br>Tag, Wait</h2>
+      <h2>Find the Cause<br>of Poor Results</h2>
       <p>
-        An hour and a half.
+        Work through feed, house and health in turn.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Choose</h3>
+        <h3>Step 1: Feed</h3>
         <p>
-          Buy feed and maize with care.
+          Compare the last two deliveries and keep a sample of each.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tag</h3>
+        <h3>Step 2: House</h3>
         <p>
-          Note lot and day on each bag.
+          Check light hours, ventilation, litter and water flow.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Wait</h3>
+        <h3>Step 3: Health</h3>
         <p>
-          Judge after the full course.
+          Ask a vet to examine birds if production or losses change.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Do You Want Sauce?</h2>
-                <p>If somebody orders a lot of sauce the man with the chopper raises an eyebrow. A poultry feed supplements manufacturer in Nairobi's market does the same, politely, if somebody orders five products for three hundred layers. What's wrong with the meat, that's to say, with the feed?</p>
-                <p>Usually the maize. Aflatoxin's an old sorrow in this country, for people as well. Maize that hasn't been dried enough after harvest, stored in a tin shed, mouldy at the bottom, doesn't go to hens because it's no good for the kitchen. Test it, dry it below thirteen and a half per cent, discard it. A binder can take some of what's left, with some toxins.</p>
-                <p>Little lake fish are good protein, if clean and without sand. Sunflower cake's got fibre. A formula from a nutritionist's cheaper than three tins.</p>
-                <p>Nights at ten degrees: curtains down, but a gap on top. Layers want fourteen hours of light or more, and sixteen's enough.</p>
-                <p>Medicines: vet, waiting time, no eggs to the shop. Newcastle by the calendar.</p>
-                <p>Order at the hatch. The aunt's standing behind it with an apron and a chopper made of cardboard, and you come up one by one and want something for your hens. One toxin binder, one liver tonic, one shell booster, one vitamin, says the uncle, and slaps a note down. What's the matter with them? They're laying seventy per cent. Since when? The aunt sharpens the cardboard. Since the new sack. Show me. He fetches a handful of feed. She puts her nose in it, passes it over the counter, and the whole queue smells it. Cellar. And you want to pour sauce over that? She doesn't sell him anything at all. She gives him a tag with a wire: it goes on the old sack, and it says, not for hens, not for goats, not for us. Next! The girl's got good feed, she's had it tested, she's got the slip, a little bit of toxin, below the limit but not zero. And the vet found swollen livers last week. So for you, says the aunt, a pinch, and writes it down: rate, fourteen days, one tin. Not two? You heard. Now everyone sits there and waits. Waiting's part of it. In the real places there are people who've been discussing the same football match since eleven in the morning. When the board arrives it's quiet all at once. The first bit goes to whoever paid. The crispy ribs go to whoever's quickest.</p>
-                <p>For the small ones <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, shells <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> as well. Poultry feed supplements are salt. Why did you want sauce?</p>
+                <h2>Supporting Flocks With Variable Feed Quality</h2>
+                <p>Aflatoxin in maize is a known risk in Kenya, for people as well as animals. A poultry feed supplements manufacturer in Nairobi's market should speak about drying and testing before selling a binder. Maize ought to be stored below about 13.5 per cent moisture, on pallets, under a sound roof. Visibly mouldy grain has no place in poultry feed.</p>
+                <p>A toxin binder may reduce the effect of certain mycotoxins at low levels. It does not make a rejected lot safe, and no single binder works equally against every toxin. Mills should test regularly, separate doubtful lots and choose the inclusion rate from the product data. Swollen or pale livers seen by a vet are a reason to look at the feed again.</p>
+                <p>Farms that mix their own feed need a balanced formula for the age and purpose of the bird. Replacing part of a commercial feed with extra maize lowers protein, amino acids and minerals, and the birds soon show it. A nutritionist's formula is often a better investment than several bottles for the drinking water.</p>
+                <p>The cool season brings its own problems. Closed curtains keep the house warm but also trap ammonia and moisture. Leave an opening near the top of the wall and turn or replace wet litter. Birds eat more in cold weather, so feed stocks should be checked before they run low at the end of the month.</p>
+                <p>Laying hens need a steady light programme, clean water and a suitable calcium source. Coarse limestone helps shells to form overnight. When shells become thin, review the age of the flock, feed intake, water quality and disease before adding a product. Eggs collected several times a day also suffer fewer cracks.</p>
+                <p>Newcastle disease, Gumboro disease, fowl typhoid and coccidiosis need vaccination, hygiene or veterinary treatment. Medicines must be prescribed, and eggs should be kept from sale during the withdrawal period. Gut and liver products can support recovery afterwards, for the number of days shown on the label.</p>
+                <p>Young birds are covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acid support under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and shell questions under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements should answer a problem that has been identified, and one product is easier to judge than several used together.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Nairobi</h2>
-                <p>What does your feed smell of, and what does the test say? That's how a poultry feed supplements supplier in Nairobi begins. Then age, number, laying rate, light, water.</p>
-                <p>Mills give tonnes and their premix. Poultry feed supplements for the agrovet's shelf come in 100 grams, 500 grams, a kilo.</p>
-                <p>No order without a reason on the slip.</p>
-                <p>From the same hatch:</p>
+                <p>Send the number and age of birds, the feed used, egg percentage and any test result. A poultry feed supplements supplier in Nairobi can then discuss relevant options.</p>
+                <p>Mills need inclusion rates per tonne, while farms want a dose per litre or per hundred birds. Poultry feed supplements should carry the instruction that fits the buyer.</p>
+                <p>Keep packs sealed, dry and separate from pesticides and medicines.</p>
+                <p>Other products for poultry farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills could serve up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line of their own</a>.</p>
+                <p>Feed mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry range with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Nairobi</h2>
-                <p>Class, permit, standard and claims are clarified by the importer. If you need a poultry feed supplements exporter in Nairobi, give one purpose and your tonnage.</p>
-                <p>Next table: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who got the ribs? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer confirms classification, standards and permitted claims for each formula. If you need a poultry feed supplements exporter in Nairobi, include your monthly tonnage or flock size.</p>
+                <p>Shipping preparation is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss feed or flock results, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often none, with good feed. A poultry feed supplements supplier in Nairobi should dare to say so.</p>
+                        <p>Often none if the feed is complete and the flock is healthy. A poultry feed supplements supplier in Nairobi should ask for records before recommending one.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you make up small packs for agrovets?</span>
+                        <span>Can small packs be made for agrovets?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, from an agreed volume. Contact us as a poultry feed supplements exporter in Nairobi with sizes.</p>
+                        <p>Yes, for an agreed production quantity. Contact us as a poultry feed supplements exporter in Nairobi with the preferred sizes.</p>
                     </div>
                 </div>
             </div>
@@ -332,15 +332,15 @@
       "name": "How many products do three hundred layers need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often none, with good feed. A poultry feed supplements supplier in Nairobi should dare to say so."
+        "text": "Often none if the feed is complete and the flock is healthy. A poultry feed supplements supplier in Nairobi should ask for records before recommending one."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you make up small packs for agrovets?",
+      "name": "Can small packs be made for agrovets?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, from an agreed volume. Contact us as a poultry feed supplements exporter in Nairobi with sizes."
+        "text": "Yes, for an agreed production quantity. Contact us as a poultry feed supplements exporter in Nairobi with the preferred sizes."
       }
     }
   ]

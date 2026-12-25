@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Armenia | Varah";
-  $description = "Animal feed supplements from India for Armenia importers, feed mills, cattle, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements from India for Armenia importers, feed mills, cattle, sheep, goat and poultry farms, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Armenia,Animal feed supplements supplier in Armenia,Animal feed supplements exporter in Armenia,Third party manufacturing of animal feed supplements in Armenia,Private label animal feed supplements in Armenia,Veterinary feed supplements Armenia";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Armenia</h1>
-                    <p class="vpro-product-subtitle">His Wife Only Wanted a Little Cellar for the Potatoes, So He Went Down With a Hammer and Chisel, and Twenty-Three Years Later There Were Halls, Stairs and Pillars Under the House, and Still No Potatoes</p>
+                    <p class="vpro-product-subtitle">Supplements for Highland Herds, Valley Dairies, Sheep Flocks and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Sixteen hours a day, by candlelight, by hand. Six hundred lorry-loads of stone went up in buckets. It's beautiful down there, cool, people come from far away and whisper. She does the guided tours. At the end of it somebody always asks where the potatoes are, then. In the kitchen, she says, under the sink. For importers, feed mills and farms that need an animal feed supplements manufacturer in Armenia, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Most Armenian livestock spends a long winter on stored hay and a short summer on mountain pasture. The Ararat plain is warmer and grows lucerne, grain and vegetables, so its farms feed quite differently. For importers, feed mills and farms that need an animal feed supplements manufacturer in Armenia, VARAH HEALTHCARE produces cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and vet shops</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairies and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> A cellar for the potatoes, please</li>
+                            <li><i class="fas fa-check"></i> Composition sheets and samples before any decision</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the First Step With a Candle</h2>
-                    <p class="vpro-science-desc">What was it for, again?</p>
+                    <h2 class="vpro-science-title">Feeding Conditions by Altitude</h2>
+                    <p class="vpro-science-desc">Height above sea level decides the length of the hay season.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Potatoes</h3>
-                                <p>The need. Small, clear, easily forgotten.</p>
+                                <h3>Mountain Villages</h3>
+                                <p>Five to six months of housing make hay quality the main limit on condition.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Halls</h3>
-                                <p>Buying more and more, because you've begun.</p>
+                                <h3>Foothill Farms</h3>
+                                <p>Barley, straw and mixed grazing need balancing as the seasons change.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sink</h3>
-                                <p>Where the simplest answer often is.</p>
+                                <h3>Ararat Plain</h3>
+                                <p>Lucerne brings protein and calcium, while summer heat lowers appetite.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Dig, Stop</h2>
+      <h2>Decide What<br>Is Missing</h2>
       <p>
-        And stop.
+        Three steps keep the shopping list short.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Count the Feed</h3>
         <p>
-          Write the problem down in one sentence.
+          Compare the hay in store with the animals that have to eat it.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dig</h3>
+        <h3>Step 2: Find the Gap</h3>
         <p>
-          Solve that one, with the least effort.
+          Use a forage test, body condition and a health check.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stop</h3>
+        <h3>Step 3: Choose One Item</h3>
         <p>
-          When it's solved lay the hammer down.
+          Add a single product for that gap and review it after a season.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Did You Actually Want?</h2>
-                <p>The ewes were thin in February. So a mineral, then a tonic, then something for the coat, a yeast, a second mineral, and now there's a cupboard full, and they're thin in February. An animal feed supplements manufacturer in Armenia's market would like to go up those steps again with you. What did you want? That they get through the winter. How much hay is there per head? Three hundred kilos, for six months. Well then.</p>
-                <p>So potatoes first: cut a fortnight earlier, sell a few old ones in October, some barley in the last six weeks before lambing, lukewarm water. That's the cellar, and it's dug in one autumn.</p>
-                <p>If there's something missing after that dig a little niche: phosphorus and salt for hay-fed stock, energy for ewes with two, vitamins for hens in winter. One item, one season, then look.</p>
-                <p>Vaccines and brucellosis tests with the veterinary service.</p>
-                <p>The country belongs to an economic union, and its rules on feeds and additives count as well as national ones. The importer asks which apply to which item. There's no registration of ours there.</p>
-                <p>Pigs, horses, rabbits, fish: nothing from us for them.</p>
-                <p>What was it for, again? The uncle's been digging since breakfast. Eleven storeys, he's got a hard hat on, you can only hear him now. The sheep, that's the nephew in a wool hat, is standing at the top by the hole. He was hungry, that's how it had begun. Uncle! he calls down. Not now, comes the echo, I'm just doing the ballroom! The grandmother walks into the barn. She counts the bales on her fingers, she counts sheep. She takes one bale down and cuts the string. The girl fetches warm water. The vet feels the nephew's back: a bit bony, here, so a small bowl of barley, and there's one spoon missing of something, from this tin. That was everything. It took a quarter of an hour. In the evening the uncle comes up, he's white with dust, his eyes are shining. Come and look! They all go down. It's very beautiful. The nephew's brought his bowl. The man with the cellar had died before his wife. She was asked by a visitor if she hadn't been angry with him, all those years, the noise, the dust, and he was always down there. She was holding the candle. Every evening he came up and said, a little bit more, and you'll have your cellar, she said. She laid her hand on the wall. I'd have been dreading the day it was finished.</p>
-                <p>One niche: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements aren't a hall. What does your sentence say?</p>
+                <h2>Planning a Supplement Range for Armenian Farms</h2>
+                <p>Winter decides the result on many highland farms. An animal feed supplements manufacturer in Armenia's market should therefore begin with the hay store. A ewe eats roughly one and a half to two kilograms of hay a day, which adds up to about 300 kilograms over six months. If the barn holds much less than that, no powder will keep her in condition, and the farmer needs more forage or fewer animals.</p>
+                <p>Cutting date comes next. Grass mown at early flowering holds more protein and energy than grass left standing until late summer. In steep meadows the weather and the shortage of labour often delay the work. Farms that cannot cut earlier can keep their best hay for late pregnancy and early milk, and give the coarser part to dry stock.</p>
+                <p>Once forage is settled, smaller gaps become visible. Late hay is commonly low in phosphorus and sodium, and vitamin A falls during storage. Ewes carrying twins need extra energy in the last six weeks. Housed hens receive little daylight. Each of these situations calls for a different product, and very few farms need all of them.</p>
+                <p>Health work has its own place in the plan. Vaccination, parasite control and testing for brucellosis belong to the veterinary service. A thin animal may have worn teeth, liver fluke or a chronic infection, and feeding it a tonic only delays the examination.</p>
+                <p>Armenia belongs to the Eurasian Economic Union, so imported feed products may have to meet common rules as well as national ones. The importer should ask the competent authority how each item is classified, whether it must be registered and what the Armenian label has to say. We do not claim that any product in our range is registered there.</p>
+                <p>Distributors usually do well with a small first selection. One ruminant mineral, one rumen product, one item for fresh cows and one or two for poultry cover most enquiries. Counter staff can learn five products thoroughly, and stock turns over before the best-before date becomes a concern.</p>
+                <p>Comparison can start with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, which suits the hay season on ruminant farms. Rumen and stress items are grouped under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and flock owners will find theirs under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Give animal feed supplements to other species only when the label names them.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Armenia</h2>
-                <p>One sentence, hay per head, species: an animal feed supplements supplier in Armenia begins on the top step. Then the importer.</p>
-                <p>Vet shops could ask each customer what's in the cupboard already. Animal feed supplements would be sold less often, and used up.</p>
-                <p>Dry, shut, frost-free.</p>
-                <p>In the same house:</p>
+                <p>Useful details are the species, the region, the main winter feed and the volume you expect to sell. With that information, an animal feed supplements supplier in Armenia can suggest a short list instead of a full catalogue.</p>
+                <p>Village shops often serve people with three cows and ten ewes. Animal feed supplements for these buyers should come in packs that last one season and carry a dose that can be measured with a simple scoop.</p>
+                <p>Keep powders dry and closed, and protect liquids from frost.</p>
+                <p>Main product groups for a first range:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your name over the stairs: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Businesses with their own brand can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Armenia</h2>
-                <p>It's all made at one address in India, every batch tested. If you need an animal feed supplements exporter in Armenia, tell us what your customers complain about in February, and we'll dig no deeper than that.</p>
-                <p>Up the steps: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Potatoes? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Every product is made and batch tested in India, while import permission and sale remain with the local company. Anyone looking for an animal feed supplements exporter in Armenia should send the importer's questions along with the product list.</p>
+                <p>Ordering steps for importers are listed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss your range, <a href="../contact-us.php" title="Contact Us">send us the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you have a plant in Armenia?</span>
+                        <span>Do you have a factory in Armenia?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Our manufacturing site is at Pilkhani, Saharanpur, Uttar Pradesh, India. An authorised Armenian company has to import and sell the goods.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much hay does a ewe need for the winter?</span>
+                        <span>How much winter hay should be stored for each ewe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Roughly a kilo and a half to two a day, so three hundred kilos or so for six months, more in the cold.</p>
+                        <p>Around one and a half to two kilograms a day, or about 300 kilograms over six months. Cold housing and late pregnancy raise the need.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>I've got five products already. Which others?</span>
+                        <span>Which product should a small farm buy first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps none. An animal feed supplements supplier in Armenia should help you use up or drop some first.</p>
+                        <p>That depends on the forage. An animal feed supplements supplier in Armenia should ask about hay, salt and health before naming a product.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a quote?</span>
+                        <span>What do you need for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Armenia with those.</p>
+                        <p>Please send species, product, pack size, yearly volume and importer details when you contact us as an animal feed supplements exporter in Armenia.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you have a plant in Armenia?",
+      "name": "Do you have a factory in Armenia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Our manufacturing site is at Pilkhani, Saharanpur, Uttar Pradesh, India. An authorised Armenian company has to import and sell the goods."
       }
     },
     {
       "@type": "Question",
-      "name": "How much hay does a ewe need for the winter?",
+      "name": "How much winter hay should be stored for each ewe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Roughly a kilo and a half to two a day, so three hundred kilos or so for six months, more in the cold."
+        "text": "Around one and a half to two kilograms a day, or about 300 kilograms over six months. Cold housing and late pregnancy raise the need."
       }
     },
     {
       "@type": "Question",
-      "name": "I've got five products already. Which others?",
+      "name": "Which product should a small farm buy first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps none. An animal feed supplements supplier in Armenia should help you use up or drop some first."
+        "text": "That depends on the forage. An animal feed supplements supplier in Armenia should ask about hay, salt and health before naming a product."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a quote?",
+      "name": "What do you need for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Armenia with those."
+        "text": "Please send species, product, pack size, yearly volume and importer details when you contact us as an animal feed supplements exporter in Armenia."
       }
     }
   ]

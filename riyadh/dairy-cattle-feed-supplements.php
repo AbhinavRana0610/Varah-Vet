@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Riyadh | Varah";
-  $description = "Dairy cattle feed supplements from India for Riyadh dairies, nutritionists, vets, feed mills and importers from Varah Healthcare: energy and udder.";
+  $description = "Dairy cattle feed supplements supplier in Riyadh: Varah Healthcare, India, offers energy, calcium, udder and breeding support for cooled dairy herds.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Riyadh,Dairy Cattle Feed Supplements supplier in Riyadh,Dairy Cattle Feed Supplements exporter in Riyadh,Third party manufacturing of dairy cattle feed supplements in Riyadh,Private label dairy cattle feed supplements in Riyadh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Riyadh</h1>
-                    <p class="vpro-product-subtitle">A Camel Walked Down a Ramp and Pulled the Water Up, and the Wooden Wheels Sang So Loudly That the Village Could Sleep</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Cooled Herds in a Desert Climate</p>
 
                     <div class="vpro-product-features">
-                        <p>Down the slope, and a leather bag as big as a calf comes up out of the well, tips over by itself, gushes into the channel. Back up again, backwards, empty. Down. Day and night in summer. The wheels were never greased. They were supposed to squeal, each in a tone of its own. If it went quiet at night everybody woke up. For dairies, nutritionists, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Riyadh, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Milk production near Riyadh and in the Al Kharj area depends on cooling, imported forage and carefully mixed rations. When summer heat lowers feed intake, the balance between energy, fibre and minerals becomes difficult to hold. For dairies, nutritionists, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Riyadh, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For large cooled dairies and smaller family herds</li>
                             <li><i class="fas fa-check"></i> For imported lucerne, silage, maize, soya, bran and by-products</li>
                             <li><i class="fas fa-check"></i> For heat, water, transition, breeding and milk solids</li>
-                            <li><i class="fas fa-check"></i> If it goes quiet, get up</li>
+                            <li><i class="fas fa-check"></i> Data sheets for the herd nutritionist</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Edge of the Deep Well</h2>
-                    <p class="vpro-science-desc">Can you hear it?</p>
+                    <h2 class="vpro-science-title">What Summer Changes in the Herd</h2>
+                    <p class="vpro-science-desc">Watch these figures from late spring onwards.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Leather Bag</h3>
-                                <p>Feed intake. It is never too full.</p>
+                                <h3>Feed Intake</h3>
+                                <p>Cows eat less by day and shift their meals to the cooler night hours.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ramp</h3>
-                                <p>The cow's daily work, in the heat.</p>
+                                <h3>Rumination</h3>
+                                <p>A falling average is an early sign of heat, acidosis or poor fibre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Singing Wheel</h3>
-                                <p>Your data. They must not go silent.</p>
+                                <h3>Fertility</h3>
+                                <p>Oestrus signs are weaker, and conception rates usually drop.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Down,<br>Tip, Back</h2>
+      <h2>Cool, Feed<br>and Then Supplement</h2>
       <p>
-        Day and night.
+        The order of these steps matters.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Down</h3>
+        <h3>Step 1: Cool</h3>
         <p>
-          Ask for milk at a steady pace.
+          Fans and water in the holding pen, at the feed line and for dry cows.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tip</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Lose nothing between trough and cow.
+          Fresh ration in the evening, frequent push-ups and clean troughs.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Back</h3>
+        <h3>Step 3: Supplement</h3>
         <p>
-          Let her walk up again, unladen.
+          One suitable item for a defined group and period.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Went Quiet Last Night?</h2>
-                <p>The sum's simple here and merciless: every litre of milk hangs on water that comes from a long way down, and on hay that's come from far away. A dairy cattle feed supplements manufacturer in Riyadh's market deals with herds that have more sensors than some hospitals.</p>
-                <p>In summer it's rumination, mostly. They stand, they pant, they eat at night. Cooling's worth more than anything: fans, mist, soaking before milking, for dry cows as well. Then feeding at the cool hours, and pushing up at two in the morning. Potassium, sodium and magnesium in the heat are for the nutritionist to calculate, together with the salt in the well water.</p>
-                <p>Protected fat gives energy without heat from the rumen. That's why it's got a place in hot weeks, for fresh cows with a high yield. Check fat already in the ration. Too much, and they eat less.</p>
-                <p>Udder: sand beds dry and raked, dip, cultures, vet. Our udder item's a feed. What it may be called, the importer asks.</p>
-                <p>Small herds of ten cows have shade, a tank and one person.</p>
-                <p>Draw water. A clothes line runs over the branch of a plum tree, on one end there's a bucket, on the other the uncle, he's got a cushion tied on as a hump. Down the lawn he goes: the bucket rises out of the rain barrel, tips, splash. Squeeeak. The nephew's annoyed by the noise, he comes with the oil can, one drop. Silence. Everybody's delighted. At midnight the girl wakes up. Something's wrong. What? She can't hear anything. They run out in pyjamas: the uncle's lying halfway up the ramp, tongue out, thirty-nine degrees in the shade of the moon. The bucket's hanging there, dry, and there's a hole in it as well. How long's that been going on? No idea, it was so nice and quiet! Wash the oil off, says the grandmother. The vet has three things: a fan, a wet cloth on his neck, and the hole mended, that was feed going stale in the trough at noon. Only then a small packet, energy, for the hot weeks. Down he goes. Squeeeak. All the lights go out again. In old poems they compare that sound with heartbreak. A man left his village at twenty, and he was asked at eighty what he missed. Not the dates, he said. He pursed his lips and made a noise, so exactly that the old woman next door put her hand on her chest.</p>
-                <p>The night's minerals: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A quiet rumen: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements help on the ramp, they don't mend a bucket. Which wheel can't you hear?</p>
+                <h2>Supporting Milk Production Through Long Hot Seasons</h2>
+                <p>Cooling decides more than any additive when the air stays above 40 degrees for weeks. A dairy cattle feed supplements manufacturer in Riyadh's market has to accept this order of priorities. Dry desert air makes evaporative cooling effective, provided fans, nozzles and pumps are maintained. Check the holding pen first, because cows stand close together there and heat up quickly before milking.</p>
+                <p>Dry cows are often left without cooling, although heat in the last weeks of pregnancy reduces milk in the following lactation. Calves born to overheated cows also tend to be lighter. Shade, moving air and cool water for this group are a sound investment, and they support the transition ration at the same time.</p>
+                <p>Imported lucerne, silage, maize, soya and by-products vary between deliveries. Each new lot should be sampled before the ration is changed, and the switch should be gradual. Fine chopping or careless mixing can let cows sort the feed. A particle check at the trough shows whether every animal receives enough effective fibre.</p>
+                <p>Rumen-protected fat adds energy with less heat from fermentation than extra grain. It may suit fresh, high-yielding cows in hot months, as long as the total fat in the ration is known. Too much can depress intake. Buyers should also ask for the source of the fat, since importers and customers may need evidence.</p>
+                <p>Sweating and panting cows lose potassium and sodium. Your nutritionist can raise both in the lactating ration and should include the salt that comes with well water. Close-up dry cows need the opposite approach, with low potassium and controlled mineral balance, so one summer recipe must never be used for the whole herd.</p>
+                <p>Sand bedding needs regular raking and replacement to keep teats dry. The udder item we offer is a feed supplement, not a mastitis treatment. Clinical cases should be cultured and treated by a veterinarian. Uterine and breeding products follow the same principle and are only considered after cows have been examined.</p>
+                <p>Daily minerals are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, fresh-cow calcium under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen products under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements bring the best return when they are matched to days in milk and recorded in the herd software.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to large cooled and family herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Riyadh</h2>
-                <p>Rumination, intake, milk by hour, water salts: a dairy cattle feed supplements supplier in Riyadh listens to those. After that days in milk, ration, volume.</p>
-                <p>Large dairies want a fixed specification for a year. Dairy cattle feed supplements for them come with tolerances and retained samples.</p>
-                <p>Fat products need a cool store, or they'll be one lump.</p>
-                <p>At the same well:</p>
+                <p>Please send milk yield, days in milk, current ration and water analysis. A dairy cattle feed supplements supplier in Riyadh can use them to separate useful items from duplicates of the premix.</p>
+                <p>Large dairies often need a fixed specification for a whole year. Dairy cattle feed supplements for such contracts can be supplied against agreed tolerances, with batch analysis.</p>
+                <p>Fat products should be kept cool, as they may soften and form lumps.</p>
+                <p>Further items for the milking herd:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Feed firms can turn <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a wheel of their own</a>.</p>
+                <p>Feed companies can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy line under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Riyadh</h2>
-                <p>Registration, fat source, halal evidence, Arabic text: the importer has these cleared. If you need a dairy cattle feed supplements exporter in Riyadh, let it arrive in spring, not in August.</p>
-                <p>Down the ramp to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Squeeeak? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Importers normally check product class, fat source, halal evidence and Arabic wording. If you need a dairy cattle feed supplements exporter in Riyadh, plan arrival for the cooler part of the year.</p>
+                <p>Preparation steps are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which group concerns you most? <a href="../contact-us.php" title="Contact Us">Describe it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -288,11 +288,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a ten-cow herd need it?</span>
+                        <span>Do small herds of about ten cows need these products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>First shade, water, minerals. Contact us as a dairy cattle feed supplements exporter in Riyadh if those are in order.</p>
+                        <p>Shade, water and basic minerals come first. Contact us as a dairy cattle feed supplements exporter in Riyadh once these are in order.</p>
                     </div>
                 </div>
             </div>
@@ -331,10 +331,10 @@
     },
     {
       "@type": "Question",
-      "name": "Does a ten-cow herd need it?",
+      "name": "Do small herds of about ten cows need these products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First shade, water, minerals. Contact us as a dairy cattle feed supplements exporter in Riyadh if those are in order."
+        "text": "Shade, water and basic minerals come first. Contact us as a dairy cattle feed supplements exporter in Riyadh once these are in order."
       }
     }
   ]

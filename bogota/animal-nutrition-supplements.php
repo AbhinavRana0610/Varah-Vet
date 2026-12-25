@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Bogotá | Varah";
-  $description = "Animal nutrition supplements from India for Bogotá vets, clinics, horse, cattle and sheep owners and importers from Varah Healthcare: iron, liver.";
+  $description = "Animal nutrition supplements for Bogotá vets, clinics and farm shops: iron, liver, vitamin, energy and immunity support by Varah Healthcare, India.";
   $keyword = "Animal Nutrition Supplements manufacturer in Bogota,Animal Nutrition Supplements supplier in Bogota,Animal Nutrition Supplements exporter in Bogota,Third party manufacturing of animal nutrition supplements in Bogota,Private label animal nutrition supplements in Bogota";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Bogotá</h1>
-                    <p class="vpro-product-subtitle">Agüita de Panela Cures Everything Except What It Does Not</p>
+                    <p class="vpro-product-subtitle">Support After Fluke, Tick Disease, Scours and Feed Shortage, Guided by a Vet</p>
 
                     <div class="vpro-product-features">
-                        <p>Cold? Panela water. Heartbreak? Panela water, with lemon. A cow off her feed? Someone is already on the way with the pot. It tastes good, it is hot, and it has never replaced a stethoscope. For vets, clinics, stables, farms and importers that need an animal nutrition supplements manufacturer in Bogotá, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Clinics in Bogotá may advise a highland dairy in the morning and answer a call from the plains in the afternoon. A weak animal can have liver fluke, tick fever, poor nutrition or several problems together. For vets, clinics, farm shops and importers that need an animal nutrition supplements manufacturer in Bogotá, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary clinics, agro shops and stables</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and horses by label</li>
+                            <li><i class="fas fa-check"></i> For veterinary clinics, farm shops and dealers</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> For recovery at altitude and in the lowlands</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy, immunity</li>
+                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy and immunity support</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Pot on the Stove</h2>
-                    <p class="vpro-science-desc">Lift the lid first.</p>
+                    <h2 class="vpro-science-title">Likely Questions by Altitude</h2>
+                    <p class="vpro-science-desc">Location helps the vet, but tests give the answer.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Comfort</h3>
-                                <p>Warmth, water, rest. Always good.</p>
+                                <h3>Wet Highlands</h3>
+                                <p>Liver fluke and digestive worms may cause weight loss and swelling.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Cause</h3>
-                                <p>Only a vet can name it.</p>
+                                <h3>Warm Lowlands</h3>
+                                <p>Tick-borne disease can bring sudden fever, anaemia and collapse.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Course</h3>
-                                <p>So many days, then stop.</p>
+                                <h3>Animals on the Move</h3>
+                                <p>Changes in altitude, climate and feed may expose hidden weakness.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit Down,<br>Sip, Think</h2>
+      <h2>Find, Correct<br>and Rebuild</h2>
       <p>
-        It is hot, careful.
+        Do not begin with the final step.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit Down</h3>
+        <h3>Step 1: Find</h3>
         <p>
-          Observe before you act.
+          Record origin, travel, signs and test results.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sip</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          One product, not five.
+          Complete the veterinary treatment and improve feed and shelter.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Think</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          What did the vet actually say?
+          Use a recovery product for a limited period with regular checks.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Home Remedies, Vets and the Space Between</h2>
-                <p>We've nothing against panela. But between a grandmother's pot and a vet's syringe there's a gap where many bottles with bold labels live. An animal nutrition supplements manufacturer in Bogotá's market should behave decently there: iron, liver, vitamin, energy and immune products for animals that are recovering, with contents, dose and end. No diagnosis, and no miracles by the spoonful.</p>
-                <p>Lowland cattle moved up to the savanna struggle with cold and thin air, and highland cattle taken down suffer from ticks and heat. Anaplasmosis and babesiosis make animals pale, feverish and weak. That's a matter for blood tests and treatment by a vet. Iron or vitamins come later on, if at all.</p>
-                <p>Liver flukes like wet meadows with snails, and the savanna has both. Have dung tested, treat as the vet says, observe withdrawal times for milk. Liver support then has its place, though not beforehand.</p>
-                <p>The paso fino has fine nerves, and an owner with finer ones. Teeth, hooves, hay, water, exercise come first. For shows all ingredients must be compared with the rules.</p>
-                <p>Sheep on the high moor are hardy but not made of iron. Speaking of which, pale eyelids mostly mean worms. And copper stays away from sheep unless it's been checked.</p>
-                <p>Hold a pot conference. Whoever knows a home remedy brings it on Saturday, in a jar, with a name on it. There's panela with lemon, there's camomile, ashes, a greenish thing about which the owner says only that it's strong. A vet, invited and paid with lunch, goes along the row and sorts them into three groups. Harmless and pleasant: over here, may stay. Useful for something particular: write down exactly what for. Dangerous: out, and she explains why, without laughing at anyone. The green one turns out to contain an ingredient that would've stopped any rumen for two days. There's a moment of silence for three cows from the nineties. Afterwards every person makes a new label for what's left: name, what for, how much, for how long, and on the last line, when do I stop and ring up? That line is new for everybody, also for the things bought in the shop. Hang up the list in the barn. And the panela, group one, by unanimous decision, is drunk on the spot. By people. It's raining, after all.</p>
-                <p>Healthy animals get grass, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and, where useful, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Put animal nutrition supplements away when the last line of the label's been reached. Is there any left in the pot?</p>
+                <h2>Recovery Nutrition Across Colombian Climates</h2>
+                <p>The question of where an animal comes from can save time. A pale cow from a wet highland meadow and one from a tick-infested valley need different investigations. An animal nutrition supplements manufacturer in Bogotá's market should encourage shops to record that history before selling a tonic. The product sheet must name a nutritional purpose and list cases needing a vet.</p>
+                <p>Liver fluke depends on small snails that live in moist places. Infected cattle or sheep may lose condition, give less milk or develop swelling under the jaw. Dung tests, liver findings and local history guide treatment. Fence off the wettest ground where possible. Liver support can follow, but it cannot kill the parasite.</p>
+                <p>In warm regions, fever with pale or yellow gums and dark urine may indicate babesiosis or anaplasmosis. This is urgent. Animals raised in cool, tick-free country can be especially vulnerable when moved downhill. Plan transport and prevention with a veterinarian. An iron drink during a crisis does not replace diagnosis, medicine or a transfusion.</p>
+                <p>Cattle brought to high altitude also deserve observation. Swelling of the brisket, weakness and laboured breathing can be linked with heart strain caused by low oxygen. The animal should not be driven or treated as merely tired. A vet can decide whether to move it to a lower area and how to do so safely.</p>
+                <p>Calves with scours need fluid and electrolytes before vitamins. Highland nights are cold, so a weak calf also needs a dry, draught-free place. Continue milk according to veterinary advice. Sunken eyes, cold legs or inability to stand mean that home treatment is no longer enough. Check the rest of the group on the same day.</p>
+                <p>After recovery, compare the treatment cost with the cause. Drainage, better pasture rotation, tick control or colostrum management may prevent the next cases. A supplement bought every month without this review becomes an expense and not a solution. Shops can note repeat requests and suggest an examination.</p>
+                <p>Daily mineral needs belong with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Look at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen or transport support and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking herds. Animal nutrition supplements are suited to a known recovery need and should end when that need has passed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Bogotá</h2>
-                <p>Clinics should state species, altitude and usual findings. An animal nutrition supplements supplier in Bogotá can pick out a few suitable items and show where nothing in our range will help.</p>
-                <p>For agro shops a question sheet at the till is worth it: does the animal have a fever, is it eating, has a vet seen it? Animal nutrition supplements go over the counter only after that.</p>
-                <p>Ask for registration class and permitted Spanish claims before advertising.</p>
-                <p>On the next burner:</p>
+                <p>Tell an animal nutrition supplements supplier in Bogotá which regions your clinic serves and which recovery cases are common. The answer can then include relevant compositions for cattle, small ruminants or birds.</p>
+                <p>Counter staff can use a short form covering fever, appetite, gum colour and origin. Animal nutrition supplements should be offered only after urgent signs have been ruled out.</p>
+                <p>Store bottles away from windows, where strong mountain sunlight can heat them.</p>
+                <p>Useful categories after recovery:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Clinics and shops may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Veterinary businesses may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a recovery range under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Bogotá</h2>
-                <p>Let the vet read the contents and the importer the class. If you need an animal nutrition supplements exporter in Bogotá, send species, stage and planned claims in one message.</p>
-                <p>Continue with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>What was in the green jar? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer needs to know whether a formula or claim places the item among veterinary products. When you speak with an animal nutrition supplements exporter in Bogotá, request the full composition before translating a brochure.</p>
+                <p>Required documents are introduced under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For information on a clinic product, <a href="../contact-us.php" title="Contact Us">send an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With three questions about fever, appetite and vet visits. An animal nutrition supplements supplier in Bogotá can add a clear sheet per item.</p>
+                        <p>Ask about fever, appetite, origin and earlier treatment. An animal nutrition supplements supplier in Bogotá can provide a clear sheet for each item.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May show horses take these products?</span>
+                        <span>When should the supplement stop?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after comparing ingredients with the rules. Contact us as an animal nutrition supplements exporter in Bogotá for composition.</p>
+                        <p>At the end of the labelled course or earlier if the vet advises it. Contact us as an animal nutrition supplements exporter in Bogotá for directions.</p>
                     </div>
                 </div>
             </div>
@@ -332,15 +332,15 @@
       "name": "How should shops advise customers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With three questions about fever, appetite and vet visits. An animal nutrition supplements supplier in Bogotá can add a clear sheet per item."
+        "text": "Ask about fever, appetite, origin and earlier treatment. An animal nutrition supplements supplier in Bogotá can provide a clear sheet for each item."
       }
     },
     {
       "@type": "Question",
-      "name": "May show horses take these products?",
+      "name": "When should the supplement stop?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after comparing ingredients with the rules. Contact us as an animal nutrition supplements exporter in Bogotá for composition."
+        "text": "At the end of the labelled course or earlier if the vet advises it. Contact us as an animal nutrition supplements exporter in Bogotá for directions."
       }
     }
   ]

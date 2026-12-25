@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Nairobi | Varah Healthcare";
-  $description = "Calcium liquid from India for Nairobi dairy keepers, vets, layer farms, agrovets and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Nairobi dairy keepers, vets, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Nairobi,Calcium Liquid supplier in Nairobi,Calcium Liquid exporter in Nairobi,Third party manufacturing of calcium liquid in Nairobi,Private label calcium liquid in Nairobi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Nairobi</h1>
-                    <p class="vpro-product-subtitle">Rothschild's Giraffe Puts Her Tongue Through the Upstairs Window While You Are Having Breakfast</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for At-Risk Dairy Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Eighteen inches long, blue-grey, rough as sandpaper. It takes the toast from your plate and leaves a trail of slime on the newspaper. She's five metres tall, and it's all held up by legs like broomsticks. When she drinks she has to spread them wide, and that's when she's helpless. For dairy keepers, vets, layer farms, agrovets and importers that need a calcium liquid manufacturer in Nairobi, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>On a farm with only one or two cows, a case of milk fever is a serious loss. Older crossbred cows with good yields face the highest risk around calving and need a plan before the date arrives. For dairy keepers, vets, layer farms, agrovets and importers that need a calcium liquid manufacturer in Nairobi, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Look at how she is standing</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml for one cow to 20 litres for farms</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Upstairs Window</h2>
-                    <p class="vpro-science-desc">Hold on to your plate.</p>
+                    <h2 class="vpro-science-title">Know the Cow's Risk Level</h2>
+                    <p class="vpro-science-desc">Age, milk and history give the answer.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Long Legs</h3>
-                                <p>Bone. Plenty, but far away.</p>
+                                <h3>Lower Risk</h3>
+                                <p>First-calf heifers and cows with a modest yield.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drink</h3>
-                                <p>Calving. A moment of weakness.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Cows at the third calving or later that give plenty of milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tongue</h3>
-                                <p>Oral dose. Only if she swallows.</p>
+                                <h3>Highest Risk</h3>
+                                <p>Any cow that had milk fever at an earlier calving.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Offer, Step Back</h2>
+      <h2>Safe Use<br>Around Calving</h2>
       <p>
-        Flat hand.
+        Only a standing, alert cow may be drenched.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          Is she up, warm, alert?
+          See that she stands steadily, has warm ears and swallows normally.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Offer</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Slowly, at the side, as printed.
+          Dose slowly at the side of the mouth with the head level.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Step Back</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Then watch her for a day.
+          Return several times during the first day and note any change.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is She Standing Safely?</h2>
-                <p>A stall in the highlands, one cow, one family, and the school fees depend on her. A calcium liquid manufacturer in Nairobi's market knows how frightening the night of calving is. So here's when to worry and when not to.</p>
-                <p>Not with the first calf, not with eight litres. But with the third or fourth, with twenty litres and more, or if she went down last time: speak to the vet a month beforehand. Dry cows on masses of Napier with slurry on it, lucerne and leftover dairy minerals have trained the wrong way.</p>
-                <p>If the vet says yes, she's given the bottle by mouth around calving, while she's standing and swallowing, at the times printed. Slowly, at the corner of the mouth, head not too high, or it runs into the lung.</p>
-                <p>Cold ears, S-shaped neck, on the ground: that's milk fever, ring for the vet, who gives it into the vein. Nothing down her throat.</p>
-                <p>Layers behind the house: age, water, limestone grit, feed quality, then the liquid by the poultry label. Calcium Gold has 6000 mg, Calcium Xtrapower 3000 mg per 100 ml, both with D3, B12, phosphorus, Shatavari and Jivanti. Registration's a matter for the importer.</p>
-                <p>Have breakfast with a giraffe. The aunt's standing on a chair outside the kitchen window with a brown rug round her shoulders and a long, long neck, that's the uncle's arm in a striped sock. Good morning! What do we do when a head comes in? The nephew sticks a whole piece of toast in its mouth. It coughs. It coughs dreadfully! You didn't look whether it could swallow, says the vet, and that would've been the lung. Once more. First look outside: how's she standing? Four legs, straight. Touch her ears, warm. Give her a crumb, she takes it, she swallows. Now slowly, from the side, a sip, wait, a sip. That's how a bottle's given. Then the sock goes limp. The neck's bending round, and the aunt on the chair is swaying. What now, more toast? No! Everybody shouts it. Straw under her, prop her up on her chest, somebody hold the lamp and somebody phone, the number's on the door frame in chalk, three years old, does it still work? The girl tried it on Sunday. It works. In ten minutes, that's to say soon, she's up again and eats a banana off the sill. A real one sleeps for only half an hour or so a day, in tiny naps, mostly on her feet. She can't afford more than that, with those legs.</p>
-                <p>The month beforehand's at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, hens are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's for a cow that's on her feet. Does the number on the door still work?</p>
+                <h2>Planning Calcium for Small Dairies and Layer Units</h2>
+                <p>Most cows calve without needing a calcium drench. A calcium liquid manufacturer in Nairobi's market should help keepers find the ones that may benefit. A cow entering her third or later lactation, with a high yield last time or earlier trouble at calving, should be discussed with a veterinarian about a month before she is due.</p>
+                <p>Feeding during the dry period has a strong effect. Fodder from plots that receive much slurry can be high in potassium, and lucerne supplies a lot of calcium. Large amounts of either, or generous leftovers of a lactation mineral, may make it harder for the cow to adjust when milk starts. An adviser can suggest a better mix of forage for the final three weeks.</p>
+                <p>Where the vet recommends oral calcium, the cow must be on her feet and able to swallow. Hold the head only slightly raised, place the bottle at the corner of the mouth and allow her time between swallows. Stop if she coughs. Follow the label for the number and timing of doses.</p>
+                <p>Cold ears, unsteady legs, a bent neck or a cow that cannot rise are signs of an emergency. Nothing should be given by mouth, because the liquid may enter her lungs. Keep her on her chest with straw or sacks at her side and call the vet. Calcium into the vein must be given by a trained person.</p>
+                <p>Layer farms use calcium for another reason. Hens need it every day for shells, and coarse limestone in a balanced layer feed is the main source. Thin shells may also come from old age, heat, disease, low feed intake or poor water. A liquid can be considered for a short time when laying hens are named on the label.</p>
+                <p>Calcium Gold contains 6000 mg of calcium per 100 ml and Calcium Xtrapower contains 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer checks how the herbal ingredients, the species and the claims are treated in Kenya before the products are offered for sale.</p>
+                <p>Dry-cow feeding is discussed further under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and layers are covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid works best as a planned step for selected animals and not as a remedy for a cow that is already down.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Nairobi</h2>
-                <p>How many calves has she had, how many litres, has she ever gone down? With that a calcium liquid supplier in Nairobi can tell a worry from a risk.</p>
-                <p>Agrovets should have the vet's number on the counter next to it. Calcium liquid sold without a question's soon a complaint.</p>
-                <p>One-cow families need half a litre, layer farms canisters.</p>
-                <p>Also at breakfast:</p>
+                <p>Tell us how many cows calve each month, their usual yield and any earlier milk fever. A calcium liquid supplier in Nairobi can use this to estimate the strength and number of bottles.</p>
+                <p>Agrovets can place a vet's phone number beside the shelf. Calcium liquid should be sold with a short explanation of when it must not be given.</p>
+                <p>Shake as directed, close tightly and keep out of direct sun.</p>
+                <p>Related products for cows and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Cooperatives might like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle with their own cow</a>.</p>
+                <p>Cooperatives can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Nairobi</h2>
-                <p>The importer clears registration, species, herbs and label. If you need a calcium liquid exporter in Nairobi, work out bottles from calvings at risk, not from all cows.</p>
-                <p>Out of the window you can see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who ate the toast? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles and canisters need secure caps and strong cartons for the sea and inland journey. If you need a calcium liquid exporter in Nairobi, base the quantity on at-risk calvings and layer numbers.</p>
+                <p>Bottle packing for sea freight is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For composition details and pack sizes, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,21 +270,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I drench without harm?</span>
+                        <span>How can a cow be drenched safely?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Head only slightly up, bottle at the corner of the mouth, small sips, stop if she coughs.</p>
+                        <p>Keep the head only slightly raised, pour small amounts at the corner of the mouth and stop if she coughs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My cow lies down after calving. Is that always milk fever?</span>
+                        <span>Is a cow that lies down after calving always short of calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, but treat it as urgent and ring the vet. Signs are cold ears and a bent neck.</p>
+                        <p>No, there are other causes such as injury or infection. Treat it as urgent, give nothing by mouth and call the vet.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can hens and cows share one bottle?</span>
+                        <span>Can hens and cows receive the same bottle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, each has its own label and dose. Contact us as a calcium liquid exporter in Nairobi for both texts.</p>
+                        <p>Follow the species and dose on each label. Contact us as a calcium liquid exporter in Nairobi for details on both uses.</p>
                     </div>
                 </div>
             </div>
@@ -319,18 +319,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I drench without harm?",
+      "name": "How can a cow be drenched safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Head only slightly up, bottle at the corner of the mouth, small sips, stop if she coughs."
+        "text": "Keep the head only slightly raised, pour small amounts at the corner of the mouth and stop if she coughs."
       }
     },
     {
       "@type": "Question",
-      "name": "My cow lies down after calving. Is that always milk fever?",
+      "name": "Is a cow that lies down after calving always short of calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, but treat it as urgent and ring the vet. Signs are cold ears and a bent neck."
+        "text": "No, there are other causes such as injury or infection. Treat it as urgent, give nothing by mouth and call the vet."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can hens and cows share one bottle?",
+      "name": "Can hens and cows receive the same bottle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, each has its own label and dose. Contact us as a calcium liquid exporter in Nairobi for both texts."
+        "text": "Follow the species and dose on each label. Contact us as a calcium liquid exporter in Nairobi for details on both uses."
       }
     }
   ]

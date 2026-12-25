@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Bangkok | Varah";
-  $description = "Dairy cattle feed supplements from India for Bangkok distributors, dairy cooperatives, farms and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements for Bangkok distributors, Thai cooperatives and farms from Varah Healthcare, India: energy, calcium and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Bangkok,Dairy Cattle Feed Supplements supplier in Bangkok,Dairy Cattle Feed Supplements exporter in Bangkok,Third party manufacturing of dairy cattle feed supplements in Bangkok,Private label dairy cattle feed supplements in Bangkok";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Bangkok</h1>
-                    <p class="vpro-product-subtitle">Iced Tea the Colour of a Sunset, Made by a Cow in Saraburi</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Dairy Herds in a Hot, Humid Climate</p>
 
                     <div class="vpro-product-features">
-                        <p>The orange tea is poured from one can to another at arm's length, and then comes the milk, sinking in slow clouds. A hundred kilometres north, somebody in rubber boots deserves a small bow. For distributors, cooperatives, farms and importers that need a dairy cattle feed supplements manufacturer in Bangkok, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Thai milk comes largely from family farms that deliver to cooperatives and collection centres in provinces such as Saraburi, Nakhon Ratchasima and Ratchaburi. Their crossbred Holstein cows can milk well, but they do so in heat and humidity for much of the year. For cooperatives, farms, distributors and importers that need a dairy cattle feed supplements manufacturer in Bangkok, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cooperatives and family farms with 20 to 60 cows</li>
+                            <li><i class="fas fa-check"></i> For cooperatives and family dairy farms</li>
                             <li><i class="fas fa-check"></i> For Napier grass, maize silage, cassava pulp and pineapple peel</li>
-                            <li><i class="fas fa-check"></i> For humid heat in which nothing dries</li>
-                            <li><i class="fas fa-check"></i> From fresh cow to dry cow, by the group</li>
+                            <li><i class="fas fa-check"></i> For herds kept in heat and high humidity</li>
+                            <li><i class="fas fa-check"></i> Products chosen by stage of lactation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Long Pour</h2>
-                    <p class="vpro-science-desc">Why the milk goes in last.</p>
+                    <h2 class="vpro-science-title">What Limits Milk on Tropical Dairies</h2>
+                    <p class="vpro-science-desc">Correct these points before changing the supplement.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>From a Height</h3>
-                                <p>Air and patience cool it.</p>
+                                <h3>Heat Load</h3>
+                                <p>Fast breathing, standing cows and lower intake show that cooling is not keeping up.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Not a Drop Lost</h3>
-                                <p>Clean lines, sound udders.</p>
+                                <h3>Roughage Quality</h3>
+                                <p>Overgrown grass and straw fill the rumen but supply too little energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Clouds at the End</h3>
-                                <p>Fat and protein. You can see them.</p>
+                                <h3>Udder Health</h3>
+                                <p>Warm, wet floors allow bacteria to multiply between milkings.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cool,<br>Pour, Finish</h2>
+      <h2>From Herd Records<br>to a Product Plan</h2>
       <p>
-        Ice to the brim.
+        The cooperative's figures are a good starting point.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cool</h3>
+        <h3>Step 1: Compare</h3>
         <p>
-          The cow, before the tank.
+          Read milk volume, fat and cell count beside feed cost per litre.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pour</h3>
+        <h3>Step 2: Improve</h3>
         <p>
-          Feed four times rather than twice.
+          Correct cooling, grass cutting and milking routine.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Finish</h3>
+        <h3>Step 3: Supplement</h3>
         <p>
-          With a supplement, if one is due.
+          Use one suitable product for the group that needs it and review the result.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Cooperative Dairying in a Humid Climate</h2>
-                <p>School milk, iced tea and coffee keep the cooperatives busy, and the cows are sweating for it. A dairy cattle feed supplements manufacturer in Bangkok's market must know the humidity index as well as the feed price. At thirty-three degrees and eighty per cent, wetting without wind is a sauna. Fans together with sprinklers, in short cycles, and dry between: that brings more litres than any bag can.</p>
-                <p>By-products are the pride of Thai rations: cassava pulp, pineapple peel, brewers' grain, maize husk. They're wet and cheap, and vary by the truck. Taste isn't a measuring method. Test dry matter and protein, limit the acid ones, and have the ration balanced before thinking of dairy cattle feed supplements.</p>
-                <p>Grass that's cut too late is a fence. Forty to fifty days for Napier, chopped fresh, delivers energy that afterwards doesn't have to be bought. The machine's shared by the village. So make the timetable together.</p>
-                <p>Hot, wet floors, tired cows and quick milking mean mastitis. The cooperative sees cell counts before the farmer does. An udder product may accompany a routine and a vet's treatment. For the inflammation itself it's the wrong telephone number.</p>
-                <p>Cows don't come into heat much in the hot season, or they do at three in the morning. Tail paint, a camera or a sleepless nephew are all recognised methods.</p>
-                <p>Pour from a height. Gather the members of the cooperative and set up on a table two large jugs, one filled with orange tea, for the cost of the feed, the other with milk, for the income. Each farm gets a glass. First pour in tea, up to the mark that corresponds to what it spends per litre. Then milk, up to what it receives. The glasses are set in a row, in the light, with no names on them. Some are pale, with fine clouds. Some are bright orange, with barely a drop of white. Nobody says anything. Then somebody at the back asks how the third from the left does it. Its owner, embarrassed, explains: grass at forty-five days, fans on a timer, no pineapple for the fresh cows. It's the best lecture of the year and it lasted ninety seconds. Next quarter you do it again. Row upon row grows lighter. The tea, incidentally, may be drunk. With lots of ice, as the meeting room still doesn't have a fan.</p>
-                <p>Regular minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen care at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pour in dairy cattle feed supplements last, from a small height. Clouds should form. If not, you've saved the money for ice.</p>
+                <h2>Feeding Dairy Cows Through Heat and Rain</h2>
+                <p>A humid afternoon affects a high-yielding cow long before she looks unwell. She eats less, stands longer and spends energy on breathing. A dairy cattle feed supplements manufacturer in Bangkok's market has to consider cooling first, because no powder replaces lost feed intake. Fans over the feed bunk and holding area, combined with short periods of wetting and enough time to dry, remove more heat than water alone.</p>
+                <p>Napier grass can be cut at about 45 to 60 days in good growing conditions, before the stems become coarse. Later cutting increases the weight in the field but lowers digestibility. Maize silage helps to steady the ration when grass is short or wet.</p>
+                <p>By-products deserve a regular test. Cassava pulp, pineapple peel, brewers' grains and sweetcorn waste vary in moisture from one load to the next. Weighing them fresh gives a false picture of the nutrients supplied. A dry matter check, even with simple equipment, allows the nutritionist to correct the amounts.</p>
+                <p>The weeks around calving set the pattern for the lactation. Dry cows need their own ration and should not simply receive leftovers from the milking group. A calcium-rich mineral is often unsuitable just before calving, so the feeding plan for this period should be agreed with a veterinarian or nutritionist. After calving, appetite, temperature and dung give early warning of trouble.</p>
+                <p>Mastitis tends to increase during the rains. Dry lying areas, clean hands, tested equipment and teat dipping form the basis of control, and cows with clots, swelling or fever need veterinary care. Our udder product is a feed supplement that may support nutrition beside those measures. It does not treat an infection and should not delay a milk test or a prescribed medicine.</p>
+                <p>Fertility also suffers in hot months. Signs of heat are shorter and often appear at night, which makes tail paint and evening observation useful. Thin cows seldom conceive quickly, so body condition should be scored soon after calving. Cows with discharge or repeated failed services need an examination before breeding support is discussed.</p>
+                <p>Daily minerals are covered under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen products under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements give useful information only when one change is made at a time. Record milk and intake for two weeks before and after the change, and compare farms that feed in a similar way.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to humid-climate dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Bangkok</h2>
-                <p>Cooperatives can give us the average of ten farms: litres, fat, cell count, feed cost and by-products. A dairy cattle feed supplements supplier in Bangkok can see from these where the tea's too strong.</p>
-                <p>Distributors should ask which stage a customer means. Dairy cattle feed supplements for everyone in the barn are generally right for nobody.</p>
-                <p>Choose a trial in the cool months, so that the season can't claim the success.</p>
-                <p>In the same glass:</p>
+                <p>Cooperatives may send average figures for yield, fat, cell count, forage and concentrate. A dairy cattle feed supplements supplier in Bangkok can use them to separate products for fresh cows from those intended for later lactation.</p>
+                <p>Shops should ask the customer when the cow calved and what she eats. Dairy cattle feed supplements sold without these two facts are often the wrong choice.</p>
+                <p>Keep bags closed between feedings, as humid air spoils powders quickly.</p>
+                <p>Related items for dairy farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals beside grass and pulp.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For high yielders after calving, on advice.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and heat stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Cooperatives and distributors may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own name</a>.</p>
+                <p>Cooperatives and distributors can also plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Bangkok</h2>
-                <p>In India tea's also poured from a height, and we're willing to compete. If you need a dairy cattle feed supplements exporter in Bangkok, send ration, stage and the importer's document list.</p>
-                <p>The rest is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How pale was the third from the left? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bypass fat, herbs and minerals may each raise separate questions during the import review. If you need a dairy cattle feed supplements exporter in Bangkok, send the importer's document list with the product names.</p>
+                <p>Order preparation is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Planning a product for your members? <a href="../contact-us.php" title="Contact Us">Share the herd data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

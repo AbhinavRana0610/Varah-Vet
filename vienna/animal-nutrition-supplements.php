@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Vienna | Varah";
-  $description = "Animal nutrition supplements from India for Vienna vets, clinics, wholesalers and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements from India for Vienna veterinary wholesalers, clinics and importers by Varah Healthcare: iron, liver, vitamins, energy.";
   $keyword = "Animal Nutrition Supplements manufacturer in Vienna,Animal Nutrition Supplements supplier in Vienna,Animal Nutrition Supplements exporter in Vienna,Third party manufacturing of animal nutrition supplements in Vienna,Private label animal nutrition supplements in Vienna";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Vienna</h1>
-                    <p class="vpro-product-subtitle">A Young Doctor at the Big Hospital Asked His Colleagues Only to Wash Their Hands Before They Went to the Mothers, and They Were Offended</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Products for Veterinary Wholesalers and Clinics</p>
 
                     <div class="vpro-product-features">
-                        <p>On one ward many died, on the other few. He counted. He compared everything: air, food, the bell. Then he put a bowl down by the door, with something sharp-smelling in it. A brush. The deaths fell within weeks. The gentlemen thought it an insult. It took them twenty years to find the bowl. It'd cost next to nothing. For vets, clinics, wholesalers and importers that need an animal nutrition supplements manufacturer in Vienna, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Vienna has the country's university of veterinary medicine, and many national buyers have their offices in the city. Buyers here expect clear data and careful wording, especially when a product stands close to the border between feed and medicine. For wholesalers, clinics and importers that need an animal nutrition supplements manufacturer in Vienna, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support for livestock and poultry from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary clinics, wholesalers, co-ops and importers</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After calving, parasites, transport, heat or illness</li>
-                            <li><i class="fas fa-check"></i> First the bowl by the door</li>
+                            <li><i class="fas fa-check"></i> For veterinary wholesalers, clinics, co-ops and importers</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry, as each label states</li>
+                            <li><i class="fas fa-check"></i> For recovery after illness, parasites, transport or heat</li>
+                            <li><i class="fas fa-check"></i> Composition available before any sales talk</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Door With a Brush</h2>
-                    <p class="vpro-science-desc">Have you washed?</p>
+                    <h2 class="vpro-science-title">Facts to Collect Before Choosing a Product</h2>
+                    <p class="vpro-science-desc">They separate a nutritional gap from an illness.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Two Wards</h3>
-                                <p>Compare pens. Why's it only happening here?</p>
+                                <h3>Animals Affected</h3>
+                                <p>Note species, age, pen and number affected. One pen may point to a local cause.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bowl</h3>
-                                <p>Hygiene. Dull, cheap, and it works.</p>
+                                <h3>Starting Date</h3>
+                                <p>Dates show links with calving, feed changes, purchases or weather.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Shelf</h3>
-                                <p>Supplements. For those who are recovering.</p>
+                                <h3>Test Results</h3>
+                                <p>Temperature, blood, dung or milk results should guide the next step.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Count,<br>Compare, Wash</h2>
+      <h2>Compare, Clean,<br>Then Support</h2>
       <p>
-        A brush as well.
+        Simple hygiene often solves more than a tonic.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Count</h3>
+        <h3>Step 1: Compare</h3>
         <p>
-          Write down who's ill, where and since when.
+          Look at what differs between sick and healthy pens.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Compare</h3>
+        <h3>Step 2: Clean</h3>
         <p>
-          Look at what differs between two pens.
+          Disinfect calving pens, buckets and feeding teats, and separate sick animals.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Wash</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Do the plain thing first, thoroughly.
+          Use a product for recovery when the vet sees a reason.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where's the Bowl at Yours?</h2>
-                <p>Third calf with scours, second cow with a dirty womb, and the question is: have you got something for immunity? An animal nutrition supplements manufacturer in Vienna's market points at the door. Is there a bowl? Gloves up to the shoulder, a clean calving pen that isn't also the sick bay, fresh straw, a rope that's been boiled. Own boots for calves.</p>
-                <p>Then count. Which pen, which day, which person, which teat? Two columns on paper often find it before any laboratory does. The vet does the rest: temperature, sample, medicine.</p>
-                <p>When she's over it a supplement may be sensible, by advice and for the days it says: energy after a hard calving, iron with proven anaemia, vitamins, something for the liver after fluke.</p>
-                <p>Immunity in a bottle doesn't exist. Colostrum's what comes closest.</p>
-                <p>Feed or medicine? Not our decision, and not the wholesaler's either. The importer has it classified.</p>
-                <p>Hands! At the barn door stands the grandmother, next to her a bowl. The uncle's coming straight from the dung heap, he's got eleven bottles under his arm, for immunity. I'm in a hurry! Hands. He's offended. A man like him! He goes round the back, in through the window. The girl's got two columns on the wall: left pen, right pen. On the left three are lying down, that's the nephew three times over, in various jumpers. On the right nobody. What's different? The hay's the same. The water's the same. She's looking. On the left there are black fingerprints on the teat. Uncle! He looks at his hands. He goes to the bowl. He brushes for quite a while, under the nails too. After four days there's nobody in the left column either. For one who's still wobbly the vet takes a single bottle from under his arm, a spoonful, ten days, the rest can go back. By now he's standing at the door himself. Hands! he says to the vet. An old midwife had kept a photo of that doctor in her bag, all through her working life. She'd washed for sixty years, up to the elbow, slowly, as others say grace. When she was very old and somebody brought a great-grandchild to her bed she held out both hands first. The water, please, she said. They were quite clean. But they fetched the bowl.</p>
-                <p>So that few get ill: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements stand behind the door with the bowl. Have you got two columns?</p>
+                <h2>Selling Nutritional Support Responsibly</h2>
+                <p>Requests for something that improves immunity often come from farms with repeated calf scour or uterine infections. An animal nutrition supplements manufacturer in Vienna's market does well to ask about hygiene first. Is the calving pen also used for sick cows? Are teats and buckets cleaned after every feed? A supplement given into a dirty pen will change very little, however good its composition may be.</p>
+                <p>Two lists on paper can be surprisingly helpful. Write down sick animals in one column and healthy ones in the other, with age, pen, feed and date. Patterns become visible, such as one draughty corner or one shared bucket. The veterinarian can then choose samples that answer a specific question, and the farm avoids paying for a broad set of tests.</p>
+                <p>Iron has a place when anaemia is confirmed. Calves fed only milk for a long time, or animals that lost blood through parasites, may need it. Too much iron is harmful, so the dose has to follow weight, label and veterinary advice. Pale membranes alone are not enough for a decision.</p>
+                <p>Wetter pastures along rivers and in the hills can carry liver fluke. Animals lose condition slowly, and routine worm products do not always act against fluke. Testing and a suitable medicine come first. Liver support may be considered later, while feed intake and weight return.</p>
+                <p>Vitamins A, D and E are stored in the body, which means that several sources can add up. Check the mineral feed, the concentrate, the milk replacer and any injection before another vitamin product is opened. A short course with a fixed end is safer than steady use without a plan.</p>
+                <p>Words matter as much as ingredients. A feed supplement cannot be offered in the EU with a promise to prevent, treat or cure a disease. Even a general statement about immunity may need evidence. The importer decides on classification and wording together with the authority or a specialist.</p>
+                <p>Everyday balance comes from <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. For rumen trouble and stress see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and for flocks <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements belong in the recovery period, after the cause has been dealt with.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Vienna</h2>
-                <p>Who, where, since when: an animal nutrition supplements supplier in Vienna reads the two columns first. Species, weight, medicines, finding.</p>
-                <p>Clinics could give away a chart for the barn wall. Animal nutrition supplements get chosen better by somebody who's counted.</p>
-                <p>Dark, cool, dry.</p>
-                <p>Behind the same door:</p>
+                <p>Wholesalers can tell us which species and situations their clinics see most. An animal nutrition supplements supplier in Vienna should then provide composition, directions and shelf life for a short selection.</p>
+                <p>A printed sheet on calf hygiene or dung testing is a good companion to the product. Animal nutrition supplements are chosen more carefully when the user has written down the problem.</p>
+                <p>Store bottles in the dark, away from frost, and mark the opening date.</p>
+                <p>Further items for veterinary trade:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might stock <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Clinic groups can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Vienna</h2>
-                <p>The word immunity on a feed label needs proof, and in some wordings it isn't possible at all. If you need an animal nutrition supplements exporter in Vienna, have your importer check that sentence.</p>
-                <p>With clean hands: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Washed? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Some items may be treated as feed and others may not fit that category at all. Before you order from an animal nutrition supplements exporter in Vienna, let the importer classify each composition and strike out unsuitable claims.</p>
+                <p>Documents are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Need a composition sheet? <a href="../contact-us.php" title="Contact Us">Ask for it</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What's the first thing with several sick calves?</span>
+                        <span>What should I do when several calves fall sick?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ring a vet, separate them, and write down pen, age, day and who feeds them.</p>
+                        <p>Call a veterinarian, separate the calves, and note age, pen, dates and who fed them.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a supplement for immunity?</span>
+                        <span>Can a supplement strengthen immunity?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Good colostrum, food and hygiene do the most. A supplement can only support what's there.</p>
+                        <p>Good colostrum, enough milk and hygiene do most. A supplement may only support normal nutrition.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can a calving pen be the sick pen as well?</span>
+                        <span>Should a calving pen also be used for sick cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better not. An animal nutrition supplements supplier in Vienna can't sell anything that makes up for that.</p>
+                        <p>No. An animal nutrition supplements supplier in Vienna cannot offer any product that makes up for that infection risk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply wholesalers?</span>
+                        <span>Do you supply veterinary wholesalers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer. Contact us as an animal nutrition supplements exporter in Vienna.</p>
+                        <p>Yes, through an importer. Contact us as an animal nutrition supplements exporter in Vienna with the species and range you need.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What's the first thing with several sick calves?",
+      "name": "What should I do when several calves fall sick?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ring a vet, separate them, and write down pen, age, day and who feeds them."
+        "text": "Call a veterinarian, separate the calves, and note age, pen, dates and who fed them."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a supplement for immunity?",
+      "name": "Can a supplement strengthen immunity?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Good colostrum, food and hygiene do the most. A supplement can only support what's there."
+        "text": "Good colostrum, enough milk and hygiene do most. A supplement may only support normal nutrition."
       }
     },
     {
       "@type": "Question",
-      "name": "Can a calving pen be the sick pen as well?",
+      "name": "Should a calving pen also be used for sick cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better not. An animal nutrition supplements supplier in Vienna can't sell anything that makes up for that."
+        "text": "No. An animal nutrition supplements supplier in Vienna cannot offer any product that makes up for that infection risk."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply wholesalers?",
+      "name": "Do you supply veterinary wholesalers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer. Contact us as an animal nutrition supplements exporter in Vienna."
+        "text": "Yes, through an importer. Contact us as an animal nutrition supplements exporter in Vienna with the species and range you need."
       }
     }
   ]

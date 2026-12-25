@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Tbilisi | Varah";
-  $description = "Poultry feed supplements from India for Tbilisi feed mills, layer and broiler farms, vets, pharmacies and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements for Tbilisi feed mills, egg farms and broiler growers from Varah Healthcare, India: toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Tbilisi,Poultry Feed Supplements supplier in Tbilisi,Poultry Feed Supplements exporter in Tbilisi,Third party manufacturing of poultry feed supplements in Tbilisi,Private label poultry feed supplements in Tbilisi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Tbilisi</h1>
-                    <p class="vpro-product-subtitle">It Used to Be the Custom to Give the Bride a Chess Set, and That's Why the Best Women Players in the World Came From Here for Thirty Years</p>
+                    <p class="vpro-product-subtitle">Maize Quality, Toxin Risk, Gut Health and Egg Shells in Georgian Poultry</p>
 
                     <div class="vpro-product-features">
-                        <p>Kitchen table, a pot simmering. Grandmother's playing against her granddaughter, who's six. She's got a potato in one hand, a peeler, and she isn't even looking properly. The little one pushes her queen forward, beaming. Are you sure? asks the grandmother. The peel's falling in a spiral. Look what I do then. And what you do then. And what I do after that. For feed mills, layer and broiler farms, vets, pharmacies and importers that need a poultry feed supplements manufacturer in Tbilisi, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Maize is a major feed for Georgian poultry, and its quality depends on harvest weather, drying and storage. Damp grain can lower performance long before mould is easy to see. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Tbilisi, VARAH HEALTHCARE offers toxin, gut, liver, shell and vitamin support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and yards</li>
                             <li><i class="fas fa-check"></i> For maize, wheat, soya, sunflower meal and bran</li>
                             <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, litter, water and season</li>
-                            <li><i class="fas fa-check"></i> Are you sure? And then?</li>
+                            <li><i class="fas fa-check"></i> One product change at a time</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Kitchen Table</h2>
-                    <p class="vpro-science-desc">Your move.</p>
+                    <h2 class="vpro-science-title">Follow Maize From Field to Feeder</h2>
+                    <p class="vpro-science-desc">Quality can be lost at any stage.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Queen</h3>
-                                <p>The strongest product. Don't bring her out early.</p>
+                                <h3>Harvest</h3>
+                                <p>Wet weather and broken kernels help moulds to grow.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pawns</h3>
-                                <p>Light, water, litter, date. They win games.</p>
+                                <h3>Drying</h3>
+                                <p>Bring moisture to a safe level soon after harvest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Third Move</h3>
-                                <p>What follows from it. Think that far.</p>
+                                <h3>Storage</h3>
+                                <p>Keep out rain, insects and rodents, and move air through the grain.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Think, Move</h2>
+      <h2>Find the Cause<br>of Falling Eggs</h2>
       <p>
-        Then hands off.
+        Work through the list before buying a product.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: House</h3>
         <p>
-          See the whole house before you act.
+          Check hours of light, temperature, draughts and mites.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Think</h3>
+        <h3>Step 2: Feed and Water</h3>
         <p>
-          Go three steps on: what then?
+          Look at intake, date, smell, flow and cleanliness.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Move</h3>
+        <h3>Step 3: Birds</h3>
         <p>
-          Make one change, and wait for the reply.
+          Review age, weight, droppings, vaccines and losses.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>And What Happens After That?</h2>
-                <p>Eggs are down, so out with the queen: a powder with everything in it. A poultry feed supplements manufacturer in Tbilisi's market keeps on peeling. Are you sure? If it's the light the powder will change nothing. If it's the maize the powder hides it for two weeks. And what do you do then?</p>
-                <p>Pawns first. Fourteen hours of light, evenly, even when the power goes off. Water: flow at the last nipple, not frozen. Litter that crumbles. Feed: date, smell, lumps. Red mites on a white cloth at night. If you've done those eight moves the game's usually been won.</p>
-                <p>Maize from the western valleys is harvested damp. Dry it down to thirteen, fourteen per cent, or aflatoxin and fumonisin come. Test. A binder for part of certain toxins, at low levels, is a knight and not a queen.</p>
-                <p>Then a move by the label, if there's been a finding: liver, gut, shell, vitamins. One. Wait ten days. Write it down.</p>
-                <p>Antibiotics with a vet, waiting time. Newcastle: vaccine by plan. Bird flu: report.</p>
-                <p>Your move. On the henhouse floor there's a board, sixty-four egg trays, the uncle's playing against the grandmother. He's got the big bottle in his hand, bang, right in the middle. Check! She moves a small lamp. He's got another bottle. Bang! She turns over a nipple, it's dripping, she's put a cup under it. He's got a third one, a dear one, with a lion on. Are you sure? He looks at the board. The hens are looking too. Think ahead, whispers the girl behind him: if you put that there they won't drink any more, since it's bitter, and what then? Oh. He takes it back. The vet moves the maize sack: the bottom's wet, that's off the board, to the laboratory. Only now, says the grandmother, comes this small one here, for the liver, ten days, by the label, and I'll put it down there and take my hand away. They wait. The nephew's asleep. On the twelfth day an egg rolls across the board, quite by itself, up to the uncle. Mate, she says, and goes on peeling. The granddaughter had long since become champion, in big halls, with a clock. On Sundays she came to dinner. The old woman's hands were trembling and she knocked over a bishop now and then. The granddaughter would push her queen forward, right out into the open. Are you sure? asked the grandmother, and beamed.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are move nine. Have you moved your pawns?</p>
+                <h2>From Good Maize to Stable Poultry Results</h2>
+                <p>Maize harvested in humid western districts may come in with too much moisture. A poultry feed supplements manufacturer in Tbilisi's market should ask how quickly it was dried. A level below about 14 per cent is commonly used for storage, and lower is safer when grain will be kept for many months. A meter is much more reliable than biting a kernel.</p>
+                <p>Aflatoxin and fumonisin are two concerns in maize. They may be present in clean-looking grain, while visible mould does not always mean a high toxin level. Take many small samples from the whole lot, mix them and send one representative sample to a laboratory. Badly affected grain has to be kept out of feed.</p>
+                <p>A binder is useful only for certain toxins and within limits. Its effect depends on the binder type, dose and level of contamination. Ask for data that match the toxin found in your test. Better drying and storage remain the main protection, because moulds also reduce energy and vitamins in the grain.</p>
+                <p>If egg numbers fall, start with house conditions. Fourteen to 16 hours of light, steady water flow and complete feed support normal laying. A new timer, blocked nipple or change of maize can explain a sudden drop. Moult and hen age need to be considered as well.</p>
+                <p>Introduce one correction and allow enough time to judge it. If light, binder and vitamins are changed together, nobody will know which one helped. Record eggs, broken shells, feed, water and deaths daily. A sudden rise in losses is different, because it calls for immediate veterinary contact.</p>
+                <p>Gut and liver products can be considered after the cause of poor droppings or low intake is known. Coarse limestone late in the day supports shells. Medicines and vaccines must be chosen by a vet, with withdrawal periods followed for eggs and meat.</p>
+                <p>Mills should watch for dust and uneven grinding. Fine particles separate from larger ones in transport, so birds at the start and end of a line may receive different feed. Check samples at several feeders and test the mixing time of each recipe.</p>
+                <p>For early weeks, see <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acid support is covered in <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, while layers may also need the information on <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements work best with sound maize, good records and one clear aim.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Tbilisi</h2>
-                <p>What have you changed already, and in what order? A poultry feed supplements supplier in Tbilisi looks at the whole board. Age, number, maize moisture.</p>
-                <p>Pharmacies get asked for the queen. Poultry feed supplements are sold with more luck there after the question about light.</p>
-                <p>Dry, off the ground, frost-free.</p>
-                <p>On the same board:</p>
+                <p>Share maize moisture, toxin results, bird age, flock size and recent changes. A poultry feed supplements supplier in Tbilisi can then discuss whether a binder, shell product or gut support is relevant.</p>
+                <p>Pharmacies should not present one powder as the answer to every flock problem. Poultry feed supplements need a purpose, a dose per tonne or litre and a review date.</p>
+                <p>Keep bags dry, off the ground and safe from rodents.</p>
+                <p>Next topics for poultry farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might play <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a piece of their own</a>.</p>
+                <p>Regional mills can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">poultry products in their own bags</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Tbilisi</h2>
-                <p>Think three moves ahead here too: class, registration, label, and only after that the ship. If you need a poultry feed supplements exporter in Tbilisi, let the importer make the first one.</p>
-                <p>Next game: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Sure? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Binders, enzymes, vitamins and herbal ingredients can follow different review paths. A mill that needs a poultry feed supplements exporter in Tbilisi should send the planned inclusion rate, because it affects both safety and labelling.</p>
+                <p>For the order sequence, open <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss maize or egg records, <a href="../contact-us.php" title="Contact Us">write to us here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How dry does maize have to be?</span>
+                        <span>How dry should stored maize be?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Below about fourteen per cent, better thirteen. Measure it, don't bite on it.</p>
+                        <p>Keep it below about 14 per cent moisture, and lower for long storage. Measure several samples because one part may be wetter.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I change three things at once?</span>
+                        <span>Can I change several things in one week?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Then you'll never know which one it was. One, wait, write it down.</p>
+                        <p>Only if there is an urgent welfare problem. Otherwise change one factor and record the result before the next step.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a product with everything in it?</span>
+                        <span>Is there one product for every egg problem?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mistrust it. A poultry feed supplements supplier in Tbilisi should first ask what the finding was.</p>
+                        <p>No. A poultry feed supplements supplier in Tbilisi should ask about light, feed, water, age and disease first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you sell to small mills?</span>
+                        <span>Do you supply regional feed mills?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through your importer, yes. Contact us as a poultry feed supplements exporter in Tbilisi.</p>
+                        <p>Yes, through an authorised importer. Contact us as a poultry feed supplements exporter in Tbilisi with recipe and tonnage.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How dry does maize have to be?",
+      "name": "How dry should stored maize be?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Below about fourteen per cent, better thirteen. Measure it, don't bite on it."
+        "text": "Keep it below about 14 per cent moisture, and lower for long storage. Measure several samples because one part may be wetter."
       }
     },
     {
       "@type": "Question",
-      "name": "May I change three things at once?",
+      "name": "Can I change several things in one week?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Then you'll never know which one it was. One, wait, write it down."
+        "text": "Only if there is an urgent welfare problem. Otherwise change one factor and record the result before the next step."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a product with everything in it?",
+      "name": "Is there one product for every egg problem?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mistrust it. A poultry feed supplements supplier in Tbilisi should first ask what the finding was."
+        "text": "No. A poultry feed supplements supplier in Tbilisi should ask about light, feed, water, age and disease first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you sell to small mills?",
+      "name": "Do you supply regional feed mills?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through your importer, yes. Contact us as a poultry feed supplements exporter in Tbilisi."
+        "text": "Yes, through an authorised importer. Contact us as a poultry feed supplements exporter in Tbilisi with recipe and tonnage."
       }
     }
   ]

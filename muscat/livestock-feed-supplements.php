@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Muscat | Varah";
-  $description = "Livestock feed supplement range from India for Muscat goat, sheep and cattle keepers, traders, farm shops, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for Muscat goat, sheep and cattle keepers from Varah Healthcare, India: rumen, bloat, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Muscat,Livestock Feed Supplements supplier in Muscat,Livestock Feed Supplements exporter in Muscat,Third party manufacturing of livestock feed supplements in Muscat,Private label livestock feed supplements in Muscat";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,14 +68,14 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Muscat</h1>
-                    <p class="vpro-product-subtitle">On Friday the Goats Go Round in a Circle, and the Buyers Sit in the Middle and Outside</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Market Goats, Sheep and Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>At seven in the morning under the palms. The sellers pull their animals round the ring on a rope, faster and faster, shouting a price. Somebody grabs a leg, opens a mouth, feels an udder, lets go. Masked women from the desert bargain hardest. By ten it's over and everyone's got a goat on the back seat. For goat, sheep and cattle keepers, traders, farm shops, vets and importers that need a livestock feed supplement manufacturer in Muscat, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>A goat bought at a livestock market may have eaten browse all its life and then receive barley, dates and bread on the first evening. Its rumen needs time for such a change. For goat, sheep and cattle keepers, traders, farm shops, vets and importers that need a livestock feed supplement manufacturer in Muscat, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For mountain goats, sheep, southern cattle and calves</li>
                             <li><i class="fas fa-check"></i> For Rhodes grass, browse, dates, straw and barley</li>
-                            <li><i class="fas fa-check"></i> For market day, heat, monsoon mist and fattening for the feast</li>
+                            <li><i class="fas fa-check"></i> For purchase, heat, monsoon pasture and Eid fattening</li>
                             <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
                         </ul>
                     </div>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Ring</h2>
-                    <p class="vpro-science-desc">Ninety! Eighty-five!</p>
+                    <h2 class="vpro-science-title">The First Week After Purchase</h2>
+                    <p class="vpro-science-desc">A simple schedule protects new animals.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Teeth</h3>
-                                <p>Age and past feeding.</p>
+                                <h3>Days One to Three</h3>
+                                <p>Offer hay, clean water, shade and rest away from the main herd.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Back</h3>
-                                <p>Condition. Put your hand on it.</p>
+                                <h3>Days Four to Seven</h3>
+                                <p>Begin a very small amount of barley if the animal eats well.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Week After</h3>
-                                <p>New feed. That is the risk.</p>
+                                <h3>Following Weeks</h3>
+                                <p>Increase slowly while checking dung, appetite and movement.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Feel, Settle</h2>
+      <h2>Inspect, Settle<br>and Build Up</h2>
       <p>
-        Mind your toes.
+        Buy healthy animals and change feed gradually.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          See her walk and breathe.
+          Look at eyes, teeth, feet, breathing, udder and swellings.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Feel</h3>
+        <h3>Step 2: Settle</h3>
         <p>
-          Back, udder, jaw, eyelids.
+          Keep new stock separate with its own feed and water.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Settle</h3>
+        <h3>Step 3: Build Up</h3>
         <p>
-          Hay, water, quiet, own pen.
+          Introduce grain and other new feeds in planned steps.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Happens on Saturday?</h2>
-                <p>Everyone talks about Friday. A livestock feed supplement manufacturer in Muscat's market is interested in the day after: a goat from the mountain, that's lived on thorn leaves, is standing in a town yard in front of a bowl of barley and dates. She's hungry, and she eats it all. On Sunday she's lying there blown up, or dead.</p>
-                <p>So hay and water on the first day. Barley from day four, a handful, then a bit more. Dates without stones or crushed, in small amounts. In that week a yeast or a herbal rumen product may help, for as many days as are printed.</p>
-                <p>Before the feast lots of people fatten animals within a few weeks. Pulpy kidney vaccine in time, roughage, bladder stones in mind with rams and bucks: not too much grain, enough water, the ratio of calcium to phosphorus.</p>
-                <p>In the green south there are too many cattle on wet hills when the mist's there. Feet, worms, ticks.</p>
-                <p>Mild bloat: the 100 ml bottle by its label. Gasping: vet. Copper for sheep: check. Lumps on the neck: don't buy. No dose for camels.</p>
-                <p>Hold a market. The ring's a rope laid on the ground, the uncle's leading the nephew, who's a goat, and who bleats convincingly. Two hundred! shouts the uncle. Everybody grabs. The aunt lifts up his lip: he's young. She presses his back, he giggles: well fed. She pulls down his eyelid and nods. Sold! And now the game doesn't stop, now it's only starting, because he's standing in the yard at home and it's Saturday. What does he get? The boy pours him out a bowl, dates, barley, bread, with love. The goat beams. Stop! What did you eat yesterday? Leaves, says the nephew, off a thorn bush, about so many. And this here? Never seen any. Then for today you get a bundle of hay and a bucket and some peace, behind a cloth, as the others want to butt you. He's sulking. Sunday, the same. On Monday a bit of green powder over the hay, five days it says. Tuesday, four fingers full of barley. Four! The boy measures it out with his hand, his is small, that's just right. By the next Friday he's got a proper bowl, and his stomach's still where it belongs. The women in masks don't look at the teeth at all, by the way. They look at the seller. If he talks a lot they take a step back. One of them once bought eleven in ten minutes without having said a single word.</p>
-                <p>Daily grams: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Pale eyelids, with the vet: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's for the days after Friday. What's in the bowl?</p>
+                <h2>Feeding Changes for Omani Livestock</h2>
+                <p>The day after purchase is often more dangerous than the market itself. A livestock feed supplement manufacturer in Muscat's market should ask what the animal ate before it was sold. Hay and water are the safest start. A handful of barley may follow after several days, but a full bowl of grain or dates can cause severe acidosis.</p>
+                <p>Dates are palatable and rich in sugar. Use clean fruit, remove or crush hard stones and give only a small part of the ration. By-products must be free of mould. If goats receive bread, kitchen waste and barley from different family members, nobody knows the total starch intake. One person should therefore control the feeding plan.</p>
+                <p>Animals fattened for Eid need enough weeks for a steady increase. Good roughage, clean water and trough space remain important until the last day. Rams and bucks on grain can develop urinary stones if minerals and water are poorly balanced. Clostridial vaccination should be arranged with a veterinarian before the richer ration begins.</p>
+                <p>Southern pasture grows quickly during the monsoon season. Cattle may move from dry feed to soft green grass on wet, crowded hills. Offer roughage, limit the first grazing hours and watch for loose dung or bloat. Foot care, tick control and drainage around resting places are part of the same seasonal plan.</p>
+                <p>Rumen products with yeast, enzymes or herbs can accompany a planned feed change for the days stated on the label. Bone and iron items have different purposes and should not be added automatically. Ask what each product contributes and stop when the reason no longer exists.</p>
+                <p>The 100 ml bloat product may support mild cases according to its directions. A goat with a tight belly and difficult breathing needs a veterinarian immediately. Check total copper before giving a mineral feed to sheep. Camels should receive an item only if its label gives a camel quantity and their veterinarian agrees.</p>
+                <p>For everyday balance, compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Recovery products are under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and dairy items are under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can help an animal adjust, but patience and good forage still do most of the work.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Muscat</h2>
-                <p>Where did she come from, what did she eat there, what does she get now? A livestock feed supplement supplier in Muscat needs those three, plus number and weight.</p>
-                <p>Shops near the markets sell most on Thursday and Friday. A livestock feed supplement for one goat and seven days would be a good pack for them.</p>
-                <p>Evidence on yeast and enzymes per item.</p>
-                <p>On the edge of the ring:</p>
+                <p>Say where the animals came from, what they ate and what you plan to feed next. A livestock feed supplement supplier in Muscat can then discuss a product and a sensible introduction period.</p>
+                <p>Shops close to livestock markets often serve buyers with only one or two goats. A livestock feed supplement for these customers needs a small pack and very clear daily steps.</p>
+                <p>Keep powders dry and protect yeast from high temperatures.</p>
+                <p>Support for ruminant herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, goat and sheep minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Traders and shops might like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a week pack with their name</a>.</p>
+                <p>Farm shops can prepare <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a new-arrival pack under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Muscat</h2>
-                <p>The importer goes through strain, enzymes, herbs, evidence and species before the first sale. If you need a livestock feed supplement exporter in Muscat, reckon back from the feast, which moves each year.</p>
-                <p>The next ring's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What did you pay? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Importers will want details of the yeast, enzymes, herbs, ingredients and species. If you need a livestock feed supplement exporter in Muscat, start preparations several months before Eid al-Adha.</p>
+                <p>Please see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a> for the order stages.</p>
+                <p>Have you recently bought animals? <a href="../contact-us.php" title="Contact Us">Tell us about their feed</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,11 +274,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many dates may she have?</span>
+                        <span>How many dates may a goat have?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A few, without stones or crushed, never a bowlful. They are full of sugar.</p>
+                        <p>Only a few, crushed or without stones, as they are rich in sugar. Never offer a full bowl.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I order for the feast?</span>
+                        <span>When should orders for Eid be planned?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Three to five months ahead. Contact us as a livestock feed supplement exporter in Muscat with head count and days.</p>
+                        <p>Several months ahead, as approval and shipping take time. Contact us as a livestock feed supplement exporter in Muscat with animal numbers and days of use.</p>
                     </div>
                 </div>
             </div>
@@ -321,10 +321,10 @@
     },
     {
       "@type": "Question",
-      "name": "How many dates may she have?",
+      "name": "How many dates may a goat have?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A few, without stones or crushed, never a bowlful. They are full of sugar."
+        "text": "Only a few, crushed or without stones, as they are rich in sugar. Never offer a full bowl."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "When do I order for the feast?",
+      "name": "When should orders for Eid be planned?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three to five months ahead. Contact us as a livestock feed supplement exporter in Muscat with head count and days."
+        "text": "Several months ahead, as approval and shipping take time. Contact us as a livestock feed supplement exporter in Muscat with animal numbers and days of use."
       }
     }
   ]

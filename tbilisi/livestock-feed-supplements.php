@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Tbilisi | Varah";
-  $description = "Livestock feed supplement range from India for Tbilisi sheep, goat, beef and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for Tbilisi importers and sheep, goat and cattle farms from Varah Healthcare, India: rumen, bloat and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Tbilisi,Livestock Feed Supplements supplier in Tbilisi,Livestock Feed Supplements exporter in Tbilisi,Third party manufacturing of livestock feed supplements in Tbilisi,Private label livestock feed supplements in Tbilisi";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Tbilisi</h1>
-                    <p class="vpro-product-subtitle">Three Men at a Table Begin to Sing, Each Something Different, and It's So Right That They Sent a Recording of It Into Space</p>
+                    <p class="vpro-product-subtitle">Support for Seasonal Grazing, Mountain Journeys, Housing and Fattening</p>
 
                     <div class="vpro-product-features">
-                        <p>One starts, a thin high line. Then the second one comes in, from underneath, with quite another tune. It rubs. You think: oh dear. The third one's humming a note as deep as a well. And suddenly it locks, the glasses are singing along. If someone comes in too early they just stop, laugh, and begin again. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Tbilisi, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Seasonal movement is still an important part of sheep farming in eastern Georgia. Flocks leave dry winter pasture for high summer grazing and return in autumn, meeting new feed at both ends. For sheep, goat, beef and dairy farms, vets and importers that need a livestock feed supplement manufacturer in Tbilisi, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For mountain flocks, goats, beef, dairies, buffalo by advice, calves and lambs</li>
+                            <li><i class="fas fa-check"></i> For mountain flocks, goats, beef cattle, dairies, calves and lambs</li>
                             <li><i class="fas fa-check"></i> For alpine pasture, hay, maize stalks, bran, lucerne and barley</li>
-                            <li><i class="fas fa-check"></i> For the way up, the way down, housing, fattening and new batches</li>
-                            <li><i class="fas fa-check"></i> One after the other, and look at each other</li>
+                            <li><i class="fas fa-check"></i> For seasonal journeys, housing, fattening and new groups</li>
+                            <li><i class="fas fa-check"></i> Plans based on dates, distance and feed</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Table, Eyes Shut</h2>
-                    <p class="vpro-science-desc">Now the second one.</p>
+                    <h2 class="vpro-science-title">Preparing a Flock for the Journey</h2>
+                    <p class="vpro-science-desc">Begin the work four to six weeks before departure.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bass</h3>
-                                <p>Fibre. It's there before, and all the time.</p>
+                                <h3>Health</h3>
+                                <p>Vaccines, feet, ticks and parasites need time and planning.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The New Voice</h3>
-                                <p>New feed. It comes in quietly, on a cue.</p>
+                                <h3>Condition</h3>
+                                <p>Thin, lame or late-pregnant animals need separate arrangements.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rubbing</h3>
-                                <p>A few odd days. Normal, if it settles.</p>
+                                <h3>Feed</h3>
+                                <p>Mark safe resting places with water and roughage.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hum,<br>Enter, Lock</h2>
+      <h2>Move From One<br>Pasture to Another</h2>
       <p>
-        Once more from the top.
+        Fibre links the old feed with the new one.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hum</h3>
+        <h3>Step 1: Before</h3>
         <p>
-          Lay down a base of hay and rest.
+          Give hay daily and begin with short periods on green pasture.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Enter</h3>
+        <h3>Step 2: During</h3>
         <p>
-          Bring in one new thing, softly.
+          Offer water and rest, and avoid rich fields when animals are hungry.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Lock</h3>
+        <h3>Step 3: After</h3>
         <p>
-          Wait until it fits before the next.
+          Limit new grazing at first and check dung and breathing.
         </p>
       </div>
     </div>
@@ -198,15 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Came In Too Early?</h2>
-                <p>On the first of May the sheep are standing in the valley, on the tenth they're up there in grass to their knees. A livestock feed supplement manufacturer in Tbilisi's market listens closely: that was the second voice, without any bass. In the week before you leave: hay every morning, an hour on green, two. On the way: water, stops, no lucerne field in passing, however good it looks. And up there straw or hay for the first evenings.</p>
-                <p>In October it's the other way about. Down the hill, on to stubble, maize that's been left lying. That's a tenor who shouts. An hour, then in with them.</p>
-                <p>Fattening: barley from a hundred grams up, over three weeks, straw always there. A new batch from the market: water, hay, quiet, separate for two to three weeks.</p>
-                <p>Not several new voices on one day: walking, dipping, worming, new feed.</p>
-                <p>For the days when a voice comes in yeast, enzymes or herbs may help, by the label. Mild bloat: 100 ml, on advice. With gasping: vet, straight away.</p>
-                <p>A month before: clostridial vaccine. Ticks. Feet. Sheep: copper. Horses, pigs: no.</p>
-                <p>Hmmm. On the bench there are three of them, the uncle in the middle. He's got the top voice, and he comes in at once, with everything he's got. The nephew, he's the wether, is startled and jumps in as well, the aunt behind him. It sounds like a goods train on a bend. Stop, says the grandmother. She hums. Very deep, you feel it in the bench: that's the hay. She hums for a long time. The uncle's twitching. Not yet, says the girl, she's holding him by the sleeve. Now. He comes in, thinly. It rubs. The wether's making a face, his tummy's gurgling. Leave it, that's allowed, says the vet, two days, and from the second evening till the ninth there's a pinch of this with it, she reads it off the tin. Hum on. And there it locks. Now the aunt. In one village there were only two left who knew the old song, and it needs three. They went on meeting every Thursday. The one sang his part, the other sang his, and in between there was a gap, which they both kept quite exactly. After four years a boy who'd come to read the meter was standing in the door. He'd been humming along with it for some time already.</p>
-                <p>The bass: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After fluke: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement comes in from the second evening till the ninth. Is anyone humming at yours?</p>
+                <h2>Rumen Support for Flocks and Herds on the Move</h2>
+                <p>A long walk uses energy and changes eating times. A livestock feed supplement manufacturer in Tbilisi's market should plan with the shepherd before departure. The slowest lamb or ewe sets a safe daily distance. Water, shade and rest are essential, and no product allows a weak or lame animal to keep pace with the flock.</p>
+                <p>High pasture can be young and very moist when animals arrive. Limit grazing time at first and provide some roughage where transport allows. Clostridial vaccination should already be effective, since sudden diet changes increase the danger. The vet will advise on timing and booster doses.</p>
+                <p>The return in autumn has different risks. Fallen maize and grain left on stubble can cause acidosis if animals eat too much in a short time. Inspect fields first, fill animals with hay and allow only brief access. Remove any animal that is swollen, staggering or lying apart and seek help.</p>
+                <p>Cattle kept in villages change from roadside grass to maize stalks and hay. These winter feeds are bulky and may provide too little protein for rumen microbes. A better forage mix, suitable protein and easy access to water should be arranged before yeast or herbs are considered.</p>
+                <p>Fattening requires a planned rise in barley or maize. For sheep, about 100 grams a day is a cautious beginning, increased over two to three weeks with straw or hay always present. New animals should have quarantine and quiet feeding before this programme starts.</p>
+                <p>Avoid several stressful jobs on one day. Deworming, shearing, transport and a new ration should be spaced as the vet recommends. A stress or rumen product can be used for a short labelled time. Mild bloat may receive the 100 ml product on advice, but breathing trouble requires emergency care.</p>
+                <p>Copper-containing products need a separate check for sheep. Buffalo should receive only items for which a vet or the label gives clear directions. Horses and other species need an item whose label names them.</p>
+                <p>For stationary feeding, see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Animals recovering from parasites may need advice under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and dairy cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should help the rumen through a change that has been planned well in advance.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Tbilisi</h2>
-                <p>What's humming, what's to come in, and when are you off? A livestock feed supplement supplier in Tbilisi listens to that. Weight, head, days on the road.</p>
-                <p>Shepherds set off by the weather and not by the calendar. A livestock feed supplement should therefore be packed by April, in the saddlebag.</p>
-                <p>Dry, yeast cool.</p>
-                <p>In the same choir of three:</p>
+                <p>Please give departure date, number of days, head count and feed at both places. A livestock feed supplement supplier in Tbilisi can use this information to suggest pack size and a period of use.</p>
+                <p>Shepherds may leave earlier when the weather is good. Livestock feed supplement packs should be ready several weeks before the expected date.</p>
+                <p>Keep yeast products cool and protected from rain during travel.</p>
+                <p>Other support for ruminants:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +236,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might sing <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a part of their own</a>.</p>
+                <p>Sheep associations can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Tbilisi</h2>
-                <p>Yeast and enzymes are often looked at separately, herbs once again separately. The importer asks for all three. If you need a livestock feed supplement exporter in Tbilisi, March's the time for May.</p>
-                <p>Up the mountain: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Hmmm? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast, enzymes and herbs may be reviewed as different ingredient types. If you need a livestock feed supplement exporter in Tbilisi, begin the paperwork in autumn for goods that will be used the following May.</p>
+                <p>The order timetable is outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To plan for a flock, <a href="../contact-us.php" title="Contact Us">send your dates</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I prepare for the move to the mountains?</span>
+                        <span>How should sheep be prepared for summer pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay every morning, green by the hour, vaccines a month ahead, feet and ticks seen to.</p>
+                        <p>Arrange vaccines, feet and parasite checks four to six weeks ahead. Feed hay daily and increase time on green grass gradually.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>The dung's soft for two days. Is that bad?</span>
+                        <span>Is soft dung normal after a feed change?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not if they're lively and eating. If it gets worse go back a step. If they're dull call a vet.</p>
+                        <p>Mild softness can appear for a day or two. If animals are dull, stop eating or have severe diarrhoea, call a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May buffalo have your items?</span>
+                        <span>Can buffalo receive these products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask by item. A livestock feed supplement supplier in Tbilisi should only sell what the label or a vet covers.</p>
+                        <p>Check each item. A livestock feed supplement supplier in Tbilisi should recommend only what the label or a vet permits.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a saddlebag pack?</span>
+                        <span>Are small travel packs offered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Small tough packs can be planned. Contact us as a livestock feed supplement exporter in Tbilisi.</p>
+                        <p>They can be considered as a special format. Contact us as a livestock feed supplement exporter in Tbilisi with flock size and days.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I prepare for the move to the mountains?",
+      "name": "How should sheep be prepared for summer pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay every morning, green by the hour, vaccines a month ahead, feet and ticks seen to."
+        "text": "Arrange vaccines, feet and parasite checks four to six weeks ahead. Feed hay daily and increase time on green grass gradually."
       }
     },
     {
       "@type": "Question",
-      "name": "The dung's soft for two days. Is that bad?",
+      "name": "Is soft dung normal after a feed change?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not if they're lively and eating. If it gets worse go back a step. If they're dull call a vet."
+        "text": "Mild softness can appear for a day or two. If animals are dull, stop eating or have severe diarrhoea, call a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "May buffalo have your items?",
+      "name": "Can buffalo receive these products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask by item. A livestock feed supplement supplier in Tbilisi should only sell what the label or a vet covers."
+        "text": "Check each item. A livestock feed supplement supplier in Tbilisi should recommend only what the label or a vet permits."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a saddlebag pack?",
+      "name": "Are small travel packs offered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Small tough packs can be planned. Contact us as a livestock feed supplement exporter in Tbilisi."
+        "text": "They can be considered as a special format. Contact us as a livestock feed supplement exporter in Tbilisi with flock size and days."
       }
     }
   ]

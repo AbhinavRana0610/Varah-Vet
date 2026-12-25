@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Yerevan | Varah";
-  $description = "Livestock feed supplement range from India for Yerevan cattle, sheep, goat and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range for Yerevan feedlots, farms and dealers from Varah Healthcare, India: rumen, bloat, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Yerevan,Livestock Feed Supplements supplier in Yerevan,Livestock Feed Supplements exporter in Yerevan,Third party manufacturing of livestock feed supplements in Yerevan,Private label livestock feed supplements in Yerevan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Yerevan</h1>
-                    <p class="vpro-product-subtitle">In the Spa Town There's a Gallery With Stone Urns All in a Row, Hot Spring Water Runs Into Each of Them, Thirty Degrees, Thirty-Five, Forty, and You Walk Along With a Cup</p>
+                    <p class="vpro-product-subtitle">Rumen and Stress Support for Purchased Animals, Fattening Groups and Mixed Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Old gentlemen in tracksuits, a cup with a spout like a little teapot. You start with the lukewarm one. Three sips, stroll, look at the mountains. The next urn. Somebody from the capital's come on the bus, he hasn't got time, he goes straight to the fifty-three. You can hear it. For cattle, sheep, goat and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Yerevan, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Cattle and lambs bought for fattening often reach farms near Yerevan after long journeys and several changes of feed. The first two weeks decide whether they settle or fall ill. For feedlots, cattle, sheep, goat and dairy farms, vets and importers that need a livestock feed supplement manufacturer in Yerevan, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairies, calves and lambs</li>
-                            <li><i class="fas fa-check"></i> For mountain pasture, hay, lucerne, straw, barley and beet pulp</li>
-                            <li><i class="fas fa-check"></i> For the drive up, the drive down, weaning, fattening and winter</li>
-                            <li><i class="fas fa-check"></i> Start with the lukewarm one</li>
+                            <li><i class="fas fa-check"></i> For lucerne, hay, straw, barley, maize and by-products</li>
+                            <li><i class="fas fa-check"></i> For arrival, fattening, weaning, transport and season changes</li>
+                            <li><i class="fas fa-check"></i> Support during the first weeks in a new group</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Gallery With a Little Cup</h2>
-                    <p class="vpro-science-desc">Thirty-five next.</p>
+                    <h2 class="vpro-science-title">The First Two Weeks After Purchase</h2>
+                    <p class="vpro-science-desc">A new group should stay apart from the home herd.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Lukewarm Urn</h3>
-                                <p>What they know, with a trace of the new.</p>
+                                <h3>Arrival Day</h3>
+                                <p>Rest, clean water and good hay come before grain.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stroll</h3>
-                                <p>Two, three days. The rumen's catching up.</p>
+                                <h3>First Week</h3>
+                                <p>Check temperature, dung, coughing and feed intake daily.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fifty-Three</h3>
-                                <p>The full ration. Not on the first day.</p>
+                                <h3>Second Week</h3>
+                                <p>Raise energy slowly and complete the veterinary programme.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sip,<br>Stroll, Next</h2>
+      <h2>Build Up<br>the Fattening Ration</h2>
       <p>
-        Look at the mountains.
+        Use weighed amounts from the start.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sip</h3>
+        <h3>Step 1: Hay First</h3>
         <p>
-          Give a small amount of the new feed.
+          Every animal must eat forage willingly.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stroll</h3>
+        <h3>Step 2: Grain in Portions</h3>
         <p>
-          Leave it there a few days, and look.
+          Divide the daily amount into at least two meals.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Next</h3>
+        <h3>Step 3: Full Ration</h3>
         <p>
-          Go one urn further when all's calm.
+          Reach it over two to three weeks, never within a few days.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Urn Are You Standing At?</h2>
-                <p>In May up to the summer pastures, two thousand metres higher, from straw to flowers. In October down, on to stubble, lucerne aftermath with frost on it. Twice a year everything changes, and both times somebody goes straight to the fifty-three. A livestock feed supplement manufacturer in Yerevan's market carries a little cup.</p>
-                <p>Before the drive: hay in the morning, the first hours on green down here, feet looked at, sheep vaccinated against pulpy kidney, dewormed by dung test, no drive over ten to fifteen kilometres a day with lambs. Magnesium for cows in milk.</p>
-                <p>With lucerne: never hungry, never wet, never frosted, since that's when they bloat. Fattening lambs on barley: a hundred grams, two weeks, whole grain with hay, calcium to phosphorus two to one because of stones.</p>
-                <p>Between two urns yeast, enzymes or herbs may help, by the label, if they're permitted. The bottle with 100 ml's for a mild bloat, on advice. If it's blown up and gasping only a vet will do, or what they've taught you.</p>
-                <p>Sheep and copper: careful. Horses, donkeys, dogs: no.</p>
-                <p>Thirty-five next. In the barn the uncle's lined up eleven buckets, on them it says hay, a bit of green, more green, and so on, up to eleven, that's called paradise. The ram, that's the nephew in a wool hat, is to begin tomorrow. Tomorrow! says the uncle, and runs to the last one, he takes a gulp himself. It's lucerne, with hoarfrost on it. He's got a tummy like a balloon, he's floating under the ceiling. The grandmother's got him by the shoelace. Little cup, she says. The girl goes ahead to number one. Three mouthfuls. Now stroll. They look at the mountain. On Wednesday number two. The vet looks at the dung, she nods, on. Between number three and number eight a pinch comes with it, from this tin. The nephew's strolling with his hands behind his back like an old gentleman. In two weeks he's at the eleventh, he sips, he says: hm, yes, quite good. A couple had been coming to that gallery each September for forty years. They always walked along it together, and she'd stop at the thirty-five, he at the forty, that was the only thing they disagreed about. The first year on his own he stood in front of the urns with two cups. He filled one at the forty. Then he went back to the thirty-five. She's right, he said to the attendant. It's better.</p>
-                <p>In every cup: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After fluke: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement stands between number three and eight. Are you strolling?</p>
+                <h2>Receiving and Feeding Stock Near the Capital</h2>
+                <p>A tired animal has an unsettled rumen. During transport it eats and drinks little, and the microbes that digest fibre decline. A livestock feed supplement manufacturer in Yerevan's market should advise rest, water and hay for the first day or two. Yeast or a stress product may be considered beside this care, according to its label.</p>
+                <p>Quarantine protects the animals already on the farm. Keep the new group separate for two to three weeks, with its own buckets and boots. A vet can plan parasite control, vaccination and tests. Lameness in several animals, blisters in the mouth or skin lumps must be reported, and all movement of stock should stop.</p>
+                <p>Barley is a common source of energy for finishing. Whole grain is safer for sheep than finely ground grain because it encourages chewing. Start low and leave long hay available. Loose grey dung, a drop in intake or animals that stand with a hollow left side show that the step was too large.</p>
+                <p>Male lambs on grain can develop urinary stones. The diet should contain about twice as much calcium as phosphorus, with clean water always available. Salt can increase drinking. A lamb that strains without passing urine needs urgent veterinary attention.</p>
+                <p>Fresh lucerne brings another danger. Never turn hungry animals into a young, wet or frosted field. Feed hay beforehand and watch them after grazing. Our 100 ml bloat product may help a mild case if the vet agrees, but rapid swelling or trouble breathing calls for immediate professional help.</p>
+                <p>By-products from food processing are often sold cheaply in the region. Introduce one at a time, test unfamiliar material and keep sheep away from sources with high copper. Horses and donkeys should receive only an item whose label names them.</p>
+                <p>Weigh a sample of the group every two or three weeks. Growth that slows down without a clear reason may point to parasites, poor water supply or crowding at the trough.</p>
+                <p>For the next steps, see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily balance, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. A livestock feed supplement can ease a change of ration, while observation and patience prevent most losses.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, sheep and goats</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Yerevan</h2>
-                <p>When's the drive up, how many days, how high? A livestock feed supplement supplier in Yerevan fills the first cup by that. Weight, head, hay.</p>
-                <p>Shepherds look after many owners' sheep, so all of them ought to be vaccinated and changed over alike. A livestock feed supplement gets agreed on before the drive.</p>
-                <p>Dry, yeast cool, not frozen.</p>
-                <p>In the same gallery:</p>
+                <p>Useful facts are origin of the animals, days in transit, body weight, present feed and target ration. A livestock feed supplement supplier in Yerevan can then recommend a period of use.</p>
+                <p>Dealers might hand out an arrival checklist with each order. A livestock feed supplement works better when the farm also has a separate pen, hay and clean troughs ready.</p>
+                <p>Protect live yeast from heat, moisture and freezing.</p>
+                <p>Further products for ruminant farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might bottle <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can market <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an arrival or fattening product of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Yerevan</h2>
-                <p>Goods for the drive in May have to come over the passes in April, and there may be snow lying then. If you need a livestock feed supplement exporter in Yerevan, get them into the valley in autumn.</p>
-                <p>With a spout: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Lukewarm? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast strains, enzymes and plant materials must be named exactly in the application. Buyers who need a livestock feed supplement exporter in Yerevan should collect these details before their importer contacts the authority.</p>
+                <p>The required sequence is explained in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our export guide</a>.</p>
+                <p>Expecting new stock? <a href="../contact-us.php" title="Contact Us">Tell us about the group</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why does frosted lucerne make them bloat?</span>
+                        <span>Why does frosted lucerne cause bloat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cells burst and ferment fast. Wait until it's thawed and dry, and fill them with hay beforehand.</p>
+                        <p>Freezing damages plant cells, and the material ferments quickly in the rumen. Wait until it has thawed and dried, and offer hay first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How far may I drive lambs in a day?</span>
+                        <span>How long should purchased animals be kept apart?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ten to fifteen kilometres with rests and water, less at the start. Watch the weakest one.</p>
+                        <p>Two to three weeks is a common period. Your vet may extend it if tests are pending or animals are ill.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is your bottle enough for bad bloat?</span>
+                        <span>Can the bloat bottle be used in severe cases?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in Yerevan sends you to a vet with that, at once.</p>
+                        <p>No. A livestock feed supplement supplier in Yerevan should send the owner to a vet immediately when breathing is difficult.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have small packs?</span>
+                        <span>Can farms order bulk packs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned. Contact us as a livestock feed supplement exporter in Yerevan.</p>
+                        <p>Pack formats can be reviewed for the volume needed. Contact us as a livestock feed supplement exporter in Yerevan with your plan.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why does frosted lucerne make them bloat?",
+      "name": "Why does frosted lucerne cause bloat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cells burst and ferment fast. Wait until it's thawed and dry, and fill them with hay beforehand."
+        "text": "Freezing damages plant cells, and the material ferments quickly in the rumen. Wait until it has thawed and dried, and offer hay first."
       }
     },
     {
       "@type": "Question",
-      "name": "How far may I drive lambs in a day?",
+      "name": "How long should purchased animals be kept apart?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ten to fifteen kilometres with rests and water, less at the start. Watch the weakest one."
+        "text": "Two to three weeks is a common period. Your vet may extend it if tests are pending or animals are ill."
       }
     },
     {
       "@type": "Question",
-      "name": "Is your bottle enough for bad bloat?",
+      "name": "Can the bloat bottle be used in severe cases?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in Yerevan sends you to a vet with that, at once."
+        "text": "No. A livestock feed supplement supplier in Yerevan should send the owner to a vet immediately when breathing is difficult."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have small packs?",
+      "name": "Can farms order bulk packs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned. Contact us as a livestock feed supplement exporter in Yerevan."
+        "text": "Pack formats can be reviewed for the volume needed. Contact us as a livestock feed supplement exporter in Yerevan with your plan."
       }
     }
   ]

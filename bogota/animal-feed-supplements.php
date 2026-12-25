@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Bogotá | Varah";
-  $description = "Animal feed supplements from India for Bogotá importers, agro shops, dairy, beef, sheep, horse and poultry farms, supplied by Varah Healthcare.";
+  $description = "Animal feed supplements from India for Bogotá importers, farm shops and mills serving highland dairies, plains cattle and poultry, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Bogota,Animal feed supplements supplier in Bogota,Animal feed supplements exporter in Bogota,Third party manufacturing of animal feed supplements in Bogota,Private label animal feed supplements in Bogota,Veterinary feed supplements Bogota";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Bogotá</h1>
-                    <p class="vpro-product-subtitle">Four Seasons Before Lunch, and an Umbrella for Each</p>
+                    <p class="vpro-product-subtitle">Supplements for Highland Dairies, Lowland Cattle and Colombian Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>You leave the house in sunshine, reach the corner in drizzle, order coffee in hail and pay for it under a blue sky. Nobody comments. In a city at 2,600 metres one plans in layers. For importers, agro shops and farms that need an animal feed supplements manufacturer in Bogotá, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
+                        <p>Bogotá lies about 2,600 metres above sea level, surrounded by dairy land, while the warm plains and valleys supplied from the city raise mostly beef cattle. Few trading centres serve such different climates within a day's drive. For importers, farm shops, mills and livestock groups that need an animal feed supplements manufacturer in Bogotá, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, agropecuarias and farm groups</li>
-                            <li><i class="fas fa-check"></i> For dairy, beef, sheep, goats, horses and poultry</li>
+                            <li><i class="fas fa-check"></i> For importers, agropecuarias and livestock groups</li>
+                            <li><i class="fas fa-check"></i> For dairy cattle, beef cattle, sheep, goats and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, with every ingredient listed</li>
-                            <li><i class="fas fa-check"></i> One city, two climates to supply</li>
+                            <li><i class="fas fa-check"></i> Ranges planned for cold and warm country</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Dressing in Layers</h2>
-                    <p class="vpro-science-desc">Take off what you do not need.</p>
+                    <h2 class="vpro-science-title">One City, Several Farming Zones</h2>
+                    <p class="vpro-science-desc">Altitude changes feed, disease risk and storage.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Base Layer</h3>
-                                <p>Pasture and clean water.</p>
+                                <h3>Bogotá Savanna</h3>
+                                <p>Cool kikuyu and ryegrass pastures support specialised dairy herds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Middle Layer</h3>
-                                <p>Feed that closes the gap.</p>
+                                <h3>Eastern Plains</h3>
+                                <p>Meta and Casanare raise cattle on Brachiaria and acid savanna soils.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Raincoat</h3>
-                                <p>A supplement, for when it pours.</p>
+                                <h3>Magdalena Valley</h3>
+                                <p>Heat, dry periods and crop residues shape feeding in Tolima and Huila.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look Up,<br>Pack, Go</h2>
+      <h2>Sort Products<br>by Altitude</h2>
       <p>
-        The sky lies.
+        A simple division helps shops give better advice.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look Up</h3>
+        <h3>Step 1: Map</h3>
         <p>
-          What is this season really doing?
+          List customers by altitude, species and main feed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pack</h3>
+        <h3>Step 2: Assign</h3>
         <p>
-          Only what you will use.
+          Match each zone with products that suit its actual shortage.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go</h3>
+        <h3>Step 3: Restock</h3>
         <p>
-          And check again at noon.
+          Order around rains, road conditions and expiry dates.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>One Office, Cold Savanna and Hot Lowlands</h2>
-                <p>From a desk in the capital you sell to dairy farms among cold green meadows and to cattle ranches a few hours below, where it is thirty-five degrees. An animal feed supplements manufacturer in Bogotá's market has to ask which of the two is meant. The same product can be sensible at one altitude, pointless at the other, and badly stored at both.</p>
-                <p>The importer clears registration, sanitary permits, ingredients, analyses and Spanish label with the Colombian authorities, chiefly the agricultural institute responsible for animal inputs. We deliver composition and batch data for that file. We don't write that a product is registered before the number exists.</p>
-                <p>Agro shops are the country's classrooms. What the person behind the counter says is what will happen on the farm. So give them one page per product: species, grams, days, storage, and the sentence that says when a vet is needed.</p>
-                <p>Mountain roads close, and rivers rise. Order with time in hand, in cartons that a mule could carry in an emergency, and hold a small reserve at both altitudes.</p>
-                <p>Animal feed supplements add to a ration that already works. If the pasture's exhausted or the animals are ill, begin there. It's cheaper, though it sells less well.</p>
-                <p>Pack for four seasons. Put a big suitcase on the counter and ask the next ten customers which three products they'd take to their farm if the road were to close tomorrow for a month. Anything can go in, but the suitcase must close. The first man packs salt, minerals, and after some thought the calf product. The woman with the hens takes a vitamin and puts back the shiny one. Someone wants to pack his vet, and is told that vets have to travel in the cabin. Keep a tally on the lid. By the evening there are marks beside five items, and beside nineteen there's nothing at all. Now you know what your customers believe in when it matters, as distinct from what they buy when the rep is standing there. Stock those five so that they never run out. Think hard about the nineteen. As for the suitcase, leave it in the window for a week with the five in it and a small umbrella. People will come in and ask. That's how a conversation starts here, usually with the weather.</p>
-                <p>Cold-country dairies start at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, ranches at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, poultry farms at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Wear animal feed supplements as you'd wear a raincoat. It's stopped. No, wait.</p>
+                <h2>Serving Cold and Warm Country From Bogotá</h2>
+                <p>A dairy farmer from Zipaquirá and a cattle owner from Casanare may stand at the same shop counter. Their animals share very little in diet or climate. An animal feed supplements manufacturer in Bogotá's market should help the shop ask about altitude first. After that, species, pasture, production stage and visible problems can lead to a suitable product or to a veterinarian.</p>
+                <p>On the Bogotá savanna, dairy cows graze kikuyu and ryegrass and usually receive concentrate at milking. Protein is often plentiful, while energy, sodium, calcium or fibre may need attention. Frost during dry months can suddenly reduce pasture. Farms need reserve forage for that period, since no small daily supplement can replace several kilos of missing grass.</p>
+                <p>The Llanos have acid soils, long rains and a marked dry season. Phosphorus and other minerals may be low in pasture, and mature grass loses protein. Cattle owners there need products that can be offered under a covered trough. Heat and humidity also call for strong seals and modest stock levels.</p>
+                <p>Poultry companies in Cundinamarca and Santander work with formulated feed based largely on imported grain. Their questions concern mycotoxins, gut health, shell quality and water treatment. The same shop should therefore keep poultry products separate from ruminant minerals. A product for cattle must never be poured into poultry feed as an improvised premix.</p>
+                <p>Road closures caused by rain or landslides can interrupt deliveries, especially on mountain routes. A sensible reserve protects regular customers, but large stocks may expire or become damp. Record monthly sales for each zone and place rural orders before the wettest weeks. Transport boxes should tolerate changes in both pressure and temperature.</p>
+                <p>ICA is the national authority responsible for animal health inputs in Colombia. The importer has to confirm how each formula is treated, who will hold any registration and what the Spanish label must state. Varah supplies technical information from India and has no local office or registration to offer.</p>
+                <p>Highland milk producers can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, cattle farms with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and bird keepers with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are easier to recommend when the shop knows where the animal lives and what it eats every day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Bogotá</h2>
-                <p>Give altitude, species, pasture and importer, and an animal feed supplements supplier in Bogotá can sort the list into cold and warm country at once.</p>
-                <p>Chains with many shops should begin with five articles. Animal feed supplements that every branch can explain sell better than thirty that only head office knows.</p>
-                <p>Ask about heat limits for the lowlands before you fill a lorry.</p>
-                <p>In the suitcase:</p>
+                <p>Name the departments you supply, the main species and expected yearly quantity. An animal feed supplements supplier in Bogotá can then discuss separate selections for cold country, warm valleys and the eastern plains.</p>
+                <p>Shops might print altitude and species on their shelf labels. Animal feed supplements would be easier to find, and staff would be reminded to ask the right questions.</p>
+                <p>Keep reserve stock dry, raised and separated by expiry date.</p>
+                <p>Selections for different farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cold-country dairy herds.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef, sheep and goats.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first week.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Chains and cooperatives can also see <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Shop chains can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own branded range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Bogotá</h2>
-                <p>Our work is manufacture, testing and coding. Your importer's is permission, customs, storage and sale. If you need an animal feed supplements exporter in Bogotá, write down altitude next to each product.</p>
-                <p>All the steps are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Did the suitcase close? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Goods arrive at a coastal port and travel a long mountain road before they reach the capital. In discussions with an animal feed supplements exporter in Bogotá, give the final destination as well as the port so that packs can be planned correctly.</p>
+                <p>Transport and papers are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To plan a range for your customers, <a href="../contact-us.php" title="Contact Us">contact Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not always. Feed, heat and parasites differ, so plan products and storage for each altitude.</p>
+                        <p>Usually not. Feed, temperature and parasites differ, so products, pack sizes and storage should be planned for each zone.</p>
                     </div>
                 </div>
 
@@ -324,7 +324,7 @@
       "name": "Is one range enough for highlands and lowlands?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not always. Feed, heat and parasites differ, so plan products and storage for each altitude."
+        "text": "Usually not. Feed, temperature and parasites differ, so products, pack sizes and storage should be planned for each zone."
       }
     },
     {

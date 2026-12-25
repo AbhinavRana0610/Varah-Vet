@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Riyadh | Varah Healthcare";
-  $description = "Mineral mixture from India for Riyadh dairy, sheep and goat farms, fatteners, feed mills and importers from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture for Riyadh dairy, sheep and goat farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins in packs of 1 to 20 kg.";
   $keyword = "Mineral Mixture manufacturer in Riyadh,Mineral Mixture supplier in Riyadh,Mineral Mixture exporter in Riyadh,Third party manufacturing of mineral mixture in Riyadh,Private label mineral mixture in Riyadh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Riyadh</h1>
-                    <p class="vpro-product-subtitle">After One Good Rain the Bare Hollow in the Desert Turns Into a Meadow, Because All the Fine Soil Has Washed Down Into It</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Rations Based on Barley, Straw and Lucerne</p>
 
                     <div class="vpro-product-features">
-                        <p>All around it's gravel, for days. Then the ground dips by a metre or two. Nobody would notice if it weren't for the green. Everything that rain has carried down from the hills in thousands of years lies here, silt, salts, seeds. People come from the city with rugs, and lie down among camomile. In May it's all gone again. For dairy, sheep and goat farms, fatteners, feed mills and importers that need a mineral mixture manufacturer in Riyadh, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Two farms near Riyadh can have opposite mineral problems. Barley-fed sheep receive too little calcium, while cows on large amounts of lucerne may already have plenty. For dairy, sheep and goat farms, fatteners, feed mills and importers that need a mineral mixture manufacturer in Riyadh, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For sheep if copper is checked, goats, cattle and calves</li>
                             <li><i class="fas fa-check"></i> For barley, straw, lucerne, bran, dates and silage</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> What the hollow has, the gravel lacks</li>
+                            <li><i class="fas fa-check"></i> Best chosen after a ration and water review</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Edge of the Hollow</h2>
-                    <p class="vpro-science-desc">Take off your shoes.</p>
+                    <h2 class="vpro-science-title">Mineral Profile of Common Feeds</h2>
+                    <p class="vpro-science-desc">The main feed decides what is missing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Gravel</h3>
-                                <p>Barley and straw. Full, and poor.</p>
+                                <h3>Barley</h3>
+                                <p>Good phosphorus supply but very little calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Silt</h3>
-                                <p>Minerals. A thin layer does it all.</p>
+                                <h3>Lucerne</h3>
+                                <p>High calcium, with phosphorus and zinc still to be checked.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rain</h3>
-                                <p>Water. Without it nothing works.</p>
+                                <h3>Straw</h3>
+                                <p>Low in most nutrients and in vitamin A, so it adds mainly fibre.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Collect,<br>Spread, Water</h2>
+      <h2>Add Up, Decide<br>and Weigh</h2>
       <p>
-        A thin layer.
+        Three steps prevent overfeeding.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Collect</h3>
+        <h3>Step 1: Add Up</h3>
         <p>
-          List what all the feeds contain.
+          Include feed, premix, licks and drinking water.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Spread</h3>
+        <h3>Step 2: Decide</h3>
         <p>
-          Give a little, evenly, each day.
+          Compare the total with the need of the species and age.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Water</h3>
+        <h3>Step 3: Weigh</h3>
         <p>
-          Check salts, coolness and flow.
+          Measure the daily amount and spread it evenly in the feed.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Hollow or Gravel?</h2>
-                <p>Sheep in the feedlot stand on gravel for the whole of their lives, so to speak. A mineral mixture manufacturer in Riyadh's market looks into the trough: barley, barley, a bit of straw. There's phosphorus in it, enough. There's no calcium, little sodium, no vitamin A, not much zinc. They chew wood, eat wool, lick walls.</p>
-                <p>Dairies on lucerne have the opposite, calcium in heaps, and phosphorus is what has to be worked out. Well water brings salt and sulphate along, and those get in the way of copper. So a water test belongs next to the ration.</p>
-                <p>In our mixture there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. As a general guide: 20 to 25 grams daily for sheep, goats and calves, 40 to 50 for adult cattle. Fattening rams on barley should have it worked out by a vet, because too much phosphorus and too little calcium makes bladder stones. Perhaps limestone and salt alone are what they need. Then that's what we'll say.</p>
-                <p>Copper: sheep and imported breeds especially can die of it. Read and add up.</p>
-                <p>The importer has registration, culture, heavy metals and halal evidence checked.</p>
-                <p>Not for camels, horses or hens.</p>
-                <p>Let it rain. The gravel drive's the desert, in the middle there's a dip where the car always stands, and the uncle's lying in it on a rug with a flower behind his ear. Here it's lovely, he says, look, everything grows! Two metres further there's a sheep standing, that's the nephew, with a bowl of pebbles, he's licking the garage door. Well come over here! calls the uncle. He can't, says the girl, there's a fence. Oh. The uncle gets up. He takes a wheelbarrow, and he's going to move the hollow, all of it, soil, daisies, rug, across the fence on to the nephew. WHUMP. Only his ears are showing. Out with him, says the vet, he needs a thin layer. How thin? She brushes some on to his pebbles with her fingertips: calcium, salt, zinc. Of phosphorus he's got plenty, look at the bag, so leave that. And copper, she blows the rest off her hand. Every day that much. And now rain, says the grandmother, with the watering can, not too salty. The nephew looks into his bowl for a long time. He stops licking the door. After a few weeks his wool's stopped looking like a doormat. Seeds can lie in the gravel for twenty years. An old herdsman was asked how they know when it's worthwhile. He said, they don't go by the first rain. They've been had by that one before.</p>
-                <p>Barley weeks: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's a thin layer of hollow on the gravel. Who's licking the door?</p>
+                <h2>Balancing Minerals in Riyadh Farm Rations</h2>
+                <p>Wood chewing, wool eating and licking of walls are common complaints in confined sheep. They can point to a lack of fibre, salt or minerals, and sometimes to several causes together. A mineral mixture manufacturer in Riyadh's market should therefore ask for the full ration. Barley with a little straw leaves a different gap from pellets that already contain a premix.</p>
+                <p>Our product contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, together with vitamins and lactobacillus. General guidance is 40 to 50 grams daily for adult cattle, with 20 to 25 grams for each calf, sheep or goat. Weight, production and all other mineral sources should be considered before this amount is used.</p>
+                <p>Fattening rams need particular care. Barley already brings a good deal of phosphorus, and adding more may increase the risk of bladder stones. In many cases limestone, salt and plenty of cool water are the better correction. A veterinarian or nutritionist should calculate the ratio of calcium to phosphorus before a general mixture is given.</p>
+                <p>Dairy rations usually include a premix designed for the milking herd. A second mineral product can push some nutrients too high while the real shortage remains. Compare both labels and discuss dry cows separately. Calcium-rich mineral feed is often unsuitable in the last weeks before calving, when the diet is meant to prepare the cow's own regulation.</p>
+                <p>Water completes the picture. Sulphate and iron from wells may interfere with copper, while salt adds sodium that has to be counted. Do not raise copper on suspicion, especially for sheep, because the difference between enough and too much is small. Feed, blood or liver tests under veterinary guidance give a safer basis.</p>
+                <p>Even mixing is as important as the formula. A handful placed at one end of a trough feeds the strongest animals first. Blend the daily amount with a small quantity of feed, then mix this into the full batch. Reseal the bag, keep it dry and store it away from poultry feed.</p>
+                <p>Animals adapting to grain are covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and lactating cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture is valuable where a calculation shows room for it, and unnecessary where the premix already meets the need.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For barley, straw and lucerne diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Riyadh</h2>
-                <p>Trough, bag label and water test: a mineral mixture supplier in Riyadh lays those next to each other. Species, weight, head, signs like wood chewing.</p>
-                <p>Mills mix it into sheep pellets by the tonne. Mineral mixture for keepers with thirty ewes comes in fives, with a scoop.</p>
-                <p>Dry, shaded, off the floor, away from hens.</p>
-                <p>In the same hollow:</p>
+                <p>Feed labels, number of animals, body weight and a water test are the best basis for an enquiry. A mineral mixture supplier in Riyadh can use them to judge the standard product or a custom formula.</p>
+                <p>Mills may add the product during mixing, while small keepers prefer packs with a scoop. Mineral mixture is available in sizes from 1 to 20 kg.</p>
+                <p>The product is not intended for camels, horses or poultry.</p>
+                <p>Products that complete the ration:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Mills may collect <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mixture of their own</a>.</p>
+                <p>Mills can also discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral blend with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Riyadh</h2>
-                <p>Specification, copper, culture, heavy metals, registration, Arabic label: importer. If you need a mineral mixture exporter in Riyadh, powders travel well, so it's a good first item.</p>
-                <p>Over the edge to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Any green? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Powdered minerals usually travel better than liquids, which makes them a practical first item. If you need a mineral mixture exporter in Riyadh, request the copper level, culture details and batch analysis for your importer.</p>
+                <p>Learn how orders are prepared under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Would you like the ration checked against our formula? <a href="../contact-us.php" title="Contact Us">Send the figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

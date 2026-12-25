@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Prague | Varah Healthcare";
-  $description = "Calcium liquid from India for Prague wholesalers, dairy farms, vets, egg producers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Prague importers, vets, dairy farms and egg producers by Varah Healthcare: Calcium Gold and Calcium Xtrapower, two strengths.";
   $keyword = "Calcium Liquid manufacturer in Prague,Calcium Liquid supplier in Prague,Calcium Liquid exporter in Prague,Third party manufacturing of calcium liquid in Prague,Private label calcium liquid in Prague";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Prague</h1>
-                    <p class="vpro-product-subtitle">They Say There Are Eggs in the Mortar of the Old Bridge, and One Village Sent Theirs Hard-Boiled</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Selected Fresh Cows and for Layers Where the Label Allows</p>
 
                     <div class="vpro-product-features">
-                        <p>The emperor laid the first stone himself, on a morning in 1357, in the ninth month, on the seventh day, at five thirty-one, since the stargazers liked the figures. For the mortar the whole country was to send eggs. Carts came with straw. One village had thought about it, and boiled them, so they'd not break on the way. For wholesalers, dairy farms, vets, egg producers and importers that need a calcium liquid manufacturer in Prague, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>On a large dairy farm several cows may calve in one night, and staff have to decide quickly who needs help. A simple rule for oral calcium makes that decision safer. For dairy farms, egg producers, vets, dealers and importers that need a calcium liquid manufacturer in Prague, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Well meant isn't the same as well timed</li>
+                            <li><i class="fas fa-check"></i> A written protocol for day and night shifts</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Between the Arches</h2>
-                    <p class="vpro-science-desc">Mind the scaffolding.</p>
+                    <h2 class="vpro-science-title">Decide by the Cow's Condition</h2>
+                    <p class="vpro-science-desc">The same bottle can help one cow and endanger another.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Raw Egg</h3>
-                                <p>The right form at the right hour.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>If she is in a risk group, a labelled oral dose may be suitable.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Boiled One</h3>
-                                <p>Good stuff, but useless too late.</p>
+                                <h3>Weak or Unsteady</h3>
+                                <p>Ask the veterinarian before giving anything. She may be getting worse.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Exact Minute</h3>
-                                <p>Calving day. Two doses, by clock.</p>
+                                <h3>Lying and Cold</h3>
+                                <p>Nothing by mouth. She needs prompt veterinary treatment.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Reckon,<br>Send, Bind</h2>
+      <h2>One Protocol<br>for Every Shift</h2>
       <p>
-        At five thirty-one.
+        Night staff need the same rules as day staff.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Reckon</h3>
+        <h3>Step 1: Before</h3>
         <p>
-          Work out who will be at risk.
+          The vet marks risk cows on the calving list.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Send</h3>
+        <h3>Step 2: During</h3>
         <p>
-          Have it there before the day.
+          Staff check posture, swallowing and alertness, then act by the list.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Bind</h3>
+        <h3>Step 3: Afterwards</h3>
         <p>
-          Give it on time, by the label.
+          Dose, time and name are entered, and the cow is seen again.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Raw or Boiled?</h2>
-                <p>You can send the best eggs, and they won't bind. A calcium liquid manufacturer in Prague's market sees it with calcium given for weeks in the dry period: that's boiled. It lulls the hormone system, and on the day she needs it she can't fetch any out of the bone. So little calcium and potassium beforehand, enough magnesium, or acidic salts with urine tests, as your vet advises.</p>
-                <p>On the day itself some cows can have it raw: older, high-yielding, with a history. By mouth, if she's standing and swallowing well, at calving and some twelve hours after, or as it says on the label. If she's lying down with cold ears it's got to go in the vein, by the vet.</p>
-                <p>For hens the hour's in the afternoon. Coarse limestone from three o'clock, then it's in the gut when the shell's being made at night. The liquid's for a few poor days, if the label allows hens.</p>
-                <p>Lucerne for dry cows is a cart full of boiled eggs.</p>
-                <p>There are 6000 mg per 100 ml in Calcium Gold, 3000 mg in Calcium Xtrapower, along with D3, B12, phosphorus, Shatavari, Jivanti. Whether the two plants can go into feed here the importer has to clear beforehand.</p>
-                <p>Build it. Two chairs, between them there's a gap, that's the river, and the uncle's laying bricks out of shoeboxes. Mortar! From all the rooms people come carrying eggs. The girl's got hers in a bowl, raw, wobbling along, yolk on her sleeve. The nephew's brought a whole box, clean, warm, he's as proud as anything. He knocks one against the wall. It rolls off. Again. It rolls off as well. Everybody looks at it. When did you boil them? Three weeks ago, so they'd be ready. That was the dry period, says the grandmother, and takes one for her sandwich. Now a raw one, splat, that sticks. The vet's got the kitchen clock: five thirty-one, that's when she's calving. One. Then at half past five in the evening the other. No more. For which stone? For this one only, it's the fourth arch, she had it last year as well. The young ones at the edge are holding by themselves. The uncle's already got a third in his hand, he puts it behind his back. Later, with a microscope, chemists went looking for the egg in the old mortar. There's something there, they say, it could be protein. It could also be wine, or milk. The village has had to hear about it for six hundred and seventy years. On the square there they've put up a monument to the egg.</p>
-                <p>The raw stuff's at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a matter of the minute. Who's boiled theirs?</p>
+                <h2>Oral Calcium in Large Calving Groups</h2>
+                <p>Routine dosing of every cow is easy to organise but not very precise. A calcium liquid manufacturer in Prague's market can suggest a better way: older cows, high producers and cows with an earlier milk fever are marked in advance. Heifers normally stay off the list. The herd veterinarian should review the criteria once or twice a year against the farm's own cases.</p>
+                <p>The basis is laid in the close-up pen. A diet low in calcium and potassium, with enough magnesium, trains the cow to release her own reserves. Some farms use acidifying salts instead and measure urine pH to see whether the diet works. Lucerne silage in large amounts makes either method more difficult.</p>
+                <p>Many large herds test blood calcium in a small group of cows shortly after calving. The result shows whether low calcium is widespread even without visible cases. If it is, the dry cow ration should be changed first. Extra bottles can cover the symptom for a while but leave the reason in place.</p>
+                <p>Technique needs training. A second person can hold the head level while the liquid is given slowly and in small portions. Coughing means stop. Drenching equipment used by untrained staff can injure the throat or fill the lungs. The veterinarian should demonstrate the method and check it from time to time.</p>
+                <p>In layer houses the timing follows the light programme. Hens need calcium in the gut during the dark hours, when the shell is deposited, so coarse limestone is offered in the afternoon. A calcium liquid can be considered for a few days when hens are listed on the label and shells have weakened for a known reason.</p>
+                <p>The two products contain 6000 mg and 3000 mg of calcium per 100 ml, sold as Calcium Gold and Calcium Xtrapower. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are part of both. Before a sale in the Czech Republic, the importer has to clear the two herbs, the category and every claim.</p>
+                <p>Rations for cows in milk are covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and shell support for hens under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid belongs in the protocol as one marked step, not as a cure for a poor dry cow diet.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Prague</h2>
-                <p>What do the dry cows get, how many go down? A calcium liquid supplier in Prague asks for potassium and calving numbers. For hens: weeks of age and grit size.</p>
-                <p>Wholesalers have boluses, gels, bottles. Calcium liquid from us has to fit into that range and into the law.</p>
-                <p>Not below freezing, not in the sun.</p>
-                <p>On other carts:</p>
+                <p>Useful figures are calvings per month, share of older cows, milk fever cases and the dry cow ration. A calcium liquid supplier in Prague can compare bottles for small farms with cans for large ones.</p>
+                <p>Dealers can supply a laminated protocol with the first delivery. Calcium liquid should stand next to it in the calving area, clearly labelled and with the vet's number in sight.</p>
+                <p>Do not store cans in an unheated shed during frost.</p>
+                <p>Items that belong to the same plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers might lay <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a stone of their own</a>.</p>
+                <p>Vets may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Prague</h2>
-                <p>First the plants, then the category, then species and Czech text. If you need a calcium liquid exporter in Prague, let the importer say yes to the first before you ask about the rest.</p>
-                <p>Over the bridge to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Splat? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask about herbs before strength or price, as they may decide whether the formula can be used at all. A calcium liquid exporter in Prague should therefore send the full ingredient list with the first reply.</p>
+                <p>Packing for liquids is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>How many calvings do you expect this winter? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why is calcium wrong before calving?</span>
+                        <span>Which cows belong on the risk list?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A high supply makes the body slow to release its own. Ask your vet for a dry-cow plan.</p>
+                        <p>Older cows, high producers, overweight cows and those with earlier milk fever. Your vet sets the final criteria.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How far apart are the doses?</span>
+                        <span>What if a cow coughs while being drenched?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often about twelve hours, but the label counts.</p>
+                        <p>Stop at once and lower her head. If she keeps coughing or breathes badly, call the veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Should heifers have it?</span>
+                        <span>Can the liquid replace a good dry cow ration?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As a rule no. A calcium liquid supplier in Prague should keep to older cows on a vet's list.</p>
+                        <p>No. A calcium liquid supplier in Prague should point to feeding before calving as the main prevention.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have data on the two herbs?</span>
+                        <span>Which strength should we choose?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Botanical names and amounts, yes. Contact us as a calcium liquid exporter in Prague and pass them to your importer.</p>
+                        <p>That depends on label, animal and dose. Contact us as a calcium liquid exporter in Prague for both data sheets.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is calcium wrong before calving?",
+      "name": "Which cows belong on the risk list?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A high supply makes the body slow to release its own. Ask your vet for a dry-cow plan."
+        "text": "Older cows, high producers, overweight cows and those with earlier milk fever. Your vet sets the final criteria."
       }
     },
     {
       "@type": "Question",
-      "name": "How far apart are the doses?",
+      "name": "What if a cow coughs while being drenched?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often about twelve hours, but the label counts."
+        "text": "Stop at once and lower her head. If she keeps coughing or breathes badly, call the veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "Should heifers have it?",
+      "name": "Can the liquid replace a good dry cow ration?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As a rule no. A calcium liquid supplier in Prague should keep to older cows on a vet's list."
+        "text": "No. A calcium liquid supplier in Prague should point to feeding before calving as the main prevention."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have data on the two herbs?",
+      "name": "Which strength should we choose?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Botanical names and amounts, yes. Contact us as a calcium liquid exporter in Prague and pass them to your importer."
+        "text": "That depends on label, animal and dose. Contact us as a calcium liquid exporter in Prague for both data sheets."
       }
     }
   ]
