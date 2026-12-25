@@ -1,8 +1,7 @@
-<?php $page_title = "Growth Promoter Supplements Manufacturer in Argentina | Varah";
-  $description = "Looking for growth promoter supplements in Argentina? Varah Healthcare offers third-party manufacturing for faster growth in livestock and poultry.";
+<?php $page_title = "Growth Promoter Supplements in Argentina | Varah";
+  $description = "Growth promoter supplements supplier in Argentina: Varah Healthcare, India, offers a poultry nutrient liquid and Calf Expert for farms and importers.";
   $keyword = "Growth Promoter Supplements manufacturer in Argentina,Growth Promoter Supplements supplier in Argentina,Growth Promoter Supplements exporter in Argentina,Third party manufacturing of growth promoter supplements in Argentina,Private label growth promoter supplements in Argentina";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Argentina - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Argentina - VARAH Growth Promoter liquid premix" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm" title="Healthy poultry flock on a farm" width="721" height="590" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Argentina - VARAH Growth Promoter liquid premix thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-flock.webp" alt="Healthy poultry flock on a farm thumbnail" width="721" height="590" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Argentina</h1>
-                    <p class="vpro-product-subtitle">Faster, Healthier Growth the Natural Way</p>
+                    <p class="vpro-product-subtitle">There Are Two Ways to Tame a Colt, One Takes an Afternoon and a Whip, and the Other Takes Weeks, He Sits Down in the Corral With His Back to It, Rolls a Cigarette, and Waits Until It Comes and Breathes on His Neck</p>
 
                     <div class="vpro-product-features">
-                        <p>Faster growth means earlier market weight, lower feed costs and better returns for farmers. VARAH HEALTHCARE develops supplements that support growth naturally. As a trusted growth promoter supplements manufacturer in Argentina, we produce liquid premixes with vitamins, amino acids, minerals and herbal extracts that improve appetite, feed conversion and weight gain in livestock and poultry.</p>
+                        <p>He learned it from the people who were here first. Not a rope, not a word. On the first day it runs. On the third it's curious. On the ninth he lays a hand on it, takes it away again before it's had enough. Later it stands still without being tied, also in a storm. The other sort stands still as well. Until it doesn't. For calf rearers, broiler growers, vets, dealers and importers that need a growth promoter supplements manufacturer in Argentina, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain</li>
-                            <li><i class="fas fa-check"></i> Better feed conversion ratio</li>
-                            <li><i class="fas fa-check"></i> Improved appetite and digestion</li>
-                            <li><i class="fas fa-check"></i> Uniform growth across the flock or herd</li>
+                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
+                            <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
+                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
+                            <li><i class="fas fa-check"></i> With your back to it</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/growth-promoter-supplements.webp" alt="VARAH Growth Promoter liquid premix" title="VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
+                    <img src="../images/growth-promoter-supplements.webp" alt="Growth Promoter Supplements Manufacturer in Argentina - VARAH Growth Promoter liquid premix" title="Growth Promoter Supplements Manufacturer in Argentina - VARAH Growth Promoter liquid premix" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">On the Ground in the Corral</h2>
+                    <p class="vpro-science-desc">It's breathing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a growth promoter supplements manufacturer in Argentina starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Afternoon</h3>
+                                <p>Forcing it. Quick, and it takes its revenge.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Nine Days</h3>
+                                <p>The rumen, the legs, the lungs. They need them.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Hand</h3>
+                                <p>Help that stops before it's too much.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Growth Promoter Supplements</h2>
+      <h2>Sit,<br>Offer, Withdraw</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Don't look round.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Sit</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Give the basics and leave them in peace.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Offer</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Put good feed out, and let them come.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Withdraw</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          End each extra on time, by the label.
         </p>
       </div>
     </div>
@@ -199,16 +198,21 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Argentina are under constant pressure to reach market weight sooner at a lower cost. As an experienced growth promoter supplements manufacturer in Argentina, VARAH HEALTHCARE helps veterinary brands and distributors launch effective growth products quickly, without investing in their own plant.</p>
-                <p>The dosage guide covers chicks, growers, finishers, layers and breeders, so one product supports the whole flock cycle and makes it simple for your customers to use correctly.</p>
-                <p>Many distributors in Argentina stock our growth range together with our <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, so they can serve both poultry farms and livestock owners from one supplier.</p>
+                <h2>Which Way Do You Tame Yours?</h2>
+                <p>Weaned at six weeks since milk's dear, on to a cheap grower feed, four hundred grams a day and a rough coat. That's the afternoon. A growth promoter supplements manufacturer in Argentina's market sits down. First milk, four litres, early. Then six litres and more, clean, in shade in summer and under a roof in the July rain. Starter and water from the first days. When it's eating a kilo and a half on three days running it's ready, by itself, about week nine or ten.</p>
+                <p>On ranches early weaning may be right in a drought, for the cow's sake, but then with a proper feed and somebody who's there.</p>
+                <p>Broilers can grow faster than their hearts. Hours of darkness, even feeding, firm litter.</p>
+                <p>The hand: for poultry a nutrient liquid with soya protein hydrolysate, amino acids, vitamins, for some days. For calves Calf Expert, herbs, vitamins, minerals, 500 ml and 1 litre. After that take it away.</p>
+                <p>No antibiotic's listed in either, no hormone. Whether promotor de crecimiento may be said, and what's allowed nowadays among such things, the importer asks the authority.</p>
+                <p>Foals and colts, for all the stories: nothing here's for them. Nor for lambs, kids, piglets.</p>
+                <p>It's breathing. In the corral the uncle's sitting on the ground, he's got his back to the calf, that's the nephew in a brown jumper, he's ten days old. Don't look round! He isn't looking round. In front of him there's a bucket of milk, warm, and next to it a bowl of starter. Then there's something wet on the back of his neck. On Thursday the nephew eats three grains. On Sunday a handful. The girl's keeping a list, the vet puts a cap of something in the milk, from the small bottle, on twelve evenings, on the thirteenth she says: that's enough. In week nine he pushes the bucket away. A man who'd broken horses the hard way all his life had a daughter who was scared of him. He'd never laid a hand on her, it was his voice. When she was sixteen she stopped eating with them. He'd watched one of the others at work, over the fence. That evening he took his chair and sat down on the porch in front of her window, with his back to it, he said nothing. The next evening too. On the ninth he heard the window open.</p>
+                <p>In the corral: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are a hand on the neck for twelve days. Are you looking round?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Argentina</li>
+                    <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
+                    <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
+                    <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
+                    <li><i class="fas fa-check-circle"></i> Useful beside starter and deworming</li>
+                    <li><i class="fas fa-check-circle"></i> Tested in certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +224,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Argentina</h2>
-                <p>We keep ready stock of our most popular growth formulas for distributors, veterinary marketing companies, poultry integrators and livestock farms across Argentina. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your growth promoter supplements supplier in Argentina means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our growth range works well alongside:</p>
+                <p>Starter eaten on the last three days, shade, roof: a growth promoter supplements supplier in Argentina sits down first. For birds legs, darkness, weights.</p>
+                <p>Calf rearing's often left to one person who knows it. Growth promoter supplements should be decided on with that person.</p>
+                <p>Two shelves, cool.</p>
+                <p>In the same corral:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, sheep and goats.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible growth promoter supplements supplier in Argentina, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>With a gentler name: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Argentina</h2>
-                <p>Farmers in many countries want the same result: faster growth at a lower feed cost. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable growth promoter supplements exporter in Argentina for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced growth promoter supplements exporter in Argentina keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>If you need a growth promoter supplements exporter in Argentina, let both items be classed separately, herbs in Calf Expert will raise more questions than the amino acids do. We've got the lists ready.</p>
+                <p>On the ninth day: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Something wet? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which growth promoter supplements do you produce?</span>
+                        <span>When's a dairy calf ready for weaning?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs.</p>
+                        <p>When it eats about one and a half kilos of starter on three days running, often in week nine or ten.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do growth promoter supplements work?</span>
+                        <span>Is there an antibiotic or hormone in it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner.</p>
+                        <p>None's listed in either. A growth promoter supplements supplier in Argentina should show the full composition.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>Can I give it all the way through?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Argentina, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Argentina, we plan every delivery so your stock reaches you on time.</p>
+                        <p>No, it's a short course by the label. After that feed does the work.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Which one do I need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Are your growth promoters safe for regular use?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply growth promoters to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a growth promoter supplements exporter in Argentina, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Birds: the liquid. Calves: Calf Expert. Contact us as a growth promoter supplements exporter in Argentina.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which growth promoter supplements do you produce?",
+      "name": "When's a dairy calf ready for weaning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce liquid premix growth promoters, amino acid and vitamin formulas, and herbal growth boosters for poultry, cattle, goats, sheep and pigs."
+        "text": "When it eats about one and a half kilos of starter on three days running, often in week nine or ten."
       }
     },
     {
       "@type": "Question",
-      "name": "How do growth promoter supplements work?",
+      "name": "Is there an antibiotic or hormone in it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They supply the vitamins, amino acids and minerals that support appetite, digestion and muscle development. Animals use their feed more efficiently and reach target weight sooner."
+        "text": "None's listed in either. A growth promoter supplements supplier in Argentina should show the full composition."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "Can I give it all the way through?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Argentina, covering major cities as well as rural areas, through trusted transport partners. Being a reliable growth promoter supplements supplier in Argentina, we plan every delivery so your stock reaches you on time."
+        "text": "No, it's a short course by the label. After that feed does the work."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Which one do I need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your growth promoters safe for regular use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our formulas are developed with veterinary guidance for routine use at the recommended dose. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply growth promoters to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a growth promoter supplements exporter in Argentina, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Birds: the liquid. Calves: Calf Expert. Contact us as a growth promoter supplements exporter in Argentina."
       }
     }
   ]
