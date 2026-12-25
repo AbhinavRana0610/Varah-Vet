@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Warsaw | Varah Healthcare";
-  $description = "Mineral mixture from India for Warsaw dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Warsaw feed mills, importers and Polish cattle, goat and sheep farms: calcium, phosphorus and zinc by Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Warsaw,Mineral Mixture supplier in Warsaw,Mineral Mixture exporter in Warsaw,Third party manufacturing of mineral mixture in Warsaw,Private label mineral mixture in Warsaw";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Warsaw</h1>
-                    <p class="vpro-product-subtitle">In the South There's a Salt Mine Seven Hundred Years Old, and Down There the Miners Have Carved Halls, Figures and Chandeliers, All From Salt, and You May Lick the Wall</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Maize, Grass, Hay and Potato Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Three hundred and eighty steps down, then it's fourteen degrees, always. The floor looks like tiles, it's salt. The crystals up there on the chandelier, salt, dissolved and made again so that they'd be clear. Horses used to live down there. One of the guides says: lick it, go on. Everybody does. Nobody licks for long. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Warsaw, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>A salt block is still the only mineral source on some small farms, although it supplies little more than sodium. Cows on maize silage, hay and home-grown grain usually need a calculated addition. For dairy, beef, sheep and goat farms, feed mills and importers that need a mineral mixture manufacturer in Warsaw, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For grass and maize silage, hay, pasture, grain and potatoes</li>
+                            <li><i class="fas fa-check"></i> For maize and grass silage, hay, pasture and potatoes</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Nobody licks for long</li>
+                            <li><i class="fas fa-check"></i> General daily amounts for adults and young stock</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Three Hundred and Eighty Steps Down</h2>
-                    <p class="vpro-science-desc">Lick it, go on.</p>
+                    <h2 class="vpro-science-title">Minerals in Typical Polish Feeds</h2>
+                    <p class="vpro-science-desc">Use these notes until your own test is ready.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Wall</h3>
-                                <p>Salt. They take what they need of that.</p>
+                                <h3>Beet Pulp</h3>
+                                <p>Fairly rich in calcium and poor in phosphorus.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Chandelier</h3>
-                                <p>Minerals. Those you've got to measure for them.</p>
+                                <h3>Rapeseed Cake</h3>
+                                <p>Rich in phosphorus, which can reduce the need for extra.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Steps</h3>
-                                <p>Go down to the figures. It's all below.</p>
+                                <h3>Potatoes</h3>
+                                <p>High in potassium and low in calcium, sodium and most trace elements.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Descend,<br>Read, Measure</h2>
+      <h2>Give Minerals<br>Accurately</h2>
       <p>
-        Mind the step.
+        A kitchen scale is a useful tool.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Descend</h3>
+        <h3>Step 1: Weigh the Scoop</h3>
         <p>
-          Get to the bottom of the ration by test.
+          Fill it level ten times and calculate the average.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Read</h3>
+        <h3>Step 2: Feed by Group</h3>
         <p>
-          See which layer's thin: P, Na, Zn, Se.
+          Set a separate amount for milking cows, dry cows and young stock.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Measure</h3>
+        <h3>Step 3: Count Stock</h3>
         <p>
-          Weigh a daily portion for each group.
+          Compare bags used each month with the planned quantity.
         </p>
       </div>
     </div>
@@ -204,13 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Does a Cow Know What She's Missing?</h2>
-                <p>With salt, yes, she really will go looking for it. With phosphorus, zinc, selenium, copper she won't, or only when it's much too late and she's chewing on bones. So a red block on the fence isn't mineral feeding. A mineral mixture manufacturer in Warsaw's market goes down the steps.</p>
-                <p>Down there it says: maize silage has got little calcium, no sodium, few trace elements. Grass silage has calcium, lots of potassium. Grain and rapeseed cake have plenty of phosphorus. On sandy soils there's often little selenium, copper, zinc, magnesium. Which layer's thin with you? A sample tells.</p>
-                <p>Ours holds 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, with vitamins and lactobacillus. The general guide's 40 to 50 grams for adult cattle each day, 20 to 25 for calves, goats and sheep. With lots of rapeseed one lower in phosphorus fits better, just say so. Zinc, copper, selenium have ceilings, with everything counted in.</p>
-                <p>Salt block alongside, water always. Sheep: copper to be checked. Dry cows just before calving: another one. Pigs, horses, hens: no.</p>
-                <p>Lick it, go on! In the cellar the uncle's dug a mine, he's got a lamp on his forehead. The wall's salt, he's carved eleven figures out of it, they all look like him. The cow, that's the nephew in a brown jumper, has licked off one nose. Enough, he says by himself, he's thirsty. You see, says the uncle, she knows everything! He puts eleven more tubs down: zinc, copper, the yellow, the grey. Help yourself! The nephew licks the yellow one because there's molasses in it. The whole tub. Upstairs, says the grandmother. She's got the tubs under her arm. The girl goes down the steps with the lamp, there's a sheet of paper lying at the bottom, from the laboratory. She reads aloud: of that one little, of this one there's enough. The vet weighs a portion on the kitchen scales, one spoon, for one day, over the silage. The salt stays on the wall. There she may lick as she likes. The uncle's gluing noses. One miner had been carving a small figure down there for thirty years, in his breaks, in a side tunnel, he hadn't told anyone. When he retired he showed it to his successor. It was a pony, life-size, with a worn harness. He was born down here, said the old man. He never saw a meadow. Round the hooves he'd carved something else, blade by blade, a whole salt field of it.</p>
-                <p>First grass: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture has to be measured for her. What's hanging on your fence?</p>
+                <h2>Balanced Minerals for Family and Commercial Farms</h2>
+                <p>Salt and minerals are often treated as the same thing. A mineral mixture manufacturer in Warsaw's market should clear up this point first. Salt provides sodium and chloride, and animals can regulate their intake fairly well. They do not seek calcium, phosphorus or zinc with similar accuracy. These have to be calculated and mixed with feed, so that each animal receives a known amount.</p>
+                <p>Our mixture has 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with added vitamins and lactobacillus. General daily amounts are 40 to 50 grams for adult cattle and 20 to 25 grams for calves, sheep and goats. For high-yielding cows the ration calculation decides, as their needs and other sources differ widely.</p>
+                <p>Maize silage and beet pulp may leave room for extra phosphorus, while rapeseed cake and cereal grain supply a good deal of it. This is why two neighbours can need different minerals. An adviser can calculate the ration from forage tests. If the answer is less phosphorus, a changed formula may be considered with the importer.</p>
+                <p>Young stock are easily forgotten. Heifers on hay and leftover silage may grow slowly or show rough coats, and the reason can be protein, energy, worms or minerals. Record height and weight before choosing a product. Balanced feeding during rearing supports strong bones, and this cannot be made up in a few weeks before calving.</p>
+                <p>Low selenium is found in many Polish soils, but the principal values of our mixture do not cover this element. Ask the vet for blood tests before using a selenium product. Copper is another special case. Goats and cattle need it, whereas sheep may be poisoned by an amount that a cow would tolerate.</p>
+                <p>In the EU, permitted trace element levels apply to the whole ration. Zinc from concentrate, licks and boluses must be included in the sum. The importer also checks the bacterial strain, vitamin forms and Polish label. Cows close to calving need a dry cow mineral, since this calcium-rich product is generally not suitable for them.</p>
+                <p>Dairy rations are explained at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, beef and sheep feeding at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calcium after calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture pays for itself only when the scoop, the calculation and the actual feeding agree.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For maize, grass, hay, grain and potato rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -228,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Warsaw</h2>
-                <p>Analysis, share of maize and rapeseed, what blocks are hanging there: a mineral mixture supplier in Warsaw goes down with a lamp. Species, head.</p>
-                <p>Co-ops could run one laboratory day a season for all members. Mineral mixture gets ordered afterwards by the sheet, in two or three sorts.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>In the same gallery:</p>
+                <p>Send feed amounts, tests and a photograph of the present mineral label. A mineral mixture supplier in Warsaw can compare them with our analysis and tell you if the products overlap.</p>
+                <p>Farm shops should offer sizes for five cows as well as fifty. Mineral mixture that is used up within a few weeks stays loose and keeps its smell.</p>
+                <p>Mark sheep and cattle products with large, different signs.</p>
+                <p>Feeding pages that belong together:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -240,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might carve <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">minerals for regional rations</a>.</p>
             </div>
         </div>
     </section>
@@ -251,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Warsaw</h2>
-                <p>The figures on our bag are for the bag. What counts there is the total in the day's ration at 12% moisture. If you need a mineral mixture exporter in Warsaw, your importer or adviser converts it with our sheet.</p>
-                <p>Up again: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Licked? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Your importer should state the limits for zinc, copper and phosphorus at the beginning. If you need a mineral mixture exporter in Warsaw, we can compare them with the standard formula before a quotation is made.</p>
+                <p>Shipping of bags and buckets is described in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the import section</a>.</p>
+                <p>What does your daily ration contain? <a href="../contact-us.php" title="Contact Us">Send us a list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -273,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For sodium often, for nothing else. Phosphorus and trace elements have to be worked out and measured.</p>
+                        <p>It often covers sodium but little else. Phosphorus, calcium and trace elements have to be calculated and measured.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does maize silage need?</span>
+                        <span>What does maize silage lack?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually calcium, sodium, trace elements and protein. Phosphorus depends on what else is fed.</p>
+                        <p>Usually calcium, sodium, trace elements and protein. The need for phosphorus depends on the other feeds.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have one with less phosphorus?</span>
+                        <span>Can you make a version with less phosphorus?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That can be looked at. A mineral mixture supplier in Warsaw should ask about rapeseed and grain first.</p>
+                        <p>It can be discussed. A mineral mixture supplier in Warsaw should first ask about rapeseed, grain and your adviser's calculation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for thirty cows a month?</span>
+                        <span>How much do thirty cows use in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 36 to 45 kilos by the general guide, corrected by your sheet. Contact us as a mineral mixture exporter in Warsaw.</p>
+                        <p>About 36 to 45 kg by the general guide, corrected by the ration. Contact us as a mineral mixture exporter in Warsaw for suitable pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -321,31 +322,31 @@
       "name": "Is a salt block enough?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For sodium often, for nothing else. Phosphorus and trace elements have to be worked out and measured."
+        "text": "It often covers sodium but little else. Phosphorus, calcium and trace elements have to be calculated and measured."
       }
     },
     {
       "@type": "Question",
-      "name": "What does maize silage need?",
+      "name": "What does maize silage lack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually calcium, sodium, trace elements and protein. Phosphorus depends on what else is fed."
+        "text": "Usually calcium, sodium, trace elements and protein. The need for phosphorus depends on the other feeds."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have one with less phosphorus?",
+      "name": "Can you make a version with less phosphorus?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That can be looked at. A mineral mixture supplier in Warsaw should ask about rapeseed and grain first."
+        "text": "It can be discussed. A mineral mixture supplier in Warsaw should first ask about rapeseed, grain and your adviser's calculation."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for thirty cows a month?",
+      "name": "How much do thirty cows use in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 36 to 45 kilos by the general guide, corrected by your sheet. Contact us as a mineral mixture exporter in Warsaw."
+        "text": "About 36 to 45 kg by the general guide, corrected by the ration. Contact us as a mineral mixture exporter in Warsaw for suitable pack sizes."
       }
     }
   ]

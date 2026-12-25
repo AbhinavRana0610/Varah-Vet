@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements in Stockholm | Varah";
-  $description = "Animal nutrition supplements supplier in Stockholm: Varah Healthcare, India, offers iron, liver, vitamin and energy items for wholesalers and vets.";
+  $description = "Animal nutrition supplements manufacturer in Stockholm: Varah Healthcare, India, offers vitamin, iron, liver and energy items for vets and co-ops.";
   $keyword = "Animal Nutrition Supplements manufacturer in Stockholm,Animal Nutrition Supplements supplier in Stockholm,Animal Nutrition Supplements exporter in Stockholm,Third party manufacturing of animal nutrition supplements in Stockholm,Private label animal nutrition supplements in Stockholm";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Stockholm</h1>
-                    <p class="vpro-product-subtitle">There's a Word Here for Not Too Much and Not Too Little, and It's Said to Come From the Horn That Had to Be Enough for the Whole Table</p>
+                    <p class="vpro-product-subtitle">Vitamin, Iron, Liver and Energy Products for Late Winter, Lambing and Recovery</p>
 
                     <div class="vpro-product-features">
-                        <p>The horn goes round. If you drink too much the last one's left dry, and he's got the biggest axe. So: a swallow each, so that it's enough for the team. That's what they say, at any rate. How warm is it? That word. How are you? That word. How much milk in your coffee? A finger, a look, that word. There's no higher praise for a sofa. For wholesalers, vets, farm shops and importers that need an animal nutrition supplements manufacturer in Stockholm, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>By March, stored forage has lost part of its vitamins, ewes are heavy with lambs and calves have spent months indoors. That is when questions about extra nutrition reach vets and farm shops. For practices, wholesalers, co-operatives and importers that need an animal nutrition supplements manufacturer in Stockholm, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary wholesalers, practices, co-ops and farm shops</li>
+                            <li><i class="fas fa-check"></i> For veterinary practices, wholesalers and co-ops</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After parasites, long housing, lambing, transport or illness</li>
-                            <li><i class="fas fa-check"></i> So that it's enough for the last one</li>
+                            <li><i class="fas fa-check"></i> For long housing, lambing, transport and recovery</li>
+                            <li><i class="fas fa-check"></i> Contents per millilitre or gram stated by item</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Long Table</h2>
-                    <p class="vpro-science-desc">Pass it on.</p>
+                    <h2 class="vpro-science-title">Typical Winter Findings</h2>
+                    <p class="vpro-science-desc">Similar signs may have different causes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Too Little</h3>
-                                <p>Half a treatment. It only teaches worms.</p>
+                                <h3>Dull Coat and Slow Growth</h3>
+                                <p>Lice, worms, low protein or low trace elements can look alike.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Too Much</h3>
-                                <p>Three products with the same vitamin.</p>
+                                <h3>Stiff or Weak Lambs</h3>
+                                <p>Lack of selenium and vitamin E is possible, as are infection and cold.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Just Right</h3>
-                                <p>The dose on the label, by weight.</p>
+                                <h3>Poor Appetite</h3>
+                                <p>Check silage smell, water temperature, teeth and fever.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Weigh,<br>Measure, Pass On</h2>
+      <h2>Correct Dose<br>From Correct Weight</h2>
       <p>
-        A swallow.
+        Estimating by eye leads to errors.
       </p>
     </div>
 
@@ -154,7 +154,7 @@
         </div>
         <h3>Step 1: Weigh</h3>
         <p>
-          Put the animal on a scale, don't guess.
+          Use scales or, for cattle, a girth tape.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Read</h3>
         <p>
-          Give what's written, not a dash extra.
+          Check species, amount, interval and storage on the label.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pass On</h3>
+        <h3>Step 3: Mark</h3>
         <p>
-          Stop, note it, see to the next one.
+          Note each treated animal so that no dose is repeated.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Much Is Enough?</h2>
-                <p>More, says the one. Rather less, says the other. An animal nutrition supplements manufacturer in Stockholm's market asks for the weight. An ewe's seventy kilos, not about sixty. If you guess when deworming the worms learn from it. If you guess with selenium the ewe can die, because between too little and too much there's not a lot of room.</p>
-                <p>That's why three sacks and a tonic are a sum, not a feast. What's already in the concentrate? What's in the lick? Vitamin A, D, selenium, copper, iron: add them up. Sometimes the answer is: it's enough as it is.</p>
-                <p>With an ill animal find out why first. Liver fluke, coccidia, tick fever in the coastal strips, twin lamb disease, pneumonia: samples, vet, one drug, full time, waiting period.</p>
-                <p>After that there can be a place for one bottle of ours, iron with proven anaemia, vitamins at the end of the barn season, energy, liver support, for the days on the label. One.</p>
-                <p>A feed doesn't heal, and its label can't say so in the Union. The importer checks class, additives, plants, wording.</p>
-                <p>Pass it on. Round the garden table sit nine of them, and the horn's full, that's the gravy boat. The uncle's the first. He drinks. He goes on drinking. It's very good! he says, wipes his mouth and passes it on. It's empty. Eight people look in. At the very end sits the smallest, the nephew, with his spoon. Ooh. The vet's taken out her pencil. Again. How much do you weigh? The uncle breathes in. The scales, please. So much for him, then, she makes a line on the horn with chalk, and so much for the aunt, and for him down there, he was ill last week, he's got a slip: a small swallow, for nine days, and none of that other stuff at the same time, it's got the same thing in it. The girl's been reading labels, she's crossed two out. Round it goes. Everybody's looking at the line. The aunt, the postman, the girl. The grandmother just wets her lips. It gets to the nephew. He looks in with one eye. It's exactly his swallow. He drinks it, turns the horn over, one drop. That word, he says. A shipwright was asked by a customer how thick the plank should be. He told him. Not thicker, to be on the safe side? The shipwright ran his thumb along the edge. Thicker's heavier, he said, then it sits lower, then it needs to be thicker. He looked at the customer kindly. Somewhere you've got to stop being afraid.</p>
-                <p>So that less is needed: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements go up to the chalk line. Have you put them on the scales?</p>
+                <h2>Safe Use of Vitamins and Trace Elements</h2>
+                <p>Fresh grass is rich in vitamin E and in substances that become vitamin A, but drying and storage reduce both. An animal nutrition supplements manufacturer in Stockholm's market should know how long the forage has been stored and which mineral feed is already used. Good wrapped silage keeps more vitamin value than old hay. Two farms in the same district may therefore need different advice.</p>
+                <p>Muscle disease in lambs and calves can follow a shortage of selenium and vitamin E. Affected young animals are stiff, weak or unable to suckle, and some die suddenly. A vet must examine them. Prevention is planned through the ration of the pregnant mother. Because the safe range of selenium is narrow, never combine an injection, a drench and a mineral without a calculation.</p>
+                <p>Ewes should be given feed according to the number of lambs they carry. When energy runs short before birth, they become listless and stop eating, which is an urgent case for a vet. Energy support for the remaining ewes can be discussed at the same visit. The best insurance is good silage and body scoring eight weeks earlier.</p>
+                <p>Ticks are common along the coasts and in the south, and they can transmit diseases that cause fever, anaemia or red urine in cattle. These signs require rapid diagnosis. Iron does not treat an infection carried by ticks. After treatment, sound feed and rest help the animal to rebuild blood, and a supplement may follow on advice.</p>
+                <p>Animals coming from another farm need quiet, water and familiar feed. Keep them apart from the herd and watch for cough, ringworm, lice and diarrhoea. A short vitamin or electrolyte course can be reasonable after a long journey, provided the label covers the species. It should not hide signs that a vet needs to see.</p>
+                <p>Shops and wholesalers must keep feed and medicine clearly apart. Swedish customers are used to strict rules on veterinary drugs, so a supplement must not look or sound like one. The importer decides on category and wording. Products that carry the claim of curing, preventing or relieving disease cannot be sold as ordinary feed.</p>
+                <p>For regular needs choose <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for digestion <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and for birds <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are useful for a limited time, with a known weight and a named reason, and are best reviewed when the grazing season begins.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Stockholm</h2>
-                <p>Weight, what's in the other sacks, the finding. An animal nutrition supplements supplier in Stockholm adds it all up first. Species, treatment, waiting period.</p>
-                <p>Farm shops could keep a set of hanging scales for lending. Animal nutrition supplements then go out in the right size.</p>
-                <p>Dark, frost-free, few.</p>
-                <p>At the same table:</p>
+                <p>List the three situations for which your customers ask most. An animal nutrition supplements supplier in Stockholm can compare them with the range and tell you where no suitable product exists.</p>
+                <p>Practices should be able to check overlaps quickly. Animal nutrition supplements with the same vitamins ought to be shown side by side in one table.</p>
+                <p>In winter, warm a cold liquid slowly to room temperature before use.</p>
+                <p>Related groups for daily feeding:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might pass round <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle of their own</a>.</p>
+                <p>Wholesalers may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small range with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Stockholm</h2>
-                <p>Selenium, copper, iron and vitamin D have maximum amounts in the Union, plants a question mark each: importer. If you need an animal nutrition supplements exporter in Stockholm, we send quantities per kilo, so they can be added up.</p>
-                <p>Down the table: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Enough? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Each formula receives its own legal assessment. If you need an animal nutrition supplements exporter in Stockholm, state species, purpose and the language needed on the pack.</p>
+                <p>Paperwork and freight are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">exporting to Sweden</a>.</p>
+                <p>Which case would you like to support? <a href="../contact-us.php" title="Contact Us">Ask for product data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I weigh a ewe without scales?</span>
+                        <span>How can a ewe be weighed without farm scales?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Borrow some. A girth tape is second best, guessing's last.</p>
+                        <p>Borrow or rent a small weigh crate. Guessing is unreliable, and both underdosing and overdosing can cause problems.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, the margin's narrow. Add up every source and ask a vet before giving more.</p>
+                        <p>Yes, the safe margin is narrow. Add up every source and ask a vet before giving more.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not without comparing contents. An animal nutrition supplements supplier in Stockholm should cross one of them out.</p>
+                        <p>Not without comparing their contents. An animal nutrition supplements supplier in Stockholm should point out nutrients that would be doubled.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have contents per millilitre?</span>
+                        <span>Do you state contents per millilitre?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, by item. Contact us as an animal nutrition supplements exporter in Stockholm.</p>
+                        <p>Yes, for each liquid item. Contact us as an animal nutrition supplements exporter in Stockholm and name the product you wish to check.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I weigh a ewe without scales?",
+      "name": "How can a ewe be weighed without farm scales?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Borrow some. A girth tape is second best, guessing's last."
+        "text": "Borrow or rent a small weigh crate. Guessing is unreliable, and both underdosing and overdosing can cause problems."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "Can selenium do harm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, the margin's narrow. Add up every source and ask a vet before giving more."
+        "text": "Yes, the safe margin is narrow. Add up every source and ask a vet before giving more."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "May I give two tonics together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not without comparing contents. An animal nutrition supplements supplier in Stockholm should cross one of them out."
+        "text": "Not without comparing their contents. An animal nutrition supplements supplier in Stockholm should point out nutrients that would be doubled."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have contents per millilitre?",
+      "name": "Do you state contents per millilitre?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, by item. Contact us as an animal nutrition supplements exporter in Stockholm."
+        "text": "Yes, for each liquid item. Contact us as an animal nutrition supplements exporter in Stockholm and name the product you wish to check."
       }
     }
   ]

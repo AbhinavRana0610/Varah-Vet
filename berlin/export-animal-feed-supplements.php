@@ -102,25 +102,25 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Questions for the First Review</h2>
+                    <h2 class="vpro-science-title">Points for the First Review</h2>
                     <p class="vpro-science-desc">An open point here should stop the order.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Is the Product Permitted?</h3>
+                                <h3>Product Status</h3>
                                 <p>Check category, additives, species and intended use under EU feed law.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Is the Origin Accepted?</h3>
+                                <h3>Accepted Origin</h3>
                                 <p>Check import conditions for the country, the establishment and each raw material.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Is the Label Complete?</h3>
+                                <h3>Complete Label</h3>
                                 <p>Check compulsory particulars, units and instructions in German.</p>
                             </div>
                         </li>

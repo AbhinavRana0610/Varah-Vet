@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Stockholm | Varah";
-  $description = "Livestock feed supplement range from India for Stockholm sheep, goat, beef and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement from India for Stockholm importers and Swedish sheep, goat and beef farms: rumen, bloat and iron support by Varah Healthcare.";
   $keyword = "Livestock Feed Supplements manufacturer in Stockholm,Livestock Feed Supplements supplier in Stockholm,Livestock Feed Supplements exporter in Stockholm,Third party manufacturing of livestock feed supplements in Stockholm,Private label livestock feed supplements in Stockholm";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Stockholm</h1>
-                    <p class="vpro-product-subtitle">On a Sunday in September 1967 at Ten to Five in the Morning All the Cars Stopped, Changed Over to the Other Side, and Drove On at Five</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Silage, Pasture and Housing</p>
 
                     <div class="vpro-product-features">
-                        <p>Until then on the left, from then on on the right. For four years they'd been getting ready. Three hundred and sixty thousand signs, by night, under sacks. A song, gloves, milk cartons, underpants with an H on them. At ten to five everything stopped. Nobody breathed. Over to the other side, slowly, very slowly. Then on. That Monday there were fewer accidents than on any other. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Stockholm, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Opening a new silage bale, housing the flock or turning cattle out in May may look like routine work, but each step changes the food of billions of rumen microbes. A steady transition protects intake and health. For beef, sheep and goat farms, co-operatives, vets and importers that need a livestock feed supplement manufacturer in Stockholm, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For flocks, goats, beef, dairies, calves and lambs</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats, beef cattle and dairy herds</li>
                             <li><i class="fas fa-check"></i> For silage, hay, clover, pasture, barley and oats</li>
-                            <li><i class="fas fa-check"></i> For turnout, housing, new bales, weaning and fattening</li>
-                            <li><i class="fas fa-check"></i> Four years' preparation, ten minutes' standstill</li>
+                            <li><i class="fas fa-check"></i> For turnout, housing, weaning and finishing</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Crossroads, Ten to Five</h2>
-                    <p class="vpro-science-desc">Everybody stop.</p>
+                    <h2 class="vpro-science-title">Silage Faults and Their Risks</h2>
+                    <p class="vpro-science-desc">Smell, touch and look before feeding.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Signs Under Sacks</h3>
-                                <p>Preparation. Weeks before, unnoticed.</p>
+                                <h3>Torn Wrapping</h3>
+                                <p>Air allows mould and harmful bacteria to grow in the bale.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Standstill</h3>
-                                <p>Quiet, hay, water. No rush now.</p>
+                                <h3>Soil in the Bale</h3>
+                                <p>It lowers intake and increases the risk of listeriosis, especially in sheep.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The First Metres</h3>
-                                <p>The new feed. At walking pace.</p>
+                                <h3>Heating After Opening</h3>
+                                <p>Warm silage loses energy, and animals eat less of it.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Warn,<br>Stop, Swap</h2>
+      <h2>Change Feed<br>Without Losing Intake</h2>
       <p>
-        At walking pace.
+        Mix the old and the new feed.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Warn</h3>
+        <h3>Step 1: First Days</h3>
         <p>
-          Get the rumen ready beforehand.
+          Give about one quarter of the new feed and three quarters of the old.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stop</h3>
+        <h3>Step 2: Next Step</h3>
         <p>
-          Do nothing else new on that day.
+          Move to half, then three quarters, if dung and appetite stay normal.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Swap</h3>
+        <h3>Step 3: Last Step</h3>
         <p>
-          Change side slowly, eyes open.
+          Use only the new feed after seven to ten days or later.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>On Which Side Are You Driving Tomorrow?</h2>
-                <p>In barns the change comes on a Monday without a word. A livestock feed supplement manufacturer in Stockholm's market hears of it on Wednesday: diarrhoea, one with a stiff back, a lamb dead. What happened? The old bales were finished. That's all.</p>
-                <p>With a changeover you know the date for weeks. Silage from another cut: a quarter, half, three quarters, a week to ten days. On to clover: not hungry, not wet, one hour. Fattening lambs on barley: a hundred grams, then fifty more every three days, straw always there. Indoors in October: hay, air, dry bedding, dung tests.</p>
-                <p>And not everything at once. Weaning, shearing, transport, vaccine and new feed on one day, that's a pile-up.</p>
-                <p>Big bales: look for mould, for torn wrap, for a dead animal inside. Listeria, botulism: throw it out.</p>
-                <p>In the days of the change yeast, enzymes or herbs may help, following the label, if they're authorised. For mild bloat 100 ml, on advice. Gasping: vet, now.</p>
-                <p>Ram lambs: bladder stones. Sheep: copper. Horses, reindeer: no.</p>
-                <p>Ten to five. In the yard there are nineteen wheelbarrows, all of them on the left. The uncle's got a whistle, nobody else knows about it. Peep! Right-hand side! Half go over, half don't, in the middle there's a heap of hay, wheels, one aunt. That was Monday, says the vet. Once more, and this time with notice. The girl's painted signs, they've got sacks over them. For two weeks everybody gets a handful of the new hay with the old, a bit more every other day. The nephew's singing a song about it, one can't get it out of one's head. From three days before till five days after there's a spoonful of something from a tin in with it. Then it's Sunday, ten to five, it's dark, dew. Stop. Nobody says a thing. You can hear nineteen wheels not turning. The grandmother takes the sacks off. Right. They push across, slowly, as if on eggs, each looks at the next. At five on the dot: peep. They roll. The uncle's so moved that he pushes on the left for a moment. There was a bus driver who'd got up at two that morning for it, in his best uniform. His route went past his own house. In the kitchen there was a light on, his wife was standing at the window. For twenty years she'd always waved from the left window. She'd moved the flowerpots over during the night.</p>
-                <p>On both sides of the road: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's from three days before till five days after. What date's on your sign?</p>
+                <h2>Keeping Ruminants Stable Through Feed Changes</h2>
+                <p>Round bales are practical, but no two are identical. A livestock feed supplement manufacturer in Stockholm's market should ask how bales are sorted, tested and stored. Mark every batch by field and cutting date. Give the best silage to lambs, young stock and late-pregnant ewes, and use the mature bales for dry animals that need less energy.</p>
+                <p>Mouldy or rotten silage must be removed generously. Listeriosis may show as circling, a drooping ear or drooling, and the animal needs a vet immediately. No binder or rumen product makes spoiled feed safe. Damage from birds and rodents should be taped on the day it is found, and bales should stand on dry, stone-free ground.</p>
+                <p>Changing from forage to more barley or oats takes longer than changing between similar silages. Allow two to three weeks, raise the grain in small steps and keep long fibre in front of the animals. Oats are often seen as mild, yet they too contain starch. A yeast product may assist the change but does not shorten it.</p>
+                <p>Clover aftermath can cause bloat in early autumn. Feed silage before grazing, avoid moving hungry animals and look at them again after an hour. In mild cases a vet may recommend our 100 ml bloat product. A rapidly swelling flank, open mouth and difficulty in standing are signs of an emergency that calls for a vet without delay.</p>
+                <p>Lambs and calves should not be weaned, moved and given new feed on one day. Separate these events by at least a week where possible. Dry bedding, ventilation above the animals and enough trough space limit coughing and competition. Stress support can be considered for a few days if the species and purpose are on the label.</p>
+                <p>Grazing in woods and natural pastures gives animals a varied diet, but also exposes them to ticks, liver fluke in wet areas and uneven mineral supply. Discuss parasite control with a vet every year. Iron is useful only when anaemia has been found. Copper must be checked for sheep before any mineral or bolus is used.</p>
+                <p>Daily minerals are found at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, products for recovering animals at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, and calf support at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Choose a livestock feed supplement for one planned transition, and finish it when chewing, dung and appetite are regular.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Stockholm</h2>
-                <p>What's changing, from what to what, on which day? A livestock feed supplement supplier in Stockholm paints the signs from that. Weight, head, analysis.</p>
-                <p>Mills deliver a new mixture without a warning. A livestock feed supplement can't stop a pile-up, a text message a fortnight earlier can.</p>
-                <p>Dry, yeast in the cool, not in the frost.</p>
-                <p>In the same lane:</p>
+                <p>Number of animals, average weight, both feeds and the date of change are enough for a first answer. A livestock feed supplement supplier in Stockholm can use them to calculate pack size and days of use.</p>
+                <p>Many flocks have fewer than fifty ewes. A livestock feed supplement in a sack meant for a cattle unit would expire before it is finished on such farms.</p>
+                <p>Protect yeast products from both heat and moisture.</p>
+                <p>More products for ruminants:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills could signpost <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Co-ops can offer members <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant range with a co-op label</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Stockholm</h2>
-                <p>Yeast strain, enzyme, holder of the authorisation: that's what the importer looks up in the Union's register. If you need a livestock feed supplement exporter in Stockholm, leave time for that, four years won't be needed.</p>
-                <p>Drive on: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Peep? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks every yeast strain, enzyme and herb against EU authorisations. If you need a livestock feed supplement exporter in Stockholm, tell us whether the goods are for sheep, goats or cattle, as approval is linked to species.</p>
+                <p>The import stages are described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export and entry planning</a>.</p>
+                <p>When will your next feed change start? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,27 +268,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Seven to ten days, by quarters. Keep some old bales back for it.</p>
+                        <p>Seven to ten days in steps of about a quarter. Keep some of the old bales back for this period.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I wean and change the feed on one day?</span>
+                        <span>Can weaning and a feed change happen on one day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better not. Leave at least a week between two changes.</p>
+                        <p>It is better to avoid that. Leave at least a week between the two changes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is a torn bale dangerous?</span>
+                        <span>Is silage from a torn bale dangerous?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mouldy or rotten parts are. Discard them generously. A livestock feed supplement supplier in Stockholm has nothing that makes them safe.</p>
+                        <p>Mouldy or rotten parts are and must be discarded generously. A livestock feed supplement supplier in Stockholm has nothing that makes them safe.</p>
                     </div>
                 </div>
 
@@ -299,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be planned by dose and days. Contact us as a livestock feed supplement exporter in Stockholm.</p>
+                        <p>A pack can be planned by dose and days. Contact us as a livestock feed supplement exporter in Stockholm with weights and the period of use.</p>
                     </div>
                 </div>
             </div>
@@ -317,23 +316,23 @@
       "name": "How long should a change of silage take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Seven to ten days, by quarters. Keep some old bales back for it."
+        "text": "Seven to ten days in steps of about a quarter. Keep some of the old bales back for this period."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I wean and change the feed on one day?",
+      "name": "Can weaning and a feed change happen on one day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better not. Leave at least a week between two changes."
+        "text": "It is better to avoid that. Leave at least a week between the two changes."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a torn bale dangerous?",
+      "name": "Is silage from a torn bale dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mouldy or rotten parts are. Discard them generously. A livestock feed supplement supplier in Stockholm has nothing that makes them safe."
+        "text": "Mouldy or rotten parts are and must be discarded generously. A livestock feed supplement supplier in Stockholm has nothing that makes them safe."
       }
     },
     {
@@ -341,7 +340,7 @@
       "name": "Do you have a pack for forty ewes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be planned by dose and days. Contact us as a livestock feed supplement exporter in Stockholm."
+        "text": "A pack can be planned by dose and days. Contact us as a livestock feed supplement exporter in Stockholm with weights and the period of use."
       }
     }
   ]

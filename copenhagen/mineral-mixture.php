@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Copenhagen | Varah Healthcare";
-  $description = "Mineral mixture from India for Copenhagen farms with cattle, goats and sheep, feed traders and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Copenhagen feed companies and Danish cattle, goat and sheep farms: calcium, phosphorus and zinc by Varah Healthcare.";
   $keyword = "Mineral Mixture manufacturer in Copenhagen,Mineral Mixture supplier in Copenhagen,Mineral Mixture exporter in Copenhagen,Third party manufacturing of mineral mixture in Copenhagen,Private label mineral mixture in Copenhagen";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Copenhagen</h1>
-                    <p class="vpro-product-subtitle">Liquorice With Salt. On Purpose. As Sweets.</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus and Zinc for Ruminants With a Tested Mineral Gap</p>
 
                     <div class="vpro-product-features">
-                        <p>Visitors take a black pastille, smile politely, and then you can watch their faces change. Danes give it to children. You get used to it, or you do not. Cows are quicker to decide what tastes good and what is needed. For cattle, goat and sheep farms, traders and importers that need a mineral mixture manufacturer in Copenhagen, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Mineral feeding in Denmark is a question of balance. Too little harms the animal, and too much costs money and loads the soil with phosphorus, zinc and copper. For cattle, sheep and goat farms, feed companies and importers that need a mineral mixture manufacturer in Copenhagen, VARAH HEALTHCARE supplies a ruminant product from India with calcium, phosphorus, zinc, vitamins and lactobacillus.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For grass, silage, straw, beet and grain</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> For gaps, not for full phosphorus accounts</li>
+                            <li><i class="fas fa-check"></i> For rations based on grass, straw, beet and grain</li>
+                            <li><i class="fas fa-check"></i> 1 to 20 kg packs with batch code</li>
+                            <li><i class="fas fa-check"></i> Changed formulas possible after a ration review</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Do You Like It?</h2>
-                    <p class="vpro-science-desc">Be honest.</p>
+                    <h2 class="vpro-science-title">Who May Need This Formula</h2>
+                    <p class="vpro-science-desc">A calculation gives the final answer.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Yes</h3>
-                                <p>It tastes of the sea.</p>
+                                <h3>Possible Need</h3>
+                                <p>Animals on straw, mature hay or beet, which supply little phosphorus.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>No</h3>
-                                <p>Then why is the trough empty?</p>
+                                <h3>Unlikely Need</h3>
+                                <p>Herds with much grain or rapeseed in the ration.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Does It Matter?</h3>
-                                <p>The need decides, not the taste.</p>
+                                <h3>Unsuitable</h3>
+                                <p>Poultry, and cows shortly before calving unless an adviser approves.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Offer,<br>Observe, Work Out</h2>
+      <h2>Even Intake<br>for Every Animal</h2>
       <p>
-        Water nearby.
+        The average can hide large differences.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Offer</h3>
+        <h3>Step 1: Mix</h3>
         <p>
-          A known amount.
+          Blend the daily amount into a feed that all animals eat.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Observe</h3>
+        <h3>Step 2: Distribute</h3>
         <p>
-          Who eats how much?
+          Provide enough trough space so that weaker animals get their share.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Work Out</h3>
+        <h3>Step 3: Verify</h3>
         <p>
-          Is that what they need?
+          Compare the stock used with the number of animals each week.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Taste Is Not a Calculation</h2>
-                <p>Free-choice licking's popular since it looks natural. But animals regulate salt well and hardly anything else. One ewe takes nothing, the next one empties the tub. A mineral mixture manufacturer in Copenhagen's market would therefore rather have it measured into the feed, in an amount that comes from analyses. Large herds have long since done so with their own mixes, and for them there's no reason to change.</p>
-                <p>In a kilogram there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc, along with vitamins and lactobacillus. The general guide is 40 to 50 grams a day for cows, 20 to 25 for a calf, goat or sheep. EU maximums for zinc and others apply to the ration as a whole, the strain has to be authorised, and phosphorus counts towards the farm's nutrient balance. So first the importer and the adviser, then perhaps a smaller dose or a different recipe.</p>
-                <p>With high phosphorus this mix rarely suits farms with lots of grain or rapeseed, which provide plenty of it. It's more likely to suit goats and suckler cows on hay and straw.</p>
-                <p>Selenium's low in Danish soils, and it's added almost everywhere, so be careful with double supply.</p>
-                <p>Sheep: calculate copper from all sources. Certain breeds, such as Texel, store it particularly readily.</p>
-                <p>Hold a liquorice tasting. In the barn on a table there are five bowls with pastilles, from sweet to so salty that your ears wiggle. Everybody takes one from each and says how many of them they'd eat in a day if nobody was counting. The girl from the office: zero. The milker, who comes from Jutland: the entire bowl. The apprentice: three of the sweet ones, none of the rest. They write it down, and beside it the vet writes what's sensible, let's say four. No one's written four. Not one! Now they go over to the ewes, where a tub of mineral has been standing for a week, free choice, twelve animals, numbered. Yesterday somebody sat on a bale all day long and counted. Ewe 3 was there nineteen times. Ewe 8, never. Ewe 11 stands in front of it so that no one else gets any, and doesn't eat herself. It's the office all over again, says the girl. They take the tub away and calculate: hay, a handful of barley, silage on Sundays, copper from everything put together. The adviser arrives at twelve grams each, of a mix that's right for sheep. It's stirred into the barley, spread along the trough, so that all twelve are standing side by side. Ewe 8 eats. She doesn't pull a face. The milker's finished the salty bowl in the meantime and has to sit down. He needs a large glass of water. That's a requirement as well.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for beef and sheep <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture is measured, not left to taste. Would you like a pastille? No? More for him.</p>
+                <h2>Using Minerals Without Creating a Surplus</h2>
+                <p>Phosphorus deserves the first look. A mineral mixture manufacturer in Copenhagen's market offering a formula with 12.75% phosphorus must admit that it does not suit every farm. Herds fed rapeseed and barley usually receive enough. Suckler cows wintered on straw, or young stock on late-cut hay, are more likely to have a gap. The forage analysis separates one case from the other.</p>
+                <p>The remaining listed values are 25.5% calcium and 9000 mg zinc per kilogram, with vitamins and lactobacillus. Our general guide is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, sheep and goats. Zinc from grain, concentrate and other minerals has to be added before the amount is compared with the EU maximum for the ration.</p>
+                <p>Free access to a tub looks convenient, but intake varies widely between animals. Some lick far too much, others none at all. A measured quantity mixed into silage or concentrate is more reliable. On pasture, use a covered feeder, count the visits and refill by weight. High use after rain may simply mean that the product has become wet.</p>
+                <p>Sheep need separate thought. Breeds like the Texel store copper easily and can die weeks after the first excess feeding. Ask for the actual copper content of the batch, even when copper is not advertised. A product meant for cattle must never be used for sheep simply because the bag is already open.</p>
+                <p>Selenium and iodine are common topics in Danish feeding advice. Our principal values do not list either, which means the mixture is not a complete mineral feed for every ration. If tests show a shortage, the adviser should choose a suitable source. An adapted recipe can be examined after the importer has set the permitted limits.</p>
+                <p>Salt marsh and coastal grazing can supply plenty of sodium, whereas inland grass may contain little. Water analysis is useful too, since iron and sulphate in some wells reduce the use of copper. Write these results into the mineral plan. They change slowly, but new wells, new fields and purchased forage all call for another test.</p>
+                <p>Rations for cows in milk are discussed at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, bone and rumen products at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and calcium around calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture should answer a documented shortage and be recalculated whenever the main feed changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For hay-fed ruminants with a calculated gap</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Copenhagen</h2>
-                <p>Before a price a mineral mixture supplier in Copenhagen needs forage analysis, animals, other mineral sources, phosphorus limit and the importer's maximum values.</p>
-                <p>Traders for hobby keepers might sell a measuring spoon and a rule: into the feed, not into a tub. Mineral mixture will then reach number 8, too.</p>
-                <p>Ask if a version low in phosphorus would be technically possible.</p>
-                <p>In other bowls:</p>
+                <p>Forage analysis, water results and the present mineral label give the best basis. A mineral mixture supplier in Copenhagen can compare these figures with the standard formula.</p>
+                <p>Dealers who serve small herds should stock sizes that are used up within weeks. Mineral mixture takes up moisture from sea air once the inner bag has been opened.</p>
+                <p>Weigh one level scoop, because volume is an unreliable measure.</p>
+                <p>Products that complete the ruminant range:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef, sheep and goats.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Traders can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral for goats under their brand</a>.</p>
+                <p>Feed companies can have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an adapted mineral with their brand</a> produced.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Copenhagen</h2>
-                <p>Strain, zinc source, limits and Danish text need the importer's signature first. If you need a mineral mixture exporter in Copenhagen, send the target values and we'll check if they can be met.</p>
-                <p>The rest's at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many would you eat? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Please send permitted zinc, copper and phosphorus limits with the enquiry. If you need a mineral mixture exporter in Copenhagen, we can then say whether the standard formula or an adapted one should be examined.</p>
+                <p>The path to shipment is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export from India</a>.</p>
+                <p>Has your forage been analysed? <a href="../contact-us.php" title="Contact Us">Send the results</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Those with much grain or rapeseed and tight phosphorus limits. An adviser can show that quickly.</p>
+                        <p>Those with much grain or rapeseed in the ration and tight phosphorus limits. An adviser can show that quickly.</p>
                     </div>
                 </div>
 
@@ -330,7 +330,7 @@
       "name": "Which farms does this formula suit least?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Those with much grain or rapeseed and tight phosphorus limits. An adviser can show that quickly."
+        "text": "Those with much grain or rapeseed in the ration and tight phosphorus limits. An adviser can show that quickly."
       }
     },
     {

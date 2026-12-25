@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier, Copenhagen | Varah";
-  $description = "Animal nutrition supplements manufacturer in Copenhagen's market: Varah Healthcare in India supplies iron, liver, vitamin and energy support for livestock.";
+  $description = "Animal nutrition supplements supplier in Copenhagen: Varah Healthcare, India, offers iron, liver, vitamin and energy products for vets and farms.";
   $keyword = "Animal Nutrition Supplements manufacturer in Copenhagen,Animal Nutrition Supplements supplier in Copenhagen,Animal Nutrition Supplements exporter in Copenhagen,Third party manufacturing of animal nutrition supplements in Copenhagen,Private label animal nutrition supplements in Copenhagen";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Copenhagen</h1>
-                    <p class="vpro-product-subtitle">She Sits on Her Stone and Everyone Says: Smaller Than I Thought</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin, Energy and Immunity Support After Illness or Stress</p>
 
                     <div class="vpro-product-features">
-                        <p>The mermaid looks out over the water, coach parties climb about in front of her, and nobody asks how she is. Yet the story is about somebody who gave up her voice and walked as if on knives. Animals have no voice either. For vets, stables, farms, shops and importers that need an animal nutrition supplements manufacturer in Copenhagen, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>A treated animal is not always a recovered one. Appetite, muscle and milk may need days or weeks to return, and good feed is the main help during that time. For veterinary practices, farm shops, farms and importers that need an animal nutrition supplements manufacturer in Copenhagen, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India for defined stages of recovery.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For vets, riding stables, farms and shops</li>
-                            <li><i class="fas fa-check"></i> For horses, cattle, sheep and goats by label</li>
-                            <li><i class="fas fa-check"></i> For the time after an illness, not instead of a vet</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy, immunity</li>
+                            <li><i class="fas fa-check"></i> For vets, farms and farm shops</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry, as labelled</li>
+                            <li><i class="fas fa-check"></i> For recovery that follows proper treatment</li>
+                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy and immunity</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Without a Voice</h2>
-                    <p class="vpro-science-desc">Look more closely.</p>
+                    <h2 class="vpro-science-title">Recovery Can Be Measured</h2>
+                    <p class="vpro-science-desc">Write the values down on the first day.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>As if on Knives</h3>
-                                <p>How does she put her feet down?</p>
+                                <h3>Feed Intake</h3>
+                                <p>Rising intake is the earliest reliable sign that an animal is improving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Looking Away</h3>
-                                <p>Where is she staring, and why?</p>
+                                <h3>Body Condition</h3>
+                                <p>Score it by hand every two weeks, especially under winter wool.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>On the Stone</h3>
-                                <p>How long has she been there?</p>
+                                <h3>Blood Values</h3>
+                                <p>Repeat them when the vet needs to confirm that iron or minerals are normal.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Notice,<br>Ask, Help</h2>
+      <h2>Plan the Days<br>After Treatment</h2>
       <p>
-        No photos.
+        Vet and stockperson should agree on it.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Notice</h3>
+        <h3>Step 1: Separate</h3>
         <p>
-          What has changed since last week?
+          Give the animal space, dry straw and its own feed and water.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ask</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          A vet. The mermaid cannot answer.
+          Offer fresh, tasty forage in small portions several times a day.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Help</h3>
+        <h3>Step 3: Supplement</h3>
         <p>
-          For the agreed time.
+          Use one suitable item for the agreed number of days.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Someone Should Ask</h2>
-                <p>There are over a hundred thousand horses in this country, and it seems at least as many tubs. An animal nutrition supplements manufacturer in Copenhagen's market needs to say it kindly: a horse that's walking as if on knives needs a farrier and a vet and no vitamins. Our iron, liver, vitamin, energy and immune products belong to the period when the cause has been found and treated. Which of them may be sold in the EU, and as what, is for the importer to clarify.</p>
-                <p>In winter the nights are sixteen hours long. Horses stand on wet ground, eat haylage and look tired. Before anyone thinks about deficiency, check the amount of forage, teeth, dung, blanket, daylight. Vitamin E may be an issue without grass, and a blood test shows it.</p>
-                <p>Hobby sheep on small islands live a long time, and at eight they've got no teeth. Soft feed, a windbreak, and an honest talk with the vet about the last winter. Copper only after calculation.</p>
-                <p>With dairy calves and cows treatment's documented. Give nothing on the side that isn't in the book.</p>
-                <p>Iron for horses is nearly always unnecessary and can do harm.</p>
-                <p>Lend her a voice. In the stable everybody writes a letter on behalf of an animal, in the first person, one page, no diagnosis allowed. Dear all, writes the grey mare, by the hand of a twelve-year-old. I've been standing at the far end of the paddock since October. It isn't because I like the view. By the gate the mud's up to my fetlocks, and there's Thor, who bites. My hay lies by the gate. I'd come if it was drier. Yours, Freja. Silence in the saddle room. They'd discussed a tonic for Freja, as she's become so narrow. The next letter's from the old gelding: my right foreleg hurts when it's cold, I've been saying so for weeks by going down the ramp crooked, but you're always looking at your telephones. The owner puts hers away. The third's from the pony. He writes that he's doing brilliantly and would like more. No one believes the pony. After six letters there's a list on the door, and there's hardly anything on it that comes in a tub: hay in three places, gravel by the gate, Thor out separately in the mornings, vet for the leg. For Freja, after a blood sample, there's vitamin E too, for two months, as recommended by the vet. In February there's a second letter. I'm standing by the gate now. The view's worse. Kindly leave everything as it is. Down at the harbour a bus is just arriving. Smaller than I thought, someone's saying.</p>
-                <p>For normal weeks <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> where calculated, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. End animal nutrition supplements with a last letter. Yours, Freja.</p>
+                <h2>Nutritional Support in the Right Order</h2>
+                <p>Medicine, feed and supplements have separate tasks. An animal nutrition supplements manufacturer in Copenhagen's market should keep them apart in every text and conversation. The vet treats the disease. The farm provides water, forage and rest. A supplement can fill a nutritional gap that remains, for example after blood loss or a long period of poor appetite.</p>
+                <p>Weakness after winter is common in outdoor flocks. Months of wet wind raise the energy need, and thick wool hides thin sheep. Older animals with worn teeth fall behind first. Check mouths, feet and faecal samples before buying anything. Soft feed and shelter will help such sheep more than a tonic poured over poor hay.</p>
+                <p>Selenium and vitamin E are often discussed in Denmark, since many local feeds are low in selenium. Mineral feeds are usually fortified for that reason. Adding a second source can take the total too high. Ask for the content of each product in milligrams and have the vet or adviser add up the daily supply.</p>
+                <p>Calves that have had pneumonia or diarrhoea lose weight and need time to catch up. Milk, water, fresh starter and clean air come first. If they remain pale or dull, a blood sample may reveal anaemia or a persistent infection. Iron makes sense for calves only when a shortage is confirmed or when they are fed milk alone for long.</p>
+                <p>Liver products are frequently requested for cows after calving. The background is usually a cow that mobilised too much body fat. Treatment of ketosis is a veterinary matter, and prevention starts with condition at drying off. Our liver support can be considered as an addition to that work, provided the importer has cleared the ingredients.</p>
+                <p>Practices need sober label texts. In the EU a feed may not carry statements about treating or preventing disease, and words such as immunity may need evidence. Each formula must be classified before it reaches a shelf. We send the ingredient list and intended use, and accept that some items may turn out to be unsuitable for this market.</p>
+                <p>Birds are covered at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, daily minerals at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and rumen care at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. When feed intake and condition are back to normal, animal nutrition supplements should be withdrawn and the result noted in the treatment record.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Copenhagen</h2>
-                <p>Vets can ask an animal nutrition supplements supplier in Copenhagen for contents, dose range and doping relevance. We answer in lists, not in slogans.</p>
-                <p>Tack shops could hang up the question who's looked at the horse? Animal nutrition supplements sold after that are sold to the right people.</p>
-                <p>Mention existing tubs, since selenium in particular quickly adds up.</p>
-                <p>More letters from:</p>
+                <p>Describe the cases your clinic or shop sees most often. An animal nutrition supplements supplier in Copenhagen can then propose three or four products instead of a long catalogue.</p>
+                <p>Farmers should bring the labels of everything already in use. Animal nutrition supplements often repeat nutrients that are present in the mineral feed.</p>
+                <p>Ask for the shelf life after opening before choosing a pack size.</p>
+                <p>Products with other purposes:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Clinics and shops can study <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small line of their own</a>.</p>
+                <p>Clinics can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs that carry the practice name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Copenhagen</h2>
-                <p>Class and claims by the importer, cause by the vet. If you need an animal nutrition supplements exporter in Copenhagen, let the animal write the first paragraph.</p>
-                <p>The second's at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>What would yours write? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>An export request should state species, stage of recovery and intended wording. If you need an animal nutrition supplements exporter in Copenhagen, send this together with your importer's first remarks on classification.</p>
+                <p>Practical details are found under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export documents and packing</a>.</p>
+                <p>Would a composition sheet help your practice? <a href="../contact-us.php" title="Contact Us">Ask for it</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do horses need vitamin E in winter?</span>
+                        <span>How long should a recovery supplement be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Those without grass may run low. A blood test and a vet's advice show whether and how much to give.</p>
+                        <p>For the period on the label or the number of days set by the vet. If the animal does not improve, it needs another examination.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why is my horse losing weight in a group?</span>
+                        <span>Why do thin sheep go unnoticed in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps it cannot reach the hay. Offer several feeding places and watch the herd before buying anything.</p>
+                        <p>Long wool hides the body. Feel the spine and ribs by hand every few weeks and check the teeth of older ewes.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do very old sheep need?</span>
+                        <span>What do old ewes need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Soft feed, shelter and regular checks. Contact us as an animal nutrition supplements exporter in Copenhagen only for support a vet agrees with.</p>
+                        <p>Soft feed, shelter and regular checks. Contact us as an animal nutrition supplements exporter in Copenhagen only for support that a vet agrees with.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do horses need vitamin E in winter?",
+      "name": "How long should a recovery supplement be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Those without grass may run low. A blood test and a vet's advice show whether and how much to give."
+        "text": "For the period on the label or the number of days set by the vet. If the animal does not improve, it needs another examination."
       }
     },
     {
       "@type": "Question",
-      "name": "Why is my horse losing weight in a group?",
+      "name": "Why do thin sheep go unnoticed in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps it cannot reach the hay. Offer several feeding places and watch the herd before buying anything."
+        "text": "Long wool hides the body. Feel the spine and ribs by hand every few weeks and check the teeth of older ewes."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "What do very old sheep need?",
+      "name": "What do old ewes need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Soft feed, shelter and regular checks. Contact us as an animal nutrition supplements exporter in Copenhagen only for support a vet agrees with."
+        "text": "Soft feed, shelter and regular checks. Contact us as an animal nutrition supplements exporter in Copenhagen only for support that a vet agrees with."
       }
     }
   ]

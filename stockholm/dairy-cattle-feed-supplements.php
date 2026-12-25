@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements in Stockholm | Varah";
-  $description = "Dairy cattle feed supplements supplier in Stockholm: Varah Healthcare, India, offers energy, calcium and udder items for dairies, co-ops and importers.";
+  $description = "Dairy cattle feed supplements supplier in Stockholm: Varah Healthcare, India, offers energy, calcium, udder and breeding support for silage-fed herds.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Stockholm,Dairy Cattle Feed Supplements supplier in Stockholm,Dairy Cattle Feed Supplements exporter in Stockholm,Third party manufacturing of dairy cattle feed supplements in Stockholm,Private label dairy cattle feed supplements in Stockholm";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Stockholm</h1>
-                    <p class="vpro-product-subtitle">In Spring the Barn Doors Are Opened, and Heavy Old Cows Leap Into the Field Like Calves, and Thousands of People Come and Watch</p>
+                    <p class="vpro-product-subtitle">Dairy Support for Silage Feeding, Spring Turnout, Transition and Breeding</p>
 
                     <div class="vpro-product-features">
-                        <p>Families with rugs, pushchairs, a coffee tent. Ten o'clock. Behind the door there's mooing, somebody's kicking the wood. Then it opens. Six hundred and fifty kilos on four legs in the air, tail straight up, a twist, a kick at nothing. Number twelve, nine years old, is dancing. After ten minutes they all put their heads down as if on command, and it's quiet, and you only hear tearing. For dairies, co-ops, cheese makers, vets and importers that need a dairy cattle feed supplements manufacturer in Stockholm, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Swedish dairy cows change between two feeding systems, grass-clover silage in the barn and fresh pasture in summer. Problems with milk fat or magnesium often begin during that change. For dairies, co-operatives, vets and importers that need a dairy cattle feed supplements manufacturer in Stockholm, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For dairies, co-ops, cheese makers and family herds</li>
-                            <li><i class="fas fa-check"></i> For grass silage, clover, barley, oats, rapeseed meal and pasture</li>
-                            <li><i class="fas fa-check"></i> For turnout, transition, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Ten minutes' dancing, then two weeks' care</li>
+                            <li><i class="fas fa-check"></i> For dairy farms, co-operatives and advisers</li>
+                            <li><i class="fas fa-check"></i> For silage, clover, barley, oats, rapeseed and pasture</li>
+                            <li><i class="fas fa-check"></i> For turnout, transition, breeding and dry cows</li>
+                            <li><i class="fas fa-check"></i> To be used with a calculated ration</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Fence at Ten</h2>
-                    <p class="vpro-science-desc">Open up!</p>
+                    <h2 class="vpro-science-title">Points to Watch at Turnout</h2>
+                    <p class="vpro-science-desc">The first two weeks need daily attention.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Leap</h3>
-                                <p>Joy. Check feet and floor beforehand.</p>
+                                <h3>Magnesium</h3>
+                                <p>Lush grass can supply too little, and high potassium reduces its absorption.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tearing</h3>
-                                <p>New grass. Wet, sweet, very little fibre.</p>
+                                <h3>Fibre</h3>
+                                <p>Milk fat falls when cows eat young grass and leave their silage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Door</h3>
-                                <p>Open for an hour today, and two tomorrow.</p>
+                                <h3>Hooves</h3>
+                                <p>Cows that have stood indoors need dry, even tracks to the pasture.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Trim,<br>Open, Limit</h2>
+      <h2>Prepare the Herd<br>for Pasture</h2>
       <p>
-        Ten o'clock.
+        Begin before the gate is opened.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Trim</h3>
+        <h3>Step 1: Before</h3>
         <p>
-          See to hooves weeks before turnout.
+          Feed magnesium daily, trim hooves early and repair the tracks.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Open</h3>
+        <h3>Step 2: During</h3>
         <p>
-          Let them out fed, on dry ground.
+          Lengthen grazing step by step over about two weeks.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Limit</h3>
+        <h3>Step 3: After</h3>
         <p>
-          Short hours at first, silage alongside.
+          Compare milk fat, urea and intake with the indoor ration.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>And What Do They Eat at Eleven?</h2>
-                <p>The people go home then. A dairy cattle feed supplements manufacturer in Stockholm's market stays by the fence. Young grass at the start of May's mostly water, sugar and protein. If they eat only that from one day to the next the dung's like soup, milk fat drops, and at the wrong moment, with too little magnesium in it, a cow falls over and paddles: tetany, vet, minutes.</p>
-                <p>So a full belly of silage before the door opens. An hour, two, four, over a fortnight. Magnesium beforehand and alongside, in the feed, with a nutritionist who knows the figures. Salt. Straw in the rack.</p>
-                <p>In winter: silage tested, forty per cent and more of the ration rough, grain in portions, water that isn't freezing.</p>
-                <p>For the first weeks after calving there's protected fat, where the yield calls for it and the ration's right.</p>
-                <p>Udder: clean cubicles, dip, culture before anything else. Antibiotics are used sparingly here, and by vets only. Our udder item's a feed and heals nothing.</p>
-                <p>Three, two, one. The garage door's the barn, in there it's snorting, that's the nephew, the aunt, the postman, each with a bell. Outside there are rugs on the lawn. The uncle's got his hand on the handle. Stop! calls the grandmother. Have they had breakfast? No? He wanted them to have an appetite. She pushes a tub of silage in under the door. It crunches. Hooves? The girl's crawling round with a file. There, says the vet, and shakes something white over it, magnesium, that's been going in for a week, and the salt's hanging up. Now? Now. Bang! The postman does a pirouette. The aunt jumps over the wheelbarrow, no one had known that she could do that. The nephew falls down, gets up, falls down. After ten minutes they're standing there with their noses in the grass. How lovely, says the uncle, and folds up his chair. An hour's up! calls the girl. What, already? In they go, grumbling, there's straw. Tomorrow two. For the three that've just calved there's something from a tin in the trough inside, eight weeks, whatever the weather. An old farmer had sold his cows in autumn. In May he put on a clean shirt at half past nine, and went and stood by the empty barn. He opened the door. A swallow shot out over his head, turned a loop, and came straight back. Well then, he said, and left it open.</p>
-                <p>In the trough inside: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Changing over: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are in there for eight weeks. When are you opening the door?</p>
+                <h2>Dairy Nutrition From Barn to Pasture</h2>
+                <p>Grass silage forms the basis of most rations in the country, joined by barley, oats and rapeseed products. A dairy cattle feed supplements manufacturer in Stockholm's market should ask about cutting date, clover share and dry matter before naming an item. Early-cut silage may need more structure, and a late cut may need more energy and protein. The supplement comes after those corrections.</p>
+                <p>Grazing in summer is part of Swedish dairy farming and is regulated for animal welfare. The change must be gradual, because rumen microbes need time to adapt to fresh grass. Start with an hour or two after a meal of silage. Cows that go out hungry eat fast, lose fibre and face a higher risk of bloat.</p>
+                <p>Grass tetany is rare on many farms but can kill within hours. Signs include nervousness, a stiff gait, falling and cramps. Call a vet at once and keep people away from the legs of a cow that is thrashing. For the rest of the herd, magnesium has to be supplied every day before and during the risk period, since cows store little that they can use quickly.</p>
+                <p>Swedish Red and Holstein cows with high yields lose weight in the first weeks after calving. A small energy gap is normal, but a large one harms fertility and health. Palatable silage, frequent feeding and enough places at the table reduce it. Rumen-protected fat may be calculated into the ration if its source and additives have been cleared for the EU.</p>
+                <p>Winter darkness affects behaviour as well as people. Good lighting during the day and a clear rest period at night make it easier to see heats and check legs. When cows do not return to breeding, look at heat records, condition and uterine health with the vet. A breeding supplement cannot replace any of these checks.</p>
+                <p>Udder health work in the barn follows a routine of clean cubicles, milking order, equipment checks and milk samples. Our udder product is a feed supplement without a treatment claim. Clinical mastitis belongs to the vet. When cell counts rise in autumn, examine bedding and ventilation first, because damp air and full barns favour bacteria.</p>
+                <p>For calcium and phosphorus see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for freshly calved cows <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, and for calves <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Dairy cattle feed supplements have to suit both the indoor ration and the grazing period, so review the plan at least twice a year.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to grass-silage dairy herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Stockholm</h2>
-                <p>Turnout date, silage test, litres, fat: a dairy cattle feed supplements supplier in Stockholm leans on the fence with those. Then the calving list.</p>
-                <p>Co-ops invite the public in May. Dairy cattle feed supplements don't belong on the poster, though a sheet about the first fortnight does, for the farmers.</p>
-                <p>Cool, dry, above freezing.</p>
-                <p>In the same meadow:</p>
+                <p>Useful data are the silage analysis of each cut, milk fat, urea and the planned turnout date. A dairy cattle feed supplements supplier in Stockholm can then separate winter needs from summer needs.</p>
+                <p>Advisers may ask for nutrient values of dairy cattle feed supplements in a table for their ration program. We can provide the values listed for the chosen item.</p>
+                <p>Check too whether your dairy company has rules on fat sources or feed origin.</p>
+                <p>Products for cows, calves and rumen health:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might let out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Dairy co-operatives can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products for their own members</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Stockholm</h2>
-                <p>Fat source, additives, claims about udder and fertility: the importer goes through them under Union rules. If you need a dairy cattle feed supplements exporter in Stockholm, ask in autumn about something for May.</p>
-                <p>Through the gate: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Three, two? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Fat sources, vitamins and herbs are reviewed separately for each formula. If you need a dairy cattle feed supplements exporter in Stockholm, send the importer's requirements before asking for a delivery plan.</p>
+                <p>Loading and winter transport are treated under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>When do your cows go out to pasture? <a href="../contact-us.php" title="Contact Us">Plan with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I prevent grass tetany?</span>
+                        <span>How can grass tetany be prevented?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Magnesium daily before and during turnout, salt, fibre, and a slow start. If one falls and paddles call a vet at once.</p>
+                        <p>Supply magnesium daily before and during turnout, keep salt and fibre available and start slowly. A cow that falls and cramps needs a vet at once.</p>
                     </div>
                 </div>
 
@@ -272,17 +272,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About two weeks, from an hour a day upwards, with silage and straw in the barn.</p>
+                        <p>About two weeks, starting with an hour or two a day and with silage always available in the barn.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why's the milk fat falling in May?</span>
+                        <span>Why does milk fat fall in May?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually too little fibre. A dairy cattle feed supplements supplier in Stockholm should ask about that before offering fat.</p>
+                        <p>Usually there is too little fibre in the ration. A dairy cattle feed supplements supplier in Stockholm should ask about that before offering fat.</p>
                     </div>
                 </div>
 
@@ -292,7 +292,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The importer has to check source and additives. Contact us as a dairy cattle feed supplements exporter in Stockholm.</p>
+                        <p>That has to be confirmed. The importer checks source and additives. Contact us as a dairy cattle feed supplements exporter in Stockholm for the composition.</p>
                     </div>
                 </div>
             </div>
@@ -307,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I prevent grass tetany?",
+      "name": "How can grass tetany be prevented?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Magnesium daily before and during turnout, salt, fibre, and a slow start. If one falls and paddles call a vet at once."
+        "text": "Supply magnesium daily before and during turnout, keep salt and fibre available and start slowly. A cow that falls and cramps needs a vet at once."
       }
     },
     {
@@ -318,15 +318,15 @@
       "name": "How long should turnout take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About two weeks, from an hour a day upwards, with silage and straw in the barn."
+        "text": "About two weeks, starting with an hour or two a day and with silage always available in the barn."
       }
     },
     {
       "@type": "Question",
-      "name": "Why's the milk fat falling in May?",
+      "name": "Why does milk fat fall in May?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually too little fibre. A dairy cattle feed supplements supplier in Stockholm should ask about that before offering fat."
+        "text": "Usually there is too little fibre in the ration. A dairy cattle feed supplements supplier in Stockholm should ask about that before offering fat."
       }
     },
     {
@@ -334,7 +334,7 @@
       "name": "Is your fat product permitted here?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The importer has to check source and additives. Contact us as a dairy cattle feed supplements exporter in Stockholm."
+        "text": "That has to be confirmed. The importer checks source and additives. Contact us as a dairy cattle feed supplements exporter in Stockholm for the composition."
       }
     }
   ]

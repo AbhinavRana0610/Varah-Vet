@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Stockholm | Varah";
-  $description = "Mineral mixture from India for Stockholm dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus, zinc.";
+  $description = "Mineral mixture supplier in Stockholm: Varah Healthcare, India, supplies calcium, phosphorus, zinc and vitamins for cattle, goats and sheep on silage.";
   $keyword = "Mineral Mixture manufacturer in Stockholm,Mineral Mixture supplier in Stockholm,Mineral Mixture exporter in Stockholm,Third party manufacturing of mineral mixture in Stockholm,Private label mineral mixture in Stockholm";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Stockholm</h1>
-                    <p class="vpro-product-subtitle">Under the City the Rock Was Left Just As It Was Blasted, Then Painted, and the Longest Art Gallery in the World Has Trains Running Through It</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus and Zinc to Balance Grass Silage, Hay, Barley and Oats</p>
 
                     <div class="vpro-product-features">
-                        <p>Down the escalator, and you're in a cave. Red, like the inside of a volcano, with a forest on the wall. Next stop: blue leaves up to the ceiling, and in between the painters painted the welders and miners who'd dug it. Then a rainbow. People stand there with a rucksack and look at their phones. A child's put its hand on the cold red rock. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Stockholm, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Grass takes up what the soil offers, and Swedish soils are poor in some trace elements. Minerals in silage also change from the first cut to the third. For dairy, beef, sheep and goat farms, feed mills and importers that need a mineral mixture manufacturer in Stockholm, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For grass silage, hay, clover, barley, oats and pasture</li>
+                            <li><i class="fas fa-check"></i> For silage, hay, clover, barley, oats and pasture</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> What's in the rock isn't in the hay</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg for small and large farms</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Forty Metres Down</h2>
-                    <p class="vpro-science-desc">It's cold here.</p>
+                    <h2 class="vpro-science-title">Differences Between Forages</h2>
+                    <p class="vpro-science-desc">One mineral cannot suit all of them equally.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bare Rock</h3>
-                                <p>Your soil. Old, hard, poor in some things.</p>
+                                <h3>First Cut</h3>
+                                <p>It is often high in potassium and digestible energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Paint</h3>
-                                <p>What you add. Thin, but it's the difference.</p>
+                                <h3>Clover-Rich Cut</h3>
+                                <p>It brings more calcium, so the ratio to phosphorus changes.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Next Stop</h3>
-                                <p>Another farm, another rock, another colour.</p>
+                                <h3>Old Hay</h3>
+                                <p>It is low in phosphorus and vitamins and is eaten in smaller amounts.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Descend,<br>Touch, Paint</h2>
+      <h2>From Forage Report<br>to Daily Grams</h2>
       <p>
-        Mind the doors.
+        Repeat this when you change the silage.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Descend</h3>
+        <h3>Step 1: Take Samples</h3>
         <p>
-          Get to know soil and silage by a test.
+          Drill several bales from the same field and cut.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Touch</h3>
+        <h3>Step 2: Add Sources</h3>
         <p>
-          Compare with what the animals show.
+          Include concentrate, salt block, boluses and water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Paint</h3>
+        <h3>Step 3: Set the Amount</h3>
         <p>
-          Add the missing colours, every day.
+          Let an adviser confirm the daily grams for each group.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Colour's Your Rock?</h2>
-                <p>Gneiss, granite, scraped bare by the ice. That's old and beautiful, and gives little away. A mineral mixture manufacturer in Stockholm's market knows that much of the fodder here has got next to no selenium, that's why it's added to feeds. Zinc and copper: often short. Phosphorus: depending on slurry and cut. Clover: calcium. Potassium: often plenty, and it pushes magnesium out.</p>
-                <p>On a limestone island or in the south it's another station, though. So test the silage, look at the animals: stiff calves, pale coats, retained afterbirth, bad claws. Then paint.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, vitamins, lactobacillus. General guide 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats, sheep. Salt beside it. If your concentrate's mineralised already add that in, there are upper limits in the Union for zinc, copper, selenium.</p>
-                <p>Is there selenium in it? Look at the analysis, don't suppose it. Too much is poisonous.</p>
-                <p>Sheep: copper, every label. Dry cows and spring turnout: other mixtures. No hens, pigs, horses.</p>
-                <p>The importer checks the strain, phosphate source, fluorine, cadmium.</p>
-                <p>Next stop. In the cellar the uncle's hollowed out a station, with a torch on his forehead. Bare stone. It's dripping. Lovely, he says, natural! The passengers are coming, that's the nephew with a rucksack, two sheep, a cow. They're standing about there, grey, a calf's walking as stiffly as a ladder. It's cold in here, says the nephew. The vet lays her palm on the wall. Granite, she says. There's nothing in it for them. The girl's got a sheet from the laboratory, and eleven pots. She only opens four: white, not much, there's clover. Yellow, that's the phosphorus, a proper brush full. A small blue one, zinc, and a tiny red one she holds up to the light: that's for the stiff calf, the vet's counting drops herself. The rest stays shut. She paints, every morning a strip. The uncle holds the ladder. After six weeks there's a forest on the wall. The calf's going up the stairs two at a time. The uncle would like to paint the next cellar the same. She lays her hand on it. Chalk, she says. Other pots. A painter had left a small patch bare back then, low down, by the end of the platform. The cleaner thought it'd been forgotten, and wrote to him. No, he answered on a postcard, that's so people know what it's been painted on. She still goes over it with a soft cloth, right at the end of her shift.</p>
-                <p>Changing silage: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's a strip each morning. Which pots are you opening?</p>
+                <h2>A Mineral Plan for the Housing Season</h2>
+                <p>Concentrates sold in Sweden are often mineralised already. A mineral mixture manufacturer in Stockholm's market should ask how many kilograms each cow receives, since a high-yielding animal may obtain her full supply from that feed. Dry cows, heifers and beef animals that eat mostly forage are the groups in which a shortage is more likely to appear.</p>
+                <p>The formula contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc in each kilogram, plus vitamins and lactobacillus. Adult cattle are generally given 40 to 50 grams a day. Calves, sheep and goats receive 20 to 25 grams. These figures are a starting guide, and the EU maximum for zinc in the total ration takes priority.</p>
+                <p>Selenium is a frequent subject in Swedish feeding advice. It is not among the principal values listed above. Do not assume that it is present or sufficient. Ask for the batch analysis, look at the concentrate label and speak with a vet, because both a shortage and an excess can cause losses in young animals.</p>
+                <p>High potassium in silage reduces the uptake of magnesium. This matters around calving and at spring turnout. Our mixture is not a magnesium product, so another source has to be planned for these weeks. Because it is rich in calcium, it is also often unsuitable for cows shortly before calving. Salt should be offered separately, since forage usually contains little sodium and licking walls or soil may be an early sign.</p>
+                <p>Copper needs differ between species. Cattle and goats require it, but sheep can be poisoned by small amounts over a long period. If one feed table serves a mixed barn, make sure sheep cannot reach the cattle ration. Show the vet all labels, including those of boluses and drenches given in autumn.</p>
+                <p>In a cold barn, powder can stick to frozen or very wet silage and form lumps. Blend it first with a little dry grain, then spread it over the full length of the feed table. Every animal should be able to eat at the same time. Leftovers need checking, because minerals often remain at the bottom.</p>
+                <p>Other steps are described at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows in milk, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for calving and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for feed changes. A mineral mixture is well chosen when the forage report shows a gap and the calculated amount closes it without going beyond the limit.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For grass silage, clover, hay and pasture diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Stockholm</h2>
-                <p>Silage test, concentrate label, stiff or not: a mineral mixture supplier in Stockholm lays a hand on the rock with those. Species, head.</p>
-                <p>Co-ops with members on granite and on limestone need two sheets. Mineral mixture for one of them isn't right for the other.</p>
-                <p>Shut, dry, not on cold concrete.</p>
-                <p>At the other stations:</p>
+                <p>Forage reports, concentrate label and animal groups are the basis for any proposal. A mineral mixture supplier in Stockholm should add up these sources before quoting a quantity.</p>
+                <p>A small sheep farm uses only a few kilograms each month. Mineral mixture in one or five kilogram packs is easier to keep dry there than a large bag.</p>
+                <p>Close the inner bag every time and store it above floor level.</p>
+                <p>Products for special periods:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might paint <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Feed mills may order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a regional formula with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Stockholm</h2>
-                <p>Zinc in the total ration, authorised strain, cadmium in the phosphate: those are the importer's three stations. If you need a mineral mixture exporter in Stockholm, a version with no culture can be discussed as well.</p>
-                <p>Mind the doors: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Red? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mineral forms, vitamin sources, bacterial strain and limits have to be checked for the EU. If you need a mineral mixture exporter in Stockholm, send the maximum values your nutritionist allows per animal and day.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the import process for Sweden</a> for further steps.</p>
+                <p>Which cut are you feeding now? <a href="../contact-us.php" title="Contact Us">Send us the analysis</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask for the analysis of the version you want. Never assume it, and never add more without a vet.</p>
+                        <p>It is not one of the listed main values. Ask for the analysis of the version you want, and never add selenium without a vet's advice.</p>
                     </div>
                 </div>
 
@@ -285,27 +284,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>First and third cut can differ a lot, in potassium and phosphorus above all.</p>
+                        <p>First and third cut can differ greatly, above all in potassium, protein and phosphorus.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My concentrate's mineralised. Do I still need this?</span>
+                        <span>Our concentrate is mineralised. Do we still need this?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps not. A mineral mixture supplier in Stockholm should add everything up before selling.</p>
+                        <p>Perhaps not. A mineral mixture supplier in Stockholm should add up all sources before selling anything.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for twenty dairy cows a month?</span>
+                        <span>How much do twenty dairy cows use in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 24 to 30 kilos by the general guide. Contact us as a mineral mixture exporter in Stockholm.</p>
+                        <p>About 24 to 30 kg by the general guide. Contact us as a mineral mixture exporter in Stockholm once your ration has been calculated.</p>
                     </div>
                 </div>
             </div>
@@ -323,7 +322,7 @@
       "name": "Does your mixture contain selenium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask for the analysis of the version you want. Never assume it, and never add more without a vet."
+        "text": "It is not one of the listed main values. Ask for the analysis of the version you want, and never add selenium without a vet's advice."
       }
     },
     {
@@ -331,23 +330,23 @@
       "name": "Why test each cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First and third cut can differ a lot, in potassium and phosphorus above all."
+        "text": "First and third cut can differ greatly, above all in potassium, protein and phosphorus."
       }
     },
     {
       "@type": "Question",
-      "name": "My concentrate's mineralised. Do I still need this?",
+      "name": "Our concentrate is mineralised. Do we still need this?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps not. A mineral mixture supplier in Stockholm should add everything up before selling."
+        "text": "Perhaps not. A mineral mixture supplier in Stockholm should add up all sources before selling anything."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for twenty dairy cows a month?",
+      "name": "How much do twenty dairy cows use in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 24 to 30 kilos by the general guide. Contact us as a mineral mixture exporter in Stockholm."
+        "text": "About 24 to 30 kg by the general guide. Contact us as a mineral mixture exporter in Stockholm once your ration has been calculated."
       }
     }
   ]

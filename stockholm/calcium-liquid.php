@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Stockholm | Varah";
-  $description = "Calcium liquid from India for Stockholm dairies, egg farms, vets, farm shops and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Stockholm importers and Swedish dairies. Varah Healthcare offers Calcium Gold and Calcium Xtrapower for at-risk cows.";
   $keyword = "Calcium Liquid manufacturer in Stockholm,Calcium Liquid supplier in Stockholm,Calcium Liquid exporter in Stockholm,Third party manufacturing of calcium liquid in Stockholm,Private label calcium liquid in Stockholm";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Stockholm</h1>
-                    <p class="vpro-product-subtitle">The Whole Country Is Still Rising Out of the Sea, a Fingernail Every Year, Because the Ice That Used to Lie on It Was So Heavy</p>
+                    <p class="vpro-product-subtitle">Targeted Calcium for the First Days After Calving, With Frost-Safe Storage</p>
 
                     <div class="vpro-product-features">
-                        <p>Three kilometres of ice, for thousands of years. The land went down like a mattress. Then it melted. Since then it's been coming up again, slowly, half a centimetre a year, a bit more in the north. The boathouse where grandfather tied up is standing in the wood. The harbour's a meadow. You can't feel it, not with your foot, but there's a mark in the rock, and it's higher every year. For dairies, egg farms, vets, farm shops and importers that need a calcium liquid manufacturer in Stockholm, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>The first two days after calving are the critical time for calcium. Older cows with high yields may not release enough from their bones when milk production starts. For dairy farms, vets, egg producers and importers that need a calcium liquid manufacturer in Stockholm, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> The rebound's slow, the calf isn't</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Mark in the Rock</h2>
-                    <p class="vpro-science-desc">It was down there.</p>
+                    <h2 class="vpro-science-title">Why Calcium Falls After Calving</h2>
+                    <p class="vpro-science-desc">Knowing the cause helps to prevent it.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Ice</h3>
-                                <p>The calving. A load, all at once.</p>
+                                <h3>Sudden Demand</h3>
+                                <p>Colostrum and milk take more calcium than the blood contains at one time.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rising</h3>
-                                <p>Her own reserves waking up: two days.</p>
+                                <h3>Slow Release</h3>
+                                <p>Bone and gut need about two days to raise their supply.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mark</h3>
-                                <p>The list. Who's been slow before?</p>
+                                <h3>Potassium in Forage</h3>
+                                <p>High levels before calving make the cow respond less well.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Mark,<br>Ease, Lift</h2>
+      <h2>Calving Pen<br>Routine</h2>
       <p>
-        Half a centimetre.
+        Keep instructions on the wall.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Mark</h3>
+        <h3>Step 1: Before</h3>
         <p>
-          Note age, yield and earlier trouble.
+          Select at-risk cows and prepare lukewarm water and dry straw.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ease</h3>
+        <h3>Step 2: At Calving</h3>
         <p>
-          Prepare her in the three weeks before.
+          See whether the cow rises, drinks and eats.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Lift</h3>
+        <h3>Step 3: Next Two Days</h3>
         <p>
-          Bridge the first two days, by label.
+          Follow the label for selected cows and note each dose.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Fast Does She Come Up Again?</h2>
-                <p>She's got enough in her bones, only it comes too slowly. A calcium liquid manufacturer in Stockholm's market would like to talk about these two days. On the first day of milk she needs far more than the day before, and the body takes about forty-eight hours to open its stores. Young ones do it quickly. Old ones like the land up there.</p>
-                <p>What makes it quicker is done beforehand: dry-cow silage from a field without much potassium, hard to find on a farm with lots of slurry, so mark one. Magnesium. No clover. Acidic salts, if the nutritionist's planning with them, and urine tests. Middling condition.</p>
-                <p>For the ones marked by the vet, from the third calf on, high-yielding, slow last time, there's a dose by mouth at calving and again as the label says. Standing, swallowing.</p>
-                <p>If she's down, cold, drowsy: vet, vein, slowly, warm.</p>
-                <p>Hens: complete feed, coarse limestone for the night, D3, fourteen hours of light. The liquid for some days, if it names hens.</p>
-                <p>Calcium Gold: 6000 mg per 100 ml. Calcium Xtrapower: 3000 mg. In both D3, B12, phosphorus, Shatavari, Jivanti. The Union's got conditions of its own for feeds round milk fever, and both plants need clearing too: importer.</p>
-                <p>Off with it. On the trampoline there's a bathtub full of water, that's the ice, it's been standing there since autumn. The uncle's lying under it, he's quite flat. Now the girl pulls the plug. Glug. Gone! Up you get! calls the nephew. The trampoline doesn't move. It's sagging. A finger, says the vet, and she makes a chalk mark on the leg, another finger. That takes its time. But the calf's there NOW, it's bleating, that's the aunt with a blanket, and she wants milk. So a car jack underneath. For two days, says the grandmother, not longer. The girl cranks: tonight once, tomorrow morning once, it says so on the bottle. He'd like the jack to stay there for ever, it's so comfortable. On the third day she takes it away. They all look at the chalk mark. It's staying up. By itself! In autumn, before the bath comes again, she's going to put something softer underneath, three weeks before. That's on the calendar already. An old lady had an iron ring in the rock in front of her house, where her grandmother used to moor the boat, now it's among blueberries. Each summer she ties a rope to it. What for? asked a surveyor. She pulled the knot tight. She's only gone out for a while, she said, the sea.</p>
-                <p>What goes underneath: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the jack for two days. Where's your chalk mark?</p>
+                <h2>Calcium Support in Silage-Fed Herds</h2>
+                <p>Grass silage is the main dry cow feed on many Swedish farms, and its potassium content differs from field to field. A calcium liquid manufacturer in Stockholm's market should ask for an analysis of the silage fed before calving. Fields that received plenty of slurry often give the highest values. Reserving another field, or mixing in straw, is a low-cost step that a nutritionist can calculate.</p>
+                <p>The aim before calving is to prepare the cow's own calcium system. Feeding large amounts of calcium at that time can make her body passive just when it should become active. Dry cow minerals are therefore selected with care, with magnesium in sufficient supply. Calcium bottles are for the time after birth or as the vet directs.</p>
+                <p>Cows differ in their risk. First-calf heifers rarely need oral calcium. Cows in their third or later lactation, those carrying too much fat and those with earlier milk fever deserve closer observation. Make this list before the calving season. During a busy night, staff should not have to search through old records.</p>
+                <p>Give the liquid only to a standing cow that is awake and swallows. Warm the bottle to room temperature, let her swallow several times and do not force the head upwards. Two people make the work safer. If she resists strongly or coughs, stop and ask the vet whether another form of calcium would be better.</p>
+                <p>When a cow is down, cold and weak, oral products are dangerous because she may inhale them. Phone the vet, roll her onto her chest, support her with straw bales and protect her from cold floors. Record when she was last seen standing. This information, and the calving time, help the vet to decide on treatment.</p>
+                <p>Frost can change a liquid even if it looks normal after thawing. Keep it in a heated room and watch the temperature during delivery. Calcium Gold has 6000 mg calcium in 100 ml, Calcium Xtrapower 3000 mg. Both also contain Shatavari and Jivanti, which the importer must check together with the feed category and intended use.</p>
+                <p>For hens, begin with coarse limestone and the layer feed described at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. For cows, plan <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> by stage. Calcium liquid then has a clear role during a few days in the life of selected animals.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Stockholm</h2>
-                <p>Which field's the dry cows' silage from? A calcium liquid supplier in Stockholm would like its potassium figure. The list, last year's cases, for hens age and grit.</p>
-                <p>Farm shops need half litres, egg farms canisters. Calcium liquid freezes in the van too, so arrange a delivery day.</p>
-                <p>Above freezing, in the dark.</p>
-                <p>On the same rock:</p>
+                <p>Calving numbers per month, parity and last year's cases tell a calcium liquid supplier in Stockholm how much the farm may need. Extra stock only grows old on the shelf.</p>
+                <p>Practices can prepare a one-page guide in Swedish. Calcium liquid should be described there with doses, stop signs and the number of the vet on duty.</p>
+                <p>Write the opening date on containers of five litres and more.</p>
+                <p>Products that belong to the same period:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Farm shops might moor <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Vets and dairies may order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Stockholm</h2>
-                <p>Purpose, plants, D3 amount: three checks under Union law before anything sails. If you need a calcium liquid exporter in Stockholm, we'll send the complete composition to your importer.</p>
-                <p>Out to sea: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Higher? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Freight in the cold months requires insulated transport or an earlier shipping date. If you need a calcium liquid exporter in Stockholm, give us the expected month of arrival and the lowest storage temperature.</p>
+                <p>Read about route and season under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning for Sweden</a>.</p>
+                <p>Have you tested the dry cow silage? <a href="../contact-us.php" title="Contact Us">Send the values</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,21 +270,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why two days?</span>
+                        <span>Why are the first two days so important?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That's roughly how long hormones take to free calcium from bone and gut. The risk's highest then.</p>
+                        <p>Hormones need roughly that long to release more calcium from bone and gut. The risk of low blood calcium is highest during this time.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My silage has a lot of potassium. What now?</span>
+                        <span>Our silage has a lot of potassium. What now?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Pick another field or mix in straw for the dry cows, with a nutritionist.</p>
+                        <p>Use forage from another field or mix in straw for the dry cows. A nutritionist should calculate the change.</p>
                     </div>
                 </div>
 
@@ -295,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, as the label says. A calcium liquid supplier in Stockholm should take the jack away again.</p>
+                        <p>No, follow the label. A calcium liquid supplier in Stockholm should advise targeted use and not routine doses.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there frost protection in transit?</span>
+                        <span>Is frost protection available in transit?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be arranged with the forwarder. Contact us as a calcium liquid exporter in Stockholm.</p>
+                        <p>It can be arranged with the forwarder. Contact us as a calcium liquid exporter in Stockholm before the shipping month is fixed.</p>
                     </div>
                 </div>
             </div>
@@ -320,18 +319,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why two days?",
+      "name": "Why are the first two days so important?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That's roughly how long hormones take to free calcium from bone and gut. The risk's highest then."
+        "text": "Hormones need roughly that long to release more calcium from bone and gut. The risk of low blood calcium is highest during this time."
       }
     },
     {
       "@type": "Question",
-      "name": "My silage has a lot of potassium. What now?",
+      "name": "Our silage has a lot of potassium. What now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pick another field or mix in straw for the dry cows, with a nutritionist."
+        "text": "Use forage from another field or mix in straw for the dry cows. A nutritionist should calculate the change."
       }
     },
     {
@@ -339,15 +338,15 @@
       "name": "Can I give it for a week to be safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, as the label says. A calcium liquid supplier in Stockholm should take the jack away again."
+        "text": "No, follow the label. A calcium liquid supplier in Stockholm should advise targeted use and not routine doses."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there frost protection in transit?",
+      "name": "Is frost protection available in transit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be arranged with the forwarder. Contact us as a calcium liquid exporter in Stockholm."
+        "text": "It can be arranged with the forwarder. Contact us as a calcium liquid exporter in Stockholm before the shipping month is fixed."
       }
     }
   ]

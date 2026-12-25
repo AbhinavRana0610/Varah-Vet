@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Stockholm | Varah";
-  $description = "Animal feed supplements from India for Stockholm importers, feed mills, dairy, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
+  $description = "Animal feed supplements supplier in Stockholm: Varah Healthcare, India, makes products for dairy, beef, sheep, goat and poultry farms in Sweden.";
   $keyword = "Animal feed supplements manufacturer in Stockholm,Animal feed supplements supplier in Stockholm,Animal feed supplements exporter in Stockholm,Third party manufacturing of animal feed supplements in Stockholm,Private label animal feed supplements in Stockholm,Veterinary feed supplements Stockholm";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Stockholm</h1>
-                    <p class="vpro-product-subtitle">At Three O'Clock Everybody Puts Down Whatever They're Holding and Has Coffee With a Bun, and Nobody Says They Haven't Got Time</p>
+                    <p class="vpro-product-subtitle">Supplements for Swedish Farms With Long Winters Indoors and Short Grazing Seasons</p>
 
                     <div class="vpro-product-features">
-                        <p>The surgeon, the plumber, the minister. There's a word for it, and it's a noun and a verb. You don't drink the coffee at your desk, that would be a drink. You sit down with the others, and there are cinnamon buns, and nothing's decided. Funnily enough most things get decided then. Somebody says: by the way, the pump's making a noise. For importers, feed mills and farms that need an animal feed supplements manufacturer in Stockholm, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Swedish livestock spend much of the year indoors, eating silage that was cut during a few summer weeks. The quality of that forage decides how much support the animals need until spring. For importers, feed mills, co-operatives and farms that need an animal feed supplements manufacturer in Stockholm, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
-                            <li><i class="fas fa-check"></i> For dairies, sheep, goats, beef and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, category and entry checked by the importer</li>
-                            <li><i class="fas fa-check"></i> By the way, the pump's making a noise</li>
+                            <li><i class="fas fa-check"></i> For dairy and beef cattle, sheep, goats and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, with EU entry checked by the importer</li>
+                            <li><i class="fas fa-check"></i> Packs and storage advice suited to cold winters</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Table, Cup in Hand</h2>
-                    <p class="vpro-science-desc">Oh, by the way...</p>
+                    <h2 class="vpro-science-title">The Farm Year and Its Weak Points</h2>
+                    <p class="vpro-science-desc">Each season raises a different feeding question.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Coffee</h3>
-                                <p>Time to sit. Without it nobody says it.</p>
+                                <h3>Housing in Autumn</h3>
+                                <p>Feed, air and group change together, so intake can fall for several days.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bun</h3>
-                                <p>The basic ration. Filling, plain, daily.</p>
+                                <h3>Late Winter</h3>
+                                <p>Vitamins in stored forage have declined, and thin animals become visible.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cardamom</h3>
-                                <p>A supplement. You notice if it's missing.</p>
+                                <h3>Turnout in Spring</h3>
+                                <p>Young grass is rich in protein and potassium but poor in fibre and magnesium.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit,<br>Mention, Mend</h2>
+      <h2>Choose Products<br>in Three Moves</h2>
       <p>
-        At three.
+        The forage test is the starting point.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Take ten minutes with everyone in the barn.
+          Look at animals, silage, water flow and the storage room.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Mention</h3>
+        <h3>Step 2: Match</h3>
         <p>
-          Say small things while they are small.
+          Find the product that covers the shortage and nothing else.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mend</h3>
+        <h3>Step 3: Recheck</h3>
         <p>
-          Fix the cause, then see what's lacking.
+          Review the need when a new silage batch or season begins.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Have You Been Meaning to Say?</h2>
-                <p>By the way, says the lad with the calves, number four's been leaving some for three days. An animal feed supplements manufacturer in Stockholm's market can't replace that sentence with anything. It costs a cup of coffee. If nobody sits down it comes out a week later, and then it's called an emergency.</p>
-                <p>So at the table first: who's eating less, what does the silage analysis say, when did the sack change, is the water running in the frost, how long have they been indoors? Six, seven months in the barn, up north even longer. By March the vitamins in the hay have faded. In a lot of places the soil has very little selenium, that's no secret here.</p>
-                <p>What's then found to be missing has a name: a mineral, vitamins, something for the change of feed. No name, no order.</p>
-                <p>Sweden's in the European Union. The importer finds out if it's a complementary feed, if each additive's authorised for that species, if the establishment needs registering or listing, what the border post wants to see. From us there's composition, specification and batch analysis. We don't claim an authorisation.</p>
-                <p>Antibiotics for growth were given up here earlier than almost anywhere. There aren't any listed in our range either.</p>
-                <p>Pigs, horses, reindeer: nothing from us.</p>
-                <p>Sit down. In the barn there's an upturned crate with a cloth on it. It's three o'clock. The uncle hasn't got time. He's got a pump, a wheelbarrow, eleven sacks of something he's ordered. I'll have mine standing! No, says the grandmother. Nobody says anything, for a good while. Then the girl says into her cup: the brown one's licking the wall. Since when? asks the vet, who's only looked in for the bun. Since Friday. Which wall? The one with the lime. Aha. And the uncle puts his cup down slowly: by the way, he says, I didn't refill the mineral box, I hadn't got time. They look at him. They look at the eleven sacks. What's in those? He doesn't rightly know. Something with a lion on. One of them's enough, says the vet, the right one, a scoop a day, and hang the box where you walk past. The rest goes back. So, she says, and takes another bun. The pump's still making a noise. In one office block they put in a machine to save time, in the corridor, with a paper cup. After a month nobody knew any longer that Karin was going to be a grandmother. The caretaker carried the old table back up by himself, over the weekend, and didn't say who'd told him to.</p>
-                <p>Said at the table: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are the cardamom. What were you going to say, by the way?</p>
+                <h2>Feeding Through the Swedish Seasons</h2>
+                <p>Farms lie across a long country, from the plains of Skåne to small dairies in the north, and the length of the winter differs greatly. An animal feed supplements manufacturer in Stockholm's market should therefore ask where a farm is and how many months its animals are housed. A product plan for a southern grain farm cannot simply be copied to a northern holding that relies on grass alone.</p>
+                <p>A buyer in the capital may supply farms in several regions of the country. Long distances make correct first deliveries important. Pack size, weight per carton, frost limits and storage life ought to be agreed before a distributor sends goods to a farm shop several hundred kilometres north.</p>
+                <p>Selenium is a well-known subject here, because Swedish soils generally contain little of it. Commercial concentrates and minerals often include it already. Our supplements should not be bought on the assumption that they supply enough. Ask for the analysis of the exact product, then let a vet or feed adviser calculate the whole amount from every source.</p>
+                <p>Products from outside the EU have to pass a legal review. The importer verifies the feed category, the authorisation of every additive, the status of the establishment and the Swedish label. We do not say that our range is authorised in the Union. We deliver the composition and answer questions about raw materials and tests.</p>
+                <p>Sweden has a strong tradition of disease prevention. Clean housing, good air, quarantine for purchased animals and early veterinary contact keep the use of medicine low. Supplements can serve healthy animals during demanding periods. They are not an alternative to that work and should never be offered for treating an infection.</p>
+                <p>Cold stores need planning. Liquids may freeze in an unheated shed, while powders become damp when they are carried from the cold into a warm milk room. Leave packs closed until they have reached room temperature. Put new deliveries behind older stock, and check dates in October, before the housing season starts.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily ruminant minerals, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for feed changes and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks. Animal feed supplements bring most value when the reason, amount and end date have been written down by the person who feeds the animals.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Stockholm</h2>
-                <p>Species, head, silage analysis, and the thing somebody's noticed: an animal feed supplements supplier in Stockholm starts there. Importer and volume next.</p>
-                <p>Farm shops know their customers by the bun. Animal feed supplements sell better there with one honest line than with a lion.</p>
-                <p>Frost-free, dry, dated.</p>
-                <p>On the same cloth:</p>
+                <p>Write to us with the species, item, annual volume and importing company. An animal feed supplements supplier in Stockholm will also want to know the region and the months of housing.</p>
+                <p>Farm shops often have customers with only a few sheep or hens. Animal feed supplements for them need small packs and Swedish directions that state the grams per animal.</p>
+                <p>Order winter stock before road transport of liquids becomes difficult.</p>
+                <p>Choose by type of animal:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your own cup on the label: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Co-ops and shops can sell under their own name with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private label range</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Stockholm</h2>
-                <p>Every pack we send was made in India. If you need an animal feed supplements exporter in Stockholm, let the importer go through the composition before there's a price on the table.</p>
-                <p>Refill: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>By the way? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Goods leave India after testing and written approval of label and formula. If you need an animal feed supplements exporter in Stockholm, begin with one product and the list of data your importer requires.</p>
+                <p>What happens before loading is explained at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export to Sweden</a>.</p>
+                <p>Which season causes most trouble? <a href="../contact-us.php" title="Contact Us">Tell us about it</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and any sale in Sweden needs a responsible importer.</p>
                     </div>
                 </div>
 
@@ -279,17 +278,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Don't take that as given. The importer has to check category, additives and establishment for each item.</p>
+                        <p>This must not be assumed. The importer has to check category, additives and establishment for each item.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My cow's licking the wall. What does that mean?</span>
+                        <span>My cow licks the walls. What does that mean?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often salt or minerals are lacking, but not always. An animal feed supplements supplier in Stockholm should ask about the box, and a vet if it goes on.</p>
+                        <p>Often salt or minerals are lacking, but there are other causes. An animal feed supplements supplier in Stockholm should ask about the ration, and a vet should see her if it continues.</p>
                     </div>
                 </div>
 
@@ -299,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Stockholm with those.</p>
+                        <p>Species, item, volume and importer. Contact us as an animal feed supplements exporter in Stockholm with these details and the planned pack size.</p>
                     </div>
                 </div>
             </div>
@@ -317,7 +316,7 @@
       "name": "Do you have a plant in Sweden?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and any sale in Sweden needs a responsible importer."
       }
     },
     {
@@ -325,15 +324,15 @@
       "name": "Are your products authorised in the European Union?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Don't take that as given. The importer has to check category, additives and establishment for each item."
+        "text": "This must not be assumed. The importer has to check category, additives and establishment for each item."
       }
     },
     {
       "@type": "Question",
-      "name": "My cow's licking the wall. What does that mean?",
+      "name": "My cow licks the walls. What does that mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often salt or minerals are lacking, but not always. An animal feed supplements supplier in Stockholm should ask about the box, and a vet if it goes on."
+        "text": "Often salt or minerals are lacking, but there are other causes. An animal feed supplements supplier in Stockholm should ask about the ration, and a vet should see her if it continues."
       }
     },
     {
@@ -341,7 +340,7 @@
       "name": "What do you need for an offer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Stockholm with those."
+        "text": "Species, item, volume and importer. Contact us as an animal feed supplements exporter in Stockholm with these details and the planned pack size."
       }
     }
   ]
