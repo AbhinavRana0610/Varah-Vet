@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Australia</h1>
-                    <p class="vpro-product-subtitle">In the Town Where People Live Underground Because of the Heat, Children Go Through the Spoil Heaps After Every Shower of Rain With a Kitchen Sieve, and Now and Then Something Winks at Them, Green, Blue, a Bit of Fire</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Pasture, Hay and Grain Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Outside it's forty-seven degrees, in the kitchen, six metres down, twenty-four. If you need a bookshelf you get out the pick. One man had been widening his bathroom and paid for it with what he found in the wall. Most have found nothing for years. They call it tomorrow. For cattle, sheep, goat and dairy farms, stations, feed mills and importers that need a mineral mixture manufacturer in Australia, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Mineral needs differ sharply between Australia's northern cattle country and its southern sheep and dairy regions. Soil, season and grain feeding can all change what is missing. For cattle, sheep, goat and dairy farms, stations, feed mills and importers that need a mineral mixture manufacturer in Australia, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For native pasture, stubble, clover, hay, grain and silage</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A kitchen sieve, after rain</li>
+                            <li><i class="fas fa-check"></i> Custom blends can be discussed for regional needs</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Spoil Heap With a Sieve</h2>
-                    <p class="vpro-science-desc">It winked!</p>
+                    <h2 class="vpro-science-title">Find the Gap Before Filling It</h2>
+                    <p class="vpro-science-desc">Use tests and stock history together.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Spoil</h3>
-                                <p>Tonnes of dry feed. There's little in it.</p>
+                                <h3>Northern Rangeland</h3>
+                                <p>Low soil phosphorus can limit growth, fertility and milk during the wet season.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sieve</h3>
-                                <p>A test: blood, forage. Holds back what counts.</p>
+                                <h3>Southern Pasture</h3>
+                                <p>Magnesium, copper, cobalt or selenium may need attention in certain districts.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bit of Fire</h3>
-                                <p>Phosphorus and co. Grams, at the right time.</p>
+                                <h3>Grain Rations</h3>
+                                <p>Extra calcium is commonly required, because grain contains very little.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Rinse,<br>Sieve, Pick Out</h2>
+      <h2>Test, Feed<br>and Check Intake</h2>
       <p>
-        Tomorrow.
+        The amount eaten matters more than the amount supplied.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Rinse</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          Look at the season, soil and class of stock.
+          Use soil, forage or blood results that suit the question.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sieve</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Test, so you know what's really short.
+          Offer the calculated amount where all animals can reach it.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pick Out</h3>
+        <h3>Step 3: Check</h3>
         <p>
-          Give that, measured, when it's of use.
+          Compare weekly use with head numbers and correct the intake.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Has Anything Winked Yet?</h2>
-                <p>In the north there are millions of hectares where the soil's got under five parts of phosphorus. Cows there chew bones, break legs, calve every other year. And the mixture's put out in the dry season. A mineral mixture manufacturer in Australia's market shows the sieve: phosphorus pays in the wet, when they're growing and milking on green grass. In the dry it's protein. A blood test on young females at the end of the wet tells you if it's worth it.</p>
-                <p>In the south it's other glints: cobalt, selenium and copper on coastal sands and in high rainfall country, magnesium on lush winter pasture, calcium with grain feeding. For selenium and cobalt your vet has other means, they aren't main values of ours.</p>
-                <p>Ours has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. A general guide: 40 to 50 grams a day per adult beast, 20 to 25 for calves, sheep, goats. In the north a lick with more phosphorus and less calcium may be right, ask about a blend.</p>
-                <p>Wet-season troughs with a roof, and up on the rise, not in the creek.</p>
-                <p>Sheep: copper adds up. Bones away from the paddock, botulism, and a vaccine.</p>
-                <p>It winked! The uncle's underground, he's digging eleven rooms at the same time, with a drill. Down below there's a mountain of dust, in it sits the cow, that's the nephew in a brown jumper, he's been given a scoop of everything that came out. He's chewing on a shin bone, thoughtfully. Drill off, says the grandmother. She's got the sieve from the kitchen. It's rained this morning. They go over the heap on their knees, the girl, the vet, rinse, shake. There! As small as a lentil. That's it, says the vet, she's got the same thing on her sheet from the laboratory, that one's short, and only that, and now, while it's green. A spoon a day in the tub with the little roof. And the bone's got to go. The nephew gives it up unwillingly. An old digger had been sieving for fifty years, his whole life would fit in a matchbox, people said. A girl was sitting beside him after the rain, they weren't talking. She held up something, it was glass from a bottle, green, with the sun in it. She was beaming. He got out his magnifying glass. He looked at it for a long time, from all sides. That's the best I've seen here, he said. He gave her his matchbox for it.</p>
-                <p>On to grain: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's what's left in the sieve. Has it rained?</p>
+                <h2>Mineral Feeding by Region and Season</h2>
+                <p>Cattle on phosphorus-deficient country may chew bones, grow slowly and calve less often. The best response depends on timing. A mineral mixture manufacturer in Australia's market should explain that phosphorus usually gives the greatest benefit in the wet season, when cattle have enough protein and energy to use it. In the dry season, protein is often the first limit.</p>
+                <p>Blood testing young cattle near the end of the wet season can help show whether extra phosphorus is worthwhile. Soil maps and paddock history add useful evidence. A northern lick may need more phosphorus and less calcium than our standard product, so a custom blend should be considered with an animal nutrition adviser.</p>
+                <p>The listed values of our mixture are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. General guidance is 40 to 50 grams daily for adult cattle and 20 to 25 grams for calves, sheep and goats. These amounts must be compared with the full ration.</p>
+                <p>Southern areas can have other shortages. Coastal sands and high-rainfall pasture may be low in cobalt, selenium or copper. Our product does not list cobalt or selenium as main values, so it should not be sold as an answer to those deficiencies. A veterinarian can recommend tests and suitable boluses, injections or fertiliser.</p>
+                <p>Sheep must be protected from excess copper. Check the batch composition, other licks, concentrate and pasture history before use. Remove old bones and carcasses from grazing areas as well, because animals that chew them may develop botulism. Vaccination is an important protection in areas where that risk is known.</p>
+                <p>Covered troughs keep rain out and reduce waste. Put them where cattle visit regularly, but far enough from water to avoid crowding and mud. If use rises suddenly, check whether pasture has declined, salt has changed or another group has entered the paddock.</p>
+                <p>Grain-fed stock may also need <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, weak animals may need <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> after diagnosis, and milking cows can be planned with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture works best when it answers a tested shortage at the right time of year.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For native pasture, stubble, clover and grain</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Australia</h2>
-                <p>North or south, wet or dry, blood results, class of stock: a mineral mixture supplier in Australia shakes the sieve with that. Species, head.</p>
-                <p>Stations buy by the tonne, hobby farms by the bucket. Mineral mixture for both can be one formula with two bags.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>On the same heap:</p>
+                <p>Please tell us the region, season, species, head count and any test results. A mineral mixture supplier in Australia can then compare the standard formula with a possible custom blend.</p>
+                <p>Stations usually plan by the tonne, while smaller farms may prefer packs that can be carried by hand. Mineral mixture for both should reach the paddock dry and with the batch code still readable.</p>
+                <p>Use older stock first and keep bags off concrete.</p>
+                <p>Products to plan beside minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Stations might dig up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Mills and stations can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a regional blend of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Australia</h2>
-                <p>The importer will ask where the phosphorus comes from, rock or bone, for that decides about ruminant rules. If you need a mineral mixture exporter in Australia, get that from us in writing first of all.</p>
-                <p>Six metres down: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>A wink? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Import reviewers may ask whether phosphorus comes from rock or animal material, as this affects ruminant feeding rules. Companies that need a mineral mixture exporter in Australia should request this declaration from us at the start.</p>
+                <p>Further steps are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have soil or blood results? <a href="../contact-us.php" title="Contact Us">Share them</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

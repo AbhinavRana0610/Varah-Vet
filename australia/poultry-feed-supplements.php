@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Australia</h1>
-                    <p class="vpro-product-subtitle">Every House in the Bush Has a Second Door Made of Wire Mesh, It Squeaks and Then It Bangs, and From Every Room Somebody Calls Out at Once, Shut the Flyscreen</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Commercial and Small Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>The air's allowed in, the evening, the smell of rain. Not the blowies, not the moths, not Trevor's snake. There's a spring on it that's older than the children. Squeak, bang. If it doesn't bang everyone looks up. Someone's left it open, and a thousand are sitting on the butter already. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Australia, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Heat, free-range systems, grain quality and disease control all affect poultry performance. A supplement can support one part of the plan, provided the cause of the problem is understood. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Australia, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and backyards</li>
                             <li><i class="fas fa-check"></i> For wheat, sorghum, barley, canola, soya and sunflower meal</li>
                             <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, mites, heat, litter and water</li>
-                            <li><i class="fas fa-check"></i> Shut the flyscreen!</li>
+                            <li><i class="fas fa-check"></i> Feed and water formats for different systems</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Veranda With One Ear Open</h2>
-                    <p class="vpro-science-desc">Squeak. And?</p>
+                    <h2 class="vpro-science-title">Three Checks Before Adding a Product</h2>
+                    <p class="vpro-science-desc">Most answers can be found in the shed.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Mesh</h3>
-                                <p>Air in, birds and rats out. Two centimetres at most.</p>
+                                <h3>Feed</h3>
+                                <p>Look for damp grain, mould, insects, rodents and uneven particle size.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Spring</h3>
-                                <p>A habit. It shuts even if you're tired.</p>
+                                <h3>Water</h3>
+                                <p>Check flow, temperature, cleanliness and pressure at the last drinker.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Butter</h3>
-                                <p>Feed and water. That's what they're after.</p>
+                                <h3>Birds</h3>
+                                <p>Compare weight, droppings, egg quality and deaths with recent records.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Open,<br>Pass, Bang</h2>
+      <h2>Turn Records<br>Into Decisions</h2>
       <p>
-        Every time.
+        Change one thing at a time.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Open</h3>
+        <h3>Step 1: Record</h3>
         <p>
-          Enter only with clean boots and a reason.
+          Track intake, water, eggs, weight and losses every day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pass</h3>
+        <h3>Step 2: Investigate</h3>
         <p>
-          Go from young birds to old, never back.
+          Test feed or birds when a figure moves outside its normal range.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Bang</h3>
+        <h3>Step 3: Respond</h3>
         <p>
-          Shut door, lid and valve behind you.
+          Correct the cause, then use a suitable item if it still has a purpose.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Did It Bang?</h2>
-                <p>Free range, twelve thousand hens, a dam with ducks on it beside them. A poultry feed supplements manufacturer in Australia's market listens for the bang. Bird flu's been there, in several states: treat surface water, no spilled feed outside, keep ducks off the range, a second pair of boots at every shed door, a line on the floor. Unusual deaths: the emergency hotline, straight away.</p>
-                <p>Rats and mice, in a plague year by the thousand, come through a gap like a thumb.</p>
-                <p>The feed bin's got a door too. The lid's open a hand's breadth, a storm, and wheat's sprouting on the wall. Sorghum with ergot, maize with aflatoxin after a dry hot summer. Moisture, a test, and for low values a binder against part of certain toxins, by the label.</p>
-                <p>With a finding there's something for gut, liver, shells, vitamins, for days. An antibiotic only by a vet, with withholding periods for eggs.</p>
-                <p>Heat: over thirty-five it's fans, cool water, no feed at noon. Coarse lime in the afternoon. Mites, worms on the range: test droppings.</p>
-                <p>Squeak. Everyone listens. Nothing. Who's left it open? The uncle. He's standing in the henhouse with a tray, he's brought scones for nineteen hens, behind him the door's wide open. Eleven ducks are walking in, one behind the other, then a rat in a dinner jacket, then Trevor's snake. Shut the flyscreen! shouts the grandmother from the kitchen, the girl from the loft, the vet from three kilometres away. Bang. Too late, one of the hens, that's the nephew in a feather hat, has already drunk from the same bowl as a duck. Out with the bowl. Out with the ducks. New boots, a line in chalk, the uncle has to jump over it. In the feed bin there's a lid that isn't fitting, there's green on the wall, so a handful to the laboratory. A little. For the nephew ten days of something for the liver. The uncle oils the hinge. No! says the grandmother. It's supposed to squeak. A mother had been shouting that sentence for thirty years, five children, she'd never once got to the end of it. When the last one had moved out the house was so quiet that she could hear the fridge. At Christmas they were all there. She was at the stove with her back to them. Squeak. She waited. Nobody'd shut it, they were hugging each other in the doorway, flies were coming in, it was forty degrees. She didn't say anything.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are ten days, the door's every time. Bang?</p>
+                <h2>Protecting Flocks in Heat, on Range and in Storage</h2>
+                <p>Free-range hens can meet wild birds, contaminated water and changing weather. A poultry feed supplements manufacturer in Australia's market should place biosecurity ahead of sales. Keep feed and drinking water where waterfowl cannot reach them, treat surface water and change footwear before entering sheds. Follow official housing orders and report unusual deaths without delay.</p>
+                <p>Grain can lose quality before it reaches the bird. Drought-stressed maize may contain aflatoxin, and sorghum can carry ergot in some seasons. Take samples from several points, test doubtful lots and keep silos dry. A binder may help against certain toxins at low levels when used as directed. It cannot make rejected grain acceptable or remove every type of toxin.</p>
+                <p>Summer heat reduces feed intake and may weaken shells. Air speed over the birds, cool water and feeding during cooler hours give the first protection. Coarse calcium later in the day supports overnight shell formation. Vitamins or electrolytes may be considered for a short hot period, with the full salt level of feed and water taken into account.</p>
+                <p>Gut problems have many causes, including parasites, bacteria, feed changes and wet litter. Droppings alone do not provide a diagnosis. A veterinarian may recommend a post-mortem, worm count or laboratory test. Gut and liver support can then be chosen for the recovery period instead of being used throughout the year.</p>
+                <p>Rodents and red mites also reduce performance. Seal holes, remove spilled feed and inspect cracks and perches after dark. During a mouse plague, protect feed stores and discard fouled material. These jobs are not exciting, yet they often return more than another additive in the water tank.</p>
+                <p>Any medicine must follow veterinary directions and withholding periods for eggs and meat. Supplement labels should remain nutritional and avoid treatment claims. The importer must confirm classification, ingredients and wording before products enter the market.</p>
+                <p>Test any new water product in a small container before it goes into the line. Some mixtures settle, foam or block filters, and hard water can make this worse. Flush the system before and after use, and never combine products unless the labels or your veterinarian allow it.</p>
+                <p>Young birds are covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acid support appears in <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> may suit layers where the label permits it. Poultry feed supplements should have a reason, a start date and a result that can be checked.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Australia</h2>
-                <p>Water source, wild ducks, bin lids, who goes in and out: a poultry feed supplements supplier in Australia listens for the spring. Age, number, eggs.</p>
-                <p>Mills could look at the customer's bin on delivery and send a photo. Poultry feed supplements can't dry a wet silo.</p>
-                <p>Dry, shut, no mice.</p>
-                <p>Behind the same door:</p>
+                <p>Send bird numbers, age, housing, main grain and the change you have noticed. A poultry feed supplements supplier in Australia can then discuss relevant options without guessing.</p>
+                <p>Mills need reliable mixing and flow, while farms may need products that dissolve completely. Poultry feed supplements should be tested in the actual equipment before wider use.</p>
+                <p>Store them away from rodents, moisture and shed heat.</p>
+                <p>Compare these poultry products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might hang up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Egg brands and mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Australia</h2>
-                <p>Clays and yeast walls as binders have to be cleared for import one by one. If you need a poultry feed supplements exporter in Australia, tell us which ones your mill's allowed to use.</p>
-                <p>On the veranda: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Squeak? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Each binder, enzyme and plant ingredient has its own source and purpose. If you need a poultry feed supplements exporter in Australia, send the importer our full composition and not only the brochure.</p>
+                <p>Shipping preparation is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>What do your flock records show? <a href="../contact-us.php" title="Contact Us">Discuss them with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,11 +285,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a binder allow me to use ergoty sorghum?</span>
+                        <span>Does a binder make ergot-affected sorghum safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A poultry feed supplements supplier in Australia should send you to a test and the legal limits.</p>
+                        <p>No. A poultry feed supplements supplier in Australia should direct you to testing and the legal limits.</p>
                     </div>
                 </div>
 
@@ -329,10 +330,10 @@
     },
     {
       "@type": "Question",
-      "name": "Does a binder allow me to use ergoty sorghum?",
+      "name": "Does a binder make ergot-affected sorghum safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A poultry feed supplements supplier in Australia should send you to a test and the legal limits."
+        "text": "No. A poultry feed supplements supplier in Australia should direct you to testing and the legal limits."
       }
     },
     {

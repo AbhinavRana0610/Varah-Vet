@@ -68,10 +68,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Australia</h1>
-                    <p class="vpro-product-subtitle">In the Dry Scrub There's a Bird That Heaps Up a Hill of Leaves and Sand as Big as a Car, and Every Day the Father Sticks His Beak in It, and if It Isn't Thirty-Three Degrees He Sets to Work</p>
+                    <p class="vpro-product-subtitle">Early Vitamin and Liver Support Beside a Complete Starter Feed</p>
 
                     <div class="vpro-product-features">
-                        <p>Too warm, so sand off, a tonne of it, with his feet. Too cool, on again. For eleven months a year. His tongue's more exact than what's hanging in your bathroom. She only comes by to lay an egg in it and tells him he's doing it wrong. The chicks dig themselves out and go, without saying thank you. For hatcheries, broiler growers, egg farms, backyard flocks and importers that need a chick feed manufacturer in Australia, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Newly hatched chicks depend on people for heat, water and feed. A small error on arrival can lead to uneven growth weeks later. For hatcheries, broiler growers, egg farms, backyard suppliers and importers that need a chick feed manufacturer in Australia, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India, for short use in clean drinking water.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For hatcheries, broiler houses, egg farms and backyards</li>
                             <li><i class="fas fa-check"></i> For broilers, layers and heritage breeds</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On a Hill of Sand With Your Beak In It</h2>
-                    <p class="vpro-science-desc">Thirty-three.</p>
+                    <h2 class="vpro-science-title">Read Chick Behaviour First</h2>
+                    <p class="vpro-science-desc">It shows whether the brooder is right.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Beak</h3>
-                                <p>A thermometer, down where they are.</p>
+                                <h3>Crowded Together</h3>
+                                <p>The birds are probably cold or avoiding a draught.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sand</h3>
-                                <p>Heat, vents, litter. A little on, a little off.</p>
+                                <h3>Panting at the Edge</h3>
+                                <p>The area is too hot, or air is not moving well.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Eleven Months</h3>
-                                <p>Patience. With yours it's five weeks.</p>
+                                <h3>Evenly Spread</h3>
+                                <p>Chicks are comfortable and can find feed and water.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stick It In,<br>Taste, Scrape</h2>
+      <h2>Prepare, Place<br>and Check</h2>
       <p>
-        Every day.
+        The first day sets the pattern for the flock.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stick It In</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Measure at chick height, not at yours.
+          Warm the floor, flush water lines and spread starter on paper.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Taste</h3>
+        <h3>Step 2: Place</h3>
         <p>
-          Read it with their behaviour beside it.
+          Put chicks near feed and drinkers without delay.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Scrape</h3>
+        <h3>Step 3: Check</h3>
         <p>
-          Correct by small amounts, and often.
+          Feel their crops after 24 hours and correct any problem.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Did You Last Stick Your Beak In?</h2>
-                <p>The controller says thirty-three. It's hanging at two metres. A chick feed manufacturer in Australia's market gets down on its knees: in the litter thirty-one or so, at their backs thirty-two to thirty-three, then two or three less per week. In Tamworth in July it freezes at night and is seventeen at noon, that means scraping sand on and off all day long.</p>
-                <p>Look at them too. In a heap: cold. At the walls with wings out: hot. All on one side: draught. Spread out, busy, quietly chatting: he's done it right.</p>
-                <p>Pre-heat for a day, floor too. Water at one step, not hot from the pipe in summer, so flush. Starter on paper. After a day ninety-five in a hundred with full crops.</p>
-                <p>After a long haul vitamins in the water for some days, by the label. Then plain water. If they're dying a vet, a post-mortem, no guessing.</p>
-                <p>Backyard: buy vaccinated chicks, a brooder box with a lamp on a chain at one end only, so that they can choose. Bird flu: keep ducks and waterfowl away, use treated water, report deaths.</p>
-                <p>Thirty-three? asks the girl. The uncle's sitting on a heap of leaves as high as the shed. He's built it with an excavator. Somewhere inside there are nineteen yellow ones. He's got eleven thermometers, all of them are stuck in his hat. Up here it's twenty-six, he reports, lovely! Peep, it says from inside, quite hoarse. The grandmother kneels down and sticks in her nose. Forty-one, she says. How do you know that? She sneezes. Off with a layer. Now thirty-six. Another shovel. The vet's got a proper one, on a string, she lets it down to them. Thirty-three. Now don't move. In the evening it's cool, the uncle shovels some back on. At night, off, on. In the water they've got something for four mornings, for the lorry ride. On the fifth day a leaf's moving, and a yellow head looks out, it's got sand on its beak. It walks past him. He'd been going to say something. A farmer had watched such a bird by his fence for nineteen years, always the same male, scraping. In the great drought it was too hot, he was scraping day and night, he was as thin as a stick. The farmer couldn't stand it. He drove out there each evening with a shovel, stopped ten metres away, and waited till the bird looked at him. Then it'd take one step to the side.</p>
-                <p>When they dig themselves out: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are for four mornings. Where's your thermometer hanging?</p>
+                <h2>The First Days in Shed and Backyard</h2>
+                <p>A temperature sensor hanging high in the shed does not tell you what a chick feels. A chick feed manufacturer in Australia's market should recommend measuring at bird height and on the litter surface. Around 32 to 33 degrees near the chicks is a common starting point, reduced gradually as they grow. Breed guides and behaviour should direct the final setting.</p>
+                <p>Inland regions can have freezing nights and warm afternoons, even in the same week. Heaters and fans need checking throughout the day. In summer, water sitting in exposed pipes may become too hot to drink. Flush the lines and feel the water at the drinker, not only at the tank.</p>
+                <p>Good access is more important than an expensive additive. Every chick should reach water and feed within a short walk. Paper under the drinkers, bright light and small piles of starter encourage early eating. After one day, at least 95 of 100 checked birds should have crops that are full and soft.</p>
+                <p>Water-soluble vitamins may help after long transport or another short period of stress. Mix a fresh amount each day and stop at the end of the labelled course. The starter already provides vitamins, so continuous extra use can create an excess. Return to clean, plain water afterwards.</p>
+                <p>Backyard keepers need simple guidance. Buy healthy chicks from a responsible source, use a secure heater and leave a cooler area in the brooder. A lamp must never be able to fall into dry litter. Children should wash their hands after touching birds, because healthy chicks can carry Salmonella.</p>
+                <p>High losses, swollen joints, bloody droppings or breathing trouble require veterinary help and often a laboratory test. Keep ducks and wild waterfowl away from chicks and use treated water where the supply is uncertain. Report unusual deaths quickly through the correct disease hotline.</p>
+                <p>Keep a card on the brooder or shed door for the first week. Note temperature at bird height, water use, crop checks, deaths and any product given. A sudden change in water use is often the earliest sign that something is wrong. The same card helps a veterinarian if losses rise, and it shows the next person on duty exactly when the vitamin course should finish. Small flocks benefit from this habit as much as large sheds do.</p>
+                <p>When birds leave the brooding stage, compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The early chick feed vitamins should remain a short support, with warmth, starter and clean water doing the main work.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Australia</h2>
-                <p>At what height do you measure, what's the lowest night? A chick feed supplier in Australia kneels down for that. Number, breed, trucking hours.</p>
-                <p>Produce stores sell chicks to beginners every spring. Chick feed vitamins could go in the bag with a thermometer.</p>
-                <p>Dry, dark, shut.</p>
-                <p>In the same mound:</p>
+                <p>We need the bird type, number, travel time and watering method. A chick feed supplier in Australia can then suggest sachets or larger packs that will be used while fresh.</p>
+                <p>Rural stores could include a one-page brooding guide with each sale. Chick feed vitamins are more useful when customers also understand heat, water and crop checks.</p>
+                <p>Reseal opened packs and keep them cool and dry.</p>
+                <p>For the next growth stage:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                 </div>
-                <p>Hatcheries might warm up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
+                <p>Hatcheries can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">starter products under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Australia</h2>
-                <p>Simple vitamin powders have shorter ingredient lists, and that helps with an import application. If you want a chick feed exporter in Australia, start with one of those.</p>
-                <p>Scrape, scrape: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Thirty-three? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A small sachet still needs a complete ingredient review. If you are looking for a chick feed exporter in Australia, provide the importer's permit questions before choosing the final pack.</p>
+                <p>The steps are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Expecting chicks soon? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

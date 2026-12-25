@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Australia</h1>
-                    <p class="vpro-product-subtitle">A Few Nights After the Full Moon in November the Whole Reef Lets Go at Once, Billions of Little Pink Balls Rise Up Like Snow Falling the Wrong Way, and the Rest of the Year It Looks Like Stone</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Cows and Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>They've got no eyes, no calendar, no telephone. The water's got to be warm enough, the moon right, the sun down. Then, as if somebody'd said now. Divers hang in the dark with their lamps off so as not to disturb it. One had been coming for three years, always a night too early. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Australia, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Seasonal calving puts many cows at risk within a few busy weeks. A clear list of older, high-producing and previously affected cows helps staff give attention where it is needed. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Australia, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Not a night too early</li>
+                            <li><i class="fas fa-check"></i> Two strengths, with sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under Water With Your Lamp Off</h2>
-                    <p class="vpro-science-desc">As if somebody'd said now.</p>
+                    <h2 class="vpro-science-title">Which Fresh Cows Need Attention?</h2>
+                    <p class="vpro-science-desc">Use age, history and behaviour together.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Full Moon</h3>
-                                <p>Springing cow. Three weeks to go, less calcium.</p>
+                                <h3>Watch Closely</h3>
+                                <p>Third-lactation cows and older, Jerseys, overweight cows and high producers.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Snow</h3>
-                                <p>She's calved and she's up. That's the night.</p>
+                                <h3>Act Early</h3>
+                                <p>A cold-eared, unsteady cow needs a prompt veterinary opinion.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stone</h3>
-                                <p>She's down and cold. Lamp on, ring the vet.</p>
+                                <h3>Do Not Drench</h3>
+                                <p>A cow lying flat or unable to swallow may inhale the liquid.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Count,<br>Wait, Give</h2>
+      <h2>A Calving Plan<br>Staff Can Follow</h2>
       <p>
-        Lamp off.
+        Put it on the dairy wall before the season begins.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Count</h3>
+        <h3>Step 1: Mark</h3>
         <p>
-          Know due dates, and who's at risk.
+          Give at-risk cows a visible tag or paint mark.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wait</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          Hold the bottle through the springer weeks.
+          See that each fresh cow stands, swallows, eats and drinks.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Give</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Dose once she's calved, again by the label.
+          Write the product, amount and time beside her number.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's the Moon Doing?</h2>
-                <p>In a seasonal herd two hundred calve in five weeks, and the calcium drench is hanging by the crush. In they go, the lot. A calcium liquid manufacturer in Australia's market would rather count: who's in her third lactation or beyond, who milks a lot, who's a Jersey, who's fat, who went down last year? The vet puts a paint mark on them.</p>
-                <p>The three weeks before that decide it. Off the clover and the effluent paddock, for there's potassium in it by the shovelful. Hay, a lead feed, magnesium, anionic salts with urine tests. Then the reef's ready.</p>
-                <p>On the night: calf's out, she's standing, she can swallow. One dose over the tongue, slowly. One more by the label. Injections under the skin are the vet's business.</p>
-                <p>Flat out, cold ears, S in the neck: nothing by mouth. Vet, a slow drip, prop her up, out of the wind.</p>
-                <p>Hens have a moon each evening, for then the shell's made. Coarse limestone or shell grit in the afternoon. The liquid in a hot spell with cracked eggs, for days, if hens are named on it.</p>
-                <p>In 100 ml Calcium Gold's got 6000 mg, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus and two herbs, Shatavari and Jivanti, which the importer has checked first.</p>
-                <p>Now! shouts the uncle, he's sitting in the water tank with a snorkel. It's Tuesday, it's noon. He's got eleven bottles tied round his tummy instead of lead. The cow, that's the aunt in a black and white sheet, looks in over the rim. Nothing's going up like snow. Out you come, says the grandmother. She's got the farm calendar with the moon on it, she draws a circle round a Friday. Till then it's hay. Lamp off, she says on Friday. They're sitting on hay bales in the dark, you can only hear chewing, and then you can't. The girl reaches for the vet's hand. Something slides. A sneeze. The aunt gets up. There, that was it, no one had said now. One bottle, slowly, to the line. At the next milking the second. The uncle whispers: can I put the light on? No. A woman had been diving there for forty years, always on that night, always with the same friend. When the friend couldn't manage the ladder any more she stayed up in the boat. The woman went down alone. Everything was pink, it was rising past her face, past her hand, up. She thought, now she's got it too. Above, the friend was leaning over the side in the moonlight, and it was coming up out of the dark towards her.</p>
-                <p>While the moon's growing: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's for one night. Is your lamp off?</p>
+                <h2>Prevention First, Oral Calcium Second</h2>
+                <p>Drenching every cow may feel like a safe routine, but it uses labour and product without addressing the reason for milk fever. A calcium liquid manufacturer in Australia's market should ask about transition feeding before discussing the number of drums. The three weeks before calving usually have more influence than one dose afterwards.</p>
+                <p>Clover, lucerne and paddocks treated with dairy effluent can supply high levels of calcium or potassium. Both can make it harder for a cow to adjust when milk begins. Suitable hay, a balanced lead feed and enough magnesium are the usual starting points. Diets with anionic salts need professional calculation and regular urine pH checks.</p>
+                <p>Once the calf is born, look at the cow before reaching for a bottle. A standing, alert animal that can swallow may be suitable for oral support if she belongs to a risk group. Give the liquid slowly and follow the label for any second dose. Pulling the head too high increases the danger of fluid entering the lungs.</p>
+                <p>A cow lying on her side with cold ears or a twisted neck needs emergency care. Keep her propped upright where possible, protect her from sun or wind and call a veterinarian. Do not pour anything into her mouth. Intravenous calcium also carries risk and should be given only by a trained person under veterinary direction.</p>
+                <p>Laying hens use calcium every day to form shells. Coarse limestone or shell grit offered later in the day is a sensible foundation. Heat lowers feed intake, so shells may become thin during summer even when the formula looks correct. A liquid product can be considered for a limited period if hens are listed on its label.</p>
+                <p>Calcium Gold provides 6000 mg calcium per 100 ml, and Calcium Xtrapower provides 3000 mg. Both contain vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer needs to check the herbal ingredients, classification and claims before either product is sold.</p>
+                <p>For the period before and after calving, compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Egg farms can read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Used for selected animals at the correct time, calcium liquid can be one useful part of a wider prevention plan.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Australia</h2>
-                <p>Springer paddock, potassium, lactation, breed: a calcium liquid supplier in Australia counts the nights with those. For hens age, grit, heat.</p>
-                <p>Vets already run transition programmes. Calcium liquid's one line in them, for marked cows.</p>
-                <p>Shaded, dark, shut.</p>
-                <p>On the same reef:</p>
+                <p>Please share the number of cows due, the calving months and last season's milk fever cases. A calcium liquid supplier in Australia can then discuss strength, pack size and likely quantity.</p>
+                <p>Vets and dealers can prepare a calving checklist with the product. Calcium liquid should be close to the crush, while the emergency phone number should be even easier to find.</p>
+                <p>Keep containers upright, closed and out of direct sun.</p>
+                <p>Products that support the same plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Clinics might light up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Clinics may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Australia</h2>
-                <p>Something for milk fever quickly counts there as a veterinary product, and then other rules apply. If you need a calcium liquid exporter in Australia, that question comes before the order.</p>
-                <p>In November: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Now? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquid products need leak tests, strong cartons and protection from heat during a long sea journey. Buyers seeking a calcium liquid exporter in Australia should agree on these details together with the import permit.</p>
+                <p>Read about packing on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>When does calving begin? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,27 +274,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, the marked ones. Put more effort into the three springer weeks, with your vet.</p>
+                        <p>Usually not. Select at-risk cows with your vet and put more effort into the three weeks before calving.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why's clover bad before calving?</span>
+                        <span>Why is clover unsuitable before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It brings plenty of calcium and potassium, and that slows down her own supply at calving.</p>
+                        <p>It can bring plenty of calcium and potassium, which makes it harder for the cow to release her own calcium at calving.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's flat out. Can I drench her?</span>
+                        <span>Can I drench a cow that is lying flat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, she'd inhale it. A calcium liquid supplier in Australia should tell you to call a vet.</p>
+                        <p>No, she could inhale it. A calcium liquid supplier in Australia should tell you to call a vet.</p>
                     </div>
                 </div>
 
@@ -323,23 +322,23 @@
       "name": "Should the whole herd be drenched?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, the marked ones. Put more effort into the three springer weeks, with your vet."
+        "text": "Usually not. Select at-risk cows with your vet and put more effort into the three weeks before calving."
       }
     },
     {
       "@type": "Question",
-      "name": "Why's clover bad before calving?",
+      "name": "Why is clover unsuitable before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It brings plenty of calcium and potassium, and that slows down her own supply at calving."
+        "text": "It can bring plenty of calcium and potassium, which makes it harder for the cow to release her own calcium at calving."
       }
     },
     {
       "@type": "Question",
-      "name": "She's flat out. Can I drench her?",
+      "name": "Can I drench a cow that is lying flat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, she'd inhale it. A calcium liquid supplier in Australia should tell you to call a vet."
+        "text": "No, she could inhale it. A calcium liquid supplier in Australia should tell you to call a vet."
       }
     },
     {

@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Australia</h1>
-                    <p class="vpro-product-subtitle">When It's Dry at Home the Drover Takes the Cattle Out on the Long Paddock, the Grass Beside the Public Road, for a Thousand Kilometres, and the Law Says Exactly How Far They've Got to Walk Each Day</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Changing Feed Conditions</p>
 
                     <div class="vpro-product-features">
-                        <p>Not less, or they'd eat the next one's share. And more than that they won't manage. A horse, two dogs, a caravan with a kettle. Towards evening he strings an electric tape round them, they lie down, you can hear them chewing. He isn't in a hurry. He's got till it rains. For cattle, sheep, goat and dairy farms, feedlots, vets and importers that need a livestock feed supplement manufacturer in Australia, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Livestock may move from dry pasture to green pick, from stubble to a feedlot or from a paddock to a drought ration within a short time. Each change alters the rumen and calls for patience. For cattle, sheep, goat and dairy farms, feedlots, vets and importers that need a livestock feed supplement manufacturer in Australia, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For beef herds, sheep, goats, dairies, feedlots, calves and lambs</li>
                             <li><i class="fas fa-check"></i> For native pasture, stubble, clover, lucerne, hay, grain and silage</li>
                             <li><i class="fas fa-check"></i> For drought feeding, the break, weaning, feedlot entry and transport</li>
-                            <li><i class="fas fa-check"></i> Ten kilometres. Not fifteen</li>
+                            <li><i class="fas fa-check"></i> Used alongside gradual feed changes</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Road on a Quiet Horse</h2>
-                    <p class="vpro-science-desc">Till it rains.</p>
+                    <h2 class="vpro-science-title">Common Changes, Common Risks</h2>
+                    <p class="vpro-science-desc">Know the danger before the gate opens.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Ten Kilometres</h3>
-                                <p>A step a day. That much and no more.</p>
+                                <h3>Dry Feed to Green Pasture</h3>
+                                <p>Loose dung, bloat and pulpy kidney become greater concerns.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tape at Night</h3>
-                                <p>Rest. In that time the rumen catches up.</p>
+                                <h3>Pasture to Grain</h3>
+                                <p>Acidosis can develop when hungry animals eat starch too quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Kettle</h3>
-                                <p>Patience. It's part of the gear.</p>
+                                <h3>Weaning and Transport</h3>
+                                <p>Young stock lose intake and pick up infections more easily.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Walk,<br>Rest, Look Back</h2>
+      <h2>Introduce Feed<br>in Safe Stages</h2>
       <p>
-        No hurry.
+        Rushing saves no time if animals fall sick.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Walk</h3>
+        <h3>Step 1: Start Small</h3>
         <p>
-          Raise the new feed at a steady pace.
+          Give a low amount to every animal, with roughage available.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Rest</h3>
+        <h3>Step 2: Step Up</h3>
         <p>
-          Hold it for some days, then go on.
+          Raise the ration every two or three days while watching intake.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look Back</h3>
+        <h3>Step 3: Hold</h3>
         <p>
-          Count who's fallen behind, and why.
+          Stay at the same level if dung softens or animals leave feed.
         </p>
       </div>
     </div>
@@ -198,13 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Far Did You Go Today?</h2>
-                <p>The truck's brought barley, the ewes are hungry, somebody opens the chute. Fifty kilometres in one day. A livestock feed supplement manufacturer in Australia's market knows how that paddock looks on the third morning. Fifty grams a head, then a hundred, up every second or third day over two to three weeks, hay always there. From trail to feeders only once they're used to it. Salt and one per cent lime with it, for there's hardly any calcium in grain.</p>
-                <p>Other roads: after the break on to green pick, bloat and scours, so roughage first, and a vaccine against pulpy kidney. On to lucerne or clover in September, not hungry and not wet. Stubble with a heap of spilled grain in one corner: go and look first. Weaners: hay, yards, quiet for a week, and somebody who walks among them.</p>
-                <p>By the way there are yeast, enzymes, herbs, by the label, as a walking stick. For a mild bloat 100 ml from a bottle, on advice. Blown up tight and going down: a vet, now.</p>
-                <p>With sheep add up the copper. Horses no, camels no, alpacas no.</p>
-                <p>Till it rains, says the grandmother. She's sitting on a donkey, that's the ironing board, with a kettle. In front of her twenty head are ambling along the garden fence, one of them's the nephew in a brown jumper. The uncle's coming from behind on a moped. Faster! At this rate we'll be there in autumn! He's got a trailer full of barley, eleven sacks, he's tipping them out in front of their noses. The nephew's got his head in it, he's never been so happy. That lasts an hour. Then he's lying beside the road with his eyes turned inwards, and cars are stopping. The vet's got a tube and a small bottle, that was close. Ten, says the grandmother, and she draws a line across the path with chalk. Not eleven. Hay. A handful of barley. Tape round. Sleep. The next line. From the third to the seventh one the girl puts a pinch of something in it from the tin. An old drover had been out on the road for eleven months, he'd long been able to go home, it had rained in March. His daughter drove four hours to look for him. He was sitting by the kettle. The cattle are fine, she said, you can stop now. He nodded. He looked at the dogs. I wanted to ask you, he said. Have you ever seen it slowly?</p>
-                <p>Every ten: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement goes from line three to seven. Where's your chalk?</p>
+                <h2>Managing the Rumen in Australian Systems</h2>
+                <p>Drought feeding is often started under pressure, with hungry animals and a truckload of grain ready to use. That is when mistakes happen. A livestock feed supplement manufacturer in Australia's market should put the feeding schedule ahead of the product. Sheep may begin with about 50 grams of barley a head and increase over two to three weeks, with hay and suitable limestone in the ration.</p>
+                <p>Grain has little calcium, so long feeding periods need a mineral correction. Salt may also be required, but water quality has to be checked first. Self-feeders should be opened only after animals are fully adjusted. Shy feeders need a separate group, because an average intake can hide both starving and overfed stock.</p>
+                <p>Fresh pasture brings a different set of risks. Hungry cattle can bloat on wet clover or lucerne. Fill them with roughage, limit the first grazing period and observe them closely. A 100 ml bloat product may support a mild case when a veterinarian advises it. Severe swelling with breathing difficulty is an emergency and cannot wait.</p>
+                <p>Vaccination against clostridial diseases should be current before stock enter rich feed. Pulpy kidney can kill strong lambs and calves with little warning. Your veterinarian can advise on timing and boosters for the area. No herb, yeast or enzyme takes the place of that protection.</p>
+                <p>Weaners settle better with quality hay, quiet handling and regular contact with people. Yard training for several days can teach them to eat from troughs and accept movement. Stress support may be offered for a short time where the label allows it. Coughing, fever or eye infection needs its own diagnosis.</p>
+                <p>Check every product before giving it to sheep, since they are sensitive to copper. Our range should not be used for horses, camels or alpacas unless a particular label clearly names them. Mixed properties need separate storage and written feeding instructions.</p>
+                <p>Regular minerals can be found under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery products under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking-cow items under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is most helpful when it supports a planned change and stops once animals have settled.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, sheep and goats</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -222,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Australia</h2>
-                <p>What are they on, what are they going on to, how many days? A livestock feed supplement supplier in Australia draws the lines with that. Weight, head.</p>
-                <p>Feedlots inducting mixed mobs could give them hay and quiet for the first two days. A livestock feed supplement comes on day three.</p>
-                <p>Dry, yeast cool.</p>
-                <p>On the same road:</p>
+                <p>Tell us the current feed, the next feed, animal weights and days available. A livestock feed supplement supplier in Australia can judge whether a product belongs in that change at all.</p>
+                <p>Feedlots may need bulk formats, while small farms usually want measured packs. Each livestock feed supplement should come with directions that suit the people using it.</p>
+                <p>Keep powders dry and live yeast within its labelled temperature.</p>
+                <p>Products for mixed livestock farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -234,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might drove <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed mills can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own livestock line</a>.</p>
             </div>
         </div>
     </section>
@@ -245,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Australia</h2>
-                <p>Live yeast's a living thing, and biosecurity's got questions about those: which strain, how it's made. If you need a livestock feed supplement exporter in Australia, let the importer put those first.</p>
-                <p>Another ten: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>No hurry? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast, enzymes and herbs may each raise biosecurity questions. If you need a livestock feed supplement exporter in Australia, ask your importer to check the exact strain, source and process.</p>
+                <p>Preparation is covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Is a feed change coming? <a href="../contact-us.php" title="Contact Us">Share the plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -283,11 +284,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Will it save me the slow start?</span>
+                        <span>Can a supplement replace slow adaptation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in Australia hands you a walking stick, not a moped.</p>
+                        <p>No. A livestock feed supplement supplier in Australia should still tell you to raise grain gradually.</p>
                     </div>
                 </div>
 
@@ -328,10 +329,10 @@
     },
     {
       "@type": "Question",
-      "name": "Will it save me the slow start?",
+      "name": "Can a supplement replace slow adaptation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in Australia hands you a walking stick, not a moped."
+        "text": "No. A livestock feed supplement supplier in Australia should still tell you to raise grain gradually."
       }
     },
     {

@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Australia</h1>
-                    <p class="vpro-product-subtitle">In Backyard Cricket Over the Fence Is Six and Out, the Dog Counts as a Fielder, and the Most Important Rule of All Is, You Can't Get Out First Ball</p>
+                    <p class="vpro-product-subtitle">Nutritional Support for Broilers and Separate Herbal Support for Calves</p>
 
                     <div class="vpro-product-features">
-                        <p>The wicket's the rubbish bin. Bowling's done by an uncle who used to be good. In comes the smallest, the bat's bigger than she is, she swings, clang, the bin. Everyone looks somewhere else. Didn't see a thing. Again. The second ball she hits, right through grandmother's hydrangeas. For calf rearers, broiler growers, vets, dealers and importers that need a growth promoter supplements manufacturer in Australia, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>In Australia the words growth promoter often make people think of hormone implants for cattle. Our products are different. For calf rearers, broiler growers, vets, feed mills and importers that need a growth promoter supplements manufacturer in Australia, VARAH HEALTHCARE offers a nutrient liquid for poultry and the herbal product Calf Expert for calves, with no antibiotics or hormones listed in either formula.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Not out first ball</li>
+                            <li><i class="fas fa-check"></i> Suitable product name confirmed by the importer</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Bin With Too Big a Bat</h2>
-                    <p class="vpro-science-desc">Didn't see a thing.</p>
+                    <h2 class="vpro-science-title">Keep the Two Products Separate</h2>
+                    <p class="vpro-science-desc">Species and label decide which one applies.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The First Ball</h3>
-                                <p>Birth, cold, thirst. Give them a second chance.</p>
+                                <h3>Poultry Liquid</h3>
+                                <p>Contains soya protein hydrolysate, amino acids and vitamins for birds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hydrangeas</h3>
-                                <p>The first real hit. Starter, jumping about.</p>
+                                <h3>Calf Expert</h3>
+                                <p>Contains herbs, vitamins and minerals for calves, in 500 ml and 1 litre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dog</h3>
-                                <p>A supplement. It helps, it doesn't bat.</p>
+                                <h3>Not Included</h3>
+                                <p>Neither is offered here for lambs, kids, piglets or foals.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bowl Gently,<br>Again, Cheer</h2>
+      <h2>Rear With<br>Measured Targets</h2>
       <p>
-        From closer up.
+        Healthy growth is easier to manage when it is recorded.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bowl Gently</h3>
+        <h3>Step 1: Protect</h3>
         <p>
-          Make the first days as easy as you can.
+          Give early colostrum or correct brooding and a clean environment.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Again</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Give weak ones warmth, milk and time.
+          Provide enough milk, starter, water and space for every animal.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cheer</h3>
+        <h3>Step 3: Measure</h3>
         <p>
-          Raise feed as they show they can.
+          Weigh regularly and investigate those that fall behind.
         </p>
       </div>
     </div>
@@ -198,16 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Out First Ball at Yours?</h2>
-                <p>Out of a hundred calves reared by the bucket some farms lose two, some eleven. A growth promoter supplements manufacturer in Australia's market looks at the first ball. Picked up from the paddock twice a day and not once. Four litres of good first milk within hours, checked with a refractometer, by tube if somebody's learned to. Navel dipped. Dry shavings, no draught at their level, room.</p>
-                <p>Then again: scours isn't out. Electrolytes between milk feeds, keep the milk going, a vet if it's got a temperature or won't stand.</p>
-                <p>Then cheer: six litres, eight, starter and water from day three, weaned by what it eats, about a kilo and a half a day.</p>
-                <p>Broilers in week one: warmth, water, crops. After that slow down a bit with darkness, for legs and hearts.</p>
-                <p>The dog in the outfield: for poultry a nutrient liquid with soya protein hydrolysate, amino acids, vitamins, for some days, by the label. For calves Calf Expert with herbs, vitamins, minerals, 500 ml and 1 litre.</p>
-                <p>In neither one's an antibiotic listed, nor a hormone. The name growth promoter means something else there, implants, above all, so the importer looks for another.</p>
-                <p>Lambs, kids, piglets, foals: no.</p>
-                <p>Didn't see a thing! In the yard the rubbish bin's standing in front of the shed. The calf, that's the nephew in a brown jumper, he's one day old, has got a bat, that's the broom. The uncle's bowling. He takes a run-up from the road, eleven metres, and flings everything at him: oats, tonic, a pep talk. Clang. Out! he shouts, arms in the air. No, says the whole family. First ball. The grandmother takes over the bowling. She stands two metres in front of him and rolls it. Warm milk. He stops it with his nose. Another. The girl puts dry shavings on the crease. In the second week he's got scours, clang, nobody's looking, salts in water, milk goes on, the vet's popped in. For twelve days there's a cap of something from the small bottle in it, that's the dog, he's keen. In week nine: tock. It goes through the hydrangeas, over the fence, into the starter. Six! He's running with his tail up. One Christmas an uncle had been sitting on the veranda, he'd lost his job in November, he'd only told his brother. He didn't want to play. In the end he took the bat, just so they'd leave him alone. Clang, first ball. There was a moment when nobody said anything. The littlest one was standing in the outfield with an ice cream, it was running down her arm. Again, she said.</p>
-                <p>In the outfield: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are the dog. Whose turn is it?</p>
+                <h2>Supporting Growth Without Unrealistic Claims</h2>
+                <p>No liquid can recover all the growth lost through poor colostrum, disease or an unsuitable starter. A growth promoter supplements manufacturer in Australia's market should say that before describing its product. Good rearing creates the result, and nutritional support has a smaller role at selected times.</p>
+                <p>Calves should be collected from the calving paddock at least twice a day where that system is used. About four litres of clean, high-quality colostrum within the first hours gives a strong start. A refractometer helps staff choose the best milk. Navel care, dry bedding and separate equipment for sick calves reduce early losses.</p>
+                <p>Scouring calves need fluids and electrolytes quickly. Milk is generally continued as separate feeds, although a weak calf or one with fever must be examined. Calf Expert should not be used in place of rehydration or treatment. Once the calf is stable, a veterinarian can advise whether nutritional support is worthwhile.</p>
+                <p>Weaning should follow starter intake, not age alone. Many programmes wait until a calf eats around one to one and a half kilos a day for several days. Fresh water and clean starter from the first week prepare the rumen for that change. Sudden weaning often shows on the scale within a few days.</p>
+                <p>Broilers rely on early warmth, full crops, dry litter and suitable lighting. The poultry liquid may add amino acids and vitamins during a short labelled period. Check the main feed first, because extra protein without a need can increase cost and litter moisture. Flush drinking lines when the course ends.</p>
+                <p>Naming requires care. Hormonal growth promotants form a regulated product group in Australia, and our liquids do not belong to it. The importer should confirm whether another product name would prevent confusion. Claims about faster growth also need suitable evidence.</p>
+                <p>Set a simple comparison before buying a large quantity. Weigh a small group at the start, feed all animals in the same way and use the product for one group only, following its label. Weigh both groups again on the same day. Health records, feed use and cost should be compared as well as weight, since a small difference may come from chance or from a better pen.</p>
+                <p>Growers can compare <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for different ages. After milk, calves may need <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements should always be judged by health records and weight, not by a promise on the pack.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -225,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Australia</h2>
-                <p>Losses up to weaning, colostrum checks, pick-ups a day: a growth promoter supplements supplier in Australia keeps the score. For birds first-week weights.</p>
-                <p>Calf rearers' groups could compare losses without names. Growth promoter supplements would be discussed after that, briefly.</p>
-                <p>Two shelves, cool.</p>
-                <p>In the same backyard:</p>
+                <p>Say clearly whether your enquiry concerns birds or calves. A growth promoter supplements supplier in Australia must provide a separate composition, label and quantity for each product.</p>
+                <p>Calf rearers can compare weaning weights, and broiler growers can use weekly samples. Growth promoter supplements are worth continuing only when the full cost and result make sense.</p>
+                <p>Keep the two liquids on different shelves with visible species labels.</p>
+                <p>Products by age and species:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -237,7 +236,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Under another name: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A locally suitable name can be prepared through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -248,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Australia</h2>
-                <p>If you need a growth promoter supplements exporter in Australia, expect questions about each herb in Calf Expert, whether it may enter and how it's been treated. The liquid for poultry has a shorter list.</p>
-                <p>Six and out: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Again? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The poultry liquid and Calf Expert need separate ingredient reviews. If you need a growth promoter supplements exporter in Australia, ask for both composition sheets and discuss the product name with your importer.</p>
+                <p>See the sequence under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Do you rear calves or poultry? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

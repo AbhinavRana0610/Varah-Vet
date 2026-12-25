@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Australia</h1>
-                    <p class="vpro-product-subtitle">The Teacher's Got Fourteen Pupils and None of Them Is in the Room, One's Sitting Six Hundred Kilometres Away on a Cattle Station, and at Nine O'Clock They All Say Good Morning One After Another Into the Crackle</p>
+                    <p class="vpro-product-subtitle">Support for Pasture-Based Herds Through Calving, Peak Milk and Summer Heat</p>
 
                     <div class="vpro-product-features">
-                        <p>The classroom's as big as a country. It used to be a radio with a pedal, you had to tread to be heard. Has everybody understood? Crackle. Tom's not answering. She knows that when it's raining at his place he's got the horse to bring in. Once a year they all meet, and then they're shy. For dairy farms, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Australia, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Most Australian dairy cows harvest a large part of their own feed from pasture, then receive grain or pellets at milking. The system is efficient, but fresh cows can fall behind when walking, heat and high milk demand arrive together. For dairy farms, co-ops, vets and importers that need a dairy cattle feed supplements manufacturer in Australia, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For pasture dairies, partial mixed rations, co-ops and cheese makers</li>
                             <li><i class="fas fa-check"></i> For ryegrass, clover, lucerne, silage, hay, grain in the bail</li>
                             <li><i class="fas fa-check"></i> For heat, transition, joining, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Good morning, one after another</li>
+                            <li><i class="fas fa-check"></i> Suitable for discussion with your herd nutritionist</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Desk in Front of Fourteen Crackles</h2>
-                    <p class="vpro-science-desc">Tom?</p>
+                    <h2 class="vpro-science-title">Where Fresh Cows Lose Ground</h2>
+                    <p class="vpro-science-desc">Check these areas before blaming the ration.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Roll Call</h3>
-                                <p>Every cow, every day. Collars, eyes, both.</p>
+                                <h3>Time</h3>
+                                <p>Long walks and long waits at the yard reduce grazing and resting time.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The One Not Answering</h3>
-                                <p>Off feed, off heat, off her feet. Go there.</p>
+                                <h3>Heat</h3>
+                                <p>Hot cows eat less. Shade, water and cooling protect intake better than any additive.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pedal</h3>
-                                <p>Your work. If you stop it goes quiet.</p>
+                                <h3>Transition</h3>
+                                <p>The three weeks before calving strongly influence health in the following two months.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Call,<br>Listen, Reply</h2>
+      <h2>Build Support<br>Around the Herd</h2>
       <p>
-        Has everybody understood?
+        Use records to decide which cows need help.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Call</h3>
+        <h3>Step 1: Identify</h3>
         <p>
-          Check intake, milk and cud at each milking.
+          List fresh, thin, lame and older cows that need closer attention.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Notice who's silent, and ask why.
+          Improve pasture allocation, water, lanes and grain feeding.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Reply</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Do something about that one, today.
+          Add a suitable product for a set period and check the response.
         </p>
       </div>
     </div>
@@ -192,14 +192,13 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Didn't Say Good Morning?</h2>
-                <p>Four hundred cows walk past in two hours, and on the screen there are figures for each. A dairy cattle feed supplements manufacturer in Australia's market would like to know who looks at them, for the one that isn't answering fell from thirty litres to nineteen on Tuesday.</p>
-                <p>Often it's the same three: just calved, lame from two kilometres of stony laneway, or too hot. So shade and sprinklers on the yard, milking earlier in January, water at the exit, and lanes that somebody maintains.</p>
-                <p>Transition: twenty-one days on a lead feed, with hay, little potassium, anionic salts and urine tests, by the vet's plan. That does more than any drench.</p>
-                <p>Grain in the bail in two helpings, no more than about three to four kilos each, buffer by the nutritionist. Protected fat perhaps for the early weeks and the hot months, when it's been worked out. No litres promised.</p>
-                <p>Udder: spray, strip, culture, dry cow plan. Our udder item's a feed and says nothing about cells.</p>
-                <p>Good morning! The uncle's got a radio with a pedal, he's treading, he's teaching a class. Eleven cows, all present! he shouts, since eleven were there yesterday. Crackle. One by one, says the grandmother. Daisy? Moo. Betty? Moo. Tom? That's the nephew in a black and white sheet. Crackle. Tom? He'll be bringing in the horse, says the uncle. The girl's already got her boots on. She walks and walks, that's a long way, a flock of galahs flies over. There he's standing under the only tree with one leg up, in his hoof there's a stone as big as an egg, and he calved on Sunday. The vet takes it out. She smells his breath as well. For that he's getting a drink, and after that a ladle of something in the bail, morning and evening, eight weeks. On Friday it crackles. Moo, it says, a bit quietly. The whole class claps, over six hundred kilometres. One teacher had never seen one of her girls in five years, she'd only known the voice, a quiet one, always last. After she'd retired somebody rang the bell. A tall woman stood there with a baby on her arm, she didn't know what to say. She looked at her shoes. The teacher looked at her as well, she had no idea. Then she shut her eyes. Good morning, she said. Good morning, Miss, said the voice.</p>
-                <p>On the timetable: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Rumen: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are for the one who's just calved. Who's crackling?</p>
+                <h2>Practical Nutrition for Pasture Dairies</h2>
+                <p>A milk drop has many possible causes, and a new bag of powder is rarely the first answer. A dairy cattle feed supplements manufacturer in Australia's market should ask what changed. The herd may have moved to an older pasture, a water trough may be slow, or several cows may be lame from rough laneways. Milk meters, collars and a careful look at each cow help to separate a herd problem from an individual one.</p>
+                <p>Transition feeding deserves planning well before the first calf is due. A lead feed for about 21 days, suitable hay, adequate magnesium and limited potassium can reduce calcium trouble after calving. Anionic salts may be useful under advice, with urine tests to show whether the diet is having the desired effect. Rich clover or effluent-treated paddocks are often poor choices for this group.</p>
+                <p>Grain at milking should be raised in stages. Large single meals ferment quickly and can upset the rumen, particularly when pasture is young and low in fibre. Many herds keep each feed to roughly three or four kilos, although the correct limit depends on grain type, processing and the whole diet. Your nutritionist should set it and decide whether a buffer is needed.</p>
+                <p>Protected fat can supply energy without adding starch. It may suit selected herds in early lactation or during hot weather, but it needs to be balanced with fibre and protein. The importer must also check its origin against ruminant feeding rules. We do not promise higher milk yield or milk solids from any one product.</p>
+                <p>Mastitis control relies on teat condition, clean lanes, good milking routine and correct treatment after a milk culture. The udder product in our range is a nutritional item and not a medicine. In the same way, a uterine or breeding supplement cannot replace a veterinary check of cows that have discharge, fever or repeated failure to conceive.</p>
+                <p>Keep <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> in the daily ration where analysis supports it, and discuss <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows at risk around calving. Rumen products are listed with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Chosen by stage, dairy cattle feed supplements can support good management without making the feeding plan complicated.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to pasture and mixed-ration dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +216,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Australia</h2>
-                <p>Lead feed, walking distance, heat load, bail feeding: a dairy cattle feed supplements supplier in Australia calls the roll with that. Litres, solids.</p>
-                <p>Advisers with twenty farms hear where it's going quiet. Dairy cattle feed supplements should come out of their sums, not out of ours.</p>
-                <p>Cool, dry, shut.</p>
-                <p>In the same class:</p>
+                <p>Useful details include herd size, calving pattern, pasture type and grain fed per cow. With these, a dairy cattle feed supplements supplier in Australia can separate transition products from those meant for later lactation.</p>
+                <p>Advisers who work with several farms may ask for technical data first. Dairy cattle feed supplements should enter a ration only after their nutrients have been included in the calculation.</p>
+                <p>Keep liquids out of the sun and close powder bags after each use.</p>
+                <p>Other products dairies ask about:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +228,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might broadcast <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Co-ops can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +239,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Australia</h2>
-                <p>Fat for dairy cows has to come with papers about its origin, for ruminant feed rules there are strict. If you need a dairy cattle feed supplements exporter in Australia, let your importer ask us for that in writing.</p>
-                <p>Over and out: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Crackle? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Documents on ingredient origin are especially important for products intended for cows. If you need a dairy cattle feed supplements exporter in Australia, let your importer list the declarations required before samples are sent.</p>
+                <p>Read how we prepare goods for <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Planning for calving or summer? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
