@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Tallinn | Varah";
-  $description = "Looking for animal feed supplements in Tallinn? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Tallinn | Varah";
+  $description = "Animal feed supplements from India for Tallinn importers, feed mills, dairy, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
   $keyword = "Animal feed supplements manufacturer in Tallinn,Animal feed supplements supplier in Tallinn,Animal feed supplements exporter in Tallinn,Third party manufacturing of animal feed supplements in Tallinn,Private label animal feed supplements in Tallinn,Veterinary feed supplements Tallinn";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Tallinn - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Tallinn</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">On the Town Hall Square There's a Chemist's That's Been Open for Six Hundred Years, and in the Glass Case Lie the Things People Used to Swear By</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Tallinn, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Burnt bees, powdered hedgehog, a dried deer's part you don't ask about, snakeskin in wine. All of it neatly labelled, with a dose. People came from far away, and paid well, and some even got better, in spite of it. Next door they sell plasters and cough syrup these days. The same counter, the same scales. What's gone is the hedgehog. For importers, feed mills and farms that need an animal feed supplements manufacturer in Tallinn, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
+                            <li><i class="fas fa-check"></i> For dairies, sheep, goats, beef and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, category and entry checked by the importer</li>
+                            <li><i class="fas fa-check"></i> No powdered hedgehog</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">Between Glass Case and Till</h2>
+                    <p class="vpro-science-desc">What was that for?</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Tallinn starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>The Hedgehog</h3>
+                                <p>Belief. Dear, impressive, no figures.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>The Scales</h3>
+                                <p>Grams per head per day. Still in use.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>The Receipt Book</h3>
+                                <p>What was given, to whom, and did it help.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Question,<br>Weigh, Record</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Since 1422.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Question</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Ask of each jar what it's proven to do.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Dose by animal and weight, not by hope.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Write it down, and look back in a month.
         </p>
       </div>
     </div>
@@ -199,15 +198,20 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Tallinn need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Tallinn, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>For farms in Tallinn that need more than basic feed support, our <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> fill vitamin and mineral gaps, while our <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> keep cattle, goats and sheep productive through every season.</p>
+                <h2>What's in Your Glass Case?</h2>
+                <p>Every farm's got one. The powder from the fair, the oil grandfather gave, something in a brown bottle that was awfully dear. An animal feed supplements manufacturer in Tallinn's market asks of each: what's in it, how much, what's it supposed to do, how would you notice? If there's silence it may go in the museum.</p>
+                <p>What stays in the shop is dull and useful. Silage that's been tested. Water that runs in February. A mineral that goes with it, vitamins at the end of a barn winter, something for a change of feed. The soils here are poor in selenium in many places, a vet'll know the area.</p>
+                <p>Estonia belongs to the European Union, so the importer checks whether an item's a complementary feed, whether every additive's authorised for the species, whether the establishment has to be registered or listed, and what the border post demands. We give composition, specification, batch analysis. An EU authorisation isn't something we claim.</p>
+                <p>African swine fever, bird flu, bluetongue: report it. Vet.</p>
+                <p>Pigs, horses, dogs, hedgehogs: nothing from us.</p>
+                <p>Dust it off. The uncle's found his grandfather's chest, eleven jars, he's opened a chemist's in the shed. For the brown one: two pinches of burnt something. For the goat: that there, it smells important. The goat, that's the nephew with horns made of spoons, turns green. What was it? The uncle reads: HEDGEHOG, ANNO. The real hedgehog's sitting by the door and looks at him for a long time. Shut, says the grandmother. She hangs a sign on the door: stocktaking. The girl's got the scales. The vet takes out one jar at a time. What's this for? For strength. How much? Hm. Museum. This one? For sadness in cows. Museum. This one's got a number, a date, a weight, and a hole in the hay to match it, she's seen the test. That goes on the counter. A spoon of it, level, every day, and the girl writes that in the big book, with a column next to it: better? After four weeks there's a yes there. The ten others are standing in the window, lit from below. People come and pay for a look. A lady had been chemist there for forty years. An old farmer brought her an empty jar from 1911, he wanted the same again. It had always helped his father. She sniffed at it, for a long time. Peppermint, she said, and a lot of patience. The peppermint she had in stock.</p>
+                <p>On the counter: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements need a column that says better? What does it say in yours?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Tallinn</li>
+                    <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
+                    <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
+                    <li><i class="fas fa-check-circle"></i> Moisture-proof, tamper-evident packs</li>
+                    <li><i class="fas fa-check-circle"></i> New and existing formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Clear quotation and dispatch updates</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Tallinn</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Tallinn. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Tallinn means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>What are you giving at the moment, and why? An animal feed supplements supplier in Tallinn begins with a stocktaking. Species, head, silage test, importer.</p>
+                <p>Farm shops can do the same with their shelf. Animal feed supplements with figures on them stay, the hedgehog goes.</p>
+                <p>Dry, frost-free, labelled.</p>
+                <p>On the real counter:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Tallinn, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>With your own name over the door: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Tallinn</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Tallinn for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Tallinn keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>It's all made in India, with batch and date. If you need an animal feed supplements exporter in Tallinn, have the importer read our composition as strictly as a chemist would.</p>
+                <p>Across the square: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>What for? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Do you have a factory in Estonia?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Are they authorised in the European Union?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>We don't say so. The importer has to check category, additives and establishment, item by item.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How do I know if something's working?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Tallinn, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Tallinn, we plan every delivery so your stock reaches you on time.</p>
+                        <p>One change, one group to compare, four weeks, figures. An animal feed supplements supplier in Tallinn should want to see that.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>What do you need for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Tallinn, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Tallinn with those.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Do you have a factory in Estonia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Are they authorised in the European Union?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "We don't say so. The importer has to check category, additives and establishment, item by item."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How do I know if something's working?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Tallinn, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Tallinn, we plan every delivery so your stock reaches you on time."
+        "text": "One change, one group to compare, four weeks, figures. An animal feed supplements supplier in Tallinn should want to see that."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "What do you need for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Tallinn, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Tallinn with those."
       }
     }
   ]
