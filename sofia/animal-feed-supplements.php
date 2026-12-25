@@ -1,8 +1,7 @@
-<?php $page_title = "Animal Feed Supplements Manufacturer in Sofia | Varah";
-  $description = "Looking for animal feed supplements in Sofia? Varah Healthcare offers reliable third-party manufacturing, quality formulas and bulk supply.";
+<?php $page_title = "Animal Feed Supplements Supplier in Sofia | Varah";
+  $description = "Animal feed supplements from India for Sofia importers, feed mills, dairy, sheep, goat and poultry farms, made by Varah Healthcare to your order.";
   $keyword = "Animal feed supplements manufacturer in Sofia,Animal feed supplements supplier in Sofia,Animal feed supplements exporter in Sofia,Third party manufacturing of animal feed supplements in Sofia,Private label animal feed supplements in Sofia,Veterinary feed supplements Sofia";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/animal-feed-supplements.webp" alt="VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/animal-feed-supplements.webp" alt="Animal Feed Supplements Manufacturer in Sofia - VARAH animal feed supplement range for cattle and poultry" title="VARAH animal feed supplements" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/feed-supplements-packed.webp" alt="Packed feed supplements ready for dispatch" title="Feed supplements ready for dispatch" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Sofia</h1>
-                    <p class="vpro-product-subtitle">Enhancing Animal Health, Naturally</p>
+                    <p class="vpro-product-subtitle">Here a Nod Means No and a Shake of the Head Means Yes, Except When They Notice You're a Foreigner and Kindly Do It the Other Way Round</p>
 
                     <div class="vpro-product-features">
-                        <p>VARAH HEALTHCARE develops and produces high-quality feed supplements for dairy cattle, poultry, goats, pigs and aquaculture. As a leading animal feed supplements manufacturer in Sofia, we offer proven, practical formulations that solve the real problems faced on farms every day, backed by an ISO and GMP-certified facility and strict batch testing.</p>
+                        <p>Is there any soup left? The waiter shakes his head warmly, from side to side, like a contented horse. You get up to go. He's quite offended, he's already got a bowl in his hand. The next one's been abroad and nods. Does he mean yes? Does he mean no? After three days you ask everybody twice and wait for the soup. For importers, feed mills and farms that need an animal feed supplements manufacturer in Sofia, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Bone strength and growth</li>
-                            <li><i class="fas fa-check"></i> Improvement in milk yield</li>
-                            <li><i class="fas fa-check"></i> Resistance to illness and immunity</li>
-                            <li><i class="fas fa-check"></i> Health of the reproductive system</li>
+                            <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm pharmacies</li>
+                            <li><i class="fas fa-check"></i> For dairies, sheep, goats, buffalo, beef and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, category and entry checked by the importer</li>
+                            <li><i class="fas fa-check"></i> Ask twice, then wait for the soup</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -103,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">Every formulation follows a clear, documented path from your brief to finished, labelled stock, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">At the Counter, Shaking or Nodding</h2>
+                    <p class="vpro-science-desc">So is that a yes?</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with an animal feed supplements manufacturer in Sofia starts with a detailed discussion of your goals, target species, preferred dosage form and price positioning.</p>
+                                <h3>The Nod</h3>
+                                <p>What people say. Easily misread.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops or refines the formula to your specification and shares samples so you can check quality, stability and palatability before bulk production.</p>
+                                <h3>The Soup</h3>
+                                <p>What really arrives in the trough.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas move into production at our certified facility, with testing at every stage before finished stock is packed and labelled.</p>
+                                <h3>The Second Question</h3>
+                                <p>A test, a weight, a date.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Animal Feed Supplements</h2>
+      <h2>Ask,<br>Ask Again, Look</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Yes? Yes?
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Ask</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          How are they? Listen to the answer.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Ask Again</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          How many, how much, since when?
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Look</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Go and see it for yourself.
         </p>
       </div>
     </div>
@@ -199,15 +198,21 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Livestock and poultry farmers in Sofia need reliable nutrition to keep their animals healthy and productive. As a trusted animal feed supplements manufacturer in Sofia, VARAH HEALTHCARE helps brands meet this demand with ready formulas and custom development, so you can launch faster without investing in your own plant.</p>
-                <p>Many buyers in Sofia combine our range with targeted <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for vitamin and amino acid support, and with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> made for the daily needs of cattle, goats and sheep, so every animal on the farm gets complete care.</p>
+                <h2>Was That a Yes?</h2>
+                <p>Are they eating well? Shake, shake. Do they get minerals? Nod. An animal feed supplements manufacturer in Sofia's market doesn't go by heads. How many kilos of hay were put in, how many were left over? What does the forage test say? When was the sack opened?</p>
+                <p>Then it turns out for instance that the sheep do get a lick, though it's hanging where the rams stand. That the buffalo cow has got lots of straw and nothing with it. That the layers' feed was changed on Thursday. That's half the work, and it's got nothing to do with us yet.</p>
+                <p>If there's something lacking after all it's minerals as a rule, vitamins at the end of winter, something for a change of feed, some support for hens in July.</p>
+                <p>Bulgaria's in the European Union, so its rules apply. The importer finds out: is it a complementary feed or an additive, are all the additives authorised for that species, does the establishment have to be registered or listed, does it need a representative in the Union, a health certificate at the border post? We provide composition, specification, batch analysis. We don't say that anything's been authorised if it's not.</p>
+                <p>Sheep pox, goat plague, bluetongue, bird flu: vet, authority.</p>
+                <p>Pigs, horses, bees: nothing from us.</p>
+                <p>Ask twice. At the gate stands the uncle, he's supposed to say how the ewes are. Good? asks the vet. He shakes his head. Oh no! She runs, bag, thermometer, eleven steps at a time. The ewes are standing there chewing. What's wrong with them? Nothing, he says, I said yes. And have they got minerals? He nods. Good, then she can go home. Stop! calls the girl from the hayloft, that was a no! Now they're all standing there and shaking and nodding, the nephew's getting dizzy. No more heads, says the grandmother. She puts a stool down, a pair of scales, a sheet. How much is in the rack? He carries it over: that much. How much was left? That much. The sack? Unopened, there's a spider living on it. So, writes the vet: hay enough, minerals none, one spoonful each from today. Is that clear? The uncle takes hold of his head with both hands, so that it keeps still, and says: yes. A man from here went to the north to work, and to begin with he lost every argument. Do you want more? He'd shake his head, being polite and hungry. His landlady noticed after a week. From then on she just filled the plate and looked the other way.</p>
+                <p>Said out loud: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements come after the second question. Have you got a sheet?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Sofia</li>
+                    <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
+                    <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
+                    <li><i class="fas fa-check-circle"></i> Moisture-proof, tamper-evident packs</li>
+                    <li><i class="fas fa-check-circle"></i> New and existing formulas</li>
+                    <li><i class="fas fa-check-circle"></i> Clear quotation and dispatch updates</li>
                 </ul>
             </div>
         </div>
@@ -219,19 +224,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Sofia</h2>
-                <p>Beyond production, we keep ready stock of our most popular formulas for distributors, retailers, veterinary marketing companies and large farms across Sofia. We dispatch to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your animal feed supplements supplier in Sofia means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our ready range includes:</p>
+                <p>In writing, please. An animal feed supplements supplier in Sofia then won't mix up yes and no. Species, head, what's fed, what's left, importer.</p>
+                <p>Farm pharmacies hear the same question thirty times a day. Animal feed supplements should have the answer on the front of the pack.</p>
+                <p>Dry, off the ground, opened when needed.</p>
+                <p>On the same sheet:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible animal feed supplements supplier in Sofia, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>With a clear yes on the front: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -242,8 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Sofia</h2>
-                <p>Quality is what makes a product export-ready. Every ingredient is checked for purity before use, and each finished batch is tested for composition, stability and shelf life, with formulations developed using veterinary inputs. Through reliable shipping and logistics partners, we serve buyers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable animal feed supplements exporter in Sofia for overseas distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local animal breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced animal feed supplements exporter in Sofia keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Whatever carries our name was made in India. If you need an animal feed supplements exporter in Sofia, first have your importer tell you in words, and on paper, that the item may come in.</p>
+                <p>Head to one side: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Yes? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,61 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What types of animal feed supplements do you produce?</span>
+                        <span>Do you have a factory in the European Union?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins.</p>
+                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer third-party and private label production?</span>
+                        <span>Are your products authorised in the Union?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
+                        <p>Don't assume so. The importer has to check category, each additive and the establishment, item by item.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>What helps you to answer quickly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Sofia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Sofia, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Figures: hay, leftovers, head, dates. An animal feed supplements supplier in Sofia can do more with those than with well or badly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your products certified and safe for animals?</span>
+                        <span>Which item's the simplest?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>What is the shelf life of your supplements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply products for international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As an animal feed supplements exporter in Sofia, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Often one without herbs or animal ingredients. Contact us as an animal feed supplements exporter in Sofia for the list.</p>
                     </div>
                 </div>
             </div>
@@ -328,50 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What types of animal feed supplements do you produce?",
+      "name": "Do you have a factory in the European Union?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce supplements for dairy cattle, poultry, goats, sheep, pigs and aquaculture in powder and liquid forms, including mineral mixtures, calcium liquids, growth promoters and multivitamins."
+        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer third-party and private label production?",
+      "name": "Are your products authorised in the Union?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
+        "text": "Don't assume so. The importer has to check category, each additive and the establishment, item by item."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "What helps you to answer quickly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Sofia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable animal feed supplements supplier in Sofia, we plan every delivery so your stock reaches you on time."
+        "text": "Figures: hay, leftovers, head, dates. An animal feed supplements supplier in Sofia can do more with those than with well or badly."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your products certified and safe for animals?",
+      "name": "Which item's the simplest?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our products are made in an ISO and GMP-certified facility using tested raw materials. Each batch goes through quality checks, and all formulations are developed with veterinary guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the shelf life of your supplements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most of our supplements have a shelf life of 24 months from the date of production when stored in a cool, dry place away from direct sunlight."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply products for international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As an animal feed supplements exporter in Sofia, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Often one without herbs or animal ingredients. Contact us as an animal feed supplements exporter in Sofia for the list."
       }
     }
   ]

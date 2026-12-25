@@ -1,8 +1,7 @@
-<?php $page_title = "Calcium Liquid Manufacturer in Sofia | Varah";
-  $description = "Looking for calcium liquid in Sofia? Varah Healthcare manufactures fast-absorbing calcium for dairy animals and poultry, ready for your brand.";
+<?php $page_title = "Calcium Liquid Supplier in Sofia | Varah Healthcare";
+  $description = "Calcium liquid from India for Sofia dairies, egg farms, vets, pharmacies and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Sofia,Calcium Liquid supplier in Sofia,Calcium Liquid exporter in Sofia,Third party manufacturing of calcium liquid in Sofia,Private label calcium liquid in Sofia";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Sofia - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Sofia - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle" title="VARAH Chelated Calcium Xtrapower bottle" width="700" height="500" loading="lazy">
@@ -58,7 +57,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Sofia - VARAH Calcium Xtrapower 20 litre can thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/chelated-calcium-liquid.webp" alt="VARAH Chelated Calcium Xtrapower bottle thumbnail" width="700" height="500" loading="lazy">
@@ -75,22 +74,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Sofia</h1>
-                    <p class="vpro-product-subtitle">Fast-Absorbing Calcium for High-Yielding Animals</p>
+                    <p class="vpro-product-subtitle">On the Mountain Behind the City There's a River Made of Boulders as Big as Cars, It Doesn't Move, and Underneath You Can Hear Water</p>
 
                     <div class="vpro-product-features">
-                        <p>High-yielding cows and laying birds lose large amounts of calcium every day through milk and eggshells. VARAH HEALTHCARE develops liquid calcium that replaces it quickly. As a trusted calcium liquid manufacturer in Sofia, we produce standard and chelated calcium formulas with phosphorus, magnesium and vitamin D3 that support milk yield, strong bones and healthy calving.</p>
+                        <p>Take the bus to the last stop. Then it's lying there between the firs, grey, broad, two kilometres long: a river of stone. Rounded like loaves. Children jump from one to the next. If you lie flat on your stomach and put your ear into a gap there's a gurgling, down there, cold, quick. You don't see it. But on that water the whole lot once came down. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Sofia, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Helps prevent milk fever</li>
-                            <li><i class="fas fa-check"></i> Supports higher milk yield</li>
-                            <li><i class="fas fa-check"></i> Stronger bones and eggshells</li>
-                            <li><i class="fas fa-check"></i> Smoother calving and recovery</li>
+                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Put your ear to the gap</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -104,31 +103,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/calcium-liquid.webp" alt="VARAH Calcium Xtrapower 20 litre can" title="VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
+                    <img src="../images/calcium-liquid.webp" alt="Calcium Liquid Manufacturer in Sofia - VARAH Calcium Xtrapower 20 litre can" title="Calcium Liquid Manufacturer in Sofia - VARAH Calcium Xtrapower 20 litre can" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">On Your Stomach on the Boulders</h2>
+                    <p class="vpro-science-desc">Can you hear it?</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a calcium liquid manufacturer in Sofia starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Boulders</h3>
+                                <p>Bone. Tonnes of it, standing still.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Gurgling</h3>
+                                <p>Calcium in the blood. Little, and quick.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Dry Gap</h3>
+                                <p>Milk fever. Suddenly it's silent.</p>
                             </div>
                         </li>
                     </ul>
@@ -143,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Calcium Liquid</h2>
+      <h2>Jump,<br>Listen, Pour</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        Flat on your stomach.
       </p>
     </div>
 
@@ -159,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Jump</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Go from cow to cow before calving.
         </p>
       </div>
 
@@ -174,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Listen</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Feel ears, watch gait and appetite.
         </p>
       </div>
 
@@ -191,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Pour</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Top up those on the list, in time.
         </p>
       </div>
     </div>
@@ -205,16 +204,21 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Dairy and poultry farmers in Sofia rely on calcium support during peak lactation, calving and laying. As an experienced calcium liquid manufacturer in Sofia, VARAH HEALTHCARE helps veterinary brands and distributors launch effective calcium products quickly, without investing in their own plant.</p>
-                <p>Calcium demand rises sharply around calving and peak lactation, so we plan production in advance and keep popular pack sizes ready, helping you serve dairy and poultry customers on time.</p>
-                <p>Calcium works best with a balanced diet. Dairy farmers in Sofia often use this calcium formula along with our <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for higher milk yield and our <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for better bone and reproductive health.</p>
+                <h2>Is It Still Gurgling Down There?</h2>
+                <p>The stone's no use to her if nothing flows. A calcium liquid manufacturer in Sofia's market would like you to keep the water running, three weeks before: a dry-cow ration with no lucerne, not much potassium, magnesium in it, a middling condition, acidic salts if the nutritionist's planned it that way, and urine tested weekly.</p>
+                <p>Then listen, on the day and the two after. Cold ears, a stagger, leaves her feed: that's when it's getting quieter. For the ones on the vet's list, older cows, big milkers, repeat cases, there's a dose by mouth at calving and once more, by the label. She has to be standing, and swallowing by herself.</p>
+                <p>If she's lying there with her head on her side it's silent. Then only a vet and a slow drip.</p>
+                <p>Buffalo: rarely, and by a vet, as the label doesn't name them all.</p>
+                <p>Hens: complete feed, coarse limestone in the late afternoon, D3, light, cool water. The liquid just for some days in heat, if hens are on it.</p>
+                <p>In 100 ml Calcium Gold there are 6000 mg calcium, in Calcium Xtrapower 3000 mg, and D3, B12, phosphorus, Shatavari and Jivanti besides. Under Union rules the importer has to clear those two plants, the category, and what may be said about milk fever at all.</p>
+                <p>Listen. Behind the shed the uncle's got a heap of rocks, three metres high, he's proud of it. The nephew's lying on top with his ear to it. It's gone quiet, he says. Quiet's good, says the uncle. No, says the grandmother. The girl moves a stone aside: down there the hose has been kinked, for a day already. Unkink it. It's gurgling, but only a bit. That's the sixth one, says the vet, looking at the list, calved at three, she's still standing, look, though she's swaying. So a jug poured in, here, in this gap, slowly. And another at three this afternoon. Then lie down again and listen. Glug. Glugglug. He'd like to pour in the whole barrel, so as to have some in store. It runs off, says the girl, you can't store it, you've only got to not kink it. A geologist takes her students up there each autumn. She has them jump first, then sit, then lie down. No talking for five minutes. One of them wrote in his report: age ten thousand years, granite-like, rounded where it lies. And at the bottom, in pencil: it's humming something. She gave him full marks, and wrote next to it: yes.</p>
+                <p>To keep it running: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's two jugs in one gap. Who's got their ear to it?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Sofia</li>
+                    <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
+                    <li><i class="fas fa-check-circle"></i> Added Shatavari and Jivanti</li>
+                    <li><i class="fas fa-check-circle"></i> Range from 500 ml to 20 litres</li>
+                    <li><i class="fas fa-check-circle"></i> Made in certified units</li>
                 </ul>
             </div>
         </div>
@@ -226,17 +230,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Sofia</h2>
-                <p>We keep ready stock of our most popular calcium formulas for distributors, veterinary marketing companies, dairy cooperatives and poultry farms across Sofia. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your calcium liquid supplier in Sofia means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our calcium range works well alongside:</p>
+                <p>The list, the dry-cow ration, last year's cases: a calcium liquid supplier in Sofia lies down beside you with those. For hens cracks, age, grit.</p>
+                <p>A practice with twenty small herds needs half litres, an egg farm canisters. Calcium liquid ought to be ordered to match.</p>
+                <p>Above freezing, dark.</p>
+                <p>Along the stone river:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>Support milk yield, fertility and overall herd health.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>Better weight gain, egg production and immunity.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>Daily nutrition support for cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible calcium liquid supplier in Sofia, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Pharmacies might bottle <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,8 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Sofia</h2>
-                <p>Dairy and poultry producers in many countries face the same calcium-related losses: milk fever, weak bones and thin eggshells. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable calcium liquid exporter in Sofia for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced calcium liquid exporter in Sofia keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>For feeds that are meant to lower the risk of milk fever the Union has particular conditions. Let your importer read those first. If you need a calcium liquid exporter in Sofia, we'll send the composition for it.</p>
+                <p>Down to the last stop: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Glug? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,61 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which calcium liquid products do you produce?</span>
+                        <span>Can calcium be stored by giving more?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans.</p>
+                        <p>No. The body lets the surplus go. What counts is that she can draw on her own bones.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the benefit of chelated calcium?</span>
+                        <span>How soon do I have to act?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support.</p>
+                        <p>At the first swaying, within hours. If she's down call the vet immediately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>May the label mention milk fever?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Sofia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Sofia, we plan every delivery so your stock reaches you on time.</p>
+                        <p>Only under the Union's conditions. A calcium liquid supplier in Sofia should leave the wording to the importer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do you have both strengths?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>When should calcium liquid be given to dairy animals?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply calcium liquid to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a calcium liquid exporter in Sofia, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Yes, 6000 and 3000 mg per 100 ml. Contact us as a calcium liquid exporter in Sofia for the sheets.</p>
                     </div>
                 </div>
             </div>
@@ -333,50 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which calcium liquid products do you produce?",
+      "name": "Can calcium be stored by giving more?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce standard calcium liquids, chelated calcium and calcium with phosphorus, magnesium and vitamin D3, in pack sizes from small bottles to 20-litre cans."
+        "text": "No. The body lets the surplus go. What counts is that she can draw on her own bones."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the benefit of chelated calcium?",
+      "name": "How soon do I have to act?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chelated calcium is bound to amino acids, which improves absorption in the gut. It works well for high-yielding animals that need quick and reliable calcium support."
+        "text": "At the first swaying, within hours. If she's down call the vet immediately."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "May the label mention milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Sofia, covering major cities as well as rural areas, through trusted transport partners. Being a reliable calcium liquid supplier in Sofia, we plan every delivery so your stock reaches you on time."
+        "text": "Only under the Union's conditions. A calcium liquid supplier in Sofia should leave the wording to the importer."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do you have both strengths?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "When should calcium liquid be given to dairy animals?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is commonly given in late pregnancy, around calving and during peak lactation. Always follow the dosage on the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply calcium liquid to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a calcium liquid exporter in Sofia, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Yes, 6000 and 3000 mg per 100 ml. Contact us as a calcium liquid exporter in Sofia for the sheets."
       }
     }
   ]
