@@ -1,8 +1,7 @@
-<?php $page_title = "Poultry Feed Supplements Manufacturer in Taipei | Varah";
-  $description = "Looking for poultry feed supplements in Taipei? Varah Healthcare offers third-party manufacturing for better growth, egg output and immunity.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Taipei | Varah";
+  $description = "Poultry feed supplements from India for Taipei feed mills, layer and broiler farms, vets, traders and importers from Varah Healthcare: toxin and shell.";
   $keyword = "Poultry Feed Supplements manufacturer in Taipei,Poultry Feed Supplements supplier in Taipei,Poultry Feed Supplements exporter in Taipei,Third party manufacturing of poultry feed supplements in Taipei,Private label poultry feed supplements in Taipei";
   include('header.php'); ?>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
 
     <style>
@@ -43,7 +42,7 @@
                     <div class="vpro-gallery-main swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Taipei - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Taipei - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" class="vpro-zoom-trigger">
                             </div>
                             <div class="swiper-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry" title="VARAH Calcium and Phosphorus Supplement for poultry" width="700" height="500" loading="lazy">
@@ -55,7 +54,7 @@
                     <div class="vpro-gallery-thumbs swiper">
                         <div class="swiper-wrapper">
                             <div class="swiper-slide vpro-thumb-slide">
-                                <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
+                                <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Taipei - VARAH Vitamin Supplement liquid for poultry thumbnail" width="700" height="500" loading="lazy">
                             </div>
                             <div class="swiper-slide vpro-thumb-slide">
                                 <img src="../images/poultry-calcium-phosphorus-supplement.webp" alt="VARAH Calcium and Phosphorus Supplement for poultry thumbnail" width="700" height="500" loading="lazy">
@@ -69,22 +68,22 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Taipei</h1>
-                    <p class="vpro-product-subtitle">Healthier Flocks, Better Growth and Egg Production</p>
+                    <p class="vpro-product-subtitle">In Every Corner Shop a Pot of Eggs Simmers Beside the Till, Brown, With Cracks Like an Old Vase, Day and Night, All Year Round</p>
 
                     <div class="vpro-product-features">
-                        <p>Profitable poultry farming depends on fast, healthy growth and steady egg production. VARAH HEALTHCARE develops nutrition for broilers, layers and breeders at every stage. As a trusted poultry feed supplements manufacturer in Taipei, we produce vitamin, mineral, calcium and liver support formulas that help farmers improve weight gain, egg quality and flock immunity.</p>
+                        <p>Two o'clock in the morning. Neon light, a doorbell sings. A taxi driver, a nurse, a boy who can't sleep. Each fishes with the ladle: that one there, it's got the most cracks. For the shell gets tapped, all round, but not broken, or else it falls apart in the pot. Tea, soya, star anise go in through the cracks. The whole island eats millions of them, and behind each stands a hen. For feed mills, layer and broiler farms, vets, traders and importers that need a poultry feed supplements manufacturer in Taipei, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Faster weight gain and better FCR</li>
-                            <li><i class="fas fa-check"></i> Higher egg production and shell quality</li>
-                            <li><i class="fas fa-check"></i> Stronger immunity against common diseases</li>
-                            <li><i class="fas fa-check"></i> Better liver and kidney health</li>
+                            <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler and local chicken growers</li>
+                            <li><i class="fas fa-check"></i> For imported maize, soya, wheat bran, rice and by-products</li>
+                            <li><i class="fas fa-check"></i> For humidity, toxins, gut, liver, shells, heat and water</li>
+                            <li><i class="fas fa-check"></i> Tap it, don't smash it</li>
                         </ul>
                     </div>
 
                     <div class="vpro-action-buttons vwb-hero-actions">
                         <a href="../contact-us.php" class="vpro-btn vpro-primary-btn" title="Request Bulk Pricing"><i class="fas fa-paper-plane"></i><span>Request Bulk Pricing</span></a>
                         <a href="tel:+918475070000" class="vpro-btn vpro-secondary-btn" title="Call +91-8475070000"><i class="fas fa-phone"></i><span>+91-8475070000</span></a>
-                        <a href="../products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
+                        <a href="products.php" class="vpro-btn vpro-secondary-btn" title="Learn More"><i class="fas fa-circle-info"></i><span>Learn More</span></a>
                     </div>
                 </div>
             </div>
@@ -98,31 +97,31 @@
         <div class="vpro-container">
             <div class="vpro-science-content">
                 <div class="vpro-science-image">
-                    <img src="../images/poultry-feed-supplements.webp" alt="VARAH Vitamin Supplement liquid for poultry" title="VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
+                    <img src="../images/poultry-feed-supplements.webp" alt="Poultry Feed Supplements Manufacturer in Taipei - VARAH Vitamin Supplement liquid for poultry" title="Poultry Feed Supplements Manufacturer in Taipei - VARAH Vitamin Supplement liquid for poultry" width="700" height="500" loading="lazy">
                     <div class="vpro-science-badge">PRO</div>
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Our Third-Party Manufacturing Process Works</h2>
-                    <p class="vpro-science-desc">From the first discussion to finished, labelled stock, every formula follows a clear and documented path, so you always know where your order stands.</p>
+                    <h2 class="vpro-science-title">By the Pot, Two in the Morning</h2>
+                    <p class="vpro-science-desc">That one there.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Initial Consultation</h3>
-                                <p>Working with a poultry feed supplements manufacturer in Taipei starts with understanding your market, target species, feeding practices and price positioning.</p>
+                                <h3>The Tap</h3>
+                                <p>A light check. Every day, all round.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Formulation &amp; Sampling</h3>
-                                <p>Our team develops a new formula or improves your existing one, then shares samples so you can check performance, palatability and stability before bulk production.</p>
+                                <h3>The Crack</h3>
+                                <p>A sign. Something gets in there.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Production &amp; Testing</h3>
-                                <p>Approved formulas are produced at our ISO and GMP-certified facility, with nutritional and physical testing on every batch before packing.</p>
+                                <h3>The Broth</h3>
+                                <p>Feed and water. The egg turns out like it.</p>
                             </div>
                         </li>
                     </ul>
@@ -137,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>We Always Follow the Best<br>Practices in Poultry Feed Supplements</h2>
+      <h2>Tap,<br>Listen, Steep</h2>
       <p>
-        From sourcing premium ingredients to final delivery, we ensure quality and efficiency at every step.
+        All round.
       </p>
     </div>
 
@@ -153,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Select Natural Ingredients</h3>
+        <h3>Step 1: Tap</h3>
         <p>
-          We source high-quality, natural ingredients to ensure nutritional value and safety for livestock.
+          Test feed, water and eggs regularly.
         </p>
       </div>
 
@@ -168,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Process & Formulate</h3>
+        <h3>Step 2: Listen</h3>
         <p>
-          Using modern technology, we process ingredients into balanced, effective animal feed supplements.
+          Hear what's changed since last week.
         </p>
       </div>
 
@@ -185,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Quality Packaging & Delivery</h3>
+        <h3>Step 3: Steep</h3>
         <p>
-          Supplements are hygienically packed and delivered to ensure freshness and efficacy at the farm gate.
+          Give the right thing time, by label.
         </p>
       </div>
     </div>
@@ -199,16 +198,21 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Why Brands Choose VARAH</h2>
-                <p>Poultry farmers in Taipei need consistent nutrition to protect their flocks from heat stress, disease pressure and production drops. As an experienced poultry feed supplements manufacturer in Taipei, VARAH HEALTHCARE helps veterinary brands and distributors launch effective products quickly, without investing in their own plant.</p>
-                <p>Our poultry products are easy to give through drinking water or feed and come with clear dosage guidance for broilers, layers and breeders, helping farmers see results batch after batch.</p>
-                <p>Healthy flocks begin with healthy chicks. Along with this range, buyers in Taipei often choose our <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the brooding stage and our <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for better feed conversion.</p>
+                <h2>What's It Steeping In?</h2>
+                <p>An egg takes on whatever's round it. A poultry feed supplements manufacturer in Taipei's market reads backwards from it: thin shell, heat or lime. Pale yolk, feed or gut. Blood spots, vitamins or toxins. Watery white, age or ammonia. Smell, storage.</p>
+                <p>Then the broth. The maize has been on the water for weeks, and now it's lying in a silo at ninety per cent humidity: condensation under the lid, a grey crust, hot patches. Test for aflatoxin, zearalenone, DON. A binder's for part of certain ones in low amounts. Take the crust out, empty the silo, clean it, every few weeks.</p>
+                <p>Drinking water: out of a tank in the sun it's thirty-three degrees. Insulate it, flush it, filter it.</p>
+                <p>If a gap's been found there's something for liver, gut, shell, vitamins, salts in the heat, as the label says. First in one house, for comparison.</p>
+                <p>Residues in eggs are front-page news here. So nothing without a complete list of contents, and any drug only from a vet.</p>
+                <p>Avian flu, Newcastle: programme, nets, report.</p>
+                <p>Fish one out. In the shed there's a pot, the uncle's boiling eggs, he's got a hammer. For the cracks! Bang. That one was soup. Bang. Give me that, says the grandmother, and hands him a teaspoon. Tap, tap, turn, tap. It's quiet work. The girl sniffs at the pot: what's in there? Tea, he says. And? She fishes with the ladle: a grey crust, something fluffy, that's from the bin where the lid's always sweating. The eggs taste like it, says the vet, and the hens have been in it for two weeks. Everything out. Scrub. Fresh water, out of the shade. The lid gets a gap. For the ones in house two a bag's opened, for the liver, a spoonful in the feed, for ten days, after that it's shut again. And now steep. How long? asks the uncle, holding the ladle. Till it's right all the way in. The nephew falls asleep next to the pot. In the morning they peel one: a pattern like cracked ice, and no smell but tea. In one shop near a hospital a woman had bought two every night at half past three, for four months. Then one night she took only one. The boy on the till looked at the egg. He took the ladle and fished out the one with the most beautiful cracks, and put it in her bag. This one was left over, he said.</p>
+                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are ten days in the broth. What does it say when you tap?</p>
                 <ul class="vwb-benefits">
-                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified production facility</li>
-                    <li><i class="fas fa-check-circle"></i> Custom formulations and private label options</li>
-                    <li><i class="fas fa-check-circle"></i> Consistent batch quality backed by testing</li>
-                    <li><i class="fas fa-check-circle"></i> Flexible pack sizes for retail and bulk orders</li>
-                    <li><i class="fas fa-check-circle"></i> Timely dispatch to every part of Taipei</li>
+                    <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
+                    <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
+                    <li><i class="fas fa-check-circle"></i> Products for feed or water</li>
+                    <li><i class="fas fa-check-circle"></i> For farms, mills and dealers</li>
+                    <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                 </ul>
             </div>
         </div>
@@ -220,17 +224,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Taipei</h2>
-                <p>We keep ready stock of our most popular poultry formulas for distributors, veterinary marketing companies, hatcheries and commercial farms across Taipei. Products are dispatched to major cities, towns and rural areas through trusted transport partners. Choosing VARAH as your poultry feed supplements supplier in Taipei means consistent quality, clear pricing and stock that reaches you on time.</p>
-                <p>Our poultry range works well alongside:</p>
+                <p>Bring an egg, so to speak: shell, yolk, white, smell. A poultry feed supplements supplier in Taipei reads the rest out of it. Age, number, silo, water temperature.</p>
+                <p>Mills could give each customer the lab figures of the maize. Poultry feed supplements would then need less advertising.</p>
+                <p>Dehumidified, below twenty-five degrees.</p>
+                <p>In the next pot:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>Early-stage nutrition for strong, healthy chicks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>Faster, healthier growth in livestock and poultry.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>Quick-absorbing calcium for high-yielding animals.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>Complete vitamin, mineral and amino acid support.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>Balanced minerals for bones and reproductive health.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>Complete nutrition support for livestock and poultry.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Need a product that is not listed? As a flexible poultry feed supplements supplier in Taipei, we can develop it for you, or offer it under your own brand through our <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplements">private label service</a>.</p>
+                <p>Mills might simmer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -241,8 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Taipei</h2>
-                <p>Poultry producers in many countries face the same challenges: heat stress, vitamin deficiencies and disease outbreaks. Every ingredient we use is checked for purity, and each finished batch is tested for composition, stability and shelf life, so our formulas meet the standards overseas buyers expect. Through reliable shipping and logistics partners, we serve customers across Asia, Africa, the Middle East and other regions. This makes VARAH a dependable poultry feed supplements exporter in Taipei for international distributors and brands.</p>
-                <p>We handle export-grade packaging, product documentation and labelling as per the rules of each destination market. Buyers can order from our standard range or request custom formulas suited to local breeds, feeding practices and climate conditions. Our team shares samples, specifications and certificates in advance, so approvals at your end move quickly. Whether you need a trial consignment or regular bulk shipments, partnering with an experienced poultry feed supplements exporter in Taipei keeps your supply chain simple. Learn more about our <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export services</a>.</p>
+                <p>Every additive in it has to be on a list, with a maximum, and the importer goes through that. If you need a poultry feed supplements exporter in Taipei, we send contents with units, not adjectives.</p>
+                <p>The doorbell sings: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Tap, tap? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,61 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which poultry feed supplements do you produce?</span>
+                        <span>The silo sweats. What can I do?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids.</p>
+                        <p>Ventilate the lid, insulate it, fill it less, empty and scrub it every few weeks, throw out any crust.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are these supplements given to birds?</span>
+                        <span>What does a pale yolk mean?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed.</p>
+                        <p>Often less pigment in the feed, sometimes a gut problem. Look at both.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which areas do you deliver to?</span>
+                        <span>How do you help with residue worries?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We dispatch across Taipei, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Taipei, we plan every delivery so your stock reaches you on time.</p>
+                        <p>With full contents and batch analysis. A poultry feed supplements supplier in Taipei must be able to put those on the table.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you offer private label production?</span>
+                        <span>Do ducks fall under your labels?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can these supplements be used with vaccines and medicines?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases.</p>
-                    </div>
-                </div>
-
-                <div class="vpro-faq-item">
-                    <div class="vpro-faq-question">
-                        <span>Can you supply poultry supplements to international buyers?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="vpro-faq-answer">
-                        <p>Yes. As a poultry feed supplements exporter in Taipei, we provide export-grade packaging and the documentation international buyers need.</p>
+                        <p>Only if they're named. Contact us as a poultry feed supplements exporter in Taipei and ask by item.</p>
                     </div>
                 </div>
             </div>
@@ -327,50 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which poultry feed supplements do you produce?",
+      "name": "The silo sweats. What can I do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We produce vitamin supplements, calcium and phosphorus liquids, liver tonics, growth promoters and acidifiers for broilers, layers and breeders, mostly as water-soluble liquids."
+        "text": "Ventilate the lid, insulate it, fill it less, empty and scrub it every few weeks, throw out any crust."
       }
     },
     {
       "@type": "Question",
-      "name": "How are these supplements given to birds?",
+      "name": "What does a pale yolk mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most of our poultry supplements are mixed in drinking water at the dose printed on the label. This makes it easy to treat the whole flock evenly without changing the feed."
+        "text": "Often less pigment in the feed, sometimes a gut problem. Look at both."
       }
     },
     {
       "@type": "Question",
-      "name": "Which areas do you deliver to?",
+      "name": "How do you help with residue worries?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We dispatch across Taipei, covering major cities as well as rural areas, through trusted transport partners. Being a reliable poultry feed supplements supplier in Taipei, we plan every delivery so your stock reaches you on time."
+        "text": "With full contents and batch analysis. A poultry feed supplements supplier in Taipei must be able to put those on the table."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you offer private label production?",
+      "name": "Do ducks fall under your labels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We offer both third-party production and private label services, including your own brand name, packaging design and pack sizes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can these supplements be used with vaccines and medicines?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In most cases, yes. Vitamin support is often given around vaccination to reduce stress. Always follow the label and consult a veterinarian for specific cases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you supply poultry supplements to international buyers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. As a poultry feed supplements exporter in Taipei, we provide export-grade packaging and the documentation international buyers need."
+        "text": "Only if they're named. Contact us as a poultry feed supplements exporter in Taipei and ask by item."
       }
     }
   ]
