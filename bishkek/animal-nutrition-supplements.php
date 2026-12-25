@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Bishkek | Varah";
-  $description = "Animal nutrition supplements from India for Bishkek vets, horse, sheep and cattle owners and importers from Varah Healthcare: iron, liver, energy.";
+  $description = "Animal nutrition supplements from India for Bishkek vets, veterinary shops, breeders and importers. Varah Healthcare offers iron, liver and energy items.";
   $keyword = "Animal Nutrition Supplements manufacturer in Bishkek,Animal Nutrition Supplements supplier in Bishkek,Animal Nutrition Supplements exporter in Bishkek,Third party manufacturing of animal nutrition supplements in Bishkek,Private label animal nutrition supplements in Bishkek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Bishkek</h1>
-                    <p class="vpro-product-subtitle">An Eagle on the Glove, Seven Kilos, No Small Talk</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for Recovery After Winter or Illness</p>
 
                     <div class="vpro-product-features">
-                        <p>The man with the eagle looks at her for a long time before he lets her fly. How is the feather lying, how is the eye, is she hungry or only cross? An hour of looking for a minute in the air. For vets, breeders, stables, farms and importers that need an animal nutrition supplements manufacturer in Bishkek, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Animals can lose condition after a hard winter, a heavy worm burden, difficult birth or a long move. Each cause needs its own answer, so examination comes before any tonic. For vets, veterinary shops, breeders and importers that need an animal nutrition supplements manufacturer in Bishkek, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support for livestock and poultry from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For vets, agrovets and horse owners</li>
-                            <li><i class="fas fa-check"></i> For horses, cattle, sheep and goats by label</li>
-                            <li><i class="fas fa-check"></i> For the return from pasture and the end of winter</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy, immunity</li>
+                            <li><i class="fas fa-check"></i> For veterinarians, veterinary shops and livestock breeders</li>
+                            <li><i class="fas fa-check"></i> For species named on each product label</li>
+                            <li><i class="fas fa-check"></i> For planned recovery after diagnosis</li>
+                            <li><i class="fas fa-check"></i> Iron, liver, vitamin, energy and immunity support</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Falconer's Look</h2>
-                    <p class="vpro-science-desc">From head to claw.</p>
+                    <h2 class="vpro-science-title">Early Signs of a Weak Animal</h2>
+                    <p class="vpro-science-desc">Check the whole animal and not only its weight.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Eye</h3>
-                                <p>Clear, dull or elsewhere?</p>
+                                <h3>Eyes and Gums</h3>
+                                <p>Pale membranes can point to blood loss, parasites or poor nutrition.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Coat</h3>
-                                <p>Lying flat or standing up?</p>
+                                <h3>Coat and Skin</h3>
+                                <p>A rough coat may follow hunger, worms, lice or a mineral shortage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Weight</h3>
-                                <p>In the hand, not by guess.</p>
+                                <h3>Body Condition</h3>
+                                <p>Feel the back and ribs by hand, because winter wool and hair hide thin animals.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Weigh, Release</h2>
+      <h2>Examine, Treat<br>and Restore Condition</h2>
       <p>
-        The glove stays on.
+        Follow this order in every recovery case.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Examine</h3>
         <p>
-          For longer than is polite.
+          Check temperature, teeth, feet, dung and appetite.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Weigh</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Tape measure around the girth.
+          Use medicine only as directed by the veterinarian.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Release</h3>
+        <h3>Step 3: Restore</h3>
         <p>
-          Only when she is ready.
+          Return to a full ration in steps, with support for a set period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>For Horses, Flocks and Herds at Altitude</h2>
-                <p>Horses here are transport, sport, milk and family pride, in changing order. An animal nutrition supplements manufacturer in Bishkek's market needs to be careful with such patients. Vitamins, iron, energy or liver support may help a horse which has got thin after illness or hard work, once a vet has looked at teeth, worms and blood. They don't turn an exhausted horse into a winner.</p>
-                <p>For kok-boru and long races preparation's done with training, water, salt and rest days. Whoever competes under rules should compare ingredients with the prohibited list. Afterwards walk her dry, blanket on, water in small amounts, no grain straight away.</p>
-                <p>Sheep coming off the summer pastures carry worms and ticks along with their fat. Treat as the vet advises, trim feet, sort out the old ones. Iron has its place after blood loss, on advice. Pay attention to copper with sheep.</p>
-                <p>In March the hay's grey and the animals are thin. That's hunger and not a lack of vitamins. First energy, that is good hay and some grain with slow steps, and then a supplement if there's something to supplement.</p>
-                <p>Foot-and-mouth disease, anthrax and echinococcosis are matters for the veterinary service. Don't open carcasses, don't give raw offal to dogs, and have the dogs wormed.</p>
-                <p>Practise the look. Bring a horse out into the yard, stand opposite each other, three people and the horse, and look for as long as it takes for a kettle to boil. Then turn away. Questions! Which ear was turned back? Was she resting a leg, and which one? How many ribs? Was there a nostril that was wet? The first says two ribs, the second none, the third has only been looking at the saddle, because it was new. Turn round again, look, kettle number two. This time you know what you'll be asked, and suddenly there's a tiny swelling above the fetlock that all three of you walked past in the morning. The old eagle man would shake his head and say nothing, which in his case is praise. Write down ear, leg, ribs, nose, eye, on the inside of the stable door, one line per week. If something needs to be given one day, you'll know what it's for, and even more important, you'll see if it's changed anything. The kettle's boiling. The horse has been looking at you as well, by the way. She's noticed that you're limping.</p>
-                <p>For healthy days there are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and, in the milking shed, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Stop animal nutrition supplements when the line on the door looks good again. Glove off.</p>
+                <h2>Recovery Feeding Through the Kyrgyz Seasons</h2>
+                <p>The two busiest periods for recovery products are the autumn return from pasture and the last weeks of winter. An animal nutrition supplements manufacturer in Bishkek's market should treat them as separate situations. Autumn cases often involve parasites, foot problems or injuries from travel. In March the usual cause is simpler, because animals have not received enough energy for several months.</p>
+                <p>Vitamins cannot correct hunger. Thin ewes or cows in late winter need better hay and a small amount of grain that rises slowly. A sudden large feed can make a weak animal seriously ill. Once intake is steady, a vitamin or liver product may support recovery if the diet has a known gap and the label includes that species.</p>
+                <p>Iron deserves the same care. It can support blood formation after losses caused by worms, ticks or injury, but it does not remove the parasite. A dung test helps the veterinarian choose an effective treatment and decide when it should be repeated. Healthy adult ruminants on normal forage rarely need extra iron, and too much can be harmful.</p>
+                <p>Late-pregnant ewes carrying twins are at particular risk when hay is poor. A ewe that stands apart, stops eating or appears blind may have pregnancy toxaemia or low calcium. She needs veterinary help the same day. The rest of the group should be checked at once, as their ration probably has the same weakness.</p>
+                <p>Working and sport animals also reach the clinic after illness or hard exercise. Products may be used for them only where the label names the species, and rest, water and veterinary examination come first. Owners who compete under formal rules should check every ingredient with the organiser before giving any supplement.</p>
+                <p>Anthrax, foot-and-mouth disease and echinococcosis belong with the veterinary authorities. Do not open the carcass of an animal that died suddenly, and never feed raw offal to dogs. Regular worming of dogs protects families as well as flocks. These measures are outside the role of any nutritional product and should not be delayed.</p>
+                <p>When animals are healthy again, routine needs can be met with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and, for cows in milk, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements should then be stopped. A finish date written on the treatment card prevents a short course from becoming a habit.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Bishkek</h2>
-                <p>Agrovets should tell an animal nutrition supplements supplier in Bishkek what's asked for in October and what in March. Those are two seasons with two different boxes.</p>
-                <p>Ask for contents, species, frost limits and class. Animal nutrition supplements in glass that freeze on the way over the pass are only good for a photograph.</p>
-                <p>For horses always mention discipline and rules.</p>
-                <p>Within calling distance:</p>
+                <p>Veterinary shops can describe what customers ask for in October and again in March. An animal nutrition supplements supplier in Bishkek can use the two lists to suggest a focused range for each season.</p>
+                <p>Ask for composition, species, directions and storage limits before choosing a format. Animal nutrition supplements in liquid form need frost protection on the road and in the shop.</p>
+                <p>Write the opening date on every bottle and discard stock that has separated.</p>
+                <p>Related products for healthy and recovering stock:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Agrovets can talk to us about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small range with their name</a>.</p>
+                <p>Clinics and shops can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small range under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Bishkek</h2>
-                <p>Let vet and importer check contents, species, class and claims. If you need an animal nutrition supplements exporter in Bishkek, state season, animal and what a vet found.</p>
-                <p>What comes then is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Which ear was it? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Your importer and veterinarian should review species, contents, class and claims together. If you need an animal nutrition supplements exporter in Bishkek, state the recovery stage you want to support.</p>
+                <p>The steps that follow are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Do you need composition details? <a href="../contact-us.php" title="Contact Us">Request them here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What should a horse get after hard exercise?</span>
+                        <span>How should a very thin animal be fed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Walk her cool, cover her, offer water in portions and hay, then grain later. Persistent distress needs a vet.</p>
+                        <p>Begin with small, frequent meals of good hay and clean water. Raise energy gradually over two to three weeks and ask a veterinarian about hidden disease.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why are sheep thin in March?</span>
+                        <span>Why do sheep lose weight by March?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually from poor hay and too little energy, sometimes with worms or bad teeth. Fix those before thinking of vitamins.</p>
+                        <p>Poor hay and low energy are common reasons, sometimes combined with worms or worn teeth. Check these points before buying vitamins.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which products survive frost?</span>
+                        <span>Which formats are easier to store in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dry ones cope better. An animal nutrition supplements supplier in Bishkek can state the limits of every liquid.</p>
+                        <p>Dry products are usually simpler to keep. An animal nutrition supplements supplier in Bishkek should give the storage range of each liquid before dispatch.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can competition horses take them?</span>
+                        <span>Can a supplement replace a worm treatment?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after an ingredient check. Contact us as an animal nutrition supplements exporter in Bishkek for composition, and ask your federation.</p>
+                        <p>No. Worms need a suitable medicine chosen by a vet. Contact us as an animal nutrition supplements exporter in Bishkek for products used during later recovery.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What should a horse get after hard exercise?",
+      "name": "How should a very thin animal be fed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Walk her cool, cover her, offer water in portions and hay, then grain later. Persistent distress needs a vet."
+        "text": "Begin with small, frequent meals of good hay and clean water. Raise energy gradually over two to three weeks and ask a veterinarian about hidden disease."
       }
     },
     {
       "@type": "Question",
-      "name": "Why are sheep thin in March?",
+      "name": "Why do sheep lose weight by March?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually from poor hay and too little energy, sometimes with worms or bad teeth. Fix those before thinking of vitamins."
+        "text": "Poor hay and low energy are common reasons, sometimes combined with worms or worn teeth. Check these points before buying vitamins."
       }
     },
     {
       "@type": "Question",
-      "name": "Which products survive frost?",
+      "name": "Which formats are easier to store in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry ones cope better. An animal nutrition supplements supplier in Bishkek can state the limits of every liquid."
+        "text": "Dry products are usually simpler to keep. An animal nutrition supplements supplier in Bishkek should give the storage range of each liquid before dispatch."
       }
     },
     {
       "@type": "Question",
-      "name": "Can competition horses take them?",
+      "name": "Can a supplement replace a worm treatment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after an ingredient check. Contact us as an animal nutrition supplements exporter in Bishkek for composition, and ask your federation."
+        "text": "No. Worms need a suitable medicine chosen by a vet. Contact us as an animal nutrition supplements exporter in Bishkek for products used during later recovery."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Surin | Varah Health";
-  $description = "Animal feed supplements from India for Surin importers, village shops, rice farms with cattle, goat keepers and poultry farms, by Varah Healthcare.";
+  $description = "Animal feed supplements from India for Surin importers, farm shops, cattle, goat and poultry keepers, made and tested by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Surin,Animal feed supplements supplier in Surin,Animal feed supplements exporter in Surin,Third party manufacturing of animal feed supplements in Surin,Private label animal feed supplements in Surin,Veterinary feed supplements Surin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Surin</h1>
-                    <p class="vpro-product-subtitle">Three Languages at the Market, One Word for Hungry</p>
+                    <p class="vpro-product-subtitle">Supplements for Rice-Farm Cattle, Buffalo, Goats and Small Poultry Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>At a Surin morning market you may hear Thai, Lao, Khmer and Kuy before you have paid for your coffee. The buffalo tied behind the noodle stall uses a fifth and is understood by everyone. For importers, village shops and farms that need an animal feed supplements manufacturer in Surin, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
+                        <p>Surin is a jasmine rice province in the lower north-east of Thailand, and most livestock here are kept beside the paddy by families with a few animals each. Feed products must therefore be affordable, simple to measure and suited to straw-based diets. For importers, farm shops and livestock groups that need an animal feed supplements manufacturer in Surin, VARAH HEALTHCARE makes cattle, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers and north-eastern shopkeepers</li>
-                            <li><i class="fas fa-check"></i> For cattle, buffaloes, goats and village flocks</li>
-                            <li><i class="fas fa-check"></i> Made in India, explained in short sentences</li>
-                            <li><i class="fas fa-check"></i> Packs fit for hot shops and long lanes</li>
+                            <li><i class="fas fa-check"></i> For importers, farm shops and livestock groups</li>
+                            <li><i class="fas fa-check"></i> For cattle, buffalo, goats and poultry by label</li>
+                            <li><i class="fas fa-check"></i> Made in India, with full composition for review</li>
+                            <li><i class="fas fa-check"></i> Small packs that suit household herds</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Words That Travel Well</h2>
-                    <p class="vpro-science-desc">No dictionary needed.</p>
+                    <h2 class="vpro-science-title">The Feeding Year on a Rice Farm</h2>
+                    <p class="vpro-science-desc">Demand for supplements follows the paddy calendar.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>How Many?</h3>
-                                <p>Fingers have worked for ages.</p>
+                                <h3>Planting and Rain</h3>
+                                <p>Animals are moved off the fields, and cut grass from bunds and roadsides becomes the main feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>How Much?</h3>
-                                <p>Show the scoop, filled to its line.</p>
+                                <h3>Harvest</h3>
+                                <p>Fresh straw is collected, and stubble grazing begins from about November.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Until When?</h3>
-                                <p>Point to the day on the calendar.</p>
+                                <h3>Late Dry Season</h3>
+                                <p>From February to April, green feed is scarce and stored straw carries the herd.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Point,<br>Show, Repeat Back</h2>
+      <h2>Choosing a Product<br>for a Small Herd</h2>
       <p>
-        The third step is the clever one.
+        Three facts are enough to begin.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Point</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          At the animal and never at the shelf.
+          List the animals by species, age and stage, such as pregnant or fattening.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Show</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Pour one correct measure slowly.
+          Measure one normal day of straw, grass and concentrate.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Repeat Back</h3>
+        <h3>Step 3: Match</h3>
         <p>
-          Let the buyer teach it to you.
+          Select one product for the clearest gap and note the start date.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Selling Feed Products in a Many-Tongued Province</h2>
-                <p>A grandmother who weaves silk, minds two cows and speaks Khmer at home is a perfectly normal customer here. An animal feed supplements manufacturer in Surin's market should write for her and not for a conference. We can give the facts on composition, species and daily amount in plain terms, and your importer can have them turned into approved Thai. The rest is done by a drawing, a scoop and a shopkeeper with patience.</p>
-                <p>Classification, registration and label wording in Thailand are the importer's work. Tell us exactly what is being asked and for which product. If the answer is no, you will hear a no, which is shorter in every language and saves a great deal of printing.</p>
-                <p>The rice harvest decides when people have money and when they have time. These are never the same week. Talk about a product after the harvest, when the loft is full and the family is sitting down, and keep the busy weeks for deliveries only.</p>
-                <p>Village shops stand in full sun with a tin roof and a brave little fan. Move sachets off the top shelf, turn the display pack every week and keep the real stock in the back, where it's dark. A faded packet tells the buyer how long nobody else has wanted it.</p>
-                <p>Much advice here is given by relatives over the telephone from Bangkok. Some of it is good. Ask that cousin to photograph the product's composition and not its advertising. If the photograph never comes, neither should the parcel.</p>
-                <p>Play the silent shop. For one hour on a quiet afternoon nobody may speak, neither the seller nor the customers, who are neighbours let in on the joke. Whoever wants something must act out the animal, its age and its trouble, and the shopkeeper must hand over the correct item, show the amount and mark the last day on a calendar, all in mime. Expect a splendid buffalo from the headman. Expect one hen that is taken for a motorbike. Then look at what went wrong. If the goat's pack was handed to the calf twice, those two labels look too much alike. If nobody managed to act out ten days, print ten little suns on the bag. Mend these things and you will have a shelf that works in four languages. The headman, we understand, is available for weddings.</p>
-                <p>Cattle, buffaloes and goats continue at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, chickens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and herds in milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Pick animal feed supplements that can be explained without talking. Whatever still needs a speech probably needs a vet.</p>
+                <h2>Feed Supplements for Small Rice and Livestock Farms</h2>
+                <p>Household herds are the usual customers in this province. An animal feed supplements manufacturer in Surin's market should offer products that a family with three cattle can finish while they are still fresh. A twenty-kilogram bag is economical for a cooperative but slow to use in one yard. Pack size should follow the number of animals and the daily amount.</p>
+                <p>Rice straw keeps cattle and buffalo fed through the dry months, although it supplies little protein and few minerals. Animals on straw alone lose weight whatever is added in small quantities. Green forage, legume leaves or a protein feed should come first. A mineral or rumen product can then support a ration that already contains the basic nutrients.</p>
+                <p>Farm shops need short, correct answers for their customers. Staff should ask which animal is involved, what it eats and whether it looks ill. A weak or feverish animal belongs with the district livestock officer or a veterinarian. A healthy animal on a poor diet is the right case for a supplement.</p>
+                <p>Hot storage shortens the life of vitamins, yeast and liquids. Many village shops have a metal roof and little ventilation, so stock kept near the ceiling may be damaged well before its expiry date. Keep cartons on a pallet in the coolest part of the building and display only a few packs. Record the batch code when goods arrive, and sell the earliest expiry first.</p>
+                <p>Thai rules on product category, ingredients and label text have to be checked before an order is confirmed. That work belongs to the authorised importer, who should obtain current advice from the competent authority. We can provide the composition, directions and batch analysis for the file. We do not claim that our products are registered in Thailand.</p>
+                <p>Cash flow on rice farms is seasonal. Many households spend more easily after the harvest is sold and hold back during planting. Dealers can plan larger deliveries for the cool season, when roads are dry. Smaller top-up orders are usually enough while the fields are being worked.</p>
+                <p>Ruminant products are grouped under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, flock products under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and milking-cow products under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Compare the daily cost per animal instead of the price per bag. Animal feed supplements are worth buying when the shortage is known, the amount can be measured and someone has agreed to check the result.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Surin</h2>
-                <p>List which languages your customers read and which they only speak. An animal feed supplements supplier in Surin can then point out where a picture must do the job of a paragraph.</p>
-                <p>Add animals, harvest months, store temperature and the importer's name. Animal feed supplements ordered to match the farming calendar are sold fresh, and those ordered in a burst of enthusiasm are dusted.</p>
-                <p>Try one product with one village first. By the next temple fair you will know everything there is to know about it.</p>
-                <p>Understood in any language:</p>
+                <p>Please mention the species, number of farms served, storage conditions and expected yearly quantity. An animal feed supplements supplier in Surin can use this to suggest a short list with practical pack sizes.</p>
+                <p>Name the importer who will handle the Thai checks. Animal feed supplements for village sale also need directions that can be followed with a simple household scoop.</p>
+                <p>Start with a few products that staff understand well, and widen the list when customers ask.</p>
+                <p>Product groups for local farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, buffaloes and goats.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For straw-fed ruminants each day.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For yard flocks and egg houses.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chicks in their first days.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins, iron and recovery.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Shops ready for a name of their own can visit <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">the private label page</a>.</p>
+                <p>Shops with regular customers can also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private label range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Surin</h2>
-                <p>Production, batch papers and packing are ours, while Thai approval, customs and sale are the importer's. If you need an animal feed supplements exporter in Surin, draw us the animal if words fail.</p>
-                <p>Each step of an order is set out at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who acted the hen? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Manufacture, testing and packing are completed in India. Businesses that need an animal feed supplements exporter in Surin should plan import approval, customs clearance and inland delivery with their own importer.</p>
+                <p>The order stages are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export supply page</a>.</p>
+                <p>For a product list and composition data, <a href="../contact-us.php" title="Contact Us">send us an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,7 +264,7 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Where are the products really made?</span>
+                        <span>Where are the products made?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -274,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can directions be shown in pictures?</span>
+                        <span>Can the directions include pictures?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Pictures can support approved Thai text. Test them with real users, as a drawing that is clear to a designer may puzzle a farmer.</p>
+                        <p>Yes, pictures can support the approved Thai text. Ask a few farmers to explain the drawing back to you before it is printed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should a village shop order?</span>
+                        <span>When should a farm shop place its order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Work back from harvest and rainy months. An animal feed supplements supplier in Surin can discuss pack sizes for each season.</p>
+                        <p>Allow time for import checks, sea freight and delivery before the dry season. An animal feed supplements supplier in Surin can help you estimate quantities.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What is the first thing to send you?</span>
+                        <span>What information is needed for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, quantity and importer. Contact us as an animal feed supplements exporter in Surin with those and any official question.</p>
+                        <p>Species, product, quantity, pack size and importer. Contact us as an animal feed supplements exporter in Surin with these details.</p>
                     </div>
                 </div>
             </div>
@@ -313,7 +313,7 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Where are the products really made?",
+      "name": "Where are the products made?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "At Pilkhani, Saharanpur, in Uttar Pradesh, India. We have no factory, office or store in Surin province."
@@ -321,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "Can directions be shown in pictures?",
+      "name": "Can the directions include pictures?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pictures can support approved Thai text. Test them with real users, as a drawing that is clear to a designer may puzzle a farmer."
+        "text": "Yes, pictures can support the approved Thai text. Ask a few farmers to explain the drawing back to you before it is printed."
       }
     },
     {
       "@type": "Question",
-      "name": "When should a village shop order?",
+      "name": "When should a farm shop place its order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Work back from harvest and rainy months. An animal feed supplements supplier in Surin can discuss pack sizes for each season."
+        "text": "Allow time for import checks, sea freight and delivery before the dry season. An animal feed supplements supplier in Surin can help you estimate quantities."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the first thing to send you?",
+      "name": "What information is needed for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, quantity and importer. Contact us as an animal feed supplements exporter in Surin with those and any official question."
+        "text": "Species, product, quantity, pack size and importer. Contact us as an animal feed supplements exporter in Surin with these details."
       }
     }
   ]

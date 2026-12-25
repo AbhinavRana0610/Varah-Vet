@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Karaj | Varah";
-  $description = "Poultry feed supplements from India for Karaj feed mills, layer and broiler farms, vets and importers from Varah Healthcare: toxin, gut, liver and shell.";
+  $description = "Poultry feed supplements from India for Karaj feed mills, layer and broiler farms and vets. Varah Healthcare offers toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Karaj,Poultry Feed Supplements supplier in Karaj,Poultry Feed Supplements exporter in Karaj,Third party manufacturing of poultry feed supplements in Karaj,Private label poultry feed supplements in Karaj";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Karaj</h1>
-                    <p class="vpro-product-subtitle">At Seven in the Morning Half the City Is Standing in One Train</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Broiler and Layer Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>From here you go to work in the capital, forty minutes, pressed together, with someone else's rucksack in your face. Those who manage to get a place by the door defend it. By the evening each of them has a cold from somebody. For layer and broiler farms, mills, vets and importers that need a poultry feed supplements manufacturer in Karaj, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry farms in Alborz and the neighbouring provinces supply a very large urban market with meat and eggs. Purchased maize and soya, winter ventilation and bird density have a strong effect on their results. For feed mills, layer and broiler farms, vets and importers that need a poultry feed supplements manufacturer in Karaj, VARAH HEALTHCARE offers toxin, gut, liver, shell and vitamin support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For broilers, layers and breeders</li>
-                            <li><i class="fas fa-check"></i> For maize, wheat, soya and local by-products</li>
-                            <li><i class="fas fa-check"></i> For crowding, winter air, wet litter and shells</li>
-                            <li><i class="fas fa-check"></i> First a seat, then a sandwich</li>
+                            <li><i class="fas fa-check"></i> For rations of maize, wheat, soya and by-products</li>
+                            <li><i class="fas fa-check"></i> For winter air, wet litter and thin shells</li>
+                            <li><i class="fas fa-check"></i> Inclusion rates given for each formula</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Carriage</h2>
-                    <p class="vpro-science-desc">Please move along.</p>
+                    <h2 class="vpro-science-title">House Checks That Come Before Additives</h2>
+                    <p class="vpro-science-desc">Three readings explain many problems.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Space</h3>
-                                <p>How many per square metre?</p>
+                                <h3>Bird Density</h3>
+                                <p>Compare birds per square metre and feeder space with the breed guide.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Air</h3>
-                                <p>Who is standing at the vent?</p>
+                                <h3>Ammonia</h3>
+                                <p>Measure at bird height, especially in winter and in the early morning.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Doors</h3>
-                                <p>Who gets to the feeder?</p>
+                                <h3>Uniformity</h3>
+                                <p>Weigh a sample every week and look at the spread, not only the average.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Count,<br>Ventilate, Offer</h2>
+      <h2>Find the Cause<br>in Order</h2>
       <p>
-        Mind the gap.
+        Start with the cheapest check.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Count</h3>
+        <h3>Step 1: House</h3>
         <p>
-          Birds, drinkers, feeders.
+          Inspect air, litter, light, feeder space and drinkers.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ventilate</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Even in January.
+          Sample raw materials and the finished feed for quality and mould.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Offer</h3>
+        <h3>Step 3: Health</h3>
         <p>
-          One product, one purpose.
+          Ask a vet for a post-mortem or laboratory test if signs continue.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Full Is the Train?</h2>
-                <p>Crowding saves heating and costs everything else. A poultry feed supplements manufacturer in Karaj's market is often asked for something against uneven weights, feather pecking, coughing and wet litter. It'd like to see the timetable first: birds per square metre, centimetres at the feeder, nipples per hundred birds. If a third of them never get a seat, a better sandwich won't help those standing.</p>
-                <p>In winter ventilation's cut back. Hold an ammonia meter at bird height, and if you haven't got one, squat down in there for five minutes and see whether your eyes water.</p>
-                <p>Maize comes from far away. Sample every load, keep it dry, and check for mould. A binder may reduce certain risks and nothing more, and spoiled lots are rejected.</p>
-                <p>Check hen age, light, heat, disease and coarse lime if the shells are thin. For broilers' legs it's weight, litter, light and minerals in the feed.</p>
-                <p>Bird flu and Newcastle: vaccination and biosecurity by the vet's plan, and suspicion has to be reported at once. Antibiotics only on prescription, with withdrawal times.</p>
-                <p>Travel in the train. With tape mark out on the floor a carriage, exactly as many square metres as fifty of your birds have, converted to people, and an adviser can help with the conversion. Then everybody gets in. It works. You breathe in, smile, and somebody's elbow is in your ribs. At one end hangs a bowl of nuts, that's the feeder, at the other end a jug. Now you travel for twenty minutes. No one may get out. Who gets to the nuts? The tall ones at the end. The small one in the middle has been trying for ten minutes, says excuse me, and is getting quieter. Someone's too warm, someone coughs, and it goes round. After a quarter of an hour somebody starts plucking at the sleeve of the person in front, for no reason at all, simply out of boredom. There you've got feather pecking, on the spot. Stop! What would help? Vitamins for everybody, says a voice. Hand them round. Is it any better? Two nuts more, at the end where the tall ones are. So take out ten people. Or hang up a second bowl in the middle. A window open at the top. A bit of straw to play with. Feel how the whole thing breathes out. Write down which of these three things you can do tomorrow, and which only with the next batch. After that there may be one thing left over that a product can do something about, and now you'd notice the effect too, for you're no longer standing on each other's feet. Everybody out, please. The connecting train leaves in the evening. It's just as full.</p>
-                <p>The small ones get on at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, calcium at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are the sandwich. Is there a seat free?</p>
+                <h2>Improving Flock Results Around Karaj</h2>
+                <p>Uneven weights, wet litter and feather pecking are often described as nutrition problems. A poultry feed supplements manufacturer in Karaj's market should first look at density and equipment. When part of the flock cannot reach the feeder, a richer formula only makes the strong birds heavier. Count feeders and nipples, raise them to the right height and remove those that leak.</p>
+                <p>Winter creates a conflict between fuel cost and air quality. Moist air stays in the house, litter becomes wet and ammonia rises. Coughing and poor weight gain follow. Set minimum ventilation by a timer and repair cold air leaks near the floor. If your eyes sting at bird level, the level is already too high for the flock.</p>
+                <p>Maize and soybean meal usually travel a long way before they reach the mill. Take samples from several parts of each load, measure moisture and test doubtful lots for mycotoxins. A binder can reduce certain risks at the stated rate. It cannot repair badly spoiled grain, which should be refused.</p>
+                <p>Shell quality depends on hen age, light, temperature, disease, vitamin D and the size of limestone particles. Older hens benefit from coarse limestone in the afternoon feed. Check these points in that order. A calcium or vitamin product may then be used for a short, defined period where the label allows it.</p>
+                <p>Avian influenza and Newcastle disease can empty a house within days. Vaccination, clean clothing, rodent control and closed doors are the farm's main defence. Follow the veterinarian's plan and report suspicion at once. Antibiotics require a prescription and a withdrawal period, and a feed supplement must never be described as their replacement.</p>
+                <p>Feed mills should ask about particle size, carrier, stability and mixing order. A product that performs well in water may not survive pelleting. Make a test batch, take samples from the beginning, middle and end of the mixer discharge, and compare them before the item enters regular production.</p>
+                <p>Young birds are covered in <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acid support in <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and shell calcium in <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements work best in houses where air, water, space and feed have already been measured and corrected.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Karaj</h2>
-                <p>Send a poultry feed supplements supplier in Karaj house size, number of birds, feeder and drinker space, age, feed label and one problem.</p>
-                <p>For mills it's rate per tonne, stability and batch data. Poultry feed supplements with ingredients that need halal evidence are cleared by name.</p>
-                <p>State that the buyer's checks have been completed.</p>
-                <p>Connections:</p>
+                <p>Useful information includes bird type, age, density, main cereal and recent laboratory results. A poultry feed supplements supplier in Karaj can then separate feed products from those meant for drinking water.</p>
+                <p>Mills and farms need different documents. For mills, poultry feed supplements should come with an inclusion rate per tonne, while farms need litres or grams per number of birds.</p>
+                <p>Keep a sample from each delivery until the flock has been sold.</p>
+                <p>More products for poultry:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills could think of <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry item with their name</a>.</p>
+                <p>Mills can also develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry range in their own packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Karaj</h2>
-                <p>The buyer's advisers clear law, sanctions, bank and transport, and the importer clears additives, claims and label. If you need a poultry feed supplements exporter in Karaj, that comes before the timetable.</p>
-                <p>Change here for <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who never reached the nuts? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Several poultry formulas combine binders, herbs and vitamins, and each part may be questioned. A poultry feed supplements exporter in Karaj should give the importer the full composition before any registration step begins.</p>
+                <p>Read about documents on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>What do your latest weights show? <a href="../contact-us.php" title="Contact Us">Share them</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,31 +264,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I tell that the house is too full?</span>
+                        <span>How can overcrowding be recognised?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By uneven weights, wet litter, scratches and birds that do not reach the feeder. Compare with the breed guide.</p>
+                        <p>Look for uneven weights, wet litter, scratches and birds that do not reach the feeder. Compare density with the breed guide.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a supplement stop feather pecking?</span>
+                        <span>Can a supplement stop feather pecking?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely alone. Space, light, litter, feed and boredom have to be checked first.</p>
+                        <p>Rarely alone. Space, light, litter, parasites and feed composition have to be checked first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How can I test for ammonia cheaply?</span>
+                        <span>How can ammonia be tested cheaply?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With test strips or a simple meter at bird height. A poultry feed supplements supplier in Karaj should ask for that reading.</p>
+                        <p>Use test strips or a simple meter at bird height. A poultry feed supplements supplier in Karaj should ask for that reading.</p>
                     </div>
                 </div>
 
@@ -313,26 +313,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I tell that the house is too full?",
+      "name": "How can overcrowding be recognised?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By uneven weights, wet litter, scratches and birds that do not reach the feeder. Compare with the breed guide."
+        "text": "Look for uneven weights, wet litter, scratches and birds that do not reach the feeder. Compare density with the breed guide."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a supplement stop feather pecking?",
+      "name": "Can a supplement stop feather pecking?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely alone. Space, light, litter, feed and boredom have to be checked first."
+        "text": "Rarely alone. Space, light, litter, parasites and feed composition have to be checked first."
       }
     },
     {
       "@type": "Question",
-      "name": "How can I test for ammonia cheaply?",
+      "name": "How can ammonia be tested cheaply?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With test strips or a simple meter at bird height. A poultry feed supplements supplier in Karaj should ask for that reading."
+        "text": "Use test strips or a simple meter at bird height. A poultry feed supplements supplier in Karaj should ask for that reading."
       }
     },
     {

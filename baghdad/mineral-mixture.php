@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Baghdad | Varah Healthcare";
-  $description = "Mineral mixture from India for Baghdad buffalo, dairy cows, beef, goats and checked sheep from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
+  $description = "Mineral mixture for Baghdad importers, buffalo, cattle, goat and dairy farms from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Baghdad,Mineral Mixture supplier in Baghdad,Mineral Mixture exporter in Baghdad,Third party manufacturing of mineral mixture in Baghdad,Private label mineral mixture in Baghdad";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Baghdad</h1>
-                    <p class="vpro-product-subtitle">Two Rivers Brought the Silt. One Scoop Brings the Rest.</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus and Zinc for Ruminants on Straw, Bran and Barley</p>
 
                     <div class="vpro-product-features">
-                        <p>Every flood once left a fresh layer of mountain on the fields, free of charge, and the barley of Sumer stood as high as a man. The rivers deliver less now, and the cow has noticed the change in service. For buffalo and cow dairies, sheep, goat and beef farms, dealers and importers that need a mineral mixture manufacturer in Baghdad, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Many ruminants in Iraq live on straw, bran, barley and bread, with green fodder for only part of the year. These feeds fill the animal but rarely balance its minerals. For dairy farms, sheep and goat owners, feed mills and importers that need a mineral mixture manufacturer in Baghdad, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in one product from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For buffalo, cows, beef, goats and calves</li>
-                            <li><i class="fas fa-check"></i> For straw, bran, bread, barley, reeds and lucerne</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> For sheep after adding up the copper</li>
+                            <li><i class="fas fa-check"></i> For buffalo, cattle, goats and calves</li>
+                            <li><i class="fas fa-check"></i> Sheep use only after a copper check</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium and 12.75% phosphorus</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the River Used to Bring</h2>
-                    <p class="vpro-science-desc">And what it brings today.</p>
+                    <h2 class="vpro-science-title">Minerals in Common Iraqi Feeds</h2>
+                    <p class="vpro-science-desc">Balance depends on the mixture.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Silt</h3>
-                                <p>Less of it, behind the dams.</p>
+                                <h3>Bran and Barley</h3>
+                                <p>More phosphorus than calcium, so the ratio needs correction.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Water</h3>
-                                <p>Lower and later.</p>
+                                <h3>Lucerne</h3>
+                                <p>High in calcium, which lowers the need for more.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Salt</h3>
-                                <p>More than anyone ordered.</p>
+                                <h3>Straw</h3>
+                                <p>Low in most minerals and in protein.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Taste,<br>Test, Balance</h2>
+      <h2>Test, Calculate<br>and Mix</h2>
       <p>
-        In ascending order of accuracy.
+        Small daily amounts work best.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Taste</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          Is the water salty?
+          Check water salinity and, where possible, the main feeds.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Water, straw, bran and lucerne.
+          Compare feed minerals with weight, milk and growth.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Balance</h3>
+        <h3>Step 3: Mix</h3>
         <p>
-          Grams per head, daily.
+          Blend the measured amount into the daily concentrate.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Minerals for Animals on Salt and Straw</h2>
-                <p>In the south and centre salt creeps up through the soil, and animals get more sodium than they'd choose. A mineral mixture manufacturer in Baghdad's market shouldn't add to that blindly. Ours is meant for calcium, phosphorus, zinc and trace nutrition in feed. Test the water first. If it's salty already, the lick can come down off the wall.</p>
-                <p>One kilogram contains 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, plus vitamins and lactobacillus. As a general rule 40 to 50 grams a day go to a cow or buffalo and 20 to 25 grams to a calf, goat or sheep. A family with three buffalo uses 120 to 150 grams, and a four-kilo pack lasts about a month. The heavier the milking, the more reason there is to have the ration calculated.</p>
-                <p>Bran and bread give phosphorus and take the balance away from calcium. Lucerne pushes in the other direction. It's possible for two neighbours to need opposite things. Ask what's in the trough, not what the neighbour bought.</p>
-                <p>Fattening rams on barley shouldn't get phosphorus they don't need, because of stones. Sheep in general need the copper sum. If you have rams, that makes two sums. Paper is cheap.</p>
-                <p>Give it mixed into damp bran every day, not by the handful on Fridays. In summer close the bag at once, for the air's dry but the bran's wet, and somebody always puts the wet scoop back.</p>
-                <p>Draw the two rivers. Take a long strip of paper and paint two blue lines on it from left to right, one named what she eats, the other what she gives. Along the first write the feeds as if they were cities, with the grams that come aboard: straw, almost nothing. Bran, phosphorus, get in. Lucerne, calcium, a crowd. Along the second put where things go ashore: milk, a great deal, daily. The calf. Horn, hoof, hide. Dung. Towards the right-hand edge both have to come together, as they do near Qurna. Does as much arrive as leaves? If the second river has more to carry than the first can deliver, there's a marsh in the middle, and in it stands your buffalo, getting thinner. Draw in a canal for the difference, labelled scoop, forty-five grams. Hang up the map. It needn't be beautiful. The oldest map in the world comes from around here too, and it isn't especially accurate, but it does have the one thing that matters: it knew where the water was.</p>
-                <p>For milk go to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and for calving to <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Add mineral mixture where the first river falls short. The barley still grows. She'd like some, but in moderation.</p>
+                <h2>Balancing Minerals on Iraqi Farms</h2>
+                <p>Two neighbouring farms can need opposite corrections. One feeds bran and bread, which are short of calcium, while the other feeds plenty of lucerne and already has enough. A mineral mixture manufacturer in Baghdad's market should ask for the ration before recommending an amount. Weighing one day's feed for a single animal is a good start and takes only a few minutes.</p>
+                <p>The product supplies 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, together with vitamins and lactobacillus. The usual daily guide is 40 to 50 grams for adult cattle and 20 to 25 grams for calves, sheep and goats. For three adult buffalo at a similar rate, a 4 kg pack lasts about four weeks. Confirm amounts with your adviser.</p>
+                <p>Salt needs separate thought. Groundwater and drainage water in central and southern districts can already contain a lot of sodium. Extra salt then lowers feed intake instead of improving it. Test the source in summer, and remove salt blocks if the adviser recommends it. Where water is fresh, plain salt may still be required beside the mineral.</p>
+                <p>Fattening rams are a special case. Grain and bran already bring much phosphorus, and a further supply can add to the risk of urinary stones. Limestone may be more suitable than a mixture containing both minerals. All sheep also need a copper calculation that includes concentrate, water and licks, because surplus copper builds up in the liver.</p>
+                <p>Dry buffalo and cows near calving should not receive calcium-rich mineral automatically. In the last weeks, a high calcium supply can slow the natural adjustment that prevents milk fever. Ask a vet or nutritionist to plan this period, then return to the normal amount after calving when milk production rises.</p>
+                <p>Mix the powder into slightly damp bran or concentrate every day so that each animal gets its share. A handful once a week leads to uneven intake. Use a dry scoop, close the bag immediately and store it off the ground. Hens and other birds need a different mineral balance, so this product should stay out of poultry feed.</p>
+                <p>Rumen products appear under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, milking herds under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture gives steady value when the ration is known and the same measured amount is fed each day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, bran and barley rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Baghdad</h2>
-                <p>The water test comes first when you write to a mineral mixture supplier in Baghdad, then the feeds in kilos and the number of buffalo, cows, goats or sheep.</p>
-                <p>Dealers should sell salt and minerals as two different things. Mineral mixture placed beside the salt blocks gets confused with them, and is then used in the same way.</p>
-                <p>Packs of one to five kilos suit families, and larger bags suit dairies with a dry room.</p>
-                <p>On the same map:</p>
+                <p>Send the species, body weight, milk yield and a list of daily feeds. A mineral mixture supplier in Baghdad can compare these with the standard formula and discuss a custom blend for larger orders.</p>
+                <p>Shops usually sell 1 to 5 kg packs to families and 20 kg packs to farms. Mineral mixture on both should show the species and daily grams in clear Arabic.</p>
+                <p>Place bags on pallets and finish the oldest batch first.</p>
+                <p>Products that complete the ration:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For buffalo and cows in milk.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For heavy milkers at calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Dealers and dairies may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack in their name</a>.</p>
+                <p>Feed mills may be interested in <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend sold under their name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Baghdad</h2>
-                <p>Mineral limits, vitamins, live bacteria, species, Arabic label and halal evidence are on the importer's side of the river. If you need a mineral mixture exporter in Baghdad, attach the water test.</p>
-                <p>How to cross is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Where was the marsh? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask at the beginning for the source of each mineral, the zinc and copper figures and the batch analysis. If you need a mineral mixture exporter in Baghdad, these details allow the importer to start the product review.</p>
+                <p>Loading and documents are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For help with quantities, <a href="../contact-us.php" title="Contact Us">send your ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,7 +270,7 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Our water is salty. Should we remove the salt lick?</span>
+                        <span>Should salt blocks be removed if the water is salty?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -319,7 +319,7 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Our water is salty. Should we remove the salt lick?",
+      "name": "Should salt blocks be removed if the water is salty?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Test the water and ask an adviser. If sodium is already high, extra salt may reduce intake and milk."

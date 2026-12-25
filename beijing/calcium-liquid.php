@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Beijing | Varah Healthcare";
-  $description = "Calcium liquid from India for Beijing dairy farms, vets, layer farms, distributors and importers from Varah Healthcare: Calcium Gold and Xtrapower with D3.";
+  $description = "Calcium liquid from India for Beijing dairy farms, veterinarians, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Beijing,Calcium Liquid supplier in Beijing,Calcium Liquid exporter in Beijing,Third party manufacturing of calcium liquid in Beijing,Private label calcium liquid in Beijing";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Beijing</h1>
-                    <p class="vpro-product-subtitle">A Steamed Bun, a Thermos and the Night Shift at Pen Seven</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower Within a Written Fresh Cow Protocol</p>
 
                     <div class="vpro-product-features">
-                        <p>At three in the morning the barn is the only place for miles with its lights on. The night man has a bun in one hand, a torch in the other, and a cow in front of him who has just become a mother for the fifth time. For dairies, vets, layer farms, distributors and importers that need a calcium liquid manufacturer in Beijing, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>In a herd with thousands of cows, calvings take place at every hour, and different teams look after the same animal. A simple protocol makes sure that each cow at risk is noticed. For dairies, veterinarians, layer farms, distributors and importers that need a calcium liquid manufacturer in Beijing, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For older and high-yielding cows on a vet's plan</li>
-                            <li><i class="fas fa-check"></i> For layers, if the label names them</li>
+                            <li><i class="fas fa-check"></i> For older and high-yielding cows on a veterinarian's plan</li>
+                            <li><i class="fas fa-check"></i> For layers where the label names them</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, kept from frost and heat</li>
+                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, protected from frost and heat</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Night Man's Checklist</h2>
-                    <p class="vpro-science-desc">It hangs beside the thermos.</p>
+                    <h2 class="vpro-science-title">Fresh Cow Checks for Every Shift</h2>
+                    <p class="vpro-science-desc">The same three points, day and night.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Is She Up?</h3>
-                                <p>Within the hour, ideally.</p>
+                                <h3>Standing</h3>
+                                <p>She should rise without help soon after calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Is She Warm?</h3>
-                                <p>Ears first, then everything else.</p>
+                                <h3>Warmth</h3>
+                                <p>Cold ears and a dull look need immediate attention.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Is She Interested?</h3>
-                                <p>In the calf, or in his bun.</p>
+                                <h3>Appetite</h3>
+                                <p>A healthy cow drinks, eats and shows interest in her calf.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Watch,<br>Note, Hand Over</h2>
+      <h2>Pass Information<br>Between Shifts</h2>
       <p>
-        The morning shift knows nothing yet.
+        A board at the calving pen prevents gaps.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Watch</h3>
+        <h3>Step 1: Record</h3>
         <p>
-          Every fresh cow, on every round.
+          Cow number, time of calving, lactation and condition.
         </p>
       </div>
 
@@ -175,7 +175,7 @@
         </div>
         <h3>Step 2: Note</h3>
         <p>
-          Time, number, what was given.
+          Product, amount, time and the person who gave it.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Hand Over</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Face to face, not by rumour.
+          The next team checks the same cows before other work.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Calcium at Calving, Without Guesswork</h2>
-                <p>On a herd of thousands somebody calves every few hours, and routine is what protects them. A calcium liquid manufacturer in Beijing's market fits into a protocol written by the farm vet: which cows, which strength, how much, when, and who signs for it. Usually that means older cows and high yielders. First-calf heifers rarely belong on the list.</p>
-                <p>The cow has to be standing, alert and able to swallow. One that lies flat, staggers, has cold ears or a crooked neck is an emergency. She gets a vet, not a bottle. Until help comes, keep her on her chest and out of the draught.</p>
-                <p>Many large farms manage the risk weeks earlier through the dry-cow ration, sometimes with anionic salts and urine checks. If that is your system, let the nutritionist decide what a bottle after calving still adds.</p>
-                <p>Layer farms ask about calcium when shells crack in late lay. Look at hen age, coarse limestone, afternoon feeding, water temperature and disease before anything goes into the line. A labelled liquid can then be used for the stated days.</p>
-                <p>Calcium Gold contains 6000 mg per 100 ml and Calcium Xtrapower 3000 mg. Store both where they neither freeze in January nor cook in July. A frozen bottle should not be thawed on the stove and used as if nothing had happened; ask us about that batch.</p>
-                <p>Play the handover. Two people meet at the pen door, one leaving, one arriving, and the first has thirty seconds to pass on the night. Begin with how it usually goes: all quiet, bye. Now the arriving one asks for details, and the other must look at the wall. Which cow? Number on the ear, please. When did she calve? What did she get, how much, and from which bottle? Did she eat? It takes four minutes and includes a search for a pencil. So make a board with five columns and hang the pencil on a string. Second try: eleven seconds per cow. The third time swap roles, so that the day shift learns how little one sees with a torch. From then on nobody goes home before the last line has been read back. It is a dull little play with a cast of two, no applause and a cold bun as a prop. But on some morning it will say on that board, in crooked figures, ears cold at 4.10, vet called. Then it was worth every performance.</p>
-                <p>After the first days <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> take over, and for shells there is <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Enter calcium liquid on the board, close the cap and hang up the pencil. The sun is coming up. She ate the bun.</p>
+                <h2>Calcium Support Around Calving and in Late Lay</h2>
+                <p>The main decision is which cows should receive oral calcium. Farms that need a calcium liquid manufacturer in Beijing should have this list written by their veterinarian. It normally includes older cows, high producers and those with milk fever in an earlier lactation. First-calf heifers rarely need it. Giving a bottle to every cow raises cost and hides weaknesses in the dry cow ration.</p>
+                <p>Only a cow that stands, is alert and swallows normally may be given a liquid. One that staggers, lies flat or holds her neck in a bend is an emergency. She needs a veterinarian and nothing by mouth, because liquid can enter the lungs. Until help arrives, keep her propped on her breastbone, on dry bedding and out of the draught.</p>
+                <p>Many large farms reduce the risk weeks earlier with a low-calcium or anionic diet for close-up cows. Where anionic salts are used, urine pH is checked regularly to see whether the diet works. The nutritionist should decide what an oral product after calving still adds to that system, and which cows can do without it.</p>
+                <p>Subclinical low calcium is harder to see. The cow stands, yet she eats less, her uterus clears slowly and she is more likely to develop other fresh cow diseases. Blood samples from a group of older cows in the first days after calving can show how common the problem is. The result helps to judge the diet, not only the individual animal.</p>
+                <p>Cracked shells in an older layer flock have several possible reasons. Check hen age, the size of limestone particles, feeding time, water temperature, vitamin D3 and disease before adding calcium to the drinking line. A liquid may be used for the days stated on the label, provided laying hens are named there.</p>
+                <p>In 100 ml, Calcium Gold supplies 6000 mg calcium and Calcium Xtrapower supplies 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer must confirm whether these herbs are accepted in China before a product is ordered. Store bottles between frost and heat, and set aside any that have been frozen.</p>
+                <p>After the first days, feeding continues with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while egg farms can compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has its place in a protocol with named cows, a fixed dose and a complete record.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Beijing</h2>
-                <p>Dairy groups can give monthly calvings, share of older cows and the present protocol. A calcium liquid supplier in Beijing can calculate litres from that instead of from hope.</p>
-                <p>Large cans need a clean measuring jug and a tap. Calcium liquid from an open can with an unwashed ladle is a hygiene problem with a label.</p>
-                <p>Say whether the store is heated in winter.</p>
-                <p>On the same night round:</p>
+                <p>Please give us the number of calvings per month, the share of older cows and the milk fever cases of last year. A calcium liquid supplier in Beijing can then estimate a suitable strength and pack size.</p>
+                <p>Large cans suit farms with a hygienic dosing system. Calcium liquid in smaller bottles is easier for clinics and for farms with few calvings.</p>
+                <p>Keep a dosing bottle clean and separate from medicines.</p>
+                <p>Products for the same period:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily balance.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shells, gut and liver.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Dairy suppliers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Veterinary clinics can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Beijing</h2>
-                <p>The importer has to classify strength, herbs, species and claims. If you need a calcium liquid exporter in Beijing, include the vet's protocol and the winter storage temperature.</p>
-                <p>The next stage is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Was the pencil still there? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids need leak-proof caps, strong cartons and a plan for frost on the final road section. Companies looking for a calcium liquid exporter in Beijing should state the arrival month in their enquiry.</p>
+                <p>Read more about packing under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>How many calvings do you expect this season? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Let the vet define the cows by age, yield and history. Blanket use costs money and hides weak management.</p>
+                        <p>No. The veterinarian selects cows by age, yield and history. General use costs money and can hide weak management.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does it combine with anionic salts?</span>
+                        <span>Can it be used together with anionic salts?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only on a nutritionist's advice. Contact us as a calcium liquid exporter in Beijing for composition to include in the plan.</p>
+                        <p>Only on a nutritionist's advice. Contact us as a calcium liquid exporter in Beijing for the composition to include in the plan.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Should every fresh cow get calcium by mouth?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Let the vet define the cows by age, yield and history. Blanket use costs money and hides weak management."
+        "text": "No. The veterinarian selects cows by age, yield and history. General use costs money and can hide weak management."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "Does it combine with anionic salts?",
+      "name": "Can it be used together with anionic salts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only on a nutritionist's advice. Contact us as a calcium liquid exporter in Beijing for composition to include in the plan."
+        "text": "Only on a nutritionist's advice. Contact us as a calcium liquid exporter in Beijing for the composition to include in the plan."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Berlin | Varah";
-  $description = "Poultry feed supplements from India for Berlin and Brandenburg layer and broiler farms, mills and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements from India for Berlin mills, layer farms and broiler growers: toxin, gut, liver and shell support by Varah Healthcare.";
   $keyword = "Poultry Feed Supplements manufacturer in Berlin,Poultry Feed Supplements supplier in Berlin,Poultry Feed Supplements exporter in Berlin,Third party manufacturing of poultry feed supplements in Berlin,Private label poultry feed supplements in Berlin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Berlin</h1>
-                    <p class="vpro-product-subtitle">The Egg Carries Its Address Stamped on Its Behind</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver and Shell Support for Barn, Free-Range and Broiler Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>0-DE, 1-DE, and then a row of digits. Every egg in the box can tell you how it was laid, where, and by which house. Few passports are so candid. A supplement ought to be able to keep up. For layer and broiler farms, mills, traders and importers that need a poultry feed supplements manufacturer in Berlin, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>German eggs carry a code for the housing system, the country and the farm, so each one can be traced to its origin. Supplements used in the house should be documented with the same care. For layer and broiler farms, mills, traders and importers that need a poultry feed supplements manufacturer in Berlin, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For free-range, barn and organic-minded egg farms</li>
-                            <li><i class="fas fa-check"></i> For wheat, maize, peas, sunflower and rapeseed</li>
-                            <li><i class="fas fa-check"></i> For litter, feathers, shells and hot weeks</li>
-                            <li><i class="fas fa-check"></i> Data sheet first, delivery note second</li>
+                            <li><i class="fas fa-check"></i> For barn, free-range and broiler farms</li>
+                            <li><i class="fas fa-check"></i> For feeds with wheat, maize, peas, sunflower and rapeseed</li>
+                            <li><i class="fas fa-check"></i> For litter, plumage, shells and hot weeks</li>
+                            <li><i class="fas fa-check"></i> Composition data available before any order</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Reading the Stamp</h2>
-                    <p class="vpro-science-desc">It is not a phone number.</p>
+                    <h2 class="vpro-science-title">Common Findings in the Laying House</h2>
+                    <p class="vpro-science-desc">Look for the cause before choosing a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Digit</h3>
-                                <p>How she lives.</p>
+                                <h3>Loose Feathers and Pecking</h3>
+                                <p>Check light, density, mites, feed structure and sodium supply.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Letters</h3>
-                                <p>Where she lives.</p>
+                                <h3>Thin Shells in Older Hens</h3>
+                                <p>Check coarse limestone, vitamin D3, phosphorus and liver condition.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rest</h3>
-                                <p>Which house, to be exact.</p>
+                                <h3>Wet Litter</h3>
+                                <p>Check drinkers, ventilation, salt level and gut health.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lay,<br>Stamp, Prove</h2>
+      <h2>Observe, Correct<br>and Document</h2>
       <p>
-        Nobody argues with ink.
+        Traceability includes the drinking water.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lay</h3>
+        <h3>Step 1: Observe</h3>
         <p>
-          Sound hen, sound feed.
+          Walk the house daily and compare water, feed, eggs and losses.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stamp</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Record what was used, and when.
+          Change housing or feed faults before adding a product.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Prove</h3>
+        <h3>Step 3: Document</h3>
         <p>
-          Results by house number.
+          Write down product, batch, dose, house and dates.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Traceable Support for Traceable Eggs</h2>
-                <p>With so much printed on an egg, vague additives have no place behind it. A poultry feed supplements manufacturer in Berlin's market has to reveal the active components, carriers, rates, tests and limits. The importer then checks whether the additives are authorised for hens or broilers in the EU, and what may be written on the bag. If the answer's no, the discussion ends there, politely.</p>
-                <p>Laying hens with intact beaks need occupation, fibre, enough sodium and amino acids, and calm. If feathers fly, go through light, density, feed structure, mites and range before you look for a bottle.</p>
-                <p>Domestic wheat and maize may contain Fusarium toxins after a wet flowering season. Test the harvest and blend with care. Permitted binders have a defined effect on certain toxins and none on the rest.</p>
-                <p>Antibiotics to promote growth have been banned in the EU since 2006. Gut health's made up of chicks, litter, water, coarse particles, vaccination and patience. Poultry feed supplements may be one of the building blocks here, not the architect.</p>
-                <p>The hens often lay for longer nowadays, up to ninety weeks and more. Shells then depend on lime grit, vitamin D3, phosphorus, liver condition and quiet nights. Plan it from week forty, not from the first complaint.</p>
-                <p>Follow the stamp backwards. Buy a box of eggs in a supermarket, ideally your own, put them on the table and pick one. Read the number. Now everyone goes back along the path of this one egg, as detectives, and at each station has to show a piece of paper. Packed when? Here. Laid in which house, on which day? Here. What was in the feed that week? The delivery note, please. Was there anything in the water? Pause. Somebody remembers a canister, after the hot weekend. Which canister? The blue one. What was in it? Batch? How long? And there the trail goes cold, between the medicator and a stack of pallets. The detective puts a yellow flag in the ground. So from today a clipboard hangs there: date, product, batch, litres, initials. In a month's time you repeat it with another egg. This time it takes four minutes from the box to the hen, and she looks up briefly, since visitors are rare. As for the evidence, it's scrambled afterwards, with chives, by unanimous decision.</p>
-                <p>Starters are at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, calcium by label at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Record poultry feed supplements with the same care as eggs. Stamp, please. No, on the paper.</p>
+                <h2>Working With Laying Hens and Broilers in Germany</h2>
+                <p>Egg packers and food retailers expect complete records. A poultry feed supplements manufacturer in Berlin's market has to disclose active substances, carriers, inclusion rates and test results. The importer then checks whether each additive is authorised for hens or broilers and which statements may be printed. If one ingredient fails this check, the product cannot be used, however good its reputation is elsewhere.</p>
+                <p>Laying hens in Germany are mostly kept in barn and range systems with untrimmed beaks. They need occupation, structured feed and enough fibre. When feathers begin to disappear, inspect light intensity, stocking density, red mites, sodium and amino acids. A supplement may be one part of the answer. It can never take over from a systematic check of the house.</p>
+                <p>Wheat, maize and triticale can contain Fusarium toxins, above all when rain falls during flowering. Representative samples of the new harvest tell you which lots to blend or reject, always within the legal limits. A toxin binder has a limited effect that depends on the type of toxin, and in the EU the claimed use needs authorisation. Clean silos remain the first protection.</p>
+                <p>Antibiotics for growth promotion have been banned in the EU since 2006. Gut health now rests on chick quality, litter, water hygiene, vaccination and feed structure. Coarse particles or whole wheat can support the gizzard. When diarrhoea appears, ask a vet for a diagnosis and a laboratory test before trying different additives in turn.</p>
+                <p>Many layer flocks now stay in production for more than eighty weeks. Shell quality has to be prepared from the middle of the laying period with coarse lime in the afternoon, a suitable phosphorus level and good vitamin D3 supply. Waiting for the first broken eggs is too late, because bone reserves recover slowly.</p>
+                <p>Water products need clean lines. Biofilm can bind the active substance and block nipples, and leftovers of one product may react with the next. Rinse before and after each course and run a small mixing test with your own water. Keep the pack until the flock has left, so that the batch code can still be read.</p>
+                <p>Starter birds are covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and liquid calcium under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements should be linked to one measured value, such as shell strength or litter score, and reviewed after a fixed period.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Berlin</h2>
-                <p>Farms should name the system of keeping, age, feed, laying curve and certification. A poultry feed supplements supplier in Berlin can check if anything suits, and organic farms involve their control body.</p>
-                <p>Mills need particulars on stability, dust, flow and dosing accuracy. Poultry feed supplements of a few hundred grams per tonne require a good mixer and a premix.</p>
-                <p>Agree beforehand which figure is to change, and by how much.</p>
-                <p>Same address, other houses:</p>
+                <p>Name the housing system, age, feed, laying curve and any quality scheme. A poultry feed supplements supplier in Berlin can then check whether a product suits the flock.</p>
+                <p>Mills need data on stability, dust and flow. Poultry feed supplements included at a few hundred grams per tonne should be added through a premix.</p>
+                <p>Organic farms must ask their control body first.</p>
+                <p>Further products for poultry:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills and traders can think about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line of their own</a>.</p>
+                <p>Mills and egg companies can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own poultry brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Berlin</h2>
-                <p>Additive authorisation, establishments, residues and claims have to be clear prior to any sample on a farm. If you need a poultry feed supplements exporter in Berlin, include the importer and the house system.</p>
-                <p>What happens next is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where did the trail go cold? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Authorisation, residues and claims must be clear before a sample reaches a farm. If you need a poultry feed supplements exporter in Berlin, tell us the importer and the type of flock.</p>
+                <p>Shipping and papers are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which value would you like to improve? <a href="../contact-us.php" title="Contact Us">Discuss it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Date, house, product, batch, dose, duration and initials. They make every egg traceable to what was used.</p>
+                        <p>Date, house, product, batch, dose, duration and the name of the person responsible. Eggs can then be linked to every product used.</p>
                     </div>
                 </div>
 
@@ -316,7 +316,7 @@
       "name": "Which records should accompany water products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Date, house, product, batch, dose, duration and initials. They make every egg traceable to what was used."
+        "text": "Date, house, product, batch, dose, duration and the name of the person responsible. Eggs can then be linked to every product used."
       }
     },
     {

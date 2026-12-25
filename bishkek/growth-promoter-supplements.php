@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Bishkek | Varah";
-  $description = "Growth promoter supplements from India for Bishkek calf rearers, broiler farms and importers from Varah Healthcare: herbal Calf Expert, nutrients.";
+  $description = "Growth promoter supplements from India for Bishkek calf rearers, broiler farms and importers. Varah Healthcare offers Calf Expert and a poultry liquid.";
   $keyword = "Growth Promoter Supplements manufacturer in Bishkek,Growth Promoter Supplements supplier in Bishkek,Growth Promoter Supplements exporter in Bishkek,Third party manufacturing of growth promoter supplements in Bishkek,Private label growth promoter supplements in Bishkek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Bishkek</h1>
-                    <p class="vpro-product-subtitle">A Foal Trots Beside Its Mother and Believes It Is Leading</p>
+                    <p class="vpro-product-subtitle">Poultry Nutrient Liquid and Calf Expert for Young Stock in a Cold Climate</p>
 
                     <div class="vpro-product-features">
-                        <p>Legs like tent poles, a tail like a brush, and convinced of being in charge of the caravan. Nobody corrects it. It will grow into its opinion of itself. For farms, dairies, agrovets and importers that need a growth promoter supplements manufacturer in Bishkek, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
+                        <p>Calves born in winter and broilers reared in closed houses use much of their feed to stay warm and healthy. Growth improves when basic care is right and nutrition fits the age. For calf rearers, broiler farms, vets and importers that need a growth promoter supplements manufacturer in Bishkek, VARAH HEALTHCARE offers a nutrient liquid for poultry and the herbal product Calf Expert for calves.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Calf Expert for calves; not a product for foals</li>
-                            <li><i class="fas fa-check"></i> A separate liquid for poultry only</li>
-                            <li><i class="fas fa-check"></i> For winter calves, heifers and small broiler farms</li>
-                            <li><i class="fas fa-check"></i> No antibiotic in the listed formulas</li>
+                            <li><i class="fas fa-check"></i> Nutrient liquid intended only for poultry</li>
+                            <li><i class="fas fa-check"></i> Calf Expert for calves, in 500 ml and 1 litre</li>
+                            <li><i class="fas fa-check"></i> For winter calf rearing and commercial broilers</li>
+                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either formula</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Growing Into It</h2>
-                    <p class="vpro-science-desc">Legs first, then the rest.</p>
+                    <h2 class="vpro-science-title">Two Products With Separate Uses</h2>
+                    <p class="vpro-science-desc">Choose by species and never by pack size.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Bones</h3>
-                                <p>Milk, minerals, movement.</p>
+                                <h3>Poultry</h3>
+                                <p>Soya protein hydrolysate, amino acids and vitamins in liquid form.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Belly</h3>
-                                <p>Starter and hay, by the handful.</p>
+                                <h3>Calves</h3>
+                                <p>Herbs, vitamins and minerals in Calf Expert, used by label.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Self-Confidence</h3>
-                                <p>Already present in full.</p>
+                                <h3>Foals and Lambs</h3>
+                                <p>Neither of these two items is intended for them.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Follow,<br>Trot, Lead</h2>
+      <h2>Good Rearing<br>Comes First</h2>
       <p>
-        At her own pace.
+        These steps have more effect than any additive.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Follow</h3>
+        <h3>Step 1: Protect</h3>
         <p>
-          Stay with a full udder or bucket.
+          Provide warmth, dry bedding and air without draughts.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Trot</h3>
+        <h3>Step 2: Nourish</h3>
         <p>
-          Space, light and company.
+          Give enough colostrum, milk or balanced starter feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Lead</h3>
+        <h3>Step 3: Track</h3>
         <p>
-          Weaned, strong and nosy.
+          Weigh or tape-measure animals on the same day each month.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Bringing Winter Calves Through</h2>
-                <p>Whoever's born in February meets frost, darkness and a mother who's living on last year's hay. A growth promoter supplements manufacturer in Bishkek's market should be a realist about it. Calf Expert, with herbs, vitamins and minerals in 500 ml and 1 litre, can be used for calves by label. The first litre of colostrum, deep straw and enough milk achieve ten times as much. If you've got only so much money, spend it in that order.</p>
-                <p>In household keeping, calf and family compete for the same bucket. Agree on a fixed share before calving, for once there's kaymak on the table it's too late for that.</p>
-                <p>In frost a calf needs more milk rather than less. Feed three times, lukewarm, with a clean bucket. Drying it off after birth and a felt blanket are old knowledge, and correct.</p>
-                <p>Scouring's the main killer in the first weeks. Electrolytes, warmth and a vet, and separate it from the others. Someone who gives a growth product on that day is feeding the wrong end of the problem.</p>
-                <p>The liquid for poultry's got soya protein hydrolysate, amino acids and vitamins in it, and neither calves nor foals should have it. For broilers calculate feed first: lots of barley and sunflower may lack lysine, and that can be put right in the ration.</p>
-                <p>Let the foal lead. That's to say, choose the calf that's always last, and for one week do only what she says. In the morning go where she goes. She gets up and heads not for the bucket but for the wall. Why? That's where the sun arrives first, at twenty to ten, on a patch the size of a carpet. All right, tomorrow her straw will be lying there. Then she goes to the trough and turns back: a big one is standing in the way. So there'll be a second bowl, round the corner. She drinks, but only once the ice has been broken, and nobody does that before ten. From now on someone does it at seven, with the back of an axe. By Thursday she walks a little quicker. On Saturday she arrives before the others and gets the best place, and the big one is astonished. Now write down where she led you: sun, second bowl, axe. Three things, not one of which can be bought in a shop, and all the calves have them now. Measure her in a month's time. She thinks it was her idea. It was.</p>
-                <p>Later <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> follow, for heifers <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for birds <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements trot alongside. The foal's up front. As it always was.</p>
+                <h2>Growth Support for Winter Calves and Broilers</h2>
+                <p>The term growth promoter can suggest more than a nutritional product should claim. A growth promoter supplements manufacturer in Bishkek's market must state exactly what is in the bottle and which species may receive it. Our poultry liquid provides amino acids and vitamins. Calf Expert is a different herbal product with vitamins and minerals. Neither one is a medicine.</p>
+                <p>A calf needs about three to four litres of good colostrum in the first hours, adjusted to its size. Drying the newborn, treating the navel and placing it on deep straw reduce heat loss. If the calf cannot suck, it needs assistance and possibly a veterinarian. No supplement given in the second week makes up for missed colostrum.</p>
+                <p>Calves burn more energy in frost. They may need an extra milk meal, a jacket or both, particularly during the first three weeks. Milk should be warm and buckets clean. In households where milk is also needed for the family or for sale, agree on the calf's share before birth and keep to it.</p>
+                <p>Diarrhoea is a common cause of loss in young calves. Separate the calf, keep it warm and give suitable oral rehydration as advised. Weakness, fever, blood or sunken eyes require prompt veterinary care. Calf Expert may be considered later for a stable calf according to its label, but it should not delay treatment.</p>
+                <p>Broilers respond first to temperature, litter, light and a balanced diet. Rations rich in barley or sunflower meal can be short of lysine, and the feed itself should be corrected. The poultry liquid can then be used during a limited period. Clean the drinking line afterwards so that residues do not feed bacteria.</p>
+                <p>The importer has to decide whether the words growth promoter may appear on the label. National and Union rules can restrict ingredients or claims, and a neutral nutritional name may be easier to explain. Do not promise faster growth. Share the composition and directions with the reviewing authority instead.</p>
+                <p>Older calves can move on to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while birds are covered by <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements deserve a place only when weight, health and cost are compared with those of a similar group.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Bishkek</h2>
-                <p>Write calves or poultry to a growth promoter supplements supplier in Bishkek, with age, milk or feed, housing and month. In January we'd ask about straw first.</p>
-                <p>Agrovets shouldn't recommend either product for foals, lambs or kids unless a label says so. Growth promoter supplements get tried out on everything that's small.</p>
-                <p>Request composition and test scope for each one separately.</p>
-                <p>In the same caravan:</p>
+                <p>State whether you rear calves, broilers or both, and give numbers by month. A growth promoter supplements supplier in Bishkek will need separate quantities and labels for the two species.</p>
+                <p>Shops should display the products apart and train staff to ask about the animal first. Growth promoter supplements can easily be confused when customers use only the common name.</p>
+                <p>Keep both liquids safe from frost, sunlight and children.</p>
+                <p>Nutrition before and after this stage:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
                 </div>
-                <p>A name that's easier to understand can be agreed through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A suitable local name can be developed through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Bishkek</h2>
-                <p>Category, name, herbs and residue questions are cleared under national and Union rules by the importer. If you need a growth promoter supplements exporter in Bishkek, order the data sheet before the product.</p>
-                <p>The rest is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Where did she lead you? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Calf Expert and the poultry liquid need individual ingredient checks. If you need a growth promoter supplements exporter in Bishkek, request both composition sheets and mark which product is planned first.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a> for documents and packing.</p>
+                <p>Are you planning for calves or birds? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can foals have Calf Expert?</span>
+                        <span>Is Calf Expert suitable for foals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it is labelled for calves. Ask a vet for a plan suited to foals and their dams.</p>
+                        <p>No, this product is for calves. Ask a veterinarian to plan feeding for foals and their dams.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much more milk do calves need in frost?</span>
+                        <span>Do calves need more milk in severe cold?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It depends on size and cold. Feed more energy, often as a third meal, and follow a vet's or adviser's plan.</p>
+                        <p>Usually yes, because they use extra energy to keep warm. Increase meals gradually with advice based on weight and temperature.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is barley and sunflower enough for broilers?</span>
+                        <span>Is barley with sunflower meal enough for broilers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often lysine is short. A growth promoter supplements supplier in Bishkek would check the ration before suggesting the nutrient liquid.</p>
+                        <p>Lysine and energy may be too low. A growth promoter supplements supplier in Bishkek should ask for the full feed formula before suggesting the poultry liquid.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should be done first for scours?</span>
+                        <span>What should be done when a calf has diarrhoea?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Separate, keep warm, give electrolytes and call a vet. Contact us as a growth promoter supplements exporter in Bishkek for healthy calves only.</p>
+                        <p>Keep it warm, replace fluids and call a vet if it is weak. Contact us as a growth promoter supplements exporter in Bishkek for nutritional products used after recovery.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can foals have Calf Expert?",
+      "name": "Is Calf Expert suitable for foals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it is labelled for calves. Ask a vet for a plan suited to foals and their dams."
+        "text": "No, this product is for calves. Ask a veterinarian to plan feeding for foals and their dams."
       }
     },
     {
       "@type": "Question",
-      "name": "How much more milk do calves need in frost?",
+      "name": "Do calves need more milk in severe cold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on size and cold. Feed more energy, often as a third meal, and follow a vet's or adviser's plan."
+        "text": "Usually yes, because they use extra energy to keep warm. Increase meals gradually with advice based on weight and temperature."
       }
     },
     {
       "@type": "Question",
-      "name": "Is barley and sunflower enough for broilers?",
+      "name": "Is barley with sunflower meal enough for broilers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often lysine is short. A growth promoter supplements supplier in Bishkek would check the ration before suggesting the nutrient liquid."
+        "text": "Lysine and energy may be too low. A growth promoter supplements supplier in Bishkek should ask for the full feed formula before suggesting the poultry liquid."
       }
     },
     {
       "@type": "Question",
-      "name": "What should be done first for scours?",
+      "name": "What should be done when a calf has diarrhoea?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Separate, keep warm, give electrolytes and call a vet. Contact us as a growth promoter supplements exporter in Bishkek for healthy calves only."
+        "text": "Keep it warm, replace fluids and call a vet if it is weak. Contact us as a growth promoter supplements exporter in Bishkek for nutritional products used after recovery."
       }
     }
   ]

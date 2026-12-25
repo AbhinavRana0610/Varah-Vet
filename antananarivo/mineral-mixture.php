@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Antananarivo | Varah";
-  $description = "Mineral mixture from India for Antananarivo dairy cows, zebu, goats and calves from Varah Healthcare: calcium, phosphorus, zinc and vitamins, 1-20 kg.";
+  $description = "Mineral mixture supplier in Antananarivo: Varah Healthcare, India, offers calcium, phosphorus, zinc and vitamins for cattle and goats in 1-20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Antananarivo,Mineral Mixture supplier in Antananarivo,Mineral Mixture exporter in Antananarivo,Third party manufacturing of mineral mixture in Antananarivo,Private label mineral mixture in Antananarivo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Antananarivo</h1>
-                    <p class="vpro-product-subtitle">The Earth Is Red Because the Rest Has Left</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle and Goats on Highland Soils</p>
 
                     <div class="vpro-product-features">
-                        <p>From the air the island seems to be bleeding into the sea. It is iron-red soil, washed from the hills by rain, and what remains is beautiful, sticky and rather poor. For dairies, cattle and goat keepers, shops and importers that need a mineral mixture manufacturer in Antananarivo, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Red highland soils contain plenty of iron but often release little phosphorus to the grass that grows on them. Cattle on such pasture may grow slowly and calve late. For dairies, zebu owners, cooperatives, shops and importers that need a mineral mixture manufacturer in Antananarivo, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a blend made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dairy cows, zebu, goats, calves and checked sheep</li>
                             <li><i class="fas fa-check"></i> For straw, hill grass, winter fodder and bran</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> 1 kg for a household, 20 kg for a farm</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 kg to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What Red Soil Has and Has Not</h2>
-                    <p class="vpro-science-desc">Rust is not a balanced diet.</p>
+                    <h2 class="vpro-science-title">Minerals to Check on Local Feeds</h2>
+                    <p class="vpro-science-desc">Forage tests give a better answer than appearance.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Iron</h3>
-                                <p>In abundance, on shoes too.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <div>
                                 <h3>Phosphorus</h3>
-                                <p>Held tight. The grass gets little.</p>
+                                <p>Often low in grass from old, weathered soils.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Zinc and Others</h3>
-                                <p>Often worth testing for.</p>
+                                <h3>Calcium</h3>
+                                <p>Needed beside rice bran, which contains much more phosphorus.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <h3>Zinc</h3>
+                                <p>Important for hooves, skin and fertility, and worth testing.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Test,<br>Top Up, Protect</h2>
+      <h2>Weigh, Mix<br>and Divide</h2>
       <p>
-        Hills and cows alike.
+        Each animal should receive its own share.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Test</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Forage first, or at least ask locally.
+          Use a small scale once, then mark a cup for the daily amount.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Top Up</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          By grams, daily, in feed.
+          Stir into slightly damp bran or chopped fodder.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Protect</h3>
+        <h3>Step 3: Divide</h3>
         <p>
-          The bag from rain, the slope from ruin.
+          Feed separately, so that strong animals do not take everything.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Minerals for Animals on Red Hills</h2>
-                <p>Old tropical soils cling to phosphorus, and grass that grows on them is often short of it. Cattle respond with late calves, slow growth and an odd taste for bones. A mineral mixture manufacturer in Antananarivo's market can offer a measured daily addition. Local advice and forage tests should show how much sense it makes in your valley, and a vet should look at animals that chew bones. Remove the bones in any case.</p>
-                <p>The composition per kilogram is 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, along with vitamins and lactobacillus. As a guide, a cow gets 40 to 50 grams per day, and a calf, goat or sheep 20 to 25 grams. For two cows a kilogram lasts for ten days or so. Buy accordingly, and not for eternity.</p>
-                <p>There's plenty of iron in red soil, and animals swallow it with muddy grass. So don't add more without a finding. Too much iron can get in the way of copper and zinc. Nature sometimes overdoes things, and it isn't our job to encourage her.</p>
-                <p>Give it in bran, cassava or chopped fodder, a bit damp, in a trough or half a tyre. If four animals share, use four heaps. Otherwise the strongest will be extremely well mineralised and the other three will be polite.</p>
-                <p>Sheep need a copper check, and males on much bran need a check of calcium against phosphorus. Keep the pack dry. In February a forgotten bag turns into a red brick that not even the kiln would accept.</p>
-                <p>Build a hill in a basin. Let the children heap up red earth, stick in a few tufts of grass and sprinkle a spoon of flour on top for the minerals. Now it rains, from a watering can with holes. The flour runs down, the grass leans over, and at the bottom of the basin a pink sea appears. Everyone's seen this from the bus after a storm, but never understood that it was their cow's zinc. Build a second hill, this time with little ridges across, more grass and a hedge of twigs. Rain once more. The sea stays nearly clear. That was the lesson on soil. The second one's shorter: beside each hill place a toy cow, and beside the bare one a spoonful of mineral powder, too, because hedges take years to grow and she's hungry tonight. A child will certainly ask why you don't do both. Tell them that this is the most intelligent question ever put at the basin, and that you'll begin with the hedge on Saturday.</p>
-                <p>For milk continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for oxen and goats with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and for birth with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture feeds the cow today, and the hedge will feed her in ten years. She has asked for both, in that order.</p>
+                <h2>Mineral Feeding for Dairy Cows, Zebu and Goats</h2>
+                <p>Cattle that chew bones or soil may be short of phosphorus. A mineral mixture manufacturer in Antananarivo's market can offer a measured daily supply, although a veterinarian should first examine animals with this habit. Remove old bones from pasture, since they can carry botulism. Forage analysis or advice from a livestock officer will show how serious the shortage is.</p>
+                <p>One kilogram of our product contains 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, with added vitamins and lactobacillus. The general guide is 40 to 50 grams per day for an adult cow and 20 to 25 grams for a calf, goat or sheep. The amount has to be adjusted when compound feed or a lick already supplies minerals.</p>
+                <p>A simple calculation helps small farms to buy correctly. Two cows receiving 50 grams each use one kilogram in ten days, and a 20 kg bag would last them more than six months. Smaller packs are therefore better for a household, while cooperatives can order larger bags and share them soon after opening.</p>
+                <p>Extra iron is seldom needed on red soils, because animals swallow it with muddy grass. High iron intake can also reduce the use of copper and zinc. This is a good reason to avoid products with added iron unless a veterinarian has found anaemia. Our mixture should be judged by its calcium, phosphorus and zinc values.</p>
+                <p>Rice bran changes the balance of a ration. Males that eat a great deal of it can develop urinary stones when phosphorus exceeds calcium, so the total diet needs to be calculated. Sheep are sensitive to copper, and the batch composition should be checked for them together with other feeds.</p>
+                <p>Cows close to calving also need separate advice, as calcium-rich minerals are often unsuitable in the final weeks. After calving they can return to a regular daily amount. Keep the bag closed and off the floor in the rainy season, because damp powder hardens and is difficult to measure.</p>
+                <p>For energy and udder products see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for rumen support <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and for weak animals <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture cannot replace forage, but fed every day in the right quantity it can close one of the most common gaps in highland rations.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For forage grown on poor red soils</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Antananarivo</h2>
-                <p>Shops can sell by household: two cows, ten days, one kilogram. A mineral mixture supplier in Antananarivo is glad to check such a table before it goes on the wall.</p>
-                <p>Tell us forage, bran and any lick in use. Mineral mixture has to be planned around these and not dropped on top of them.</p>
-                <p>Order ahead of the rains and store high. Red water's especially fond of the lowest shelf.</p>
-                <p>On neighbouring hills:</p>
+                <p>Please list the forage, bran and any mineral block already in use. A mineral mixture supplier in Antananarivo can then compare total calcium and phosphorus before proposing an amount.</p>
+                <p>Cooperatives may collect orders from many small herds and import through one company. Mineral mixture in this case is best packed in sizes that members can take home unopened.</p>
+                <p>Order before the rains and store the bags on raised boards.</p>
+                <p>Products that complement minerals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For the milk belt.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For zebu, goats and sheep.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at calving, on advice.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins, liver and recovery.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with their own minerals.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Cooperatives and wholesalers can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small mineral packs with their brand</a>.</p>
+                <p>Dairy groups can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Antananarivo</h2>
-                <p>Limits for minerals and vitamins, live bacteria and species text all have to be confirmed on your side. If you need a mineral mixture exporter in Antananarivo, include any forage tests, even old ones.</p>
-                <p>All else is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How pink was the sea? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Your importer will need the composition, the source of the mineral salts and the label text. If you need a mineral mixture exporter in Antananarivo, request these with the sample.</p>
+                <p>Shipping information is given on the <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export page</a>.</p>
+                <p>To calculate a yearly quantity, <a href="../contact-us.php" title="Contact Us">send your herd numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually not without a diagnosis. They may take in a lot with soil, and excess can hinder copper and zinc.</p>
+                        <p>Usually not without a diagnosis. They swallow iron with soil, and an excess can reduce the use of copper and zinc.</p>
                     </div>
                 </div>
 
@@ -322,7 +322,7 @@
       "name": "Do animals on red soil need extra iron?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually not without a diagnosis. They may take in a lot with soil, and excess can hinder copper and zinc."
+        "text": "Usually not without a diagnosis. They swallow iron with soil, and an excess can reduce the use of copper and zinc."
       }
     },
     {

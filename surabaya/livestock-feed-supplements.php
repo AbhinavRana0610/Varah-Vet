@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Surabaya | Varah";
-  $description = "Livestock feed supplement range from India for Surabaya buyers and East Java cattle, goat and sheep keepers from Varah Healthcare: rumen, bloat, stress.";
+  $description = "Livestock feed supplement range from Varah Healthcare, India, for Surabaya dealers and East Java cattle, goat and sheep farms: rumen and bloat support.";
   $keyword = "Livestock Feed Supplements manufacturer in Surabaya,Livestock Feed Supplements supplier in Surabaya,Livestock Feed Supplements exporter in Surabaya,Third party manufacturing of livestock feed supplements in Surabaya,Private label livestock feed supplements in Surabaya";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,14 +68,14 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Surabaya</h1>
-                    <p class="vpro-product-subtitle">Across the Bridge Lives a Small Red Bull With Large Ambitions</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Cattle, Goats and Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>Cross the long bridge to Madura, and you meet compact red cattle who race each other in gold headdresses and then go back to eating maize leaves as though nothing had happened. For cattle, goat and sheep keepers, dealers and importers that need a livestock feed supplement manufacturer in Surabaya, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>East Java and Madura keep a large share of Indonesia's beef cattle, along with many goats and sheep. Most of them live on maize stover, rice straw, cane tops and cut grass, with concentrate added for fattening. For farms, feedlots, dealers and importers that need a livestock feed supplement manufacturer in Surabaya, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For Madura cattle, crossbreds and feedlots</li>
+                            <li><i class="fas fa-check"></i> For Madura, Ongole-type and crossbred cattle</li>
                             <li><i class="fas fa-check"></i> For goats and sheep in raised pens</li>
-                            <li><i class="fas fa-check"></i> For maize stover, rice straw, cane tops and bran</li>
+                            <li><i class="fas fa-check"></i> For stover, straw, cane tops and bran rations</li>
                             <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress support</li>
                         </ul>
                     </div>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Champion's Real Training</h2>
-                    <p class="vpro-science-desc">The headdress is for later.</p>
+                    <h2 class="vpro-science-title">Feeding Risks Through the Year</h2>
+                    <p class="vpro-science-desc">Feed supply changes with harvest and rainfall.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Morning</h3>
-                                <p>Washed, walked, admired.</p>
+                                <h3>After Maize Harvest</h3>
+                                <p>Dry stalks fill the rumen but provide little protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Noon</h3>
-                                <p>Shade and maize leaf. No interviews.</p>
+                                <h3>Rainy Months</h3>
+                                <p>Wet young greens can cause bloat and loose dung.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Night</h3>
-                                <p>Rest on a dry floor.</p>
+                                <h3>Fattening Period</h3>
+                                <p>Cassava and bran raise energy quickly and can upset digestion.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Chop,<br>Balance, Settle</h2>
+      <h2>Chop, Balance<br>and Observe</h2>
       <p>
-        A programme without gold.
+        Better use of residues comes before a rumen product.
       </p>
     </div>
 
@@ -154,7 +154,7 @@
         </div>
         <h3>Step 1: Chop</h3>
         <p>
-          So that stalks are eaten, not worn.
+          Cut stalks short so that animals eat more of the whole plant.
         </p>
       </div>
 
@@ -169,7 +169,7 @@
         </div>
         <h3>Step 2: Balance</h3>
         <p>
-          Protein and minerals beside the straw.
+          Add a protein source and minerals to straw and stover.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Settle</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Same hours and same person.
+          Check dung, cud chewing, appetite and belly shape every day.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Feeding Ruminants in East Java</h2>
-                <p>After the maize harvest the whole province is full of stalks, and a cow looks at them as you might look at a bamboo chair. A livestock feed supplement manufacturer in Surabaya's market can support the rumen that must deal with this furniture, but chopping, ensiling and a protein source will do more. Straw and stover fill a cow. They hardly feed her. One is measured by the belly and the other by the back.</p>
-                <p>Cassava, bran, molasses and factory leftovers can fatten bulls nicely, or knock them over. Raise starch and sugar slowly, keep long fibre available and look at the dung. If it goes grey and foamy, step back. The bull will not complain. He'll merely stop paying his way.</p>
-                <p>Goats and sheep live in slatted houses on stilts, and rightly so. Clear out beneath, since what falls down climbs back up as smell and worms. When eyelids turn pale, let the vet test before iron is given.</p>
-                <p>Before the feast of sacrifice, animals pour into the city from every hill. They arrive thirsty, sore and among strangers. Water, shade, hay and a quiet corner come first. A livestock feed supplement for stress may help alongside, by label. Any limping, drooling or feverish animal has to be reported, whatever the price that was agreed.</p>
-                <p>Bloat after wet greens, legumes or stolen bran shows on the left. If he is bright and only slightly round, a mild product might suit. If he is stretched, panting or staggering, you want a vet, running.</p>
-                <p>Hold a race of the slowest. On a calm afternoon draw a starting line in the yard and put a basin of water ten metres off. Let each animal walk to it in its own time, on a loose rope, while the family judges like the crowd at the bull races, but silently. No whips, no shouting, no gold. You're looking for the short step, the dropped head, the hoof put down on its edge, the one that stops halfway to cough. Give points for a smooth back and an eager nose. The winner is not the one that arrives first. It is the one about whom nobody could write anything. The last three will be examined tomorrow. Do it monthly, and lameness will be discovered on a Tuesday and not at market. One old cow has won four times. She has asked, through her owner, about the headdress.</p>
-                <p>Find daily grams at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak animals at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and dairy cows at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Give a livestock feed supplement a chopped, balanced ration to work on. Gold may be worn by the cow, if she stands still for it.</p>
+                <h2>Feeding Cattle, Goats and Sheep on Local Residues</h2>
+                <p>Maize stover is plentiful after harvest, yet cattle that eat little else lose condition. A livestock feed supplement manufacturer in Surabaya's market should explain this limit clearly. Chopping, ensiling while the plant is still green and adding legume leaves or another protein feed bring a larger improvement than a rumen product alone. The supplement can then support digestion of a more complete ration.</p>
+                <p>Fattening rations often contain cassava waste, bran, molasses and other factory by-products. Raise them over two to three weeks and always keep long fibre available. Grey, foamy or sour-smelling dung, a drop in appetite and less cud chewing are signs to step back. Sudden collapse or severe dullness after a large starch meal needs an urgent vet visit.</p>
+                <p>Raised slatted pens keep goats and sheep dry and reduce contact with dung. The space below still has to be cleaned regularly. Animals with pale eyelids should be examined for worms before iron is considered. Kids and lambs need colostrum, dry bedding and a warm corner on wet nights.</p>
+                <p>Large numbers of cattle, goats and sheep are moved before Eid al-Adha. Give arriving animals water, shade, hay and rest before concentrate. Stress support may be used for a few days where the label allows it. Animals with fever, drooling, mouth sores or lameness must be isolated and reported, even if a sale has already been agreed.</p>
+                <p>Bloat appears as swelling high on the left side, often after wet legumes, young grass or stolen bran. A 100 ml bloat product may help in a mild case under veterinary advice. An animal with a tight belly, laboured breathing or an unsteady walk is in danger and needs a vet immediately.</p>
+                <p>Leucaena leaves are a useful protein feed in dry areas, but animals that are not used to them should receive limited amounts. The plant contains mimosine, which can cause hair loss and poor growth at high intake. Mix the leaves with other forage and ask a livestock officer about a safe share.</p>
+                <p>Daily needs are covered by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak animals by <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cows by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should have a stated reason and a limited period of use. Lasting improvement depends on forage quality, protein, clean water and healthy feet.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Surabaya</h2>
-                <p>Mention what fills the trough by season: stover in one, cane tops in another, fresh grass in the rains. A livestock feed supplement supplier in Surabaya can't choose for a whole year from one photograph taken in January.</p>
-                <p>Feedlots ought to add days on feed and starch level, and goat keepers slat height and flock size. A livestock feed supplement behaves differently in each case.</p>
-                <p>Feast traders should order early, sell calmly and leave time for a proper rest between lorry and buyer.</p>
-                <p>Others on the track:</p>
+                <p>Describe the main feed in each season, because stover, cane tops and fresh grass create different needs. A livestock feed supplement supplier in Surabaya can then recommend a product for the period in question.</p>
+                <p>Feedlots should add days on feed and concentrate level, while goat keepers can send herd size and housing. Each livestock feed supplement must be checked for the species named on its label.</p>
+                <p>Traders preparing for Eid al-Adha should place enquiries well ahead of the season.</p>
+                <p>Other products for ruminant farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For the milk hills.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving dairy cows, on advice.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Dealers on both sides of the bridge can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant line of their own</a>.</p>
+                <p>Dealers in Java and Madura can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant range of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Surabaya</h2>
-                <p>Live yeast, enzymes and herbs each want their own line on the importer's checklist, and halal evidence perhaps another. If you need a livestock feed supplement exporter in Surabaya, tell us the season, the feed and the animal.</p>
-                <p>What happens then is explained at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
-                <p>Who won the slow race? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast, enzymes and herbs need separate entries in the importer's review, and halal evidence may be requested for each. If you need a livestock feed supplement exporter in Surabaya, state the season, main feed and species in your enquiry.</p>
+                <p>What follows is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>For advice on a suitable format, <a href="../contact-us.php" title="Contact Us">describe your ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,21 +274,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should a feast trader check on arrival?</span>
+                        <span>What should a trader check when animals arrive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Breathing, eyes, mouth, feet and walking. Separate doubtful animals, offer water and hay, and call the veterinary service.</p>
+                        <p>Check breathing, eyes, mouth, feet and walking. Separate doubtful animals, offer water and hay, and call the veterinary service.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply feedlots and small keepers?</span>
+                        <span>Do you supply both feedlots and small keepers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Requirements differ, but both may ask. A livestock feed supplement supplier in Surabaya can suggest suitable pack sizes.</p>
+                        <p>Both can enquire through an importer. A livestock feed supplement supplier in Surabaya can suggest suitable pack sizes.</p>
                     </div>
                 </div>
 
@@ -321,18 +321,18 @@
     },
     {
       "@type": "Question",
-      "name": "What should a feast trader check on arrival?",
+      "name": "What should a trader check when animals arrive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Breathing, eyes, mouth, feet and walking. Separate doubtful animals, offer water and hay, and call the veterinary service."
+        "text": "Check breathing, eyes, mouth, feet and walking. Separate doubtful animals, offer water and hay, and call the veterinary service."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply feedlots and small keepers?",
+      "name": "Do you supply both feedlots and small keepers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Requirements differ, but both may ask. A livestock feed supplement supplier in Surabaya can suggest suitable pack sizes."
+        "text": "Both can enquire through an importer. A livestock feed supplement supplier in Surabaya can suggest suitable pack sizes."
       }
     },
     {

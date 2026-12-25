@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Berlin | Varah";
-  $description = "Animal nutrition supplements from India for Berlin vets, riding stables, sheep, goat and cattle keepers and importers from Varah Healthcare: iron, liver.";
+  $description = "Animal nutrition supplements from India for Berlin vets, farms and importers: iron, liver, vitamin and energy support for recovery by Varah Healthcare.";
   $keyword = "Animal Nutrition Supplements manufacturer in Berlin,Animal Nutrition Supplements supplier in Berlin,Animal Nutrition Supplements exporter in Berlin,Third party manufacturing of animal nutrition supplements in Berlin,Private label animal nutrition supplements in Berlin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Berlin</h1>
-                    <p class="vpro-product-subtitle">A Pharmacy on Every Corner and a Pony in the Backyard</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for Recovering Farm Animals</p>
 
                     <div class="vpro-product-features">
-                        <p>Kreuzberg has more city farms than one would think. Between a bicycle shop and a mosque stands a pony who has carried three generations of children round the same tree, and would like a word with somebody about his teeth. For clinics, stables, farms and importers that need an animal nutrition supplements manufacturer in Berlin, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Veterinary practices, feed shops and farms around the capital meet weak animals for many different reasons, from worms and lambing to a hard birth or a poor batch of hay. Nutrition can support recovery once the reason is known. For clinics, traders and importers in search of an animal nutrition supplements manufacturer in Berlin, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For practices, stables, city farms and livestock keepers</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and horses by label</li>
-                            <li><i class="fas fa-check"></i> For recovery after illness, moult or a long winter</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy, immunity</li>
+                            <li><i class="fas fa-check"></i> For veterinary practices, farms and feed shops</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry as stated on the label</li>
+                            <li><i class="fas fa-check"></i> For recovery after illness, birth or poor feeding</li>
+                            <li><i class="fas fa-check"></i> Iron, liver, vitamin, energy and immunity products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Consultation in the Yard</h2>
-                    <p class="vpro-science-desc">Please hold the pony.</p>
+                    <h2 class="vpro-science-title">Findings That Change the Feeding Plan</h2>
+                    <p class="vpro-science-desc">A vet can say which of them applies.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Teeth</h3>
-                                <p>The most frequent supplement deficiency.</p>
+                                <h3>Worm Burden</h3>
+                                <p>Faecal samples show whether parasites are the reason for thin or pale animals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Belly</h3>
-                                <p>Fat outside, empty inside?</p>
+                                <h3>Trace Element Status</h3>
+                                <p>Blood or liver values can confirm a suspected lack of selenium or copper.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Hooves</h3>
-                                <p>They remember the summer.</p>
+                                <h3>Feed Quality</h3>
+                                <p>Mould, low energy and high fibre explain many cases of poor condition.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Open Wide,<br>Look, Decide</h2>
+      <h2>Diagnose, Treat<br>and Support</h2>
       <p>
-        Carrots afterwards.
+        Set an end date at the beginning.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Open Wide</h3>
+        <h3>Step 1: Diagnose</h3>
         <p>
-          Once a year at the very least.
+          Examine the animal and take samples where needed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          With a vet, a lamp and patience.
+          Use medicines only as prescribed and record waiting periods.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Decide</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Treat, feed differently, or support.
+          Offer good feed and one suitable product until the agreed date.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Support With a Name and an End Date</h2>
-                <p>In a city that sells turmeric to dogs, restraint is a unique selling point. An animal nutrition supplements manufacturer in Berlin's market can offer iron, liver, vitamin, energy and immune products for a stage a vet has named, for a certain number of days. Whether each one can be sold in the EU, and under which description, has to be checked by the importer. Feed must not claim to prevent, treat or cure disease.</p>
-                <p>Ponies on city farms are seldom undernourished. Rather, they're round, bored and in danger of laminitis. Less sugar, weighed hay, exercise, a muzzle on spring grass. A tonic would be the wrong present.</p>
-                <p>Thin old horses need a dentist, soaked fibre and a blood test. Horses entered in competitions are subject to doping rules, so compare each ingredient with the current list.</p>
-                <p>Sheep and goats that graze solar parks and dykes pick up worms like everybody else. Take dung samples, treat with a purpose, record it. Iron comes after the cause has been found. Copper, for sheep, is a matter of caution from the outset.</p>
-                <p>Pale, tired or feverish cattle go to the vet's list and not to ours.</p>
-                <p>Hold a children's clinic. On Saturday set up a table beside the pony, with a real vet if you can get hold of one, and let the children be assistants. The first counts breaths, with a finger in the air for each. The second runs a hand along the ribs, may you feel them, may you see them? The third looks at the droppings and is envied for it. The fourth reads aloud what's written on the bucket in the tack room, for whom, how much, how long. For how long, it doesn't say. Then for how long has he been getting it? Everyone looks at the lady who runs the farm. Since the time of her predecessor. The children, who are strict, write STOP on a label and draw a sad carrot. The vet nods, looks into the pony's mouth and finds a tooth like a mountain peak. So that was why! On Monday it's filed down, and on Thursday he's eating again like a horse three times his size. The bucket is empty, washed, and serves as a drum. The pony has put up with it all in silence. He's from Berlin, and doesn't let on.</p>
-                <p>Healthy animals live on decent forage, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> where a gap has been worked out, and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> when needed. End animal nutrition supplements on the date on the label. Once round the tree, please. Then it's the next child's turn.</p>
+                <h2>Recovery Support With a Clear Purpose</h2>
+                <p>Several similar products are often used side by side because nobody has compared their labels. An animal nutrition supplements manufacturer in Berlin's market should help to avoid that. Iron, vitamins A and D, selenium and copper can all do harm in excess. One product with a stated purpose, a daily amount and an end date is easier to control than three with overlapping contents.</p>
+                <p>The importer has to check how each item is classified in the EU and whether its ingredients are authorised for the species. A feed may support normal body functions. It may not claim to prevent, treat or cure a disease. Practices should therefore receive neutral product facts, and never leaflets that read like those of a medicine.</p>
+                <p>Sheep and goats used to graze dykes, heath and solar parks are exposed to roundworms, particularly in warm and damp weeks. Regular faecal samples show when treatment is necessary and whether the wormer still works. Iron may be considered after blood loss has been confirmed and treated. It cannot replace the treatment itself.</p>
+                <p>Cattle recovering from a difficult calving, lameness or fever first need water, fresh feed and a dry place to lie. Appetite is the best sign of progress. Liver or energy products can accompany this phase on the vet's advice, for instance in cows with ketosis, but a cow that refuses feed must be examined again.</p>
+                <p>Soils in northern and eastern Germany often supply little selenium. Newborn lambs, kids and calves may develop muscle weakness when the mother's ration was poor in selenium and vitamin E. The gap between enough and too much is narrow. Tests and professional dosing are necessary, and all products containing selenium must be added together.</p>
+                <p>Winter housing brings other problems. Hay stored for many months has lost most of its vitamin A activity, and animals without sunlight rely on vitamin D from feed. A good mineral feed normally covers both. An extra vitamin course makes sense only when the regular ration does not provide them or when intake has fallen for a time.</p>
+                <p>Healthy ruminants are better served by decent forage and, where a gap exists, by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Rumen and stress products are listed under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and items for birds under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements should end when the animal eats, moves and produces normally again.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Berlin</h2>
-                <p>Practices can name three situations in which something is missing from their shelf. An animal nutrition supplements supplier in Berlin will check if a product exists and if it can be placed lawfully.</p>
-                <p>Stables should send age, weight, workload, hay test and current buckets. Animal nutrition supplements in a tack room tend to multiply in the dark.</p>
-                <p>Request composition and storage details in German or English.</p>
-                <p>Around the corner:</p>
+                <p>Describe the species, the diagnosis and the stage of recovery you want to support. An animal nutrition supplements supplier in Berlin can check whether a matching product exists and which data your importer needs.</p>
+                <p>Retail staff should know their limits. Animal nutrition supplements must not be recommended for animals with fever, breathing problems or unexplained weakness.</p>
+                <p>Store opened liquids as directed and discard what is left after the stated period.</p>
+                <p>Other products to consider:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Practices and shops might look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line with their own name</a>.</p>
+                <p>Practices and shops can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Berlin</h2>
-                <p>Class, additives and wording must be settled by the importer, ideally with a feed-law specialist. If you need an animal nutrition supplements exporter in Berlin, tell us species and stage.</p>
-                <p>Next steps can be found at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who got to do the droppings? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Classification should be settled with a feed law specialist. If you need an animal nutrition supplements exporter in Berlin, name the species and intended use so that the correct data sheet can be sent.</p>
+                <p>See also the section on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Which product data does your practice need? <a href="../contact-us.php" title="Contact Us">Let us know</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why is an old horse losing weight?</span>
+                        <span>Why does a cow stay thin although she eats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Teeth are a frequent cause, along with parasites, disease or unsuitable fibre. Ask a vet before buying a supplement.</p>
+                        <p>Possible reasons include parasites, chronic disease, lameness or a ration with too little energy. A vet should examine her before any supplement is bought.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What can city farms do for fat ponies?</span>
+                        <span>Can several vitamin products be combined?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Weigh hay, reduce sugar and lush grass, and increase exercise. A vet should assess the risk of laminitis.</p>
+                        <p>Not without a calculation. Vitamins A and D and trace elements such as selenium can add up to harmful amounts.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is iron good for tired sheep?</span>
+                        <span>Is iron useful for tired sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not without a finding. Contact us as an animal nutrition supplements exporter in Berlin after dung test, vet's advice and a copper check.</p>
+                        <p>Only after a diagnosis. Contact us as an animal nutrition supplements exporter in Berlin once a faecal test, the vet's advice and a copper check are available.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is an old horse losing weight?",
+      "name": "Why does a cow stay thin although she eats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Teeth are a frequent cause, along with parasites, disease or unsuitable fibre. Ask a vet before buying a supplement."
+        "text": "Possible reasons include parasites, chronic disease, lameness or a ration with too little energy. A vet should examine her before any supplement is bought."
       }
     },
     {
       "@type": "Question",
-      "name": "What can city farms do for fat ponies?",
+      "name": "Can several vitamin products be combined?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Weigh hay, reduce sugar and lush grass, and increase exercise. A vet should assess the risk of laminitis."
+        "text": "Not without a calculation. Vitamins A and D and trace elements such as selenium can add up to harmful amounts."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "Is iron good for tired sheep?",
+      "name": "Is iron useful for tired sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not without a finding. Contact us as an animal nutrition supplements exporter in Berlin after dung test, vet's advice and a copper check."
+        "text": "Only after a diagnosis. Contact us as an animal nutrition supplements exporter in Berlin once a faecal test, the vet's advice and a copper check are available."
       }
     }
   ]

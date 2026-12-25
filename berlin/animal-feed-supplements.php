@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Berlin | Varah";
-  $description = "Animal feed supplements from India for Berlin importers, distributors, dairy, sheep, goat, horse and poultry farms, supplied by Varah Healthcare.";
+  $description = "Animal feed supplements supplier in Berlin: Varah Healthcare, India, makes cattle, sheep, goat and poultry products for importers, traders and farms.";
   $keyword = "Animal feed supplements manufacturer in Berlin,Animal feed supplements supplier in Berlin,Animal feed supplements exporter in Berlin,Third party manufacturing of animal feed supplements in Berlin,Private label animal feed supplements in Berlin,Veterinary feed supplements Berlin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Berlin</h1>
-                    <p class="vpro-product-subtitle">Please Take a Number. The Number Is 417.</p>
+                    <p class="vpro-product-subtitle">Cattle, Sheep, Goat and Poultry Supplements for Buyers in Berlin and Brandenburg</p>
 
                     <div class="vpro-product-features">
-                        <p>The screen shows 38. There is a machine for coffee, a poster about dogs and a man who has brought sandwiches, because he has been here before. Berlin teaches you to come prepared. For importers, distributors and farms that need an animal feed supplements manufacturer in Berlin, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
+                        <p>Berlin is surrounded by the farms of Brandenburg, where large dairy herds, suckler cows, sheep flocks and laying hens are kept on mostly light, sandy land. Feed traders in the capital serve these farms as well as smallholders at the edge of the city. For importers, distributors and farms looking for an animal feed supplements manufacturer in Berlin, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For feed businesses, importers and farm suppliers</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, horses and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, with a full ingredient list</li>
-                            <li><i class="fas fa-check"></i> German label checked before anything is printed</li>
+                            <li><i class="fas fa-check"></i> For feed importers, distributors and farm suppliers</li>
+                            <li><i class="fas fa-check"></i> Products for cattle, sheep, goats and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, with the full ingredient list on request</li>
+                            <li><i class="fas fa-check"></i> German label text checked before printing</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What to Bring With You</h2>
-                    <p class="vpro-science-desc">Originals and one copy.</p>
+                    <h2 class="vpro-science-title">Three Facts to Collect Before Comparing Products</h2>
+                    <p class="vpro-science-desc">They decide whether a supplement is needed at all.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Animal</h3>
-                                <p>Species, age and purpose.</p>
+                                <h3>Species and Stage</h3>
+                                <p>A dry cow, a lactating goat and a laying hen have very different requirements.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ration</h3>
-                                <p>As fed, in kilograms.</p>
+                                <h3>Present Ration</h3>
+                                <p>List forage, concentrate and mineral feed with the kilograms or grams actually fed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Question</h3>
-                                <p>One sentence is enough.</p>
+                                <h3>Legal Category</h3>
+                                <p>Complementary feed, premix and feed additive follow different rules in the EU.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wait,<br>Ask, Leave Wiser</h2>
+      <h2>From Enquiry<br>to Decision</h2>
       <p>
-        Window nine, please.
+        Every step can end with a clear no.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wait</h3>
+        <h3>Step 1: Describe</h3>
         <p>
-          Do not order out of boredom.
+          State the animal, the problem and the feed already in use.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ask</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Is it permitted, needed and paid for?
+          Set the product analysis against the ration and the EU limits.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Leave Wiser</h3>
+        <h3>Step 3: Confirm</h3>
         <p>
-          Even if the answer is no.
+          Let the importer clear category, label and claims before ordering.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Enquiries That Come Prepared</h2>
-                <p>Brandenburg starts where the S-Bahn ends, with sand, pines, large dairies and small farms with goats and a shop. An animal feed supplements manufacturer in Berlin's market has to be useful to both, and must accept that both ask precise questions. What is it? What is it for? In which category does it fall? We answer with composition and data rather than with enthusiasm.</p>
-                <p>European feed law decides what may be sold. The importer has to confirm that every additive is authorised for the species, that the establishments and import route qualify, and that label and claims are correct in German. We do not describe any of our products as approved in the EU. If a formula doesn't fit, it can be adapted, or it should stay at home.</p>
-                <p>Farms certified as organic have a further rulebook and an inspector. We don't present our range as certified organic, so ask your control body before you ask us for a price.</p>
-                <p>Sandy soils, dry summers and hard frosts shape the forage here. Test it. In many cases the result is a shorter shopping list, and that suits us, because customers with short lists come back.</p>
-                <p>Feed supplements support healthy animals on a decent ration. For sick ones there are vets, and they keep their own waiting rooms.</p>
-                <p>Open an office for one hour. Put a table in the feed store, a lamp on it, a stamp and a roll of numbers. Every product on the shelf has to draw one and wait. Number one, please! The bucket with the blue lid steps forward. Species? Cattle. Purpose? Silence. Opened when? In spring, there is a spider in it. Application rejected, next. Number two can show everything: contents, dose, batch, date, and a cow that needs it. Stamp. Number three is a liquid that has been standing there since the previous tenant and refuses to give evidence. By the end of office hours eleven applicants have turned into four, who are given a place at eye level and a form with the daily amount. The rest are recorded, properly disposed of, or returned. Then switch off the lamp and put up the sign, closed until further notice. If somebody arrives with a new tub under one arm in the meantime, they must draw a number like everyone else. It's a relief how few feel like waiting.</p>
-                <p>Dairies are served at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, sheep and goat keepers at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and poultry farms at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Give animal feed supplements a number and hear them out. 39. We're getting there.</p>
+                <h2>Selecting Supplements for Farms Around the Capital</h2>
+                <p>Buyers in this region tend to ask exact questions, and they are right to do so. An animal feed supplements manufacturer in Berlin's market should be able to say what a product contains, which animal it is made for, how many grams are fed and what the daily cost will be. Our replies therefore begin with the composition sheet. Brochures and pictures can follow once the figures make sense.</p>
+                <p>EU feed law sets the frame. The importer confirms that each additive is authorised for the intended species, that the manufacturing establishment meets the import conditions, and that the German label is complete. We make no statement that any of our products is approved in the EU. If an ingredient does not fit, a changed formula can be discussed.</p>
+                <p>Many German feed businesses work within private quality schemes such as QS or GMP+, and some dairies and egg packers accept only feed that needs no genetic modification label. These demands go beyond the law. Our units hold ISO and GMP certification, which is a different matter, so ask your customers which scheme they need before you compare offers.</p>
+                <p>Sandy soils hold little water, and a dry early summer quickly reduces grass and maize yields. Forage quality then changes from one field to the next. An analysis of each cut costs little compared with a season of wrong feeding. It often shows that energy or protein is short, which a mineral or herbal product cannot replace.</p>
+                <p>Organic farming has a visible place in Brandenburg, and organic farms may use only the substances allowed by their rules. We do not offer our range as certified organic. The control body has to see the complete ingredient list and give its view before such a farm buys anything.</p>
+                <p>Supplements also need order on the farm. Keep them in closed original packs, separate the products for sheep from those containing added copper, and write the opening date on every container. Expired goods should be removed from the store. A short list on the wall with product, animal and daily amount prevents double feeding by different workers.</p>
+                <p>Dairy farms can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, sheep, goat and beef farms with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and egg or broiler farms with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Used against a known gap and in a measured amount, animal feed supplements can complete a sound ration. They are not a treatment for sick animals.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Berlin</h2>
-                <p>Come to the window with species, ration, importer, annual volume and pack. An animal feed supplements supplier in Berlin can then answer in one letter instead of five.</p>
-                <p>State whether the farm is conventional or organic. Animal feed supplements which suit one may be excluded in the other.</p>
-                <p>For farm shops and city keepers, small packs with clear grams are kinder than a big sack.</p>
-                <p>Windows now open:</p>
+                <p>Please include the species, ration, annual volume, pack size and name of the importing company. With this information an animal feed supplements supplier in Berlin can answer without a long exchange of emails.</p>
+                <p>Say whether the farm is conventional or organic. Animal feed supplements that suit the first may be excluded on the second.</p>
+                <p>Farm shops and small keepers usually need packs of one to five kilograms with a clear measure in grams.</p>
+                <p>Product groups for different farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows and heifers.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Businesses with their own brand should go to <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Companies with their own brand can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Berlin</h2>
-                <p>We manufacture, test and code. The importer checks law, border procedure, label and sale. If you need an animal feed supplements exporter in Berlin, enclose your question in one sentence.</p>
-                <p>The procedure is set out on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who was number three? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production, testing and batch coding take place in India. The importer is responsible for feed law, border procedures and sale. If you need an animal feed supplements exporter in Berlin, send your list of required documents with the first message.</p>
+                <p>The order of work is set out on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you have a ration or a product list ready? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

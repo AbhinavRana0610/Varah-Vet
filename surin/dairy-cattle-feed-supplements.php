@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Surin | Varah";
-  $description = "Dairy cattle feed supplements from India for Surin milk farms, smallholders and importers from Varah Healthcare: energy, calcium, udder and breeding.";
+  $description = "Dairy cattle feed supplements supplier in Surin: Varah Healthcare, India, offers energy, calcium, udder and breeding support for small dairies.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Surin,Dairy Cattle Feed Supplements supplier in Surin,Dairy Cattle Feed Supplements exporter in Surin,Third party manufacturing of dairy cattle feed supplements in Surin,Private label dairy cattle feed supplements in Surin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Surin</h1>
-                    <p class="vpro-product-subtitle">Five Cows Behind the Rice Barn</p>
+                    <p class="vpro-product-subtitle">Feeding Support for Small Dairy Herds That Depend on Straw and Cut Forage</p>
 
                     <div class="vpro-product-features">
-                        <p>The barn holds the finest jasmine rice in the kingdom, if you ask its owner. Behind it live five black-and-white cows who are given the straw and have opinions on the arrangement. For small dairies, cooperatives and importers that need a dairy cattle feed supplements manufacturer in Surin, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairying is a smaller activity in Surin than rice or beef, and milking cows are usually crossbreds kept in family herds. Forage quality in the long dry season decides much of their yield. For cooperatives, dairy farms, vets and importers that need a dairy cattle feed supplements manufacturer in Surin, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For smallholder dairies in rice country</li>
-                            <li><i class="fas fa-check"></i> For straw, cassava, Napier and corn silage</li>
-                            <li><i class="fas fa-check"></i> For long dry months and hot barns</li>
-                            <li><i class="fas fa-check"></i> Chosen by stage, tested by milk slip</li>
+                            <li><i class="fas fa-check"></i> For small dairies, cooperatives and vets</li>
+                            <li><i class="fas fa-check"></i> For straw, Napier, maize silage and cassava rations</li>
+                            <li><i class="fas fa-check"></i> For calving, peak milk, breeding and hot weather</li>
+                            <li><i class="fas fa-check"></i> Selected by lactation stage and forage quality</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Rice for Us, Straw for Her</h2>
-                    <p class="vpro-science-desc">Let us be fair about it.</p>
+                    <h2 class="vpro-science-title">What Straw Leaves Out</h2>
+                    <p class="vpro-science-desc">A milking cow on straw needs these gaps filled.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Grain</h3>
-                                <p>Sold, cooked, praised.</p>
+                                <h3>Protein</h3>
+                                <p>Straw contains very little, so legumes, silage or a balanced concentrate are required.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Straw</h3>
-                                <p>Fibre, some energy, little else.</p>
+                                <h3>Usable Energy</h3>
+                                <p>High silica and lignin slow digestion and limit how much the cow can eat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gap</h3>
-                                <p>Protein, minerals, better forage.</p>
+                                <h3>Minerals</h3>
+                                <p>Calcium, phosphorus and trace elements are usually too low for milk production.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stack,<br>Soak or Treat, Supplement</h2>
+      <h2>Prepare Forage<br>Before the Dry Months</h2>
       <p>
-        Ask an officer about the middle one.
+        Work out the need at harvest time.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stack</h3>
+        <h3>Step 1: Calculate</h3>
         <p>
-          Dry, raised, covered before rain.
+          Multiply daily roughage per cow by herd size and the days until new grass.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Treat</h3>
+        <h3>Step 2: Store</h3>
         <p>
-          Only by a safe, taught method.
+          Keep straw raised, dry and covered, and make silage while forage is young.
         </p>
       </div>
 
@@ -180,7 +180,7 @@
         </div>
         <h3>Step 3: Supplement</h3>
         <p>
-          For what is proven to be missing.
+          Add a product only for a shortage the stored feed cannot meet.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Small Dairies Among the Paddies of Surin</h2>
-                <p>Rice straw is honest stuff. It fills her, it keeps her chewing and it makes no promises about milk. A dairy cattle feed supplements manufacturer in Surin's market should start with what goes on top of the straw and beside it. Leafy grass, legume, silage, a balanced concentrate: with these a cow has something to work with. If they are absent, a supplement is a silk ribbon tied to an empty basket.</p>
-                <p>The dry season lasts longer than the enthusiasm of the first dry week. Calculate in November how much roughage five cows need until June. Write the figure on the barn wall, large, and tick off each month. Buying feed in April means buying it from someone who did the sum.</p>
-                <p>Urea treatment can improve straw when it is taught and measured properly, and can kill when it is not. Learn it from a livestock officer, step by step, and store the bag where nobody could mistake it for salt.</p>
-                <p>Heat stands in the barn till late in the evening. Cows then eat little, lie less and show heat so quietly that only the dog notices. Shift the main meal to the cool hours, sprinkle and fan if there's water for it, and check for heats by torchlight before bed.</p>
-                <p>Milk quality is won in ten quiet minutes. Wash the hands, clean and dry the teats, look at the first streams, milk calmly, dip. An udder product may help to round off good habits. It won't rescue bad ones, just as a clean shirt won't rescue an unwashed uncle.</p>
-                <p>Weave her a cloth. Silk weavers here hold a whole pattern in their heads, thread by thread, so borrow the idea. Stretch a cord across the barn and each evening tie one coloured strip to it for every cow: green if she ate everything, yellow if she left some, red if she was ill, with a knot whenever she was in heat. In a month five narrow cloths hang there side by side. Step back. One is smooth and green, like good silk. One has a yellow stripe every seventh day, and somebody recalls that cassava is delivered on Mondays. One has no knot at all, and that is a visit from the vet. The weaver next door came to see, felt the edges with an expert thumb and said the third cow has poor tension. We are still thinking about it. She was, however, perfectly right.</p>
-                <p>Add <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to straw diets, plan births with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and look after the rumen at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Bring in dairy cattle feed supplements to repair a thread you can see. For the rest, more grass, please. She says it is only fair.</p>
+                <h2>Improving Milk From Family Herds in Rice Country</h2>
+                <p>The best place to begin is the roughage store. A dairy cattle feed supplements manufacturer in Surin's market should ask how many weeks of good forage remain before recommending any powder. A crossbred cow in milk needs a steady supply of digestible fibre every day. If only straw is left in March, extra concentrate cannot make up the difference and may upset the rumen.</p>
+                <p>Napier grass and maize silage can both be grown where some irrigation or residual soil moisture is available. Grass should be cut young enough to remain leafy. Silage needs fast filling, firm packing and an airtight cover, because a loose heap spoils quickly in the heat.</p>
+                <p>Urea treatment can raise the feeding value of straw when it is measured and sealed correctly. It can also poison cattle when the quantity is wrong or the mixing is uneven. Farmers should learn the method from a livestock officer and follow the recommended ventilation time before feeding. Untreated urea must be stored well away from salt, feed and animals.</p>
+                <p>High temperatures reduce appetite from March onward. Offer the larger share of feed in the early morning and evening, and keep drinking water shaded and clean. A fan with light wetting works better than wetting alone, since still, humid air carries little heat away. Bypass fat may supply extra energy, but it needs enough fibre and protein around it.</p>
+                <p>Milk quality depends on routine. Clean and dry the teats, check the first milk from each quarter, use teat dip and milk infected cows last. Our udder product supports nutrition only and is not a treatment for mastitis. Clots, swelling, fever or a hard quarter call for a veterinarian and a milk sample.</p>
+                <p>A simple notebook helps a five-cow farm as much as a computer helps a large one. Write down calving dates, daily milk, heats, services and illness. Cows that show no heat by around sixty days after calving should be examined. Many of them are simply too thin.</p>
+                <p>The daily ration can be supported with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and at-risk calving cows are discussed under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. For rumen products see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Introduce one change and compare milk records for two or three weeks. Dairy cattle feed supplements give clear results only when forage, water and concentrate stay the same during that period.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to straw-based smallholder rations</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Surin</h2>
-                <p>Copy out a week of milk slips and one ordinary day's feed by weight. A dairy cattle feed supplements supplier in Surin can see from those whether straw is a part of the ration or the whole of it.</p>
-                <p>Order for five cows as five cows. Dairy cattle feed supplements in small, dated packs stay fresher than one great bargain shared by a hamlet.</p>
-                <p>Ask your cooperative or livestock office to look at the plan. Two pairs of eyes are cheaper than two sacks.</p>
-                <p>Other threads for the loom:</p>
+                <p>Useful details are the number of cows in milk, average yield, forage type and concentrate per cow. With these, a dairy cattle feed supplements supplier in Surin can suggest products by stage.</p>
+                <p>Small herds should avoid large opened bags. Dairy cattle feed supplements keep their quality better in sealed packs that are finished within a few weeks.</p>
+                <p>Ask the cooperative or livestock officer to review the full ration before anything is added.</p>
+                <p>Products used beside a dairy ration:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cows on straw and cut grass.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For older cows at calving, by plan.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and heat stress.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves on the label.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the full list.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Cooperatives can think about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pattern of their own</a>.</p>
+                <p>Milk groups may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs carrying their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Surin</h2>
-                <p>We come from a country of small herds and big straw stacks, so nothing here will need explaining twice. If you need a dairy cattle feed supplements exporter in Surin, send the slips, the ration and the importer's list.</p>
-                <p>Then have a look at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">how export works</a>.</p>
-                <p>What does the third cloth look like? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Fat sources, minerals and herbal ingredients may each need a separate import check. If you need a dairy cattle feed supplements exporter in Surin, ask your importer which documents are required for every item.</p>
+                <p>Our preparation of goods is outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>To discuss your herd and forage, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -262,7 +262,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only with better forage, protein, energy and minerals beside it. Straw alone does not supply what a milking cow needs.</p>
+                        <p>Not on straw alone. They also need better forage, protein, energy and minerals in a balanced ration.</p>
                     </div>
                 </div>
 
@@ -272,27 +272,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be if prepared exactly as taught. Mistakes may poison animals, so learn from a livestock officer and never estimate.</p>
+                        <p>It can be safe when it is prepared exactly as taught. Mistakes may poison cattle, so learn the method from a livestock officer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do small farms usually ask first?</span>
+                        <span>Which supplement should a small dairy buy first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Which gap matters most. A dairy cattle feed supplements supplier in Surin can discuss that once feeds have been weighed.</p>
+                        <p>That depends on the ration. A dairy cattle feed supplements supplier in Surin should look at forage, concentrate and calving dates before advising.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you visit farms?</span>
+                        <span>Can you check our feeding plan?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Advice is given at a distance on our products. Contact us as a dairy cattle feed supplements exporter in Surin and involve your own vet locally.</p>
+                        <p>We can comment on how our products fit. Contact us as a dairy cattle feed supplements exporter in Surin, and let your own adviser balance the ration.</p>
                     </div>
                 </div>
             </div>
@@ -310,7 +310,7 @@
       "name": "Can cows give good milk on rice straw?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only with better forage, protein, energy and minerals beside it. Straw alone does not supply what a milking cow needs."
+        "text": "Not on straw alone. They also need better forage, protein, energy and minerals in a balanced ration."
       }
     },
     {
@@ -318,23 +318,23 @@
       "name": "Is urea-treated straw safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be if prepared exactly as taught. Mistakes may poison animals, so learn from a livestock officer and never estimate."
+        "text": "It can be safe when it is prepared exactly as taught. Mistakes may poison cattle, so learn the method from a livestock officer."
       }
     },
     {
       "@type": "Question",
-      "name": "What do small farms usually ask first?",
+      "name": "Which supplement should a small dairy buy first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Which gap matters most. A dairy cattle feed supplements supplier in Surin can discuss that once feeds have been weighed."
+        "text": "That depends on the ration. A dairy cattle feed supplements supplier in Surin should look at forage, concentrate and calving dates before advising."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you visit farms?",
+      "name": "Can you check our feeding plan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Advice is given at a distance on our products. Contact us as a dairy cattle feed supplements exporter in Surin and involve your own vet locally."
+        "text": "We can comment on how our products fit. Contact us as a dairy cattle feed supplements exporter in Surin, and let your own adviser balance the ration."
       }
     }
   ]

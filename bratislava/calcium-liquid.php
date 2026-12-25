@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Bratislava | Varah Healthcare";
-  $description = "Calcium liquid from India for Bratislava dairies, vets, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower with vitamin D3.";
+  $description = "Calcium liquid from India for Bratislava dairies, vets, layer farms and importers. Varah Healthcare supplies Calcium Gold and Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Bratislava,Calcium Liquid supplier in Bratislava,Calcium Liquid exporter in Bratislava,Third party manufacturing of calcium liquid in Bratislava,Private label calcium liquid in Bratislava";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Bratislava</h1>
-                    <p class="vpro-product-subtitle">The Last Tram Has Gone, the Fresh Cow Has Not</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Cows Around Calving and for Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>Number 9 rattles over the bridge into its depot, somebody switches off the platform, and the town belongs to the night porters. Out in the barn another porter is on duty. His guest arrived feet first at a quarter past one. For dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Bratislava, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Low blood calcium after calving mostly affects older, high-yielding cows, and the risk is largely decided by the dry cow ration. Oral calcium can support selected animals that are standing and able to swallow. For a calcium liquid manufacturer in Bratislava's market, dairies, vets, layer farms and importers can turn to VARAH HEALTHCARE for Calcium Gold and Calcium Xtrapower with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For risk cows on a vet's written list</li>
-                            <li><i class="fas fa-check"></i> For layers where label and importer agree</li>
+                            <li><i class="fas fa-check"></i> For at-risk cows selected with a vet</li>
+                            <li><i class="fas fa-check"></i> For layers where the label allows it</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, frost-free storage</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Night Porter's Book</h2>
-                    <p class="vpro-science-desc">Entries in ink.</p>
+                    <h2 class="vpro-science-title">Selecting Cows for Oral Calcium</h2>
+                    <p class="vpro-science-desc">Use records from earlier lactations.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Arrival</h3>
-                                <p>Time, position, help or not.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Cows from the third calving, those with earlier milk fever and overconditioned animals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Condition of Mother</h3>
-                                <p>Standing, ears warm, asks for water.</p>
+                                <h3>Lower Risk</h3>
+                                <p>Healthy first-calf heifers, which rarely need calcium support.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Remarks</h3>
-                                <p>None. That is the best kind.</p>
+                                <h3>Emergency</h3>
+                                <p>Cows that cannot rise, are cold or drowsy, or do not swallow normally.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Register,<br>Care, Report</h2>
+      <h2>Organise the<br>Calving Period</h2>
       <p>
-        Keys are at the desk.
+        Every shift should work from the same list.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Register</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Know who is due this week.
+          Write down cows due this week with age and previous problems.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Care</h3>
+        <h3>Step 2: Observe</h3>
         <p>
-          By plan and with calm hands.
+          Check that each cow stands, drinks, eats and passes dung.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Report</h3>
+        <h3>Step 3: Document</h3>
         <p>
-          In writing, before going home.
+          Note product, amount, batch and time beside the cow number.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Knowing Who Is Due Tonight</h2>
-                <p>A good porter knows his guests before they ring. A calcium liquid manufacturer in Bratislava's market would like the same of a dairy: which cows calve this week, how old are they, how fat, what happened last time? Out of that the vet makes a short list with a plan. Only these receive the liquid. The importer has clarified beforehand whether it may be marketed in the EU as a feed for this purpose, for that has conditions of its own.</p>
-                <p>It's given to standing, attentive cows that swallow properly, by label. If she's lying with cold ears, drowsy or with her head turned back, it's the vet's turn, and at once. Nothing by mouth. Chest down, straw at the sides, keep her warm.</p>
-                <p>What's fed in the three weeks beforehand decides how long the list is. Little calcium and potassium, enough magnesium, clean water, space. Alfalfa that's perfect for milkers isn't perfect for them.</p>
-                <p>Layers: calcium from coarse lime, evenly mixed, with some in the afternoon, plus vitamin D3, phosphorus, sleep and coolness. After that the vet or adviser decides about a labelled liquid.</p>
-                <p>Calcium Gold contains 6000 mg in 100 ml, Calcium Xtrapower 3000 mg. In January an unheated porter's lodge is no place for bottles.</p>
-                <p>Set up a reception desk. A narrow table by the calving pen, a lamp, a bell and a big book with a ribbon. Pull the ribbon out at the current week. On the left-hand side there are the expected guests, five of them, with number, age, and special wishes: 118, sixth calf, milk fever two years ago, plan B. On the right there's nothing yet. The person who's on tonight signs for the key. At a quarter past one the bell rings, that's to say, someone hears something, and now the right-hand page gets filled in, line by line, with cold fingers. Arrived 1.15. Stood 1.40. Drank two buckets, lukewarm. Plan B carried out, 1.55, bottle number so-and-so. Calf up 2.20, and looking for the exit. At six the day shift arrives, reads two lines, and knows everything. No phone call, no I think he said. After a month you leaf back. On eleven of the right-hand pages it says remarks: none. On two there's something, and both of them are cows who weren't on the left. How come? They'd got fat, and nobody had noticed. From now on condition score goes on the left as well. Ring the bell once, for fun. No one comes. They're all asleep, on straw, and that's how a good hotel should be.</p>
-                <p>After check-in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> take care of her, and hens go to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Lock up calcium liquid and sign. The first tram's at 4.38.</p>
+                <h2>Calcium Management Before and After Calving</h2>
+                <p>Large herds calve throughout the year, often at night and with changing staff. A calcium liquid manufacturer in Bratislava's market should therefore recommend a written list before recommending a volume. The list names cows due in the coming days, their lactation number and any earlier case of milk fever. The herd veterinarian decides which of them should receive oral calcium.</p>
+                <p>Alfalfa is a valuable feed for milking cows on the lowland, yet it is usually unsuitable in quantity for the last three weeks before calving. It carries much calcium and potassium. Both can slow the cow's own response when milk production begins. Straw, maize silage and a balanced dry cow mineral with enough magnesium are more common choices for this group.</p>
+                <p>Some farms feed anionic salts before calving. This can work well when the diet is calculated and urine pH is checked every week. Without those checks, intake may fall and the benefit may be lost. A calcium drench should not be used to cover a transition ration that has never been analysed.</p>
+                <p>Give the liquid only to a cow that is standing, alert and swallowing. Keep the head level, place the nozzle at the side of the mouth and allow time between swallows. Liquid that enters the windpipe can cause fatal pneumonia. Follow the label for the amount and for any repeat dose.</p>
+                <p>A cow lying down with cold ears, a curved neck or a dull look needs a veterinarian immediately. Prop her on the breastbone, protect her from draughts and give nothing by mouth. Intravenous treatment affects the heart and has to be carried out by, or under the direction of, a vet.</p>
+                <p>Each 100 ml of Calcium Gold contains 6000 mg calcium, compared with 3000 mg in Calcium Xtrapower. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. In the EU, claims about milk fever fall under special rules for dietetic feed, so the importer has to review the composition and every sentence on the label.</p>
+                <p>Before calving, compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> with your dry cow feed, and afterwards see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Shell quality in hens is covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A calcium liquid is most useful for a small number of correctly chosen animals.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Bratislava</h2>
-                <p>What a calcium liquid supplier in Bratislava requires is the left-hand page: calvings per month, ages, earlier cases and the vet's plan.</p>
-                <p>Traders need confirmation of the EU category before the first carton. Calcium liquid with herbs has more than one question to answer.</p>
-                <p>Cans or bottles? That depends on the number of guests per week.</p>
-                <p>In the same house:</p>
+                <p>Tell us how many cows calve each month, their average age and the number of milk fever cases last year. A calcium liquid supplier in Bratislava can estimate the required volume from this.</p>
+                <p>Dealers should explain the difference between the two strengths on a simple sheet. Calcium liquid of either type needs its own instructions, because the amount per dose is not the same.</p>
+                <p>Bottles must not freeze, so avoid unheated sheds in winter.</p>
+                <p>Products used in the same period:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For a calculated gap.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Traders can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle with their own label</a>.</p>
+                <p>Clinics and dealers can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Bratislava</h2>
-                <p>Purpose, strength, herbs and species decide on the class. If you need a calcium liquid exporter in Bratislava, please send the importer's result with the first order.</p>
-                <p>All other steps are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What's under remarks? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids are heavy and sensitive to temperature, which affects both packing and freight. Buyers who need a calcium liquid exporter in Bratislava should tell us the season of transport and the preferred bottle size.</p>
+                <p>Carton packing and shipping papers are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For composition sheets of both strengths, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,17 +274,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It holds much calcium and potassium. In the last weeks before calving that can make milk fever more likely.</p>
+                        <p>It contains much calcium and potassium. Large amounts in the last weeks before calving can make milk fever more likely.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should the night shift write down?</span>
+                        <span>What should the night shift record?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Times, whether the cow stood and drank, what was given with batch number, and anything unusual.</p>
+                        <p>The time of calving, whether the cow stood and drank, any product given with its batch number, and anything unusual.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can the liquid be warmed if it is cold?</span>
+                        <span>May a frozen bottle be used after thawing?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Follow the label and never use a frozen bottle. Contact us as a calcium liquid exporter in Bratislava for storage limits.</p>
+                        <p>Do not use it without asking first. Contact us as a calcium liquid exporter in Bratislava for the storage limits of each product.</p>
                     </div>
                 </div>
             </div>
@@ -322,15 +322,15 @@
       "name": "Why does alfalfa not suit dry cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It holds much calcium and potassium. In the last weeks before calving that can make milk fever more likely."
+        "text": "It contains much calcium and potassium. Large amounts in the last weeks before calving can make milk fever more likely."
       }
     },
     {
       "@type": "Question",
-      "name": "What should the night shift write down?",
+      "name": "What should the night shift record?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Times, whether the cow stood and drank, what was given with batch number, and anything unusual."
+        "text": "The time of calving, whether the cow stood and drank, any product given with its batch number, and anything unusual."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can the liquid be warmed if it is cold?",
+      "name": "May a frozen bottle be used after thawing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow the label and never use a frozen bottle. Contact us as a calcium liquid exporter in Bratislava for storage limits."
+        "text": "Do not use it without asking first. Contact us as a calcium liquid exporter in Bratislava for the storage limits of each product."
       }
     }
   ]

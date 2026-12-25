@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements, Antananarivo | Varah";
-  $description = "Dairy cattle feed supplements manufacturer in Antananarivo's market: Varah Healthcare offers energy, calcium, udder and breeding support from India.";
+  $description = "Dairy cattle feed supplements supplier in Antananarivo: Varah Healthcare, India, offers energy, calcium, udder and breeding items for highland herds.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Antananarivo,Dairy Cattle Feed Supplements supplier in Antananarivo,Dairy Cattle Feed Supplements exporter in Antananarivo,Third party manufacturing of dairy cattle feed supplements in Antananarivo,Private label dairy cattle feed supplements in Antananarivo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Antananarivo</h1>
-                    <p class="vpro-product-subtitle">Red Island, White Milk, Green Bicycle</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for the Highland Milk Belt</p>
 
                     <div class="vpro-product-features">
-                        <p>Somewhere on the road from Antsirabe a man on a green bicycle is taking two cans of milk over a hill, standing on the pedals. He does it every morning, and has thighs like a statue. For dairies, collectors and importers that need a dairy cattle feed supplements manufacturer in Antananarivo, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Milk production in Madagascar is concentrated in the central highlands, especially between Antananarivo and Antsirabe, where the cool climate suits crossbred and improved cows. For small dairies, milk collectors, vets and importers that need a dairy cattle feed supplements manufacturer in Antananarivo, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For smallholders in the highland milk belt</li>
                             <li><i class="fas fa-check"></i> For grass, rice straw, bran, cassava and forage crops</li>
                             <li><i class="fas fa-check"></i> For cool dry winters and wet warm summers</li>
-                            <li><i class="fas fa-check"></i> One stage of lactation at a time</li>
+                            <li><i class="fas fa-check"></i> Products chosen by stage of lactation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the Cyclist Knows</h2>
-                    <p class="vpro-science-desc">He has time to think uphill.</p>
+                    <h2 class="vpro-science-title">Main Limits on Highland Milk Yield</h2>
+                    <p class="vpro-science-desc">Correct these first, then decide on a supplement.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Full Cans Matter</h3>
-                                <p>The hill is the same for half of one.</p>
+                                <h3>Dry-Season Forage</h3>
+                                <p>Natural grass loses quality from June, just when milk prices may be attractive.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Clean Cans Matter More</h3>
-                                <p>Sour milk is heavy too.</p>
+                                <h3>Protein Supply</h3>
+                                <p>Straw, cassava and bran alone do not support a cow in full milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cow Matters Most</h3>
-                                <p>She fills them.</p>
+                                <h3>Housing</h3>
+                                <p>Wet, muddy floors raise the risk of mastitis and foot problems.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill Her,<br>Rest Her, Ride</h2>
+      <h2>Planning Feed<br>for Two to Ten Cows</h2>
       <p>
-        Bicycles come last.
+        Small herds benefit from simple written plans.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill Her</h3>
+        <h3>Step 1: Forage</h3>
         <p>
-          Green forage first, then the rest.
+          Reserve land for grass, legumes and winter fodder.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Rest Her</h3>
+        <h3>Step 2: Ration</h3>
         <p>
-          A dry floor beneath a sound roof.
+          Calculate bran, oilcake and minerals for each litre of milk.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Ride</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Early, covered and without stopping.
+          Use one suitable product for the stage and note the result.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Small Dairies in the Highlands</h2>
-                <p>A family with two cows earns its school fees by the litre. A dairy cattle feed supplements manufacturer in Antananarivo's market must therefore count in coins. What does the product cost per day, what does it bring in, and could an extra armful of forage do the same? If the forage would, plant forage. We'd still be glad to talk about minerals for the grass that you've planted.</p>
-                <p>The dry cool months from May to October are the thin part of the year. Oats, ryegrass or other winter fodder on the empty rice terraces can carry cows through, as extension workers have shown in the region. Ask yours for seed and for dates. Rice straw beside it fills the belly, but it doesn't fill cans.</p>
-                <p>Bran and cassava are close to hand. Bran's rich in phosphorus and quickly turns rancid, and cassava is poor in protein and has to be prepared safely. Dairy cattle feed supplements can close a gap when somebody has calculated it. Two cups of this and one of that isn't a calculation. It's a recipe for soup.</p>
-                <p>Mud climbs up legs in the rainy season and reaches the udder by Friday. Raise the floor, spread dry litter, wash hands, dry the teats. Mastitis starts small and quiet, with a flake on the strip cup.</p>
-                <p>A cow that doesn't take the bull or the insemination loses you a calf and half a year. Look at her back, watch at dusk and call the inseminator early in heat. Uterine support is for cases a vet or technician has examined.</p>
-                <p>Weigh the hill. Ask the cyclist to stop at your gate one morning and put his cans on the scale, and write down litres, the hour and the name of each farm along his road. He'll tell you things no ledger contains. The third house is always late, because the cow stands in mud and has to be washed. The fifth gives most in July, since they grow oats. The last house has beautiful milk and only one litre, because the calf's hungry and they're too kind to say so. In half an hour you have the entire valley on a single sheet, and at the bottom, in his words, what he'd change. More oats, fewer puddles, and somebody ought to oil gate number four. Give him coffee. Take the sheet to the next village meeting. If two houses follow the fifth, he'll carry three cans next winter. He has looked at the hill, and he's looked at his bicycle, and he says that he would be delighted.</p>
-                <p>For minerals go to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for the days around calving to <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for digestion to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Let dairy cattle feed supplements follow the oats. The green bicycle will notice it before anyone else.</p>
+                <h2>Feeding Small Dairy Herds Through the Year</h2>
+                <p>A family with a few cows depends on the income from each litre. A dairy cattle feed supplements manufacturer in Antananarivo's market should begin with the cost of feeding and the likely return. If more green forage can solve the problem at lower cost, that is the better investment. A supplement becomes useful when the forage is in place and a measured gap remains.</p>
+                <p>Irrigated rice land is often free during the cool season. Oats, ryegrass and other fodder crops have been grown there to feed dairy cows when hill pasture is dry. Extension workers can advise on seed, sowing dates and cutting stage. Fodder cut young holds more protein than a tall, mature crop.</p>
+                <p>Rice bran is common in dairy rations, and it supplies more phosphorus than calcium. Fresh bran should be used quickly because its oil spoils. Groundnut or other oilcake adds protein, but damp cake can contain aflatoxin that passes into milk. Buy from a reliable source and store it in a dry place.</p>
+                <p>Cows need particular care from three weeks before calving until two months after it. Appetite falls while demand rises, and thin cows may take longer to come back into heat. Bypass fat can provide concentrated energy for selected cows. Calcium support should be planned with a veterinarian for high-yielding animals or those with a history of milk fever.</p>
+                <p>Good milking practice protects quality at the collection point. Wash and dry the teats, check the first milk for flakes and keep the cans clean and covered. Our udder product is a nutritional item for routine feeding and has no role in treating mastitis. Infected quarters need a veterinary diagnosis and the correct withdrawal period for milk.</p>
+                <p>Milk collectors can compare farms on the same route. Recording litres, feeds and calving dates for each supplier shows why some keep production steady in August while others fall sharply. These records also give a fair basis for judging a product, because a rise in milk after the first rain is mostly due to new grass.</p>
+                <p>Farms can read about daily minerals at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving support at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen products at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Used at the right stage beside sufficient forage, dairy cattle feed supplements can help a small herd stay healthy and productive.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to two-cow family farms</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Antananarivo</h2>
-                <p>Collectors can tell a dairy cattle feed supplements supplier in Antananarivo how many farms, cows and litres are on each route, and in which month the cans are lightest.</p>
-                <p>State winter fodder, straw, bran and housing. Dairy cattle feed supplements for two cows must be packed for two cows, or most of it will be stale by the end.</p>
-                <p>Let one route try a product, and leave a similar route as it is.</p>
-                <p>Also along the road:</p>
+                <p>Milk collectors and cooperatives can share the number of farms, cows and daily litres. A dairy cattle feed supplements supplier in Antananarivo can then propose products and packs that suit very small herds.</p>
+                <p>Include information on fodder, bran, oilcake and housing. Dairy cattle feed supplements sold to a farm with two cows should be packed so that they are finished while still fresh.</p>
+                <p>Try a product on one collection route and compare it with a similar route before buying more.</p>
+                <p>Related items for milk producers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals beside grass and straw.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For heavy milkers at calving, on advice.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the entire farm.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk collectors can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name</a>.</p>
+                <p>Collection centres can also discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Antananarivo</h2>
-                <p>Milk on bicycles is a sight we know well from home. If you need a dairy cattle feed supplements exporter in Antananarivo, send one route sheet and your importer's documents list.</p>
-                <p>The way onwards is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What would your cyclist change? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks composition, ingredient origin and label wording before an order is confirmed. If you need a dairy cattle feed supplements exporter in Antananarivo, list the stages of lactation you want to cover so that we can send the right data sheets.</p>
+                <p>Packing and documents are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For a product list by stage, <a href="../contact-us.php" title="Contact Us">write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What can feed cows in the dry season?</span>
+                        <span>What can cows eat in the dry season?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Planned winter fodder such as oats or ryegrass, conserved forage and balanced by-products. Ask an extension worker what suits your land.</p>
+                        <p>Planned fodder such as oats or ryegrass, conserved forage and balanced by-products. An extension worker can say what suits your land.</p>
                     </div>
                 </div>
 
@@ -288,11 +288,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need besides feed details?</span>
+                        <span>What information should an enquiry contain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Stage, litres and importer. Contact us as a dairy cattle feed supplements exporter in Antananarivo with those on one page.</p>
+                        <p>Herd size, stage, daily litres and importer. Contact us as a dairy cattle feed supplements exporter in Antananarivo with these details.</p>
                     </div>
                 </div>
             </div>
@@ -307,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What can feed cows in the dry season?",
+      "name": "What can cows eat in the dry season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Planned winter fodder such as oats or ryegrass, conserved forage and balanced by-products. Ask an extension worker what suits your land."
+        "text": "Planned fodder such as oats or ryegrass, conserved forage and balanced by-products. An extension worker can say what suits your land."
       }
     },
     {
@@ -331,10 +331,10 @@
     },
     {
       "@type": "Question",
-      "name": "What do you need besides feed details?",
+      "name": "What information should an enquiry contain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stage, litres and importer. Contact us as a dairy cattle feed supplements exporter in Antananarivo with those on one page."
+        "text": "Herd size, stage, daily litres and importer. Contact us as a dairy cattle feed supplements exporter in Antananarivo with these details."
       }
     }
   ]

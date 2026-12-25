@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Karaj | Varah";
-  $description = "Livestock feed supplement range from India for Karaj flock owners, cattle fatteners, goat keepers, vets and importers from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement range for Karaj flock owners, cattle fatteners, goat keepers and vets from Varah Healthcare, India: rumen, iron and bone support.";
   $keyword = "Livestock Feed Supplements manufacturer in Karaj,Livestock Feed Supplements supplier in Karaj,Livestock Feed Supplements exporter in Karaj,Third party manufacturing of livestock feed supplements in Karaj,Private label livestock feed supplements in Karaj";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Karaj</h1>
-                    <p class="vpro-product-subtitle">You Shake the Mulberry Tree and Hold a Sheet Underneath</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Sheep, Goats and Cattle</p>
 
                     <div class="vpro-product-features">
-                        <p>Four people, one at each corner. A fifth climbs up and jumps on the branch, and white berries come raining down, sweet as sugar. What misses the sheet belongs to the hens. What was still green stays up there, and that is as it should be. For flock owners, fatteners, goat keepers, vets and importers that need a livestock feed supplement manufacturer in Karaj, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Flocks from the plains graze Alborz pastures in the warm months, return to stubble in autumn and spend winter on straw, alfalfa and barley. Lamb and beef fatteners feed grain all year. For flock owners, cattle fatteners, goat keepers, vets and importers that need a livestock feed supplement manufacturer in Karaj, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For sheep, goats, beef cattle and calves</li>
                             <li><i class="fas fa-check"></i> For mountain grazing, straw, alfalfa, barley and beet pulp</li>
                             <li><i class="fas fa-check"></i> For driving up and down, mating, lambing and fattening</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Tree</h2>
-                    <p class="vpro-science-desc">Mouths open.</p>
+                    <h2 class="vpro-science-title">Feeding Changes During the Year</h2>
+                    <p class="vpro-science-desc">Most rumen trouble starts at one of these points.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Branch</h3>
-                                <p>The season. It gives, or not.</p>
+                                <h3>Spring Pasture</h3>
+                                <p>Young growth is wet and low in fibre after a winter of dry feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sheet</h3>
-                                <p>Your planning. No holes.</p>
+                                <h3>Autumn Stubble</h3>
+                                <p>Spilled grain can cause acidosis in hungry animals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Green Ones</h3>
-                                <p>Not yet. Come again.</p>
+                                <h3>Fattening Pens</h3>
+                                <p>Barley brings energy and also a need for fibre, water and calcium.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Spread,<br>Shake, Sort</h2>
+      <h2>Change Feed<br>Over Two Weeks</h2>
       <p>
-        All four corners.
+        The rumen needs time that no product can replace.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Spread</h3>
+        <h3>Step 1: Mix</h3>
         <p>
-          Know feed and dates.
+          Combine old and new feed, starting with a small share of the new.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Shake</h3>
+        <h3>Step 2: Raise</h3>
         <p>
-          Change feed step by step.
+          Increase in steps every few days while dung stays normal.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sort</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Keep what works.
+          Hold the level or go back one step if animals leave feed.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Hold All Four Corners</h2>
-                <p>A sheet that's held by three people has a hole. With flocks the four corners are called fodder, water, health and time, and if one's missing the best berries roll into the grass. A livestock feed supplement manufacturer in Karaj's market isn't a fifth corner. It may be a patch where the sheet has worn thin: rumen support when feed is changed, a stress product for transport, iron after a vet's finding.</p>
-                <p>In May the flocks go up to the mountain pastures, and in autumn they come down again. Lush green after straw, stubble after herbs: each time the stomach needs about two weeks. Vaccinate against pulpy kidney beforehand and never drive them hungry into fresh growth.</p>
-                <p>Fattening lambs on barley need fibre, clean water and small steps. Male ones on lots of grain are prone to bladder stones, so the balance of calcium and phosphorus has to be right, and there must be enough water in winter as well.</p>
-                <p>Before mating, two to three weeks of better feed can pay off for thin ewes. Fat ones gain nothing by it.</p>
-                <p>Watch copper in sheep, whatever the product. The 100 ml bottle's for mild bloat by its label. If she's gasping, get the vet.</p>
-                <p>Shake the tree, if you have one. If not, a sheet and a basket of walnuts will do. Four people take hold of the corners, and each one is told their name: fodder, water, health, time. A fifth stands on a chair with the basket and lets the nuts rain down, that's the spring. If all are holding tight and keep it stretched, you catch nearly everything. Now the leader whispers to one of them: let go. At the next shower the whole blessing rolls down to that corner and on to the floor, and the other three stand there with their arms aching, although they did everything right. Who was it? Mostly it's time. It wasn't the feed that was missing but the fortnight. Do another round, and this time someone comes running up with a patch, sews it on in the middle, with large stitches, and holds the product up proudly. It's a good patch. Drop the corner once more. You see? Patches help against holes, not against letting go. After three rounds everybody knows which corner on their farm hangs down, and it's written on the sheet, in ink, never mind the washing. Next year in April you take it out of the cupboard, and before anyone thinks about buying something, four people take their places. Then you may crack the walnuts. In summer, with real mulberries, there's one difficulty: a sixth person, usually quite small, who's sitting in the middle of the sheet and eating. You can't do anything about that.</p>
-                <p>Minerals: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Weak ones: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement patches the sheet. Who's holding time?</p>
+                <h2>Practical Feeding for Flocks and Fattening Units</h2>
+                <p>Four things decide whether a flock does well, namely enough fodder, clean water, disease control and time for each change. A livestock feed supplement manufacturer in Karaj's market can support these basics but cannot replace one that is missing. Rumen products may help during a change of ration, and stress products around transport. Iron has a place after a veterinarian has found and treated the cause of anaemia.</p>
+                <p>Fattening lambs on barley should begin with a small amount and plenty of roughage. Increase the grain over about two to three weeks. Feed at fixed hours and make sure every lamb reaches the trough, because late arrivals eat too fast. Sunken eyes, loose dung and animals lying apart are warning signs of acidosis.</p>
+                <p>Male lambs on high grain diets may develop bladder stones. The usual protection is a calcium to phosphorus ratio of about two to one, enough salt and water that is not frozen in winter. Adding more phosphorus without calculation makes the risk greater. A lamb that strains without passing urine needs a vet the same day.</p>
+                <p>Ewes in poor condition may respond to better feeding for two to three weeks before mating. Animals already in good condition gain little from it. Feel the backbone with your hand, since wool hides thin sheep. Sort them into two groups and spend the feed where it has a use.</p>
+                <p>Clostridial vaccination should be complete before animals enter rich pasture or intensive feeding. Pulpy kidney often takes the strongest lambs first. The veterinarian will also plan protection against other diseases found in the province. Keep bought animals apart for some weeks before they join the flock.</p>
+                <p>Mild bloat may be supported with the 100 ml product according to its label. A tight left side, distress or difficult breathing is an emergency that needs a veterinarian immediately. Copper is another safety point. Sheep store it in the liver, so check minerals, concentrate and any poultry litter in the feed chain.</p>
+                <p>Daily minerals are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, support for weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Pick a livestock feed supplement for one stage, such as weaning or transport, and stop when that stage has passed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Karaj</h2>
-                <p>Give a livestock feed supplement supplier in Karaj the number of animals, dates of going up and coming down, winter feed, barley amounts and lambing time.</p>
-                <p>Fatteners add their plan for the first two weeks. A livestock feed supplement can go along with that plan but can't stand in for it.</p>
-                <p>Say which ingredients need halal evidence.</p>
-                <p>More fruit:</p>
+                <p>Describe the animals, their weight, the present ration and the planned change. A livestock feed supplement supplier in Karaj can then name the product group that fits and the point at which it should end.</p>
+                <p>Fattening units usually prefer larger packs, while village flocks need smaller amounts. Every livestock feed supplement should show a quantity per animal, not only per tonne.</p>
+                <p>Store feed products away from fertiliser, fuel and pesticides.</p>
+                <p>Products for different needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Fattening companies may think of <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">an arrival pack of their own</a>.</p>
+                <p>Feed companies can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a livestock line under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Karaj</h2>
-                <p>First the buyer's checks on law, sanctions, bank and carrier, then the importer's on strains, herbs and label. If you need a livestock feed supplement exporter in Karaj, that's the order.</p>
-                <p>There's more under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Which corner was slack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbal and yeast ingredients may need separate review by the importer. For any livestock feed supplement exporter in Karaj, the class of each formula and the buyer's written clearance must come before production.</p>
+                <p>More about the process is given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which feed change is next? <a href="../contact-us.php" title="Contact Us">Describe it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About two weeks. A livestock feed supplement supplier in Karaj can offer support but not a shorter time.</p>
+                        <p>Usually two to three weeks. A livestock feed supplement supplier in Karaj can offer support, but the change must still be gradual.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can all sheep breeds have the same product?</span>
+                        <span>Can all sheep receive the same product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The label and the copper content decide. Contact us as a livestock feed supplement exporter in Karaj for the figures.</p>
+                        <p>Not always. The label and copper content decide. Contact us as a livestock feed supplement exporter in Karaj for the figures.</p>
                     </div>
                 </div>
             </div>
@@ -332,15 +332,15 @@
       "name": "How long does the rumen need for new feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About two weeks. A livestock feed supplement supplier in Karaj can offer support but not a shorter time."
+        "text": "Usually two to three weeks. A livestock feed supplement supplier in Karaj can offer support, but the change must still be gradual."
       }
     },
     {
       "@type": "Question",
-      "name": "Can all sheep breeds have the same product?",
+      "name": "Can all sheep receive the same product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The label and the copper content decide. Contact us as a livestock feed supplement exporter in Karaj for the figures."
+        "text": "Not always. The label and copper content decide. Contact us as a livestock feed supplement exporter in Karaj for the figures."
       }
     }
   ]

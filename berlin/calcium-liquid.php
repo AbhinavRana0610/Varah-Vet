@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Berlin | Varah Healthcare";
-  $description = "Calcium liquid from India for Berlin and Brandenburg dairies, vets, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower with D3.";
+  $description = "Calcium liquid from India for Berlin and Brandenburg dairies, vets and importers. Varah Healthcare supplies Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Berlin,Calcium Liquid supplier in Berlin,Calcium Liquid exporter in Berlin,Third party manufacturing of calcium liquid in Berlin,Private label calcium liquid in Berlin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Berlin</h1>
-                    <p class="vpro-product-subtitle">Night Bus N7, One Passenger, Rubber Boots</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Cows at Risk Around Calving</p>
 
                     <div class="vpro-product-features">
-                        <p>The clubbers get on at the front and look down at the boots. They come from a shed behind Spandau, and in them is a person who has just helped a cow, missed the last train and smells accordingly. Nobody sits down next to them. For dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Berlin, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>On large dairy farms cows calve in every week of the year, so low blood calcium has to be managed all year round. A written plan tells each shift which cows are at risk and what may be given. For dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Berlin, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For risk cows named by the herd vet</li>
+                            <li><i class="fas fa-check"></i> For at-risk cows selected with the herd vet</li>
                             <li><i class="fas fa-check"></i> For layers where label and law allow</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in 100 ml</li>
-                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, stored without frost</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, to be stored free of frost</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Timetable for the Night</h2>
-                    <p class="vpro-science-desc">Services may be irregular.</p>
+                    <h2 class="vpro-science-title">Stages of Low Blood Calcium</h2>
+                    <p class="vpro-science-desc">The stage decides who must act.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Departure</h3>
-                                <p>Waters break. Note the time.</p>
+                                <h3>Hidden</h3>
+                                <p>The cow looks normal but eats less. Only a blood test shows the low level.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>On the Way</h3>
-                                <p>Look every quarter of an hour.</p>
+                                <h3>Standing</h3>
+                                <p>Cold ears, trembling and an unsteady walk call for quick advice from the vet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Terminus</h3>
-                                <p>She is up, he is drinking.</p>
+                                <h3>Lying Down</h3>
+                                <p>This is an emergency. Nothing may be given by mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Board,<br>Hold On, Get Off</h2>
+      <h2>Select, Give<br>and Observe</h2>
       <p>
-        Mind the step.
+        The same routine on every shift.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Board</h3>
+        <h3>Step 1: Select</h3>
         <p>
-          Only with a valid plan.
+          Use parity, milk yield, body condition and earlier milk fever.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hold On</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Watch her for the first days.
+          Offer the labelled dose slowly to a standing cow that swallows well.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Get Off</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Stop when the plan says stop.
+          Check ears, appetite, dung and movement during the next two days.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Planned Calcium for the Fresh Cow</h2>
-                <p>Most herds here work with a vet, a dry-cow strategy and records, and in that company a calcium liquid manufacturer in Berlin's market is a small player. The bottle concerns older cows, high yielders, animals with a history. Which strength, how often and whether at all is decided by the vet. The importer checks beforehand how the product is to be classed in the EU, as special rules apply to feeds for particular nutritional purposes.</p>
-                <p>It may only be given to a cow that's standing, attentive and swallowing well. If she's lying with cold ears and an S-shaped neck, this is no longer a feeding question. Call the vet, put her on her chest, pad her, and stay with her.</p>
-                <p>Prevention costs less than a night bus. A separate dry-cow ration, forage with known potassium, controlled calcium, movement, no obesity. Then see how many bottles the year still requires.</p>
-                <p>For laying hens in barns and with range, check the coarse lime, age, phosphorus, vitamin D3 and health. If the label allows a liquid, use it for the number of days indicated, in clean lines, and then rinse.</p>
-                <p>Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg. Brandenburg nights can reach minus fifteen. A bottle belongs in the frost-free milk room, not in the van.</p>
-                <p>Print a timetable. Take the last ten calvings from the records and draw them as a bus line, one stop for each event: last milking, dry group, close-up group, waters, calf, first milk, first feed, day three. Put real times on it. Now everyone may point to where they'd have got on. The vet boards at the dry group. The feeder too. The night watch gets on at waters, breathless, and the bottle of calcium only at calf, running behind the bus and banging on the door. Do you see it? At this stop most of the seats are already taken. So move the discussion three stops forward: who's old, who's fat, who had milk fever last year? Write the numbers of these cows on the plan in red. Hang it up in the milk room, laminated, at the height of tired eyes. The next one who starts a night shift reads it off like a schedule: number 212, red, plan B, telephone number. No running. On the actual night bus, by the way, nobody asks for a ticket if you smell like that. It's the only advantage.</p>
-                <p>From day four <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> are responsible, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Take calcium liquid off the bus at the right stop. Mind the gap. Next stop, bed.</p>
+                <h2>Calcium Management in Herds That Calve All Year</h2>
+                <p>Most cows manage the sudden calcium demand after calving without help. The aim is to find those that do not. A calcium liquid manufacturer in Berlin's market should speak about older cows, high yielders and animals with a history of milk fever, and leave the final choice to the herd vet. Giving a bottle to every fresh cow costs labour and hides weaknesses in the dry period.</p>
+                <p>In the EU, feeds intended to lower the risk of milk fever may fall under the rules for particular nutritional purposes. Those rules cover composition, use and label statements. The importer needs to compare each formula with them before sale. Shatavari and Jivanti, the herbal parts of our liquids, need a separate check of their feed status.</p>
+                <p>Prevention begins in the dry cow pen. Forage with little potassium, controlled calcium, enough magnesium and steady body condition reduce the number of cases. Some farms feed acidifying salts for about three weeks before calving and measure urine pH every week. Others use different methods. Your vet and nutritionist should select one and check its effect with blood samples.</p>
+                <p>A bottle can be used only for a cow that stands, is alert and swallows normally. Hold the head level, place the liquid at the side of the mouth and allow pauses. If she coughs, stop at once. Fluid that enters the lungs can cause a severe pneumonia, which is far worse than a missed dose.</p>
+                <p>A cow found lying with a bent neck, cold skin and dull eyes needs the vet without delay. Prop her on her breastbone, give her soft bedding and protect her from cold draughts until help arrives. Calcium into the vein affects the heart and is a veterinary task. Afterwards she should be watched for a relapse.</p>
+                <p>Calcium Gold provides 6000 mg calcium in 100 ml and Calcium Xtrapower 3000 mg. Farms can choose the strength with their vet. For laying hens, coarse limestone and a correct layer feed supply most of the calcium. A liquid is an option for some days if the label names hens and the drinking system can be rinsed.</p>
+                <p>The daily ration after calving is covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and shell quality under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. When fewer cows need calcium liquid from one year to the next, the dry cow plan is working.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Berlin</h2>
-                <p>Herds should tell a calcium liquid supplier in Berlin the calvings, parity, milk fever cases and dry-cow plan. The number of bottles is found at the end of the sum, not at its beginning.</p>
-                <p>Vet practices and traders need the EU classification in writing before they stock anything. Calcium liquid with herbs may raise extra questions.</p>
-                <p>Ask for frost protection when ordering between November and March.</p>
-                <p>Changing here:</p>
+                <p>Tell us the yearly number of calvings, the share of older cows and last year's milk fever cases. A calcium liquid supplier in Berlin can estimate the quantity from the risk group.</p>
+                <p>Practices and traders should have the classification in writing before stocking an item. Calcium liquid with herbal ingredients may need an additional review.</p>
+                <p>Between November and March, ask for frost protection during inland transport.</p>
+                <p>Products for the weeks around calving:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For a calculated daily gap.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Traders may think of <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
+                <p>Veterinary groups can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Berlin</h2>
-                <p>Strength, herbs, intended use and species determine the legal box. If you need a calcium liquid exporter in Berlin, attach the vet's protocol and the importer's classification.</p>
-                <p>The onward connection is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>At which stop did the bottle get on? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Strength, herbs, species and intended purpose determine the legal category. If you need a calcium liquid exporter in Berlin, enclose the importer's classification or the questions that are still open.</p>
+                <p>Leak tests and cartons are part of <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>How many calvings do you expect this year? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,21 +280,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can calcium by mouth replace the vet's drip?</span>
+                        <span>Can oral calcium replace an infusion by the vet?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A cow that is lying down with milk fever signs needs veterinary treatment at once.</p>
+                        <p>No. A cow lying down with signs of milk fever needs veterinary treatment at once and must not be drenched.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How can a farm use fewer bottles?</span>
+                        <span>How can a farm reduce its use of calcium bottles?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better dry-cow feeding and fewer fat cows. A calcium liquid supplier in Berlin can base quantity on the remaining risk group.</p>
+                        <p>By better dry cow feeding and by avoiding overweight cows. A calcium liquid supplier in Berlin can base the quantity on the remaining risk group.</p>
                     </div>
                 </div>
 
@@ -327,18 +327,18 @@
     },
     {
       "@type": "Question",
-      "name": "Can calcium by mouth replace the vet's drip?",
+      "name": "Can oral calcium replace an infusion by the vet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A cow that is lying down with milk fever signs needs veterinary treatment at once."
+        "text": "No. A cow lying down with signs of milk fever needs veterinary treatment at once and must not be drenched."
       }
     },
     {
       "@type": "Question",
-      "name": "How can a farm use fewer bottles?",
+      "name": "How can a farm reduce its use of calcium bottles?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better dry-cow feeding and fewer fat cows. A calcium liquid supplier in Berlin can base quantity on the remaining risk group."
+        "text": "By better dry cow feeding and by avoiding overweight cows. A calcium liquid supplier in Berlin can base the quantity on the remaining risk group."
       }
     },
     {

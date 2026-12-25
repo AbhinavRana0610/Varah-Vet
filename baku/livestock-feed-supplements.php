@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Baku | Varah";
-  $description = "Livestock feed supplement range from India for Baku sheep, goat, beef and buffalo farms and importers from Varah Healthcare: rumen, bloat, iron, stress.";
+  $description = "Livestock feed supplement range from India for Baku dealers and sheep, goat and beef farms. Varah Healthcare offers rumen, bloat and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Baku,Livestock Feed Supplements supplier in Baku,Livestock Feed Supplements exporter in Baku,Third party manufacturing of livestock feed supplements in Baku,Private label livestock feed supplements in Baku";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Baku</h1>
-                    <p class="vpro-product-subtitle">Twenty Thousand Hooves Going Up, One Dog in Charge</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Migrating Flocks and Beef Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>In late spring whole flocks set out from the hot plains to the mountain meadows, a river of wool with donkeys, kettles and one dog who takes the matter personally. For sheep, goat, beef and buffalo keepers, dealers and importers that need a livestock feed supplement manufacturer in Baku, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Many flocks in Azerbaijan spend winter on lowland pasture and summer in the Greater or Lesser Caucasus. The move brings long travel, fresh grass and a sudden change of diet. For sheep, goat and beef farms, dealers and importers that need a livestock feed supplement manufacturer in Baku, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For flocks between winter plains and summer meadows</li>
-                            <li><i class="fas fa-check"></i> For goats, beef cattle and, by label, buffalo</li>
-                            <li><i class="fas fa-check"></i> For departure, arrival, stubble and winter feeding</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats, beef cattle and weaned stock</li>
+                            <li><i class="fas fa-check"></i> For spring and autumn movements</li>
+                            <li><i class="fas fa-check"></i> For winter feeding on hay, straw and barley</li>
+                            <li><i class="fas fa-check"></i> Bloat product supplied in 100 ml bottles</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Dog's Marching Orders</h2>
-                    <p class="vpro-science-desc">Barked, not written.</p>
+                    <h2 class="vpro-science-title">Where Flocks Lose Condition</h2>
+                    <p class="vpro-science-desc">Three periods deserve close attention.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Nobody Ahead</h3>
-                                <p>The greedy get bloat first.</p>
+                                <h3>Late Winter</h3>
+                                <p>Pasture is thin while many ewes are pregnant or have just lambed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Nobody Behind</h3>
-                                <p>The last one is telling you something.</p>
+                                <h3>Arrival on Summer Pasture</h3>
+                                <p>Lush grass and clover can upset a rumen used to dry feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Water at Noon</h3>
-                                <p>Then lie down. Everyone.</p>
+                                <h3>Return in Autumn</h3>
+                                <p>Dry stubble and long travel follow months of green grazing.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Prepare,<br>Climb, Settle</h2>
+      <h2>Prepare Animals<br>for Seasonal Moves</h2>
       <p>
-        Kettle on at each stop.
+        Begin several weeks before departure.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Prepare</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Feet, worms, vaccination, condition.
+          Check feet, teeth, udders, parasites and body condition.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Climb</h3>
+        <h3>Step 2: Move</h3>
         <p>
-          Short days, long rests.
+          Use calm loading, rest stops and clean water.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Settle</h3>
+        <h3>Step 3: Adapt</h3>
         <p>
-          New grass by the hour, not the day.
+          Offer hay first and extend grazing time over several days.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Moving Flocks and Changing Feeds</h2>
-                <p>Every move is a change of menu. Dry straw below, thick clover above, and the rumen has three days to learn a new language. A livestock feed supplement manufacturer in Baku's market can offer yeast, herbs or enzymes as interpreters. But fill the bellies with hay first, enter the meadow late in the morning when the dew's gone, and keep the first visits brief.</p>
-                <p>The ewe at the back has worms, sore feet, bad teeth or twins on board. Look at her on the first day, not at the first pass. If iron is called for, a vet will have seen pale eyelids and found the reason.</p>
-                <p>Lorries now do in a night what used to take three weeks of walking. It's quicker, and harder on the animals. Load loosely, give water beforehand, unload to hay and shade, and count a livestock feed supplement for stress among the small helpers instead of the big ones.</p>
-                <p>In winter down on the plain it isn't cold that wears the animals out but wind, mud and thin grass. Shelter, dry lying areas and a stack of hay for bad days are the answer. Those who trust in a mild winter have usually sold their sheep by March.</p>
-                <p>Bloat on the clover: is she lively and only a bit round on the left? Then keep her moving and consider a labelled product. Is she standing with legs apart, gasping? Vet, instantly. On the mountain that means the telephone should've been charged the night before.</p>
-                <p>Take the roll-call by hoofbeats. At each evening halt let the flock pass through a gap between two stones, while someone with their eyes shut sits next to it and listens. Four even beats, four even beats, three and a pause. Stop! Somebody's lame. The dog's already got her. Then it's the turn of the opener of eyes, who calls coat, belly and tail as they go by, and the third writes: number, day, altitude. After a week in the mountains you've got a travel journal. Day two, three lame, sharp gravel, take the other path next year. Day four, belly round, clover at the spring, came too early. Day six, all beats even, soup excellent. When everyone comes down again in autumn, read it out beside the fire, in reverse. The dog lies there with an ear up, and at each day on which somebody was missing he growls slightly. He remembers all of them by name. You only had their numbers.</p>
-                <p>For the lick and the bag of minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for the weak <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, for milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Pack a livestock feed supplement next to the kettle, small and used on purpose. Forward. He's getting impatient.</p>
+                <h2>Rumen Care Through Seasonal Feed Changes</h2>
+                <p>Rumen microbes need two to three weeks to adjust to a new diet. A livestock feed supplement manufacturer in Baku's market should build its advice around that fact. Yeast, herbs or enzymes may support digestion during the change. They cannot make an abrupt move from straw to rich clover safe.</p>
+                <p>On arrival at summer pasture, let sheep fill up on hay before they enter green areas. Wait until dew has dried and keep the first grazing periods short. Avoid pure clover patches for hungry animals. These simple measures prevent more cases than any bottle.</p>
+                <p>Mild swelling on the left side may respond to walking and a bloat product used on veterinary advice. An animal that breathes with difficulty, stands with legs apart or collapses is an emergency. Call a veterinarian immediately and do not lose time with home remedies.</p>
+                <p>Truck transport is faster than walking but still stressful. Give water and hay before the journey, avoid overcrowding and unload into shade or shelter. Stress support can be used for a few days if the label allows it. Lame, sick or heavily pregnant animals should not travel.</p>
+                <p>Winter feeding on the plains often combines straw with barley. Increase grain gradually and split it into two meals. Sheep are sensitive to copper, so check every mineral and feed product for its copper level before giving it to them. Products made for cattle are not automatically suitable.</p>
+                <p>Keep a flock diary during each move. Write down the date, place, number of lame or bloated animals, feed offered and any product used. Compare the notes in autumn with those from spring. They show at which stage problems return and whether a supplement made a difference or a longer rest stop would have done more.</p>
+                <p>Pale eyelids and poor growth can point to worms. Ask for a dung test and treat accordingly before iron is considered. Bone products are mainly for growing or milking animals with a proven mineral gap.</p>
+                <p>Regular minerals are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery items under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and poultry products under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A livestock feed supplement should have a start date before the move and an end date once animals eat normally.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +224,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Baku</h2>
-                <p>Tell a livestock feed supplement supplier in Baku the dates of going up and coming down, plus species and numbers. Everything you'll need can be hung between those two dates.</p>
-                <p>Choose packs that survive a donkey. A livestock feed supplement in a glass jar has never yet reached the second halt.</p>
-                <p>Dealers along the routes should be stocked by April, and be prepared to talk about hooves.</p>
-                <p>In the saddlebag:</p>
+                <p>Send the planned travel dates, number of sheep, goats or cattle and the feeds used at both places. A livestock feed supplement supplier in Baku can prepare a short list for each period.</p>
+                <p>Dealers near the migration routes should hold stock before spring. A livestock feed supplement sold for the journey needs an unbreakable pack and a measuring cup.</p>
+                <p>Keep live yeast products within the temperature printed on the label.</p>
+                <p>For the rest of the farm:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For goats, cattle and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows staying at home.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy animals at risk, on advice.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For the poultry yard.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Dealers may want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a travelling pack with their name</a>.</p>
+                <p>Regional dealers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock product with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Baku</h2>
-                <p>Yeast, enzymes and plants are looked at one by one during registration. If you need a livestock feed supplement exporter in Baku, tell us which purpose matters for the journey, and which for winter.</p>
-                <p>The stations are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>On which day did the dog growl? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast strains, enzymes and plant ingredients may each need separate documents. If you need a livestock feed supplement exporter in Baku, ask the importer which of these can be registered before choosing a formula.</p>
+                <p>Transport and packing are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>When does your flock move? <a href="../contact-us.php" title="Contact Us">Tell us the dates</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I bring sheep on to rich mountain pasture?</span>
+                        <span>How can bloat be reduced on mountain pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Fill them with hay first, wait for the dew to dry and extend grazing over several days while watching for bloat.</p>
+                        <p>Feed hay first, wait until dew dries and lengthen grazing over several days while watching the animals closely.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should be checked before the walk?</span>
+                        <span>What should be checked before a flock travels?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feet, teeth, parasites, vaccinations, permits and condition. Leave weak animals for transport or treatment.</p>
+                        <p>Feet, teeth, parasites, vaccinations, permits and body condition. Leave unfit animals behind for treatment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which packs survive the trip?</span>
+                        <span>Which pack is practical for shepherds?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Light, unbreakable and sealed ones. A livestock feed supplement supplier in Baku can suggest sizes by days and flock.</p>
+                        <p>A light, sealed and unbreakable one. A livestock feed supplement supplier in Baku can calculate the size from flock number and days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do yeast products stand summer heat?</span>
+                        <span>How should yeast products be stored in summer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They have storage limits. Contact us as a livestock feed supplement exporter in Baku for the limits of the current batch.</p>
+                        <p>Cool and dry, within the label limit. Ask us as a livestock feed supplement exporter in Baku for the storage details of each batch.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I bring sheep on to rich mountain pasture?",
+      "name": "How can bloat be reduced on mountain pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fill them with hay first, wait for the dew to dry and extend grazing over several days while watching for bloat."
+        "text": "Feed hay first, wait until dew dries and lengthen grazing over several days while watching the animals closely."
       }
     },
     {
       "@type": "Question",
-      "name": "What should be checked before the walk?",
+      "name": "What should be checked before a flock travels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feet, teeth, parasites, vaccinations, permits and condition. Leave weak animals for transport or treatment."
+        "text": "Feet, teeth, parasites, vaccinations, permits and body condition. Leave unfit animals behind for treatment."
       }
     },
     {
       "@type": "Question",
-      "name": "Which packs survive the trip?",
+      "name": "Which pack is practical for shepherds?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Light, unbreakable and sealed ones. A livestock feed supplement supplier in Baku can suggest sizes by days and flock."
+        "text": "A light, sealed and unbreakable one. A livestock feed supplement supplier in Baku can calculate the size from flock number and days."
       }
     },
     {
       "@type": "Question",
-      "name": "Do yeast products stand summer heat?",
+      "name": "How should yeast products be stored in summer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They have storage limits. Contact us as a livestock feed supplement exporter in Baku for the limits of the current batch."
+        "text": "Cool and dry, within the label limit. Ask us as a livestock feed supplement exporter in Baku for the storage details of each batch."
       }
     }
   ]

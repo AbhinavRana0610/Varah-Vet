@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement, Antananarivo | Varah";
-  $description = "Livestock feed supplement manufacturer in Antananarivo's market: Varah Healthcare offers rumen, bloat, iron, bone and stress support made in India.";
+  $description = "Livestock feed supplement supplier in Antananarivo: Varah Healthcare, India, offers rumen, bloat, iron, bone and stress items for zebu and goats.";
   $keyword = "Livestock Feed Supplements manufacturer in Antananarivo,Livestock Feed Supplements supplier in Antananarivo,Livestock Feed Supplements exporter in Antananarivo,Third party manufacturing of livestock feed supplements in Antananarivo,Private label livestock feed supplements in Antananarivo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,10 +68,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Antananarivo</h1>
-                    <p class="vpro-product-subtitle">The Zebu Is Bank, Tractor and Guest of Honour</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Zebu, Goats and Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>He ploughs the rice field with his feet, pulls the wedding party in a cart, stands for the family's savings and attends the most important ceremonies, though not always gladly. For cattle, goat and sheep keepers, shops and importers that need a livestock feed supplement manufacturer in Antananarivo, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Zebu are the main cattle of Madagascar. They supply draught power for rice fields and transport, and they represent a large part of family wealth. Goats and sheep are more important in the dry south. For livestock keepers, shops and importers that need a livestock feed supplement manufacturer in Antananarivo, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For draught zebu, beef cattle, goats and sheep</li>
                             <li><i class="fas fa-check"></i> For rice straw, natural pasture, cassava and bran</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Bank's Annual Report</h2>
-                    <p class="vpro-science-desc">Please examine the hump.</p>
+                    <h2 class="vpro-science-title">Seasonal Feed Supply for Grazing Animals</h2>
+                    <p class="vpro-science-desc">Condition gained in one season is used in the next.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Deposits</h3>
-                                <p>January to April, on green grass.</p>
+                                <h3>January to April</h3>
+                                <p>Pasture is green, and animals should build body reserves.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Withdrawals</h3>
-                                <p>May to October, daily.</p>
+                                <h3>May to August</h3>
+                                <p>Grass matures, protein falls and dry cool nights follow.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Interest</h3>
-                                <p>Only with good forage.</p>
+                                <h3>September to November</h3>
+                                <p>Feed is scarcest while land preparation demands work from oxen.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Save Feed,<br>Spread Work, Check Balance</h2>
+      <h2>Preparing Animals<br>for the Lean Months</h2>
       <p>
-        Sound banking.
+        Start while grass is still plentiful.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Save Feed</h3>
+        <h3>Step 1: Store</h3>
         <p>
-          Hay and fodder before the grass turns.
+          Make hay and stack rice straw under cover.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Spread Work</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          Mornings, with rest days.
+          Score body condition and treat parasites on advice.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Check Balance</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Hump, ribs and shoulders each month.
+          Add protein, minerals and water before animals become thin.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Keeping Zebu, Goats and Sheep in Condition</h2>
-                <p>Ploughing season comes just when the animals are thinnest, and whoever arranged that has never pulled a plough. A livestock feed supplement manufacturer in Antananarivo's market can support a rumen that's coping with old straw, by means of yeast, enzymes or herbs. But the pull comes from feed stored in April. A stack of good hay's worth more to an ox in October than an entire shelf of bottles.</p>
-                <p>Rice straw should be stacked dry and given with something green or rich in protein. Treat it with urea only if you've been shown how. Cassava goes in dried and by measure. An ox that's been standing in water all day also needs a dry place to lie, or his feet will resign before he does.</p>
-                <p>Cattle walked to market for days lose weight, water and temper. Plan rests, give water before noon and don't sell exhausted animals on arrival. A livestock feed supplement for stress may accompany a rest, but it can't shorten the road.</p>
-                <p>Goats in the dry south browse on thorny things nobody else would touch, and get by. Water and kid survival matter most there. Sheep and goats in the wet highlands have worms and flukes instead. One product doesn't fit both, and neither does one paragraph.</p>
-                <p>If the left side swells after wet greens or bran, act according to how he looks. Bright and chewing: a labelled mild-use product might be tried. Groaning, tight and short of breath: a vet, right now, and don't leave him.</p>
-                <p>Issue a passbook. Take a school exercise book for every ox, with his name on the cover and a drawing of the hump, and enter his account on the first of each month. Hump firm, ribs covered: credit five. Hump soft, two ribs to be seen: credit three. Leaning, all ribs: overdrawn. Next to it note what he did, eleven days of ploughing, two weddings, one funeral, forty bricks. Then what he was paid in hay, bran and rest. By August you can see that the bank's lending more than it takes in. A real bank would write a letter. You could plant fodder in the empty paddy, take a turn less with the cart and borrow hay from the brother-in-law, who's owed you a favour since the roof. In April the balance is back in the black, and you close the year. The customer gets a handful of salt and has his forehead scratched. He doesn't trust bankers in general, but he has nothing against you personally.</p>
-                <p>Regular payments are explained at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, illness at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is a small deposit. Make it into an account which already has some hay in it.</p>
+                <h2>Keeping Working Cattle and Small Ruminants in Condition</h2>
+                <p>Oxen are often needed for ploughing at the end of the dry season, when they have the least condition. A livestock feed supplement manufacturer in Antananarivo's market can support rumen activity on fibrous feed with yeast, enzymes or herbs. The energy for work must still come from good hay, crop residues and a protein source stored months earlier.</p>
+                <p>Dry rice straw is useful roughage with low feed value. Offering it with green fodder, legume leaves or oilcake helps rumen microbes to digest it. Urea treatment can improve straw, but errors are poisonous, so it should be done only by people trained in the method. Cassava must be properly dried and introduced in measured amounts.</p>
+                <p>Cattle may walk for many days to reach a market. Rest stops, water and grazing on the way limit weight loss and injuries. Animals that arrive exhausted should have hay and clean water before concentrate. A product for transport stress can support this rest if its label covers the species.</p>
+                <p>In the south, goats and sheep live on shrubs and sparse grass. Water supply, kid survival and enough milk for the young matter most. In the wetter highlands, worms, flukes and foot infections cause more losses. A supplement cannot remove parasites, and sheep need a copper check before any mineral product is used.</p>
+                <p>Bloat can follow wet legumes, large amounts of bran or a sudden change of feed. A mild case in a bright animal may be managed with a labelled 100 ml bloat product on veterinary advice. Severe swelling on the left side with difficult breathing is an emergency that requires a veterinarian immediately.</p>
+                <p>Record body condition every month, looking at the hump, ribs and hip bones. A drop over two months shows that feed must be improved before the animal becomes weak. Working oxen should also be checked for sores under the yoke, cracked hooves and lameness, since pain reduces both work and appetite.</p>
+                <p>Daily minerals are described at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and recovery products at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk producers should compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement works best as part of a seasonal plan, with forage stored, parasites controlled and feed changed over two to three weeks.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Antananarivo</h2>
-                <p>Tell us region, work, feed and month. A livestock feed supplement supplier in Antananarivo who confuses October with March will give you a very cheerful and useless answer.</p>
-                <p>Shops should stock small sealed packs before ploughing starts. A livestock feed supplement is most often asked for in the week when nobody's got time to fetch it.</p>
-                <p>Cooperatives can order jointly, and hold a feeding day at which people compare humps.</p>
-                <p>Other accounts:</p>
+                <p>Describe the animals, their work, the available feed and the months of shortage. A livestock feed supplement supplier in Antananarivo can then suggest which products are relevant and which are unnecessary.</p>
+                <p>Shops should receive stock before ploughing starts. A livestock feed supplement in a small sealed pack is easier for villages to share out correctly than an open bag.</p>
+                <p>Cooperatives can place joint orders and hold a feeding demonstration at the same time.</p>
+                <p>Products for grazing and working animals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and liver.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, as labelled.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For household hens.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Wholesalers may open <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line under their own name</a>.</p>
+                <p>Regional wholesalers may prefer <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a livestock line with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Antananarivo</h2>
-                <p>Ask the authority about live yeast, enzymes and plant materials separately, because they may be treated in different ways. If you need a livestock feed supplement exporter in Antananarivo, send one species and one season.</p>
-                <p>The rest is arranged as shown at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Is your ox in credit? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast, enzymes and herbal ingredients should be checked individually by the importer. If you need a livestock feed supplement exporter in Antananarivo, ask us for the composition of each product you wish to register.</p>
+                <p>Practical details are on the <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply page</a>.</p>
+                <p>To plan stock for the dry season, <a href="../contact-us.php" title="Contact Us">send your species and quantities</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Barely. Add green fodder, legumes or a protein source and minerals, following a livestock officer's advice.</p>
+                        <p>No, it supplies too little protein. Add green fodder, legumes or oilcake with minerals, following a livestock officer's advice.</p>
                     </div>
                 </div>
 
@@ -324,7 +324,7 @@
       "name": "Can straw alone keep zebu through the dry months?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Barely. Add green fodder, legumes or a protein source and minerals, following a livestock officer's advice."
+        "text": "No, it supplies too little protein. Add green fodder, legumes or oilcake with minerals, following a livestock officer's advice."
       }
     },
     {

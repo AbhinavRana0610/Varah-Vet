@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Antananarivo</h1>
-                    <p class="vpro-product-subtitle">Across an Ocean and Then Up a Mountain</p>
+                    <p class="vpro-product-subtitle">Feed Supplement Shipments From India Through Toamasina to the Capital</p>
 
                     <div class="vpro-product-features">
-                        <p>The Indian Ocean is the easy part. After that comes Toamasina, a road with more bends than a family history and a climb to 1,300 metres, preferably not behind a lorry full of lychees. For companies that need an export animal feed manufacturer in Antananarivo, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Most sea cargo for Antananarivo enters Madagascar at the port of Toamasina and continues by road or rail to the highlands. Good planning has to cover the whole route, including the cyclone season. For companies that need an export animal feed manufacturer in Antananarivo, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers and island-wide wholesalers</li>
-                            <li><i class="fas fa-check"></i> Order dates arranged round the cyclone season</li>
-                            <li><i class="fas fa-check"></i> Packs for sea damp, rain and rough roads</li>
-                            <li><i class="fas fa-check"></i> Documents and cartons telling one story</li>
+                            <li><i class="fas fa-check"></i> Order planning around the cyclone season</li>
+                            <li><i class="fas fa-check"></i> Packing for humidity, rain and road transport</li>
+                            <li><i class="fas fa-check"></i> Matching documents, labels and batch codes</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Three Questions From the Quay</h2>
-                    <p class="vpro-science-desc">Ask them before the ship does.</p>
+                    <h2 class="vpro-science-title">Points to Settle Before Production</h2>
+                    <p class="vpro-science-desc">These answers prevent most delays at the port.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Is It Allowed?</h3>
-                                <p>The exact item and the exact claim.</p>
+                                <h3>Permission</h3>
+                                <p>Is each product, ingredient and claim accepted for import?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Is It Dry?</h3>
-                                <p>From inner bag to outer carton.</p>
+                                <h3>Protection</h3>
+                                <p>Can the inner pack and carton withstand humidity and handling?</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Is Someone There?</h3>
-                                <p>With papers, keys and a lorry.</p>
+                                <h3>Reception</h3>
+                                <p>Who clears, collects and stores the goods on arrival?</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Enquire,<br>Enclose, Endure</h2>
+      <h2>Stages of<br>an Export Order</h2>
       <p>
-        The bends will end.
+        Both sides confirm each stage in writing.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Enquire</h3>
+        <h3>Step 1: Approve</h3>
         <p>
-          Rules in writing from the authority.
+          Agree on formula, label, sample, quantity and terms.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Enclose</h3>
+        <h3>Step 2: Produce</h3>
         <p>
-          Seal, barrier, carton, pallet, cover.
+          Goods are mixed, filled, tested, sealed and coded.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Endure</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Time in hand and stock in store.
+          Cartons and papers are checked together before loading.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Reaching the Highlands by Sea and Road</h2>
-                <p>India and Madagascar look at each other across the same ocean, which is a pleasant thought and not yet a trade route. An export animal feed manufacturer in Antananarivo's trade network needs an importer who will settle registration, permits, ingredients, language, bank procedure and customs. We supply contents, tests, batch papers and packing, each matched to the list that you send.</p>
-                <p>Most sea freight arrives through Toamasina. Services, transhipment and waiting times change, and only a freight specialist with this month's schedule should give you an answer. Ask also what happens with goods if the road to the capital is closed.</p>
-                <p>Between November and April cyclones may come through. Plan for arrival before then, or accept that you'll be sleeping badly. Insure the entire way, store and road included, and read what the policy says about water. It's generally on page nine.</p>
-                <p>Small towns are served by minibus, cart and boat. Use cartons of a sensible weight with clear codes, and a sheet in the right language in every one, for the carton that gets lost is always the one that had the directions in it.</p>
-                <p>Prices change with currency and freight. A quotation has a date for that reason. Confirm in time, or ask again without embarrassment.</p>
-                <p>Knot the journey into a string. Sailors, weavers and grandmothers remember with knots, so take a long cord and tie one for every stage from Saharanpur to your farthest customer: works, Indian road, port, sea, transhipment, Toamasina, customs, mountain road, store, bus, shop. At each knot fasten a tag with a name and a number of days, and in red what could go wrong. Now two people pull at the ends. If a knot slips, because nobody's name is on it or because the number of days was only a wish, the string gets suddenly longer, and so will your delivery. Tie it again properly. Hang the finished cord in the office from one wall to the other. When a customer asks where the goods are, you can put your finger on it. Move a paper clip along it once a week. It's not very digital, but it needs no electricity, and during the cyclone last seen on page nine it'll be the only system in the building that still works.</p>
-                <p>Poultry traders can tie a string for <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, dairies for <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and general shops for <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Bring one export animal feed product to the last knot. The second cord is quicker to tie.</p>
+                <h2>Planning a Shipment to Madagascar</h2>
+                <p>An order for an island market has to be complete before it leaves, because corrections after arrival take time and money. An export animal feed manufacturer in Antananarivo's trade network should ask for the importer's requirements first. These normally include product composition, species, intended use, label text and the documents requested for registration, customs and the bank.</p>
+                <p>The authorised importer in Madagascar deals with permits, registration, language and entry. We provide the specification, batch test report, invoice, packing list and other agreed papers for goods made at our end. Names, quantities, net weights and batch codes should be identical on every document and on the cartons.</p>
+                <p>Sea services from India can involve transhipment, and schedules change. A freight agent should give current information on sailing dates, port storage and inland transport. We do not publish delivery times, since the voyage and the clearance are outside our control. The quotation states where our responsibility ends.</p>
+                <p>Cyclones mostly affect the island between November and April, and heavy rain can interrupt the road from the coast. It is sensible to bring main stocks inland before this period. Insurance should cover sea transport, port storage and the road section, and the buyer should read the conditions for water damage.</p>
+                <p>Humidity is the main risk to powders. A barrier bag, a strong carton, dry pallets and a stretch cover work together, and one of them alone is rarely enough. Liquids need sound caps and cartons that can be stacked. Tell us if goods will be reloaded into small vehicles, so that carton weights remain manageable.</p>
+                <p>Combining several permitted products in one shipment can lower the freight cost of each kilogram. Every item still needs its own approval, batch code and shelf-life check. Fast-moving minerals may fill most of the space, while slower products should be ordered in modest quantities.</p>
+                <p>Typical first products are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for cattle and goats, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for mills and egg farms and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the milk belt. Start the paperwork early, because an export animal feed order can move only as quickly as its approvals.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Antananarivo</h2>
-                <p>An export animal feed supplier in Antananarivo's trade network should learn at the start which knots already have names. Send product, species, yearly need, importer, store and the month in which you want goods in the capital.</p>
-                <p>Combine products in one consignment if permits allow. Export animal feed in tiny lots pays for a lot of ocean per kilogram.</p>
-                <p>Keep in the highlands a reserve for one closed road and one late ship.</p>
-                <p>Tied to the same cord:</p>
+                <p>An export animal feed supplier in Antananarivo's trade network needs the product names, species, yearly quantity, pack size, importer details and the month in which stock is required in the capital.</p>
+                <p>If goods will be distributed to other regions, include that in the plan. Export animal feed cartons for Toliara or Antsiranana may face another long transport stage after the highlands.</p>
+                <p>Hold a reserve that covers one late vessel or a closed road.</p>
+                <p>Products to consider for a first order:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, broilers and mills.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For zebu, dairy cows and goats.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For the milk belt.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and transport stress.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries and keepers.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For veterinary pharmacies.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>To have your name on every tag, see <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Businesses that want their own name on the pack can read <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Antananarivo</h2>
-                <p>Asia, Africa, Europe, the Middle East and the Americas all appear in our export enquiries. As an export animal feed exporter in Antananarivo, we answer for product, tests and packing, and the importer for registration, customs, inland transport and sale.</p>
-                <p>We publish no sailing times, and no opinion on cyclones.</p>
-                <p>Which knot slipped? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Our export enquiries come from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Antananarivo, we answer for product, testing and packing. The importer is responsible for registration, customs, inland transport and sale.</p>
+                <p>Terms are confirmed in a written quotation before production begins.</p>
+                <p>To start a document check, <a href="../contact-us.php" title="Contact Us">send us the product and quantity</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When should goods be shipped for the rainy season?</span>
+                        <span>When should goods be shipped before the rainy season?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Aim to have them inland before it starts. Work backwards with a freight specialist and allow generous spare time.</p>
+                        <p>Early enough to be stored inland before it starts. Work back from that date with a freight agent and leave spare time.</p>
                     </div>
                 </div>
 
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When should goods be shipped for the rainy season?",
+      "name": "When should goods be shipped before the rainy season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Aim to have them inland before it starts. Work backwards with a freight specialist and allow generous spare time."
+        "text": "Early enough to be stored inland before it starts. Work back from that date with a freight agent and leave spare time."
       }
     },
     {

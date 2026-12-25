@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Baku | Varah";
-  $description = "Animal nutrition supplements from India for Baku vets, Karabakh horse, sheep and cattle owners and importers from Varah Healthcare: iron, liver, energy.";
+  $description = "Animal nutrition supplements from India for Baku clinics, pharmacies and importers. Varah Healthcare offers iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Baku,Animal Nutrition Supplements supplier in Baku,Animal Nutrition Supplements exporter in Baku,Third party manufacturing of animal nutrition supplements in Baku,Private label animal nutrition supplements in Baku";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Baku</h1>
-                    <p class="vpro-product-subtitle">The Golden Horse Does Not Discuss His Diet</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin, Energy and Immunity Support for Veterinary Suppliers and Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>In sunlight the Karabakh horse shines like a coin that has just been minted, and he knows it. When the shine goes, though, it is rarely a matter of polish. For vets, stables, farms and importers that need an animal nutrition supplements manufacturer in Baku, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Weak animals are often noticed at the end of winter, after a long move or when parasites have been active for months. A supplement can support recovery once a veterinarian has found the reason. For clinics, pharmacies, farms and importers that need an animal nutrition supplements manufacturer in Baku, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity products made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary clinics, stables and wholesalers</li>
-                            <li><i class="fas fa-check"></i> For horses, cattle, sheep and goats by label</li>
-                            <li><i class="fas fa-check"></i> For recovery, thin winters and proven shortages</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy, immunity</li>
+                            <li><i class="fas fa-check"></i> For veterinary clinics, pharmacies and wholesalers</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
+                            <li><i class="fas fa-check"></i> For recovery after illness, parasites or thin winters</li>
+                            <li><i class="fas fa-check"></i> Products chosen by species, purpose and duration</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Why a Coat Stops Shining</h2>
-                    <p class="vpro-science-desc">Brushes are not on the list.</p>
+                    <h2 class="vpro-science-title">Signs That Call for a Veterinarian</h2>
+                    <p class="vpro-science-desc">Do not begin with a supplement in these cases.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>From Inside</h3>
-                                <p>Worms, teeth, liver, hunger.</p>
+                                <h3>High Fever and Dark Urine</h3>
+                                <p>Tick-borne blood disease is possible, especially in the warm lowlands.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>From Outside</h3>
-                                <p>Lice, wet rugs, sunburn.</p>
+                                <h3>Abortion or Sudden Death</h3>
+                                <p>Keep people and animals away and inform the veterinary service.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>From Above</h3>
-                                <p>A rider with too many plans.</p>
+                                <h3>Pale Eyelids</h3>
+                                <p>Worms, blood loss or poor feeding may lie behind anaemia.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Lift the Lip, Ring</h2>
+      <h2>Diagnose,<br>Treat, Then Support</h2>
       <p>
-        In sunlight, if there is any.
+        The order of these steps protects the animal.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Diagnose</h3>
         <p>
-          Coat, ribs, eyes, stance.
+          Have the animal examined and send samples where advised.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lift the Lip</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Gums and teeth tell a lot.
+          Use the prescribed medicine for the full period.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Ring</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          The vet, before the pharmacy.
+          Add good feed and a suitable supplement for a fixed time.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Bringing Back Strength and Shine</h2>
-                <p>Everybody wants the shine and few want the dung sample. An animal nutrition supplements manufacturer in Baku's market has to disappoint people a little at first. A dull horse, a coughing ewe, a tired cow: each has a cause, and a vet looks for it. Iron, liver, vitamin or energy products can support what follows, for the species on the label and for a number of days.</p>
-                <p>In the horse examine teeth, worms and workload. Give hay before oats, salt and clean water, and rest after hard rides. If he competes, compare every ingredient with the rules. A golden horse with a positive test is worth his weight in embarrassment.</p>
-                <p>Sheep walking from winter plains to summer pastures in the mountains cover great distances. The weak ones drop back in the first days. Check feet and worms before setting out, and let the slowest set the pace. Energy support for a selected animal is reasonable. For the entire flock it's a parade.</p>
-                <p>Ticks in the lowlands transmit blood diseases, and some infect people. Gloves, tick control and an early call. High fever with dark urine isn't a case for syrup.</p>
-                <p>Brucellosis and anthrax are taken seriously here, and rightly so. An abortion or sudden death means gloves, distance, a report and no cheese from raw milk.</p>
-                <p>Look for the coin. On a clear morning lead the horse out into the sun, stand him side-on and lay a real gold-coloured coin on a white cloth close by. Now walk around him slowly, and at every step compare. Shoulder: same colour, same fire. Back: duller, flattened hair, and he flinches as you touch it, so the saddle needs a look. Belly: long dead hair that should've fallen out in April. Rump: hollow. Draw his outline and shade in all the places where the coin wins. Hand the drawing to the vet along with a dung sample, the date of his last deworming and the honest number of kilometres. In six weeks repeat it, on the same spot, with the same coin. Colour in new places as they light up. When the two are finally indistinguishable, put the coin into your pocket, and lead him past the neighbours. He'll need no persuading. He's been walking as if he'd been watched since the day he was born.</p>
-                <p>Daily care is at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and, for dairy cows, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Finish animal nutrition supplements on the day agreed. Shine isn't in the bottle. It's what's left when nothing's wrong any more.</p>
+                <h2>Using Recovery Products Responsibly</h2>
+                <p>Tonics are easy to sell, and they are often bought before anyone has examined the animal. An animal nutrition supplements manufacturer in Baku's market should help shops to ask a few simple questions first. Which species is it, how long has it been weak, and has a veterinarian seen it? The answers show whether a supplement is suitable at all.</p>
+                <p>Ticks are a real concern in the warmer parts of the country. The blood parasites they carry can cause fever, anaemia and jaundice within days. These cases need medicine without delay. Iron and vitamins may be considered later, when the veterinarian confirms that the animal is recovering.</p>
+                <p>Sheep that winter on dry lowland pasture can be thin by February. Check teeth, feet, dung and body condition before the spring move. Ewes carrying twins need extra energy in the last six weeks of pregnancy. Feeding them well early is safer than trying to rescue a ewe that has stopped eating.</p>
+                <p>Liver products belong in a similar plan. Liver fluke occurs where sheep and cattle graze wet ground, and a supplement does not remove it. Ask for a dung or blood test, treat the parasite and use liver support during recovery if it is recommended.</p>
+                <p>Brucellosis can pass from animals to people. Wear gloves when helping with births or abortions, do not use raw milk from suspect animals and follow official testing rules. No feed product replaces this protection.</p>
+                <p>Set a review date when the course begins. If appetite, movement or gum colour has not improved by then, the animal should be examined again. A second bottle is not the right answer to a wrong diagnosis. Note the ear tag, product, daily amount and result, because the same record helps the veterinarian when other animals show similar signs.</p>
+                <p>Vitamins A, D and E are stored in the body, so two products with the same vitamins can lead to an excess. Compare labels before combining them and keep to the stated number of days.</p>
+                <p>Everyday needs are covered by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, digestion by <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and milking cows by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements are intended for a limited period with a clear purpose.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +224,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Baku</h2>
-                <p>Stables should send workload, hay, dental date and competition rules. An animal nutrition supplements supplier in Baku that asks only for the horse's weight isn't asking enough.</p>
-                <p>Clinics can compare composition, species, storage and wording. Animal nutrition supplements must be described as support, in every language on the pack.</p>
-                <p>Prepare mountain flocks in spring, before departure, not on the first pass.</p>
-                <p>When everything shines:</p>
+                <p>Clinics can send us the species, the condition being supported and the preferred format. An animal nutrition supplements supplier in Baku will then share composition and directions for the matching items.</p>
+                <p>Pharmacies benefit from a short shelf guide that separates iron, liver, vitamin and energy products. Animal nutrition supplements should always carry directions in a language the customer reads.</p>
+                <p>Note the opening date on bottles and protect them from heat.</p>
+                <p>Products for daily care after recovery:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy herds.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, if advised.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Clinics and wholesalers may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a series of their own</a>.</p>
+                <p>Clinics and wholesalers may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Baku</h2>
-                <p>Horse, sheep and cattle products may have different fates at registration. If you need an animal nutrition supplements exporter in Baku, ask about them one at a time.</p>
-                <p>More at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Where did the coin win? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Iron, herbal and vitamin products can be classified differently during registration. If you need an animal nutrition supplements exporter in Baku, let the importer check each formula separately before quantities are fixed.</p>
+                <p>The full sequence appears under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Need composition sheets? <a href="../contact-us.php" title="Contact Us">Ask for them here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why has my horse's coat gone dull?</span>
+                        <span>Can iron supplements treat tick-borne disease?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Worms, teeth, poor feed, illness or skin problems are possible. Have a vet check before buying a supplement.</p>
+                        <p>No. The parasite must be treated by a veterinarian. Iron may support recovery afterwards if it is advised.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I prepare sheep for summer pastures?</span>
+                        <span>How should sheep be prepared for summer pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Check feet, parasites, vaccination and condition weeks ahead, and move at the pace of the weakest.</p>
+                        <p>Check feet, teeth, parasites, vaccination and body condition several weeks before the move, and treat weak animals first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you give ingredient lists for sport horses?</span>
+                        <span>Can you provide full ingredient lists?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. An animal nutrition supplements supplier in Baku should provide the full list to compare with competition rules.</p>
+                        <p>Yes. An animal nutrition supplements supplier in Baku should give the complete composition so that vets can check species and dose.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are products suited to tick-borne disease?</span>
+                        <span>Can two vitamin products be given together?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, these need treatment by a vet. Contact us as an animal nutrition supplements exporter in Baku for support during recovery.</p>
+                        <p>Only after comparing their contents. Ask us as an animal nutrition supplements exporter in Baku for both sheets and show them to your vet.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why has my horse's coat gone dull?",
+      "name": "Can iron supplements treat tick-borne disease?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Worms, teeth, poor feed, illness or skin problems are possible. Have a vet check before buying a supplement."
+        "text": "No. The parasite must be treated by a veterinarian. Iron may support recovery afterwards if it is advised."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I prepare sheep for summer pastures?",
+      "name": "How should sheep be prepared for summer pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check feet, parasites, vaccination and condition weeks ahead, and move at the pace of the weakest."
+        "text": "Check feet, teeth, parasites, vaccination and body condition several weeks before the move, and treat weak animals first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you give ingredient lists for sport horses?",
+      "name": "Can you provide full ingredient lists?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. An animal nutrition supplements supplier in Baku should provide the full list to compare with competition rules."
+        "text": "Yes. An animal nutrition supplements supplier in Baku should give the complete composition so that vets can check species and dose."
       }
     },
     {
       "@type": "Question",
-      "name": "Are products suited to tick-borne disease?",
+      "name": "Can two vitamin products be given together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, these need treatment by a vet. Contact us as an animal nutrition supplements exporter in Baku for support during recovery."
+        "text": "Only after comparing their contents. Ask us as an animal nutrition supplements exporter in Baku for both sheets and show them to your vet."
       }
     }
   ]

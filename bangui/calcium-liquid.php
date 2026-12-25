@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Bangui | Varah Healthcare";
-  $description = "Calcium liquid from India for Bangui small dairies, vets, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower with vitamin D3.";
+  $description = "Calcium liquid for Bangui small dairies, layer farms, vets and importers from Varah Healthcare, India: Calcium Gold and Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Bangui,Calcium Liquid supplier in Bangui,Calcium Liquid exporter in Bangui,Third party manufacturing of calcium liquid in Bangui,Private label calcium liquid in Bangui";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Bangui</h1>
-                    <p class="vpro-product-subtitle">Fireflies, Frogs and a Cow Who Would Like Some Privacy</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>After the storm everything drips and glows. Behind the kitchen a cow has turned round three times on the same spot, and the family's oldest aunt has put down her pipe. She has seen this before. For small dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Bangui, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Calcium liquid is a product for particular animals at particular times. Most local zebu cows give little milk and seldom need it, while some crossbred cows and laying flocks may benefit. For small dairies, layer farms, vets and importers that need a calcium liquid manufacturer in Bangui, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For the few dairy cows a vet considers at risk</li>
-                            <li><i class="fas fa-check"></i> For layers as the label permits</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg of calcium in 100 ml</li>
-                            <li><i class="fas fa-check"></i> Bottles that can be stored without a fridge, in shade</li>
+                            <li><i class="fas fa-check"></i> For high-yielding cows selected by a vet</li>
+                            <li><i class="fas fa-check"></i> For layers where the label lists them</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Pack sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the Aunt Is Looking At</h2>
-                    <p class="vpro-science-desc">She does not explain. So we will.</p>
+                    <h2 class="vpro-science-title">Deciding Whether Calcium Is Needed</h2>
+                    <p class="vpro-science-desc">Look at the animal, her yield and her recent history.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Turning Round</h3>
-                                <p>It has begun.</p>
+                                <h3>Likely Candidates</h3>
+                                <p>Older crossbred cows with good milk yield or a past case of milk fever.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Lying, Pushing</h3>
-                                <p>Give it time, but count it.</p>
+                                <h3>Unlikely Candidates</h3>
+                                <p>Zebu cows with low yield, unless a vet finds a specific reason.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Standing Again</h3>
-                                <p>Now the calf is getting to know her.</p>
+                                <h3>Emergency Cases</h3>
+                                <p>A cow that is down, cold or unable to swallow needs a vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit Back,<br>Count, Step In</h2>
+      <h2>Safe Use<br>Around Calving</h2>
       <p>
-        Pipe optional.
+        Staff should know the plan before the cow calves.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit Back</h3>
+        <h3>Step 1: Select</h3>
         <p>
-          Most births manage without you.
+          Ask a vet to mark cows with a real risk.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Observe</h3>
         <p>
-          Minutes since the water broke.
+          Confirm that she stands, looks alert and swallows properly.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Step In</h3>
+        <h3>Step 3: Give and Record</h3>
         <p>
-          By plan, or by phone.
+          Follow the label, then note time, amount and response.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Calcium Is Needed, and When It Isn't</h2>
-                <p>To begin with the good news: most cows around the city will never need this product. A calcium liquid manufacturer in Bangui's market can say so, as an honest no saves more trust than ten bottles sold. It concerns crossbred dairy cows with a lot of milk, older ones above all, whom a vet's identified. If such a cow is standing, looking around and swallowing properly, the label and the vet's plan apply.</p>
-                <p>A cow that can't get up, has cold ears and lays her head on her side mustn't be given anything to drink from a bottle, neither calcium nor water nor beer, though the last gets recommended. Roll her on to her chest, support her with sacks of earth or straw, keep her dry, get help.</p>
-                <p>Village cows that can't rise after calving are often simply exhausted, hurt or thin. Water in a bucket which she takes herself, fresh leaves, rest. And someone who knows about it should have a look at her legs.</p>
-                <p>Small layer farms might find thin shells after weeks of heat or a new feed mix. Has the lime been forgotten? Is it dust instead of grit? How old are the hens? Only then does a labelled liquid come into question, for the days stated, prepared fresh.</p>
-                <p>Two strengths: Calcium Gold 6000 mg and Xtrapower 3000 mg in 100 ml. Keep them in the coolest, darkest corner, high enough for children and ants.</p>
-                <p>Count by fireflies. They blink at a steady beat, each kind in its own, and the aunt uses them as others would a watch. Try it, but keep a real one beside you. When the waters break put a pebble in the bowl, and another for each quarter of an hour. At two pebbles you should see feet. At four a nose, at least. If you've got six in the bowl and nothing to show for it, the aunt gets up, and when she gets up someone runs. After the birth empty the bowl and start again for the mother: at two pebbles she stands. At four she's licked him dry. At eight she's eaten something. If she lies there at eight with a dull eye, then no one needs to have learned a thing about calcium in order to know that help's needed. In the morning the bowl's on the step with the pebbles in it. Count them once more and scratch the number on the door post with the date.</p>
-                <p>After the night see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. The bottle of calcium liquid remained closed? Excellent. The aunt's picked up her pipe again. Nobody had noticed when.</p>
+                <h2>Correct Use of Oral Calcium</h2>
+                <p>Milk fever develops when a cow cannot release calcium quickly enough after calving. It is mainly a disease of older cows with high milk production. A responsible calcium liquid manufacturer in Bangui will therefore recommend the product for a limited group and not for every calving. A vet or trained agent can identify these cows from age, yield and earlier cases.</p>
+                <p>Oral calcium is suitable only for a cow that is standing, alert and able to swallow. Give it slowly with the head level and stop if she coughs. The number of doses and the interval come from the label or the vet. More product does not mean faster recovery, and repeated doses without advice can cause harm.</p>
+                <p>A cow that lies with a twisted neck, cold ears or a dull expression is an emergency. Support her in an upright resting position, provide shade and call a veterinarian. Do not pour calcium, oil, beer or water into her mouth. Injury or infection can look similar, so she must be examined.</p>
+                <p>The ration before calving deserves equal attention. Large amounts of calcium during the final weeks can reduce the ability of a dairy cow to use her own reserves. A calcium-rich mineral is therefore often unsuitable for cows at risk shortly before calving. An adviser should set the feed for this period.</p>
+                <p>Laying hens need calcium every day for shell formation. Coarse limestone, or clean crushed shell from a safe source, should be the regular supply. Heat, low feed intake, old age and infectious disease can also produce weak shells. A liquid may be added for a short period when its label includes layers and the main diet has been checked.</p>
+                <p>Calcium Gold is the stronger of the two at 6000 mg of calcium per 100 ml, while Calcium Xtrapower has 3000 mg. Both formulas also include vitamin D3, B12, phosphorus and the herbs Shatavari and Jivanti. The importer should verify ingredients, species and label wording. Store the bottles closed, upright and in the coolest shaded room available.</p>
+                <p>Compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for wider support in lactation, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily ruminant minerals and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for laying flocks. Calcium liquid has its place beside a sound ration and a calving plan, and it should be bought in quantities that will be used before expiry.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Bangui</h2>
-                <p>Vets need only a few bottles, and we'd rather a calcium liquid supplier in Bangui sold three that were needed than thirty that go out of date.</p>
-                <p>Send the number of high-yielding cows and the month they calve. Calcium liquid for hens is ordered by litres of water per day and nothing else.</p>
-                <p>Choose a packing size that's used up by one case or one course.</p>
-                <p>When it's light again:</p>
+                <p>Let us know how many cows a vet considers at risk, or how many layers you keep. A calcium liquid supplier in Bangui can work out the strength, bottle size and sensible stock from these figures.</p>
+                <p>Shops should ask about milk yield and the condition of the cow before selling. Calcium liquid is the wrong purchase for an animal that cannot stand, and the customer should be sent to a vet.</p>
+                <p>Protect bottles from heat and check caps for leaks on arrival.</p>
+                <p>Other products for cows and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily minerals in small doses.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For laying hens.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Vet suppliers can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small bottles under their name</a>.</p>
+                <p>Veterinary suppliers may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Bangui</h2>
-                <p>The importer should get approval for one strength at first, the one vets want. If you need a calcium liquid exporter in Bangui, state real yearly need and storage place.</p>
-                <p>What has to be done then is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How many pebbles were in the bowl? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids are heavy and need more protection than powders on a long overland route. If you need a calcium liquid exporter in Bangui, agree on leak testing, carton strength and storage limits before confirming the order.</p>
+                <p>Packing and transit are discussed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you want to compare the two strengths? <a href="../contact-us.php" title="Contact Us">Contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is beer or oil good for a weak cow after calving?</span>
+                        <span>Is beer or oil useful for a weak cow after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Do not pour anything into a cow that is weak or lying flat. It can enter the lungs. Call a vet or agent.</p>
+                        <p>No. Do not pour anything into a cow that is weak or lying flat, because it can enter her lungs. Call a vet.</p>
                     </div>
                 </div>
 
@@ -290,21 +290,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many bottles should a vet order?</span>
+                        <span>How many bottles should a clinic keep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Few, by listed cows and shelf life. A calcium liquid supplier in Bangui can help avoid expired stock.</p>
+                        <p>Base the stock on listed cows and shelf life. A calcium liquid supplier in Bangui can help you avoid expired bottles.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can it be kept without refrigeration?</span>
+                        <span>Can it be stored without a refrigerator?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Within the stated storage limits, in shade. Contact us as a calcium liquid exporter in Bangui for the limits on the batch.</p>
+                        <p>Follow the storage limits on the label and keep it shaded. A calcium liquid exporter in Bangui can confirm the limits for the batch.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is beer or oil good for a weak cow after calving?",
+      "name": "Is beer or oil useful for a weak cow after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Do not pour anything into a cow that is weak or lying flat. It can enter the lungs. Call a vet or agent."
+        "text": "No. Do not pour anything into a cow that is weak or lying flat, because it can enter her lungs. Call a vet."
       }
     },
     {
@@ -335,18 +335,18 @@
     },
     {
       "@type": "Question",
-      "name": "How many bottles should a vet order?",
+      "name": "How many bottles should a clinic keep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Few, by listed cows and shelf life. A calcium liquid supplier in Bangui can help avoid expired stock."
+        "text": "Base the stock on listed cows and shelf life. A calcium liquid supplier in Bangui can help you avoid expired bottles."
       }
     },
     {
       "@type": "Question",
-      "name": "Can it be kept without refrigeration?",
+      "name": "Can it be stored without a refrigerator?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Within the stated storage limits, in shade. Contact us as a calcium liquid exporter in Bangui for the limits on the batch."
+        "text": "Follow the storage limits on the label and keep it shaded. A calcium liquid exporter in Bangui can confirm the limits for the batch."
       }
     }
   ]

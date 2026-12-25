@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Surabaya | Varah Healthcare";
-  $description = "Chick feed supplements from India for Surabaya hatcheries, broiler growers, layer farms and importers from Varah Healthcare: early vitamins, liver care.";
+  $description = "Chick feed supplements from Varah Healthcare, India, for Surabaya hatcheries, broiler growers and layer farms: early vitamins and liver support.";
   $keyword = "Chick Feed Supplements manufacturer in Surabaya,Chick Feed Supplements supplier in Surabaya,Chick Feed Supplements exporter in Surabaya,Third party manufacturing of chick feed supplements in Surabaya,Private label chick feed supplements in Surabaya";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Surabaya</h1>
-                    <p class="vpro-product-subtitle">Everyone Inside Is Shouting. That Is Good.</p>
+                    <p class="vpro-product-subtitle">Early Vitamins With Liver and Kidney Support for Broiler and Layer Chicks</p>
 
                     <div class="vpro-product-features">
-                        <p>Lift the lid of a chick box at the farm gate after a warm ride from the hatchery and the noise is tremendous. The time to worry is when it isn't. For hatcheries, growers, layer farms and importers that need a chick feed manufacturer in Surabaya, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Hatcheries in East Java send day-old chicks to broiler houses and pullet farms in the lowlands and in the cooler hills. Travel time, heat and brooding quality decide how well those chicks start. For hatcheries, growers, layer farms and importers that need a chick feed manufacturer in Surabaya, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For large hatcheries and the farms they serve</li>
-                            <li><i class="fas fa-check"></i> For broilers, pullets and native chickens</li>
+                            <li><i class="fas fa-check"></i> For hatcheries and the farms they supply</li>
+                            <li><i class="fas fa-check"></i> For broilers, layer pullets and native chickens</li>
                             <li><i class="fas fa-check"></i> Soluble vitamins for a stated number of days</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney items, with veterinary advice</li>
+                            <li><i class="fas fa-check"></i> Liver and kidney items used with veterinary advice</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Inside the Box</h2>
-                    <p class="vpro-science-desc">Count, then listen, then feel.</p>
+                    <h2 class="vpro-science-title">Checks When Chicks Arrive</h2>
+                    <p class="vpro-science-desc">Do these before any vitamin is mixed.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Count</h3>
-                                <p>Including the two who hid.</p>
+                                <h3>Count and Condition</h3>
+                                <p>Record the number, dead birds, wet navels and weak chicks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Voice</h3>
-                                <p>Lively is loud. Hoarse is thirsty.</p>
+                                <h3>Dehydration</h3>
+                                <p>Dry, thin legs and hoarse calls suggest a long or hot journey.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Leg</h3>
-                                <p>Plump and shiny, not thin and dry.</p>
+                                <h3>Body Temperature</h3>
+                                <p>Cold feet or panting show that heating needs correction.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Water,<br>Warmth, Word With the Driver</h2>
+      <h2>Prepare the House<br>Before Delivery</h2>
       <p>
-        None of them takes long.
+        Everything should be working when the van arrives.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Water</h3>
+        <h3>Step 1: Heat</h3>
         <p>
-          Within reach the moment they land.
+          Warm the floor and litter well before placement.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Warmth</h3>
+        <h3>Step 2: Water</h3>
         <p>
-          Ready since last night.
+          Flush the lines and set drinkers at the height of the chicks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Word</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          How long, how hot, how many stops?
+          Spread fresh starter within a short walk of every bird.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>From East Java Hatcheries to the Farm</h2>
-                <p>A chick arrives with a small packed lunch in its belly, the yolk, and roughly two days in which to learn to eat before it runs out. A chick feed manufacturer in Surabaya's market should mention that clock before it mentions vitamins. Every hour spent in a hot van, at a crossing or at the gate while somebody looks for the key is subtracted from the lesson. Find the key today.</p>
-                <p>Traffic out of the city can turn a short trip into a long one. Drive at night or in early morning, keep air moving between boxes and never park in the sun for a quick meal. The driver may eat rawon later. The chicks can smell it, and it only upsets them.</p>
-                <p>In open houses on the coast the days are fierce and the evenings damp, while up in the hills it gets properly cold. The same chart won't suit both. Put thermometers where the chicks lie and adjust to behaviour. One grower uses her wrist against the litter, and it hasn't needed a battery yet.</p>
-                <p>Vitamins can support chicks after a hard journey or during a period named by the vet. Calculate water for the hours of use, mix it fresh and clean the line afterwards. A chick feed supplement that goes into a dirty pipe feeds chiefly the pipe.</p>
-                <p>Future layers have eighty weeks in front of them. What they miss in the first five shows up in frame, evenness and eggs. Weigh a sample every week, and do not let pullets be brought up by whoever happens to be free.</p>
-                <p>Interview the driver. Offer the delivery man a chair, a glass of water and seven questions on a clipboard: departure, stops, hottest moment, longest wait, noises, bumps, one thing he would alter. He has driven chicks for fifteen years, and until now has been asked only to sign. The first answers are polite. By the third delivery he's telling you that the boxes above the wheel are always quieter, that the ferry queue is worst on Mondays and that whoever loads at the hatchery puts the fan switch behind a sack. All of it is true. Send the clipboard back with him to the hatchery. A week later the sack has moved. Mortality on day three is down, and there's a new sign on the van, in his own handwriting, saying that chicks are on board and so is an expert.</p>
-                <p>When they have feathers turn to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and for broiler protein nutrients to <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. End chick feed vitamins when planned. Now close the lid, thank the driver and enjoy the shouting.</p>
+                <h2>From Hatchery to Brooder in East Java</h2>
+                <p>Yolk gives a newly hatched chick only a short reserve, so quick access to water and starter is essential. A chick feed manufacturer in Surabaya's market should say this before speaking about vitamins. Agree on the arrival time, open the gate promptly and place the chicks near feed and drinkers. Every hour of waiting in a warm van reduces that reserve further.</p>
+                <p>Traffic leaving the city can turn a short trip into a long one. Move chicks at night or early in the morning, leave air space between boxes and never park the van in the sun. Drivers can record departure, stops and arrival on one sheet. When losses are high on the first days, that sheet helps the hatchery and farmer to find the reason.</p>
+                <p>Lowland houses are hot by day and humid at night, while farms above Malang or Batu can become cold after sunset. The same heater setting will not suit both. Measure temperature at bird height and look at how the chicks spread. Huddling means they are cold or feel a draught, and panting means they are too warm.</p>
+                <p>Vitamins may help after transport or during another short period named by a vet. Calculate the amount from the water that will be drunk within the stated hours, and prepare it fresh. Clean the line when the course ends. Complete starter feed already contains vitamins, so continuous use brings no clear advantage.</p>
+                <p>Layer pullets need a longer view. Poor growth in the first five or six weeks affects frame size, uniformity and later egg production. Weigh a sample every week and compare it with the breed standard. Increase space, feeders or drinkers before the smaller birds fall further behind.</p>
+                <p>Vaccines given in water can be weakened by additives or disinfectant residues. Share the vaccination plan with your vet before starting a vitamin course, and keep the two apart. Rising deaths, bloody droppings or breathing noise require diagnosis. Liver and kidney products should not be used as a guess.</p>
+                <p>Older birds are covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and amino acid support for poultry under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Stop chick feed vitamins on the planned date and continue with clean water, dry litter and good starter. These three keep their value through the whole growing period.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Surabaya</h2>
-                <p>Hatcheries might enclose one completed clipboard. A chick feed supplier in Surabaya learns from it the distance, heat and hours, and can then sensibly discuss days of use, sachet size and storage in a van.</p>
-                <p>Large growers should order according to placement dates. Chick feed supplements bought by the year will be opened by people who weren't there when they were bought.</p>
-                <p>Send the vaccination plan as well, so nothing in the water gets in the way of something more important.</p>
-                <p>Later on the same road:</p>
+                <p>Hatcheries can describe the delivery distance, hours on the road and usual number of chicks. A chick feed supplier in Surabaya can then discuss sachet size and days of use.</p>
+                <p>Order in line with placement dates so that stock stays fresh. Chick feed vitamins should be stored in a cool place and not in the delivery vehicle.</p>
+                <p>Include the vaccination calendar, since water products may need to be stopped on certain days.</p>
+                <p>Products after the brooding period:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing and laying birds.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For ruminants.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                 </div>
-                <p>Hatcheries can hand over chicks with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet of their own brand</a>.</p>
+                <p>Hatcheries can supply <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet under their own brand</a> with each delivery.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Surabaya</h2>
-                <p>Begin registration, language and halal questions a good while before the season when everyone wants chicks. If you want a chick feed exporter in Surabaya, send your placement calendar together with the importer's name.</p>
-                <p>Guidance is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>What would the driver change? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Registration, label language and halal questions should be raised well before the main placement season. If you want a chick feed exporter in Surabaya, send the importer's name and your placement calendar.</p>
+                <p>Document steps are set out under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>To compare sachet sizes, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,11 +274,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What are signs of a hard journey?</span>
+                        <span>What are the signs of a hard journey?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hoarse voices, dry thin legs, panting or unusual quiet. Offer water and warmth at once and tell the hatchery and vet.</p>
+                        <p>Dry thin legs, hoarse calls, panting or unusual quiet. Offer water and correct warmth at once, and inform the hatchery and vet.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask your vet, because water additives may interfere. Contact us as a chick feed exporter in Surabaya for full product composition.</p>
+                        <p>Ask your vet, because water additives may interfere with vaccines. Contact us as a chick feed exporter in Surabaya for full product composition.</p>
                     </div>
                 </div>
             </div>
@@ -321,10 +321,10 @@
     },
     {
       "@type": "Question",
-      "name": "What are signs of a hard journey?",
+      "name": "What are the signs of a hard journey?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hoarse voices, dry thin legs, panting or unusual quiet. Offer water and warmth at once and tell the hatchery and vet."
+        "text": "Dry thin legs, hoarse calls, panting or unusual quiet. Offer water and correct warmth at once, and inform the hatchery and vet."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "May vitamins be given on vaccination day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask your vet, because water additives may interfere. Contact us as a chick feed exporter in Surabaya for full product composition."
+        "text": "Ask your vet, because water additives may interfere with vaccines. Contact us as a chick feed exporter in Surabaya for full product composition."
       }
     }
   ]

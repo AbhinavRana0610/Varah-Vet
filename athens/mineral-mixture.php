@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Athens | Varah Healthcare";
-  $description = "Mineral mixture from India for Athens goat farms, dairies, cattle and checked sheep from Varah Healthcare: calcium, phosphorus, zinc, vitamins, 1-20 kg.";
+  $description = "Mineral mixture from India for Athens importers and Greek goat, cattle and sheep farms: calcium, phosphorus, zinc and vitamins in 1-20 kg packs, by Varah.";
   $keyword = "Mineral Mixture manufacturer in Athens,Mineral Mixture supplier in Athens,Mineral Mixture exporter in Athens,Third party manufacturing of mineral mixture in Athens,Private label mineral mixture in Athens";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Athens</h1>
-                    <p class="vpro-product-subtitle">Marble Is Calcium With Ambition</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Goats, Cattle, Calves and Copper-Checked Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>The whole city rests on limestone, its temples are of marble, and the dust on your shoes would fizz in vinegar. So much calcium, and still the goat up there is licking a wall with an expression of deep research. For goat, cattle and sheep farms, dairies, dealers and importers that need a mineral mixture manufacturer in Athens, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Large parts of Greece lie on limestone, so water and some forages can already supply plenty of calcium. Phosphorus, zinc, salt and selenium are often the more useful questions. For goat, cattle and sheep farms, dairies, dealers and importers that need a mineral mixture manufacturer in Athens, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in one product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dairy cows, beef cattle, goats and calves</li>
                             <li><i class="fas fa-check"></i> For shrub grazing, straw, hay, barley and by-products</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> For sheep only when copper adds up</li>
+                            <li><i class="fas fa-check"></i> For sheep only after a copper check</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Can She Eat the Acropolis?</h2>
-                    <p class="vpro-science-desc">A serious question, briefly answered.</p>
+                    <h2 class="vpro-science-title">What Local Feeds Tend to Supply</h2>
+                    <p class="vpro-science-desc">Tests confirm the picture for each farm.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Calcium</h3>
-                                <p>Yes, there is a lot of it.</p>
+                                <h3>Lucerne and Hard Water</h3>
+                                <p>Usually strong in calcium, and lucerne can be high in potassium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Phosphorus and Zinc</h3>
-                                <p>Very disappointing.</p>
+                                <h3>Barley and Other Grain</h3>
+                                <p>Useful phosphorus but very little calcium or salt.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Permission</h3>
-                                <p>The archaeologists object.</p>
+                                <h3>Dry Shrubs and Straw</h3>
+                                <p>Low in phosphorus and generally poor in several trace elements.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Doubt,<br>Test, Complete</h2>
+      <h2>Analyse, Calculate<br>and Feed</h2>
       <p>
-        Without damaging monuments.
+        The total ration counts, not one bag.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Doubt</h3>
+        <h3>Step 1: Analyse</h3>
         <p>
-          That stone equals balance.
+          Test the main forage and the water.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Forage, water and tags.
+          Add up minerals from feed, licks and concentrate.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Complete</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          What is short, and nothing else.
+          Give the missing amount daily, evenly mixed.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Minerals in a Limestone Landscape</h2>
-                <p>Hard water, chalky soil and lucerne bring calcium of their own accord. A mineral mixture manufacturer in Athens's market should therefore ask what's really short: phosphorus on dry shrubs, perhaps, or zinc and selenium in certain hills. It's possible that you need less of our calcium than you think and more of something else. A forage test will tell you, for about the price of a fish lunch.</p>
-                <p>To be exact, each kilogram contains 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, as well as vitamins and lactobacillus. Our general guide is 40 to 50 grams a day for cows and 20 to 25 for goats, calves and sheep. Eighty goats use 1.6 to 2 kilos per day. Whether this level of zinc and each of the additives comply with EU limits for the entire ration is something for your adviser to calculate and your importer to confirm.</p>
-                <p>Copper is what matters with sheep. Dairy breeds differ, and so do cattle feeds, vineyard grazing sprayed with copper and old pastures. Add it all up first. The bell round her neck doesn't make a goat of a ewe.</p>
-                <p>Vines and olives deserve another word. Grazing beneath them's tidy and charming, but ask when and with what they were last sprayed. Some of what has been put there is a mineral, and none of it was meant for her.</p>
-                <p>Male lambs and kids on concentrate get stones if phosphorus is too high in relation to calcium. Water, salt and the correct ratio help. Buying a mixture for them unchecked does not.</p>
-                <p>Try the vinegar test. Go for a walk with a small bottle of vinegar and let drops fall on whatever your animals can reach: the wall she licks, the track, the white crust in the trough, a pebble from the stream. If it fizzes there's lime in it, so put a tick on the map. After an hour it's full of ticks, your fingers smell of salad, and you've understood something: calcium was never the question. So why does she lick? Taste is permitted, on your part. Salty! The wall stands on the weather side, and the sea wind has been seasoning it for a century. She was looking for salt. Give her a proper lick, and send the forage off to be tested for all those things that don't fizz. The walk cost a spoonful of vinegar and saved a sack of the wrong powder. At the temple up on the hill you'll of course not try it. There are attendants, and besides, everybody knows how it would turn out.</p>
-                <p>Milk cows are at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calvings at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Use mineral mixture for what the landscape has left out. It left out little, but it's precisely the little she's asking for.</p>
+                <h2>Balancing Minerals on Limestone Country</h2>
+                <p>More calcium is not automatically better. Before comparing a mineral mixture manufacturer in Athens, ask for a forage and water test, because lucerne and hard water may already cover much of the need. Animals that live on grain, straw or dry shrubs are in a different position. The result shows whether a balanced mixture, a phosphorus source or only salt is required.</p>
+                <p>Each kilogram of our product contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc, with added vitamins and lactobacillus. The general daily guide is 40 to 50 grams for adult cattle and 20 to 25 grams for a calf, goat or sheep. An adviser should enter these figures into the full ration before regular use.</p>
+                <p>The European Union sets maximum levels for zinc, copper and other trace elements in complete feed. The whole daily ration must therefore be calculated, including compound feed and any lick. The zinc content of a concentrated mixture makes this step essential. The importer also confirms the additives, live bacteria and wording on the label.</p>
+                <p>Copper needs special attention in sheep. It collects in the liver over months, and poisoning may appear suddenly after stress. Grazing under sprayed vines or olives, feed made for cattle and some licks can raise intake. Ask for the batch composition and let a vet or nutritionist judge the total before giving any mineral to ewes.</p>
+                <p>Male lambs and kids on grain can develop urinary stones. A correct ratio of calcium to phosphorus, enough salt and constant clean water reduce the risk. A mixture with a high phosphorus content should not be added to their feed without calculation. A male that strains to urinate needs a vet the same day.</p>
+                <p>Even distribution matters in small flocks. Mix the daily amount into moist or ground feed so that strong animals do not take most of it. Give enough trough space for all to eat together. In coastal and island areas, close bags tightly, because damp sea air makes powders cake.</p>
+                <p>Dairy cows are covered in more detail under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture is worth buying when a test or calculation shows what the local feed leaves out.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For shrub, straw and by-product diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Athens</h2>
-                <p>Attach a water test and a forage test. A mineral mixture supplier in Athens that skips both would be carrying marble to the Acropolis.</p>
-                <p>State species on every line, and for sheep the breed as well. Mineral mixture for goats and for sheep should be stored so that nobody can confuse them in the half-dark.</p>
-                <p>Small flocks do best with packs that are finished within a few weeks.</p>
-                <p>Things that do not fizz:</p>
+                <p>Attach forage and water results if you have them. A mineral mixture supplier in Athens can compare them with the listed contents and say when a different formula would suit better.</p>
+                <p>Write the species beside every quantity. Mineral mixture intended for goats or cattle should be stored apart from feed for sheep, with clearly readable labels.</p>
+                <p>Small farms should choose a pack that is finished within a few weeks of opening.</p>
+                <p>Products to plan with minerals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and beef.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, where permitted.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with their own minerals.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Cooperatives may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack with their name</a>.</p>
+                <p>Cooperatives may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Athens</h2>
-                <p>Maximum levels, live bacteria, vitamins and species wording all fall under EU rules, so let the importer check first. If you need a mineral mixture exporter in Athens, include your two tests.</p>
-                <p>All further steps are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What fizzed? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Trace element limits, vitamins, lactobacillus and species wording are all part of the EU review. If you need a mineral mixture exporter in Athens, let the importer examine the composition sheet before setting a quantity.</p>
+                <p>All further stages are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have a recent forage test? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 1.6 to 2 kg daily. Contact us as a mineral mixture exporter in Athens once your ration shows they need it.</p>
+                        <p>At 20 to 25 grams each, about 1.6 to 2 kg daily. Contact us as a mineral mixture exporter in Athens once your ration shows a need.</p>
                     </div>
                 </div>
             </div>
@@ -346,7 +346,7 @@
       "name": "How much would eighty goats use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 1.6 to 2 kg daily. Contact us as a mineral mixture exporter in Athens once your ration shows they need it."
+        "text": "At 20 to 25 grams each, about 1.6 to 2 kg daily. Contact us as a mineral mixture exporter in Athens once your ration shows a need."
       }
     }
   ]

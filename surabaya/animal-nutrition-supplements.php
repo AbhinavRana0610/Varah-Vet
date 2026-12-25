@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Surabaya | Varah";
-  $description = "Animal nutrition supplements from India for Surabaya vets, clinics, cattle, goat and horse owners and importers from Varah Healthcare: iron, liver, energy.";
+  $description = "Animal nutrition supplements from Varah Healthcare, India, for Surabaya vets, animal pharmacies and importers: iron, liver, vitamin and energy items.";
   $keyword = "Animal Nutrition Supplements manufacturer in Surabaya,Animal Nutrition Supplements supplier in Surabaya,Animal Nutrition Supplements exporter in Surabaya,Third party manufacturing of animal nutrition supplements in Surabaya,Private label animal nutrition supplements in Surabaya";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Surabaya</h1>
-                    <p class="vpro-product-subtitle">Jamu for the Farmer, Judgement for the Cow</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin, Energy and Immunity Support After Veterinary Diagnosis</p>
 
                     <div class="vpro-product-features">
-                        <p>Each morning a lady with a basket of bottles walks the lane selling jamu: turmeric for this, ginger for that, something bitter for men who don't listen. The cow watches with interest. For clinics, farms and importers that need an animal nutrition supplements manufacturer in Surabaya, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Worms, liver flukes, heat, transport and recent illness can all leave animals in East Java weak or slow to recover. These causes need different answers, so diagnosis comes before any tonic. For vets, clinics, animal pharmacies and importers that need an animal nutrition supplements manufacturer in Surabaya, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For vets, cooperatives and animal pharmacies</li>
-                            <li><i class="fas fa-check"></i> For cattle, goats, sheep and horses</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats, sheep and poultry by label</li>
                             <li><i class="fas fa-check"></i> For recovery once the cause is known</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamin, energy and immune lines</li>
+                            <li><i class="fas fa-check"></i> Iron, liver, vitamin, energy and immunity lines</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Questions the Jamu Lady Always Asks</h2>
-                    <p class="vpro-science-desc">She has never skipped one.</p>
+                    <h2 class="vpro-science-title">Signs That Need a Veterinarian First</h2>
+                    <p class="vpro-science-desc">Supplements wait until these animals have been examined.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Who Is It For?</h3>
-                                <p>Not everyone gets the yellow bottle.</p>
+                                <h3>Fever With Drooling</h3>
+                                <p>Blisters, drooling or sudden lameness may mean a notifiable disease.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Since When?</h3>
-                                <p>Today is different from last month.</p>
+                                <h3>Pale Eyelids</h3>
+                                <p>Goats and sheep may be losing blood to stomach worms.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>What Else Have You Taken?</h3>
-                                <p>And she waits for the truth.</p>
+                                <h3>Swelling Under the Jaw</h3>
+                                <p>This can follow heavy worm or fluke infection and low blood protein.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask Like Her,<br>Test, Then Pour</h2>
+      <h2>Diagnose, Treat<br>and Rebuild</h2>
       <p>
-        Pouring is the short part.
+        Keep the three stages separate in the farm record.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Diagnose</h3>
         <p>
-          Species, signs, days, other products.
+          Note species, signs, duration and every product already given.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Temperature, dung, blood if advised.
+          Use medicines only as the vet directs, with the stated withdrawal time.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pour</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          The right amount for the right time.
+          Offer good feed and one suitable supplement for a limited period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Thoughtful Support for East Java Patients</h2>
-                <p>People who grew up with herbal tonics do not need persuading that small bottles can matter. They need persuading to stop at one. An animal nutrition supplements manufacturer in Surabaya's market should print the last day as large as the first. Ours are support products, some with herbs, some with iron, vitamins or energy sources, and each has a purpose which a vet can tick or cross out.</p>
-                <p>What helps the farmer isn't automatically fit for his cow. She has four compartments where he has one, and she cannot tell you that it burns. Never pass on human tonics, and never thin a product down so it goes round the whole herd. Everyone then receives a homeopathic share of the problem.</p>
-                <p>Fever with drooling, blisters or sudden lameness must be reported to the veterinary service. Do not move the animal, do not invite visitors and don't go looking for a tonic. Outbreaks grow in the hours when people were being optimistic.</p>
-                <p>In the wet season goats and sheep lose blood to worms, while cattle might carry flukes from the paddies. Get dung examined. After proper treatment iron or liver support may have a place. Before it, you'd be topping up a leaking bucket.</p>
-                <p>Racing or cart horses under the city sun need salt, water, rest and a vet who isn't afraid of their owner. Vitamins are no reason to run again tomorrow. A tired horse with a full syringe is still a tired horse.</p>
-                <p>Carry the basket for a day. Take a real jamu basket and place in it every bottle, sachet and tin found on the farm, from shelf, window, motorbike box and behind the rice. Now walk from animal to animal and at every pen say aloud, like the lady, who each one is for, since when and for how long. If you can't finish the sentence, the bottle goes to the left side. At the end of the walk weigh the two sides in your hands. The left is generally so heavy that you list like a boat. Show it to the vet, throw out the expired, return the mysterious and keep the few with a whole sentence. Your shoulder will feel better straight away, which is more than can be said of most tonics. The lady was impressed. She has offered you the northern half of her lane.</p>
-                <p>Afterwards normal feeding takes charge: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and, for milkers, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Let animal nutrition supplements finish their sentence and go. Something bitter may be reserved for men who don't listen.</p>
+                <h2>Recovery Support for Cattle, Goats, Sheep and Poultry</h2>
+                <p>Animal pharmacies in the region often stock many similar bottles, and customers may ask for a tonic without describing the animal. An animal nutrition supplements manufacturer in Surabaya's market can help by giving each product one clear purpose. The pack should state the species, the daily amount and the last day of use. Staff can then ask a few basic questions before making a sale.</p>
+                <p>Herbal drinks are part of daily life in Java, but a human tonic is not a feed product for cattle. The rumen handles plant substances differently, and doses for people say nothing about safety in cows or goats. Use products that name the animal on the label, and ask a vet before combining herbs with medicines.</p>
+                <p>Goats and sheep commonly suffer from worms during the wet months. Cattle and goats that graze near rice fields or eat fresh rice straw may also carry liver flukes. A dung examination helps the vet choose an effective treatment. Iron or liver support may be useful afterwards, but it does not remove parasites.</p>
+                <p>Fever, drooling, mouth blisters and sudden lameness must be reported to the veterinary service. Do not move or sell the animals, and keep visitors away until advice has been given. Several serious diseases look alike in the first days. A supplement given at this stage only delays the report.</p>
+                <p>Weak animals need easy access to water, shade and palatable feed. Place them in a separate pen where stronger animals cannot push them away, and check appetite twice a day. Force-feeding an animal that swallows poorly can send liquid into the lungs. An animal that cannot stand must be seen by a vet, and nothing should be given by mouth.</p>
+                <p>Overlapping products create a hidden risk. A vitamin liquid, a mineral premix and a tonic may each contain vitamin A or D, and excess amounts build up in the body. Compare the composition of everything already in use. One product with a known purpose is easier to judge than four given together.</p>
+                <p>After recovery, return to an ordinary balanced ration with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for ruminants, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks. Animal nutrition supplements should have a start date, a finish date and a written result. If there is no improvement, the vet should look at the case again.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Surabaya</h2>
-                <p>Clinics and pharmacies can send the sentence for every item on their list: who it is for, since when, how long. An animal nutrition supplements supplier in Surabaya will look at the unfinished ones first.</p>
-                <p>Herbal contents, claims and halal evidence have to pass local review. Animal nutrition supplements whose papers are incomplete should stay on paper.</p>
-                <p>For islands further out choose products and packs that tolerate a warm deck, and print the storage range on the carton.</p>
-                <p>Once the basket is empty:</p>
+                <p>Clinics and pharmacies can send their present product list with the purpose of each item. An animal nutrition supplements supplier in Surabaya can then point out overlaps and possible gaps.</p>
+                <p>Herbal ingredients, claims and halal evidence all need local review. Animal nutrition supplements should not be advertised before the importer has confirmed what may be said.</p>
+                <p>For shops on other islands, print the storage range clearly on the outer carton.</p>
+                <p>Products for normal feeding after recovery:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For regular minerals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and transport.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milking cows.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, when a vet advises.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or birds, by label.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                 </div>
-                <p>Animal pharmacies might be interested in <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own range</a>.</p>
+                <p>Pharmacies with several branches may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Surabaya</h2>
-                <p>Your specialist should have composition, claims and species before anybody discusses volume. If you need an animal nutrition supplements exporter in Surabaya, ask the lady's three questions and we shall answer all of them.</p>
-                <p>The next part is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>How heavy was the left side? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Composition, target species and proposed claims should reach your technical adviser before volume is discussed. If you need an animal nutrition supplements exporter in Surabaya, tell us which species and recovery stage each item must serve.</p>
+                <p>The next steps are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For composition details, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can I share one bottle among several animals?</span>
+                        <span>Can one bottle be shared among several animals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if each receives its full labelled amount. Thinning it down helps none of them and hides whether it works.</p>
+                        <p>Only if each animal receives its full labelled amount. Diluting a dose to make it go further makes the result impossible to judge.</p>
                     </div>
                 </div>
 
@@ -284,11 +284,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How can a pharmacy trim its shelf?</span>
+                        <span>How can a pharmacy reduce overlapping products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Keep items with a clear purpose. An animal nutrition supplements supplier in Surabaya can help compare overlapping contents.</p>
+                        <p>List the purpose and main nutrients of each item. An animal nutrition supplements supplier in Surabaya can help to compare contents.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Report it and stop all movement. Contact us as an animal nutrition supplements exporter in Surabaya for ordinary recovery support, not for outbreaks.</p>
+                        <p>Report it and stop all movement of animals. Contact us as an animal nutrition supplements exporter in Surabaya only for ordinary recovery support.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I share one bottle among several animals?",
+      "name": "Can one bottle be shared among several animals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if each receives its full labelled amount. Thinning it down helps none of them and hides whether it works."
+        "text": "Only if each animal receives its full labelled amount. Diluting a dose to make it go further makes the result impossible to judge."
       }
     },
     {
@@ -329,10 +329,10 @@
     },
     {
       "@type": "Question",
-      "name": "How can a pharmacy trim its shelf?",
+      "name": "How can a pharmacy reduce overlapping products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep items with a clear purpose. An animal nutrition supplements supplier in Surabaya can help compare overlapping contents."
+        "text": "List the purpose and main nutrients of each item. An animal nutrition supplements supplier in Surabaya can help to compare contents."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "What if I suspect foot-and-mouth disease?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Report it and stop all movement. Contact us as an animal nutrition supplements exporter in Surabaya for ordinary recovery support, not for outbreaks."
+        "text": "Report it and stop all movement of animals. Contact us as an animal nutrition supplements exporter in Surabaya only for ordinary recovery support."
       }
     }
   ]

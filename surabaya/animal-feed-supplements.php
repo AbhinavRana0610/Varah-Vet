@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Surabaya | Varah";
-  $description = "Animal feed supplements from India for Surabaya importers, feed mills, dairy groups, poultry farms and cattle keepers, supplied by Varah Healthcare.";
+  $description = "Animal feed supplements from India for Surabaya importers, feed mills, dairy cooperatives and cattle, goat and poultry farms, made by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Surabaya,Animal feed supplements supplier in Surabaya,Animal feed supplements exporter in Surabaya,Third party manufacturing of animal feed supplements in Surabaya,Private label animal feed supplements in Surabaya,Veterinary feed supplements Surabaya";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Surabaya</h1>
-                    <p class="vpro-product-subtitle">A Shark, a Crocodile and a Price List</p>
+                    <p class="vpro-product-subtitle">Dairy, Beef, Goat, Sheep and Poultry Supplements for Buyers in East Java</p>
 
                     <div class="vpro-product-features">
-                        <p>The city's emblem shows a shark and a crocodile locked in an argument that neither has won since the Middle Ages. Purchasing meetings can feel similar. For importers, mills, dealers and farms that need an animal feed supplements manufacturer in Surabaya, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
+                        <p>Surabaya is the main port and trading city of East Java, a province with large numbers of beef cattle, dairy cows, goats, layers and broilers. Buyers here often serve several of these sectors from one store. For importers, feed mills, dealers and cooperatives that need an animal feed supplements manufacturer in Surabaya, VARAH HEALTHCARE supplies cattle, goat, sheep and poultry products made at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers and mills around the harbour</li>
-                            <li><i class="fas fa-check"></i> For poultry, dairy, beef, goats and sheep</li>
-                            <li><i class="fas fa-check"></i> Made in India, contents set out line by line</li>
-                            <li><i class="fas fa-check"></i> Halal and registration needs raised first</li>
+                            <li><i class="fas fa-check"></i> For importers, mills and dealers in East Java</li>
+                            <li><i class="fas fa-check"></i> For dairy cows, beef cattle, goats, sheep and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, with full composition for review</li>
+                            <li><i class="fas fa-check"></i> Halal and registration needs checked for each item</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">How Not to End Up on an Emblem</h2>
-                    <p class="vpro-science-desc">Three ways to stop fighting.</p>
+                    <h2 class="vpro-science-title">Livestock Sectors Supplied From Surabaya</h2>
+                    <p class="vpro-science-desc">Each sector needs its own product list and its own directions.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Name the Animal</h3>
-                                <p>A price without a species is a splash.</p>
+                                <h3>Poultry Belt</h3>
+                                <p>Layer farms around Blitar and Kediri, and broiler farms across the lowlands, buy for whole flocks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Share the Figures</h3>
-                                <p>Both sides see the same page.</p>
+                                <h3>Upland Dairies</h3>
+                                <p>Members of milk cooperatives in Malang and Pasuruan usually keep only a few cows.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Divide the Water</h3>
-                                <p>Who handles what, in writing.</p>
+                                <h3>Village Ruminants</h3>
+                                <p>Beef cattle, goats and sheep live mainly on crop residues and cut grass.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Surface,<br>Circle, Shake Fins</h2>
+      <h2>Select a Range<br>by Sector</h2>
       <p>
-        A negotiation in three movements.
+        Three decisions keep the first purchase clear and manageable.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Surface</h3>
+        <h3>Step 1: Sector</h3>
         <p>
-          Say what is truly needed.
+          Decide which type of farm the product is meant for.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Circle</h3>
+        <h3>Step 2: Contents</h3>
         <p>
-          Compare contents and daily cost.
+          Compare nutrients, daily amount and cost per animal per day.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Shake Fins</h3>
+        <h3>Step 3: Compliance</h3>
         <p>
-          One product, one clear agreement.
+          Let the importer check category, label and evidence before ordering.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Supplying Farms From a Harbour City</h2>
-                <p>East Java feeds itself, a good part of its neighbours and a truly remarkable number of chickens. An animal feed supplements manufacturer in Surabaya's market will meet buyers who know prices to the last rupiah and margins to the last gram. Good. We would like to give them something worth knowing: what is inside, what a day's use costs and which claims we don't make. Our products come from India, and the label says so.</p>
-                <p>Indonesian registration, product category, permitted ingredients, language and halal requirements belong with your importer and the authorities. Settle them for the exact item. Asking for a certificate after the pallet has landed is like asking for a map after the ferry has sunk.</p>
-                <p>A harbour warehouse is hot, salty and busy. Cartons there age faster than their owners. Give vitamins the coolest bay, keep powders away from open doors and use whatever arrived first. Forklift drivers are excellent judges of packing, so let one of them give an opinion before you choose a pallet.</p>
-                <p>The mill on the industrial estate and the farmer above Malang do not read the same sheet. One wants inclusion rates and heat stability. The other wants to know how many spoons for Bella. Prepare both, and never let the first be handed to Bella's owner.</p>
-                <p>Offers of miracle growth circulate quickly by telephone. Ask each sender for composition, registration and a landline. Two of three will vanish. The third might be worth a coffee.</p>
-                <p>Stage the duel on your own desk. Cut out a paper shark and a paper crocodile. The shark speaks only for price, the crocodile only for quality, and two colleagues must play them with full commitment. The shark opens: too dear by a fifth. The crocodile snaps back: per bag, yes, but per cow per day it is the cheaper. Whoever makes a claim without a figure loses a strip of paper, cut off with office scissors by an accountant acting as referee. After ten minutes compare what is left. If the shark has been reduced to a fin, your cheap offer had no facts behind it. If the crocodile is all teeth and no tail, quality was only a word. Glue the survivors to the file. Do this regularly and you should have shorter meetings, clearer contracts and a slightly worrying collection of tails.</p>
-                <p>Mills can go straight to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, highland dairies to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and beef or goat keepers to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Choose animal feed supplements that would survive the scissors. The emblem may keep fighting. You have work to do.</p>
+                <h2>Supplying Farms in East Java and Eastern Indonesia</h2>
+                <p>A dealer in this city may sell to an egg farm in the morning and to a goat keeper in the afternoon. An animal feed supplements manufacturer in Surabaya's market should therefore keep species, purpose and dose separate for every product. Catalogues arranged by animal are easier for sales staff than long lists arranged by brand, and they reduce the risk that a poultry item reaches a cattle shed.</p>
+                <p>Local feed materials decide what is missing from a ration. Maize stover, rice straw, sugar cane tops, cassava waste, rice bran and tofu residue are all common in the province. Straw and stover are low in protein and in several minerals. Bran adds phosphorus but little calcium. A supplement makes sense only after these materials have been listed with approximate daily weights.</p>
+                <p>Feed mills ask different questions from farmers. A mill needs the inclusion rate, carrier, particle size and stability during pelleting. A family with three cows needs a measure, a species name and a storage instruction in Indonesian. Both sheets can describe the same formula, but they should never be exchanged.</p>
+                <p>The importer has to confirm how Indonesia classifies each item, whether registration is required and which halal evidence is expected. These questions should be settled before goods are produced. We provide composition, batch and origin details for that review, and we do not state that any product is already registered in the country.</p>
+                <p>Stores near the coast are hot and humid for most of the year. Put vitamins, liquids and live yeast in the coolest section, keep cartons on pallets and leave space along the walls for air to move. Stock with the earliest expiry date should leave first. Separate damp cartons and broken seals at once.</p>
+                <p>Many goods continue to Madura, Bali, Nusa Tenggara, Kalimantan or Sulawesi. Dealers there may wait some time for the next delivery, so shelf life on arrival matters as much as price. Smaller cartons with the batch code on two sides are easier to handle and to trace.</p>
+                <p>Start with the page that matches the customer: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for mills and egg farms, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cooperatives, and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for beef cattle, goats and sheep. Animal feed supplements should support a balanced ration and good management. They do not replace a veterinarian when animals are sick.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Surabaya</h2>
-                <p>Say at the start whether you are a mill, a dealer or a farm. An animal feed supplements supplier in Surabaya will send three different answers, and only one of them mentions spoons.</p>
-                <p>Add monthly need, species, storage and importer. Animal feed supplements for resale need a longer shelf life than those going into tomorrow's mixer.</p>
-                <p>If you serve other islands, name them. A further boat means further heat, further handling and one more label to survive.</p>
-                <p>Swimming in the same waters:</p>
+                <p>State whether you are a mill, dealer, cooperative or farm. An animal feed supplements supplier in Surabaya can then send technical sheets for mixing or simple directions for farm use.</p>
+                <p>Add species, monthly need, storage conditions and the name of the importer. Animal feed supplements intended for resale need more remaining shelf life than those used at once.</p>
+                <p>List any other islands you supply, because longer transport affects the choice of carton and pack.</p>
+                <p>Product groups for East Java farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers, broilers and mills.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For highland milk herds.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals every day.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries and growers.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins, iron and liver.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Dealers who prefer their own emblem may read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label packs</a>.</p>
+                <p>Dealers with their own trade name can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label packs</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Surabaya</h2>
-                <p>At our end we take care of production, batch records and packing. At yours the importer takes care of Indonesian approval and entry. If you need an animal feed supplements exporter in Surabaya, a one-page request will get matters moving.</p>
-                <p>How the work is divided is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who won, the shark or the crocodile? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We are responsible for production, testing, batch coding and packing in India. Indonesian approval, entry and distribution are arranged by the importer. If you need an animal feed supplements exporter in Surabaya, begin with a one-page list of products and questions.</p>
+                <p>The division of work is explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss products for your customers, <a href="../contact-us.php" title="Contact Us">send an enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,27 +264,27 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is there a Varah warehouse at the harbour?</span>
+                        <span>Does Varah keep stock in Surabaya?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India. Local storage is arranged by the importer or dealer.</p>
+                        <p>No. Products are made at Pilkhani, Saharanpur, Uttar Pradesh, India. Local storage is arranged by the importer or dealer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I compare price and quality?</span>
+                        <span>How can I compare two products fairly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Work out cost per animal per day and set it beside the contents. The cheapest bag is quite often not the cheapest day.</p>
+                        <p>Divide the pack price by the number of daily doses, then compare nutrient contents. A lower price per bag can still mean a higher cost per day.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can one order cover farm and mill packs?</span>
+                        <span>Can one order include farm and mill packs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -313,23 +313,23 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is there a Varah warehouse at the harbour?",
+      "name": "Does Varah keep stock in Surabaya?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India. Local storage is arranged by the importer or dealer."
+        "text": "No. Products are made at Pilkhani, Saharanpur, Uttar Pradesh, India. Local storage is arranged by the importer or dealer."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I compare price and quality?",
+      "name": "How can I compare two products fairly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Work out cost per animal per day and set it beside the contents. The cheapest bag is quite often not the cheapest day."
+        "text": "Divide the pack price by the number of daily doses, then compare nutrient contents. A lower price per bag can still mean a higher cost per day."
       }
     },
     {
       "@type": "Question",
-      "name": "Can one order cover farm and mill packs?",
+      "name": "Can one order include farm and mill packs?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It can be discussed. Tell the animal feed supplements supplier in Surabaya the volume, use and label for each pack."

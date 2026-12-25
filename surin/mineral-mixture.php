@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Surin | Varah Healthcare";
-  $description = "Mineral mixture from India for Surin cattle, buffaloes, goats and small dairies from Varah Healthcare: calcium, phosphorus, zinc and vitamins, 1-20 kg.";
+  $description = "Mineral mixture supplier in Surin: Varah Healthcare, India, supplies calcium, phosphorus, zinc and vitamins for cattle and goats in 1 to 20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Surin,Mineral Mixture supplier in Surin,Mineral Mixture exporter in Surin,Third party manufacturing of mineral mixture in Surin,Private label mineral mixture in Surin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Surin</h1>
-                    <p class="vpro-product-subtitle">Sand Makes Fragrant Rice and Hungry Cattle</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle and Goats on Sandy, Low-Fertility Land</p>
 
                     <div class="vpro-product-features">
-                        <p>They say that the jasmine rice here smells so good because the soil makes it struggle. Admirable in a grain. A cow who has to struggle in the same way merely gets thin. For cattle, buffalo and goat keepers, dairies, shops and importers that need a mineral mixture manufacturer in Surin, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Much of Surin has sandy soil that suits fragrant rice but holds few nutrients. Grass and straw grown on it can leave cattle, buffalo and goats short of phosphorus and other minerals. For beef farms, dairies, goat keepers, shops and importers that need a mineral mixture manufacturer in Surin, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, buffaloes, goats, calves and checked sheep</li>
+                            <li><i class="fas fa-check"></i> For cattle, buffalo, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For straw, stubble, cassava and cut grass</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> From 1 kg for a home to 20 kg for a herd</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 kg to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What Sandy Soil Keeps to Itself</h2>
-                    <p class="vpro-science-desc">It is not being mean.</p>
+                    <h2 class="vpro-science-title">How Low Soil Fertility Reaches the Herd</h2>
+                    <p class="vpro-science-desc">Deficiencies develop slowly and are easy to miss.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Little to Begin With</h3>
-                                <p>Rain has been rinsing it for ages.</p>
+                                <h3>Soil</h3>
+                                <p>Long weathering and heavy rain wash nutrients out of sandy fields.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Less in the Grass</h3>
-                                <p>Plants cannot take what is not there.</p>
+                                <h3>Forage</h3>
+                                <p>Plants grown there may contain little phosphorus, especially once mature.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Least in the Straw</h3>
-                                <p>The rice has already been paid.</p>
+                                <h3>Animal</h3>
+                                <p>Slow growth, rough coats and long gaps between calves can follow.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look Down,<br>Look Over, Look Up</h2>
+      <h2>Feed Minerals<br>Accurately</h2>
       <p>
-        Soil, cow, then label.
+        Daily use matters more than occasional large amounts.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look Down</h3>
+        <h3>Step 1: Add Up</h3>
         <p>
-          What grows here, and how well?
+          Include salt blocks, concentrate and any other mineral in the calculation.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look Over</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Coat, hooves, ribs, heats.
+          Dampen chopped straw or bran lightly so that the powder does not fall out.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look Up</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          The grams for each kind of animal.
+          Check intake, coat, heats and calving records after several months.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Minerals on the Sandy Fields of Surin</h2>
-                <p>Phosphorus and other minerals are often scarce in sandy, weathered soils, and grass can't pass on what it never received. A mineral mixture manufacturer in Surin's market therefore has a real subject here, provided it's treated with a balance and not with a trumpet. Have forage or soil looked at through the livestock office. Then give what is lacking, every day, in an amount that somebody has actually weighed.</p>
-                <p>Our mixture carries 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc in each kilogram, and vitamins and lactobacillus besides. Common guidance is 40 to 50 grams daily for a cow or buffalo, 20 to 25 for a goat, sheep or calf. Two cows, one buffalo and three goats would need some 200 grams a day, or six kilograms a month.</p>
-                <p>Cows that chew bones or old cloth may be short of phosphorus. Take the bones away immediately, since they may carry a deadly toxin, and ask a vet to look at the herd. A mineral in the trough is a safer hobby than archaeology.</p>
-                <p>Plain salt has a place too, but it isn't a mineral mixture any more than a guitar string is an orchestra. If a block is hanging in the shed, read what is in it, and add it to the sum before buying more.</p>
-                <p>Straw is slippery, and powder slides through to the floor, where hens examine it with interest. Dampen the straw with a little water or molasses water, sprinkle the measured amount and turn it by hand. The hens may look elsewhere. Their feed has a different recipe.</p>
-                <p>Hold a perfume contest. Fill five bowls: jasmine rice, rice straw, fresh grass, sand from the field and mineral powder. Blindfold the neighbours and let them sniff each and give points. The rice always wins, and there's a sigh. Straw comes second, for sentimental reasons. Sand scores nothing, although one uncle claimed to recognise his own field. Mineral powder smells of not very much, and is placed last. Now lead in the cow, without a blindfold, and let her judge. She pushes past the rice, sneers at the sand, eats the grass, bowl included if permitted, and then stands with her nose above the powder for a long time. The neighbours fall silent. Nobody had asked her before. Take the bowl away, weigh out her daily grams and mix them in properly. A judge should not be overfed, even when she's right.</p>
-                <p>More on milk is at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, on rumen at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and on calving at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Give mineral mixture daily and keep it dry. Leave struggling to the rice, which does it so beautifully.</p>
+                <h2>Mineral Feeding on Straw and Sandy Pasture</h2>
+                <p>Low phosphorus is a well-known limit for cattle on weathered tropical soils. A mineral mixture manufacturer in Surin's market should still ask for evidence from the farm, because rations differ. Forage analysis, blood tests and the breeding history of the herd help the veterinarian to decide. Where a shortage is confirmed, a measured daily supply is more reliable than a handful given now and then.</p>
+                <p>Each kilogram contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc, and vitamins and lactobacillus are added. As a general guide, adult cattle receive 40 to 50 g a day, and calves, sheep and goats receive 20 to 25 g. Smaller native cattle may need an adjusted amount. Buffalo directions should be confirmed with the label or a veterinarian.</p>
+                <p>A sample calculation helps with buying. Two adult cattle at 45 g and three goats at 20 g use 150 g a day, or about 4.5 kg in a month of thirty days. A five-kilogram pack would suit that household. Larger groups can calculate in the same way and choose a bag that is finished within a few weeks of opening.</p>
+                <p>Cattle that chew bones, soil or cloth may be short of phosphorus, although other causes exist. Bones and carcasses must be removed, since they can carry the toxin that causes botulism. Ask a veterinarian to examine the herd. Placing a mineral in the trough without looking for the cause may delay the right treatment.</p>
+                <p>Salt blocks are common in village sheds, and many contain mainly sodium chloride. They do not replace a balanced mineral, but their contents have to be counted. The same applies to commercial concentrate, which often includes a premix. Doubling the total amount wastes money and can create an imbalance between calcium and phosphorus.</p>
+                <p>Certain animals need extra caution. Sheep are sensitive to copper, so the complete diet must be checked before use. Dairy cows in the last weeks before calving often need a different mineral plan with less calcium. The mixture is made for ruminants and is unsuitable for poultry, whose requirements are quite different.</p>
+                <p>For milking herds read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for calving cows <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for rumen support <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Protein and energy remain the first concern when straw is the main feed. Mineral mixture should then be given every day in a weighed amount, kept dry and reviewed at the end of each season.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For animals on straw and sandy pasture</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Surin</h2>
-                <p>Write the herd as a shopping list: two cows, one buffalo, three goats. A mineral mixture supplier in Surin can put the grams beside each line and tell you which pack will last until the next market day.</p>
-                <p>Village shops do well with small packs and a painted scoop. Mineral mixture in a large open sack loses its label first and its quality next.</p>
-                <p>If salt blocks or premixed feed are common around you, say so. We might suggest less.</p>
-                <p>Beyond the perfume table:</p>
+                <p>List the animals by species and age, together with present feeds and salt blocks. A mineral mixture supplier in Surin can calculate monthly use and recommend a pack size.</p>
+                <p>Village shops should sell the original closed pack. Mineral mixture weighed out from an open sack loses its label, batch number and protection from moisture.</p>
+                <p>Provide a scoop and state in grams how much it holds.</p>
+                <p>Products that complement daily minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, buffaloes and goats.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For small milk herds.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at calving, on advice.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For the inquisitive hens.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Shops and groups may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small mineral packs in their name</a>.</p>
+                <p>Cooperatives can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Surin</h2>
-                <p>Let the importer confirm limits, vitamins, lactobacillus and species directions in Thailand. If you need a mineral mixture exporter in Surin, send the shopping list and a word about your soil.</p>
-                <p>Transport and papers are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Which bowl did the cow choose? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mineral levels, vitamins and lactobacillus should all appear in the information given to the Thai importer. If you need a mineral mixture exporter in Surin, ask for the complete specification before comparing prices.</p>
+                <p>Transport and documents are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For help with quantities, <a href="../contact-us.php" title="Contact Us">send your animal numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Many blocks are mainly salt. Read the contents and count them in when you work out the daily total.</p>
+                        <p>No, many blocks are mainly salt. Read the contents and include them when you calculate the daily total.</p>
                     </div>
                 </div>
 
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Sandy, weathered soils can produce forage low in it. Testing and a vet's view should confirm the need on your farm.</p>
+                        <p>Sandy, weathered soils can produce forage that is low in it. Testing and veterinary advice should confirm the need.</p>
                     </div>
                 </div>
 
@@ -294,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 200 grams a day, twenty-five days. A mineral mixture supplier in Surin can work it out for your own animals.</p>
+                        <p>At 150 g a day, about 33 days. A mineral mixture supplier in Surin can calculate it for your own animals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May sheep eat it?</span>
+                        <span>Can sheep eat it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after total copper and the full diet are checked. Contact us as a mineral mixture exporter in Surin with all feeds listed.</p>
+                        <p>Only after copper in the full diet has been checked. Contact us as a mineral mixture exporter in Surin with a list of all feeds.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Is a salt block the same as mineral mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Many blocks are mainly salt. Read the contents and count them in when you work out the daily total."
+        "text": "No, many blocks are mainly salt. Read the contents and include them when you calculate the daily total."
       }
     },
     {
@@ -330,7 +330,7 @@
       "name": "Why is phosphorus often discussed in this region?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sandy, weathered soils can produce forage low in it. Testing and a vet's view should confirm the need on your farm."
+        "text": "Sandy, weathered soils can produce forage that is low in it. Testing and veterinary advice should confirm the need."
       }
     },
     {
@@ -338,15 +338,15 @@
       "name": "How long will 5 kg last a small herd?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 200 grams a day, twenty-five days. A mineral mixture supplier in Surin can work it out for your own animals."
+        "text": "At 150 g a day, about 33 days. A mineral mixture supplier in Surin can calculate it for your own animals."
       }
     },
     {
       "@type": "Question",
-      "name": "May sheep eat it?",
+      "name": "Can sheep eat it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after total copper and the full diet are checked. Contact us as a mineral mixture exporter in Surin with all feeds listed."
+        "text": "Only after copper in the full diet has been checked. Contact us as a mineral mixture exporter in Surin with a list of all feeds."
       }
     }
   ]

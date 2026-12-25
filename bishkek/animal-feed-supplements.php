@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Bishkek | Varah";
-  $description = "Animal feed supplements from India for Bishkek importers, vet shops, cattle, sheep, horse and poultry farms, supplied by Varah Healthcare.";
+  $description = "Animal feed supplements from India for Bishkek importers, vet shops, cattle, sheep, goat and poultry farms, produced and tested by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Bishkek,Animal feed supplements supplier in Bishkek,Animal feed supplements exporter in Bishkek,Third party manufacturing of animal feed supplements in Bishkek,Private label animal feed supplements in Bishkek,Veterinary feed supplements Bishkek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Bishkek</h1>
-                    <p class="vpro-product-subtitle">The Felt Takes Shape Only When Everybody Rolls</p>
+                    <p class="vpro-product-subtitle">Winter and Summer Feed Support for Cattle, Sheep, Goat and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Wool is laid out on a reed mat, hot water goes over it, and then ten women lean in and roll it back and forth with their forearms, talking the whole time. One alone would get wet wool. For importers, vet shops and farms that need an animal feed supplements manufacturer in Bishkek, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
+                        <p>Farms that buy through Bishkek work in two very different seasons. Many flocks and herds graze mountain pasture in summer, then depend on hay, straw and barley for the cold months. Products should be chosen for the season in which a shortage appears. For importers, vet shops and farm groups that need an animal feed supplements manufacturer in Bishkek, VARAH HEALTHCARE produces cattle, sheep, goat and poultry items at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, agrovets and farm groups</li>
-                            <li><i class="fas fa-check"></i> For cattle, yaks by enquiry, sheep, goats, horses, poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, with contents listed in full</li>
-                            <li><i class="fas fa-check"></i> Packs for high pastures and cold storerooms</li>
+                            <li><i class="fas fa-check"></i> For importers, veterinary shops, feed mills and farm groups</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairy herds and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, with composition supplied for review</li>
+                            <li><i class="fas fa-check"></i> Dry and liquid forms planned around winter transport</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Making Felt</h2>
-                    <p class="vpro-science-desc">It cannot be hurried.</p>
+                    <h2 class="vpro-science-title">Feeding Needs Through the Year</h2>
+                    <p class="vpro-science-desc">Demand changes with pasture, stored forage and housing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Lay Out</h3>
-                                <p>What do you have already?</p>
+                                <h3>Summer Pasture</h3>
+                                <p>Mountain grass, water and salt cover most needs of healthy grazing stock.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Wet It</h3>
-                                <p>Where does it not hold?</p>
+                                <h3>Autumn Return</h3>
+                                <p>Sort animals by condition, check for parasites and count the hay in store.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Roll</h3>
-                                <p>Farmer, vet and dealer together.</p>
+                                <h3>Winter Housing</h3>
+                                <p>Hay quality, energy and minerals decide how well animals reach spring.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lay,<br>Roll, Unroll</h2>
+      <h2>From Farm Need<br>to Product Choice</h2>
       <p>
-        Sleeves up.
+        Three checks keep the order short and useful.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lay</h3>
+        <h3>Step 1: Describe</h3>
         <p>
-          Species, feed and season.
+          List species, age groups, winter ration and housing.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Roll</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Talk it through more than once.
+          Set the nutrients in the ration against those in the product.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Unroll</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Look at the result by daylight.
+          Record condition and intake after four weeks and decide again.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Choosing Together, for Summer and for Winter</h2>
-                <p>Half the animals in the country spend the summer at three thousand metres, and the other half are envious. An animal feed supplements manufacturer in Bishkek's market therefore has to think of two farms, the one on the jailoo and the one in the winter shed. Up there grass, salt and water do nearly everything. Down there, from November, gaps open up which a well-chosen product may help to close.</p>
-                <p>The importer must clarify which national rules and which rules of the Eurasian Economic Union apply: registration, veterinary documents, limits, label in the required languages. We contribute composition, analysis and batch details. We never describe an item as registered before someone has shown us the entry.</p>
-                <p>Minus twenty-five is not a figure of speech here. Liquids freeze, bottles crack, and some mixtures separate. Plan deliveries before the frost, or choose dry forms, and state how the store is heated.</p>
-                <p>Vet shops at the bazaar explain more in a morning than a website does in a year. Give them few products and good answers: which animal, how many grams, until when, and when a vet is needed instead.</p>
-                <p>No supplement in our list cures a disease. If an animal has fever, aborts or suddenly dies, the veterinary service is the right address.</p>
-                <p>Roll a decision. Spread a blanket on the floor of the shop or barn and have everybody who has a say in the matter kneel down along one side: owner, herder, vet, the aunt who keeps the money. Onto the blanket goes a note for each product that somebody would like to have. Now roll the whole thing up, all together, with forearms, three times there and three times back, and with each turn one person has to say a reason, for or against. Sheep come down thin in October, says the herder. It costs as much as a ram, says the aunt. For the pregnant ones only, says the vet. When you unroll it, some notes have slipped out at the sides, and nobody can remember who wanted them. Two are lying in the middle, a bit creased, and everyone knows what they're for. These get bought. The rest is swept up. Your forearms hurt afterwards, which is a good sign. Decisions made by one person alone in an office remain wet wool. They look like a carpet until somebody steps on them.</p>
-                <p>Sheep and cattle farms go on to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, dairies to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and poultry farms to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Choose animal feed supplements as you make felt, wet, warm and in company. Is there tea? There's always tea.</p>
+                <h2>Selecting a Range for Kyrgyz Farms</h2>
+                <p>Most feeding problems in the north of Kyrgyzstan appear between November and April. An animal feed supplements manufacturer in Bishkek's market should therefore begin with the winter ration and ask how it was grown, cut and stored. Hay that was rained on in the field loses leaves, protein and vitamins. A supplement can fill a measured gap, but it cannot replace several tonnes of missing forage.</p>
+                <p>Feed supply also differs from one district to the next. Irrigated farms in the Chuy valley can use alfalfa, maize silage, barley and beet pulp. Flocks from higher valleys may receive mainly meadow hay and straw. Vet shops should ask about forage before they recommend an item.</p>
+                <p>Low temperatures affect the product as well as the animal. Liquids may freeze or separate on the road or in an unheated store, and some do not recover when thawed. Dry powders are easier to handle in January. Importers who need liquids should plan deliveries outside the coldest weeks and ask for the storage range printed on the label.</p>
+                <p>Kyrgyzstan belongs to the Eurasian Economic Union, so an importer has to look at Union rules and national rules together. Registration, veterinary documents, permitted ingredients and label languages all need written confirmation. Varah Healthcare can supply composition and batch analysis for that review. We do not describe any item as registered in the country.</p>
+                <p>A small selection is easier to sell well. One ruminant mineral, one rumen product, one calcium liquid for dairy cows and two poultry items will answer many everyday enquiries. Shop staff can then learn the dose, the species and the limits of each pack, and they can tell customers clearly when an animal needs an examination instead.</p>
+                <p>No supplement treats infectious disease. Fever, abortion, sudden death or lameness in several animals must be reported to the veterinary service, and movement should stop until advice is given. Dead animals should not be opened by untrained people.</p>
+                <p>For sheep, goats and beef cattle, continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Milk producers will find their products under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, and flock owners under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Chosen by season and measured per head, animal feed supplements become a planned cost with a purpose that can be checked.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Bishkek</h2>
-                <p>Write to us with species, summer and winter feed, store temperature and importer. An animal feed supplements supplier in Bishkek can then make two short lists, one per half-year.</p>
-                <p>Farm groups should order together. Animal feed supplements for twenty small flocks fit on one pallet and into one set of papers.</p>
-                <p>For other species, such as yaks, ask first, because a label must name them.</p>
-                <p>Patterns in the felt:</p>
+                <p>Please send the species, number of animals, winter ration and store conditions. With this information, an animal feed supplements supplier in Bishkek can separate products needed now from those that can wait for spring.</p>
+                <p>Small flocks can combine their needs through a farm group or shop. Animal feed supplements ordered together are easier to document, transport and check on arrival.</p>
+                <p>Keep powders on pallets in a dry room, away from walls that sweat in winter.</p>
+                <p>Compare products by animal and purpose:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                 </div>
-                <p>Dealers with their own name can continue at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Shops with their own brand can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label production</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Bishkek</h2>
-                <p>We make, test and code. The importer sees to registration, border, storage and sale. If you need an animal feed supplements exporter in Bishkek, send the two notes that stayed in the middle.</p>
-                <p>The way is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Whose arms hurt most? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production, testing and coding take place in India. The importer arranges registration, border documents, storage and sale. If you need an animal feed supplements exporter in Bishkek, start with the product list and the intended species.</p>
+                <p>Each stage of an order is explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Preparing for the winter season? <a href="../contact-us.php" title="Contact Us">Send your requirements</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is there a Varah branch in Kyrgyzstan?</span>
+                        <span>Does Varah Healthcare have an office in Kyrgyzstan?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India. We have no office or store in Bishkek.</p>
+                        <p>No. Our products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and we have no office or store in Bishkek.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are the products suitable for yaks?</span>
+                        <span>Can yaks receive these products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if a label or a vet's advice covers them. Please ask before use, since most labels name cattle, buffalo, sheep or goats.</p>
+                        <p>Only where the label names them or a veterinarian advises it. Ask before use, because most cattle directions were not written for yaks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should goods be ordered for winter?</span>
+                        <span>When should winter stock be ordered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Well before frost, with time for registration and transport. An animal feed supplements supplier in Bishkek can advise on dry forms.</p>
+                        <p>Plan well before the first hard frost. An animal feed supplements supplier in Bishkek should allow time for document review, production and a long land route.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which rules apply to import?</span>
+                        <span>Which import rules should be checked?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>National and Eurasian Economic Union rules may both matter. Contact us as an animal feed supplements exporter in Bishkek after your importer has checked.</p>
+                        <p>National and Eurasian Economic Union rules may both apply. Contact us as an animal feed supplements exporter in Bishkek once your importer has listed the documents required.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is there a Varah branch in Kyrgyzstan?",
+      "name": "Does Varah Healthcare have an office in Kyrgyzstan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India. We have no office or store in Bishkek."
+        "text": "No. Our products are made at Pilkhani, Saharanpur, Uttar Pradesh, India, and we have no office or store in Bishkek."
       }
     },
     {
       "@type": "Question",
-      "name": "Are the products suitable for yaks?",
+      "name": "Can yaks receive these products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if a label or a vet's advice covers them. Please ask before use, since most labels name cattle, buffalo, sheep or goats."
+        "text": "Only where the label names them or a veterinarian advises it. Ask before use, because most cattle directions were not written for yaks."
       }
     },
     {
       "@type": "Question",
-      "name": "When should goods be ordered for winter?",
+      "name": "When should winter stock be ordered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Well before frost, with time for registration and transport. An animal feed supplements supplier in Bishkek can advise on dry forms."
+        "text": "Plan well before the first hard frost. An animal feed supplements supplier in Bishkek should allow time for document review, production and a long land route."
       }
     },
     {
       "@type": "Question",
-      "name": "Which rules apply to import?",
+      "name": "Which import rules should be checked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "National and Eurasian Economic Union rules may both matter. Contact us as an animal feed supplements exporter in Bishkek after your importer has checked."
+        "text": "National and Eurasian Economic Union rules may both apply. Contact us as an animal feed supplements exporter in Bishkek once your importer has listed the documents required."
       }
     }
   ]

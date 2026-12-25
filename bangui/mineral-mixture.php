@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Bangui | Varah Healthcare";
-  $description = "Mineral mixture from India for Bangui goat, cattle and dairy keepers, vets and importers from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
+  $description = "Mineral mixture for Bangui cattle, goat and sheep keepers, dairies and importers from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Bangui,Mineral Mixture supplier in Bangui,Mineral Mixture exporter in Bangui,Third party manufacturing of mineral mixture in Bangui,Private label mineral mixture in Bangui";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Bangui</h1>
-                    <p class="vpro-product-subtitle">Diamonds in the Gravel, Phosphorus Nowhere to Be Seen</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle, Goats and Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>Along the rivers people sieve gravel from morning till night, hoping for a glint. The cow on the bank would walk straight past a diamond for a decent lick of something with phosphorus in it. For cattle, goat and sheep keepers, small dairies, vets and importers that need a mineral mixture manufacturer in Bangui, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Savanna grass alone may not supply enough phosphorus, zinc and other minerals, particularly late in the dry season and during milk production. Salt helps, but it is not a complete mineral. For herders, goat keepers, dairies, vets and importers that need a mineral mixture manufacturer in Bangui, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a ruminant product made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, goats, calves, cows in milk, checked sheep</li>
-                            <li><i class="fas fa-check"></i> For savanna grass, leaves, peelings and cake</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> 1 kg packs for a yard with few animals</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats and copper-checked sheep</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium and 12.75% phosphorus</li>
+                            <li><i class="fas fa-check"></i> 9000 mg zinc per kg, with vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Sieving a Ration</h2>
-                    <p class="vpro-science-desc">Shake gently.</p>
+                    <h2 class="vpro-science-title">Signs of a Possible Mineral Gap</h2>
+                    <p class="vpro-science-desc">Signs guide the search, and tests confirm it.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Coarse</h3>
-                                <p>Grass and leaves. Keep all of it.</p>
+                                <h3>Chewing Bones or Soil</h3>
+                                <p>This can point to low phosphorus or sodium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Medium</h3>
-                                <p>Cake and bran. Keep most of it.</p>
+                                <h3>Rough Coat and Skin Trouble</h3>
+                                <p>Zinc or copper may be low, but parasites are also common causes.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Fine</h3>
-                                <p>Minerals. Usually an empty sieve.</p>
+                                <h3>Weak Growth and Poor Fertility</h3>
+                                <p>Energy, protein, disease and minerals should all be checked.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Shake,<br>Look, Add</h2>
+      <h2>Daily Mineral Use<br>for Small Herds</h2>
       <p>
-        No licence needed for this one.
+        Regular small amounts are safer than occasional large ones.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Shake</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Put the day's feed through questions.
+          Measure one daily amount and mark it on a small container.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          What is not there?
+          Blend it with bran or another moist feed so that every animal gets a share.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Add</h3>
+        <h3>Step 3: Protect</h3>
         <p>
-          A few grams, each day.
+          Close the bag, keep it dry and record the opening date.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Small Amounts for Savanna and Yard</h2>
-                <p>Old, rain-washed soils produce plenty of green and little in it, especially of phosphorus and sodium. A mineral mixture manufacturer in Bangui's market can't know your pasture. But animals that chew bones, lick walls, calve late or have dull coats are giving hints that a vet or agent should look into. Traditional salts help with sodium. For the rest something that's been measured can make sense.</p>
-                <p>In a kilogram of ours are 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, plus vitamins and lactobacillus. As a guide a cow gets 40 to 50 grams daily and a goat, sheep or calf 20 to 25 grams. For very small goats ask for an amount by weight. Five goats at the full rate would use a one-kilo pack in eight to ten days. If that's too expensive, put the ones in milk or in kid first.</p>
-                <p>Mix it with damp bran, peelings or cake, in a low basin, every day. A handful on Sunday isn't seven spoons spread through the week.</p>
-                <p>Wood ash, eggshells, burnt snail shells: many yards use them, and they do supply calcium. They're good as part of the sum. They contain hardly any phosphorus. Raw bones, on the other hand, may bring disease and don't belong in the trough.</p>
-                <p>Rain gets in everywhere. Tie the inner bag, put it in a tin with a lid, and the tin on a shelf. Sheep and copper: ask first. Children and tins: high up.</p>
-                <p>Pan for it. Take three real sieves, coarse, medium and fine, and hold them one above the other over a mat. Tip in from the top whatever your animals ate today, or slips of paper with it on, if it's been eaten already. In the coarse one stay grass, leaves, stalks: it's full to the brim, wonderful. In the medium one lie some cake and a bit of bran. In the fine one there's a pinch of salt and quite a lot of light. Everyone in turn may look through. Then the agent, or the cleverest daughter, says which three grains ought to be shining in there: calcium, phosphorus, zinc. Where can we find them? Eggshells, somebody calls, that's one. Fish bones from the kitchen, dried and ground, asks another, may we? Ask the vet, for there are rules on this. The last grain's missing in the whole quarter. For this one you open the tin and weigh out a few grams. It doesn't sparkle. But shake it on to the mat, and see who comes running, on four legs, past everything that glitters.</p>
-                <p>For cows in milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for goats <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for weak animals <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture by the spoon, day after day, is a dull sort of treasure. It's also the only one that gives milk.</p>
+                <h2>Mineral Supply for Savanna and Yard Animals</h2>
+                <p>Cattle that chew bones or lick soil may be missing phosphorus or sodium. Old bones are dangerous because they can carry botulism, so remove them from grazing areas. A mineral mixture manufacturer in Bangui can supply a measured source of phosphorus instead. A vet should still examine animals that are thin, lame or infertile, since minerals are only one possible reason.</p>
+                <p>Our listed values are 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, together with vitamins and lactobacillus. The general daily guide is 40 to 50 grams for an adult cow or bull and 20 to 25 grams for a calf, sheep or goat. Small dwarf goats may need less, so confirm the quantity by body weight.</p>
+                <p>A mineral has more effect when animals have enough energy and protein. In the late dry season, mature grass is short of both. Groundnut haulms, dried leaves, bran or another suitable protein feed should be offered where possible. Adding minerals to a severe shortage of feed will not restore weight or milk by itself.</p>
+                <p>Common salt supplies sodium and encourages drinking, but it provides almost no phosphorus or zinc. Wood ash and shells add calcium and little of the other minerals an animal needs. They can remain part of local practice if used sensibly. Include them in the calculation, because calcium from several sources may upset the balance with phosphorus.</p>
+                <p>Sheep need a separate check. They store copper in the liver, and poisoning can appear after months of excess intake. Compare the batch composition with other feeds and licks before use. The mineral mixture is made for ruminants and must not be added to poultry feed, where the required balance is completely different.</p>
+                <p>Cows close to calving also deserve attention. A mineral rich in calcium is often unsuitable for higher-yielding cows during the last weeks before birth. Ask an adviser which ration to use, then return to the normal mineral plan after calving. Cows with little milk still benefit from clean water, shade and enough forage.</p>
+                <p>For rumen support compare <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for milk production <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and for recovery <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture gives steady value when it is measured each day, kept dry and combined with the best forage available.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For savanna grass, leaves and by-products</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Bangui</h2>
-                <p>Say how many animals there are per household, as a mineral mixture supplier in Bangui should think in households. Two goats and a cow need roughly 90 grams a day, and that's a small bag.</p>
-                <p>Projects might hand out a tin and a checked spoon with the first pack. Mineral mixture then stays dry and in the right quantity.</p>
-                <p>Order for the dry months at the beginning of the rains, considering the road.</p>
-                <p>Also caught in the sieve:</p>
+                <p>Send species, average weight, number of animals and present mineral or salt use. A mineral mixture supplier in Bangui can calculate a monthly quantity and suggest suitable bags from these details.</p>
+                <p>Owners of a few goats usually prefer 1 kg packs, while herds and projects need larger bags. Mineral mixture for both groups should carry the same clear dose and storage instructions.</p>
+                <p>If powder becomes hard or smells unusual, stop feeding it and ask us about the batch.</p>
+                <p>Products that complement daily minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Associations can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small mineral bags with their sign</a>.</p>
+                <p>Importers may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a custom mineral under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Bangui</h2>
-                <p>Importers must clear minerals, vitamins, bacteria, species and French text. If you need a mineral mixture exporter in Bangui, add what people already use, ash and shells included.</p>
-                <p>The way is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What was in the fine sieve? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Dry mineral bags travel well when the liner is sealed and the pallet is protected from rain. If you need a mineral mixture exporter in Bangui, ask for the batch analysis and origin of the phosphorus source during import review.</p>
+                <p>Further planning advice is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Would you like a monthly requirement calculated? <a href="../contact-us.php" title="Contact Us">Send your animal numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They add mainly calcium. Phosphorus, zinc and others stay low, so count them in but do not rely on them alone.</p>
+                        <p>No. They add mainly calcium, while phosphorus and zinc stay low. Count them in the ration but do not rely on them alone.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which animals should get it first if money is short?</span>
+                        <span>Which animals should be supplied first on a small budget?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Those in milk or late pregnancy and growing young stock, after advice on what they really lack.</p>
+                        <p>Animals in milk, those in pregnancy and growing young stock, after advice on what the ration lacks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does 1 kg last for a small yard?</span>
+                        <span>How long does 1 kg last for one cow and two goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About eleven days for one cow and two goats. A mineral mixture supplier in Bangui can suggest a pack to match.</p>
+                        <p>About eleven days at the general daily guide. A mineral mixture supplier in Bangui can suggest a pack to match.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is one amount right for dwarf goats?</span>
+                        <span>Is one amount right for every goat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not always. Contact us as a mineral mixture exporter in Bangui with body weight, and follow a vet's or agent's advice.</p>
+                        <p>No. Dwarf goats are small, so adjust by body weight. A mineral mixture exporter in Bangui can provide composition for your vet to check.</p>
                     </div>
                 </div>
             </div>
@@ -322,31 +322,31 @@
       "name": "Can wood ash and eggshells replace a mineral mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They add mainly calcium. Phosphorus, zinc and others stay low, so count them in but do not rely on them alone."
+        "text": "No. They add mainly calcium, while phosphorus and zinc stay low. Count them in the ration but do not rely on them alone."
       }
     },
     {
       "@type": "Question",
-      "name": "Which animals should get it first if money is short?",
+      "name": "Which animals should be supplied first on a small budget?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Those in milk or late pregnancy and growing young stock, after advice on what they really lack."
+        "text": "Animals in milk, those in pregnancy and growing young stock, after advice on what the ration lacks."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does 1 kg last for a small yard?",
+      "name": "How long does 1 kg last for one cow and two goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About eleven days for one cow and two goats. A mineral mixture supplier in Bangui can suggest a pack to match."
+        "text": "About eleven days at the general daily guide. A mineral mixture supplier in Bangui can suggest a pack to match."
       }
     },
     {
       "@type": "Question",
-      "name": "Is one amount right for dwarf goats?",
+      "name": "Is one amount right for every goat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not always. Contact us as a mineral mixture exporter in Bangui with body weight, and follow a vet's or agent's advice."
+        "text": "No. Dwarf goats are small, so adjust by body weight. A mineral mixture exporter in Bangui can provide composition for your vet to check."
       }
     }
   ]

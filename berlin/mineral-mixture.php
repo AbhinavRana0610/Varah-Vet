@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Berlin | Varah Healthcare";
-  $description = "Mineral mixture from India for Berlin and Brandenburg cattle, goat, dairy farms, importers from Varah Healthcare: calcium, phosphorus, zinc, vitamins.";
+  $description = "Mineral mixture supplier in Berlin: Varah Healthcare, India, supplies calcium, phosphorus, zinc and vitamins for cattle, goats and sheep in 1-20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Berlin,Mineral Mixture supplier in Berlin,Mineral Mixture exporter in Berlin,Third party manufacturing of mineral mixture in Berlin,Private label mineral mixture in Berlin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Berlin</h1>
-                    <p class="vpro-product-subtitle">Currywurst Exists Because Someone Got the Mixture Right</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Calculated Ruminant Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>In 1949 a woman at a kiosk stirred ketchup, spices and something with a name she kept to herself. The queue has not ended since. A good mixture consists of few things in the correct proportion. For cattle, goat and dairy farms, traders and importers that need a mineral mixture manufacturer in Berlin, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Most dairy herds in Brandenburg already receive a mineral feed that is matched to their maize or grass silage. Smaller cattle, goat and suckler farms often have no such calculation, although their forage comes from equally light soils. For farms, feed traders and importers that need a mineral mixture manufacturer in Berlin, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For maize, grass silage, hay, grain and beet pulp</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Only where the calculation shows a gap</li>
+                            <li><i class="fas fa-check"></i> For maize silage, grass silage, hay and grain</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg</li>
+                            <li><i class="fas fa-check"></i> Use only where the calculation shows a gap</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Kiosk</h2>
-                    <p class="vpro-science-desc">With or without skin?</p>
+                    <h2 class="vpro-science-title">Mineral Supply From Common Feeds</h2>
+                    <p class="vpro-science-desc">Typical patterns that a forage test should confirm.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Sausage</h3>
-                                <p>The ration. It has to be good itself.</p>
+                                <h3>Maize Silage</h3>
+                                <p>It is low in calcium and most trace elements but rich in energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sauce</h3>
-                                <p>Minerals, in proportion.</p>
+                                <h3>Grass and Hay</h3>
+                                <p>Potassium can be high, while sodium and selenium are often low.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Extra Hot</h3>
-                                <p>Do not. Honestly.</p>
+                                <h3>Grain and Rapeseed Meal</h3>
+                                <p>Both bring phosphorus, so extra phosphorus may not be needed.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Taste,<br>Stir, Portion</h2>
+      <h2>Analyse, Calculate<br>and Weigh</h2>
       <p>
-        One small wooden fork.
+        Grams per animal are the basis.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Taste</h3>
+        <h3>Step 1: Analyse</h3>
         <p>
-          Analyse forage and water.
+          Test forage and, where useful, drinking water.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stir</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Mix evenly into the ration.
+          Add up all sources, including licks and concentrates.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Portion</h3>
+        <h3>Step 3: Weigh</h3>
         <p>
-          By grams, not by generosity.
+          Feed the planned amount evenly and check what is left.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Proportion Before Quantity</h2>
-                <p>Farms here usually buy a mineral feed that's been matched to maize or grass by their adviser. So the first question for a mineral mixture manufacturer in Berlin's market is: is there a gap at all? The second is whether the product may be marketed here, with its zinc content, its vitamins and its lactobacillus. Limits for trace elements, authorised forms and strains need to be confirmed by the importer.</p>
-                <p>What's in it: 25.5% calcium, 12.75% phosphorus, 9000 mg of zinc per kilogram, vitamins and lactobacillus. The general quantity on our side is 40 to 50 grams a day for cows, 20 to 25 for calves, goats and sheep. EU limits refer to zinc in the complete ration, so everything else counts too, and the permitted amount may turn out smaller.</p>
-                <p>Phosphorus isn't only a matter for the cow. What she doesn't need ends up on the field and in the fertiliser balance. With rapeseed meal and grain there's often enough of it there. In such cases a product with less phosphorus would be the wiser choice.</p>
-                <p>Selenium's low on many sandy soils of the north, but it's strictly limited too. Take samples of feed or blood, talk to the vet, and don't combine three products that all have a bit of it in.</p>
-                <p>Copper's needed by goats, harmful to sheep. If both share one trough, solve that with a fence.</p>
-                <p>Reconstruct the recipe. Everyone receives a bowl of plain ketchup and ten spices without a label, and has to imitate the sauce from the kiosk at the corner, a portion of which is on the table for comparison. After ten minutes there are six red liquids. One tastes of Christmas. One brings tears to your eyes. The closest was made by the apprentice, who first of all just sat there, tasting and writing: sweet, sour, a little sharp, something smoky. Only then did they reach for the spoons. That's how it's done! Now do the same with the ration: the analysis lies in the middle as the original, and beside it the three sacks which have been fed here for years. What's in this one? Calcium. And in that one? Calcium. And in the third? Phosphorus, and calcium. Oh dear, that's sauce on sauce on sauce. Two sacks go back, and one's calculated properly. The money saved is spent at the kiosk, by unanimous vote, with chips. The gentleman behind the counter is asked for his recipe there. He says ketchup and curry. He's lying, and everybody respects that.</p>
-                <p>For milk go to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Portion mineral mixture with the small fork. With or without? First let's look at the analysis.</p>
+                <h2>Mineral Balance on Sandy Soils</h2>
+                <p>The first question is whether a gap exists. A mineral mixture manufacturer in Berlin's market should ask for the silage analysis and for the label of every mineral feed, lick and concentrate on the farm. Only the sum of all sources is meaningful. If the ration already meets the requirement, a further product adds cost and may push zinc or selenium above the permitted level.</p>
+                <p>Our standard formula lists 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg, with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day, and calves, sheep and goats 20 to 25 grams. EU limits for trace elements refer to the complete ration, so a nutritionist may have to set a smaller amount.</p>
+                <p>The lactobacillus also requires attention. Microorganisms used as feed additives need authorisation by strain and animal species in the EU. The importer has to check this together with the chemical forms of zinc and the vitamin sources. If the strain is not accepted, a formula without it can be discussed before any batch is planned.</p>
+                <p>Phosphorus is an environmental question as well as a nutritional one. What the cow does not use is excreted and counts in the nutrient balance of the farm. Rations with rapeseed meal and grain frequently contain enough. Where that is so, a mineral with less phosphorus is the better choice, and we would say so in our reply.</p>
+                <p>Low selenium is a known problem on sandy soils in northern Germany. Our main listed values do not include it, so this product should not be chosen to correct a deficiency. Blood or feed tests and advice from the vet lead to the right source. Selenium is toxic in small excess, and legal limits are strict.</p>
+                <p>Goats need copper, while sheep tolerate very little of it. Farms that keep both should use separate troughs and separate storage. Dry cows close to calving are another special group, because a mineral rich in calcium can disturb their preparation for milk production. They should have their own mineral, selected as part of the transition plan.</p>
+                <p>Products for lactation are found under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks and beef herds under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and for calving under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture gives good service when the amount has been calculated, weighed and checked against the forage of the current year.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For calculated gaps in ruminant rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Berlin</h2>
-                <p>Send analyses and the labels of all sacks in the store to a mineral mixture supplier in Berlin. If they show that nothing's missing, you'll hear this from us as well.</p>
-                <p>Traders should find out who their customers are first. Mineral mixture for hobby goats, in one-kilo packs, may be more suitable than for herds that have their own adviser.</p>
-                <p>Ask about zinc per kilogram of complete ration, not merely per kilogram of product.</p>
-                <p>More sauces:</p>
+                <p>Send forage results and labels of all mineral products to a mineral mixture supplier in Berlin. If nothing is missing, you will hear that from us too.</p>
+                <p>Traders should know their customers' herd sizes. Mineral mixture in small packs may suit hobby goats and suckler herds better than farms with their own nutritionist.</p>
+                <p>Compare zinc per kilogram of complete ration, not only per kilogram of product.</p>
+                <p>Products to combine with a calculated ration:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk around calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Traders can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack under their own brand</a>.</p>
+                <p>Feed companies can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Berlin</h2>
-                <p>Trace element limits, vitamin forms and the bacterial strain have to be examined before anything is ordered. If you need a mineral mixture exporter in Berlin, attach the importer's limits, and we'll check whether an adapted formula is possible.</p>
-                <p>More about it at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Whose sauce tasted of Christmas? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Trace element forms, vitamin sources and the bacterial strain must be examined before an order. If you need a mineral mixture exporter in Berlin, attach the importer's limits so that an adapted formula can be considered.</p>
+                <p>The full sequence is given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have a silage analysis from this year? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

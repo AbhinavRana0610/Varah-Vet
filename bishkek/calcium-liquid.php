@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Bishkek | Varah Healthcare";
-  $description = "Calcium liquid from India for Bishkek dairies, vets, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower with vitamin D3.";
+  $description = "Calcium liquid from India for Bishkek dairies, vets, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Bishkek,Calcium Liquid supplier in Bishkek,Calcium Liquid exporter in Bishkek,Third party manufacturing of calcium liquid in Bishkek,Private label calcium liquid in Bishkek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Bishkek</h1>
-                    <p class="vpro-product-subtitle">Forty Days in the Cradle, Forty Minutes on the Straw</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Fresh Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>A child here is kept from curious eyes for forty days, then bathed with forty spoons of water. A calf gets a towel, a tongue and an audience straight away. The mother, though, deserves just as much quiet. For dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Bishkek, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Many cows calve in late winter, when water is cold, forage is limited and staff have little daylight. Older and high-yielding cows can struggle to keep blood calcium steady at that time. For dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Bishkek, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, both with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For high-yielding cows on a vet's list</li>
-                            <li><i class="fas fa-check"></i> For layers, where the label includes them</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in 100 ml</li>
-                            <li><i class="fas fa-check"></i> 500 ml to 20 litres, kept away from frost</li>
+                            <li><i class="fas fa-check"></i> For at-risk cows selected with a veterinarian</li>
+                            <li><i class="fas fa-check"></i> For layers where the product label includes them</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in each 100 ml</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Counting Up to Forty</h2>
-                    <p class="vpro-science-desc">Without anybody hurrying you.</p>
+                    <h2 class="vpro-science-title">Assess the Cow Before Giving Calcium</h2>
+                    <p class="vpro-science-desc">Her posture and behaviour decide the next step.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Up to Ten</h3>
-                                <p>He sneezes, shakes, breathes.</p>
+                                <h3>Alert and Standing</h3>
+                                <p>Oral calcium may be suitable if she belongs to a risk group.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Up to Thirty</h3>
-                                <p>She licks, he tries to stand.</p>
+                                <h3>Unsteady or Cold</h3>
+                                <p>Call a veterinarian early, because milk fever can progress quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>At Forty</h3>
-                                <p>Everybody is up. Or you call.</p>
+                                <h3>Down or Not Swallowing</h3>
+                                <p>Give nothing by mouth and arrange urgent treatment.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wait,<br>Watch, Warm</h2>
+      <h2>Prepare for<br>Winter Calving</h2>
       <p>
-        Shut the door gently.
+        A simple routine helps staff on night duty.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wait</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Give them quiet and straw.
+          Note cows from the third calving, top producers and earlier milk fever cases.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Watch</h3>
+        <h3>Step 2: Provide</h3>
         <p>
-          Is she up, eating, drinking?
+          Prepare a dry pen, clean bedding and lukewarm water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Warm</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          A lukewarm bucket for her.
+          Check standing, eating, dung and the afterbirth through the first day.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Calving in the Cold Months</h2>
-                <p>Many cows here calve between January and April, when water's icy and hay's short. A calcium liquid manufacturer in Bishkek's market can only be useful to some of them: older, high-yielding dairy cows that a vet considers at risk. A household cow who gives eight litres and calves without a fuss doesn't need any. She needs a lukewarm bucket and somebody who sits with her.</p>
-                <p>The product is given exclusively to a cow that's standing or sitting up alertly and swallowing without trouble, and only in accordance with label and vet's plan. If she's lying, trembling, cold, or with her neck bent, call the vet. Nothing goes into her mouth. Prop her up on her chest with straw bales, cover her, and turn her now and again.</p>
-                <p>Alfalfa up to the last day before calving can favour milk fever, since there's a lot of calcium and potassium in it. For big herds have a dry-cow ration worked out that has less of it. In a household, mix in more grass hay and straw, as the vet or adviser says.</p>
-                <p>In the henhouse calcium's a question of lime, age, light and health. The labelled liquid can be used for some days when the reason for thin shells is known. Frozen drinkers explain a surprising amount.</p>
-                <p>Calcium Gold: 6000 mg per 100 ml. Calcium Xtrapower: 3000 mg. Keep it in the house, not in the shed. A bottle that's been frozen should be put aside and asked about.</p>
-                <p>Count forty. After the birth sit down on an upturned bucket at the edge, put forty beans into your left pocket and move one to the right one every minute. That's your task, and you've got no other. No pulling, no pushing, no advice, and aunts have to stay behind the door. At bean four he shakes his head. At bean nine she stands up, good. At bean fifteen he tries it, front end first, which is wrong, and falls over with dignity. Your hand twitches. Leave it. Bean twenty-two: he's up, for three seconds. Twenty-eight: he's found the wrong end. Thirty-five: the right one! And if at forty she's still lying there, or he hasn't stood up, or something seems off, then you have an exact time to tell the vet, and that's worth more than all the pulling. In most cases though you'll be sitting there with forty beans in your right pocket and cold feet, and nothing's happened apart from everything. Cook the beans for supper. Tell the aunts he found it all by himself. They won't believe a word of it.</p>
-                <p>Later come <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Put calcium liquid back in the kitchen cupboard, behind the tea, where there's never a frost. Thirty-nine. Forty.</p>
+                <h2>Using Calcium Around Calving and Laying</h2>
+                <p>Oral calcium has a clear but limited use. A calcium liquid manufacturer in Bishkek's market should help buyers choose the cows that may benefit and leave the rest alone. Risk is higher from the third calving onward, in high producers and in cows that had milk fever before. A healthy household cow with a modest yield normally needs no drench at all.</p>
+                <p>Prevention begins in the dry period. Alfalfa is an excellent feed for cows in milk, but large amounts before calving bring calcium and potassium that can make milk fever more likely. A dry cow ration with more grass hay and controlled minerals is usually safer. Larger herds should have it calculated and checked by a nutrition adviser.</p>
+                <p>When a dose is needed, the cow must be alert and able to swallow. Hold the head level, place the liquid in the side of the mouth and allow pauses. Coughing is a warning to stop. The product label and the veterinarian decide the amount and whether a second dose should follow.</p>
+                <p>A cow that lies flat, has cold ears or keeps her neck turned to one side needs emergency care. Support her on her chest with straw bales, shield her from cold and turn her from time to time until help arrives. Calcium given into a vein can affect the heart, so it belongs in trained hands.</p>
+                <p>Layer farms can review calcium when shells become thin or cracked. First look at flock age, feed intake, limestone particle size, light and disease. Frozen or blocked drinkers may reduce feed intake within a day. A labelled liquid can be used for a short course after the cause is known, while the daily feed continues to supply most of the calcium.</p>
+                <p>The stronger liquid, Calcium Gold, has 6000 mg of calcium in 100 ml, and Calcium Xtrapower has 3000 mg. Both also include Shatavari and Jivanti, which the importer should list during ingredient review. Store containers closed, dark and above freezing. If a bottle has frozen, set it aside and ask for advice before using it.</p>
+                <p>Support for later lactation is described under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, daily minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and flock nutrition under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Used for chosen animals, calcium liquid adds to good dry cow feeding and careful observation without replacing either one.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Bishkek</h2>
-                <p>Large dairies give calvings per month and age groups, vets their preferred strength. A calcium liquid supplier in Bishkek can then calculate the need for one winter.</p>
-                <p>Agrovets need a clear answer to the question, does my cow need this? Calcium liquid is more often a no than a yes, and saying so brings the customer back.</p>
-                <p>Have it brought over before the hard frost.</p>
-                <p>In the same cupboard:</p>
+                <p>Let us know how many cows calve each month, their yield and last season's milk fever cases. A calcium liquid supplier in Bishkek can estimate the strength and pack size from those figures.</p>
+                <p>Vets who visit scattered farms often find smaller bottles easier to carry. Calcium liquid in larger containers suits dairies with regular calvings and a frost-free store.</p>
+                <p>Close each container after use and keep the measuring cup clean.</p>
+                <p>Products to consider for the same animals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily balance.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Dealers can think about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium bottle of their own</a>.</p>
+                <p>Veterinary businesses can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Bishkek</h2>
-                <p>Strength, herbs, species and transport temperature are for the importer to clarify. If you need a calcium liquid exporter in Bishkek, state the delivery month right at the start.</p>
-                <p>The next steps are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>At which bean did he stand? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Weight, frost and leakage make liquid transport more demanding than powder. If you need a calcium liquid exporter in Bishkek, agree on the dispatch month, carton strength and storage range at the start.</p>
+                <p>Further details appear on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Preparing for the calving season? <a href="../contact-us.php" title="Contact Us">Contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How soon should a calf stand?</span>
+                        <span>When should a newborn calf stand and drink?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Many manage it within about an hour. If it is weak, cannot stand or does not drink within the first hours, call a vet.</p>
+                        <p>Many calves stand within about an hour and should take colostrum soon after. Call a vet if the calf stays weak, cold or unable to suck.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Should alfalfa be fed before calving?</span>
+                        <span>Is alfalfa suitable before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Limit it as an adviser recommends for dry cows, since much calcium and potassium can raise the risk of milk fever.</p>
+                        <p>Large amounts can raise milk fever risk through calcium and potassium. Ask an adviser how much belongs in the dry cow ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which cows need the product at all?</span>
+                        <span>Should every fresh cow receive oral calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Those named by a vet, mostly older high yielders. A calcium liquid supplier in Bishkek should not recommend it for every cow.</p>
+                        <p>No. A calcium liquid supplier in Bishkek should recommend selection by age, yield, history and veterinary advice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How is it stored in winter?</span>
+                        <span>How should bottles be kept in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Frost-free, dark and closed. Contact us as a calcium liquid exporter in Bishkek for the temperature range of your batch.</p>
+                        <p>Keep them upright, closed and away from frost. Contact us as a calcium liquid exporter in Bishkek for the storage range of the product ordered.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How soon should a calf stand?",
+      "name": "When should a newborn calf stand and drink?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many manage it within about an hour. If it is weak, cannot stand or does not drink within the first hours, call a vet."
+        "text": "Many calves stand within about an hour and should take colostrum soon after. Call a vet if the calf stays weak, cold or unable to suck."
       }
     },
     {
       "@type": "Question",
-      "name": "Should alfalfa be fed before calving?",
+      "name": "Is alfalfa suitable before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Limit it as an adviser recommends for dry cows, since much calcium and potassium can raise the risk of milk fever."
+        "text": "Large amounts can raise milk fever risk through calcium and potassium. Ask an adviser how much belongs in the dry cow ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Which cows need the product at all?",
+      "name": "Should every fresh cow receive oral calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Those named by a vet, mostly older high yielders. A calcium liquid supplier in Bishkek should not recommend it for every cow."
+        "text": "No. A calcium liquid supplier in Bishkek should recommend selection by age, yield, history and veterinary advice."
       }
     },
     {
       "@type": "Question",
-      "name": "How is it stored in winter?",
+      "name": "How should bottles be kept in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Frost-free, dark and closed. Contact us as a calcium liquid exporter in Bishkek for the temperature range of your batch."
+        "text": "Keep them upright, closed and away from frost. Contact us as a calcium liquid exporter in Bishkek for the storage range of the product ordered."
       }
     }
   ]

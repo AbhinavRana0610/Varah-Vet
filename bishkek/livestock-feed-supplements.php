@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Bishkek | Varah";
-  $description = "Livestock feed supplement range from India for Bishkek sheep, goat and cattle farms, agrovets and importers from Varah Healthcare: rumen, bloat, stress.";
+  $description = "Livestock feed supplement range from India for Bishkek sheep, goat and cattle farms, vet shops and importers. Varah Healthcare offers rumen support.";
   $keyword = "Livestock Feed Supplements manufacturer in Bishkek,Livestock Feed Supplements supplier in Bishkek,Livestock Feed Supplements exporter in Bishkek,Third party manufacturing of livestock feed supplements in Bishkek,Private label livestock feed supplements in Bishkek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Bishkek</h1>
-                    <p class="vpro-product-subtitle">In May the Mountain Opens, and the Whole Village Goes Up</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Mountain and Valley Stock</p>
 
                     <div class="vpro-product-features">
-                        <p>Stove, blankets, grandmother, chickens in a crate, and at the front three thousand legs that know the way. For four months nobody asks about feed. The mountain is the feed. But then comes September. For sheep, goat and cattle farms, herders, agrovets and importers that need a livestock feed supplement manufacturer in Bishkek, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sheep, goats and cattle move between spring grazing, high summer pasture and winter shelter, and the rumen has to adapt each time. Hay reserves then decide how animals come through the cold season. For farms, veterinary shops, feed mills and importers that need a livestock feed supplement manufacturer in Bishkek, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For fat-tailed sheep, goats, cattle and mixed herds</li>
-                            <li><i class="fas fa-check"></i> For alpine grass, hay, straw, barley and beet pulp</li>
-                            <li><i class="fas fa-check"></i> For the way up, the way down and the long wait</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats, beef cattle and mixed herds</li>
+                            <li><i class="fas fa-check"></i> For mountain grazing, hay, straw, barley and beet pulp</li>
+                            <li><i class="fas fa-check"></i> For turnout, autumn sorting and winter feeding</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Packing for the Jailoo</h2>
-                    <p class="vpro-science-desc">And for the return.</p>
+                    <h2 class="vpro-science-title">Rumen Risks by Season</h2>
+                    <p class="vpro-science-desc">Most trouble follows a rapid change of feed.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Take Along</h3>
-                                <p>Salt, a vet's box, patience.</p>
+                                <h3>Spring Turnout</h3>
+                                <p>Young wet pasture and legumes can cause loose dung or bloat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Leave Behind</h3>
-                                <p>Lame ones, old ones, worries.</p>
+                                <h3>Autumn Fattening</h3>
+                                <p>Large barley meals can lead to acidosis and enterotoxaemia.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Bring Back</h3>
-                                <p>Fat on the tail, and all the lambs.</p>
+                                <h3>Late Winter</h3>
+                                <p>Straw without enough protein slows digestion and lowers intake.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Go Up,<br>Come Down, Hold Out</h2>
+      <h2>Plan the Winter<br>Before It Starts</h2>
       <p>
-        The third is the longest.
+        Do the calculation in September.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Go Up</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Slowly, with the grass.
+          Estimate hay weight from volume or by weighing several bales.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Come Down</h3>
+        <h3>Step 2: Divide</h3>
         <p>
-          Before the snow, not in it.
+          Compare the total with animal numbers and expected feeding days.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Hold Out</h3>
+        <h3>Step 3: Act</h3>
         <p>
-          Until May, on what was mown.
+          Buy feed, sell stock or change the ration while there is time.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Four Months of Grass, Eight of Arithmetic</h2>
-                <p>An animal comes off the mountain with a reserve, and winter lives on that. A livestock feed supplement manufacturer in Bishkek's market should ask in August how much hay there is, and not in February. Two kilos per ewe and day, two hundred days, two hundred ewes: that's eighty tons. If only fifty are lying there, then thirty tons are missing, and no bag will replace those. Sell, buy or mow, but in autumn.</p>
-                <p>With straw and poor hay the rumen works slowly. Yeast, enzymes and herbs can help it along provided some protein's in the ration, such as alfalfa, meal or bran. A livestock feed supplement on straw alone is an oar without a boat.</p>
-                <p>At the change to barley for fattening, take fourteen days in small steps. Preventive vaccination against enterotoxaemia and pulpy kidney's discussed with the vet before that, since well-fed animals are the first to die of it.</p>
-                <p>In spring too much young green leads to bloat and scouring. Full bellies before turnout, short hours. If one's round on the left and in distress, that's an emergency for a vet or an experienced helper. For mild cases the label of our 100 ml product shows what can be done.</p>
-                <p>Dips, worming and tests are done at the gathering, when all the animals are together. Afterwards everyone's gone their own way again.</p>
-                <p>Count the haystack. On a clear September day everybody climbs on top of the hay, for the children this alone is worth the outing, and measures it: length, width, height, with a rope that has a knot at every metre. A cubic metre of settled hay's perhaps seventy kilos, ask someone who's weighed it. Then lay a long row of stones in the grass below, one for each week until May. That makes thirty-three. Now the hay's divided up among the stones, on paper, and somebody walks along the row and calls out: enough, enough, enough. At stone twenty-four they stop calling. It's quiet. That's the second week of March, precisely when the lambs come. The children look up to their father. This is the moment for which you've climbed up there, because it's September now, the sun's shining, and there's still a neighbour with a meadow, a ram for sale and a lorry. In March there'd be only wind here. Put a red scarf on stone twenty-four. When it's lying there untouched in April you've done everything right. The grandmother had known it without a rope, by the way. She'd just looked.</p>
-                <p>Go to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for minerals, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for weak animals and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for dairy cows. Pack a livestock feed supplement once the hay has been counted. Up there somebody has forgotten a chicken.</p>
+                <h2>Forage Planning and Safe Feed Changes</h2>
+                <p>The winter hay balance is the most useful figure on a sheep farm. A livestock feed supplement manufacturer in Bishkek's market should ask for it before suggesting a product. At roughly two kilograms a day, 200 ewes need about 60 tonnes of hay for 150 days, plus a reserve for waste and late snow. No powder can cover a shortage of that size.</p>
+                <p>Rumen microbes need nitrogen and some energy to digest straw. A little alfalfa, bran or oilseed meal can make poor roughage more useful. Yeast, enzymes and herbs may support digestion once this basic ration is in place. Given with straw alone, they have very little to work with and the result will be disappointing.</p>
+                <p>Barley for fattening has to be introduced over two to three weeks. Offer hay before grain, divide the daily amount into meals and give every lamb room at the trough. Dull animals, loose dung or a sudden drop in appetite are reasons to step back. Vaccination against clostridial disease should be discussed with a veterinarian before grain feeding begins.</p>
+                <p>Spring growth is attractive to hungry stock and can be risky for them. Feed hay before the first turnout, limit the hours and watch for swelling on the left side. A mild case may be managed with the 100 ml bloat product when the label and vet allow it. An animal that struggles to breathe needs emergency help immediately.</p>
+                <p>The return from summer pasture is a good time to sort animals. Check teeth, udders, feet and body condition, and take dung samples from several age groups. Thin breeding ewes can then be fed separately before mating. Keep the results, because the same groups will have to be assessed again before lambing.</p>
+                <p>Copper is a special concern in sheep. Compare every mineral, compound feed and supplement they receive, and avoid products intended only for cattle unless the label and an adviser confirm that they fit. Bone and iron products also need a reason, a dose and a finish date. More items in the trough do not mean better nutrition.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily needs, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for weak animals and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. A livestock feed supplement works best beside a complete forage plan, with feed changes made slowly and written down.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Bishkek</h2>
-                <p>Along with your request send the hay calculation, even if it's got a hole in it. A livestock feed supplement supplier in Bishkek can suggest better what fits if it's known in which week the scarf is lying.</p>
-                <p>Agrovets on the way to the passes do most of their business in two weeks in May. A livestock feed supplement should be on their shelf by April, along with a sheet for the herders.</p>
-                <p>For sheep always have the copper checked.</p>
-                <p>Also in the lorry:</p>
+                <p>Share the number of animals, hay in store, grain use and main feeding problem. A livestock feed supplement supplier in Bishkek can then judge whether rumen, stress or mineral support deserves attention.</p>
+                <p>Shops serving several valleys can prepare for spring and autumn demand separately. Each livestock feed supplement should have a species list and feeding directions that staff can explain.</p>
+                <p>Protect opened bags from damp straw, mice and direct sun.</p>
+                <p>Products for grazing and housed animals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Farm groups can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock pack with their sign</a>.</p>
+                <p>Feed businesses can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a livestock range with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Bishkek</h2>
-                <p>The importer has to have yeast, enzymes, herbs and species examined separately. If you need a livestock feed supplement exporter in Bishkek, give flock size, winter weeks and hay.</p>
-                <p>How it goes on is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>On which stone's the scarf? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast, enzymes and plant ingredients may need separate checks under feed rules. If you need a livestock feed supplement exporter in Bishkek, give your importer the full composition before agreeing on a label.</p>
+                <p>The order process is outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Have you calculated your winter ration? <a href="../contact-us.php" title="Contact Us">Discuss it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much hay does a flock need?</span>
+                        <span>How much hay should be allowed per ewe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As a rough figure about 2 kg per ewe and day, more for large or pregnant animals. Weigh yours and add a reserve.</p>
+                        <p>About 1.5 to 2 kg a day is a rough starting figure. Large, pregnant or milking ewes need more, and a reserve should be added.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does yeast help on pure straw?</span>
+                        <span>Can yeast make a straw ration complete?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly. The rumen also needs protein and energy. Improve the ration first and then consider a rumen product.</p>
+                        <p>No. Straw still lacks protein, energy and minerals. Improve the ration first and consider yeast afterwards.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should herders buy?</span>
+                        <span>When should shops place seasonal orders?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Before moving, not on the way. A livestock feed supplement supplier in Bishkek can plan with agrovets for April and September.</p>
+                        <p>A livestock feed supplement supplier in Bishkek should receive the plan several months before April turnout or autumn feeding, since approval and transport both take time.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How is bloat prevented in spring?</span>
+                        <span>What lowers the risk of spring bloat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay before turnout and short grazing. Contact us as a livestock feed supplement exporter in Bishkek for our product's exact label.</p>
+                        <p>Give hay first and keep early grazing short. Contact us as a livestock feed supplement exporter in Bishkek for the directions of our bloat product.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much hay does a flock need?",
+      "name": "How much hay should be allowed per ewe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As a rough figure about 2 kg per ewe and day, more for large or pregnant animals. Weigh yours and add a reserve."
+        "text": "About 1.5 to 2 kg a day is a rough starting figure. Large, pregnant or milking ewes need more, and a reserve should be added."
       }
     },
     {
       "@type": "Question",
-      "name": "Does yeast help on pure straw?",
+      "name": "Can yeast make a straw ration complete?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly. The rumen also needs protein and energy. Improve the ration first and then consider a rumen product."
+        "text": "No. Straw still lacks protein, energy and minerals. Improve the ration first and consider yeast afterwards."
       }
     },
     {
       "@type": "Question",
-      "name": "When should herders buy?",
+      "name": "When should shops place seasonal orders?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before moving, not on the way. A livestock feed supplement supplier in Bishkek can plan with agrovets for April and September."
+        "text": "A livestock feed supplement supplier in Bishkek should receive the plan several months before April turnout or autumn feeding, since approval and transport both take time."
       }
     },
     {
       "@type": "Question",
-      "name": "How is bloat prevented in spring?",
+      "name": "What lowers the risk of spring bloat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay before turnout and short grazing. Contact us as a livestock feed supplement exporter in Bishkek for our product's exact label."
+        "text": "Give hay first and keep early grazing short. Contact us as a livestock feed supplement exporter in Bishkek for the directions of our bloat product."
       }
     }
   ]

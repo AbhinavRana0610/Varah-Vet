@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements, Antananarivo | Varah";
-  $description = "Growth promoter supplements manufacturer in Antananarivo's market: Varah Healthcare offers herbal Calf Expert and a separate poultry nutrient liquid.";
+  $description = "Growth promoter supplements supplier in Antananarivo: Varah Healthcare, India, offers a poultry amino acid liquid and Calf Expert for calves.";
   $keyword = "Growth Promoter Supplements manufacturer in Antananarivo,Growth Promoter Supplements supplier in Antananarivo,Growth Promoter Supplements exporter in Antananarivo,Third party manufacturing of growth promoter supplements in Antananarivo,Private label growth promoter supplements in Antananarivo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Antananarivo</h1>
-                    <p class="vpro-product-subtitle">The Baobab Is Not in a Hurry Either</p>
+                    <p class="vpro-product-subtitle">Amino Acid Liquid for Poultry and Herbal Calf Expert for Calves</p>
 
                     <div class="vpro-product-features">
-                        <p>It took a thousand years, it looks upside down, and people fly halfway round the world to stand beside it. Not one of them has asked for its daily weight gain. For farms and importers that need a growth promoter supplements manufacturer in Antananarivo, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
+                        <p>Slow growth in Madagascar is usually linked to the dry season, parasites, too little milk for calves or poorly balanced poultry feed. For dairies, broiler farms, shops and importers that need a growth promoter supplements manufacturer in Antananarivo, VARAH HEALTHCARE offers two separate products from India: a nutrient liquid for poultry and Calf Expert for calves. No antibiotics or hormones are listed in either formula.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Calf Expert for dairy and beef calves on its label</li>
-                            <li><i class="fas fa-check"></i> A poultry liquid with amino acids and vitamins</li>
-                            <li><i class="fas fa-check"></i> Two products, two shelves, two explanations</li>
-                            <li><i class="fas fa-check"></i> No antibiotic in the listed formulas</li>
+                            <li><i class="fas fa-check"></i> Calf Expert for calves, 500 ml and 1 litre</li>
+                            <li><i class="fas fa-check"></i> Poultry liquid with amino acids and vitamins</li>
+                            <li><i class="fas fa-check"></i> Separate label and use for each product</li>
+                            <li><i class="fas fa-check"></i> No antibiotics listed in the formulas</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Baobab's Method</h2>
-                    <p class="vpro-science-desc">It stores before it shows.</p>
+                    <h2 class="vpro-science-title">Two Products With Different Uses</h2>
+                    <p class="vpro-science-desc">They must not be exchanged with one another.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Drink When It Rains</h3>
-                                <p>Colostrum and milk in good time.</p>
+                                <h3>Poultry Liquid</h3>
+                                <p>For birds only, with soya protein hydrolysate, amino acids and vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Store in the Trunk</h3>
-                                <p>Condition ahead of the thin months.</p>
+                                <h3>Calf Expert</h3>
+                                <p>Herbs, vitamins and minerals for calves only.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Ignore Visitors</h3>
-                                <p>Follow the plan, not the remarks.</p>
+                                <h3>Basic Needs</h3>
+                                <p>Neither replaces milk, starter feed, water or veterinary care.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Store,<br>Steady, Stretch</h2>
+      <h2>Finding the Cause<br>of Slow Growth</h2>
       <p>
-        Upside down if necessary.
+        Measure first, then act.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Store</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Good feeding while there is plenty.
+          Use a scale or chest tape at the same age each time.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Steady</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          The same care in the thin months.
+          Set the result beside feed, season and health records.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stretch</h3>
+        <h3>Step 3: Correct</h3>
         <p>
-          Growth, where something is stored.
+          Improve the weakest point before adding a product.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Young Animals Through a Thin Season</h2>
-                <p>Calves born in the green months look splendid by April and like coat hangers by September. A growth promoter supplements manufacturer in Antananarivo's market can offer Calf Expert, with herbs, vitamins and minerals, but it can't replace the grass which has gone. Put fodder aside for the weaned calf before you think of the ox and the visitors. The calf can't pull a cart. Therefore it's always fed last.</p>
-                <p>Milk is income, and the calf is a competitor with large eyes. Agree on a daily share and keep to it on market days too. Two litres withheld for a month will show in the frame for years.</p>
-                <p>In wet months watch navels, ticks and dung. Scouring calves need fluids and a vet at once. Calf Expert has no role in an emergency. It belongs to ordinary days, with the amount as given for the animal's age or weight.</p>
-                <p>For broiler rooms there's the second product: soya protein hydrolysate, amino acids and vitamins in a liquid for poultry. Where home-mixed feed is short of protein, repair the mix first. Where the feed is good, the liquid may have nothing to add. We'd rather tell you now.</p>
-                <p>Neither formula lists antibiotics or hormones. The name growth promoter supplements could be misread in French or Malagasy, so let the importer have a suitable description approved, and teach the shop to say that and nothing else.</p>
-                <p>Plant a ring for every month. A baobab writes its good and bad years inside itself, where no one can see. With calves you can draw it from outside. On a round board mark a small circle for the girth at birth, and every month another ring at the true distance, using the tape divided by ten. In the rains the rings lie far apart. In July they move together. If two of them touch, there was a month in which he didn't grow at all, and there it is, as clear as in wood. Hang the board over his pen and write beside the narrow place what was happening then: no fodder, scours, cold. The next year the same month's circled in red on the calendar, and there's a stack of hay with his successor's name on it. After two years compare the discs. They look like slices of trees. Visitors ask what kind of wood it is. Tell them it's calf. The thin rings are the most instructive, as with people.</p>
-                <p>After the calf stage see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for future milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for birds <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Store first, then use growth promoter supplements, and let the visitors talk. They've come a long way.</p>
+                <h2>Supporting Calves and Broilers at the Right Stage</h2>
+                <p>Calves born during the rains often do well until pasture dries, then lose ground after weaning. A growth promoter supplements manufacturer in Antananarivo's market can offer Calf Expert as nutritional support, but it cannot supply the missing feed. Reserve good hay or green fodder for weaned calves, because they are the first to suffer when the herd shares poor forage.</p>
+                <p>The first day has a lasting effect. A calf should receive colostrum as soon as possible, ideally within two hours and in a sufficient amount. Clean the navel, keep the bedding dry and make sure the calf is protected from cold highland nights. Weak calves that cannot suck need help from a veterinarian.</p>
+                <p>Selling milk and feeding the calf compete with each other on small dairies. Decide on a fixed daily quantity for the calf and introduce clean water and starter during the first weeks. Weaning should depend on how much dry feed the calf eats. Taking milk away too early may save money today and delay the first calving later.</p>
+                <p>Scours and internal parasites are frequent in the wet season. Fluids and electrolytes come first for a calf with diarrhoea, together with veterinary advice. Calf Expert can be considered after recovery, using the amount on the label for age or weight. It is not a treatment for infection.</p>
+                <p>The poultry liquid belongs in broiler and grower programmes. It supplies amino acids and vitamins through drinking water for a short labelled period. If home-mixed feed is low in protein, correct the recipe first. Birds on a complete, balanced feed may gain little from an additional source.</p>
+                <p>Compare results fairly. Weigh ten birds from several parts of the room each week, or tape each calf once a month. Keep feed, housing and age similar between groups. The extra weight should be worth more than the product costs, otherwise the money is better spent on feed.</p>
+                <p>The term used on the label should be approved by your importer in the required language. For younger birds see <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, for flocks <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and for older calves <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements described honestly as nutritional support are easier for shops to explain.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Antananarivo</h2>
-                <p>Give month of birth, litres left for the calf and feed in September. A growth promoter supplements supplier in Antananarivo can see the narrow ring coming from those three details.</p>
-                <p>Broiler growers should send their feed recipe. Growth promoter supplements for poultry can't be judged without it.</p>
-                <p>Shops might place the two products so far apart that nobody could reach both without walking.</p>
-                <p>Further rings:</p>
+                <p>Mention whether you need the calf product, the poultry liquid or both. A growth promoter supplements supplier in Antananarivo will quote them separately, with a composition sheet for each.</p>
+                <p>Broiler farms should include their feed recipe. Growth promoter supplements for birds cannot be judged without knowing the protein and energy already in the ration.</p>
+                <p>In the shop, place the two products on different shelves so that they are not confused.</p>
+                <p>Suitable products by age:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned zebu, goats and sheep.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For day-old birds.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
                 </div>
-                <p>A clearer local name may be planned with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A local product name can be developed through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Antananarivo</h2>
-                <p>Ask for both compositions, have them checked separately and decide on names afterwards. If you need a growth promoter supplements exporter in Antananarivo, write calf or poultry at the top in large letters.</p>
-                <p>The path from there is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Which month has the narrow ring? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Two formulas mean two reviews by the importer. If you need a growth promoter supplements exporter in Antananarivo, send the intended species and label language before asking for a final price.</p>
+                <p>The export process is outlined at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For details on either product, <a href="../contact-us.php" title="Contact Us">tell us the species</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly for lack of protein and energy, sometimes also parasites. Conserve fodder, get a health check and then consider supplements.</p>
+                        <p>Usually from lack of protein and energy, sometimes with parasites. Conserve fodder and arrange a health check before choosing a supplement.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Get veterinary care and fluids first. Use the product only later, for a calf that fits the label.</p>
+                        <p>No. Get veterinary care and fluids first. It may be used later for a calf that fits the label.</p>
                     </div>
                 </div>
 
@@ -316,7 +316,7 @@
       "name": "Why do calves stop growing in the dry season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly for lack of protein and energy, sometimes also parasites. Conserve fodder, get a health check and then consider supplements."
+        "text": "Usually from lack of protein and energy, sometimes with parasites. Conserve fodder and arrange a health check before choosing a supplement."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "Can Calf Expert be used during scours?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Get veterinary care and fluids first. Use the product only later, for a calf that fits the label."
+        "text": "No. Get veterinary care and fluids first. It may be used later for a calf that fits the label."
       }
     },
     {

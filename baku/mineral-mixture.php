@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Baku | Varah Healthcare";
-  $description = "Mineral mixture from India for Baku dairy cows, buffalo, beef, goats and checked sheep from Varah Healthcare: calcium, phosphorus, zinc, vitamins, 1-20 kg.";
+  $description = "Mineral mixture from India for Baku dairies, dealers and sheep and goat farms. Varah Healthcare supplies calcium, phosphorus and zinc in 1-20 kg packs.";
   $keyword = "Mineral Mixture manufacturer in Baku,Mineral Mixture supplier in Baku,Mineral Mixture exporter in Baku,Third party manufacturing of mineral mixture in Baku,Private label mineral mixture in Baku";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Baku</h1>
-                    <p class="vpro-product-subtitle">Oil Below, Hay Above, Zinc Somewhere in Between</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle, Buffalo, Sheep and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>People have drilled kilometres into the ground here and found a fortune. The cow stands on top and has been drilling for years with her tongue, at a depth of two centimetres, with disappointing results. For dairies, cow, buffalo, goat and sheep farms, dealers and importers that need a mineral mixture manufacturer in Baku, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Mineral supply on Azerbaijani farms depends on the forage. Lucerne contains plenty of calcium, while straw and barley do not, and mountain grazing differs from salty lowland pasture. For dairies, sheep and goat farms, dealers and importers that need a mineral mixture manufacturer in Baku, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins with lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows, buffalo, beef, goats and calves</li>
-                            <li><i class="fas fa-check"></i> For lucerne, straw, barley, cake and pasture</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> For sheep after a copper calculation</li>
+                            <li><i class="fas fa-check"></i> For dairy cows, buffalo, beef cattle and calves</li>
+                            <li><i class="fas fa-check"></i> For goats, and for sheep after a copper check</li>
+                            <li><i class="fas fa-check"></i> General daily guide for each animal group</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Prospecting for Zinc</h2>
-                    <p class="vpro-science-desc">A geological survey of the trough.</p>
+                    <h2 class="vpro-science-title">Minerals in Common Local Feeds</h2>
+                    <p class="vpro-science-desc">Know the base ration before adding a mixture.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Upper Layer</h3>
-                                <p>Hay and straw. Low yield.</p>
+                                <h3>Lucerne Hay</h3>
+                                <p>High in calcium and potassium, moderate in phosphorus.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Middle Layer</h3>
-                                <p>Bran and cake. Phosphorus found.</p>
+                                <h3>Straw and Barley</h3>
+                                <p>Straw is poor in most minerals, and barley has little calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Bedrock</h3>
-                                <p>Clean the trough, please.</p>
+                                <h3>Lowland Pasture</h3>
+                                <p>Some areas have salty soil or water, which changes salt needs.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Survey,<br>Drill, Refine</h2>
+      <h2>Work Out<br>the Daily Amount</h2>
       <p>
-        No towers required.
+        A short calculation avoids waste.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Survey</h3>
+        <h3>Step 1: Analyse</h3>
         <p>
-          List everything she eats.
+          Test hay or silage and list all other feeds.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Drill</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Take a real sample from the stack.
+          Compare the supply with the need of each animal group.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Refine</h3>
+        <h3>Step 3: Measure</h3>
         <p>
-          Until only the gap is left.
+          Use a weighed scoop and mix it evenly into the feed.
         </p>
       </div>
     </div>
@@ -204,14 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Finding the Gap in a Lowland Ration</h2>
-                <p>Exploration costs money, but drilling in the wrong place costs more. A mineral mixture manufacturer in Baku's market recommends a survey: hay, straw, grain, cake, water, premix, licks. The laboratory finds out what's in them. With plenty of lucerne you may have calcium enough. With straw and barley you surely haven't. The product's the same in both cases, and right in just one of them.</p>
-                <p>What's in the barrel, per kilogram: 25.5% calcium, 12.75% phosphorus, 9000 mg of zinc, vitamins and lactobacillus. As a general guide cows and buffalo get 40 to 50 grams daily, goats, calves and sheep 20 to 25 grams. Ten cows need between 12 and 15 kilos a month. If your calculation arrives at less, use less. A dry well isn't filled in with money.</p>
-                <p>Sheep and copper: count first, then pour. Rams and bulls on grain: calcium well above phosphorus, plenty of water. These two rules are painted over the store door in the best flocks, and the paint's touched up yearly.</p>
-                <p>Coastal and salty pastures supply sodium. Mountain pastures might not. A flock that spends winter at the one and summer at the other needs two different licks and a herder with a calendar.</p>
-                <p>Wind, salt and moisture get into paper sacks. Close the inner bag, stand it on wood, put the lid on the bin. The scoop hangs on a nail, and the nail's inside.</p>
-                <p>Drill a proper hole. Take a length of pipe, sharpen one end and push it through the haystack from side to side, in five places. Knock out the cores on a white sheet, side by side, as geologists do with rock. Now you see your winter in layers: green and leafy from the first cutting, then a brown band with a smell from the week it rained, then stalks, then something that could be a glove. Send a mixed sample from the good layers to the laboratory, throw out the brown one and return the glove. When the analysis is back, write it on a flag and stick it on top of the stack: protein this, calcium that, phosphorus too little. That's your oil field. From now on everybody who walks past with a fork knows what he's producing. The gap that remains is filled by a few dozen grams a day from a bin, no derrick needed. The cow has watched the whole operation, and has a remark to make on it. She'd known about the brown layer since November.</p>
-                <p>Milk herds go on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calvings to <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Give mineral mixture for the gap you've drilled for. Oil runs out some day, they say. Appetite never does.</p>
+                <h2>Correcting Mineral Gaps in Lucerne and Straw Rations</h2>
+                <p>Two farms in the same district may need opposite advice. A mineral mixture manufacturer in Baku's market should first ask how much lucerne is fed. A cow that receives a large lucerne ration may already have enough calcium and need mainly phosphorus or trace elements. A cow on straw and barley usually lacks calcium as well.</p>
+                <p>Our standard mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, together with vitamins and lactobacillus. These figures can be entered directly into the ration calculation. A different balance can be discussed as a custom formula if analysis shows that the standard product does not fit.</p>
+                <p>The general guide is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, sheep and goats. Ten cows therefore use about 12 to 15 kilograms a month. The amount should be lower when other fortified feeds are already in the ration.</p>
+                <p>Sheep store copper in the liver and can die suddenly when the level becomes too high. Check copper in the mixture, compound feed and licks before sheep receive the product. Rams and fattening bulls on grain also need calcium clearly above phosphorus and plenty of water to reduce the risk of urinary stones.</p>
+                <p>Dry cows close to calving are a separate case. A calcium-rich mixture is often unsuitable in the last weeks, so ask your nutritionist or vet for a special dry-cow plan and restart the normal amount after calving.</p>
+                <p>Flocks that change pasture with the season may need two plans, one for the lowland winter and one for the mountain summer. Provide salt separately where grazing or water does not already supply it, and keep clean water available.</p>
+                <p>Mixing decides whether every animal receives its share. Stir the daily amount into a small quantity of bran or ground grain first, and then blend this with the main feed. Minerals scattered on top of straw fall to the floor or are eaten by the strongest cow.</p>
+                <p>Dairy herds can combine this page with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and cows near calving with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture has the best effect when it closes a measured gap every day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For lowland and mountain rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +230,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Baku</h2>
-                <p>Send your flag: a mineral mixture supplier in Baku needs the hay analysis, the other feeds in kilos, and numbers by species. A photograph of the cores is optional but would be framed.</p>
-                <p>Flocks that migrate should give two addresses, summer and winter. Mineral mixture for one of them could be superfluous for the other.</p>
-                <p>Dealers do well with small packs in the villages and larger ones on the plain.</p>
-                <p>Further deposits:</p>
+                <p>Send the hay analysis, daily kilograms of each feed and the number of animals. A mineral mixture supplier in Baku can compare these with the standard formula and point out any excess.</p>
+                <p>Village shops usually sell small packs, and dairies prefer larger ones. Mineral mixture for both needs a tight inner bag, since coastal air can be humid.</p>
+                <p>Place opened packs on wood and fold them closed after each use.</p>
+                <p>Products that complete the ration:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows and buffalo in milk.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For animals at risk at calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with separate minerals.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Cooperatives and dealers may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral bag with their name</a>.</p>
+                <p>Cooperatives can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">minerals under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Baku</h2>
-                <p>Upper limits, vitamins, bacteria and species text must be verified by the importer. If you need a mineral mixture exporter in Baku, include lucerne in kilos, for a great deal hangs on that.</p>
-                <p>The pipeline is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What was in the brown layer? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Zinc and vitamin levels, the lactobacillus content and the list of species should be verified for registration. If you need a mineral mixture exporter in Baku, share the permitted limits so that the formula can be compared with them.</p>
+                <p>Order planning is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have a feed analysis? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,37 +275,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Core or pull from several depths and bales, mix well and send a sealed part. One handful from outside misleads.</p>
+                        <p>Take material from several bales and depths, mix it well and send a sealed portion. One handful from the outside is misleading.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do cows with much lucerne need calcium?</span>
+                        <span>Do cows on plenty of lucerne need extra calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Possibly not. Phosphorus, zinc or other elements may matter more, so calculate before adding a complete mixture.</p>
+                        <p>Often not. Phosphorus, zinc or other elements may be more important, so calculate the ration first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What would ten cows use in a month?</span>
+                        <span>How much would ten cows use in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 12 to 15 kg at the general rate. A mineral mixture supplier in Baku can adjust it to your hay analysis.</p>
+                        <p>About 12 to 15 kg at the general rate. A mineral mixture supplier in Baku can adjust this to your ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can it go to migrating flocks?</span>
+                        <span>Can the mixture be fed to poultry?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For goats and copper-checked sheep, perhaps. Contact us as a mineral mixture exporter in Baku with both pasture areas described.</p>
+                        <p>No, it is made for ruminants. Ask us as a mineral mixture exporter in Baku for poultry products with a suitable balance.</p>
                     </div>
                 </div>
             </div>
@@ -322,31 +323,31 @@
       "name": "How do I take a fair hay sample?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Core or pull from several depths and bales, mix well and send a sealed part. One handful from outside misleads."
+        "text": "Take material from several bales and depths, mix it well and send a sealed portion. One handful from the outside is misleading."
       }
     },
     {
       "@type": "Question",
-      "name": "Do cows with much lucerne need calcium?",
+      "name": "Do cows on plenty of lucerne need extra calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly not. Phosphorus, zinc or other elements may matter more, so calculate before adding a complete mixture."
+        "text": "Often not. Phosphorus, zinc or other elements may be more important, so calculate the ration first."
       }
     },
     {
       "@type": "Question",
-      "name": "What would ten cows use in a month?",
+      "name": "How much would ten cows use in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 12 to 15 kg at the general rate. A mineral mixture supplier in Baku can adjust it to your hay analysis."
+        "text": "About 12 to 15 kg at the general rate. A mineral mixture supplier in Baku can adjust this to your ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Can it go to migrating flocks?",
+      "name": "Can the mixture be fed to poultry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For goats and copper-checked sheep, perhaps. Contact us as a mineral mixture exporter in Baku with both pasture areas described."
+        "text": "No, it is made for ruminants. Ask us as a mineral mixture exporter in Baku for poultry products with a suitable balance."
       }
     }
   ]

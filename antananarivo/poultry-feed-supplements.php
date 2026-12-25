@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements, Antananarivo | Varah";
-  $description = "Poultry feed supplements manufacturer in Antananarivo's market: Varah Healthcare offers gut, liver, shell, toxin and vitamin lines made in India.";
+  $description = "Poultry feed supplements supplier in Antananarivo: Varah Healthcare, India, offers gut, liver, shell and toxin support for egg and broiler farms.";
   $keyword = "Poultry Feed Supplements manufacturer in Antananarivo,Poultry Feed Supplements supplier in Antananarivo,Poultry Feed Supplements exporter in Antananarivo,Third party manufacturing of poultry feed supplements in Antananarivo,Private label poultry feed supplements in Antananarivo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Antananarivo</h1>
-                    <p class="vpro-product-subtitle">The Hen on the Balcony Has a Better View Than the Minister</p>
+                    <p class="vpro-product-subtitle">Gut, Liver, Shell, Toxin and Vitamin Support for Egg and Broiler Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Between washing lines and satellite dishes on the upper town's slopes, hens live on terraces, rooftops and landings, and look down on the traffic with every right to. For egg farms, broiler growers, households, mills and importers that need a poultry feed supplements manufacturer in Antananarivo, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry keeping around Antananarivo ranges from ten household hens to commercial egg farms and broiler units, and many of them mix feed themselves. Results depend heavily on the quality of local maize, soya and fish meal. For farms, mills, vets, shops and importers that need a poultry feed supplements manufacturer in Antananarivo, VARAH HEALTHCARE offers gut, liver, shell, toxin and vitamin support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For balcony flocks, egg farms and broiler rooms</li>
-                            <li><i class="fas fa-check"></i> For maize, bran, soya and fish-meal mixes</li>
-                            <li><i class="fas fa-check"></i> For gut, liver, shell, toxin and vitamin questions</li>
-                            <li><i class="fas fa-check"></i> For ducks and geese only where labelled</li>
+                            <li><i class="fas fa-check"></i> For household flocks, egg farms and broiler units</li>
+                            <li><i class="fas fa-check"></i> For maize, bran, soya and fish meal rations</li>
+                            <li><i class="fas fa-check"></i> Gut, liver, shell, toxin and vitamin support</li>
+                            <li><i class="fas fa-check"></i> For ducks and geese only where the label names them</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">A Hen's Real Estate Advice</h2>
-                    <p class="vpro-science-desc">She has moved several times.</p>
+                    <h2 class="vpro-science-title">Common Weak Points in Home-Mixed Feed</h2>
+                    <p class="vpro-science-desc">Check raw materials before looking for an additive.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Location</h3>
-                                <p>Dry, shaded and out of the wind.</p>
+                                <h3>Maize</h3>
+                                <p>Damp or old grain can carry mould and toxins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Neighbours</h3>
-                                <p>None that cough.</p>
+                                <h3>Fish Meal</h3>
+                                <p>Salt, sand and protein content vary widely between lots.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Running Water</h3>
-                                <p>Clean, twice a day.</p>
+                                <h3>Soya</h3>
+                                <p>Raw or poorly heated beans reduce digestion and growth.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Clean,<br>Fill, Observe</h2>
+      <h2>Checking<br>a Flock Problem</h2>
       <p>
-        The rent is paid in eggs.
+        Work through the causes in a fixed order.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Clean</h3>
+        <h3>Step 1: House</h3>
         <p>
-          Droppings out, drinkers scrubbed.
+          Air, litter, space, light and temperature.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fill</h3>
+        <h3>Step 2: Feed and Water</h3>
         <p>
-          Fresh feed, weighed, not heaped.
+          Freshness, formula, salt, flow and cleanliness.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Observe</h3>
+        <h3>Step 3: Health</h3>
         <p>
-          Who eats, who lays, who sulks?
+          Vaccination record, parasites and laboratory advice.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Hens, Broilers and Waterfowl in the Capital</h2>
-                <p>Farm and household sit wall to wall here, and germs know every shortcut. A poultry feed supplements manufacturer in Antananarivo's market puts vaccination, distance and clean shoes ahead of any additive. When they're in place, one can speak of nutrition: is the feed balanced, is it fresh, and what do the droppings, livers and shells say?</p>
-                <p>Many growers mix their own feed. Maize from last season may be mouldy, fish meal may be half salt or half sand, and soya must have been heated correctly. Buy with your nose and your fingers, and test larger lots. Poultry feed supplements for toxins are for tested risks. They won't get the sand out of the fish meal.</p>
-                <p>Ducks and geese are widely kept, for foie gras as well as for the table. They are not hens. Doses, withdrawal periods and additives have to be named for them on the label, or else approved by a vet. If they aren't named, leave the pack closed and ask.</p>
-                <p>Shells grow thin in the hot wet months, and yolks go pale when the maize gives out. Neither is a disease. Offer coarse lime in the evening, green leaves where they're safe and a balanced feed, then consider shell or liver support for a set period.</p>
-                <p>Broilers raised in a room need air more than they need affection. Open the window during the warm hours, keep density low and take the weight of ten birds every week. If your eyes are watering, sentiment is not the cause.</p>
-                <p>Convene the tenants. Once a month write a notice for the staircase in the name of the hens and pin it up beside the door: dear landlord, the lift's been out of order since we moved in, but we don't complain about that. We would like to point out, though, that the drinker on the sunny side is hot by eleven, that the lady in the corner has had no turn at the feeder since Sunday, and that a rat has rented the space beneath us without references. To write such a letter, you've got to sit among them for twenty minutes and see things from their height. Everyone in the building reads it, and laughs, and then something remarkable happens. The boy from the second floor brings a tin sheet for shade. The widow has a cat to spare. The feeder is moved. Next month's letter is shorter. The month after that it says only: we're satisfied, please find enclosed twenty-six eggs. The minister down in the traffic hasn't had a letter like that for years.</p>
-                <p>Small tenants are at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, broiler amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and labelled calcium for layers at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Use poultry feed supplements for something that stood in the letter. Then go out on the terrace. The view really is excellent.</p>
+                <h2>Feed Quality and Flock Health Around the Capital</h2>
+                <p>Houses, flocks and markets lie close together in many districts, so infections can spread quickly. A poultry feed supplements manufacturer in Antananarivo's market should place vaccination, clean footwear and separation of new birds before any additive. Once these measures are in place, it makes sense to examine feed quality, droppings, livers and shells for a nutritional cause.</p>
+                <p>Farms that mix their own ration should weigh every ingredient and keep the recipe in kilograms. Buying a larger lot of fish meal or maize without a test is a risk. Protein, moisture, salt and sand can be checked by a laboratory. A toxin binder may help with low levels of certain toxins, but mouldy grain should be rejected.</p>
+                <p>Layers need about four grams of calcium a day at peak production, mostly from limestone in the feed. Part of it should be coarse, so that it stays in the gizzard and is available at night while the shell forms. A shell support product can be used for a limited time after the ration and hen age have been reviewed.</p>
+                <p>Hot, humid afternoons from November to March reduce feed intake. Provide shade, open the sides of the house and keep drinking water cool. Offer more of the feed early in the morning. Vitamins or electrolytes may help during a short hot spell if the label allows their use in water.</p>
+                <p>Ducks and geese are popular in the highlands, yet they are not simply large chickens. They tolerate some feed additives and medicines poorly. A product meant for chickens may be given to waterfowl only if the label includes them or a veterinarian agrees to it.</p>
+                <p>Weigh a sample of broilers weekly and record eggs, feed and losses every day. A fall that begins with a new bag of maize suggests a feed issue, while sudden deaths point to disease. Call the veterinary service for unusual mortality, and do not sell or move birds from that flock.</p>
+                <p>Early feeding is covered under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acid support under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and calcium for layers under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements bring the best result when one clear problem has been found and the basic ration is already balanced.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Antananarivo</h2>
-                <p>Say whether you have hens, broilers, ducks or geese, and how many. A poultry feed supplements supplier in Antananarivo must check the label for each species before a single price is named.</p>
-                <p>Self-mixers can send their recipe in kilograms. Poultry feed supplements make sense only after protein, lime and salt have been added up.</p>
-                <p>Shops ought to have small packs for ten hens as well as larger ones for a thousand.</p>
-                <p>On the other floors:</p>
+                <p>Farms that mix feed can send the full recipe with the number and age of the birds. A poultry feed supplements supplier in Antananarivo can then check whether a product adds anything useful.</p>
+                <p>Shops may need two pack sizes. Poultry feed supplements for ten hens should be affordable and sealed, while mills need larger bags with clear mixing rates.</p>
+                <p>Keep all packs dry, closed and protected from rats.</p>
+                <p>Other products for birds:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new arrivals.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not hens.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                 </div>
-                <p>Mills and wholesalers may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry pack in their own name</a>.</p>
+                <p>Feed mills can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry range under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Antananarivo</h2>
-                <p>Every species and claim has to appear in the importer's file. If you need a poultry feed supplements exporter in Antananarivo, don't forget to mention the ducks.</p>
-                <p>The remainder is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What did the tenants write? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Binders, enzymes, vitamins and plant extracts may be reviewed separately by the authority. If you need a poultry feed supplements exporter in Antananarivo, let the importer choose the priority items for registration.</p>
+                <p>Read more about <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">documents and packing for export</a>.</p>
+                <p>For advice on product choice, <a href="../contact-us.php" title="Contact Us">send your flock details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if they are named on the label or a vet approves. Species differ in dose and in what they tolerate.</p>
+                        <p>Only when the label names them or a veterinarian approves. The species differ in dose and in what they tolerate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How can I check fish meal?</span>
+                        <span>How can fish meal be checked?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Look, smell and rub it, and send larger lots for protein, salt and sand tests before mixing.</p>
+                        <p>Look at colour, smell and texture, and send larger lots for protein, salt and sand tests before mixing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do ten hens justify a supplement?</span>
+                        <span>Does a flock of ten hens need a supplement?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often a balanced feed and lime are enough. A poultry feed supplements supplier in Antananarivo should say so plainly.</p>
+                        <p>Balanced feed and coarse limestone are often enough. A poultry feed supplements supplier in Antananarivo should say this openly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if hens die suddenly on the balcony?</span>
+                        <span>What should be done if hens die suddenly?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Keep others away and call the vet service. Contact us as a poultry feed supplements exporter in Antananarivo only for nutrition.</p>
+                        <p>Keep the others isolated and call the veterinary service. Contact us as a poultry feed supplements exporter in Antananarivo for nutrition only.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "Are chicken products suitable for ducks and geese?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if they are named on the label or a vet approves. Species differ in dose and in what they tolerate."
+        "text": "Only when the label names them or a veterinarian approves. The species differ in dose and in what they tolerate."
       }
     },
     {
       "@type": "Question",
-      "name": "How can I check fish meal?",
+      "name": "How can fish meal be checked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Look, smell and rub it, and send larger lots for protein, salt and sand tests before mixing."
+        "text": "Look at colour, smell and texture, and send larger lots for protein, salt and sand tests before mixing."
       }
     },
     {
       "@type": "Question",
-      "name": "Do ten hens justify a supplement?",
+      "name": "Does a flock of ten hens need a supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often a balanced feed and lime are enough. A poultry feed supplements supplier in Antananarivo should say so plainly."
+        "text": "Balanced feed and coarse limestone are often enough. A poultry feed supplements supplier in Antananarivo should say this openly."
       }
     },
     {
       "@type": "Question",
-      "name": "What if hens die suddenly on the balcony?",
+      "name": "What should be done if hens die suddenly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep others away and call the vet service. Contact us as a poultry feed supplements exporter in Antananarivo only for nutrition."
+        "text": "Keep the others isolated and call the veterinary service. Contact us as a poultry feed supplements exporter in Antananarivo for nutrition only."
       }
     }
   ]

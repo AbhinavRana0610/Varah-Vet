@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Beijing | Varah";
-  $description = "Animal nutrition supplements from India for Beijing vets, stables, cattle and sheep farms and importers from Varah Healthcare: iron, liver, energy.";
+  $description = "Animal nutrition supplements from India for Beijing veterinarians, cattle and sheep farms and importers. Varah Healthcare has iron and liver items.";
   $keyword = "Animal Nutrition Supplements manufacturer in Beijing,Animal Nutrition Supplements supplier in Beijing,Animal Nutrition Supplements exporter in Beijing,Third party manufacturing of animal nutrition supplements in Beijing,Private label animal nutrition supplements in Beijing";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Beijing</h1>
-                    <p class="vpro-product-subtitle">Tai Chi at Dawn, Performed by a Slightly Stiff Mare</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for Animals Recovering Under Veterinary Care</p>
 
                     <div class="vpro-product-features">
-                        <p>In the park the old gentlemen move as though the air were honey. In a stable beyond the airport a mare lifts one foreleg, considers it, and puts it down again with the same slowness. In her case it is not philosophy. For clinics, stables, farms, distributors and importers that need an animal nutrition supplements manufacturer in Beijing, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Cattle and sheep often reach farms in northern China after long road journeys, with a change of climate, feed and germs. Some need extra nutritional support once the reason for their weakness is known. For clinics, farms, distributors and importers that need an animal nutrition supplements manufacturer in Beijing, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support for livestock and poultry from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For large-animal clinics and riding stables</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and horses by label</li>
-                            <li><i class="fas fa-check"></i> For recovery after illness, transport or cold</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy, immunity</li>
+                            <li><i class="fas fa-check"></i> For large-animal clinics, farms and distributors</li>
+                            <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry according to the label</li>
+                            <li><i class="fas fa-check"></i> For recovery after illness, transport or cold stress</li>
+                            <li><i class="fas fa-check"></i> Used after a diagnosis and for a limited time</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Slow Movements, Clear Order</h2>
-                    <p class="vpro-science-desc">Do not skip a posture.</p>
+                    <h2 class="vpro-science-title">When to Call the Veterinarian First</h2>
+                    <p class="vpro-science-desc">These signs cannot be handled with a feed supplement.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Observe the Horse</h3>
-                                <p>From a distance, at rest.</p>
+                                <h3>High Fever or Fast Breathing</h3>
+                                <p>Pneumonia is common after transport and moves quickly through a pen.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Part the Curtain</h3>
-                                <p>Temperature, pulse, breathing.</p>
+                                <h3>Several Sick Animals</h3>
+                                <p>Stop all movement, separate the group and report suspected notifiable disease.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Return to Stillness</h3>
-                                <p>Then call the vet and speak.</p>
+                                <h3>Refusal to Eat or Drink</h3>
+                                <p>Dehydration becomes serious within a day, especially in young stock.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stand,<br>Shift, Settle</h2>
+      <h2>Receive New Animals<br>Without Losses</h2>
       <p>
-        Breathe out.
+        The first two weeks need a fixed routine.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stand</h3>
+        <h3>Step 1: Rest</h3>
         <p>
-          Stop, and look for one full minute.
+          Offer clean water and good hay in a dry, quiet pen.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Shift</h3>
+        <h3>Step 2: Examine</h3>
         <p>
-          From guess to diagnosis.
+          Check temperature, breathing, dung, eyes and feet every day.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Settle</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Give rest its proper place.
+          Add a suitable product where the veterinarian sees a reason.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Recovery That Follows a Diagnosis</h2>
-                <p>Somebody who sells calm should be calm about their claims too. An animal nutrition supplements manufacturer in Beijing's market can offer iron, liver, vitamin, energy and immune products for the days when an animal is being built up again. What happened before that, the diagnosis and the treatment, belongs to a vet. Lameness, colic, high fever and sudden deaths are never a matter for the feed shelf.</p>
-                <p>Horses in riding schools live well and stand a lot. Hard feed without work, dry dust, little grass. Water, hay, turnout and a farrier solve plenty. If competitions are planned, every ingredient has to be compared with the current prohibited list by the rider and the vet.</p>
-                <p>Sheep and cattle arriving from far away have lost weight, water and patience. Quarantine them, offer hay and clean water, watch dung and noses. Energy or vitamins may be useful for a few days, with a stated end.</p>
-                <p>Pale eyelids speak for blood loss or worms before they speak for a lack of iron. A dung test costs less than a month of tonic. Sheep also need care with copper, so read the whole label.</p>
-                <p>Dry winter air irritates airways, and closed barns make it worse. Open the ridge, keep bedding dry, soak dusty hay. Then see what is left to support.</p>
-                <p>Do the exercise together, morning after morning, at the stable gate. Everyone stands in a row and nobody speaks. First posture: look at the animals for a minute without moving a finger. Second posture: raise the left hand if you saw one that stood differently from yesterday. Third: walk there slowly, by the shortest way, and count its breaths against a watch. Fourth: compare with the number on the board. Fifth: if it is too high, turn to the telephone, still slowly, and ring the vet with three facts. The first week feels silly, and a delivery driver will take a picture. By the second week the left hands go up at the same moment, for the same grey pony. That is the entire art. You can do it with six horses or six hundred sheep, but it cannot be done while looking at a phone. Finish by lowering the arms and breathing out. Then the feeding begins, noisily, and all philosophy is over until tomorrow.</p>
-                <p>For the healthy there are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and, for milk cows, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Stop animal nutrition supplements on the agreed day. The mare has lifted her foreleg again. This time there was a fly on it.</p>
+                <h2>Nutritional Support After Transport and Illness</h2>
+                <p>A tired animal and a sick animal can look alike from the gate. For that reason, clinics that want an animal nutrition supplements manufacturer in Beijing should ask for products with a clear field of use, not for a general tonic. Iron, liver, vitamin and energy items each answer a different question. The diagnosis decides which of them, if any, belongs in the recovery plan.</p>
+                <p>New arrivals should be kept apart from the resident herd. Provide water before grain, start with hay and raise the ration slowly. Vaccination and parasite control follow the plan of the farm veterinarian, since a weak or feverish animal may respond poorly. Energy or vitamin support can be useful for several days, but it needs a stated finish.</p>
+                <p>Pale eyelids are a sign to investigate. Worms, lice, bleeding and poor feeding can all lead to anaemia. A dung test is quick and inexpensive, and it prevents weeks of giving iron while the parasites remain. After treatment, iron and vitamin B12 may help the animal rebuild its blood, provided the total supply has been checked.</p>
+                <p>Closed winter barns collect ammonia, dust and moisture. The result is coughing, wet coats and slow recovery. Warm air has to leave at the ridge even in January, and bedding must stay dry. Young animals need protection from draughts, not a sealed building. Better air often does more for a coughing group than any product in the feed.</p>
+                <p>Liver products are often bought after a drop in appetite. The cause may be fatty liver in a fresh cow, mouldy feed, parasites or a medicine. A veterinarian can narrow this down through an examination and blood tests. The spoiled feed must be removed as well, otherwise the support is given against a continuing source of damage.</p>
+                <p>Staff changes and shift work make written instructions essential. Put the animal number, diagnosis, medicine, supplement, amount and last day on one sheet at the pen. Everyone can then see what has been given, and the veterinarian can judge the progress at the next visit.</p>
+                <p>Healthy stock is better served by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and milking cows by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements belong to a recovery period and should stop when the animal eats and performs normally again.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,12 +223,12 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Beijing</h2>
-                <p>Clinics should state species, typical cases and which products they already trust. An animal nutrition supplements supplier in Beijing can then avoid sending doubles.</p>
-                <p>Ask for full composition, storage limits, class and proposed Chinese claims. Animal nutrition supplements described like medicines may be treated as medicines.</p>
-                <p>Order little and often, as recovery products are used case by case.</p>
-                <p>Next in the sequence:</p>
+                <p>Clinics should state the species, the usual cases and the products they already use. An animal nutrition supplements supplier in Beijing can then avoid offering a second item with the same content.</p>
+                <p>Ask for the full composition, storage limits and proposed claims. Animal nutrition supplements described like medicines may be treated as medicines by the authorities.</p>
+                <p>Order quantities that will be used well within the shelf life.</p>
+                <p>Other products by situation:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Beijing</h2>
-                <p>Let a vet read the composition before a buyer reads the price. If you need an animal nutrition supplements exporter in Beijing, send us species, class and the claims you intend to make.</p>
-                <p>The following steps are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Whose left hand went up first? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Let a veterinarian read the composition before the buyer compares prices. If you need an animal nutrition supplements exporter in Beijing, send us the species, the intended use and the claims you would like to print.</p>
+                <p>The following steps are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Do you need data sheets for your clinic? <a href="../contact-us.php" title="Contact Us">Request them here</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can competition horses use these products?</span>
+                        <span>Can a supplement be given before the veterinarian arrives?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after rider and vet have compared every ingredient with the current prohibited list. We can supply the composition.</p>
+                        <p>Offer water, shelter and rest. Give nothing by mouth to an animal that is lying flat or cannot swallow.</p>
                     </div>
                 </div>
 
@@ -288,7 +288,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By its commonest cases. An animal nutrition supplements supplier in Beijing can match species and stage, one item each.</p>
+                        <p>Start with its most common cases. An animal nutrition supplements supplier in Beijing can match one item to each species and stage.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Find the cause first, often worms or blood loss. Contact us as an animal nutrition supplements exporter in Beijing for support after that.</p>
+                        <p>Find the cause first, often worms or blood loss. Contact us as an animal nutrition supplements exporter in Beijing for support products after that.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can competition horses use these products?",
+      "name": "Can a supplement be given before the veterinarian arrives?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after rider and vet have compared every ingredient with the current prohibited list. We can supply the composition."
+        "text": "Offer water, shelter and rest. Give nothing by mouth to an animal that is lying flat or cannot swallow."
       }
     },
     {
@@ -332,7 +332,7 @@
       "name": "How does a clinic choose a small range?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By its commonest cases. An animal nutrition supplements supplier in Beijing can match species and stage, one item each."
+        "text": "Start with its most common cases. An animal nutrition supplements supplier in Beijing can match one item to each species and stage."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Is iron useful for a pale animal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Find the cause first, often worms or blood loss. Contact us as an animal nutrition supplements exporter in Beijing for support after that."
+        "text": "Find the cause first, often worms or blood loss. Contact us as an animal nutrition supplements exporter in Beijing for support products after that."
       }
     }
   ]

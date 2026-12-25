@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Karaj | Varah Healthcare";
-  $description = "Calcium liquid from India for Karaj dairies, vets, layer farms, distributors and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Karaj dairies, vets, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Karaj,Calcium Liquid supplier in Karaj,Calcium Liquid exporter in Karaj,Third party manufacturing of calcium liquid in Karaj,Private label calcium liquid in Karaj";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Karaj</h1>
-                    <p class="vpro-product-subtitle">At the Checkpoint the Policeman Asks for Your Snow Chains</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Cows at Risk Around Calving</p>
 
                     <div class="vpro-product-features">
-                        <p>Above the last petrol station it's snowing. He bends down to the window and wants to see them, not hear about them. Chains in the boot, on the way up put on, on the way down taken off again. Whoever drives through town with them on wrecks both road and tyres. For dairies, vets, layer farms, distributors and importers that need a calcium liquid manufacturer in Karaj, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Older, high-yielding cows can run short of blood calcium within hours of calving, when milk production starts suddenly. A well-planned dry cow ration reduces the danger, while oral calcium is kept for chosen animals. For dairies, vets, layer farms, distributors and importers that need a calcium liquid manufacturer in Karaj, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For fresh cows a vet considers at risk</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> On at the snow line, off at the bottom</li>
+                            <li><i class="fas fa-check"></i> Packed from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Checkpoint</h2>
-                    <p class="vpro-science-desc">Window down.</p>
+                    <h2 class="vpro-science-title">Deciding Which Cows Receive It</h2>
+                    <p class="vpro-science-desc">Not every fresh cow needs oral calcium.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>In the Boot</h3>
-                                <p>Bottle ready, label read.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Third calving or later, high yield, excess fat or milk fever last time.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>On the Pass</h3>
-                                <p>Calving. Put them on.</p>
+                                <h3>Suitable Moment</h3>
+                                <p>She stands, is alert and swallows normally.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>In the Valley</h3>
-                                <p>Take them off. Really.</p>
+                                <h3>Not Suitable</h3>
+                                <p>A cow that lies down, is cold or cannot swallow needs a vet.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Show,<br>Fit, Remove</h2>
+      <h2>Work Safely<br>at Calving</h2>
       <p>
-        With gloves.
+        Agree on the routine with your vet.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Show</h3>
+        <h3>Step 1: Select</h3>
         <p>
-          Is the cow on the list?
+          Mark cows at risk on the calving list during the dry period.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fit</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          By label, if she stands.
+          Pour slowly at the side of the mouth, with the head level.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Remove</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          After the critical days.
+          Check appetite, ears, dung and standing during the next two days.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Chains Are Not Tyres</h2>
-                <p>A cow in her fourth lactation, giving a lot of milk, drives across a pass at calving. The demand for calcium rises within hours, and she can skid. A calcium liquid manufacturer in Karaj's market has chains for this stretch. They're no replacement for good tyres, and the tyres are the ration of the dry weeks.</p>
-                <p>Farms that adjust the minerals for the last three weeks and measure urine pH see it before the snow begins. If your dry cows are eating alfalfa freely, that's the first thing to talk about, with the nutritionist, not with us.</p>
-                <p>For cows on their feet that swallow well, the liquid's given at the cheek, slowly, in the amount and at the times on the label. If a cow can't get up, is cold and dull, call the vet at once, keep her on her chest, and don't pour anything into her.</p>
-                <p>Whether a routine for all older cows pays off is shown by blood samples from a dozen of them, taken a day after calving. Without those it's a belief.</p>
-                <p>Layers: check age, light, heat, disease and coarse limestone if shells are thin. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Put the chains on, against the clock. Get a real pair from the car and a wheel, and lay both in front of the calving pen. Two people kneel down and fit them, for the first time in years, and the rest count aloud. It takes fourteen minutes, one of them's bleeding a little at the thumb, and the chain's on the wrong way round. Good that it wasn't snowing. And now the same with the bottle. Where is it? Who has read the label, not at some time, but today? What's the dose, when's the second one, and what do you hold her head with? Eleven minutes. Do it again. On the third attempt you're at three, and nobody has to ask anything any more. Then the sign goes up on the pen: chains compulsory for number 48, 112 and 230. The others may drive without, they've got good tyres, and are looked at on the way past. On the second or third day, when she's eating and chewing the cud, someone has to say the word off, and write it down with the time. That's harder than putting them on. In the valley you do see cars like that, tack-tack-tack, on dry asphalt, with a driver who feels safe. He isn't. He's just loud. At the end of the winter count how many chains you needed and how many of the cows skidded all the same, and take that to the nutritionist. Perhaps next year you'll need new tyres. The policeman's nodding. Drive on.</p>
-                <p>In the valley <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> take over, for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Is the calcium liquid in the boot? And will it come off again?</p>
+                <h2>Calcium Management in Housed Dairy Herds</h2>
+                <p>Milk fever is the visible form of a wider problem. Many more cows have low blood calcium without falling down, and they eat less and are more likely to retain the placenta. A calcium liquid manufacturer in Karaj's market should discuss both forms with the herd's veterinarian. The number of bottles needed depends on the age of the herd and on how the last weeks before calving are managed.</p>
+                <p>Alfalfa is a valued forage in this region, but large amounts can be a poor choice for close-up dry cows. It usually supplies plenty of calcium and potassium, which makes it harder for the cow to adjust. A separate ration for the final three weeks is a better start. Where anionic salts are used, a nutritionist checks urine pH every week.</p>
+                <p>Blood samples can show whether the current routine works. Ask the veterinarian to test a group of cows at the same time after calving and compare the results after a change. This is more reliable than counting only the cows that go down, because hidden cases are missed.</p>
+                <p>Oral liquids must be given with care. Raise the head only slightly, let the cow swallow and stop if she coughs. Fluid in the lungs causes severe pneumonia. A cow that cannot rise should be propped on her chest, kept from cold ground and seen by a vet without delay.</p>
+                <p>Layer farms use calcium for a different purpose. Thin shells may come from hen age, heat, disease, poor lighting or fine limestone that passes through too quickly. Correct these points first. A liquid can then be used for a short time if the label names laying hens and gives a quantity.</p>
+                <p>The two products differ in strength. Per 100 ml, Calcium Gold contains 6000 mg calcium and Calcium Xtrapower 3000 mg. Each formula also lists vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer should review the herbs and the wording, and stores must protect bottles from freezing.</p>
+                <p>Dry cow and lactation feeding are covered in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while egg farms can compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. In a herd with a sound close-up ration, calcium liquid is a limited aid for cows chosen by age, history and behaviour.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Karaj</h2>
-                <p>A calcium liquid supplier in Karaj should hear the number of calvings per month, the share from the third calf on, test results and pack size.</p>
-                <p>Distributors can tell customers about dry cow feeding as well. Calcium liquid sales that rise each year are no good sign.</p>
-                <p>Protect it from frost and from summer heat.</p>
-                <p>In the valley:</p>
+                <p>Tell us the herd size, share of older cows, milk fever cases and present dry cow feed. A calcium liquid supplier in Karaj can use this to discuss strength and pack size with your vet.</p>
+                <p>Large dairies may choose 5 to 20 litre packs, while clinics often prefer smaller bottles. Calcium liquid from a large pack should be measured into a clean drenching bottle for each cow.</p>
+                <p>Write the opening date on every container and close it after use.</p>
+                <p>Products for the same period:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Distributors may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their brand</a>.</p>
+                <p>Veterinary groups can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Karaj</h2>
-                <p>Buyer: law, sanctions, bank, freight. Importer: herbs, vitamins, halal needs, label. If you need a calcium liquid exporter in Karaj, we talk about sizes after that.</p>
-                <p>The road goes on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How many minutes did it take? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Winter transport needs special thought for any liquid. A calcium liquid exporter in Karaj should agree on carton strength, frost protection and the month of travel after the buyer's legal and importer checks are complete.</p>
+                <p>Read about packing, tests and papers on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>How many cows will calve this season? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -290,21 +290,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give a second dose?</span>
+                        <span>Can a second dose be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only as the label or your vet says. A calcium liquid supplier in Karaj should not invent intervals.</p>
+                        <p>Only as the label or your vet directs. A calcium liquid supplier in Karaj should not suggest other intervals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is a frozen bottle still usable?</span>
+                        <span>Can a frozen bottle still be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Do not use it without checking. Contact us as a calcium liquid exporter in Karaj about storage limits.</p>
+                        <p>Do not use it until we have checked. Contact us as a calcium liquid exporter in Karaj with the batch number and storage details.</p>
                     </div>
                 </div>
             </div>
@@ -335,18 +335,18 @@
     },
     {
       "@type": "Question",
-      "name": "Can I give a second dose?",
+      "name": "Can a second dose be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only as the label or your vet says. A calcium liquid supplier in Karaj should not invent intervals."
+        "text": "Only as the label or your vet directs. A calcium liquid supplier in Karaj should not suggest other intervals."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a frozen bottle still usable?",
+      "name": "Can a frozen bottle still be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Do not use it without checking. Contact us as a calcium liquid exporter in Karaj about storage limits."
+        "text": "Do not use it until we have checked. Contact us as a calcium liquid exporter in Karaj with the batch number and storage details."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Veracruz | Varah Healthcare";
-  $description = "Calcium liquid from India for Veracruz dairies, dual-purpose ranches, layer farms and importers from Varah Healthcare: Gold and Xtrapower with D3.";
+  $description = "Calcium liquid from India for Veracruz dairies, egg farms, veterinary shops and importers: Calcium Gold and Calcium Xtrapower by Varah Healthcare.";
   $keyword = "Calcium Liquid manufacturer in Veracruz,Calcium Liquid supplier in Veracruz,Calcium Liquid exporter in Veracruz,Third party manufacturing of calcium liquid in Veracruz,Private label calcium liquid in Veracruz";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Veracruz</h1>
-                    <p class="vpro-product-subtitle">A Norther at Midnight, a Calf at One</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Dairy Cows at Risk and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>The wind comes in off the Gulf, the palms bow, a bucket sets out for Oaxaca on its own and the best cow on the ranch decides that this is the moment. For dairies, ranches, layer farms and importers that need a calcium liquid manufacturer in Veracruz, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Most dual-purpose cows in Veracruz calve on pasture without a calcium problem. The risk is greater in older, high-yielding dairy cows, and laying hens also need steady calcium during hot weather. For dairies, egg farms, veterinary shops and importers that need a calcium liquid manufacturer in Veracruz, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For the heavy milkers a vet has pointed out</li>
-                            <li><i class="fas fa-check"></i> For layers, as far as the label goes</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in 100 ml</li>
-                            <li><i class="fas fa-check"></i> For a dry shelf that the wind cannot reach</li>
+                            <li><i class="fas fa-check"></i> For dairy cows identified as at risk by a vet</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
+                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium in each 100 ml</li>
+                            <li><i class="fas fa-check"></i> Containers from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Tie Down Before the Wind</h2>
-                    <p class="vpro-science-desc">Sailors and ranchers agree.</p>
+                    <h2 class="vpro-science-title">Judging the Cow After Calving</h2>
+                    <p class="vpro-science-desc">Her behaviour decides the next step.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Roof</h3>
-                                <p>This afternoon, not tonight.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>Oral support may be given if she is on the risk list and swallows normally.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The List</h3>
-                                <p>Which cows are due, which at risk.</p>
+                                <h3>Unsteady or Cold</h3>
+                                <p>Call a veterinarian early, before she goes down.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Telephone</h3>
-                                <p>Charged, with the vet's number.</p>
+                                <h3>Lying and Dull</h3>
+                                <p>Give nothing by mouth and keep her propped on her breastbone.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Shelter,<br>See, Settle</h2>
+      <h2>Preparing for<br>the Calving Season</h2>
       <p>
-        The calf will not wait for the weather.
+        Arrange this before bad weather arrives.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Shelter</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Out of the wind and off the wet.
+          Mark older cows, high producers and those with earlier milk fever.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: See</h3>
+        <h3>Step 2: Shelter</h3>
         <p>
-          Is she up, warm and bright?
+          Provide dry, clean ground protected from wind and heavy rain.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Settle</h3>
+        <h3>Step 3: Contact</h3>
         <p>
-          By plan if so. By vet if not.
+          Display the veterinarian's number beside the calving area.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Calving Care on the Gulf Coast</h2>
-                <p>Most crossbred cows here calve in the pasture without asking for anyone's opinion, and give enough milk for one calf and one family. They seldom run short of calcium. The specialist dairy cow with a full udder is another case. A calcium liquid manufacturer in Veracruz's market must make that distinction, even though it sells fewer bottles. Let the vet name the cows at risk by milk, age and past trouble.</p>
-                <p>For a named cow who's standing, alert and swallowing well, the labelled product can be given as planned. If she's down, cold, trembling or bent round to her flank, give nothing by mouth. Bring her on to her breastbone, block the wind with bales and call. A cow who drools or can't swallow must not be handled at the mouth at all, as rabies is possible.</p>
-                <p>Feeding in the last weeks before calving does more than any night-time heroics. Tropical grass on its own might be short of phosphorus and other nutrients. Ask an adviser to look at grass, concentrate and minerals together, and to do it while the weather's still nice.</p>
-                <p>Our range holds two strengths. In 100 ml, Calcium Gold carries 6000 mg and Calcium Xtrapower 3000 mg. On a ranch with one lamp and four helpers it's wise to keep only the one that has been agreed.</p>
-                <p>Layer farms on the hot coast should first look at intake, coarse limestone, age and drinking-water temperature. A labelled liquid can be given for a set time afterwards. Rinse the lines well, since sugar and herbs attract everything that crawls.</p>
-                <p>Name the storm. Meteorologists do it, so give a name to every calving that takes place in bad weather and keep a log on the door of the shed. Norther Lupita, November: wind sixty, calf at one ten, cow up in twenty minutes, roof lost one sheet, bottle not needed. Norther Filemón, January: lamp empty, list left in the house, vet reached at the third attempt, cow treated in time, just. Afterwards write beneath each a single line starting with next time. Next time lamp filled on the first of the month. Next time list on the shed door. After two winters the log is worth more than any manual, because it was written by your own roof. Read it aloud each October over a pot of coffee, with the shutters closed. Everyone will remember Filemón and shudder. Then someone will get up without a word and go to look at the lamp.</p>
-                <p>Later pages are <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for pasture, with shells at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Put the calcium liquid away, bring in the calf and go looking for the bucket. Try Oaxaca.</p>
+                <h2>Calcium Support at Calving and in Lay</h2>
+                <p>Calcium demand rises sharply when a cow starts to produce colostrum and milk. A calcium liquid manufacturer in Veracruz's market should make clear that the danger is not equal for all cows. Specialised dairy animals in their third or later lactation need the closest watch. A crossbred cow giving milk mainly for one calf seldom needs routine drenching.</p>
+                <p>Feeding before calving has a stronger influence than any bottle. During the last three weeks, cows benefit from suitable forage, enough magnesium and a controlled supply of calcium and potassium. Heavily manured or fertilised grass can be high in potassium. Ask a nutritionist to review the close-up ration, particularly where concentrates or by-products are fed.</p>
+                <p>Give an oral product only to a cow that stands, is alert and swallows well. Hold the head level, pour slowly and allow her to swallow between small amounts. Liquid that enters the lungs can cause fatal pneumonia. The label states the dose and the time between doses, and the veterinarian may adjust the plan for an individual cow.</p>
+                <p>A cow that cannot rise, has cold ears or holds her neck in a bend needs emergency treatment. Keep her upright on her chest, shade or cover her and wait for the veterinarian. Drooling or difficulty in swallowing raises a further concern in Veracruz, because bovine rabies is present. Avoid all contact with the mouth of such an animal.</p>
+                <p>Laying hens draw on calcium every night to build the shell. Coarse limestone, sufficient feed intake and cool drinking water are the basis. In hot months, birds eat less and shells become thinner. A liquid listed for hens can be used for a short, planned period, and drinking lines should be rinsed afterwards so that residues do not collect.</p>
+                <p>The two products differ in strength. Each 100 ml of Calcium Gold supplies 6000 mg calcium, and the same volume of Calcium Xtrapower supplies 3000 mg. Both contain phosphorus, vitamin D3 and B12, together with the herbs Shatavari and Jivanti. Stock the version agreed with your veterinarian, since keeping both on one shelf invites confusion over the dose.</p>
+                <p>For the weeks around calving, read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> together with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Egg producers will find other shell and liver items under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A calcium liquid gives its best value when a few selected animals receive it at the correct moment.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Veracruz</h2>
-                <p>Tell us how many cows are kept mainly for milk and how many raise their calf. A calcium liquid supplier in Veracruz would plan for the first group, and leave the second largely in peace.</p>
-                <p>Remote ranches should have the agreed bottle before the northers begin. Calcium liquid ordered during a storm arrives with the sunshine.</p>
-                <p>Shops need to ask one thing before selling: is she standing? The answer decides if you sell or telephone.</p>
-                <p>When the wind drops:</p>
+                <p>Tell us how many specialised dairy cows and how many dual-purpose cows you keep. A calcium liquid supplier in Veracruz should base the quantity on the first group and on past cases.</p>
+                <p>Farms with difficult roads can hold a small reserve before the season of north winds. Calcium liquid should be kept upright, closed and away from strong sunlight.</p>
+                <p>Shop staff should ask whether the cow is standing before they sell a bottle.</p>
+                <p>Items often planned with calcium:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows starting their milk.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily minerals on pasture.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For laying hens.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Dairy suppliers can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium pack in their name</a>.</p>
+                <p>Dairy suppliers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium products under their label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Veracruz</h2>
-                <p>Your importer should verify species, herbs, claims and Spanish directions for each strength. If you need a calcium liquid exporter in Veracruz, state number of dairy cows, hens and preferred pack.</p>
-                <p>Shipping papers and more are at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What was your worst storm called? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids need secure caps, leak checks and cartons that can bear stacking. Companies that need a calcium liquid exporter in Veracruz should settle these points with us and let the importer review the herbal ingredients, species and Spanish directions.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for documents and packing.</p>
+                <p>For strengths, sizes and label data, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

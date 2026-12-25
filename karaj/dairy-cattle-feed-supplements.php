@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Karaj | Varah";
-  $description = "Dairy cattle feed supplements from India for Karaj dairy farms, nutritionists, vets and importers from Varah Healthcare: energy, calcium and udder care.";
+  $description = "Dairy cattle feed supplements from India for Karaj dairy farms, vets and importers. Varah Healthcare offers energy, calcium, udder and breeding support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Karaj,Dairy Cattle Feed Supplements supplier in Karaj,Dairy Cattle Feed Supplements exporter in Karaj,Third party manufacturing of dairy cattle feed supplements in Karaj,Private label dairy cattle feed supplements in Karaj";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Karaj</h1>
-                    <p class="vpro-product-subtitle">Behind the High Arch of the Dam, April Is Being Saved for August</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Housed High-Yielding Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>In spring the meltwater comes roaring down from the mountains. The great concrete arch above the city takes it in, says nothing, and lets it out again in portions, when the plain is thirsty. For dairy farms, nutritionists, vets and importers that need a dairy cattle feed supplements manufacturer in Karaj, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Many dairies on the plains around Karaj, Tehran and Qazvin keep Holstein cows indoors or in open yards on maize silage, alfalfa and concentrate. Yields can be high, and the weeks after calving decide how well the lactation goes. For dairy farms, nutritionists, vets and importers that need a dairy cattle feed supplements manufacturer in Karaj, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For housed high-yielding herds and family dairies</li>
                             <li><i class="fas fa-check"></i> For maize silage, alfalfa, straw and concentrate</li>
                             <li><i class="fas fa-check"></i> For calving, peak milk, breeding and drying off</li>
-                            <li><i class="fas fa-check"></i> Store, regulate, release</li>
+                            <li><i class="fas fa-check"></i> Composition supplied for ration software</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Dam Wall</h2>
-                    <p class="vpro-science-desc">Do not lean over.</p>
+                    <h2 class="vpro-science-title">Three Figures That Guide Dairy Decisions</h2>
+                    <p class="vpro-science-desc">Collect these before comparing products.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Inflow</h3>
-                                <p>What she eats in a day.</p>
+                                <h3>Dry Matter Intake</h3>
+                                <p>Fresh cows should eat a little more each day. A flat line needs attention.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lake</h3>
-                                <p>Body reserves. Not endless.</p>
+                                <h3>Body Condition</h3>
+                                <p>Score cows at drying off, at calving and about six weeks later.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Outlet</h3>
-                                <p>Milk. It runs first.</p>
+                                <h3>Blood Ketones</h3>
+                                <p>Testing a group of fresh cows shows whether energy shortage is common.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill,<br>Hold, Release</h2>
+      <h2>From Dry Cow<br>to Peak Milk</h2>
       <p>
-        Read the gauge.
+        Each stage has a different aim.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill</h3>
+        <h3>Step 1: Dry Period</h3>
         <p>
-          Intake before anything else.
+          Hold body condition steady and feed a separate close-up ration.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hold</h3>
+        <h3>Step 2: First Three Weeks</h3>
         <p>
-          Keep condition steady.
+          Protect appetite with fresh feed, space and close observation.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Release</h3>
+        <h3>Step 3: Peak Milk</h3>
         <p>
-          Support peaks, briefly.
+          Balance energy, fibre and protein before adding any extra.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Inflow, Outflow, Water Level</h2>
-                <p>A fresh cow gives more than she eats. The difference comes out of the lake, meaning her back. That's normal for a few weeks, and it becomes dangerous if the water level falls too fast. A dairy cattle feed supplements manufacturer in Karaj's market can offer energy products and bypass fat for these weeks, on the nutritionist's calculation. The inflow remains the bigger lever: fresh feed, space at the bunk, pushing up at night, clean water.</p>
-                <p>Dry cows that are too fat are lakes filled to the brim, and their livers pay for it. Aim for an even condition from drying off to calving.</p>
-                <p>Good research stations and laboratories aren't far away here. Use them. Forage analysis, particle length, milk urea, a ketone test on a dozen fresh cows: with that, two people can hold a sensible conversation about additives.</p>
-                <p>Summer brings dry heat. Fans, water spray, shade, night feeding. Whoever has those in place will notice smaller effects, but real ones, from other things.</p>
-                <p>Udder health is made in the bed and at the milking parlour. Our product supports nutrition and isn't an antibiotic. Lameness and wombs belong to a routine with vet and hoof trimmer.</p>
-                <p>Build a dam. You need a long tin bath, a board to go across the middle with a hole in it at the bottom and a cork in the hole, and two buckets. On the left somebody pours water in evenly, that's eating. On the right it runs out through the hole, that's milk. Draw a line on the inside with chalk: calving. Now pull the cork out halfway, as after calving she wants to give milk, whether you like it or not. The level's sinking. Everybody watches the line. The one on the left pours faster, but his jug's too small, that's the space at the trough, there are eleven cows to eight places. Give him a bigger jug. The level's sinking more slowly. Now someone comes with a cup, pours it into the lake, and says bypass fat. Did you see how much it went up? By a finger. That can be the finger that matters, if the big jug's already there. If it isn't, it's a cup. Then try the opposite: fill the bath up to the brim before you begin, the more the better, surely? It runs over the edge as soon as anyone moves, and that's the liver. Bail it out again. Afterwards take the condition scores of ten cows, on drying off, at calving and in week six, and draw them as levels on the wall. Where they all plunge at the same point, somebody's jug is too small. The keeper of the dam up in the mountains has a book in which he writes the level every morning. He's quite a calm person.</p>
-                <p>The narrow spot at calving is under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the daily balance under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, the rumen under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements raise the level by a finger. What does your gauge say?</p>
+                <h2>Feeding Dairy Cows Through the Early Lactation Gap</h2>
+                <p>A fresh cow gives more energy in milk than she eats, and body fat covers the difference. This is normal for some weeks, but rapid weight loss leads to ketosis, poor fertility and early culling. A dairy cattle feed supplements manufacturer in Karaj's market can supply energy products and bypass fat for this period. The nutritionist has to place them in the ration, because an extra kilogram of feed eaten usually achieves more than any additive.</p>
+                <p>Intake depends on practical details. Each cow needs a place at the feed barrier, and feed should be pushed up several times during the night. Water troughs should be cleaned often. In mixed groups, first-calf heifers are pushed away by older cows, so a separate pen is worth having where numbers allow it.</p>
+                <p>Cows that are too fat when they dry off eat less after calving and carry a higher risk of fatty liver. Correct condition during late lactation, not in the dry period. Bypass fat is rarely suitable for dry cows. A steady score of around three on the five-point scale is a common target for Holsteins.</p>
+                <p>Forage analysis is easy to arrange near Karaj, where agricultural faculties and research institutes are based. Test each new silage pit for dry matter, starch and fibre. Alfalfa quality changes from cutting to cutting as well. Once these values are in the ration sheet, it becomes clear whether yeast, a buffer or protected fat is worth paying for.</p>
+                <p>Dry summer heat can be managed with shade, fans and water sprayed on the cows' backs, followed by moving air. Feeding a larger part of the ration in the evening helps too. Salt, potassium and energy may be adjusted by the nutritionist. Supplements give a smaller effect and should follow these steps.</p>
+                <p>Mastitis control depends on clean bedding, sound milking and treatment by a veterinarian after a milk test. Our udder product is a feed supplement and does not treat infection. Uterine and breeding products belong with a regular fertility visit, and lame cows need a trained hoof trimmer.</p>
+                <p>For cows close to calving, read <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Daily minerals are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and rumen products under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should earn their place through intake records, test results and a cost that the milk can cover.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to high-yielding housed herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,17 +217,17 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Karaj</h2>
-                <p>What helps a dairy cattle feed supplements supplier in Karaj: ration sheet, analysis, condition scores at three points, milk curve and the premix label.</p>
-                <p>Whatever repeats the premix goes out. Dairy cattle feed supplements have to earn their place in the calculation.</p>
-                <p>Please confirm in writing that the legal, bank and transport checks are done.</p>
-                <p>Downstream:</p>
+                <p>A ration sheet, forage analysis, milk curve and premix label tell us more than a long description. With them, a dairy cattle feed supplements supplier in Karaj can point out what is already covered.</p>
+                <p>Smaller family herds may not have a ration sheet. For them, dairy cattle feed supplements need plain directions based on cow weight, stage and the main fodder.</p>
+                <p>Keep powders closed and dry, and protect liquid products from frost.</p>
+                <p>Products for other stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the overall range.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
                 <p>Dairy groups can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs in their own name</a>.</p>
             </div>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Karaj</h2>
-                <p>The buyer's advisers check law, sanctions, bank and freight. The importer checks class and label. If you need a dairy cattle feed supplements exporter in Karaj, we start after both.</p>
-                <p>The course of the river is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How fast is the level falling? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Class, registration and Persian label are matters for the importer, while the buyer's advisers check law, bank and freight. A dairy cattle feed supplements exporter in Karaj can only plan production after both answers are written down.</p>
+                <p>Read the order of steps under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Planning for the next calving group? <a href="../contact-us.php" title="Contact Us">Send us your figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,21 +278,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which test is worth doing first?</span>
+                        <span>Which test should a dairy do first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A forage analysis and a ketone check on fresh cows. A dairy cattle feed supplements supplier in Karaj can then respond to figures.</p>
+                        <p>A forage analysis and a ketone check on fresh cows. A dairy cattle feed supplements supplier in Karaj can then respond to real figures.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you give guarantees on milk yield?</span>
+                        <span>Do you guarantee more milk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Contact us as a dairy cattle feed supplements exporter in Karaj for composition and use, and test it in your own herd.</p>
+                        <p>No. Ask us as a dairy cattle feed supplements exporter in Karaj for composition and directions, then compare results in your own herd.</p>
                     </div>
                 </div>
             </div>
@@ -323,18 +323,18 @@
     },
     {
       "@type": "Question",
-      "name": "Which test is worth doing first?",
+      "name": "Which test should a dairy do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A forage analysis and a ketone check on fresh cows. A dairy cattle feed supplements supplier in Karaj can then respond to figures."
+        "text": "A forage analysis and a ketone check on fresh cows. A dairy cattle feed supplements supplier in Karaj can then respond to real figures."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you give guarantees on milk yield?",
+      "name": "Do you guarantee more milk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Contact us as a dairy cattle feed supplements exporter in Karaj for composition and use, and test it in your own herd."
+        "text": "No. Ask us as a dairy cattle feed supplements exporter in Karaj for composition and directions, then compare results in your own herd."
       }
     }
   ]

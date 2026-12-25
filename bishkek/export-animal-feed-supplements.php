@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Bishkek</h1>
-                    <p class="vpro-product-subtitle">Manas Has Half a Million Lines. Your Invoice Needs Twelve.</p>
+                    <p class="vpro-product-subtitle">Formula Data, Strong Packing and Batch Records for a Landlocked Destination</p>
 
                     <div class="vpro-product-features">
-                        <p>A good manaschi can recite through the night, with closed eyes, without losing the thread or a single horse. Customs, however, prefers it short, in writing and with a stamp. For companies that need an export animal feed manufacturer in Bishkek, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Goods for Bishkek travel a long way overland and pass several handling points before they reach the store. Careful documents and solid packing matter as much as the formula. For companies that need an export animal feed manufacturer in Bishkek, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed labels, tested batches and sealed packs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers with permits and storage of their own</li>
-                            <li><i class="fas fa-check"></i> Landlocked: sea, rail and road combined by a forwarder</li>
-                            <li><i class="fas fa-check"></i> National and Eurasian Economic Union rules checked</li>
-                            <li><i class="fas fa-check"></i> Frost and transhipment considered in the packing</li>
+                            <li><i class="fas fa-check"></i> For importers with their own permits and storage</li>
+                            <li><i class="fas fa-check"></i> Landlocked delivery planned by a qualified forwarder</li>
+                            <li><i class="fas fa-check"></i> National and Eurasian Economic Union rules reviewed first</li>
+                            <li><i class="fas fa-check"></i> Packing suited to repeated handling and cold weather</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">An Epic in Brief</h2>
-                    <p class="vpro-science-desc">The hero is a pallet.</p>
+                    <h2 class="vpro-science-title">Points to Settle Before Production</h2>
+                    <p class="vpro-science-desc">Late changes are expensive on a long route.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Birth</h3>
-                                <p>Approved formula, correct label.</p>
+                                <h3>Permission</h3>
+                                <p>Written confirmation of product class, registration and import documents.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Journey</h3>
-                                <p>Ship, port, rail, pass, snow.</p>
+                                <h3>Label</h3>
+                                <p>Approved wording, languages, species, dose, batch and dates.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Homecoming</h3>
-                                <p>Inspected, dry, complete.</p>
+                                <h3>Route</h3>
+                                <p>Forwarder, transit papers, insurance and the final receiving address.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Recite,<br>Check, Depart</h2>
+      <h2>An Export Order<br>in Three Stages</h2>
       <p>
-        Without improvised verses.
+        Work on the next stage starts when the last is complete.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Recite</h3>
+        <h3>Step 1: Review</h3>
         <p>
-          The same data on each paper.
+          The importer checks composition and rules.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Check</h3>
+        <h3>Step 2: Approve</h3>
         <p>
-          Law, bank, insurer, route.
+          Both sides sign off the sample, artwork and quotation.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Depart</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Before the pass closes.
+          Tested goods are packed, coded and handed over with their papers.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Long Way Told Briefly</h2>
-                <p>There's no sea here, the nearest one being so far away that it's rather a legend. An export animal feed manufacturer in Bishkek's trade network has to plan with several vehicles, several borders and one season that doesn't negotiate. A forwarder who knows the region compares routes, transit papers, insurance and costs. They also check which routes are lawful and insurable at present. We don't suggest any ourselves, and don't support detours.</p>
-                <p>The importer clears up registration and veterinary documents, limits, languages on the label and proof of quality under national rules and those of the Union. Lists of establishments may play a role. We provide data and answer queries, but can't promise any authority's decision.</p>
-                <p>Goods get reloaded several times. That calls for solid cartons, strapped pallets, corner protection and markings on all four sides. Liquids travel between spring and autumn, or heated.</p>
-                <p>Weights, names and codes in the papers have to agree right down to the last letter, including the transliteration. Cyrillic, Latin, three spellings, one product: fix the version at the start.</p>
-                <p>Reckon with customs, storage, currency and buffer time. If the sum only adds up when everything goes well, it doesn't.</p>
-                <p>Recite the delivery. In the evening, by lamplight, one person gets up and tells the entire journey of the pallet out loud from memory, from the gate of the plant to the shelf in the shop, without looking at any papers. The others listen with the documents on their laps, and whenever the narrator says something that's not there they knock on the table. Then the lorry took the goods to the port. Knock. Which lorry, who's paying for it? The narrator hesitates. Then they crossed the border with certificate number, um. Knock, knock. It's a long night. It turns out nobody knows who receives the goods at the last station if it's a Sunday. That isn't a detail, it's a verse that's missing! Write it. The second evening it goes better, and by the third the narrator gets as far as the shelf without any knocking, in eleven minutes, and somebody pours tea. Keep that text as your plan. The great epics came about in precisely this way, and they too contain an astonishing amount of horse transport. But there, admittedly, nobody ever asked for the net weight.</p>
-                <p>Wholesalers often begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, dairies with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and sheep suppliers with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Take one export animal feed product through all the verses. When the hero's home the next one can be born.</p>
+                <h2>Preparing a Shipment for Kyrgyzstan</h2>
+                <p>Landlocked trade depends on planning. An export animal feed manufacturer in Bishkek's trade network has to prepare goods for several vehicles, borders and transfer points. The importer should appoint a forwarder who knows the region and can confirm which routes are lawful, insurable and open at that time. Varah Healthcare prepares the consignment, and does not select transit countries on the buyer's behalf.</p>
+                <p>Rules come first. The importer needs to establish whether an item is treated as a feed, a feed additive or a veterinary product, and which national and Union requirements follow. This may involve registration, a veterinary certificate, laboratory reports and proof of quality. We answer technical questions with documents, while the decision always rests with the competent authority.</p>
+                <p>Every paper should describe the product in the same way. Trade name, net weight, batch number and pack count must agree on the invoice, packing list, analysis and carton. Spelling needs special care when a Latin name is written in Cyrillic. Fix one approved version at the beginning and use it on all later orders.</p>
+                <p>Several transfers place stress on packs. Strong cartons, stretch-wrapped pallets, edge protection and marks on every side reduce damage. Moisture-proof inner packs protect powders from condensation when goods move from a cold vehicle into a warm room. Liquids require leak checks and an agreed plan for frost, because a cracked bottle can spoil a whole layer.</p>
+                <p>The delivered cost contains more than product and freight. Add insurance, transit charges, customs costs, testing, storage, currency changes and a reserve for delays. Halal evidence may be requested by some customers, and it has to be checked for each item before anything is printed. Calculate the retail price only after these points are known.</p>
+                <p>Agree in advance what happens at arrival. Name the person who receives the load, counts pallets, checks seals, photographs damage and records temperature-sensitive goods. Retain samples from each batch. If a complaint appears later, the batch number, delivery record and storage history will help both sides find the reason quickly.</p>
+                <p>Importers often begin their review with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while dairies look at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and flock suppliers at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Taking one export animal feed product through the full process first gives everyone a tested procedure for later orders.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Bishkek</h2>
-                <p>Tell an export animal feed supplier in Bishkek's trade network the importer, product, species, volume and the month by which goods must be in store. We then count backwards, generously.</p>
-                <p>Get answers in writing from bank, insurer and forwarder. Export animal feed for a landlocked country depends on them as much as on the plant.</p>
-                <p>Agree on what happens if a border's closed for a time.</p>
-                <p>First verses:</p>
+                <p>Name the importer, product, species, yearly volume and required pack. An export animal feed supplier in Bishkek's trade network can then prepare technical data that matches the review.</p>
+                <p>Request written answers from the bank, insurer and forwarder as well. Export animal feed for an inland market can be delayed by any of them, even when the goods are ready.</p>
+                <p>Decide early who pays for storage if a border closes or a document must be corrected.</p>
+                <p>Product groups to consider for export:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and horse owners.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>If the hero's to bear your name, see <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Companies with a registered brand can study <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label options</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Bishkek</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Bishkek, our verses are product, tests and batch files. The importer recites approval, border, storage and sale.</p>
-                <p>No arrival day appears in our text.</p>
-                <p>Where did it knock? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Bishkek's trade network, we are responsible for agreed goods, tests and batch papers. Import approval, clearance, tax and local sale remain with the buyer.</p>
+                <p>The written quotation gives the production schedule, without a promise about the date of arrival.</p>
+                <p>Is your document list ready? <a href="../contact-us.php" title="Contact Us">Share it with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do goods reach a landlocked city?</span>
+                        <span>How can goods reach a landlocked city?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By a combination of ship, rail and road that a forwarder plans. Insurance and transit law must be confirmed for the route.</p>
+                        <p>A forwarder normally combines sea, rail and road transport or proposes another suitable route. Transit rules, insurance and costs must be confirmed for each order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do Union rules replace national ones?</span>
+                        <span>Do Union rules remove national checks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not simply. Your importer must check how both apply to the product, papers and label.</p>
+                        <p>Do not assume so. The importer should confirm how both sets of requirements apply to the product, its label and its papers.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How should cartons be marked?</span>
+                        <span>How should export cartons be marked?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>On all sides, with code, weight and frost warning. An export animal feed supplier in Bishkek's trade network should confirm the layout first.</p>
+                        <p>Use the product code, batch, weight and storage signs on more than one side. An export animal feed supplier in Bishkek's trade network should approve the layout before printing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When is the best season for liquids?</span>
+                        <span>Can liquids travel during winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Between spring and autumn, or in heated transport. Contact us as an export animal feed exporter in Bishkek for exact limits.</p>
+                        <p>Only with suitable protection from frost. Contact us as an export animal feed exporter in Bishkek's trade network to compare dry products or a different dispatch period.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do goods reach a landlocked city?",
+      "name": "How can goods reach a landlocked city?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By a combination of ship, rail and road that a forwarder plans. Insurance and transit law must be confirmed for the route."
+        "text": "A forwarder normally combines sea, rail and road transport or proposes another suitable route. Transit rules, insurance and costs must be confirmed for each order."
       }
     },
     {
       "@type": "Question",
-      "name": "Do Union rules replace national ones?",
+      "name": "Do Union rules remove national checks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not simply. Your importer must check how both apply to the product, papers and label."
+        "text": "Do not assume so. The importer should confirm how both sets of requirements apply to the product, its label and its papers."
       }
     },
     {
       "@type": "Question",
-      "name": "How should cartons be marked?",
+      "name": "How should export cartons be marked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On all sides, with code, weight and frost warning. An export animal feed supplier in Bishkek's trade network should confirm the layout first."
+        "text": "Use the product code, batch, weight and storage signs on more than one side. An export animal feed supplier in Bishkek's trade network should approve the layout before printing."
       }
     },
     {
       "@type": "Question",
-      "name": "When is the best season for liquids?",
+      "name": "Can liquids travel during winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Between spring and autumn, or in heated transport. Contact us as an export animal feed exporter in Bishkek for exact limits."
+        "text": "Only with suitable protection from frost. Contact us as an export animal feed exporter in Bishkek's trade network to compare dry products or a different dispatch period."
       }
     }
   ]

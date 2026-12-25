@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Surabaya | Varah";
-  $description = "Dairy cattle feed supplements from India for Surabaya buyers, East Java milk cooperatives, dairies and importers from Varah Healthcare: energy, udder.";
+  $description = "Dairy cattle feed supplements from Varah Healthcare, India, for Surabaya importers and East Java milk cooperatives: energy, calcium and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Surabaya,Dairy Cattle Feed Supplements supplier in Surabaya,Dairy Cattle Feed Supplements exporter in Surabaya,Third party manufacturing of dairy cattle feed supplements in Surabaya,Private label dairy cattle feed supplements in Surabaya";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Surabaya</h1>
-                    <p class="vpro-product-subtitle">Up Where the Milk Wears a Jacket</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Smallholder and Cooperative Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>Two hours south of the harbour the air turns cool, the road starts to wriggle and men on motorbikes carry mountains of grass with a small pair of legs underneath. This is milk country. For cooperatives, dairies and importers that need a dairy cattle feed supplements manufacturer in Surabaya, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>East Java is a leading milk province of Indonesia, and most of its milk comes from small herds in the cooler uplands of Malang, Batu and Pasuruan. Cows are usually tied, hand-fed and milked for a cooperative. For cooperatives, dairies, vets and importers that need a dairy cattle feed supplements manufacturer in Surabaya, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For East Java cooperatives and their members</li>
-                            <li><i class="fas fa-check"></i> For two to five cows behind the house</li>
-                            <li><i class="fas fa-check"></i> For steep land, cut grass and tofu residue</li>
-                            <li><i class="fas fa-check"></i> Support by stage, following the records</li>
+                            <li><i class="fas fa-check"></i> For milk cooperatives and their members</li>
+                            <li><i class="fas fa-check"></i> For herds of two to five cows and for larger dairies</li>
+                            <li><i class="fas fa-check"></i> For cut grass, concentrate and tofu residue</li>
+                            <li><i class="fas fa-check"></i> Support chosen by stage of lactation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Motorbike Carries the Ration</h2>
-                    <p class="vpro-science-desc">So look at the motorbike.</p>
+                    <h2 class="vpro-science-title">Common Limits in Upland Dairy Herds</h2>
+                    <p class="vpro-science-desc">Check these points before adding a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Too Little</h3>
-                                <p>He made one trip because it rained.</p>
+                                <h3>Too Little Forage</h3>
+                                <p>Grass is carried by hand or motorbike, and the load may not cover the night.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Too Wet</h3>
-                                <p>Half the load is water.</p>
+                                <h3>Too Little Water</h3>
+                                <p>Tied cows drink only what is brought to them, which can limit milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Too Old</h3>
-                                <p>Stems like chopsticks.</p>
+                                <h3>Mixed Quality</h3>
+                                <p>Mature elephant grass and wet by-products vary from day to day.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cut,<br>Carry, Calculate</h2>
+      <h2>Improve the Ration<br>Step by Step</h2>
       <p>
-        The third weighs nothing.
+        Use the milk price slip and the feed weights together.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cut</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Young, leafy and before noon.
+          Weigh one normal day of grass, concentrate and by-products.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Carry</h3>
+        <h3>Step 2: Balance</h3>
         <p>
-          Enough for the night as well.
+          Compare the total with body weight, milk yield and stage.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Calculate</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          What is missing, for each cow.
+          Add a product only for the shortage that remains.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Milk From the Hills Behind Surabaya</h2>
-                <p>Three cows, half a hectare and a collection point at five in the morning: that is a typical enterprise here, and it is run with more discipline than many a bank. A dairy cattle feed supplements manufacturer in Surabaya's market should not arrive with advice meant for three hundred cows. One extra bucket of water at night could be the best investment of the year. Ask when the trough was last seen empty. The honest answer is every morning.</p>
-                <p>Tofu and tempeh residue, cassava waste, bran and coffee husk pass through many sheds. Each has its uses and its trap. Wet residue sours, cassava lacks protein and husks may do more for the manure heap than for milk. A cooperative that tests them once can advise a thousand families.</p>
-                <p>Milk is paid for by fat, solids and cleanliness, so a member's price slip is a nutrition report in disguise. If fat falls, look at fibre. If the count of germs rises, look at hands, cans and waiting time. Dairy cattle feed supplements come up later in this conversation, when the slip has been read aloud.</p>
-                <p>Foot-and-mouth and other diseases have shown how quickly trouble travels over hills. Follow veterinary instructions on vaccination and movement, wash boots, and do not borrow the neighbour's bull or bucket. Friendship can be shown in other ways, such as cake.</p>
-                <p>Thin cows seldom come into heat, and heat in a tied cow is easily missed at half past three in the morning. Note restlessness, mucus and a sudden drop in milk. Then call the inseminator early. Uterine products are for examined cows only.</p>
-                <p>Ride with the grass. Once a month the cooperative should place a bathroom scale at the bend where all the motorbikes slow down and weigh every load, with rider and without, for the sake of accuracy and gossip. Write weight and number of cows on a slip and send the man home. In the evening do the sum: fresh grass, less water, divided by mouths. Someone will find that his cows live on half of what he believed, and that he's been buying powders to make up for a missing second trip. Someone else will be found to be the strongest rider in the district, and will mention it at every meeting for a year. Put both slips on the notice board. No lecture on dry matter has ever drawn such a crowd, and none was delivered with one foot upon a clutch.</p>
-                <p>Round the ration off with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, prepare for birth with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and settle the rumen with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Add dairy cattle feed supplements when the second trip has been made. The jacket, by the way, is for you. She is perfectly comfortable.</p>
+                <h2>Better Feeding for East Java Milk Producers</h2>
+                <p>A family with three cows can lose more milk to an empty water bucket than to a missing additive. A dairy cattle feed supplements manufacturer in Surabaya's market should begin with such basic points. Cows need clean water in front of them day and night, and a milking cow may drink well over 60 litres in warm weather. Improving this often costs little.</p>
+                <p>Forage weight is easy to overestimate. Fresh elephant grass is mostly water, so a heavy load supplies much less dry feed than it appears to. Weigh the load on several days, estimate dry matter with help from a cooperative adviser and divide it among the cows. Cutting younger, leafy grass improves the ration before anything is bought.</p>
+                <p>Tofu residue, cassava waste, bran and coffee husk reach many sheds. Tofu residue supplies useful protein but spoils within a short time. Cassava brings energy and little protein. Coffee husk has low feeding value and should stay limited. A cooperative can have the main materials analysed once and share the result with all members.</p>
+                <p>Milk price slips contain useful feeding information. A fall in fat may point to too little fibre, sudden changes or heat. A high bacterial count points to hands, cans, udder cleaning or slow cooling. A nutrition product cannot correct a hygiene fault, and our udder product is a feed supplement that does not treat mastitis.</p>
+                <p>Heat signs are short and easily missed in tied cows. Watch for restlessness, clear mucus and a drop in milk, morning and evening, and call the inseminator in good time. Cows that fail to conceive repeatedly need an examination. Uterine and breeding supplements can be considered once the vet has explained the cause.</p>
+                <p>Foot-and-mouth disease has affected cattle in East Java in recent years. Follow the vaccination and movement advice of the veterinary service, clean boots and equipment, and do not share buckets between farms. A cow with fever, drooling or blisters must be reported at once and kept where she is.</p>
+                <p>Members can read about daily minerals on <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, about fresh cows on <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and about rumen health on <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements give their best value when forage, water and milking routine are already in order, and when one person in each household is responsible for the dose.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to cooperatives and family herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Surabaya</h2>
-                <p>Cooperatives have a treasure in their price slips. A dairy cattle feed supplements supplier in Surabaya can use three months of fat, solids and litres to see whether the matter is feed, water or washing-up.</p>
-                <p>Choose pack sizes for homes with three cows. Dairy cattle feed supplements in a giant sack are shared out in plastic bags, and the directions remain with the sack.</p>
-                <p>Train one farmer in each hamlet first. The others will copy that farmer long before they copy a poster.</p>
-                <p>More for the hill road:</p>
+                <p>Cooperatives can send three months of milk volume, fat and solids with a description of the usual ration. This allows a dairy cattle feed supplements supplier in Surabaya to suggest products by stage.</p>
+                <p>Choose packs that a small household can finish while the contents are fresh. Dairy cattle feed supplements that are repacked into plain plastic bags lose their label and directions.</p>
+                <p>Training one experienced member in each village helps others to measure correctly.</p>
+                <p>Other items for cooperative members:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily grams beside cut grass.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For older cows at calving, by plan.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen upsets and stress.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery and vitamins.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
-                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all other animals.</span></a>
+                    <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Cooperatives can also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack with their own badge</a>.</p>
+                <p>Cooperatives can also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Surabaya</h2>
-                <p>We too supply families with two or three cows and firm opinions. If you need a dairy cattle feed supplements exporter in Surabaya, send slips, rations and the importer's Indonesian checklist in one message.</p>
-                <p>Afterwards see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who is the strongest rider? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Send the ration, the milk records and the importer's list of required documents in one message. If you need a dairy cattle feed supplements exporter in Surabaya, this lets us answer feeding and import questions together.</p>
+                <p>Order preparation is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To review options for your members, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,11 +278,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can a cooperative order for all members?</span>
+                        <span>Can a cooperative order for all its members?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through an importer. A dairy cattle feed supplements supplier in Surabaya can discuss packs suited to homes with few cows.</p>
+                        <p>Yes, through an authorised importer. A dairy cattle feed supplements supplier in Surabaya can discuss packs suited to homes with few cows.</p>
                     </div>
                 </div>
 
@@ -323,10 +323,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can a cooperative order for all members?",
+      "name": "Can a cooperative order for all its members?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through an importer. A dairy cattle feed supplements supplier in Surabaya can discuss packs suited to homes with few cows."
+        "text": "Yes, through an authorised importer. A dairy cattle feed supplements supplier in Surabaya can discuss packs suited to homes with few cows."
       }
     },
     {

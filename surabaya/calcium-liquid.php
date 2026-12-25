@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Surabaya | Varah Healthcare";
-  $description = "Calcium liquid from India for Surabaya importers, East Java dairies, layer farms and cooperatives from Varah Healthcare: Gold, Xtrapower, vitamin D3.";
+  $description = "Calcium liquid from India for Surabaya importers, East Java dairies and layer farms. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Surabaya,Calcium Liquid supplier in Surabaya,Calcium Liquid exporter in Surabaya,Third party manufacturing of calcium liquid in Surabaya,Private label calcium liquid in Surabaya";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Surabaya</h1>
-                    <p class="vpro-product-subtitle">The Volcano Is Quiet Tonight. The Cow Is Not.</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Fresh Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>From the shed you can see the dark shape of the mountain with a little smoke on top, as if somebody up there were also sitting up with a relative. In the straw, meanwhile, things are moving. For dairies, layer farms, cooperatives and importers that need a calcium liquid manufacturer in Surabaya, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Smallholder dairies in the hills and large layer farms in the lowlands both ask for liquid calcium, but for different reasons. Cows need attention around calving, while hens use calcium every day for shells. For dairies, layer farms, cooperatives and importers that need a calcium liquid manufacturer in Surabaya, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For the older cow on the cooperative's risk list</li>
-                            <li><i class="fas fa-check"></i> For layer farms when the label covers hens</li>
+                            <li><i class="fas fa-check"></i> For fresh cows on a cooperative risk list</li>
+                            <li><i class="fas fa-check"></i> For layers where the label covers hens</li>
                             <li><i class="fas fa-check"></i> Calcium Gold 6000 mg, Xtrapower 3000 mg per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Home bottles and larger cans</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Levels of Alert</h2>
-                    <p class="vpro-science-desc">Borrowed from the observatory.</p>
+                    <h2 class="vpro-science-title">Three Levels of Risk After Calving</h2>
+                    <p class="vpro-science-desc">Judge the cow before reaching for a bottle.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Normal</h3>
-                                <p>Eating, chewing and rather bored.</p>
+                                <h3>Low</h3>
+                                <p>She stands, eats, chews cud and has warm ears.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Watchful</h3>
-                                <p>Calved today, third calf or later.</p>
+                                <h3>Raised</h3>
+                                <p>She has calved three or more times, milks heavily or had milk fever before.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Danger</h3>
-                                <p>Down, cold or dull. Call now.</p>
+                                <h3>Emergency</h3>
+                                <p>She is down, cold, dull or unable to swallow. Call the vet immediately.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Observe,<br>Classify, Respond</h2>
+      <h2>Check, Decide<br>and Record</h2>
       <p>
-        Never the last one first.
+        A simple routine for the first two days after calving.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Observe</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          Every two hours after birth.
+          Look at rising, ears, appetite and alertness every few hours.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Classify</h3>
+        <h3>Step 2: Decide</h3>
         <p>
-          Which level is she on?
+          Follow the plan agreed with the vet for that cow.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Respond</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Leave, support by plan, or call.
+          Write down product, amount and time after each dose.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Fresh Cows and Laying Hens in East Java</h2>
-                <p>People who live beneath a volcano know that most days nothing happens, and that is the reason they have a plan. A calcium liquid manufacturer in Surabaya's market hopes for the same attitude. List the cows most likely to have trouble: older, milky, affected before. For them the vet writes down product, amount and hour. For all the others you write down nothing and sleep in your clothes anyway.</p>
-                <p>When a cow has gone down, a bottle can kill her, because liquid ends up in the lungs of an animal that can't swallow well. Turn her onto her breastbone, pad her with straw, keep children back and ring the vet or the cooperative's emergency number. Say danger level. They'll understand.</p>
-                <p>Three-cow families tend to milk a fresh cow completely dry on the first morning out of joy. Ask your vet about taking less at first in cows at risk. Joy can be expressed by means of clean straw and an extra bucket of lukewarm water.</p>
-                <p>Of our two liquids, Calcium Gold contains 6000 mg and Calcium Xtrapower 3000 mg per 100 ml. The cooperative ought to choose one for its members and train them on that. Two strengths in the same hamlet mean that somebody will follow the neighbour's instructions with their own bottle.</p>
-                <p>Layer farms around Blitar count shells by the hundred thousand. Before dosing anything, compare limestone, phosphorus, hen age and night temperature. If a labelled liquid is used, enter start and stop dates in the house book. Large farms forget in large numbers.</p>
-                <p>Set up an observatory. Nail a wooden arrow to the shed door so that it can turn on a dial with three colours. After each check the person on duty sets it: green, yellow or red, with chalk for the time. From the kitchen window everyone can see how she is, and nobody needs to go in with a torch to disturb her for the sixth time. There's only one law. The arrow may be moved only by someone who has just touched her ears. On the first night it swings about like a compass in a storm, since the whole family is nervous. By the second calving it hardly moves, and when it does people put down their spoons. A boy of nine set it to red at two in the morning, quite rightly, and was allowed to stay home from school.</p>
-                <p>For the weeks that follow, look at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and for shells at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Return the calcium liquid to its hook and turn the arrow back to green. Someone make coffee. The mountain takes it black.</p>
+                <h2>Safe Use of Liquid Calcium in East Java</h2>
+                <p>Not every cow needs calcium by mouth after calving. A calcium liquid manufacturer in Surabaya's market should help cooperatives to select the cows most at risk. Older animals, high producers and cows with earlier milk fever belong on the list. The vet can write a product, amount and time beside each name, and the family keeps the list in the shed.</p>
+                <p>A cow that is lying down and cannot swallow properly must receive nothing by mouth. Liquid can enter her lungs and kill her. Keep her resting on her breastbone, supported with straw, shaded and calm, and call a vet at once. Calcium into the vein is a veterinary treatment that needs careful control of the heart.</p>
+                <p>Feeding before calving has more influence than one bottle afterwards. A mineral with much calcium is often unsuitable in the last weeks, and heavily fertilised grass can bring too much potassium. The ration for dry cows should be separate from that of milking cows. Ask the vet or a nutritionist to review it about three weeks before the due date.</p>
+                <p>The two strengths should not be confused. In every 100 ml, Calcium Gold has 6000 mg of calcium and Calcium Xtrapower has 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. A cooperative will find training easier if it chooses one strength for all members and prints the same directions everywhere.</p>
+                <p>Layer farms around Blitar and Kediri handle very large numbers of eggs, so a small rise in thin shells is costly. Check coarse limestone, phosphorus, vitamin D3, hen age, feed intake and night temperature first. If a liquid labelled for hens is used, set the start and finish dates and calculate the dose from actual water intake.</p>
+                <p>Dosing equipment needs attention as well. Measure how much water passes through the line each day, check the pump setting and mix only the amount that will be used. Herbs and minerals can leave a deposit in narrow pipes, so flush them afterwards. Medicines and vaccines should not share the same water without veterinary advice.</p>
+                <p>For the following weeks, compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for cows, and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks. Calcium liquid is a short, targeted support. It works beside a sound ration and does not correct a poor one.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Surabaya</h2>
-                <p>A cooperative can add up its yellow-level cows by hamlet and month. A calcium liquid supplier in Surabaya gets a proper forecast out of that, and the vet gets a route.</p>
-                <p>Store bottles with the trained neighbour, not in an office that shuts at three. Calcium liquid behind a locked door on a Sunday is a rumour.</p>
-                <p>For large layer farms send water volumes and dosing equipment along with flock age, for a can is only as accurate as its pump.</p>
-                <p>After the alert is over:</p>
+                <p>A cooperative can count its at-risk cows by month and village. A calcium liquid supplier in Surabaya can turn those figures into a sensible quantity and pack size.</p>
+                <p>Keep bottles with a trained member who can be reached on weekends and holidays. Calcium liquid locked in an office is of no use when a cow calves at night.</p>
+                <p>Layer farms should send flock age, daily water use and pump type.</p>
+                <p>Products for cows and hens after this period:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows coming into milk.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For steady daily balance.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the new calf, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For laying flocks.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Cooperatives can think about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium bottle</a>.</p>
+                <p>Cooperatives can also ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium bottle under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Surabaya</h2>
-                <p>Your importer checks species, herbs, claims, language and halal evidence for the chosen strength. If you need a calcium liquid exporter in Surabaya, send the number of cows on yellow and hens in lay.</p>
-                <p>Everything after that is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Where does the arrow point? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks target species, herbal ingredients, claims, label language and halal evidence for the chosen strength. If you need a calcium liquid exporter in Surabaya, send the expected number of cows or hens as well.</p>
+                <p>Packing for liquids is discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To choose a strength and pack, <a href="../contact-us.php" title="Contact Us">ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -294,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A vet should choose. A calcium liquid supplier in Surabaya can provide both labels, so that members are trained on one.</p>
+                        <p>A vet should choose. A calcium liquid supplier in Surabaya can provide both labels, so that all members are trained on one strength.</p>
                     </div>
                 </div>
 
@@ -338,7 +338,7 @@
       "name": "Which strength is right for a cooperative?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A vet should choose. A calcium liquid supplier in Surabaya can provide both labels, so that members are trained on one."
+        "text": "A vet should choose. A calcium liquid supplier in Surabaya can provide both labels, so that all members are trained on one strength."
       }
     },
     {

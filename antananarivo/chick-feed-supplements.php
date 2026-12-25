@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Antananarivo | Varah";
-  $description = "Chick feed supplements from India for Antananarivo households, broiler growers, hatcheries and importers from Varah Healthcare: early vitamins, care.";
+  $description = "Chick feed supplements for Antananarivo hatcheries, shops and small broiler units from Varah Healthcare, India: early vitamins and liver support.";
   $keyword = "Chick Feed Supplements manufacturer in Antananarivo,Chick Feed Supplements supplier in Antananarivo,Chick Feed Supplements exporter in Antananarivo,Third party manufacturing of chick feed supplements in Antananarivo,Private label chick feed supplements in Antananarivo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Antananarivo</h1>
-                    <p class="vpro-product-subtitle">July, a Brick House, a Box of Whispers</p>
+                    <p class="vpro-product-subtitle">Vitamin and Liver Support for Household Flocks and Small Broiler Units</p>
 
                     <div class="vpro-product-features">
-                        <p>People abroad think of beaches. In a Tana winter you can see your breath, and the box of chicks beside the charcoal stove is whispering about it. For households, growers, hatcheries and importers that need a chick feed manufacturer in Antananarivo, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Many families in and around the capital raise broilers in small brick rooms, and highland nights are cool enough to chill young chicks. Heat, starter feed and vaccination come first. For hatcheries, poultry keepers, shops and importers that need a chick feed manufacturer in Antananarivo, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For house flocks and small broiler rooms</li>
                             <li><i class="fas fa-check"></i> For cool highland nights and wet summers</li>
                             <li><i class="fas fa-check"></i> Vitamins in amounts for small numbers</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> Short courses in clean drinking water</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Translating the Whisper</h2>
-                    <p class="vpro-science-desc">It gets louder with trouble.</p>
+                    <h2 class="vpro-science-title">What Chick Behaviour Shows</h2>
+                    <p class="vpro-science-desc">Watch the group quietly for a minute before changing anything.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Soft and Scattered</h3>
-                                <p>All is well. Close the lid gently.</p>
+                                <h3>Huddled Together</h3>
+                                <p>The room is too cold or there is a draught.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Shrill</h3>
-                                <p>Cold, or someone is trapped.</p>
+                                <h3>Away From the Heater</h3>
+                                <p>The area is too warm, or fumes are building up.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>None</h3>
-                                <p>Too hot, or too late. Look now.</p>
+                                <h3>Spread Out and Eating</h3>
+                                <p>Temperature, water and feed are within reach.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Warm the Box,<br>Dip a Beak, Wait</h2>
+      <h2>The First<br>Fourteen Days</h2>
       <p>
-        Ten minutes on your knees.
+        Good routine reduces early losses.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Warm the Box</h3>
+        <h3>Step 1: Day One</h3>
         <p>
-          From one side, so they can choose.
+          Keep the room warm, offer water and check that crops fill.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dip a Beak</h3>
+        <h3>Step 2: Week One</h3>
         <p>
-          The others learn by watching.
+          Keep litter dry, clean drinkers and lower the heat slowly.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Wait</h3>
+        <h3>Step 3: Week Two</h3>
         <p>
-          Do not keep picking them up.
+          Give more space and follow the vaccination plan.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Starting Chicks in Highland Homes</h2>
-                <p>Raising fifty broilers in a spare room is a common way of earning something in this city. A chick feed manufacturer in Antananarivo's market should know that room: brick, cool, one small window, charcoal. Heat must come before the chicks, and fresh air must come in spite of the cold. Charcoal gas has no smell and kills people as well, so keep an opening high in the wall, and never sleep beside the stove.</p>
-                <p>Newcastle disease is the great thief of household flocks. Vaccinate as your vet or village vaccinator advises, and keep new birds apart. Vitamins are not vaccines. If the vaccine's given in water or in the eye, ask before adding anything on that day.</p>
-                <p>Good starter feed is dear, and thrifty people stretch it with rice bran. For the first two weeks please don't. A chick has a stomach like a pea, and it's no use filling it with husks. Later you can save on bran with fewer regrets.</p>
-                <p>Mix chick feed vitamins for the number of birds you've got and not for the number on the bag. A litre bottle, a marked spoon and clean lukewarm water are all the laboratory you need. Pour away what is left at night.</p>
-                <p>Damp litter in the rainy months breeds coccidia. Turn it, take out wet patches and lift the drinker onto a brick. Bloody droppings mean a vet or pharmacy the same day, with a bird to show.</p>
-                <p>Listen at the lid. Every evening at eight the whole family puts one ear to the box, and no one's allowed to look. Each says what they hear, and for how many hours the heat will last, and writes down a guess. Only then is the lid lifted. Mother said cold by the door: true, four are huddled there. Little Hery said someone's thirsty: the drinker's tipped over. Father said that all was well, and was asked to listen more carefully tomorrow. After a week you'll know the sounds as you know your neighbours' footsteps. That comes in useful at two in the morning, when you wake up in the dark and don't know why. It is the whisper that has changed. One gets up, puts a brick from the stove, wrapped in a cloth, against the cold side, and waits until it sounds like rain again. On such nights chicks are saved, by ear, with a brick, and nobody will ever read about it in a journal.</p>
-                <p>When feathers come in, go on to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and for broilers <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Let chick feed vitamins end with their period. The box is too small now anyway. They've stopped whispering, and begun to argue.</p>
+                <h2>Raising Chicks Safely in Small Rooms</h2>
+                <p>A room for fifty broilers has to be prepared before the birds arrive. A chick feed manufacturer in Antananarivo's market should advise heating the floor and litter for several hours and measuring temperature at chick height. About 32 to 33 degrees is a usual starting point. It is then lowered step by step, guided by the behaviour of the birds.</p>
+                <p>Charcoal heaters are common and carry a serious danger. They release carbon monoxide, a gas without smell that can kill chicks and people. Fresh air must enter all the time, even on cold nights, and nobody should sleep in the room. A safer heat source is preferable wherever the household can afford one.</p>
+                <p>Newcastle disease causes heavy losses in village and town flocks. Vaccination should follow the plan of a veterinarian or trained vaccinator. Keep new birds apart and clean hands and shoes between groups. If a vaccine is given in water, ask how long vitamins or disinfectants must be left out of the drinkers.</p>
+                <p>Starter feed is expensive, and some keepers dilute it with rice bran. This lowers energy and protein exactly when chicks grow fastest. Use complete starter during the first weeks. Savings can be considered later with a balanced recipe from an adviser. Vitamins cannot correct a diet that is short of protein.</p>
+                <p>Water-soluble vitamins may be offered for a few days after transport, a change of feed or another stressful event. Calculate the amount from the litres the birds drink and prepare a fresh solution daily. Discard what is left, wash the drinker and return to plain water when the labelled course ends.</p>
+                <p>Wet litter during the rainy season favours coccidiosis. Raise drinkers to the correct height, remove damp patches and avoid crowding. Blood in the droppings, high losses or breathing problems require veterinary advice on the same day. Liver and kidney support may be useful afterwards if the veterinarian agrees.</p>
+                <p>Older birds are covered by <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, and the amino acid liquid for poultry appears under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins are a small addition to warmth, clean water, fresh air and proper starter. They give little benefit where those basics are missing.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Antananarivo</h2>
-                <p>Shops might tell a chick feed supplier in Antananarivo how many customers buy twenty, fifty or two hundred chicks at a time. This decides if a sachet is right or a waste.</p>
-                <p>Hatcheries can hand over a small sheet: heat, water, starter, vaccines and only then vitamins. Chick feed supplements sold with that order in mind are used as intended.</p>
-                <p>Stock up before the holidays, when half the capital is raising chickens in the spare room.</p>
-                <p>When the lid stays off:</p>
+                <p>Let us know the number of chicks per batch, how often new batches arrive and the type of drinker. A chick feed supplier in Antananarivo can then suggest a pack that is used up while fresh.</p>
+                <p>Hatcheries can hand out one page on heat, water, starter and vaccines with each box. Chick feed vitamins are used more accurately when these instructions are already understood.</p>
+                <p>Order ahead of the end-of-year holidays, when demand for broilers rises.</p>
+                <p>Products for growing birds:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growers, broilers and hens.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For hens in lay, by label.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle and goats, not chicks.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For ruminants.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                 </div>
-                <p>Hatcheries could plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small sachet with their name</a>.</p>
+                <p>Hatcheries can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">vitamin packs with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Antananarivo</h2>
-                <p>Small packs still need complete approval, language and codes. If you want a chick feed exporter in Antananarivo, tell your importer the flock sizes you are aiming at.</p>
-                <p>You'll see the stages at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>What did you hear at eight? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Small packs need the same composition check and approved label as large ones. If you need a chick feed exporter in Antananarivo, tell us which languages and pack weight your importer has in mind.</p>
+                <p>Further information is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>For dosing and pack information, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can starter be mixed with rice bran?</span>
+                        <span>Can starter feed be mixed with rice bran?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not in the first weeks. Chicks need concentrated feed. Ask an adviser about later, balanced savings.</p>
+                        <p>Not in the first weeks, because chicks need concentrated feed. Ask an adviser about a balanced recipe for older birds.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I dose fifty chicks?</span>
+                        <span>How is the dose worked out for fifty chicks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By litres they drink per day. A chick feed supplier in Antananarivo can help you convert the label to small volumes.</p>
+                        <p>From the litres they drink each day. A chick feed supplier in Antananarivo can help convert the label to small volumes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do vitamins protect from Newcastle?</span>
+                        <span>Do vitamins protect chicks from Newcastle disease?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Only vaccination helps. Contact us as a chick feed exporter in Antananarivo for nutritional support, not disease prevention.</p>
+                        <p>No. Protection depends on vaccination. Contact us as a chick feed exporter in Antananarivo for nutritional support only.</p>
                     </div>
                 </div>
             </div>
@@ -321,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "Can starter be mixed with rice bran?",
+      "name": "Can starter feed be mixed with rice bran?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not in the first weeks. Chicks need concentrated feed. Ask an adviser about later, balanced savings."
+        "text": "Not in the first weeks, because chicks need concentrated feed. Ask an adviser about a balanced recipe for older birds."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I dose fifty chicks?",
+      "name": "How is the dose worked out for fifty chicks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By litres they drink per day. A chick feed supplier in Antananarivo can help you convert the label to small volumes."
+        "text": "From the litres they drink each day. A chick feed supplier in Antananarivo can help convert the label to small volumes."
       }
     },
     {
       "@type": "Question",
-      "name": "Do vitamins protect from Newcastle?",
+      "name": "Do vitamins protect chicks from Newcastle disease?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Only vaccination helps. Contact us as a chick feed exporter in Antananarivo for nutritional support, not disease prevention."
+        "text": "No. Protection depends on vaccination. Contact us as a chick feed exporter in Antananarivo for nutritional support only."
       }
     }
   ]

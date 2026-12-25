@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Athens | Varah Healthcare";
-  $description = "Calcium liquid from India for Athens dairies, vets, goat farms, layer houses and importers from Varah Healthcare: Calcium Gold, Xtrapower, vitamin D3.";
+  $description = "Calcium liquid from India for Athens dairies, vets, egg farms and importers. Varah Healthcare offers Calcium Gold and Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Athens,Calcium Liquid supplier in Athens,Calcium Liquid exporter in Athens,Third party manufacturing of calcium liquid in Athens,Private label calcium liquid in Athens";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,10 +74,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Athens</h1>
-                    <p class="vpro-product-subtitle">Even Zeus Was Raised by a Goat</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Cows Around Calving and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>On a Cretan mountain, so the story goes, a goat fed an infant god, and one of her horns became the horn of plenty. Nobody mentions her calcium balance, which must have been remarkable. For dairies, vets, goat farms, layer houses and importers that need a calcium liquid manufacturer in Athens, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A dairy cow needs much more calcium on the day she calves than on the day before. Older and high-yielding cows adjust slowly, and laying hens face a smaller version of the same demand almost every night. For dairies, vets, egg farms and importers that need a calcium liquid manufacturer in Athens, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dairy cows considered at risk by a vet</li>
                             <li><i class="fas fa-check"></i> For goats or layers only where the label allows</li>
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Plenty Has a Price</h2>
-                    <p class="vpro-science-desc">Somebody pays it in calcium.</p>
+                    <h2 class="vpro-science-title">Calcium Demand by Animal</h2>
+                    <p class="vpro-science-desc">The situation decides whether a liquid is useful.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Milk Rushes In</h3>
-                                <p>Demand jumps within hours.</p>
+                                <h3>Cows at Calving</h3>
+                                <p>Milk production starts suddenly, and bones release calcium with some delay.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Bones Respond</h3>
-                                <p>Slower with age.</p>
+                                <h3>Does and Ewes</h3>
+                                <p>Low calcium can appear before or after birth and may resemble an energy shortage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Legs Decide</h3>
-                                <p>Watch them before she sits down.</p>
+                                <h3>Laying Hens</h3>
+                                <p>Shell formation runs mainly overnight, so coarse calcium in the evening helps.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Predict,<br>Prepare, Attend</h2>
+      <h2>Select, Give<br>and Observe</h2>
       <p>
-        No thunderbolts required.
+        A short written routine reduces mistakes.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Predict</h3>
+        <h3>Step 1: Select</h3>
         <p>
-          Age, yield and last year's story.
+          List older cows, high yielders and past milk fever cases.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Prepare</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Ration, bottle, vet's number.
+          Use the labelled amount only for standing cows that swallow normally.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Attend</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          From birth until she eats.
+          Check ears, gait, appetite and dung during the first two days.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Calcium for Mothers and Layers</h2>
-                <p>Plenty begins quite suddenly. On the day of calving a good dairy cow needs far more calcium than on the day before, and some old bodies react too slowly. A calcium liquid manufacturer in Athens's market has something to say only then, for cows a vet has picked out beforehand. If she's standing, alert and swallows well, the product can be used as the label and the plan prescribe.</p>
-                <p>If she staggers or lies there with her neck turned and her eyes elsewhere, it's no longer a feeding matter. Nothing by mouth. Prop her on her breastbone, shade her, ring the vet. A bottle emptied into the lungs has never yet helped a leg.</p>
-                <p>Goats and ewes with twins may collapse before birth from lack of energy, or around it from lack of calcium. From the outside it's guesswork. Ask for a quick examination, and use a cattle bottle on a goat only if a vet orders it.</p>
-                <p>In layers look at the clock first. Shell's formed by night, and coarse limestone in the late afternoon feeds that process. In August hens pant and eat little, so shells suffer. Cooler houses, better timing and possibly a labelled liquid for a few days: in that order.</p>
-                <p>Calcium Gold offers 6000 mg per 100 ml and Xtrapower 3000 mg. EU rules on category, additives and claims must be cleared by the importer before anyone puts either on a shelf.</p>
-                <p>Fill the horn. Take a cone, a paper one from the bakery will do, and write on it the name of the cow who's due next. Now put in, in the right order, everything she'll need for a horn of plenty that doesn't run dry: at the bottom a slip with the dry-cow ration, then clean straw, one stalk of it, then the vet's number, a scrap of towel, the time at which someone will look, and right at the top, lightly, the label of the calcium product, if she's on the list. Shake it. Whatever falls out wasn't fixed firmly enough. Often it's the time. Everyone supposed that someone else would be there. Hang the cone over her pen. In the night whoever is on duty can empty it on to a bale and will have everything to hand except a goat and a god. Afterwards put a flower in it for her, as from now on she's the one who does the pouring.</p>
-                <p>Next see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and, for hens, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Keep calcium liquid cool and dated. The infant has drunk, burped and gone to sleep. He may not become a god. He'll certainly be loud.</p>
+                <h2>Using Oral Calcium Safely and With a Purpose</h2>
+                <p>Not every cow needs a calcium drink after calving. A calcium liquid manufacturer in Athens should be asked which animals the product is intended for, and the answer should point to a risk list. Age, yield, body condition and previous cases help a vet to draw it up. Treating only these cows saves labour and shows more clearly whether the plan is working.</p>
+                <p>Prevention starts about three weeks earlier. Lucerne is widely fed in Greece and is rich in calcium and potassium, which makes it a poor main forage for cows close to calving. Straw or suitable hay, controlled energy and enough magnesium are often better. A mineral that is rich in calcium should also be reviewed for this group.</p>
+                <p>Give the liquid slowly, with the head only slightly raised, and stop if the cow coughs. The label states the amount and the interval. Staff should be trained before the calving season, since calcium that enters the lungs can be fatal. Keep the dosing bottle clean and mark the time beside the cow's number.</p>
+                <p>A cow that staggers, lies with a turned neck or has cold ears needs a vet without delay. Nothing should be given by mouth when swallowing is uncertain. Support her on her chest, provide shade and keep her calm until help arrives. Injected calcium can affect the heart and belongs in professional hands.</p>
+                <p>Does and ewes require a separate view. Weakness before birth may be pregnancy toxaemia, low calcium or both, and treatment differs. A blood test or a rapid examination gives the answer. Use a calcium product for these species only if they are named on its label and the vet agrees with the amount.</p>
+                <p>The two products differ in strength. Calcium Gold has 6000 mg calcium in 100 ml, while Calcium Xtrapower has 3000 mg. Each also contains vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer should have the herbs, vitamins, intended species and wording checked under EU rules before either product is offered in Greece.</p>
+                <p>The wider feeding plan is covered under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and egg farms can continue with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Store calcium liquid in a cool place, close it after use and discard it after the date on the pack.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Athens</h2>
-                <p>Vets can name yearly cases by species, for a calcium liquid supplier in Athens mustn't treat cows, goats and hens as a single customer.</p>
-                <p>Add preferred strength, pack and the importer's view on category. Calcium liquid that's been bought before that view is known might remain in the harbour longer than the ship.</p>
-                <p>Island practices should keep a dated reserve for days without ferries.</p>
-                <p>Out of the same horn:</p>
+                <p>Vets and dairies can send the number of calvings per month and the cases seen last season. A calcium liquid supplier in Athens can then discuss strength, pack size and quantity.</p>
+                <p>Add the importer's opinion on the product category. Calcium liquid should not be shipped while its status or label is still being decided.</p>
+                <p>Island practices may keep a small dated reserve for periods without ferry service.</p>
+                <p>Related feeding support:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For balance in daily rations.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, where permitted.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers' shells and livers.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Veterinary wholesalers may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium pack</a>.</p>
+                <p>Veterinary wholesalers may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium pack with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Athens</h2>
-                <p>Strength, vitamins, herbs and intended species each need confirmation under EU rules. If you need a calcium liquid exporter in Athens, please send that review before the purchase order.</p>
-                <p>What follows is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What fell out of your cone? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles and cans need secure caps, upright loading and protection from summer heat. Buyers comparing a calcium liquid exporter in Athens should ask for the packing method together with the composition.</p>
+                <p>Further information is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>How many cows calve this season? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

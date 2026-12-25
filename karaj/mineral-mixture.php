@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Karaj | Varah Healthcare";
-  $description = "Mineral mixture from India for Karaj feed companies, dairy, cattle, goat and sheep farms and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Karaj feed companies, dairy, cattle, goat and sheep farms. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Karaj,Mineral Mixture supplier in Karaj,Mineral Mixture exporter in Karaj,Third party manufacturing of mineral mixture in Karaj,Private label mineral mixture in Karaj";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Karaj</h1>
-                    <p class="vpro-product-subtitle">The Mountains Behind the City Are Green, but Not With Grass</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Straw, Pasture and Silage Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>In the evening light the slopes shimmer like old copper. Geologists come from far away and hammer at the green volcanic rock, which has even been given this area's name. Goats climb about on it, looking for something to eat. For feed companies, dairy, cattle, goat and sheep farms and importers that need a mineral mixture manufacturer in Karaj, VARAH HEALTHCARE makes a mixture with calcium, phosphorus, zinc and vitamins in India.</p>
+                        <p>A dairy ration with alfalfa and a premix has very different mineral needs from a flock living on stubble and dry mountain pasture. Both can be found within an hour of Karaj. For feed companies, dairy, cattle, goat and sheep farms and importers that need a mineral mixture manufacturer in Karaj, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a mixture made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For mountain range, straw, alfalfa, barley and silage</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Green is a colour and not an analysis</li>
+                            <li><i class="fas fa-check"></i> Available in packs from 1 to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With the Hammer</h2>
-                    <p class="vpro-science-desc">Safety glasses.</p>
+                    <h2 class="vpro-science-title">Mineral Supply From Local Feeds</h2>
+                    <p class="vpro-science-desc">The main feed shows where to look first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Layer One</h3>
-                                <p>What the rock contains.</p>
+                                <h3>Alfalfa</h3>
+                                <p>High in calcium, so phosphorus and the total ratio need checking.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Layer Two</h3>
-                                <p>What the plant takes up.</p>
+                                <h3>Straw and Stubble</h3>
+                                <p>Low in phosphorus, often short of zinc and also poor in energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Layer Three</h3>
-                                <p>What the animal absorbs.</p>
+                                <h3>Barley and Bran</h3>
+                                <p>Rich in phosphorus and very low in calcium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Knock,<br>Look, Label</h2>
+      <h2>Calculate<br>Before Feeding</h2>
       <p>
-        Date and place.
+        Three steps give a safe daily amount.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Knock</h3>
+        <h3>Step 1: Analyse</h3>
         <p>
-          Take samples of the feed.
+          Test the feeds that make up most of the ration.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Add Up</h3>
         <p>
-          Read the analysis properly.
+          Include premix, concentrate, licks and the minerals in drinking water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Label</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Write down what is missing.
+          Feed only the amount needed to close the remaining gap.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Three Layers Down</h2>
-                <p>Between the rock and the cow there are three layers, and at each something's lost. What's in the stone needn't be in the plant. What's in the plant needn't arrive in the blood. A mineral mixture manufacturer in Karaj's market should therefore not be impressed by a map. An analysis of the feed, and in case of doubt of blood or liver, tells you more.</p>
-                <p>In mixed rations with alfalfa and premix, calcium's mostly covered. On straw, stubble and dry mountain pasture phosphorus is usually lacking, and often zinc. It's two farms, and two answers.</p>
-                <p>Our mixture: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General amounts are 40 to 50 grams daily for adult cattle, 20 to 25 for calves, sheep and goats. The label's binding, and everything else that contains minerals is counted in.</p>
-                <p>Cows that are about to calve get their own mineral, not this one. And for males on lots of barley have the ratio checked, on account of bladder stones.</p>
-                <p>Copper kills sheep slowly and quietly. Some rocks and some feeds have a good deal of it, so add it up.</p>
-                <p>Go geologising. Everybody gets a hammer, or a spoon, and a small bag, and goes in search of layers: a stone from the slope, a handful of soil from beneath it, a plant that grows there, hair from the goat who eats it. Lay the four things in a row on a board and write the names under them. Now try to walk from left to right. In the stone there's a green shimmer, that could be copper, says somebody, or just chlorite, says another, who's read about it. In the soil nothing shimmers any more. In the plant you can't see anything at all. And the hair's reddish at the tips and brittle. What does that mean? Everyone has an idea and nobody knows. Exactly. That's the point at which you stop guessing and take the bag with the plant to the laboratory, as well as one with the straw and one with the barley. While you're waiting for the result, write on a card what you believe: phosphorus low, zinc low, copper unknown. Two weeks later the envelope arrives. Hold the card next to it. Two right, one wrong? That's not bad for people with spoons. For what's truly missing there's now a place at the end of the board, and there you set the tin, with the grams per animal and the days until it's empty. But only there. Keep the board. The green stone looks nice as a paperweight on top of the analyses. The goat would like her hair back.</p>
-                <p>For milk go to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving to <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture stands at the end of the board. What does the envelope say?</p>
+                <h2>Choosing Minerals for Each Feeding System</h2>
+                <p>Coloured rock in the hills says little about what an animal receives. Minerals pass from soil to plant and from plant to blood, and part is lost at each stage. A mineral mixture manufacturer in Karaj's market should therefore ask for a feed analysis. Blood or liver tests, chosen by a veterinarian, help when animals show signs although the ration looks correct on paper.</p>
+                <p>Large dairies usually receive most minerals through their premix. Adding a second product without a calculation can raise zinc, calcium or vitamin levels for no benefit. Smaller herds and flocks without a premix are more likely to have a real gap, especially when wheat straw is the main winter roughage.</p>
+                <p>Our mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc in each kilogram, together with vitamins and lactobacillus. The general daily quantity is 40 to 50 grams for an adult cow and 20 to 25 grams for a calf, sheep or goat. The label and the full ration decide the final figure.</p>
+                <p>Cows in the last weeks before calving need a mineral designed for that stage. A calcium-rich product is often unsuitable then, because the cow has to prepare her own calcium supply. Move close-up cows to a separate group or mark them clearly, so that the milking herd's minerals do not reach them by mistake.</p>
+                <p>Male lambs, kids and bull calves on barley need a balanced ratio of calcium to phosphorus to lower the risk of bladder stones. Fresh water and salt are part of the same protection. Ask an adviser to calculate the whole diet, since bran and barley already bring a good deal of phosphorus.</p>
+                <p>Excess copper is dangerous for sheep and builds up without early signs. Compare the batch composition with concentrate and other licks, and keep cattle products apart. Dull hair or a reddish coat may have several causes, including worms and poor energy supply. Testing should come before any copper product.</p>
+                <p>Milking herds can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, flocks with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and cows near calving with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture gives steady value when the same measured amount is fed every day and the ration is reviewed with each new forage.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, stubble and mountain range</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Karaj</h2>
-                <p>A mineral mixture supplier in Karaj should be sent the feed analysis, the premix label, species, numbers, and what's written on your card.</p>
-                <p>Feed companies can recommend it for particular customers and advise others against it. Mineral mixture for everyone is a map with only one colour.</p>
-                <p>Add importer and completed checks.</p>
-                <p>Other finds:</p>
+                <p>Send the feed list, premix label, animal type and number of head. A mineral mixture supplier in Karaj can compare these with our values and say whether a gap remains.</p>
+                <p>Feed companies may include it in a concentrate, while small farms spread it over damp feed. Mineral mixture should be blended evenly in both cases, so that each animal receives its share.</p>
+                <p>Lift bags off the floor and use a dry scoop.</p>
+                <p>Products beside daily minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Feed companies can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own name</a>.</p>
+                <p>Feed mills can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral blend under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Karaj</h2>
-                <p>Buyer: law, sanctions, bank, insurance, carrier. Importer: levels, culture, species, label. If you need a mineral mixture exporter in Karaj, tonnage and pack come afterwards.</p>
-                <p>Dig deeper at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many did you guess right? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Reviewers may ask about the source of phosphorus, carriers and heavy metal results. A mineral mixture exporter in Karaj should have these questions from the importer in writing, along with the buyer's legal clearance, before production is planned.</p>
+                <p>All stages are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have a forage analysis? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Does copper in the rock show up in sheep?</span>
+                        <span>Do rocks rich in copper put sheep at risk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not directly. Feed and liver values matter. Ask a vet or laboratory before using any copper source.</p>
+                        <p>Rock colour alone does not tell you. Ask a vet or laboratory for feed and liver values before using any copper source.</p>
                     </div>
                 </div>
 
@@ -290,11 +290,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is reddish hair a sure sign of a shortage?</span>
+                        <span>Is a reddish coat a sure sign of shortage?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, there are several causes. A mineral mixture supplier in Karaj should advise a test and no guesswork.</p>
+                        <p>No, it has several causes. A mineral mixture supplier in Karaj should advise a test before a product.</p>
                     </div>
                 </div>
 
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does copper in the rock show up in sheep?",
+      "name": "Do rocks rich in copper put sheep at risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not directly. Feed and liver values matter. Ask a vet or laboratory before using any copper source."
+        "text": "Rock colour alone does not tell you. Ask a vet or laboratory for feed and liver values before using any copper source."
       }
     },
     {
@@ -335,10 +335,10 @@
     },
     {
       "@type": "Question",
-      "name": "Is reddish hair a sure sign of a shortage?",
+      "name": "Is a reddish coat a sure sign of shortage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, there are several causes. A mineral mixture supplier in Karaj should advise a test and no guesswork."
+        "text": "No, it has several causes. A mineral mixture supplier in Karaj should advise a test before a product."
       }
     },
     {

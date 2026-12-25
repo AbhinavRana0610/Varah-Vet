@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Sakarya | Varah Healthcare";
-  $description = "Calcium liquid from India for Sakarya dairies, buffalo keepers, egg farms and importers from Varah Healthcare: Gold and Xtrapower with vitamin D3.";
+  $description = "Calcium liquid from India for Sakarya dairies, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Sakarya,Calcium Liquid supplier in Sakarya,Calcium Liquid exporter in Sakarya,Third party manufacturing of calcium liquid in Sakarya,Private label calcium liquid in Sakarya";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Sakarya</h1>
-                    <p class="vpro-product-subtitle">The Night Shift Has Two Workers and One Is a Cow</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Fresh Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>He comes home from the factory at midnight, still in overalls, and finds the light on in the barn. She is working too, and hers is the more important production. For dairies, buffalo keepers, egg farms and importers that need a calcium liquid manufacturer in Sakarya, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>On Sakarya's dairy farms several people may look after the cows, some before and some after a shift in town. Around calving this makes clear instructions essential, because a dose that is repeated by mistake or given too late does not help the cow. For dairies, egg farms, vets and importers that need a calcium liquid manufacturer in Sakarya, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For older, high-yielding cows by the vet's list</li>
-                            <li><i class="fas fa-check"></i> For layers when permitted on the label</li>
-                            <li><i class="fas fa-check"></i> 6000 mg and 3000 mg per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Good directions for tired people</li>
+                            <li><i class="fas fa-check"></i> For older, high-yielding cows at risk</li>
+                            <li><i class="fas fa-check"></i> For layers where the label permits it</li>
+                            <li><i class="fas fa-check"></i> 6000 mg and 3000 mg calcium per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Bottles and cans from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Handover at Midnight</h2>
-                    <p class="vpro-science-desc">Factories do it. Barns should.</p>
+                    <h2 class="vpro-science-title">Reading a Fresh Cow Correctly</h2>
+                    <p class="vpro-science-desc">Her behaviour decides what may be given.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>What Happened?</h3>
-                                <p>Signs, times and who was told.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>Oral calcium can be considered if she belongs to a risk group.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>What Was Given?</h3>
-                                <p>Name, amount, hour. No guessing.</p>
+                                <h3>Unsteady or Cold</h3>
+                                <p>Low calcium may be developing, so call the veterinarian now.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>What Next?</h3>
-                                <p>When to look and whom to ring.</p>
+                                <h3>Lying and Dull</h3>
+                                <p>Give nothing by mouth. She needs veterinary treatment at once.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Read,<br>Check, Sign</h2>
+      <h2>A Written<br>Calving Card</h2>
       <p>
-        Three seconds each.
+        One card per cow avoids double dosing.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Read</h3>
+        <h3>Step 1: Before Calving</h3>
         <p>
-          The card, before touching anything.
+          Note age, earlier milk fever and the veterinarian's advice.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Check</h3>
+        <h3>Step 2: At Calving</h3>
         <p>
-          Is she up, awake and swallowing?
+          Record time, behaviour, appetite and whether she can swallow.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sign</h3>
+        <h3>Step 3: After Each Dose</h3>
         <p>
-          So that the next one knows.
+          Write product, amount, hour and the name of the person.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Fresh-Cow Care on Sakarya Farms</h2>
-                <p>Mistakes in calcium are mostly mistakes in communication. The son gave a bottle at nine, the father another at eleven, and grandmother, who had been told nothing, gave one for luck. A calcium liquid manufacturer in Sakarya's market should be thinking of this family. Our products carry directions, but only you can hang a card where all three will see it. Too much is not kinder than enough.</p>
-                <p>Risk is highest in older dairy cows with plenty of milk. The vet can name them from your records two months ahead. For the rest, a clean pen, fresh water and an unhurried birth are treatment enough. Buffaloes giving rich milk should be discussed individually and by label.</p>
-                <p>When a cow is down and dull, forget the shelf. Anything poured into her could run into the lungs. Roll her on to her chest, protect her from the wet and phone for help. Tell the vet what time she calved and what she has been given, preferably by reading from the card.</p>
-                <p>Two bottles look alike under a weak bulb. Calcium Gold has 6000 mg in 100 ml, Calcium Xtrapower 3000 mg. Decide for one of them, in daylight, with the vet. Then remove the other to the opposite end of the house, where it can think things over.</p>
-                <p>For laying hens, first check flock age, feed calcium, particle size, lighting and heat. If an approved liquid is then chosen, note start and finish on the same kind of card. Hens have shifts as well, and theirs begin at dusk.</p>
-                <p>Install a time clock. Hang a cheap wall clock in the barn and beneath it a box of cards, one for each cow that is near calving, exactly like the one by the factory gate. Nobody may treat, give, move or milk her without writing time and name. The first evenings bring grumbling. Then comes the night when the card says nine o'clock, son, one dose, and the father, bottle in hand, puts it back and goes to bed. Two people have now been saved a quarrel and one cow a stomach ache. At the end of the season award a certificate for best attendance. It is usually won by grandmother, who turned up for every shift, wrote in beautiful letters and once corrected the vet. She has asked for overtime. The matter is being considered.</p>
-                <p>When she is producing steadily, turn to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Hens and their shells are dealt with at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Sign the card, return the calcium liquid and switch off the light. The next shift starts at half past four.</p>
+                <h2>Preventing Milk Fever on Silage-Fed Dairies</h2>
+                <p>Milk fever develops when a cow starts to produce milk faster than she can release calcium from her bones and absorb it from feed. Third-lactation and older cows with high yields face the greatest risk. When you compare a calcium liquid manufacturer in Sakarya with other suppliers, look for clear directions as well as strength, because correct selection and timing decide the benefit.</p>
+                <p>The dry period offers the best chance of prevention. Maize silage and straw contain little potassium and calcium compared with lucerne or young grass, which can make them useful in the close-up ration when protein, magnesium and phosphorus are balanced. Dry cows should not become fat on silage, however. A nutritionist can set the amount and check the mineral supply.</p>
+                <p>Heifers seldom need calcium, since they produce less milk and mobilise bone reserves more easily. Treating every animal wastes money and handling time. Ask your veterinarian to mark the cows at risk two months ahead, using age, yield, body condition and earlier cases. The list can then hang in the calving area.</p>
+                <p>A standing cow that swallows normally may receive the product slowly, with her head held level. Lifting the nose high makes it easier for liquid to run into the windpipe. If a second dose is recommended on the label, record the first one immediately so that no one repeats it too early. After dosing, make sure that she drinks and starts to eat.</p>
+                <p>Cold ears, a wobbly walk and a dry muzzle are warning signs. A cow that lies with her neck turned to the flank is an emergency. Support her in an upright resting position, keep her warm and wait for the veterinarian. Intravenous calcium can stop the heart when it is given too fast, so it must not be attempted without training.</p>
+                <p>Layers use around four grams of calcium a day, and most of it should come from the feed as limestone or shell grit. When shells become thin, check intake, particle size, water quality, age and disease. Both liquids contain vitamin D3, B12, phosphorus, Shatavari and Jivanti. Calcium Gold has 6000 mg calcium per 100 ml and Calcium Xtrapower has 3000 mg.</p>
+                <p>Regular mineral feeding is explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and early lactation under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Egg producers should also see <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. In a planned programme, calcium liquid is reserved for the animals and days for which it was chosen.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Sakarya</h2>
-                <p>Farms can send the number of older cows due this winter along with a copy of their barn card. A calcium liquid supplier in Sakarya will see from the second whether directions are likely to be followed.</p>
-                <p>Dealers should sell a card and pencil with every bottle. Calcium liquid is easy to replace, but a dose given twice is not easy to take back.</p>
-                <p>Check the cap, date and smell of anything already open. If in doubt, throw it out and write that down as well.</p>
-                <p>Other stations in the barn:</p>
+                <p>Let us know how many cows calve each month and how many had milk fever last year. A calcium liquid supplier in Sakarya can then discuss the strength, the bottle size and a sensible quantity.</p>
+                <p>Small farms usually need only one or two sealed bottles in reserve. Calcium liquid in 5 or 20 litre packs is better suited to large dairies and to layer farms with dosing equipment.</p>
+                <p>Check the expiry date before the calving season and shake the bottle before use.</p>
+                <p>Related products for the calving period:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in early milk.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For the ration, all year round.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For laying hens.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Dealers with many dairy customers may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium pack</a>.</p>
+                <p>Clinics and dealers can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own label design</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Sakarya</h2>
-                <p>Let your importer check species, contents and claims separately for the two strengths. If you need a calcium liquid exporter in Sakarya, send one card from your barn. It will explain your needs better than we could ask.</p>
-                <p>Freight and papers follow at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Did grandmother get her overtime? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The herbal ingredients and the vitamin levels have to be checked by your importer before sale. Companies searching for a calcium liquid exporter in Sakarya should ask for the complete composition together with the draft label.</p>
+                <p>Leak testing and cartons for liquids are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For sizes and composition, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How can double dosing be prevented?</span>
+                        <span>How can double dosing be avoided?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Keep one written card per cow at the pen, record each dose with time and name, and store only the chosen product nearby.</p>
+                        <p>Keep a card at the pen and record each dose with time and name. Store only the chosen product near the calving area.</p>
                     </div>
                 </div>
 
@@ -284,27 +284,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually less. Your vet should decide using age, yield, condition and earlier cases in the herd.</p>
+                        <p>Usually not. The veterinarian should decide by age, milk yield, body condition and earlier cases in the herd.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which quantity should a small farm keep?</span>
+                        <span>How much should a small farm keep in stock?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often one or two sealed bottles, if advised. Ask a calcium liquid supplier in Sakarya about date and storage.</p>
+                        <p>Often one or two sealed bottles. A calcium liquid supplier in Sakarya can advise on shelf life and storage.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to a buffalo?</span>
+                        <span>May a buffalo receive it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only when the label or your vet covers buffaloes. Contact us as a calcium liquid exporter in Sakarya to check the exact product.</p>
+                        <p>Only if the label or a veterinarian covers buffaloes. Contact us as a calcium liquid exporter in Sakarya to check the product.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How can double dosing be prevented?",
+      "name": "How can double dosing be avoided?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep one written card per cow at the pen, record each dose with time and name, and store only the chosen product nearby."
+        "text": "Keep a card at the pen and record each dose with time and name. Store only the chosen product near the calving area."
       }
     },
     {
@@ -330,23 +330,23 @@
       "name": "Are heifers at the same risk as older cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually less. Your vet should decide using age, yield, condition and earlier cases in the herd."
+        "text": "Usually not. The veterinarian should decide by age, milk yield, body condition and earlier cases in the herd."
       }
     },
     {
       "@type": "Question",
-      "name": "Which quantity should a small farm keep?",
+      "name": "How much should a small farm keep in stock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often one or two sealed bottles, if advised. Ask a calcium liquid supplier in Sakarya about date and storage."
+        "text": "Often one or two sealed bottles. A calcium liquid supplier in Sakarya can advise on shelf life and storage."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it to a buffalo?",
+      "name": "May a buffalo receive it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only when the label or your vet covers buffaloes. Contact us as a calcium liquid exporter in Sakarya to check the exact product."
+        "text": "Only if the label or a veterinarian covers buffaloes. Contact us as a calcium liquid exporter in Sakarya to check the product."
       }
     }
   ]

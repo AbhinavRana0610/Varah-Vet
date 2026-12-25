@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Antananarivo | Varah";
-  $description = "Calcium liquid from India for Antananarivo dairies, egg farms, pharmacies and importers from Varah Healthcare: Gold and Xtrapower with vitamin D3.";
+  $description = "Calcium liquid from India for Antananarivo dairies, egg farms and pharmacies. Varah Healthcare offers Calcium Gold and Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Antananarivo,Calcium Liquid supplier in Antananarivo,Calcium Liquid exporter in Antananarivo,Third party manufacturing of calcium liquid in Antananarivo,Private label calcium liquid in Antananarivo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Antananarivo</h1>
-                    <p class="vpro-product-subtitle">Mist on the Terraces, Movement in the Straw</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Dairy Cows at Calving and Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>The rice terraces are full of cloud, a frog is practising, and in the shed beside the brick kiln a cow has just looked round at her own back with great surprise. For dairies, egg farms, pharmacies and importers that need a calcium liquid manufacturer in Antananarivo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Crossbred and improved dairy cows in the highlands give far more milk than local zebu, and their calcium demand rises sharply at calving. For dairies, egg farms, veterinary pharmacies and importers that need a calcium liquid manufacturer in Antananarivo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For improved dairy cows a vet has listed</li>
                             <li><i class="fas fa-check"></i> For laying hens if the label permits</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Bottles for one cow, cans for larger farms</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Surprise and What Follows</h2>
-                    <p class="vpro-science-desc">For cow and owner alike.</p>
+                    <h2 class="vpro-science-title">Cows With a Higher Risk</h2>
+                    <p class="vpro-science-desc">A short list helps staff to watch the right animals.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Something Is Happening</h3>
-                                <p>Give her room and quiet.</p>
+                                <h3>Age</h3>
+                                <p>Risk rises from the third calving onward.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Something Has Happened</h3>
-                                <p>Clear his nose. Let her lick.</p>
+                                <h3>Yield</h3>
+                                <p>High-producing crossbred and Holstein-type cows need closer attention.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Is She All Right?</h3>
-                                <p>Now the real watch begins.</p>
+                                <h3>History</h3>
+                                <p>A cow that had milk fever once may have it again.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Leave Space,<br>Lend a Hand, Look On</h2>
+      <h2>Care Before, During<br>and After Calving</h2>
       <p>
-        Hold the frog if you can.
+        Agree on the plan with a vet in advance.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Leave Space</h3>
+        <h3>Step 1: Before</h3>
         <p>
-          Two people and no audience.
+          Adjust the ration during the last three weeks of pregnancy.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lend a Hand</h3>
+        <h3>Step 2: During</h3>
         <p>
-          Only if the birth is not moving on.
+          Provide a clean, dry place and seek help if labour stops.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look On</h3>
+        <h3>Step 3: After</h3>
         <p>
-          Through the night and next day.
+          Check that the cow stands, eats, drinks and passes dung.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Calcium Around Birth on Highland Farms</h2>
-                <p>A zebu with one calf and little milk manages her calcium by herself. A crossbred dairy cow who gives fifteen litres may not. A calcium liquid manufacturer in Antananarivo's market should sell to the second and leave the first alone. Ask a vet to name the cows at risk, taking account of litres, age and what happened last time, and write the names on the door.</p>
-                <p>When a named cow stands, looks about her and swallows, she can be given the labelled oral product as arranged. If she's unsteady, cold, dull or lying with her neck turned, the bottle stays shut. Get her on to her chest with bundles of straw either side, cover her against the mist and fetch help by phone, bicycle or loud voice.</p>
-                <p>The feeding before calving's often the weakest link. Straw, bran and cassava leave her with a poor balance. A few weeks of planned feeding, advised by somebody who can calculate, prevent more accidents than any midnight courage.</p>
-                <p>Hens on small egg farms lose shell quality on powdery lime, hot afternoons and home-made feed. Coarse grit in the evening's the first repair. A labelled liquid can support it for a set number of days, in clean drinkers.</p>
-                <p>The two products differ. Calcium Gold has 6000 mg in 100 ml and Calcium Xtrapower 3000 mg. A pharmacy should keep them on separate shelves, and ask each customer which one the vet has written down.</p>
-                <p>Light two candles. Around the time of birth put a pair of candles on the ledge, one for the calf and one for the cow. The first is lit when he arrives, and can be blown out once he's dry, up and has drunk. That usually takes less than two hours, and everybody's relieved and wants to go to bed. But the second candle's still burning. It stands for her, and it may only be blown out after she has got up, eaten, drunk, passed dung and looked at you with her usual opinion. The rule's simple: nobody goes to bed by candlelight. Someone stays, with a blanket and a cup, and looks at her ears. If the candle burns down and she still hasn't stood, you know precisely how long it's been, and that it is time to run. Keep the stubs in a tin. One for each calving is a good record, and in a power cut they're also rather useful. Mind the straw.</p>
-                <p>The following weeks belong to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and eggs to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Put the calcium liquid on its shelf, dry and dated. The calf has found his legs, all four, although not yet in the right order.</p>
+                <h2>Calcium Supply Around Calving on Small Dairies</h2>
+                <p>A zebu that feeds only her calf seldom needs extra calcium after birth. A cow giving fifteen litres or more is in a different position. A calcium liquid manufacturer in Antananarivo's market should direct the product to cows that are likely to benefit. A veterinarian can identify them from age, yield, body condition and earlier calving records.</p>
+                <p>Feeding during the dry period has the greatest influence. Straw, bran and cassava do not form a balanced ration for a heavily pregnant cow, and large amounts of a calcium-rich mineral just before calving can also be unhelpful. Ask an adviser to plan the last three weeks, including magnesium and the amount of forage.</p>
+                <p>Oral calcium is meant for a cow that stands, is alert and can swallow. Give it slowly, with the head in a natural position, and follow the label for the amount and any repeat dose. Liquid that enters the lungs can cause fatal pneumonia, so hurried drenching is dangerous.</p>
+                <p>A cow that is down, cold or dull must not receive anything by mouth. Support her upright on her chest with straw bales or sacks, protect her from rain and wind and call a veterinarian at once. Injected calcium can stop the heart if it is given wrongly, and only a trained person should use it.</p>
+                <p>Villages that become difficult to reach in the rainy season need a plan before calving starts. Keep the telephone numbers of two veterinarians, a clean calving area and the products recommended for the listed cows. Check the expiry date at the beginning of the season instead of on the night they are needed.</p>
+                <p>Laying hens have a separate requirement. Coarse limestone or shell offered in the afternoon supports shell formation overnight. Calcium liquid may be added to clean drinking water for a limited period where layers are named on the label. Thin shells can also result from heat, disease or old age, so check these causes too.</p>
+                <p>Calcium Gold contains 6000 mg of calcium per 100 ml and Calcium Xtrapower contains 3000 mg. Both include Shatavari and Jivanti. For feeding after calving, see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg farms. Calcium liquid is one part of a calving plan and not a replacement for it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Antananarivo</h2>
-                <p>A pharmacy may ask the inseminators how many dairy cows calve each month in its area. A calcium liquid supplier in Antananarivo can plan a small, fresh stock from their answer.</p>
-                <p>Villages cut off by rain should have an agreed bottle in one known house. Calcium liquid behind a flooded bridge comforts only the shopkeeper.</p>
-                <p>For hens, send the feed recipe first. Half the answer is generally in the lime.</p>
-                <p>After the second candle:</p>
+                <p>Pharmacies can estimate how many dairy cows calve each month in their area. With that number, a calcium liquid supplier in Antananarivo can recommend a stock level that will be sold well before expiry.</p>
+                <p>Farms with one or two cows generally need small bottles, while larger dairies may prefer cans. Calcium liquid should be stored upright, closed and away from sunlight in both cases.</p>
+                <p>For layers, send the feed formula and age of the hens with your question.</p>
+                <p>Products used around the same period:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows coming into milk.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily minerals.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For laying hens.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Pharmacies may think of <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium bottle of their own</a>.</p>
+                <p>Pharmacies can also request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium products under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Antananarivo</h2>
-                <p>Strength, herbs, species and approved language should be confirmed before you plan stock. If you need a calcium liquid exporter in Antananarivo, tell the importer to ask for cows and hens separately.</p>
-                <p>What happens next can be found at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>How long did the second one burn? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should review strength, herbal ingredients, species and label language before planning stock. If you need a calcium liquid exporter in Antananarivo, ask for the Gold and Xtrapower data sheets together.</p>
+                <p>Carton and leak protection are part of <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export packing</a>.</p>
+                <p>To compare both products, <a href="../contact-us.php" title="Contact Us">request the data sheets</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -280,11 +280,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if I cannot reach a vet at night?</span>
+                        <span>What if a vet cannot come at night?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Keep the cow on her chest, warm, dry and shaded, give nothing by mouth if she is weak, and keep trying to get help.</p>
+                        <p>Keep the cow upright on her chest, dry and sheltered. Give nothing by mouth if she is weak, and keep trying to reach help.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How are weak eggshells handled first?</span>
+                        <span>What should be checked first when eggshells are weak?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Check coarse lime, feed, heat and hen age. Contact us as a calcium liquid exporter in Antananarivo for label use in layers.</p>
+                        <p>Coarse limestone, feed, heat and hen age. Contact us as a calcium liquid exporter in Antananarivo for label details on layers.</p>
                     </div>
                 </div>
             </div>
@@ -327,10 +327,10 @@
     },
     {
       "@type": "Question",
-      "name": "What if I cannot reach a vet at night?",
+      "name": "What if a vet cannot come at night?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep the cow on her chest, warm, dry and shaded, give nothing by mouth if she is weak, and keep trying to get help."
+        "text": "Keep the cow upright on her chest, dry and sheltered. Give nothing by mouth if she is weak, and keep trying to reach help."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "How are weak eggshells handled first?",
+      "name": "What should be checked first when eggshells are weak?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check coarse lime, feed, heat and hen age. Contact us as a calcium liquid exporter in Antananarivo for label use in layers."
+        "text": "Coarse limestone, feed, heat and hen age. Contact us as a calcium liquid exporter in Antananarivo for label details on layers."
       }
     }
   ]

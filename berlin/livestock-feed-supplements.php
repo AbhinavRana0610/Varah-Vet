@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Berlin | Varah";
-  $description = "Livestock feed supplement range from India for Berlin and Brandenburg sheep, goat and beef farms and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement supplier in Berlin: Varah Healthcare, India, offers rumen, bloat, iron, bone and stress support for sheep, goats and cattle.";
   $keyword = "Livestock Feed Supplements manufacturer in Berlin,Livestock Feed Supplements supplier in Berlin,Livestock Feed Supplements exporter in Berlin,Third party manufacturing of livestock feed supplements in Berlin,Private label livestock feed supplements in Berlin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Berlin</h1>
-                    <p class="vpro-product-subtitle">Two Hundred Sheep Mow Tempelhof and Have Right of Way</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Grazing and Housed Stock</p>
 
                     <div class="vpro-product-features">
-                        <p>On an old runway kites are flying, a tandem wobbles by, and behind an electric fence a flock is working, heads down, without a break or a break room. The city calls it landscape maintenance. The sheep call it Tuesday. For sheep, goat and beef farms, traders and importers that need a livestock feed supplement manufacturer in Berlin, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sheep and goats around the capital graze heath, dykes and former airfields, while suckler cows use wet meadows along the Havel, Spree and Oder. Much of this grazing is coarse, and dry summers can end it early. For sheep, goat and beef farms, traders and importers that need a livestock feed supplement manufacturer in Berlin, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For landscape flocks, goat dairies and suckler cows</li>
-                            <li><i class="fas fa-check"></i> For poor grassland, hay, silage, grain and pulp</li>
-                            <li><i class="fas fa-check"></i> For drought, transport, visitors and winter housing</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For rations with poor grazing, hay, silage and grain</li>
+                            <li><i class="fas fa-check"></i> For drought, transport, lambing and housing</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Job Description, Sheep</h2>
-                    <p class="vpro-science-desc">Full time, outdoors.</p>
+                    <h2 class="vpro-science-title">Times of Higher Nutritional Demand</h2>
+                    <p class="vpro-science-desc">Plan feed for these weeks in advance.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Duties</h3>
-                                <p>Eat this. All of it. Evenly.</p>
+                                <h3>Late Pregnancy</h3>
+                                <p>Twin-bearing ewes need more energy while the space for hay in the rumen shrinks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Requirements</h3>
-                                <p>Good feet, teeth and nerves.</p>
+                                <h3>Summer Drought</h3>
+                                <p>Dry stems fill the animal but bring little protein or energy.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>We Offer</h3>
-                                <p>Water, shade, salt and a vet.</p>
+                                <h3>Autumn Housing</h3>
+                                <p>The change from grazing to silage and concentrate needs time.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Graze,<br>Move, Check</h2>
+      <h2>Manage Grazing<br>and Transitions</h2>
       <p>
-        Overtime is not paid.
+        Regular handling reveals problems early.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Graze</h3>
+        <h3>Step 1: Score</h3>
         <p>
-          Until it is short, not bare.
+          Feel the back and ribs of a sample group each month.
         </p>
       </div>
 
@@ -169,7 +169,7 @@
         </div>
         <h3>Step 2: Move</h3>
         <p>
-          Before the worms do.
+          Change paddocks before the grass is grazed down to the soil.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Check</h3>
+        <h3>Step 3: Adapt</h3>
         <p>
-          Feet, eyelids and back.
+          Bring in a new feed over two to three weeks.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>For Flocks and Herds With a Public</h2>
-                <p>Landscape grazing is work with coarse grass. It keeps heath and airfields open but does not fatten lambs. A livestock feed supplement manufacturer in Berlin's market should ask what the flock's meant to deliver: maintenance, milk or meat? For ewes in the final weeks of pregnancy poor hay may be too little, and what they then need is energy. A rumen product with yeast, enzymes and herbs may accompany a change of feed, provided that the components are permitted for the species.</p>
-                <p>Dry years have become normal. Buy hay before everybody does, have it tested, and sell some animals early rather than all of them late. No livestock feed supplement can be spread over a field that hasn't grown.</p>
-                <p>City people are friendly and carry bread. Bread, apples and party leftovers have killed sheep. A sign with a drawing helps, and a second fence behind the first helps more.</p>
-                <p>Bloat on young clover: take them on to it full, for short periods, and stay there. With mild cases in animals that are alert the label shows what's possible. A panting animal with a drum on the left needs a vet within minutes.</p>
-                <p>Worms are becoming resistant. Test dung, treat the right animals, leave some alone on advice. Iron doesn't belong to the routine. And copper supplements for sheep can be fatal.</p>
-                <p>Hold an appraisal interview. Once a year each group's called in, represented by whichever ewe is standing nearest the gate. You've got a clipboard. So, how was your year? Look at her feet: two trimmed too late. Point goes to the management. At her back, with your hand: spine sharp, in March, with twins. Did you ask for more to eat? She did, at the top of her voice, and it was noted down as noise. Eyelids: pink, very good, keep it up. Teeth: two are gone, so next year please no heath contract, but a desk job on soft meadow. At the end the employee may say something. She looks past you, at the other side of the fence, where it's greener. That too goes in the minutes, under development wishes. Then write down three targets, more is unrealistic: concentrate from week fifteen, foot bath by May, sign against bread by Saturday. Both sign, one of them with her hoof. The works council, a goat, has raised no objection, but eaten one corner of the form. Next appointment same time next year.</p>
-                <p>For minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for weak animals <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for dairy cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Appoint a livestock feed supplement on a fixed-term contract with a clear task. The tandem has stopped. The sheep have right of way.</p>
+                <h2>Feeding Sheep, Goats and Beef Cattle in Brandenburg</h2>
+                <p>Conservation grazing keeps open land free of bushes, but it seldom supplies enough for rapid growth or milk. A livestock feed supplement manufacturer in Berlin's market should ask whether the flock is kept for land care, lamb sales or cheese. The answer sets the target for body condition. Good hay and some grain at the right time usually change more than any additive.</p>
+                <p>Ewes carrying twins are most at risk during the last six weeks before lambing. Low energy intake can lead to ketosis, and affected ewes separate themselves, stop eating and become weak. That requires immediate veterinary help. For the rest of the flock, test the hay, feed according to scanning results and avoid sudden stress from transport or shearing.</p>
+                <p>Dry years have shown how quickly hay becomes scarce. Work out the winter requirement in June, buy early and sell surplus animals before condition is lost. Straw can stretch a ration for dry suckler cows if protein and minerals are balanced. A product added to a trough cannot make up for missing kilograms of forage.</p>
+                <p>Young clover and lush regrowth can cause bloat. Turn animals out with a full rumen, keep the first grazing short and stay close by. The 100 ml bloat product can be discussed with a vet for a mild case in an alert animal. A swollen left side together with laboured breathing is an emergency that needs a vet immediately.</p>
+                <p>Roundworms are increasingly resistant to common wormers. Faecal tests, targeted treatment and pasture rotation protect the medicines that still work. Iron products have their place only after proven blood loss. Sheep also need special care with copper, because a mineral made for cattle or goats can poison them over several weeks.</p>
+                <p>Live yeasts, enzymes and herbs in rumen products need authorisation in the EU for the exact strain and species. The importer checks this item by item. On the farm, start any permitted product together with a planned feed change, and judge it by feed intake, chewing and dung. If nothing differs after the stated period, stop.</p>
+                <p>Regular minerals are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, products for weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and dairy items under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should cover a limited period with a known demand, after which normal forage carries the animals again.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Berlin</h2>
-                <p>Shepherds can send us the grazing plan, lambing month, hay test and body condition. A livestock feed supplement supplier in Berlin will look first at the weeks in which demand and grass drift apart.</p>
-                <p>Goat dairies and organic farms should mention their certification scheme straight away. A livestock feed supplement with a component that isn't permitted there saves nobody any time.</p>
-                <p>Small keepers do better with little packs and one weighed spoon.</p>
-                <p>Colleagues in the department:</p>
+                <p>Shepherds can send the lambing month, hay analysis, body condition and grazing type. A livestock feed supplement supplier in Berlin can then look at the weeks in which demand and supply differ most.</p>
+                <p>Goat dairies and organic farms should mention their certification at once. A livestock feed supplement containing an excluded ingredient is of no use to them.</p>
+                <p>Small keepers are better served by small packs that include a measure.</p>
+                <p>For mixed ruminant farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Traders can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sheep or goat pack of their own</a>.</p>
+                <p>Feed companies can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Berlin</h2>
-                <p>Yeast strains and enzymes need authorisation for use and species in the EU, and the importer checks this item by item. If you need a livestock feed supplement exporter in Berlin, name the species in your first line.</p>
-                <p>How it continues is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What did the works council eat? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Name the species in the first line of your request, since authorisation differs between cattle, sheep and goats. If you need a livestock feed supplement exporter in Berlin, ask for strain numbers and carrier materials too.</p>
+                <p>The next steps are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which feed change is coming up? <a href="../contact-us.php" title="Contact Us">Describe it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>May passers-by feed the sheep?</span>
+                        <span>May visitors feed grazing sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Bread and leftovers can cause fatal acidosis. Clear signs and a double fence protect the flock.</p>
+                        <p>No. Bread and kitchen leftovers can cause fatal acidosis and may carry disease. Clear signs and a second fence help to protect the flock.</p>
                     </div>
                 </div>
 
@@ -284,11 +284,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can goats on organic farms get your yeast?</span>
+                        <span>Can goats on organic farms receive a yeast product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if law and control body accept it. A livestock feed supplement supplier in Berlin can send exact strain and carrier data.</p>
+                        <p>Only if the law and the control body accept it. A livestock feed supplement supplier in Berlin can send strain and carrier data for that check.</p>
                     </div>
                 </div>
 
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "May passers-by feed the sheep?",
+      "name": "May visitors feed grazing sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Bread and leftovers can cause fatal acidosis. Clear signs and a double fence protect the flock."
+        "text": "No. Bread and kitchen leftovers can cause fatal acidosis and may carry disease. Clear signs and a second fence help to protect the flock."
       }
     },
     {
@@ -329,10 +329,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can goats on organic farms get your yeast?",
+      "name": "Can goats on organic farms receive a yeast product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if law and control body accept it. A livestock feed supplement supplier in Berlin can send exact strain and carrier data."
+        "text": "Only if the law and the control body accept it. A livestock feed supplement supplier in Berlin can send strain and carrier data for that check."
       }
     },
     {

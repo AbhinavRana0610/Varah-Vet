@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Baghdad | Varah";
-  $description = "Livestock feed supplement range from India for Baghdad sheep fattening, goat, beef and buffalo farms from Varah Healthcare: rumen, bloat, iron, stress.";
+  $description = "Livestock feed supplement range for Baghdad sheep, goat and cattle farms from Varah Healthcare, India: rumen, bloat, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Baghdad,Livestock Feed Supplements supplier in Baghdad,Livestock Feed Supplements exporter in Baghdad,Third party manufacturing of livestock feed supplements in Baghdad,Private label livestock feed supplements in Baghdad";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Baghdad</h1>
-                    <p class="vpro-product-subtitle">Awassi, With Extra Luggage Behind</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Sheep, Goats, Beef and Buffalo</p>
 
                     <div class="vpro-product-features">
-                        <p>The Awassi ewe carries her savings in a broad fat tail that swings as she walks, like a cushion with plans of its own. In a good year it is large. In a dry one she spends it, without a word. For sheep fatteners, goat, beef and buffalo keepers, dealers and importers that need a livestock feed supplement manufacturer in Baghdad, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sheep are the most numerous farm animals in Iraq, and Awassi flocks move between grazing, stubble and barley feeding through the year. Each move asks the rumen to adapt. For fattening farms, flock owners, vets and importers that need a livestock feed supplement manufacturer in Baghdad, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress products from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For Awassi flocks, goats, beef and buffalo</li>
-                            <li><i class="fas fa-check"></i> For barley, straw, stubble, bread and desert grazing</li>
-                            <li><i class="fas fa-check"></i> For fattening, feasts, drought and heat</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress items</li>
+                            <li><i class="fas fa-check"></i> For Awassi flocks, goats, beef cattle and buffalo</li>
+                            <li><i class="fas fa-check"></i> For barley, straw, stubble and dry grazing</li>
+                            <li><i class="fas fa-check"></i> For fattening periods, transport and heat</li>
+                            <li><i class="fas fa-check"></i> Species and copper checked before sheep use</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Tail as a Bank Statement</h2>
-                    <p class="vpro-science-desc">Weigh it with your hand.</p>
+                    <h2 class="vpro-science-title">Main Risks in Fattening Sheep</h2>
+                    <p class="vpro-science-desc">Each one can be reduced by planning ahead.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Full</h3>
-                                <p>Spend carefully all the same.</p>
+                                <h3>Acidosis</h3>
+                                <p>Barley raised too quickly leads to loose dung, pain and loss of appetite.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Soft</h3>
-                                <p>Withdrawals have begun.</p>
+                                <h3>Urinary Stones</h3>
+                                <p>Rams on bran and barley need the right calcium balance, salt and water.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Flat</h3>
-                                <p>The branch is closing. Feed now.</p>
+                                <h3>Arrival Stress</h3>
+                                <p>Animals from several markets bring fatigue and infections with them.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Feel,<br>Step Up, Watch</h2>
+      <h2>Rest, Adapt<br>and Finish</h2>
       <p>
-        Barley has a temper.
+        A schedule for bought-in lambs.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Feel</h3>
+        <h3>Step 1: Rest</h3>
         <p>
-          Tail, back and ribs.
+          Give shade, water and hay for the first days, in separate groups.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Step Up</h3>
+        <h3>Step 2: Adapt</h3>
         <p>
-          Barley by handfuls over two weeks.
+          Increase barley in small steps over two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Watch</h3>
+        <h3>Step 3: Finish</h3>
         <p>
-          Chewing, dung and the water trough.
+          Hold a steady ration and weigh a sample group regularly.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Fattening and Grazing on the Plain</h2>
-                <p>Barley's been grown here longer than anywhere, and for just as long somebody's been giving too much of it to a sheep. A livestock feed supplement manufacturer in Baghdad's market may offer yeast, herbs or enzymes to support the rumen in the change to grain. But the change needs two weeks, long straw and an owner with character. If a ram lies there grinding his teeth on the third day, stop the barley and call the vet.</p>
-                <p>Male sheep fed on barley and bran are candidates for urinary stones. Calcium in the right proportion, salt and lots of clean water work against that. Somebody straining without result isn't constipated. That is an emergency.</p>
-                <p>Flocks on stubble and thin desert grazing walk a long way for little. Water's the first supplement. After it protein, in the form of cake or lucerne, then minerals. A livestock feed supplement may help the rumen with stalks, but it can't turn sand into hay.</p>
-                <p>Before the feasts lorries unload tired animals from ten places into a single pen. Rest, shade, water, hay and separation by origin. Check for pox and foot-and-mouth before you mix them, for you're not just buying sheep but also whatever they've met.</p>
-                <p>A puffed-up animal after wet greens or grain requires a quick look. Lively and chewing means there's perhaps time for a labelled product. Struggling for breath means a vet, now, and everyone else out of the way.</p>
-                <p>Open a savings bank. Place a table by the race, with a ledger, a pair of spectacles and a clerk, who can be anyone whose hands are honest. Every sheep comes past once a month and deposits her tail in the clerk's hands for a moment. He estimates: three kilos, firm. Or: one and a half, soft, and not amused. He enters it beside the ear number and calls next, please. After three months you can read the entire economy of the flock. The young ewes are saving. The nursing mothers have withdrawn a third, which is what it's there for. Number sixty has been going downhill since autumn for no apparent reason, so the manager would like a word, together with the vet. She has bad teeth. For overdrawn accounts there's a small pen with better hay. Interest is paid in barley, in tiny notes. In spring the bank has an open day, and visitors are allowed to guess. They always choose the largest tail. The clerk smiles. That's the ram, and he's never saved a day in his life. He inherited.</p>
-                <p>Daily minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak animals at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, milk at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Use a livestock feed supplement as a small, regular deposit. She'll know what to do with it. It'll be behind her.</p>
+                <h2>Rumen Care in Iraqi Sheep and Cattle Systems</h2>
+                <p>Barley is the usual energy feed for fattening lambs, and its value depends on how it is introduced. A livestock feed supplement manufacturer in Baghdad's market should begin with the feeding schedule. Start with a small amount, provide straw or hay and raise the grain only when dung is firm and all lambs come to the trough. Yeast, herbs or enzymes may support this period but cannot shorten it safely.</p>
+                <p>Male lambs on grain and bran receive much more phosphorus than calcium. This imbalance favours urinary stones. Suitable limestone, salt and constant access to clean water reduce the risk, and the amounts should be calculated for the whole ration. A ram that strains, kicks at his belly or passes only drops needs a veterinarian urgently.</p>
+                <p>Flocks that graze stubble after harvest find spilled grain on the first days and little protein later. Move them in slowly after a feed of roughage. As the field empties, a protein source and minerals become more useful than another energy product. In dry rangeland, distance to water limits performance before any other factor.</p>
+                <p>Demand rises before Eid, when large numbers of sheep are transported and mixed. New arrivals should be kept by origin for observation, with shade and electrolytes or stress support only as the label allows. Mouth sores, skin nodules, coughing or sudden deaths must be examined before groups are combined. Vaccination should follow the plan of a local vet.</p>
+                <p>Bloat may follow wet lucerne or a sudden grain meal. A mild case in an animal that still stands and breathes easily can be discussed with a vet, and our 100 ml product may be part of the advice. A tight left side with laboured breathing is an emergency. Remove the feed and get help without waiting.</p>
+                <p>Sheep are more sensitive to copper than cattle. Read the full composition of every mineral, concentrate and lick, then add the amounts together. Products made for cattle or poultry should not be moved to the sheep pen simply because the bag is open. Store them apart and mark each one with its species.</p>
+                <p>Mineral balance is explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery support under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking animals under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should serve one planned stage, such as arrival or grain adaptation, and end when that stage is complete.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Baghdad</h2>
-                <p>Fatteners can give arrival weight, days, barley and feast date. A livestock feed supplement supplier in Baghdad will ask how fast the barley went up. Have the honest answer ready.</p>
-                <p>Dealers should state governorate and season. A livestock feed supplement for marsh buffalo and one for desert sheep would be sold in the same shop to people who've never met.</p>
-                <p>Buy for one fattening round at a time, ahead of the heat.</p>
-                <p>Other accounts at the branch:</p>
+                <p>Useful details are the number of animals, average weight, present ration, target ration and market date. A livestock feed supplement supplier in Baghdad can see from these whether the plan allows enough time for adaptation.</p>
+                <p>Fattening units often buy by the season, while families need a few small packs. Every livestock feed supplement should carry an amount per head that both can measure.</p>
+                <p>Protect live yeast from heat and use opened packs quickly.</p>
+                <p>Products for ruminant farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For goats, cattle, buffalo and checked sheep.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and liver.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For buffalo and dairy cows.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For milkers at risk, on advice.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, as labelled.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
                 </div>
-                <p>Dealers can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a fattening pack with their name</a>.</p>
+                <p>Feed mills can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant line with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Baghdad</h2>
-                <p>Living yeast, enzymes and herbs should each be named in the permit, along with any halal question. If you need a livestock feed supplement exporter in Baghdad, start the letter with sheep, goat, cow or buffalo.</p>
-                <p>What the route looks like is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What was number sixty's balance? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast strains, enzymes and plant materials may be reviewed separately from minerals. If you need a livestock feed supplement exporter in Baghdad, give the importer the complete ingredient list for every item.</p>
+                <p>The order process appears under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To plan for the next fattening season, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Gradually over about two weeks with long roughage. Go back a step if they stop chewing or dung softens.</p>
+                        <p>Gradually over two to three weeks with long roughage. Step back if animals stop chewing or dung softens.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, keep origins apart until health is checked. Contact us as a livestock feed supplement exporter in Baghdad about stress support.</p>
+                        <p>No. Keep them by origin until their health is checked. Contact us as a livestock feed supplement exporter in Baghdad about stress support.</p>
                     </div>
                 </div>
             </div>
@@ -316,7 +316,7 @@
       "name": "How quickly may barley be increased for sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gradually over about two weeks with long roughage. Go back a step if they stop chewing or dung softens."
+        "text": "Gradually over two to three weeks with long roughage. Step back if animals stop chewing or dung softens."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Should new animals be mixed on arrival?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, keep origins apart until health is checked. Contact us as a livestock feed supplement exporter in Baghdad about stress support."
+        "text": "No. Keep them by origin until their health is checked. Contact us as a livestock feed supplement exporter in Baghdad about stress support."
       }
     }
   ]

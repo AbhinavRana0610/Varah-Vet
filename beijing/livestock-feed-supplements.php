@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Beijing | Varah";
-  $description = "Livestock feed supplement range from India for Beijing distributors, beef, sheep and goat farms and importers from Varah Healthcare: rumen, bloat, stress.";
+  $description = "Livestock feed supplement range from India for Beijing distributors, beef, sheep and goat farms. Varah Healthcare offers rumen, bloat and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Beijing,Livestock Feed Supplements supplier in Beijing,Livestock Feed Supplements exporter in Beijing,Third party manufacturing of livestock feed supplements in Beijing,Private label livestock feed supplements in Beijing";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Beijing</h1>
-                    <p class="vpro-product-subtitle">Copper Pot, Thin Mutton, Snow Against the Window</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Beef and Lamb Fattening</p>
 
                     <div class="vpro-product-features">
-                        <p>The chimney of the hotpot glows, the broth bubbles, and slices of mutton as thin as paper go in for the length of a breath. Somebody raises a glass to the north. The sheep came from there, and so did the snow. For beef, sheep and goat farms, distributors and importers that need a livestock feed supplement manufacturer in Beijing, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Hotpot restaurants and butchers in the capital keep demand for beef and lamb high, and many of the animals are finished in barns on maize-based rations. The change from grass or hay to concentrate is the most delicate time. For beef, sheep and goat farms, distributors and importers that need a livestock feed supplement manufacturer in Beijing, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feedlots, sheep barns and goat farms</li>
-                            <li><i class="fas fa-check"></i> For maize, straw, silage, peanut vine and bean meal</li>
-                            <li><i class="fas fa-check"></i> For transport from the grasslands and hard winters</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For maize, silage, straw, peanut vines and distillers grains</li>
+                            <li><i class="fas fa-check"></i> For arrival, adaptation and winter housing</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Art of the Hotpot</h2>
-                    <p class="vpro-science-desc">It applies to rumens as well.</p>
+                    <h2 class="vpro-science-title">Risks in a Fattening Barn</h2>
+                    <p class="vpro-science-desc">Each has a feeding cause that can be corrected.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Steady Heat</h3>
-                                <p>A rumen hates surprises.</p>
+                                <h3>Acidosis</h3>
+                                <p>Too much maize too soon leads to loose dung, lameness and poor intake.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Not All at Once</h3>
-                                <p>A little, then a little more.</p>
+                                <h3>Urinary Stones</h3>
+                                <p>Male animals on high-grain diets need balanced calcium, phosphorus and water.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Watch the Broth</h3>
-                                <p>Dung is the broth. Sorry.</p>
+                                <h3>Excess Sulphur</h3>
+                                <p>Large amounts of distillers grains can bring more than the animal tolerates.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Warm Up,<br>Add, Wait</h2>
+      <h2>Raise Concentrate<br>Step by Step</h2>
       <p>
-        Chopsticks down.
+        Allow two to three weeks for the full change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Warm Up</h3>
+        <h3>Step 1: Begin</h3>
         <p>
-          Hay and water on arrival.
+          Give mainly forage, with a small measured amount of concentrate.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Add</h3>
+        <h3>Step 2: Increase</h3>
         <p>
-          Concentrate in small steps.
+          Go up every few days while dung stays firm and pens are quiet.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Wait</h3>
+        <h3>Step 3: Hold</h3>
         <p>
-          Three days before the next.
+          Keep the level or step back when intake becomes irregular.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>From Grassland to Fattening Barn</h2>
-                <p>Lambs and young cattle that grew up on grass meet maize for the first time in a fattening barn, and it is love at first bite. That is the danger. A livestock feed supplement manufacturer in Beijing's market can provide yeast, enzymes and herbs that accompany the change, but the change itself needs two to three weeks, plenty of fibre and somebody who looks into the pens before breakfast.</p>
-                <p>Transport takes more than weight. Animals arrive thirsty, bruised and full of other animals' germs. Rest, water, hay, separate pens, then vaccination and parasite control as the vet directs. Stress products may support those first days and cannot replace them.</p>
-                <p>Peanut vine and maize straw are useful, but they pick up mould and plastic film from the field. Shake them out and look. Neither yeast nor binder can digest a carrier bag.</p>
-                <p>Male lambs on lots of grain can form urinary stones. Balance calcium and phosphorus, provide salt and make sure water does not freeze. If one strains and cannot pass water, call the vet at once.</p>
-                <p>Bloat in a feedlot is usually a feeding mistake that has become round. In severe cases, with difficult breathing, every minute counts and a vet must act. For mild cases in alert animals the label shows what our 100 ml product is for.</p>
-                <p>Cook for the pen. Set a real hotpot on the table for the people who feed, and give them a tray with everything on it: mutton, cabbage, noodles, tofu. The task is to tip it all in at once. The broth goes flat and cold, the meat turns grey, the noodles stick together, and nobody wants to eat. Now put on fresh broth and do it properly, a few slices at a time, waiting for the bubbles in between. While you eat, somebody reads out last week's feeding plan for pen four: Monday hay, Tuesday hay, Wednesday six kilos of maize. There will be a silence, and then a glance at the first pot, which is still standing there. Write the new plan straight away on the back of the menu, a little more every third day, with a stop if the dung goes soft. Hang it up with the grease stain on it. Everybody who was there will understand it, and the rest can be invited next week. It is the only feed course at which people ask for seconds.</p>
-                <p>Minerals are weighed at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak animals looked after at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and dairy cows at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Add a livestock feed supplement when the broth is already bubbling. Outside it is still snowing. Another slice?</p>
+                <h2>Feeding Beef Cattle and Lambs Through Adaptation</h2>
+                <p>Animals raised on grass have a rumen that is not ready for a trough of maize. A farm in need of a livestock feed supplement manufacturer in Beijing should plan the change of feed before choosing yeast, enzymes or herbs. Two to three weeks, enough long fibre and a daily walk through the pens are the basis. A rumen product may support this period and cannot shorten it.</p>
+                <p>The first days after transport are about water, rest and hay. Sort animals by size, because small lambs lose out at a crowded trough. Allow enough space for all of them to eat at once. Vaccination and parasite control follow the veterinarian's plan. Stress products can be offered for a few days when the label includes the species.</p>
+                <p>By-products keep rations affordable, but each has limits. Distillers grains supply protein and also phosphorus and sulphur. Peanut vines and maize straw may carry mould or pieces of plastic film from the field. Cottonseed meal needs care with young animals. Test, shake out and inspect these feeds, and calculate the whole ration again when one of them changes.</p>
+                <p>Urinary stones are a known problem in castrated and entire males on grain. The ration should contain clearly more calcium than phosphorus, salt should be available and water must not freeze. An animal that strains without passing urine needs a veterinarian at once. No supplement removes a blockage.</p>
+                <p>Bloat in housed cattle often follows finely ground grain, a lack of roughage or irregular feeding. Our 100 ml product is meant for mild cases in alert animals that can swallow, as described on its label. A tight left flank with difficult breathing is life-threatening, and the veterinarian has to be called without waiting for an effect.</p>
+                <p>Sheep deserve their own check before any cattle product is used. They store copper in the liver, and poisoning can appear suddenly after months of a slight excess. Read the copper content of concentrate, premix and supplement together, and keep the bags for cattle and sheep in separate places.</p>
+                <p>Daily minerals are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, weak animals under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should support a planned ration, be used for a stated time and leave a record behind.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Beijing</h2>
-                <p>Fatteners should tell us origin, arrival weight, step plan and losses in the first month. A livestock feed supplement supplier in Beijing can see from it where support is worthwhile.</p>
-                <p>Traders need one product for the change of feed and one for minerals, with different colours. A livestock feed supplement that is good for everything is generally sold only once.</p>
-                <p>Order before the autumn arrivals, not during them.</p>
-                <p>More for the pot:</p>
+                <p>Tell us the entry weight, origin, present ration, planned ration and housing. A livestock feed supplement supplier in Beijing can judge from this whether rumen, stress or bone support is relevant.</p>
+                <p>Distributors may serve large feedlots and small family barns. A livestock feed supplement for both needs the same quality, with a measure and pack that suit the number of animals.</p>
+                <p>Store yeast products in a cool, dry place.</p>
+                <p>Products for beef, sheep and goats:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Regional dealers can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sheep or beef pack of their own</a>.</p>
+                <p>Feed companies can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a fattening line under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Beijing</h2>
-                <p>Yeast strains, enzymes and herbs each have to be checked for permitted use. If you need a livestock feed supplement exporter in Beijing, state sheep, goats or beef in the first line.</p>
-                <p>See how it continues at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who tipped it all in? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Yeast strains, enzymes and herbs must be checked one by one by the importer. If you need a livestock feed supplement exporter in Beijing, ask for the exact names and sources at the beginning.</p>
+                <p>Preparation for shipment is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Is a new group arriving soon? <a href="../contact-us.php" title="Contact Us">Send the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No treatment. Correct minerals and water with an adviser, and contact us as a livestock feed supplement exporter in Beijing for composition.</p>
+                        <p>No treatment. Correct minerals and water with an adviser. As a livestock feed supplement exporter in Beijing's market we can send compositions for that calculation.</p>
                     </div>
                 </div>
             </div>
@@ -340,7 +340,7 @@
       "name": "Do you have something for urinary stones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No treatment. Correct minerals and water with an adviser, and contact us as a livestock feed supplement exporter in Beijing for composition."
+        "text": "No treatment. Correct minerals and water with an adviser. As a livestock feed supplement exporter in Beijing's market we can send compositions for that calculation."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Bishkek | Varah Healthcare";
-  $description = "Mineral mixture from India for Bishkek dairy, beef, sheep and goat farms, agrovets and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Bishkek dairy, beef, sheep and goat farms and importers. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Bishkek,Mineral Mixture supplier in Bishkek,Mineral Mixture exporter in Bishkek,Third party manufacturing of mineral mixture in Bishkek,Private label mineral mixture in Bishkek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Bishkek</h1>
-                    <p class="vpro-product-subtitle">Salt on the Stone at the Top of the Pass</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Hay, Straw and Barley Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>The herder empties a bag on a flat rock, whistles, and within minutes the slope starts moving. A thousand tongues, a sound like distant rain. Salt is the oldest telephone in the mountains. For cattle, sheep and goat farms, dairies, agrovets and importers that need a mineral mixture manufacturer in Bishkek, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Rock salt has a familiar place on mountain pasture, but it supplies mainly sodium and chloride. During housing, hay, straw and grain can leave other mineral gaps. For dairy, beef, sheep and goat farms, veterinary shops and importers that need a mineral mixture manufacturer in Bishkek, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India for ruminants.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For mountain grass, hay, straw, barley and alfalfa</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> For winter sheds rather than summer rocks</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
+                            <li><i class="fas fa-check"></i> For hay, straw, alfalfa, barley and beet pulp rations</li>
+                            <li><i class="fas fa-check"></i> 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg for farms and shops</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the Stone Can Tell You</h2>
-                    <p class="vpro-science-desc">Read it when it is empty.</p>
+                    <h2 class="vpro-science-title">How Common Feeds Change Mineral Needs</h2>
+                    <p class="vpro-science-desc">Forage tests should guide the final choice.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Licked Clean</h3>
-                                <p>They wanted salt. Of course.</p>
+                                <h3>Alfalfa</h3>
+                                <p>Usually rich in calcium, so phosphorus and trace elements need review.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Gnawed</h3>
-                                <p>Something else is missing too.</p>
+                                <h3>Barley</h3>
+                                <p>Contains more phosphorus than calcium and requires correct balancing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Ignored</h3>
-                                <p>The grass has everything. Lovely.</p>
+                                <h3>Straw</h3>
+                                <p>Low in most nutrients and unsuitable as the only winter feed.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Whistle,<br>Weigh, Share</h2>
+      <h2>Give Every Animal<br>Its Daily Share</h2>
       <p>
-        Everyone gets a place.
+        Even mixing matters as much as the formula.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Whistle</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Feed at the same hour daily.
+          Calculate the daily amount from the number and type of animals.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Weigh</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Grams per head, not per sack.
+          Blend minerals into moist feed or concentrate without lumps.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Share</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Enough trough for the shy ones.
+          Make sure weaker animals can reach the trough at the same time.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Beyond Salt: Minerals for the Shed Months</h2>
-                <p>Salt's sodium and chlorine, no more. It fetches the flock, but doesn't make bone. A mineral mixture manufacturer in Bishkek's market comes into it as soon as the green is gone: hay that's been rained on, straw and barley often have too little of several elements, in varying proportions. Which ones, that's shown by a feed test, not by the salesman's thumb.</p>
-                <p>In our product there's 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, with vitamins and lactobacillus. Cows get as a general amount 40 to 50 grams per day, and calves, sheep and goats 20 to 25. A hundred goats use 2 to 2.5 kilos a day. Over five winter months that's between 300 and 375 kilos, so calculate beforehand who really needs it.</p>
-                <p>In mountain regions iodine and selenium are sometimes scarce. Weak lambs, stiff legs, swellings at the throat are signs for a vet to look into. Don't add any of these on your own, for with selenium the distance between help and harm is short.</p>
-                <p>Sheep and copper: check the total amount first, always. Rams and wethers on barley need calcium and water, or they'll form stones.</p>
-                <p>Don't sprinkle a mixture with vitamins and live bacteria on a rock in the rain. It belongs in the feed, evenly, under a roof. Leave the rock to the salt.</p>
-                <p>Whistle for a count. In the shed scatter the day's mineral, mixed into barley, along the whole length of the trough, whistle, and stand on a crate with a watch. In the first ten seconds the strong ones are there, shoulder to shoulder. How many can fit? Sixty. How many have you got? A hundred. So forty are standing behind, politely, and those are precisely the ones you've bought it for: the young ewes, the old one with the bell, the one with twins. After two minutes the trough's empty. The big ones have had a double portion, and the forty the smell of it. Pull out another trough! Along the opposite wall, just planks, ten metres. Whistle again tomorrow. Now it runs left and right, all heads down, not one standing behind. Count to be sure. A hundred. The old one with the bell has the place at the very end and is taking her time. It cost four planks and twelve nails. The sack lasts exactly as long as calculated, because now everybody's eating their own. And the sound's back again. Distant rain, but indoors.</p>
-                <p>For milk there's <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Weigh out mineral mixture for winter and keep the salt for the pass. Two fingers in your mouth. No, like this.</p>
+                <h2>Winter Mineral Feeding Under Cover</h2>
+                <p>Salt and complete minerals serve different purposes. A mineral mixture manufacturer in Bishkek's market should explain this clearly, because many herders already provide salt and believe that all needs are covered. Salt encourages drinking and supplies sodium. It does not provide useful amounts of calcium, phosphorus or zinc for growth, bone and milk.</p>
+                <p>Our listed analysis is 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, together with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day. Calves, sheep and goats receive 20 to 25 grams. The amount should be adjusted when compound feed or another mineral is already in use.</p>
+                <p>Quantity can be planned before winter. One hundred goats at the general rate use 2 to 2.5 kilograms daily, or about 300 to 375 kilograms over 150 days. Buying for the full herd is not always necessary. Pregnant, growing and milking animals have the first claim when a ration test shows that supplies are limited.</p>
+                <p>Iodine and selenium can be low in some mountain areas. Swollen throats, weak newborns or stiff lambs should be examined, and tests should confirm the cause. Do not add selenium without professional advice, since the margin between a useful and a harmful amount is narrow. The three main values of our product do not describe either element.</p>
+                <p>Sheep are sensitive to copper, so ask for the batch analysis and add together all other sources. Male lambs on high-barley diets also need a suitable calcium to phosphorus ratio and plenty of water to reduce the risk of urinary stones. Dry cows form another special group, because a calcium-rich mineral may be unsuitable shortly before calving.</p>
+                <p>Trough space decides who receives the mineral. If the strongest animals take the first places, young ewes and older cows may get only dust. Provide enough length for the whole group or feed in two sessions. Products with vitamins and live bacteria should stay under a roof and not be spread on wet stones.</p>
+                <p>For cows in milk, read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Flock and herd products are listed under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and calving support is under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture gives the best result when forage, group size and daily intake have all been checked.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For hay, straw and barley rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Bishkek</h2>
-                <p>Mention to a mineral mixture supplier in Bishkek the number of animals, winter weeks, kilos of hay, straw and barley, and the length of the trough. The last one's not a joke.</p>
-                <p>Agrovets could sell salt and minerals next to each other, with one sentence on the difference. Mineral mixture isn't replaced by a lick stone, nor the stone by a mixture.</p>
-                <p>Order in August, share in October.</p>
-                <p>Along the same trough:</p>
+                <p>Provide head count, species, winter ration and any forage or blood results. A mineral mixture supplier in Bishkek can use these to estimate monthly quantity and discuss a possible custom formula.</p>
+                <p>Small shops may prefer one to five kilogram packs, while farm groups can use larger bags. Mineral mixture should stay in its original pack until needed, so that the batch code remains available.</p>
+                <p>Fold bags tightly after opening and store them above floor level.</p>
+                <p>Products that work beside daily minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk around calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Farm groups can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a winter mineral with their name</a>.</p>
+                <p>Mills and shops can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral blend under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Bishkek</h2>
-                <p>Limits, vitamins, live bacteria, species and languages need the importer's examination. If you need a mineral mixture exporter in Bishkek, send the winter ration and the month of delivery.</p>
-                <p>The road over the pass is described at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many were standing behind? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The review normally covers mineral sources, vitamins, bacteria and declared levels. If you need a mineral mixture exporter in Bishkek, ask for the composition and draft label before confirming the pack.</p>
+                <p>Dispatch planning is described in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export section</a>.</p>
+                <p>How many animals will you house this winter? <a href="../contact-us.php" title="Contact Us">Send the numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is a salt lick enough in winter?</span>
+                        <span>Is a salt block enough during winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It covers sodium mainly. Calcium, phosphorus, zinc and others depend on forage, so test it and calculate the rest.</p>
+                        <p>It mainly supplies sodium and chloride. Calcium, phosphorus, zinc and other needs depend on the ration and should be checked separately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much trough space do sheep need?</span>
+                        <span>How much trough space should sheep have?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Enough for all to eat at once, often 30 to 45 cm per adult, depending on size. Count who stands behind.</p>
+                        <p>Allow every adult to eat at the same time. About 40 to 45 cm per ewe is a useful guide, with more for large or heavily pregnant animals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does a flock of 100 goats need?</span>
+                        <span>How much mineral will 100 goats use?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 2 to 2.5 kg a day at the general rate. A mineral mixture supplier in Bishkek can adjust that to your ration.</p>
+                        <p>The general rate gives 2 to 2.5 kg a day. A mineral mixture supplier in Bishkek can adjust the plan after seeing the full ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can it be laid out on pasture?</span>
+                        <span>Can the mixture be offered outdoors?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, rain ruins vitamins and bacteria. Contact us as a mineral mixture exporter in Bishkek about mixing it into feed under cover.</p>
+                        <p>Use it under cover, because rain damages vitamins and live bacteria. Contact us as a mineral mixture exporter in Bishkek for storage and mixing guidance.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is a salt lick enough in winter?",
+      "name": "Is a salt block enough during winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It covers sodium mainly. Calcium, phosphorus, zinc and others depend on forage, so test it and calculate the rest."
+        "text": "It mainly supplies sodium and chloride. Calcium, phosphorus, zinc and other needs depend on the ration and should be checked separately."
       }
     },
     {
       "@type": "Question",
-      "name": "How much trough space do sheep need?",
+      "name": "How much trough space should sheep have?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Enough for all to eat at once, often 30 to 45 cm per adult, depending on size. Count who stands behind."
+        "text": "Allow every adult to eat at the same time. About 40 to 45 cm per ewe is a useful guide, with more for large or heavily pregnant animals."
       }
     },
     {
       "@type": "Question",
-      "name": "What does a flock of 100 goats need?",
+      "name": "How much mineral will 100 goats use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 2 to 2.5 kg a day at the general rate. A mineral mixture supplier in Bishkek can adjust that to your ration."
+        "text": "The general rate gives 2 to 2.5 kg a day. A mineral mixture supplier in Bishkek can adjust the plan after seeing the full ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Can it be laid out on pasture?",
+      "name": "Can the mixture be offered outdoors?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, rain ruins vitamins and bacteria. Contact us as a mineral mixture exporter in Bishkek about mixing it into feed under cover."
+        "text": "Use it under cover, because rain damages vitamins and live bacteria. Contact us as a mineral mixture exporter in Bishkek for storage and mixing guidance."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements, Antananarivo | Varah";
-  $description = "Animal nutrition supplements manufacturer in Antananarivo's market: Varah Healthcare offers iron, liver, vitamin and energy support made in India.";
+  $description = "Animal nutrition supplements supplier in Antananarivo: Varah Healthcare, India, offers iron, liver, vitamin and energy items for vets and pharmacies.";
   $keyword = "Animal Nutrition Supplements manufacturer in Antananarivo,Animal Nutrition Supplements supplier in Antananarivo,Animal Nutrition Supplements exporter in Antananarivo,Third party manufacturing of animal nutrition supplements in Antananarivo,Private label animal nutrition supplements in Antananarivo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Antananarivo</h1>
-                    <p class="vpro-product-subtitle">Ask the Ancestors, Then Ask the Vet</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support After Diagnosis and Treatment</p>
 
                     <div class="vpro-product-features">
-                        <p>In the highlands one does not take a big decision without a thought for those who came before. Most of them, if asked about a feverish cow, would tell you to hurry up and fetch someone. For clinics, farms and importers that need an animal nutrition supplements manufacturer in Antananarivo, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Liver flukes, worms, ticks and dry-season hunger can all leave animals thin and weak in Madagascar. Each cause needs its own treatment, and nutritional support has a place once that treatment has started. For clinics, veterinary pharmacies, farms and importers that need an animal nutrition supplements manufacturer in Antananarivo, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For veterinarians, animal pharmacies and importers</li>
-                            <li><i class="fas fa-check"></i> For cattle, goats, sheep and horses</li>
-                            <li><i class="fas fa-check"></i> For wet-season parasites and thin winter stock</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy and immunity</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats and sheep as labelled</li>
+                            <li><i class="fas fa-check"></i> For recovery after parasites or poor feeding</li>
+                            <li><i class="fas fa-check"></i> Iron, liver, vitamin, energy and immunity support</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What Great-Grandfather Would Say</h2>
-                    <p class="vpro-science-desc">He kept forty zebu.</p>
+                    <h2 class="vpro-science-title">Signs That Call for a Veterinarian</h2>
+                    <p class="vpro-science-desc">Supplements must not delay the examination of a sick animal.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Look at Her Properly</h3>
-                                <p>Not while talking to a neighbour.</p>
+                                <h3>Swelling Under the Jaw</h3>
+                                <p>Flukes, worms or low blood protein may be involved.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Do Not Mix Everything</h3>
-                                <p>He once did. Once.</p>
+                                <h3>Fever or Skin Lumps</h3>
+                                <p>A contagious disease is possible, so separate the animal.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Send for Help Early</h3>
-                                <p>The road is long.</p>
+                                <h3>Sudden Death</h3>
+                                <p>Do not open the carcass. Anthrax has to be considered.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Remember,<br>Examine, Act</h2>
+      <h2>From Diagnosis<br>to Recovery Feeding</h2>
       <p>
-        With thanks to all concerned.
+        Each stage has a clear purpose.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Remember</h3>
+        <h3>Step 1: Examine</h3>
         <p>
-          When was she last quite well?
+          A vet checks gums, dung, temperature and feeding history.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Examine</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Gums, dung, skin, breath, feet.
+          The right medicine is given at the right dose.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Act</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          As the vet advises, until the last day.
+          Good feed and a labelled supplement are given for a set period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Sick Days in a Wet Highland Season</h2>
-                <p>Flukes from the rice fields, ticks, worms and wet nights wear animals down little by little. An animal nutrition supplements manufacturer in Antananarivo's market can offer iron, liver and vitamin support for the time after treatment. The treatment itself has to be found by someone who's looked at the dung and not only at the owner's face, however worried it may be.</p>
-                <p>A zebu's hump is a savings book. When it leans to one side and shrinks, she's been paying in advance for months. Don't try to refill it in a week. Better grass, crop residues with something added, and worm control will do it slowly, and only then might energy or vitamins make a difference.</p>
-                <p>Lumpy skin, sudden deaths or blood from body openings are not matters for a pharmacy counter. Keep people and dogs away, don't open the carcass and call the veterinary service. Anthrax and other diseases don't forgive curiosity.</p>
-                <p>In many places medicines arrive in reused bottles, with a good story and no label. Refuse them. A sealed pack with composition, species and date might cost more on Monday and will be cheaper by Sunday.</p>
-                <p>Goats in the dry south and cows in the wet centre live, medically speaking, in two countries. Advice should say for which it's meant. Ours will ask you first.</p>
-                <p>Hold a family council. Put chairs in a circle beside the patient, with one left empty for great-grandfather. Going round, each person says one thing that they've seen themselves, and places a pebble on the empty chair for it. She hasn't chewed since morning, pebble. Her dung was like water, pebble. Anyone who says perhaps it's because of the moon has to keep the pebble in his hand. When all have spoken, count. Six pebbles lie on the chair and four in pockets. Now ring the vet and read out the six. In the meantime no one may give her anything, since that was great-grandfather's own rule, made after the incident. The vet arrives, finds the matter half solved and asks who organised this. Everyone looks at the empty chair. When she's well, use the four remaining pebbles to mend the path to the pen, where they'll be of more use than they were as theories. The moon, incidentally, has been cleared of all suspicion.</p>
-                <p>Next come good days with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and, for cows in milk, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Let animal nutrition supplements end when they were meant to. Thank everyone present, including the chair.</p>
+                <h2>Recovery Support for Highland and Southern Herds</h2>
+                <p>Cattle that graze near rice fields and wet hollows can pick up liver flukes from the snails living there. An animal nutrition supplements manufacturer in Antananarivo's market can offer liver and iron support for the recovery period, but these products do not kill flukes. A veterinarian has to choose the treatment and decide when it should be repeated.</p>
+                <p>Weight loss in zebu is usually gradual. The hump shrinks and the ribs begin to show after several months of poor pasture. Such an animal cannot be restored within a week. Better forage, a protein source and parasite control should come first, followed by vitamins or energy support where they serve a purpose.</p>
+                <p>Conditions in the dry south are very different. Goats and sheep there may walk far for water and depend on shrubs for much of the year. Long periods without green feed can reduce vitamin A intake. In the wet highlands, parasites and foot problems are more likely. Advice printed for one region should not be copied to the other.</p>
+                <p>Calves and adult cows should not receive the same course simply because both look weak. Age, weight, pregnancy and the cause of illness all matter. Follow the species and dose on the label, and avoid giving two products that contain the same vitamins or iron. More is not better, and iron in excess can be harmful.</p>
+                <p>Animals with high fever, bleeding, nervous signs or numerous skin lumps must be reported to the veterinary service. Keep people, dogs and other stock away from any animal that has died without explanation. A pharmacy should refer these cases immediately and not offer a tonic.</p>
+                <p>Veterinary pharmacies protect their customers by selling only sealed packs with composition, species, batch number and expiry date. Keep a simple record of what was sold and for which animal. The importer should confirm how each formula is classified, because a claim to treat disease may place it under medicine rules.</p>
+                <p>After recovery, animals can return to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and a balanced ration. Digestive products are listed under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and lactating cows have their own page at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements are intended for a limited period with a known reason, not for permanent use.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Antananarivo</h2>
-                <p>Veterinary pharmacies should state region and season first. An animal nutrition supplements supplier in Antananarivo will then separate wet highland cases from dry southern ones.</p>
-                <p>Go through contents, species, claims and storage with a specialist. Animal nutrition supplements must be sold as support, in sealed packs, with a last day.</p>
-                <p>Hold a sensible stock before the cyclone months and a list of what can wait.</p>
-                <p>When the hump stands up again:</p>
+                <p>Please state the region, species and type of recovery case you see most often. An animal nutrition supplements supplier in Antananarivo can use this to prepare a short list for a clinic or pharmacy.</p>
+                <p>Ask for the composition before you decide on quantity. Animal nutrition supplements should then be reviewed by a veterinarian for species, dose and possible overlap with other products.</p>
+                <p>Store liquids away from heat and keep opened bottles tightly closed.</p>
+                <p>Products for the weeks after recovery:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, daily.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, if advised.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and broilers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Pharmacies and importers may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own labelled range</a>.</p>
+                <p>Pharmacy groups may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a labelled range of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Antananarivo</h2>
-                <p>Bring in a specialist before you bring in a pallet. If you need an animal nutrition supplements exporter in Antananarivo, send us composition questions, species and the wording you plan to use.</p>
-                <p>How things proceed is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>How many pebbles were on the chair? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Each formula has to be classified by the importer as feed or veterinary product before shipment. If you need an animal nutrition supplements exporter in Antananarivo, send your questions on ingredients together with the wording you plan to use.</p>
+                <p>General steps are given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For composition data, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does a leaning, shrinking hump mean?</span>
+                        <span>Why does the hump of a zebu shrink?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The animal has used up reserves. Look for poor feed, parasites or illness, and rebuild condition gradually with advice.</p>
+                        <p>The animal has used its reserves. Look for poor feed, parasites or illness, then rebuild condition gradually with veterinary advice.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Anthrax is possible. Keep everyone away and call the veterinary service, which will decide what to do.</p>
+                        <p>No. Anthrax is possible. Keep people and animals away and call the veterinary service, which will decide what to do.</p>
                     </div>
                 </div>
 
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does a leaning, shrinking hump mean?",
+      "name": "Why does the hump of a zebu shrink?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The animal has used up reserves. Look for poor feed, parasites or illness, and rebuild condition gradually with advice."
+        "text": "The animal has used its reserves. Look for poor feed, parasites or illness, then rebuild condition gradually with veterinary advice."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "May I open an animal that died suddenly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Anthrax is possible. Keep everyone away and call the veterinary service, which will decide what to do."
+        "text": "No. Anthrax is possible. Keep people and animals away and call the veterinary service, which will decide what to do."
       }
     },
     {

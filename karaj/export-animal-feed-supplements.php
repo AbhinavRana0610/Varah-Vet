@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Karaj</h1>
-                    <p class="vpro-product-subtitle">On the Mountain Road You Switch Your Lights On Before the Tunnel</p>
+                    <p class="vpro-product-subtitle">Legal Clearance First, Then Registration, Labels, Production and Dispatch</p>
 
                     <div class="vpro-product-features">
-                        <p>To the sea it's one of the most beautiful roads in the world, and one of the narrowest. Rock on the left, river on the right, a tunnel every few minutes, and suddenly a barrier: closed for today, turn round. Those who know it turn round. For organisations that need an export animal feed manufacturer in Karaj, VARAH HEALTHCARE makes cattle, livestock and poultry products in India, with agreed formulas, labels and packing.</p>
+                        <p>Supplying feed products to Iran is possible only when every legal and practical condition is met. The first task is therefore a set of written answers, before samples or prices are discussed. For organisations that need an export animal feed manufacturer in Karaj, VARAH HEALTHCARE makes cattle, livestock and poultry products in India, with agreed formulas, label content, packing and batch documents.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For authorised importers with completed checks</li>
                             <li><i class="fas fa-check"></i> Law, sanctions, bank, insurance and carrier first</li>
                             <li><i class="fas fa-check"></i> Registration and Persian label before production</li>
-                            <li><i class="fas fa-check"></i> If the barrier is down, we turn round</li>
+                            <li><i class="fas fa-check"></i> No order without written clearance</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Before the Tunnel</h2>
-                    <p class="vpro-science-desc">Lights on.</p>
+                    <h2 class="vpro-science-title">Answers Needed Before a Quotation</h2>
+                    <p class="vpro-science-desc">Each one must be recent and in writing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Lights</h3>
-                                <p>Written legal answers.</p>
+                                <h3>Legal Position</h3>
+                                <p>The buyer's advisers review the law, sanctions, the parties and the goods.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Brakes</h3>
-                                <p>The right to say stop.</p>
+                                <h3>Payment and Cover</h3>
+                                <p>A bank and an insurer confirm that they accept this transaction.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Barrier</h3>
-                                <p>A no. It counts.</p>
+                                <h3>Product Status</h3>
+                                <p>The importer confirms class, registration needs and label wording.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Light Up,<br>Look, Drive</h2>
+      <h2>The Order<br>of Work</h2>
       <p>
-        No overtaking.
+        No step begins until the previous one is closed.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Light Up</h3>
+        <h3>Step 1: Clear</h3>
         <p>
-          Advisers, bank, insurer reply.
+          Collect the legal, banking, insurance and carrier decisions.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Approve</h3>
         <p>
-          Importer clears the product.
+          Agree on formula, sample, Persian label and packing.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Drive</h3>
+        <h3>Step 3: Produce</h3>
         <p>
-          Quotation, batch, papers.
+          Make, test, code and pack the batch, then prepare documents.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Lights On Before You Drive In</h2>
-                <p>An enquiry from here starts with a check, not with a sample. An export animal feed manufacturer in Karaj's trade network needs to know from the buyer that qualified advisers of their own have examined the transaction and all those involved: law, sanctions, payment through a bank, insurance, carrier. In writing. We give no legal advice, and we don't suggest other roads if this one's closed. A barrier is a barrier.</p>
-                <p>If the way's clear, the importer goes on to class, registration, ingredient lists, halal evidence per item and a Persian label. From us come composition, specification, batch analysis, packing data and drafts. We mark gaps as gaps.</p>
-                <p>Payment terms are part of the written agreement and stand before the purchase of raw materials.</p>
-                <p>Then think of winter: snow on the passes, frost in the lorry, and in summer the reverse. Liquids and vitamins need suitable months and suitable packing.</p>
-                <p>One product is a good start. Feed companies like to take one that fits into their existing range and explains itself.</p>
-                <p>Drive through the tunnels. Darken a corridor and hang blankets across it at five points. Each blanket is a tunnel with a name: law, sanctions, bank, insurance, carrier. The driver has a torch, but it only works if it gets a battery before each tunnel, and a battery is a written answer. Off you go. Before the first there's a letter from the adviser, click, light, through. Before the second another. Before the third somebody whispers: just drive in, it's short, there'll be light again in a minute. Stop here. What does one do in a dark tunnel on a mountain road? One hears the oncoming lorry before one sees it. The driver stays put, switches on the hazard lights and waits for his battery. That can take weeks. Read something. If in the end there's a note hanging on the blanket saying closed, turn the car round, drive back, and have lunch by the river, it's lovely there too. Nobody looks for a way over the rocks. If all five batteries have been handed over, though, you come out at the end of the corridor, and there's the kitchen with tea in it and a window with a view. There you may at last talk about products, sizes, colours and prices. One more look back: on each blanket there's now an empty battery pinned up, with the date. You can file that. The next time it'll go more quickly, but every tunnel wants a fresh battery. Old ones are no good. You'd notice that in the middle.</p>
-                <p>With tea come <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Take one export animal feed product and five fresh batteries. Lights on?</p>
+                <h2>Preparing an Export Order Correctly</h2>
+                <p>Enquiries from Karaj usually begin with a product list. The correct beginning is a legal review. An export animal feed manufacturer in Karaj's trade network must know that the buyer has asked qualified advisers about the goods, the companies involved and the route of payment. We offer no legal advice and no alternative routes. When a bank, insurer or carrier refuses, the order stops.</p>
+                <p>Rules and commercial practice can change between one order and the next. A confirmation given last year is not enough for a shipment planned today. Ask for a dated reply that names the present transaction, and keep it with the contract. The same applies to repeat orders of an identical product.</p>
+                <p>Once clearance exists, the importer can turn to the product itself. The competent authority decides how a mineral, a vitamin liquid or a herbal formula is classified. Ingredient lists, specifications and halal evidence may be requested for each item. We provide available documents and say openly when something cannot be supplied.</p>
+                <p>The Persian label should be translated by someone who understands feeding terms, then compared with the approved formula. Quantities, species, warnings, storage and batch details have to match. The importer signs the final version. Printing starts after that signature, since a single changed value can make thousands of labels unusable.</p>
+                <p>Seasonal conditions affect packing. Mountain roads and northern provinces are cold in winter, while southern ports are extremely hot in summer. Liquids need strong caps and cartons, and vitamins need protection from long exposure to heat. Discuss the likely month of transport before the pack is chosen, not after production.</p>
+                <p>The contract should state the currency and payment terms, the delivery term, the point at which risk passes and the action to be taken if a permit is refused. Raw materials are bought against an agreed order. We prepare batch analysis, invoice and packing list for the goods we make.</p>
+                <p>Starting with one product keeps the paperwork manageable. Compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, then select the item with the clearest demand. A second export animal feed order can follow when the first has passed every stage.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Karaj</h2>
-                <p>In its first letter an export animal feed supplier in Karaj's trade network expects the importer, five results, the product, the species and an annual quantity.</p>
-                <p>Old confirmations aren't enough, since rules change. Export animal feed needs answers with a recent date.</p>
-                <p>One version number links formula, offer and label.</p>
-                <p>By the river:</p>
+                <p>Include the importer's details, the written clearances, the product, species and yearly quantity in your first message. An export animal feed supplier in Karaj's trade network can then check whether the request is complete.</p>
+                <p>Give every document a version number. Export animal feed projects often fail on small differences between the formula, the offer and the printed label.</p>
+                <p>Tell us early about any special marking or pallet requirement.</p>
+                <p>Products that may be considered:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy farms.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For veterinary practices.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>Your own number plate can be found at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Businesses selling under their own mark should also read <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Karaj</h2>
-                <p>We take responsibility for goods, tests and batch papers. As an export animal feed exporter in Karaj's trade network, we depend on the buyer for legal clearance and on the importer for registration, duties and sale.</p>
-                <p>No promise of arrival, but news until dispatch.</p>
-                <p>Which battery is missing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Our responsibility covers the agreed goods, tests and batch papers. As an export animal feed exporter in Karaj's trade network, we rely on the buyer for legal clearance and on the importer for registration, duty and sale.</p>
+                <p>We report progress until dispatch, but nobody can promise the outcome of an official decision.</p>
+                <p>Are all written answers ready? <a href="../contact-us.php" title="Contact Us">Send them to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,11 +284,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do we receive samples?</span>
+                        <span>When can samples be sent?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>After the checks, if samples may be brought in. An export animal feed supplier in Karaj's trade network should confirm that with the importer.</p>
+                        <p>After the legal checks, if samples may be imported. An export animal feed supplier in Karaj's trade network should confirm this with the importer.</p>
                     </div>
                 </div>
 
@@ -329,10 +329,10 @@
     },
     {
       "@type": "Question",
-      "name": "When do we receive samples?",
+      "name": "When can samples be sent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "After the checks, if samples may be brought in. An export animal feed supplier in Karaj's trade network should confirm that with the importer."
+        "text": "After the legal checks, if samples may be imported. An export animal feed supplier in Karaj's trade network should confirm this with the importer."
       }
     },
     {

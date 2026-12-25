@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Beijing | Varah Healthcare";
-  $description = "Mineral mixture from India for Beijing dairy, beef, sheep and goat farms and importers from Varah Healthcare: calcium, phosphorus, zinc, vitamins.";
+  $description = "Mineral mixture from India for Beijing dairy, beef, sheep and goat farms and importers. Varah Healthcare supplies calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Beijing,Mineral Mixture supplier in Beijing,Mineral Mixture exporter in Beijing,Third party manufacturing of mineral mixture in Beijing,Private label mineral mixture in Beijing";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Beijing</h1>
-                    <p class="vpro-product-subtitle">An Abacus Clicks, and Zinc Moves Up by One Bead</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Rations Calculated by Source</p>
 
                     <div class="vpro-product-features">
-                        <p>In an old pharmacy there still lies an abacus beside the till. The lady flicks three beads, says a price and is right, while the machine next to her is still starting up. Rations deserve that kind of finger. For dairy, beef, sheep and goat farms, distributors and importers that need a mineral mixture manufacturer in Beijing, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Northern Chinese rations can contain minerals from many places: premix, bought concentrate, alfalfa, bran, water and licks. A further product is useful only when the sum shows a gap. For dairy, beef, sheep and goat farms, feed mills and importers that need a mineral mixture manufacturer in Beijing, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, goats, calves and checked sheep</li>
-                            <li><i class="fas fa-check"></i> For silage, straw, alfalfa, maize and bran</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves, goats and sheep after a copper check</li>
+                            <li><i class="fas fa-check"></i> For silage, straw, alfalfa, maize and bran rations</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> For farms that count before they pour</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg, custom blends on request</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Three Rods on the Abacus</h2>
-                    <p class="vpro-science-desc">Clear it before you begin.</p>
+                    <h2 class="vpro-science-title">Minerals in Common Northern Feeds</h2>
+                    <p class="vpro-science-desc">Each feed shifts the balance in its own direction.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Ones</h3>
-                                <p>What the forage gives.</p>
+                                <h3>Alfalfa</h3>
+                                <p>Brings a good amount of calcium along with protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Tens</h3>
-                                <p>What the concentrate adds.</p>
+                                <h3>Wheat Bran</h3>
+                                <p>Contains much phosphorus and very little calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Hundreds</h3>
-                                <p>What is really still missing.</p>
+                                <h3>Maize and Straw</h3>
+                                <p>Provide little calcium, and straw is low in most useful minerals.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Clear,<br>Add, Read</h2>
+      <h2>Calculate Before<br>You Order</h2>
       <p>
-        No battery required.
+        A short table is enough for most farms.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Clear</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Forget last year's recipe.
+          Write down every feed and mineral source in kilograms per head.
         </p>
       </div>
 
@@ -175,7 +175,7 @@
         </div>
         <h3>Step 2: Add</h3>
         <p>
-          Every feed, with its minerals.
+          Total calcium, phosphorus, zinc, copper and selenium.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Read</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          And only then buy.
+          Fill only the gap and check the result after a ration change.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Counting Minerals Before Buying Them</h2>
-                <p>In a modern ration minerals tend to come from several places at once: the premix, the bought concentrate, the lick, the water. A mineral mixture manufacturer in Beijing's market should ask for all of these labels first. On a large dairy with a complete premix our product may be unnecessary. On a sheep or beef farm with straw, bran and home-mixed maize it may close a real gap.</p>
-                <p>One kilogram provides 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, with vitamins and lactobacillus. As a general guide adult cattle receive 40 to 50 grams a day, and calves, goats and sheep 20 to 25 grams. Fifty beef cattle would use 2 to 2.5 kilos daily, so a 20 kg pack lasts eight to ten days.</p>
-                <p>Bran and grain bring much phosphorus, alfalfa brings much calcium. Mixed without thinking, either can tip the balance. For wethers and rams the wrong ratio may lead to stones, which are easier to prevent than to pass.</p>
-                <p>Selenium and copper have a narrow path between too little and too much. Soils in parts of China are poor in selenium, others are rich. Test feed or blood through a vet, and never add single trace elements on suspicion. Sheep need particular care with copper.</p>
-                <p>Keep bags closed, dry and off the floor. In dusty winter barns an open sack collects everything except customers.</p>
-                <p>Bring out the abacus. If there is none, thread buttons on three strings and stretch them across a crate. Agree that one button stands for five grams of calcium, then feed the crate as you would a cow. Straw: hardly a movement. Alfalfa: click, click, click, click. Maize: nothing at all, though somebody insists. Bran: also nearly nothing, but the phosphorus string beneath it gives a loud rattle. Now the bought concentrate, whose label has to be fetched from the bin, where it has been wrapped round a sandwich. Click, click. Then look at the strings together. Calcium is almost there, phosphorus was there long ago, and zinc has not moved a single button since breakfast. That is the moment to talk about grams, not before. Whoever wanted to buy two different mineral products this morning may move the buttons for both and see them pile up at the far end, with nowhere left to go. The farm's accountant has been leaning in the doorway for a while. She asks whether she might borrow the crate.</p>
-                <p>Milk herds continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, beef and sheep with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving cows with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Weigh mineral mixture to the last bead. Click. That will be all, thank you.</p>
+                <h2>Adding Minerals Without Doubling Them</h2>
+                <p>The labels already on the farm are the best starting point. Before a buyer contacts a mineral mixture manufacturer in Beijing, someone should collect the data of the premix, concentrate and lick. A large dairy that feeds a complete premix may need nothing more. A sheep or beef farm that mixes straw, bran and maize at home is far more likely to have a gap.</p>
+                <p>Our product contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, together with vitamins and lactobacillus. Adult cattle generally receive 40 to 50 grams a day, and calves, sheep and goats 20 to 25 grams. These amounts have to be entered in the ration, not simply added on top of it.</p>
+                <p>Quantity is easy to estimate. Fifty adult cattle at 40 to 50 grams each use 2 to 2.5 kilograms a day, so a pack of 20 kilograms lasts about eight to ten days. If the bag is empty much sooner, the measure is too generous or another group has access. If it lasts for weeks, many animals are missing their share.</p>
+                <p>The ratio of calcium to phosphorus matters in particular for fattening males. Bran, grain and distillers grains bring much phosphorus, and too little calcium beside them favours urinary stones. Breeding cows and growing calves need both minerals for bone, milk and fertility. An adviser can work out the right level for each group.</p>
+                <p>Selenium and copper leave little room between shortage and excess. Soils in some parts of China are known to be poor in selenium, while others are rich in it. Our product does not list selenium as a main value, so it is no answer to a proven deficiency. Test feed or blood through a veterinarian, and check copper from all sources before sheep receive any mineral.</p>
+                <p>Dry cows near calving are a special case. A calcium-rich mineral can work against the diet that prepares them for milk production, so ask the nutritionist before it is used in this group. In every barn, keep the bag closed, dry and off the floor, and mix the measured amount well into the ration.</p>
+                <p>Milk herds can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, beef and sheep farms with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving cows with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture has done its job when the calculated need is covered and nothing is supplied twice.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, silage and mixed rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Beijing</h2>
-                <p>Photograph every label in the feed store and send the pictures along with daily kilos. A mineral mixture supplier in Beijing can then say how many beads are free.</p>
-                <p>Distributors ought to separate farms with complete premix from farms without. Mineral mixture is a sensible offer to the second group only.</p>
-                <p>For sheep, ask about copper in writing before ordering.</p>
-                <p>On the other rods:</p>
+                <p>Send the ration, animal weights, production level and labels of all mineral sources. A mineral mixture supplier in Beijing can then say whether the standard formula fits or a custom blend should be discussed.</p>
+                <p>Home mixers need an exact scale more than a large bucket. Mineral mixture should be weighed per batch and blended with a carrier before it goes into the mixer.</p>
+                <p>Compare the batch code with the delivery papers.</p>
+                <p>Products to combine after calculation:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef, sheep and goats.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk around calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Distributors can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack under their name</a>.</p>
+                <p>Feed mills can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Beijing</h2>
-                <p>Maximum levels, vitamin forms, live bacteria and species have to be checked for China. If you need a mineral mixture exporter in Beijing, attach the importer's limits to your enquiry.</p>
-                <p>What happens after that is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Which string never moved? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer may ask about the origin of the phosphate, heavy metal limits and the lactobacillus strain. A mineral mixture exporter in Beijing's market should be asked for these data before the price is discussed.</p>
+                <p>More information is given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have your ration figures at hand? <a href="../contact-us.php" title="Contact Us">Share them with us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,7 +270,7 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is it needed beside a complete premix?</span>
+                        <span>Is a mineral product needed beside a complete premix?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -300,7 +300,7 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can sheep have it?</span>
+                        <span>Can sheep receive this mineral product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -319,7 +319,7 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is it needed beside a complete premix?",
+      "name": "Is a mineral product needed beside a complete premix?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Usually not. Add up all sources first, since doubling minerals wastes money and can do harm."
@@ -343,7 +343,7 @@
     },
     {
       "@type": "Question",
-      "name": "Can sheep have it?",
+      "name": "Can sheep receive this mineral product?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Only after the copper content of the whole diet is checked. Contact us as a mineral mixture exporter in Beijing for the batch figures."

@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Baku | Varah Healthcare";
-  $description = "Calcium liquid from India for Baku dairies, buffalo and cow farms, vets, layer houses and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Baku dairies, vets, layer farms and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Baku,Calcium Liquid supplier in Baku,Calcium Liquid exporter in Baku,Third party manufacturing of calcium liquid in Baku,Private label calcium liquid in Baku";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Baku</h1>
-                    <p class="vpro-product-subtitle">Here the Ground Itself Burns. Keep a Small Flame.</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Cows Near Calving and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>There is a hillside near the city that has been on fire for longer than anyone remembers, burning quietly out of the rock. In a barn on calving night one wants just such a light: small, steady, never going out. For dairies, cow and buffalo farms, vets, layer houses and importers that need a calcium liquid manufacturer in Baku, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Older and high-yielding cows are most likely to run short of calcium in the first days after calving. Rations rich in lucerne can add to the difficulty if they are fed right up to that day. For dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Baku, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows and buffalo marked by a vet</li>
-                            <li><i class="fas fa-check"></i> For laying hens where labelled</li>
+                            <li><i class="fas fa-check"></i> For at-risk cows selected with a vet</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label includes them</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Away from sun, frost and salty wind</li>
+                            <li><i class="fas fa-check"></i> Bottles and cans from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Keeping the Flame</h2>
-                    <p class="vpro-science-desc">Attention, measured in small amounts.</p>
+                    <h2 class="vpro-science-title">Recognising a Calcium Problem</h2>
+                    <p class="vpro-science-desc">Early signs are easy to miss at night.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Before</h3>
-                                <p>The list is written, the phone charged.</p>
+                                <h3>First Stage</h3>
+                                <p>Restlessness, cold ears, muscle tremor and an unsteady walk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>During</h3>
-                                <p>Eyes open, hands clean.</p>
+                                <h3>Second Stage</h3>
+                                <p>The cow lies down, looks dull and turns her head to her flank.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>After</h3>
-                                <p>Do not blow it out too soon.</p>
+                                <h3>Final Stage</h3>
+                                <p>She lies flat and loses consciousness, and her life is in danger.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Light,<br>Shield, Tend</h2>
+      <h2>Before, During<br>and After Calving</h2>
       <p>
-        Never beside the straw.
+        Prepare the list of risk cows in advance.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Light</h3>
+        <h3>Step 1: Before</h3>
         <p>
-          A safe lamp, well placed.
+          Adjust the dry-cow ration about three weeks ahead.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Shield</h3>
+        <h3>Step 2: During</h3>
         <p>
-          From the wind, for calf and cow.
+          Provide a dry, clean and sheltered place for calving.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Tend</h3>
+        <h3>Step 3: After</h3>
         <p>
-          Look in every half hour.
+          Check standing, chewing, drinking and milk several times a day.
         </p>
       </div>
     </div>
@@ -204,14 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Night of Calving and the Day After</h2>
-                <p>A good cow empties her calcium into the first milk within hours. Most manage, some don't. A calcium liquid manufacturer in Baku's market relies on a vet to say beforehand who might not: older, heavy milkers, those who have gone down before. If such a cow stands, reacts and swallows, use the labelled product at the time planned. If she doesn't, close the bottle.</p>
-                <p>A cow lying with her head turned into her flank isn't asleep. Bring her up on to her chest, get the wind off her, call the vet and don't pour anything. Oral calcium in the lungs turns one emergency into two, and the second is worse.</p>
-                <p>The north wind chills a wet calf and a tired mother in no time. Hang up tarpaulins on that side a week ahead. Afterwards use lukewarm water, dry straw and hay from the good stack.</p>
-                <p>Lucerne is excellent for milk and awkward right before calving because of its potassium and calcium. Ask for a dry-cow ration by the numbers. It's the cheapest calcium product known, and there's none in it.</p>
-                <p>Calcium Gold provides 6000 mg in 100 ml, Calcium Xtrapower 3000 mg. For layers first look at coarse lime, age, light, feed intake and liver. Then use a labelled liquid for the days stated, in clean lines.</p>
-                <p>Set out twelve little lights. Battery ones, please, there's straw about. Line them up on the ledge at dusk, one for each half hour of the watch after calving, all switched on. Whoever looks in switches one off, though only once they've said aloud what they saw: standing, ears warm, drinking. Lying, chewing, bright eyes. If you can't say it because you only opened the door a crack, the light stays on, and accuses you. From the house you can see through the window how many are still burning. Nine? Then somebody's fallen asleep over the tea. When the last light's off, six hours have passed, and she's been seen twelve times by a waking human being. If she's up and eating, go to bed. If at any light the sentence doesn't sound right, ring up, since no one ever had to apologise for calling at the seventh. In the morning collect them and change the batteries. The hillside outside the city has been doing this without batteries for ages, but it doesn't have a cow.</p>
-                <p>Then follow <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and, for shells, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Put calcium liquid back in its cupboard. She's glowing a bit herself, in that light. It might be pride. It might be hay.</p>
+                <h2>Calcium Management for Dairy Cows and Layers</h2>
+                <p>Milk fever is largely a feeding matter that begins before the calf is born. A calcium liquid manufacturer in Baku's market should ask what dry cows eat before speaking about bottles. Large amounts of lucerne supply calcium and potassium, and both make it harder for the cow to release calcium from her bones when milk starts to flow.</p>
+                <p>The usual answer is a separate dry-cow ration with less lucerne, more grass hay or straw and enough magnesium. A nutritionist should calculate it. Calcium-rich mineral products are generally reduced or removed during this period and returned after calving.</p>
+                <p>Oral calcium suits a cow that is standing, alert and able to swallow. Give the labelled amount slowly, with the head only slightly raised, and allow her to swallow between portions. Veterinarians often select cows in their third or later lactation and cows that had milk fever before.</p>
+                <p>A cow that is lying down and dull needs a veterinarian at once. Give nothing by mouth, because the liquid can enter the lungs. Roll her onto her chest, support her with straw bales and protect her from wind or sun until help arrives. Intravenous treatment is a veterinary task.</p>
+                <p>Strong winds are common around the Absheron peninsula and can chill a wet cow quickly. A calving pen with solid walls, dry straw and lukewarm drinking water helps recovery. In summer the same pen needs shade and air.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml and Calcium Xtrapower contains 3000 mg. Vitamin D3, B12, phosphorus and the herbs Shatavari and Jivanti complete both formulas. For layers, first examine feed intake, coarse limestone, age and heat, then use a labelled liquid only for the stated days.</p>
+                <p>Keep a simple calving sheet with time of birth, product given, amount and the next check. Night staff can then see what has already been done.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the weeks after calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the daily ration and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shell quality. Calcium liquid is a support for chosen animals and does not replace dry-cow feeding.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +230,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Baku</h2>
-                <p>Dairies should send the number of older cows and calving months to a calcium liquid supplier in Baku. For village practices the count of listed cows in the whole valley is better.</p>
-                <p>Write buffalo separately. Calcium liquid directions have to be confirmed for them, and their size deceives.</p>
-                <p>Layer farms should enclose hen age and the size of lime grit, preferably a pinch of it in an envelope.</p>
-                <p>By the same light:</p>
+                <p>Let us know how many cows calve each month and how many are in their third lactation or older. A calcium liquid supplier in Baku can estimate the quantity and the right strength from these numbers.</p>
+                <p>Rural vets usually prefer smaller bottles, while large dairies use cans with a measuring jug. Calcium liquid should be ordered in sizes that are finished well before the expiry date.</p>
+                <p>Protect containers from frost, strong sun and rough handling.</p>
+                <p>Related support for cows and hens:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For the weeks after calving.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For everyday balance.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and appetite.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, as labelled.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Veterinary suppliers might plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle with their name</a>.</p>
+                <p>Veterinary wholesalers can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Baku</h2>
-                <p>Registration needs strength, species, herbs, vitamins and claims, for each version. If you need a calcium liquid exporter in Baku, have the vet choose before the importer files.</p>
-                <p>The rest is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>At which light did you ring? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbal ingredients and vitamin levels are reviewed separately from calcium content. If you need a calcium liquid exporter in Baku, tell the importer which of the two products you have selected before the file is prepared.</p>
+                <p>Carton strength and sealing are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Have questions about risk cows? <a href="../contact-us.php" title="Contact Us">Get in touch</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How long should a cow be watched after calving?</span>
+                        <span>How long should a cow be observed after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Closely for the first hours and regularly for a day or two, with extra care for those a vet has listed.</p>
+                        <p>Check her often during the first day and regularly for two to three days, with extra attention to older and high-yielding cows.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is lucerne hay good right before calving?</span>
+                        <span>Is lucerne suitable just before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Large amounts may upset mineral balance. Let a nutritionist set the dry-cow ration.</p>
+                        <p>Large amounts are usually not, because of calcium and potassium. Ask a nutritionist for a separate dry-cow ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which pack suits a rural vet?</span>
+                        <span>Which pack size suits a rural vet?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Small bottles with long remaining shelf life. A calcium liquid supplier in Baku can advise by listed cows per month.</p>
+                        <p>Small bottles with good remaining shelf life. A calcium liquid supplier in Baku can suggest a number based on calvings per month.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can laying hens receive it with any feed?</span>
+                        <span>Can laying hens be given this product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after the calcium in the ration is counted. Contact us as a calcium liquid exporter in Baku for label directions.</p>
+                        <p>Yes, if hens are named on the label and dietary calcium has been counted. Ask us as a calcium liquid exporter in Baku for directions.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How long should a cow be watched after calving?",
+      "name": "How long should a cow be observed after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Closely for the first hours and regularly for a day or two, with extra care for those a vet has listed."
+        "text": "Check her often during the first day and regularly for two to three days, with extra attention to older and high-yielding cows."
       }
     },
     {
       "@type": "Question",
-      "name": "Is lucerne hay good right before calving?",
+      "name": "Is lucerne suitable just before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Large amounts may upset mineral balance. Let a nutritionist set the dry-cow ration."
+        "text": "Large amounts are usually not, because of calcium and potassium. Ask a nutritionist for a separate dry-cow ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Which pack suits a rural vet?",
+      "name": "Which pack size suits a rural vet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Small bottles with long remaining shelf life. A calcium liquid supplier in Baku can advise by listed cows per month."
+        "text": "Small bottles with good remaining shelf life. A calcium liquid supplier in Baku can suggest a number based on calvings per month."
       }
     },
     {
       "@type": "Question",
-      "name": "Can laying hens receive it with any feed?",
+      "name": "Can laying hens be given this product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after the calcium in the ration is counted. Contact us as a calcium liquid exporter in Baku for label directions."
+        "text": "Yes, if hens are named on the label and dietary calcium has been counted. Ask us as a calcium liquid exporter in Baku for directions."
       }
     }
   ]

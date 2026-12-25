@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Surin | Varah Healthcare";
-  $description = "Calcium liquid from India for Surin dairies, egg farms, village shops and importers from Varah Healthcare: Calcium Gold and Xtrapower with vitamin D3.";
+  $description = "Calcium liquid supplier in Surin: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for dairy cows, laying hens, vets and shops.";
   $keyword = "Calcium Liquid manufacturer in Surin,Calcium Liquid supplier in Surin,Calcium Liquid exporter in Surin,Third party manufacturing of calcium liquid in Surin,Private label calcium liquid in Surin";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Surin</h1>
-                    <p class="vpro-product-subtitle">Under the House, Beside the Loom, a Calf</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Dairy Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>In a stilt house the family sleeps upstairs and the important things happen below. Tonight the loom has been pushed aside, there is fresh straw and somebody's best blanket has gone missing. For small dairies, egg farms, shops and importers that need a calcium liquid manufacturer in Surin, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Most cattle in Surin are beef types that seldom suffer from low blood calcium, while older crossbred dairy cows can be at risk around calving. The product should therefore be used for chosen animals and not for every birth. For dairies, egg farms, vets, shops and importers that need a calcium liquid manufacturer in Surin, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For milk cows a vet has marked as at risk</li>
-                            <li><i class="fas fa-check"></i> For laying hens if the label allows</li>
+                            <li><i class="fas fa-check"></i> For dairy cows that a vet considers at risk</li>
+                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Bottles that fit a village first-aid shelf</li>
+                            <li><i class="fas fa-check"></i> Pack sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Heard Through the Floorboards</h2>
-                    <p class="vpro-science-desc">Upstairs, eyes open.</p>
+                    <h2 class="vpro-science-title">Who May Need Calcium Support</h2>
+                    <p class="vpro-science-desc">Risk differs widely between animals.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Straw Rustling</h3>
-                                <p>She is turning. Stay in bed.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Dairy cows from the third calving onward, high yielders and earlier milk fever cases.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>A Low Call</h3>
-                                <p>The calf is out. Go down softly.</p>
+                                <h3>Lower Risk</h3>
+                                <p>First-calf heifers and beef cows with a modest milk supply.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Nothing at All</h3>
-                                <p>Go and look anyway.</p>
+                                <h3>Emergency</h3>
+                                <p>Any cow that is down, cold, drowsy or unable to swallow.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Down the Ladder,<br>Lamp, Look</h2>
+      <h2>Safe Use<br>Around Calving</h2>
       <p>
-        Mind the fourth step.
+        The cow must be standing and alert.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ladder</h3>
+        <h3>Step 1: Assess</h3>
         <p>
-          Quietly, and one person only.
+          Check that she stands, looks around, swallows and has warm ears.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lamp</h3>
+        <h3>Step 2: Give Slowly</h3>
         <p>
-          Low, so that she is not dazzled.
+          Keep the head level and allow time to swallow between small amounts.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Standing? Eating? Warm ears?
+          Look again after a few hours and write down product, time and amount.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Cows That Calve Beneath the House</h2>
-                <p>Living above your animals has one great advantage, namely that you hear everything. A calcium liquid manufacturer in Surin's market should tell you what to listen for and what to do afterwards. Older cows in heavy milk run the greatest risk of low calcium around calving. If your vet has named her, and she's on her feet, alert and able to swallow, the labelled dose can be given. The village beef cow with a lively calf typically needs hay, water and to be left in peace.</p>
-                <p>Down, cold, sleepy or with her neck bent round to her side: that is an emergency. Pour nothing into her mouth. Ring the vet, roll her up onto her breastbone and tuck straw along both flanks. The best blanket may now be officially requisitioned.</p>
-                <p>Feeding before calving is worth more than anything given afterwards. Straw, cassava and a bit of everything seldom make up a planned dry-cow diet. Ask the livestock office to look at it two months ahead, including any mineral you're already giving.</p>
-                <p>The two bottles are no twins. Calcium Gold has 6000 mg in each 100 ml, and Calcium Xtrapower has 3000 mg. Village shops might do well to stock just the one that the local vet uses. Choice is pleasant in silk and dangerous in the dark.</p>
-                <p>Hens in small egg houses need calcium chiefly from feed, in grains big enough to last the night. Look at that, along with their age and the heat, before adding a permitted liquid to water, and note the day on which it stops.</p>
-                <p>Hang a string of bells. Run a cord from the calving corner up through the floorboards to a small bell beside the sleeping mats, and settle on a code with whoever is on watch below. One pull, come down slowly, it's a calf. Two pulls, bring warm water. A long jangle, telephone, now, and somebody run to the road with a lamp. Rehearse on a peaceful evening. The buffalo will find the cord and ring for room service several times. Move it higher. When the night comes there will be no shouting, no stamping on the ladder and no seven relatives in the straw. Only one soft note, and a whole house smiling in the dark. In one family the cow has learned to pull it for breakfast. They've decided to regard this as proof of excellent recovery, and get up.</p>
-                <p>As her milk comes in, read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. For eggs with thin shells go to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Hang the calcium liquid back on the shelf, move the loom to its place and find out who took the blanket. It was the calf.</p>
+                <h2>Calcium for Calving Cows and Laying Flocks</h2>
+                <p>The first question concerns the type of cow. A calcium liquid manufacturer in Surin's market should distinguish between a village beef cow with one calf and a dairy cow producing many litres a day. The dairy cow suddenly sends large amounts of calcium into milk, and older cows adjust to that change more slowly.</p>
+                <p>Early signs include cold ears, trembling, an unsteady walk and loss of appetite. A cow that is still standing and swallowing normally may receive an oral product if the veterinarian has included her in the plan. Follow the label for amount and repeat use. Giving the liquid quickly, or with the head pulled high, can send it into the lungs.</p>
+                <p>A cow lying down with a bent neck or a dull expression needs a veterinarian immediately. Give nothing by mouth. Support her on her chest with straw on both sides, protect her from sun and rain, and keep other animals away. Injected calcium can affect the heart, so it should be given only by a trained person under veterinary direction.</p>
+                <p>Preparation during the last weeks of pregnancy has more value than treatment afterwards. Dry cows should have their own forage and a planned mineral supply. Calcium-rich supplements are often unsuitable just before calving, because they can reduce the cow's ability to release calcium from bone. The livestock officer or veterinarian can review straw, cassava, grass and any mineral already being fed.</p>
+                <p>Laying hens use calcium for shell formation mainly during the night. Coarse limestone or shell grit in the afternoon feed gives a slow supply when it is needed. Thin shells may also result from heat, older birds, disease or low feed intake. A liquid can support a short labelled period after these causes have been checked.</p>
+                <p>The two products have different strengths. Each 100 ml of Calcium Gold supplies 6000 mg calcium, while the same volume of Calcium Xtrapower supplies 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. Shops should follow the advice of the local veterinarian on which one to stock.</p>
+                <p>Milking cows are covered further under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, daily minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and shell problems under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Keep a written list of cows due to calve and mark those at risk. Calcium liquid is most useful when the right animal, strength and time have been decided in advance.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Surin</h2>
-                <p>Shops can ask their district vet how many dairy cows calve each month and which strength is used. A calcium liquid supplier in Surin can turn these two answers into a sensible carton count.</p>
-                <p>Keep a bottle in the headman's house if the village lies at the end of a flooded lane. Calcium liquid ought to live closer to the cow than to the highway.</p>
-                <p>Teach the rule about swallowing before teaching the dose. It saves more animals.</p>
-                <p>Back up the ladder:</p>
+                <p>Tell us how many dairy cows calve each month and which strength the veterinarian recommends. A calcium liquid supplier in Surin can turn that into a sensible number of bottles or cans.</p>
+                <p>Farms at a distance from town may keep one unopened bottle in a cool, dark place. Calcium liquid should be replaced before its expiry date even if it has never been used.</p>
+                <p>Explain the swallowing rule to every customer before discussing the amount.</p>
+                <p>Other items for dairy and egg farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows starting to milk.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily grams on straw diets.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For slow recovery, with a vet.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For appetite and rumen.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens and shells.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Local shops may enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium under a village-friendly name</a>.</p>
+                <p>Vets and shops may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium product in their own bottle</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Surin</h2>
-                <p>Ask the importer to check strength, species, herbs and Thai wording one by one. If you need a calcium liquid exporter in Surin, mention the strength your vet prefers and the size that a small shop can sell.</p>
-                <p>For the paperwork that follows see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who rang for breakfast? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles need leak-tested caps, inner seals and upright cartons for the long journey inland. If you need a calcium liquid exporter in Surin, give your importer the full composition, including the herbal ingredients.</p>
+                <p>More on packing appears on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To compare strengths and sizes, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually not as routine. Low calcium is chiefly seen in dairy cows. A weak beef cow should be examined for other causes.</p>
+                        <p>Usually not as a routine. Low blood calcium is mainly a dairy problem, so a weak beef cow should be examined for other causes.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How should a cow that cannot rise be laid?</span>
+                        <span>How should a cow that cannot rise be positioned?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>On her breastbone with legs tucked, supported by straw, shaded and dry. Get a vet and do not pour anything into her mouth.</p>
+                        <p>On her chest, supported by straw, dry and shaded. Call a veterinarian and give nothing by mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which strength should a small shop keep?</span>
+                        <span>Which strength should a shop keep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The one the local vet advises. A calcium liquid supplier in Surin can explain both labels before you decide.</p>
+                        <p>The one recommended by the local veterinarian. A calcium liquid supplier in Surin can explain both labels before you decide.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to goats after kidding?</span>
+                        <span>Can it be given to goats after kidding?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not without label or veterinary direction. Contact us as a calcium liquid exporter in Surin for species information.</p>
+                        <p>Only if the label or a veterinarian allows it. Contact us as a calcium liquid exporter in Surin to confirm the species.</p>
                     </div>
                 </div>
             </div>
@@ -322,31 +322,31 @@
       "name": "Do village beef cows need calcium at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually not as routine. Low calcium is chiefly seen in dairy cows. A weak beef cow should be examined for other causes."
+        "text": "Usually not as a routine. Low blood calcium is mainly a dairy problem, so a weak beef cow should be examined for other causes."
       }
     },
     {
       "@type": "Question",
-      "name": "How should a cow that cannot rise be laid?",
+      "name": "How should a cow that cannot rise be positioned?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On her breastbone with legs tucked, supported by straw, shaded and dry. Get a vet and do not pour anything into her mouth."
+        "text": "On her chest, supported by straw, dry and shaded. Call a veterinarian and give nothing by mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "Which strength should a small shop keep?",
+      "name": "Which strength should a shop keep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The one the local vet advises. A calcium liquid supplier in Surin can explain both labels before you decide."
+        "text": "The one recommended by the local veterinarian. A calcium liquid supplier in Surin can explain both labels before you decide."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it to goats after kidding?",
+      "name": "Can it be given to goats after kidding?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not without label or veterinary direction. Contact us as a calcium liquid exporter in Surin for species information."
+        "text": "Only if the label or a veterinarian allows it. Contact us as a calcium liquid exporter in Surin to confirm the species."
       }
     }
   ]

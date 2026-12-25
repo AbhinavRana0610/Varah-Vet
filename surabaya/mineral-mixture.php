@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Surabaya | Varah Healthcare";
-  $description = "Mineral mixture from India for Surabaya dealers, East Java dairy cows, beef cattle, goats and sheep from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from Varah Healthcare, India, for Surabaya dealers and East Java cattle, goat and dairy farms: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Surabaya,Mineral Mixture supplier in Surabaya,Mineral Mixture exporter in Surabaya,Third party manufacturing of mineral mixture in Surabaya,Private label mineral mixture in Surabaya";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,12 +74,12 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Surabaya</h1>
-                    <p class="vpro-product-subtitle">Volcanoes Fertilise the Field. Who Fertilises the Cow?</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Straw, Stover and Cut Grass Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Ash from the mountains has made some of the richest farmland on earth, and farmers here will tell you so with justified pride. Then the maize takes its share, the rice takes its share, and the cow gets the stalks. For dealers, dairies, cattle and goat keepers and importers that need a mineral mixture manufacturer in Surabaya, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Volcanic soils make much of East Java very fertile, but cattle often receive only the straw and stalks left after harvest. These residues are poor in several minerals. For dealers, dairies, cattle and goat keepers and importers that need a mineral mixture manufacturer in Surabaya, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in one product made in India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For dairy cows, bulls, goats, calves and checked sheep</li>
+                            <li><i class="fas fa-check"></i> For dairy cows, beef cattle, goats, calves and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For stover, straw, cane tops and cut grass</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
                             <li><i class="fas fa-check"></i> Packs from 1 kg up to 20 kg</li>
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Who Gets the Mountain's Gifts</h2>
-                    <p class="vpro-science-desc">In order of arrival.</p>
+                    <h2 class="vpro-science-title">Mineral Gaps in Local Rations</h2>
+                    <p class="vpro-science-desc">The main feed shows what to check first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Grain</h3>
-                                <p>Takes most of the phosphorus.</p>
+                                <h3>Straw and Stover</h3>
+                                <p>Usually low in phosphorus, protein and several trace minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Kitchen</h3>
-                                <p>Takes the grain.</p>
+                                <h3>Rice Bran</h3>
+                                <p>Rich in phosphorus but poor in calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cow</h3>
-                                <p>Receives what was left standing.</p>
+                                <h3>Cut Grass</h3>
+                                <p>Changes with age, soil, fertiliser and season.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Measure,<br>Moisten, Mix</h2>
+      <h2>Weigh, Mix<br>and Repeat Daily</h2>
       <p>
-        A recipe from below the crater.
+        Regular use matters more than large single amounts.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Measure</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Grams for each animal, each day.
+          Use a marked spoon or small scale for each animal's amount.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Moisten</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          So that powder clings to stalks.
+          Blend it with moist feed so that powder is not blown away.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mix</h3>
+        <h3>Step 3: Repeat</h3>
         <p>
-          From one end to the other.
+          Give it every day and keep the opened bag closed.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Minerals Beside Stalks and Straw</h2>
-                <p>Rich soil isn't the same as a rich ration. A mineral mixture manufacturer in Surabaya's market must explain this kindly to people whose land will grow a broomstick. Straw and stover are low in several minerals, whatever they grew on, because the plant has moved its treasures into the grain. Bran brings a lot of phosphorus back but little calcium. Set all your feeds side by side before deciding what needs to be added.</p>
-                <p>Per kilogram our mixture supplies 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc, with vitamins and lactobacillus. The usual daily amount is 40 to 50 grams for a cow, and 20 to 25 grams for calves, goats and sheep. Three cows therefore use about four kilograms a month. The cost per day is less than the parking fee at the harbour.</p>
-                <p>Bulls and rams on much bran or concentrate may get too much phosphorus against too little calcium, and stones in the bladder can follow. Have the balance checked. With sheep, count copper from all sources first.</p>
-                <p>Zinc is linked with skin and hooves, and wet floors attack the same places. If hooves are soft, look down before you look at the label. Dry standing, trimming and cleanliness do their part, and the mineral does its own, over months.</p>
-                <p>Sea air by the coast and mist in the hills both find their way into an open bag. Fill a lidded tin for the week, fold the bag, clip it and store it off the ground. If the powder forms a lump the shape of the bag, it's no longer powder but a sculpture.</p>
-                <p>Build a volcano in the yard. Heap up a cone of sand as tall as a child, and pour a cupful of white mineral powder, past its date, over the summit. That's the mountain's gift. Now walk through its journey with a spoon and the children. First spoon: rain takes some to the river. Second: the maize. Third: the kitchen. Fourth: the city, by lorry, with a horn. What is still lying on the cone is for the cow. Everyone looks at the remaining dust, then over at her, chewing a stalk with an air of long experience. Next to it place a dish with her fifty daily grams. That is what goes back in. The children understood the whole of mineral nutrition in four minutes, and one asked why the city never sends anything back.</p>
-                <p>Complete the plan with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for the rumen and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for the days of birth. Give mineral mixture every day, moistened and mixed. The mountain has done its share. The spoon is up to you.</p>
+                <h2>Balancing Minerals Beside Crop Residues</h2>
+                <p>Fertile land does not automatically produce a balanced cattle ration. A mineral mixture manufacturer in Surabaya's market needs to explain why. Plants move much of their phosphorus and protein into the grain, which goes to people or poultry. The remaining stalks fill the rumen but leave gaps. A list of all feeds, with daily weights, shows where a mineral product may help.</p>
+                <p>Our mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day, while calves, goats and sheep receive 20 to 25 grams. The amounts should be compared with the minerals already present in concentrate.</p>
+                <p>Three cows at 50 grams each use about 4.5 kg in a month. This simple calculation helps families to buy a pack that they can finish while it is fresh. It also tells a dealer whether customers are using the product every day or only from time to time.</p>
+                <p>Male cattle, goats and sheep on large amounts of bran or concentrate can receive too much phosphorus in relation to calcium. Bladder stones are a known risk. Provide plenty of water and ask a vet or nutritionist to check the balance. An animal that strains without passing urine needs urgent help.</p>
+                <p>Sheep are more sensitive to copper than cattle. Add up the copper from concentrate, by-products and any other supplement before use. Dry cows also need special care, because a mineral rich in calcium is often unsuitable shortly before calving. The vet can recommend another ration for that period.</p>
+                <p>Humidity spoils open bags quickly in coastal stores and in misty hill villages. Keep the weekly amount in a small container with a lid, and store the main bag off the floor and away from the wall. Powder that has become hard or smells unusual should not be fed. Writing the opening date on the bag makes it easier to judge its age.</p>
+                <p>Complete the feeding plan with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected cows after calving. Mineral mixture for ruminants is not a poultry product. Its value comes from steady daily use beside enough forage, protein and water.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, stover and cut grass rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,17 +229,17 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Surabaya</h2>
-                <p>Dealers can multiply animals by grams by thirty and check it against what they sold. A mineral mixture supplier in Surabaya will recognise at once whether customers use it daily or only when the vet's motorbike is heard.</p>
-                <p>Cooperatives might deliver mineral mixture with the milk payment in packs for three cows. People measure more willingly on the day they were paid.</p>
-                <p>State bran, stover, sheep and concentrate in your enquiry. Each of the four can change the recommendation.</p>
-                <p>Round the mountain:</p>
+                <p>Dealers can estimate demand by multiplying animals, grams and days. A mineral mixture supplier in Surabaya can compare this figure with the proposed pack sizes.</p>
+                <p>Cooperatives may wish to distribute mineral mixture on milk payment days in packs for two to five cows. A measuring spoon and Indonesian directions make correct use more likely.</p>
+                <p>Mention bran, stover, concentrate and sheep in your enquiry, as each can change the advice.</p>
+                <p>Products used beside minerals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in the milk hills.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef, goats and sheep.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at calving, on advice.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, as labelled.</span></a>
-                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For poultry, on a separate formula.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
                 <p>Dealers and cooperatives may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack of their own</a>.</p>
             </div>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Surabaya</h2>
-                <p>Indonesian limits, registration, halal evidence and directions have to be right for each species. If you need a mineral mixture exporter in Surabaya, send a typical trough by weight and we'll begin there.</p>
-                <p>Logistics continue at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What is left on your cone? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Indonesian requirements, registration, halal evidence and directions have to be checked for each target species. If you need a mineral mixture exporter in Surabaya, send a typical daily ration by weight with your request.</p>
+                <p>Transport and documents are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To check pack sizes and quantities, <a href="../contact-us.php" title="Contact Us">send your animal numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -294,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, once approved. Ask a mineral mixture supplier in Surabaya for pack sizes that match herds of two to five cows.</p>
+                        <p>Yes, once the product is cleared for sale. Ask a mineral mixture supplier in Surabaya for packs that match herds of two to five cows.</p>
                     </div>
                 </div>
 
@@ -338,7 +338,7 @@
       "name": "Can a cooperative distribute it monthly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, once approved. Ask a mineral mixture supplier in Surabaya for pack sizes that match herds of two to five cows."
+        "text": "Yes, once the product is cleared for sale. Ask a mineral mixture supplier in Surabaya for packs that match herds of two to five cows."
       }
     },
     {

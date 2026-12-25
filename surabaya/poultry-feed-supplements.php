@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Surabaya | Varah";
-  $description = "Poultry feed supplements from India for Surabaya feed mills, East Java layer farms, broiler growers and importers from Varah Healthcare: gut, shells.";
+  $description = "Poultry feed supplements from Varah Healthcare, India, for Surabaya feed mills, layer farms and broiler growers: toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Surabaya,Poultry Feed Supplements supplier in Surabaya,Poultry Feed Supplements exporter in Surabaya,Third party manufacturing of poultry feed supplements in Surabaya,Private label poultry feed supplements in Surabaya";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Surabaya</h1>
-                    <p class="vpro-product-subtitle">Blitar Sends Eggs. Surabaya Sends for More.</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Mills, Layers and Broilers</p>
 
                     <div class="vpro-product-features">
-                        <p>Every night lorries loaded with eggs come down from the farms, driven by men who take corners like surgeons. The city has eaten them by lunch and is asking about tomorrow. For feed mills, layer farms, broiler growers and importers that need a poultry feed supplements manufacturer in Surabaya, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Feed mills around Surabaya and layer farms from Kediri to Blitar make East Java one of the main poultry regions of Indonesia. Local maize, high humidity and hot houses create the most frequent questions. For feed mills, layer farms, broiler growers and importers that need a poultry feed supplements manufacturer in Surabaya, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For feed mills near the harbour</li>
-                            <li><i class="fas fa-check"></i> For layer farms from Blitar to the coast</li>
+                            <li><i class="fas fa-check"></i> For feed mills in and around the city</li>
+                            <li><i class="fas fa-check"></i> For layer farms in Blitar, Kediri and nearby districts</li>
                             <li><i class="fas fa-check"></i> For broilers in open or closed houses</li>
-                            <li><i class="fas fa-check"></i> Toxin, gut, liver, shell and heat topics</li>
+                            <li><i class="fas fa-check"></i> Toxin, gut, liver, shell and heat support</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Life of One Egg</h2>
-                    <p class="vpro-science-desc">It passes many hands.</p>
+                    <h2 class="vpro-science-title">Where Egg and Meat Losses Begin</h2>
+                    <p class="vpro-science-desc">Locate the fault before choosing an additive.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Inside Her</h3>
-                                <p>A day of quiet construction.</p>
+                                <h3>In the Feed Store</h3>
+                                <p>Damp maize, insects and mould lower feed quality.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Under Her</h3>
-                                <p>A clean nest or a rough wire.</p>
+                                <h3>In the House</h3>
+                                <p>Heat, weak airflow and dirty water reduce intake.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>After Her</h3>
-                                <p>Trays, bends, potholes, omelette.</p>
+                                <h3>On the Road</h3>
+                                <p>Trays, belts and rough transport break sound eggs.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Candle,<br>Count, Trace</h2>
+      <h2>Sample, Compare<br>and Correct</h2>
       <p>
-        From lamp to farm.
+        A few measurements save unnecessary products.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Candle</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          Cracks, spots and thin places.
+          Test maize moisture and collect feed from several bags.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          By house, row and age.
+          Read egg, weight and death records by house and age.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Trace</h3>
+        <h3>Step 3: Correct</h3>
         <p>
-          Back to feed, water, wire or road.
+          Change one factor, then review the result after a set time.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Mills, Layers and Broilers in East Java</h2>
-                <p>The province grows a great deal of maize, dries much of it on roadsides and gets rained on halfway through. A poultry feed supplements manufacturer in Surabaya's market is accordingly asked about toxins before anything else. The honest order is moisture meter, sampling, laboratory, blending decision and only then a binder that fits the toxin found. Mills which reverse it are buying confidence by the bag.</p>
-                <p>Layer farms count cracked eggs and seldom ask where the crack was born. Candle a tray at the cage, another at the store and a third at the shop. If the shells are whole at the cage, the hen is innocent and the pothole is guilty. Limestone won't mend a road.</p>
-                <p>If the shells are weak at the hen, look at age, coarse limestone, phosphorus, vitamin D, liver health and hot nights. Poultry feed supplements for shell or liver might support a corrected ration. They don't make an eighty-week hen twenty again. Neither does anything else on the market, whatever the calendar on the wall suggests.</p>
-                <p>Closed broiler houses depend on electricity as divers depend on air. Test the generator weekly under load with the grower present and the salesman absent. Gut or liver support has little to say in a house where the fans have been off for ten minutes.</p>
-                <p>Mills must know what survives steam and pressing. Ask for stability, carrier, inclusion and compatibility with other additives. A vitamin that enters the pelleter and doesn't come out is a donation to physics.</p>
-                <p>Follow one egg. With a pencil write a number on thirty eggs just after laying, and send them on their ordinary way: belt, tray, stack, lorry, bend, warehouse, shop. At each stop someone with a small lamp checks the thirty and telephones the result to the farm, where a map is hanging. A pin goes in wherever one is lost. By evening there is a cluster, and it is almost always embarrassing: the belt's last turn, a tray with a broken corner, that one corner by the petrol station taken with too much soul. Repair the cluster and send thirty more. The driver, seeing the pins, now slows down there and tells everyone why. The final survivor of the first thirty, number seventeen, was bought by an old lady who asked about the pencil. She was told the story, and has been buying nothing but numbered eggs since.</p>
-                <p>The beginning of the hen is told at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, broiler amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and labelled shell liquids at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Choose poultry feed supplements after candle, count and trace. The omelette will be better for it, and so will the corner by the petrol station.</p>
+                <h2>Feed Quality and Flock Health in a Humid Climate</h2>
+                <p>Maize harvested in the rainy months may reach the mill with too much moisture. A poultry feed supplements manufacturer in Surabaya's market is therefore often asked about toxins first. The right order is moisture measurement, proper sampling, laboratory testing and a decision on use. A binder comes after that, chosen for the toxin found and used at the stated rate. It does not make badly contaminated grain safe.</p>
+                <p>Cracked eggs need to be counted at more than one point. Candle a tray in the cage row, another in the egg room and a third at the shop. If shells are sound in the house and broken later, the fault lies in belts, trays or transport. Calcium in the feed will not repair a handling problem.</p>
+                <p>When shells are weak at the cage, look at hen age, coarse limestone, phosphorus, vitamin D3, liver health and night temperature. Hens in the later part of lay naturally produce larger eggs with thinner shells. A shell or liver supplement can support a corrected ration, but it cannot restore the performance of a young flock.</p>
+                <p>Closed broiler houses depend on a constant power supply. Test the alarm and generator under load every week, and make sure that more than one person knows how to start them. In open houses, reduce crowding, move air across the birds and offer cool water. Avoid heavy feeding during the hottest hours.</p>
+                <p>Antibiotic growth promoters are not permitted in Indonesian feed, so mills pay close attention to gut health. Dry litter, clean water, even particle size and gradual feed changes form the base. Enzymes, herbs or gut support products may be added where the nutritionist sees a purpose. Loose droppings with deaths call for a post-mortem.</p>
+                <p>Pelleting exposes additives to steam and pressure. Ask for the carrier, inclusion rate, heat stability and compatibility with other ingredients. Where data on recovery after pelleting are missing, the mill should run its own analysis before relying on the product. Mixing order and cleaning between batches also need to be written down.</p>
+                <p>Young birds are discussed under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, broiler nutrients under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and labelled shell liquids under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements work best with a measured problem, a defined period and a record of the result. Mineral mixture for cattle must not be used in poultry feed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Surabaya</h2>
-                <p>For mills, a poultry feed supplements supplier in Surabaya should send technical sheets before price. Tell us maize source, moisture range, toxin results, pellet temperature and tonnes a month.</p>
-                <p>Layer farms can send hen age, feed formula, night temperature and crack counts at three places. Poultry feed supplements are discussed quite differently after the second and third count.</p>
-                <p>Agree on trial size and measure before the first bag is opened. After it everyone is already convinced, one way or the other.</p>
-                <p>Other cargo tonight:</p>
+                <p>For mills, a poultry feed supplements supplier in Surabaya should send technical data before price. Please give maize source, moisture range, toxin results, pellet temperature and monthly tonnage.</p>
+                <p>Layer farms can send hen age, feed formula, night temperature and crack counts. Poultry feed supplements can then be compared for the actual problem.</p>
+                <p>Decide in advance which figure will show whether a product has helped.</p>
+                <p>Related products for flocks and other stock:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries and young birds.</span></a>
-                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler nutrients.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, where labelled.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
+                    <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vitamins and immunity.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants and never for hens.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                 </div>
-                <p>Mills may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">additives under their own name</a>.</p>
+                <p>Mills may also ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">additives under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Surabaya</h2>
-                <p>Your importer should line up registration, halal evidence, residue questions and test methods before volumes are discussed. If you need a poultry feed supplements exporter in Surabaya, send technical and legal lists together.</p>
-                <p>Shipping belongs to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where are your pins? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should collect registration, halal, residue and test method questions before volume is discussed. If you need a poultry feed supplements exporter in Surabaya, send technical and legal questions together.</p>
+                <p>Shipping preparation is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss test results or product data, <a href="../contact-us.php" title="Contact Us">write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Handling, wire, belts and roads break many. Check at the cage first, and then follow the eggs along the route.</p>
+                        <p>No. Wire floors, belts, trays and roads break many eggs. Check shells at the cage first and then at each later stage.</p>
                     </div>
                 </div>
 
@@ -288,13 +288,13 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Recovery after your own process. A poultry feed supplements supplier in Surabaya should provide data or state clearly that it is lacking.</p>
+                        <p>Ask how much of the active ingredient remains after pelleting. A poultry feed supplements supplier in Surabaya should provide data or say clearly that none is available.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can older hens return to peak shells?</span>
+                        <span>Can older hens return to peak shell quality?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -324,7 +324,7 @@
       "name": "Are cracked eggs always a nutrition fault?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Handling, wire, belts and roads break many. Check at the cage first, and then follow the eggs along the route."
+        "text": "No. Wire floors, belts, trays and roads break many eggs. Check shells at the cage first and then at each later stage."
       }
     },
     {
@@ -332,12 +332,12 @@
       "name": "What should a mill ask about heat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Recovery after your own process. A poultry feed supplements supplier in Surabaya should provide data or state clearly that it is lacking."
+        "text": "Ask how much of the active ingredient remains after pelleting. A poultry feed supplements supplier in Surabaya should provide data or say clearly that none is available."
       }
     },
     {
       "@type": "Question",
-      "name": "Can older hens return to peak shells?",
+      "name": "Can older hens return to peak shell quality?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Not fully. Contact us as a poultry feed supplements exporter in Surabaya for support beside a ration adjusted to their age."
