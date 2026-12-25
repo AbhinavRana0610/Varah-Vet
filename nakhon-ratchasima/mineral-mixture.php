@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Nakhon Ratchasima</h1>
-                    <p class="vpro-product-subtitle">Under the Plateau Lies an Old Sea, and in the Dry Months It Comes Up White Through the Rice Fields</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus and Zinc Planning for Silage, Cassava and Saline-Land Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>In February the earth looks as if it had snowed. A crust, fine, bitter. Women scrape it together with a board, wash it through a hollow trunk, and boil it over a wood fire until salt crystals float in the pan. It's been done like this for two thousand years. Next to it the rice is dying. For dairy, beef, goat and sheep farms, mills, shops and importers that need a mineral mixture manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Cattle rations in Nakhon Ratchasima range from maize silage on dairy farms to cassava pulp in beef lots and natural grass on salty lowland. Each one brings a different mineral balance. For cooperatives, beef and goat farms, feed mills and importers that need a mineral mixture manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For rice straw, Napier, cassava and salty ground</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Salt is there. The rest is not</li>
+                            <li><i class="fas fa-check"></i> For dairy, beef, goats and copper-checked sheep</li>
+                            <li><i class="fas fa-check"></i> For silage, cassava pulp, Napier and straw</li>
+                            <li><i class="fas fa-check"></i> Calculated beside existing concentrate and premix</li>
+                            <li><i class="fas fa-check"></i> 1 to 20 kg packs, with vitamins and lactobacillus</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Salt Pan</h2>
-                    <p class="vpro-science-desc">Careful, it spits.</p>
+                    <h2 class="vpro-science-title">Mineral Balance by Main Feed</h2>
+                    <p class="vpro-science-desc">The same amount does not fit every ration.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The White Crust</h3>
-                                <p>Sodium. Here there is plenty.</p>
+                                <h3>Maize Silage</h3>
+                                <p>Good energy, but usually low in calcium and in several trace minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hollow Trunk</h3>
-                                <p>Rain. It washes out the others.</p>
+                                <h3>Cassava Pulp</h3>
+                                <p>Very little phosphorus or protein, so both need another source.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wood Fire</h3>
-                                <p>Patience, for grams of value.</p>
+                                <h3>Grass on Saline Land</h3>
+                                <p>Salt intake may be high, and water quality deserves a test.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Scrape,<br>Wash, Boil</h2>
+      <h2>From Analysis<br>to Inclusion</h2>
       <p>
-        Two thousand years.
+        Calculate the total diet, not one ingredient.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Scrape</h3>
+        <h3>Step 1: Analyse</h3>
         <p>
-          Sample soil, straw and water.
+          Test the main forage and note minerals in all concentrates.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wash</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Take out what is in excess.
+          Compare the total with needs for weight, milk and growth.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Boil</h3>
+        <h3>Step 3: Include</h3>
         <p>
-          Reduce it to a daily dose.
+          Weigh the mixture into feed and confirm that it is evenly spread.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>It Looks as if There Were Plenty</h2>
-                <p>White earth, white water, animals that lick at the ground. So they've got enough minerals? A mineral mixture manufacturer in Nakhon Ratchasima's market hears that in the villages. They've got enough of one. Sodium and chloride, more than's good for them. Phosphorus, copper, zinc and often calcium too are washed out of these sandy soils.</p>
-                <p>It shows in crossbred cows that don't get in calf, in humped backs, in bones being chewed, which can bring botulism. Rice straw makes it worse, because its silica gets in the way.</p>
-                <p>The mixture contains 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilo, vitamins and lactobacillus. General guide per day: adult cattle 40 to 50 grams, calves, goats and sheep 20 to 25. For salty wells reckon the salt separately, or leave the block out.</p>
-                <p>Dairy cows with concentrate from the cooperative already get part of it. Look on the sack, add up.</p>
-                <p>Sheep: copper. Buffalo: ask the vet. Hens, pigs: something else.</p>
-                <p>Boil it down. In the wok there's water, and into it goes everything that the cow's had from her field, on slips. Straw, eight kilos: in. Salty earth, licked: in. Water from the pond: in. The nephew's fanning the fire. It's bubbling, it's steaming, and the aunt's skimming off with a ladle. What's this? White, lots of it: salt, salt, salt. A whole bowl full. Give it to the neighbour to pickle eggs with! What's left now? Everybody bends over the wok. A shimmer. The vet scratches at it with a teaspoon: phosphorus, here, look, that's supposed to be thirty grams, it's seven. Zinc, I can't see any at all. Everyone looks at each other. We'd thought we were living in a mine. So from now on the scoop comes to the trough, over the wet bran in the evening, for each one, and the block's hung up in the shed next door, for no one. The boy makes a stroke on the wall. By New Year in April there are sixty strokes, and the hump-backed one's walking a bit straighter, or that's how it looks to us, we'll measure it when she's in calf. The scraped salt's still sold in small bamboo baskets. It isn't quite white, more grey, and it's got a taste of its own, a bit of smoke. For fermented fish, say the women, there's no other. The sea it comes from had no name.</p>
-                <p>Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Straw and steers: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's what isn't lying on the field. How much was left in your wok?</p>
+                <h2>Precise Mineral Supply for Different Production Systems</h2>
+                <p>Many farms already feed a commercial concentrate that contains a premix. A mineral mixture manufacturer in Nakhon Ratchasima's market should ask for that label before offering another source. The total intake depends on both concentration and kilograms fed. A cow receiving eight kilograms of concentrate has a very different supply from one receiving two, even when both farms buy the same bag.</p>
+                <p>Our standard values are 25.5% calcium and 12.75% phosphorus, with 9000 mg zinc in each kilogram plus vitamins and lactobacillus. A general guide is 40 to 50 g daily for adult cattle and 20 to 25 g for calves, sheep and goats. The nutritionist can lower, raise or replace this amount after checking the ration.</p>
+                <p>Calcium and phosphorus have to be considered together. Rice bran supplies phosphorus, legumes bring calcium, and cassava contributes little of either. Adding a mineral to a bran-rich goat diet without calculation may increase the risk of urinary stones. For dairy cows, an unsuitable balance before calving can contribute to milk fever.</p>
+                <p>Saline areas require a water test. Cattle can tolerate some salt, but poor water reduces intake and milk, especially during hot weather. If water or forage already contains high sodium, additional free-choice salt may be unnecessary. Fresh water should be available at all times, and any sudden drop in drinking needs quick attention.</p>
+                <p>Zinc supports skin and hoof condition, although lameness on concrete often comes from standing time, wet floors or acidosis. The hoof should be examined before minerals are increased. Trace elements also affect one another, so a large single dose can reduce the absorption of another nutrient. Long-term balance is safer.</p>
+                <p>Mills need to test distribution. Take several samples from one mixed batch and compare them for a marker nutrient. Particle size, filling order and mixing time influence the result. Small farms without a mixer can prepare a weighed blend with bran and add it to each ration on the same day.</p>
+                <p>Milking cows are discussed under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, calving support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and beef rations under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Mineral mixture is most economical when it completes a calculated diet and does not duplicate what the concentrate already supplies.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, Napier, cassava and stover diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Nakhon Ratchasima</h2>
-                <p>Is your ground white in February? A mineral mixture supplier in Nakhon Ratchasima would ask that, and then for head, straw in kilos, concentrate label.</p>
-                <p>Milk centres can hand out a kilo per cow per month. Mineral mixture for village cattle's best sold together with a scoop and a word on bones.</p>
-                <p>Dry store, off concrete, not beside the salt.</p>
-                <p>Out of the same pan:</p>
+                <p>Send concentrate labels, kilograms fed, forage type and water results. A mineral mixture supplier in Nakhon Ratchasima can compare the standard product with a possible custom blend.</p>
+                <p>Cooperatives may choose small member packs, while mills usually prefer the 20 kg bag. Mineral mixture for both uses should keep the same batch identity and specification.</p>
+                <p>Weigh a level scoop yourself, since powders settle and volume can mislead.</p>
+                <p>Products to include in the same calculation:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Cooperatives might boil down <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral of their own</a>, without salt for instance.</p>
+                <p>Mills can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a custom mineral under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Nakhon Ratchasima</h2>
-                <p>Culture, vitamins, copper, class and Thai label: the importer. If you need a mineral mixture exporter in Nakhon Ratchasima, tell us if you'd like it without added salt.</p>
-                <p>The smoke's drifting over to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Any left for the eggs? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The Thai importer should see mineral sources, vitamin levels and lactobacillus information. If you need a mineral mixture exporter in Nakhon Ratchasima, ask for a specification that your nutritionist and importer can both use.</p>
+                <p>Freight and paperwork are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To compare your current ration, <a href="../contact-us.php" title="Contact Us">send us the feed labels</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, if fresh water is short. Test the well, and always offer the best water you have.</p>
+                        <p>Yes, particularly when fresh water is limited. Test the well and always provide the best water available.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why does straw bring so few minerals?</span>
+                        <span>Why does straw supply so few minerals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is poor by nature, and silica makes it harder to digest.</p>
+                        <p>It is a mature plant residue with low nutrient content, and silica makes it harder to digest.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Our concentrate contains minerals. Do we need more?</span>
+                        <span>Our concentrate contains minerals. Is more needed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Add up first. A mineral mixture supplier in Nakhon Ratchasima should calculate it from the label and the kilos fed.</p>
+                        <p>Calculate the total first. A mineral mixture supplier in Nakhon Ratchasima can use the label and the kilograms fed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for thirty cows a month?</span>
+                        <span>How much do thirty adult cows need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At 45 grams about 40 kilos. Contact us as a mineral mixture exporter in Nakhon Ratchasima for pack sizes.</p>
+                        <p>At 45 g a day, about 40.5 kg for thirty days. Contact us as a mineral mixture exporter in Nakhon Ratchasima for pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -322,31 +322,31 @@
       "name": "Can too much salt harm cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, if fresh water is short. Test the well, and always offer the best water you have."
+        "text": "Yes, particularly when fresh water is limited. Test the well and always provide the best water available."
       }
     },
     {
       "@type": "Question",
-      "name": "Why does straw bring so few minerals?",
+      "name": "Why does straw supply so few minerals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is poor by nature, and silica makes it harder to digest."
+        "text": "It is a mature plant residue with low nutrient content, and silica makes it harder to digest."
       }
     },
     {
       "@type": "Question",
-      "name": "Our concentrate contains minerals. Do we need more?",
+      "name": "Our concentrate contains minerals. Is more needed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Add up first. A mineral mixture supplier in Nakhon Ratchasima should calculate it from the label and the kilos fed."
+        "text": "Calculate the total first. A mineral mixture supplier in Nakhon Ratchasima can use the label and the kilograms fed."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for thirty cows a month?",
+      "name": "How much do thirty adult cows need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At 45 grams about 40 kilos. Contact us as a mineral mixture exporter in Nakhon Ratchasima for pack sizes."
+        "text": "At 45 g a day, about 40.5 kg for thirty days. Contact us as a mineral mixture exporter in Nakhon Ratchasima for pack sizes."
       }
     }
   ]

@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Nakhon Ratchasima</h1>
-                    <p class="vpro-product-subtitle">The Silk Thread Comes From a Pot Full of Bubbling Cocoons, and It Is Half a Mile Long</p>
+                    <p class="vpro-product-subtitle">Early Vitamin and Liver Support for Contract Broilers, Layers and Korat Chickens</p>
 
                     <div class="vpro-product-features">
-                        <p>She fishes with a little fork in the steaming water, catches the beginning of forty cocoons at once, and pulls them through a hole. A single golden thread. It must not break. The worms had eaten nothing but mulberry leaves for a month, day and night, and you could hear it, like rain. For hatcheries, broiler and layer farms, yard keepers, shops and importers that need a chick feed manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Commercial broilers, layers and the slower-growing Korat chicken are all reared in this province. They share the same need for correct warmth, water and starter during the first days. For hatcheries, contract growers, layer farms and importers that need a chick feed manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hatcheries, contract growers, layer farms and yards</li>
-                            <li><i class="fas fa-check"></i> For broilers, layers and native chicks</li>
-                            <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, growers and pullet rearers</li>
+                            <li><i class="fas fa-check"></i> For broilers, layers and Korat chickens</li>
+                            <li><i class="fas fa-check"></i> Soluble vitamins for a short, planned course</li>
+                            <li><i class="fas fa-check"></i> Use agreed with the company veterinarian</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Steaming Pot</h2>
-                    <p class="vpro-science-desc">Do not let it break.</p>
+                    <h2 class="vpro-science-title">Targets for the First 24 Hours</h2>
+                    <p class="vpro-science-desc">Measure instead of estimating.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Leaves</h3>
-                                <p>Feed. Fresh, little, often.</p>
+                                <h3>Litter Temperature</h3>
+                                <p>Warm the house in time so that the floor itself is warm, not only the air.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tray</h3>
-                                <p>Warm, dry, clean, not crowded.</p>
+                                <h3>Crop Fill</h3>
+                                <p>Nearly all checked chicks should have a soft, full crop after one day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Thread</h3>
-                                <p>Growth, from day one to the end.</p>
+                                <h3>Drinker Height</h3>
+                                <p>Birds should reach water easily without wetting the litter.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Strew,<br>Listen, Reel</h2>
+      <h2>House Preparation<br>and Placement</h2>
       <p>
-        Like rain.
+        Allow a full day before the delivery.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Strew</h3>
+        <h3>Step 1: Preheat</h3>
         <p>
-          Offer fresh feed many times.
+          Heat the house and check sensors at the level of the birds.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Flush</h3>
         <p>
-          A content house rustles softly.
+          Fill the lines with fresh water shortly before chicks arrive.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Reel</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Keep one even line of care.
+          Check distribution, sound and crops several times on the first day.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Can You Hear Them Eating?</h2>
-                <p>Silk farmers walk past the trays at night and listen. If it's quiet something's wrong. A chick feed manufacturer in Nakhon Ratchasima's market recommends that for chicks as well: a soft rustle and chirping's right, shrill peeping means cold or hungry, dead silence means heat.</p>
-                <p>Feed little, but six to eight times on the first day, on paper, so that the rustling calls the others. Water next to it. By night most crops should be full.</p>
-                <p>In the hot months it's thirty-eight in the house without any lamp, so they want air and cool water, and to be unloaded at night. In December there's a cold wind over the plateau, fifteen degrees, and then curtains and heat are what's needed. A lot of people forget about it here.</p>
-                <p>The vitamin sachet goes into clean, fresh water for the days given after transport. Big companies have their own programme. Then don't double it.</p>
-                <p>Vaccines by the vet, cold chain by thermometer. Bird flu: closed house, no wild birds, reporting. For native chickens behind the house as well.</p>
-                <p>Listen. Everybody sits round the brooder in the dark with their eyes shut, and no one's allowed to say anything until they've recognised it. The first sound, the nephew's making it behind the curtain with a rice bag: rustle, rustle, soft, all over the place. That's good, whispers the aunt, they're eating. Next: peep! PEEP! Shrill, all from one corner. Cold? Eyes open: yes, that's where the curtain isn't touching the ground. A brick on it. Eyes shut. Now there's nothing. Nothing at all. The uncle breathes out contentedly, how peaceful. The daughter's already up. It's too hot! They're lying there with their wings out and beaks open, and they haven't got the strength to peep. Fan on, lamp off, cool water. How did you know? With silkworms, she says, it's the same, grandmother always got up when it was quiet. Then a new sound: clink. That's the lid of the water can, and somebody's pouring in the blue sachet, it's day two of three. Clink, clink. You learn that one as well. In the end all of them are lying there with their eyes closed, and it's rustling. Two have fallen asleep. For one shawl you need about three thousand cocoons, and as they reel the women nibble the boiled pupae, like peanuts. Tastes nutty, they say, and hold out the bowl to you. Now it's quiet again, but only with the visitors.</p>
-                <p>The thread runs on at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins are the clink for a few days. What can you hear?</p>
+                <h2>Early Care in Modern and Slow-Growing Flocks</h2>
+                <p>Contract growers usually follow a programme set by their company. A chick feed manufacturer in Nakhon Ratchasima's market should respect it and ask about existing vitamins before offering more. Starter feed, hatchery treatment and water products can overlap. The company veterinarian should confirm whether an additional course has a purpose and when it must be stopped.</p>
+                <p>Preheating is often cut short to save fuel. The result is a warm sensor and a cold floor. Chicks lose heat through their feet and eat less. In evaporative-cooled houses, side curtains, inlets and heaters need to be checked before placement. Winter nights on the Korat plateau can be surprisingly cool, particularly near the western hills.</p>
+                <p>Water lines need attention from the first hour. Warm water that has been standing in the pipe should be flushed out, and pressure set low enough for small birds. Check the last drinker in every line. Automatic dosing equipment must be calibrated before vitamins are added, because a small error affects the entire house.</p>
+                <p>Korat chickens grow more slowly than broilers and are raised for meat quality. Their feed programme should follow the breeder's advice and not simply copy a broiler schedule. The starter must still be complete. High vitamin intake does not improve meat quality and will not correct crowded or damp housing.</p>
+                <p>Pullet chicks are future layers, so an even body weight matters more than rapid growth. Weigh samples each week, compare them with the breed guide and separate weak birds early. Beak condition, light programme and vaccination also influence later laying. Short vitamin support around a stressful event should be entered in the flock record.</p>
+                <p>Seven-day mortality and weight give a fair picture of the start. If losses are high, examine chick source, transport, temperature, water and signs of infection. A post-mortem can show yolk sac infection or dehydration within a short time. Antibiotics should never be added routinely, and any medicine requires veterinary direction and withdrawal control.</p>
+                <p>Next-stage choices are under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. A good chick feed plan includes complete starter, clean water, correct heat and written checks. Extra vitamins come last and are used for only a few selected days.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Nakhon Ratchasima</h2>
-                <p>What did it sound like at midnight, and how many degrees was it? A chick feed supplier in Nakhon Ratchasima can do a lot with that. Then breed, number, company programme.</p>
-                <p>Contract growers have to ask their company before they give anything. Chick feed vitamins for yards are what the shop needs.</p>
-                <p>One sachet, one can, one line on it.</p>
-                <p>On other trays:</p>
+                <p>Hatcheries can state placements per month, bird type and present vitamin programme. A chick feed supplier in Nakhon Ratchasima can then prepare a format for dosing pumps, tanks or manual drinkers.</p>
+                <p>Growers need instructions in millilitres or grams per litre. Chick feed vitamins should never be measured by handful.</p>
+                <p>Discard mixed solution after the period stated on the label.</p>
+                <p>Products for the wider farm:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                 </div>
-                <p>Hatcheries might have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">sachets with a cocoon on them</a>.</p>
+                <p>Hatcheries can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded starter pack</a> for their growers.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Nakhon Ratchasima</h2>
-                <p>Vitamins, carriers, species and Thai text are cleared by the importer. If you want a chick feed exporter in Nakhon Ratchasima, tell us chicks per month and sachet size.</p>
-                <p>Reel on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Shh. <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Solubility, dosing rate and vitamin stability should be included in the importer's review. If you want a chick feed exporter in Nakhon Ratchasima, send your water hardness and dosing method if they are known.</p>
+                <p>Document steps are listed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export supply page</a>.</p>
+                <p>To discuss placements, <a href="../contact-us.php" title="Contact Us">send your monthly chick numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How often do I feed on the first day?</span>
+                        <span>How often should chicks be fed on the first day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Small amounts six to eight times, on paper near the water. Fresh feed draws them.</p>
+                        <p>Offer small amounts six to eight times on paper close to the drinkers. Fresh feed encourages early eating.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only with the company's consent, since their feed and programme already contain some.</p>
+                        <p>Only with the company's agreement, because the feed and existing programme may already contain them.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, on December and January nights. A chick feed supplier in Nakhon Ratchasima should remind you of curtains.</p>
+                        <p>Yes, on some nights in December and January. A chick feed supplier in Nakhon Ratchasima should remind growers to check heaters and curtains.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How is the sachet dissolved?</span>
+                        <span>How is a soluble sachet prepared?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As printed, in part of the day's water first. Contact us as a chick feed exporter in Nakhon Ratchasima for the item.</p>
+                        <p>Dissolve it in part of the day's water, then add the rest. Contact us as a chick feed exporter in Nakhon Ratchasima for product directions.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How often do I feed on the first day?",
+      "name": "How often should chicks be fed on the first day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Small amounts six to eight times, on paper near the water. Fresh feed draws them."
+        "text": "Offer small amounts six to eight times on paper close to the drinkers. Fresh feed encourages early eating."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "May contract growers add their own vitamins?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only with the company's consent, since their feed and programme already contain some."
+        "text": "Only with the company's agreement, because the feed and existing programme may already contain them."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Is cold a problem in this province?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, on December and January nights. A chick feed supplier in Nakhon Ratchasima should remind you of curtains."
+        "text": "Yes, on some nights in December and January. A chick feed supplier in Nakhon Ratchasima should remind growers to check heaters and curtains."
       }
     },
     {
       "@type": "Question",
-      "name": "How is the sachet dissolved?",
+      "name": "How is a soluble sachet prepared?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As printed, in part of the day's water first. Contact us as a chick feed exporter in Nakhon Ratchasima for the item."
+        "text": "Dissolve it in part of the day's water, then add the rest. Contact us as a chick feed exporter in Nakhon Ratchasima for product directions."
       }
     }
   ]

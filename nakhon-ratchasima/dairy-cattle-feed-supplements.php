@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Nakhon Ratchasima</h1>
-                    <p class="vpro-product-subtitle">Pound the Papaya, Do Not Crush It, and Ask Everyone How Many Chillies</p>
+                    <p class="vpro-product-subtitle">Nutrition Support for Cooperative Herds Fed on Maize Silage, Napier and Cassava Pulp</p>
 
                     <div class="vpro-product-features">
-                        <p>Tok, tok, tok, goes the wooden pestle in the clay mortar. Green papaya in strips, lime, fish sauce, palm sugar, dried shrimps. With the spoon in her left hand she turns, with the pestle in her right she taps. Too hard, and it's mush. How many? she asks. Two. She looks at you. Two? For dairies, milk cooperatives, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Nakhon Ratchasima is one of the leading dairy provinces of Thailand, with family herds, larger farms and milk collection centres. Good access to maize and cassava helps, but heat stress and uneven roughage still limit milk. For cooperatives, dairy farms, vets and importers that need a dairy cattle feed supplements manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For family dairies, collection centres and large farms</li>
-                            <li><i class="fas fa-check"></i> For corn silage, Napier, rice straw, cassava pulp and soya</li>
-                            <li><i class="fas fa-check"></i> For humid heat, calving, breeding and udder health</li>
-                            <li><i class="fas fa-check"></i> Made to order, not by habit</li>
+                            <li><i class="fas fa-check"></i> For cooperatives, family dairies and larger farms</li>
+                            <li><i class="fas fa-check"></i> For maize silage, Napier, cassava pulp and soya rations</li>
+                            <li><i class="fas fa-check"></i> For heat, transition, udder and breeding support</li>
+                            <li><i class="fas fa-check"></i> Compared through milk and feed records</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Clay Mortar</h2>
-                    <p class="vpro-science-desc">How many chillies?</p>
+                    <h2 class="vpro-science-title">Reading the Milk Report</h2>
+                    <p class="vpro-science-desc">Changes in the figures point to different causes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Papaya</h3>
-                                <p>Forage. Long, crisp, plenty.</p>
+                                <h3>Falling Fat</h3>
+                                <p>Too little effective fibre or too much starch may be disturbing the rumen.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lime</h3>
-                                <p>Cassava, grain. It turns things sour.</p>
+                                <h3>Rising Cell Count</h3>
+                                <p>Check milking routine, bedding and infected quarters before looking at feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Chilli</h3>
-                                <p>A supplement. Count it out.</p>
+                                <h3>Lower Volume</h3>
+                                <p>Compare intake, days in milk, heat and any recent change of silage.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Shred,<br>Pound, Taste</h2>
+      <h2>Checking the<br>Mixed Ration</h2>
       <p>
-        Tok, tok.
+        Do this whenever a new silage pit is opened.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Shred</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Cut forage to a good length.
+          Test dry matter and correct the weights of wet ingredients.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pound</h3>
+        <h3>Step 2: Look</h3>
         <p>
-          Mix gently, keep the fibre.
+          Check that long fibre is still visible and that cows are not sorting.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Taste</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Look at dung and cud each day.
+          Weigh leftovers and compare actual intake with the plan.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Tok or Mush?</h2>
-                <p>In a good papaya salad you can still see each strip. A dairy cattle feed supplements manufacturer in Nakhon Ratchasima's market looks at the total mix in the bunk the same way. If it's been in the mixer for forty minutes it's paste, the cow doesn't chew cud, and the rumen goes sour.</p>
-                <p>There's a lot of cassava round here: chips, pulp, leaves. It's cheap energy, quickly fermented, and needs fibre next to it. With pulp and pineapple peel and brewers' grains you can build a decent ration if a nutritionist's got an analysis.</p>
-                <p>Heat with humidity takes milk from March until October. Fans, water from sprinklers, shade, feed at five in the morning and at night. Bypass fat gives energy without heat in the rumen, for the high group, when it's been calculated.</p>
-                <p>Straw treated with urea by an expert's better than straw. Calcium and phosphorus from the mineral bucket, not from hope.</p>
-                <p>Udder: dry floor, strip cup, dip, culture. The collection centre counts cells and looks for residues. Our udder product's no antibiotic.</p>
-                <p>Order at the stall. The aunt's got the mortar between her knees, and up come the cows, played by whoever's free. What'll it be? First one: I'm fresh, nine days, I don't know, not so much. Lots of strips, says the aunt, tok, tok, a bit of lime, no chilli, and here, a bunch of greens to chew. Second: sixty days, thirty-one litres, I'm hungry, hot, please! Good, then more of everything, but slowly, or you'll be lying on your side. One chilli, that's the fat, it's on the list from the nutritionist. Third one's the uncle, two hundred and fifty days, belly over his belt. Five chillies, he says. She looks at him. Seven, even! She gives him papaya, only papaya. What's this supposed to be? That's what you get when you give eight litres. Now the nephew wants to pound himself. Bam, bam, bam, he puts his whole back into it, and in the mortar there's soup. Everybody tastes it with a spoon. A cow would swallow that without chewing once, says the vet, and by evening she'd have feet like glowing coals. Tip it out, new papaya, and this time he counts to twelve and stops. In this province they toss fried noodles in with it. In the next one it's fermented fish, and you can smell it three houses away. Each of the two thinks that the others can't cook.</p>
-                <p>The day of birth's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, grams are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, sour rumens at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are counted out singly. How many?</p>
+                <h2>Feeding for Milk in a Major Dairy Province</h2>
+                <p>Milk centres collect a great deal of useful information every day. A dairy cattle feed supplements manufacturer in Nakhon Ratchasima's market can work best with cooperatives that share average yield, fat, protein and cell count by season. These figures show whether members face one common feeding problem or many separate ones. A group purchase makes sense only in the first case.</p>
+                <p>Maize silage is a strong base when it is harvested at the right dry matter and packed firmly. Material cut too wet loses juice, while dry material traps air and heats. After opening, remove a clean slice across the whole face each day. Mouldy patches should be thrown away, because diluting them in the mixer spreads the risk to every cow.</p>
+                <p>Cassava pulp is available from starch factories and is attractive in price. It is wet, low in protein and very variable. Storage life is short unless it is ensiled. A nutritionist should calculate the share of pulp, a protein source and sufficient long fibre together. High starch or fine particle size can reduce chewing and lead to rumen acidosis.</p>
+                <p>Heat stress starts earlier in high-yielding cows than many owners expect. Fast breathing in the morning means that the animals did not cool down overnight. Provide airflow at the feed bunk, holding yard and resting area. The western hills are milder than the plains, so a cooling plan should follow local barn readings and not a provincial average.</p>
+                <p>Bypass fat, yeast and buffers address different needs. Fat adds energy where intake is limited, yeast may support fermentation, and a buffer is considered when the ration contains much rapidly digested starch. Giving all three together hides their individual effect. Choose according to dung, milk fat, body condition and the ration calculation.</p>
+                <p>Transition cows deserve a separate pen and diet for about three weeks before calving. Potassium-rich grass and calcium-rich minerals may increase the chance of milk fever. Fresh cows should be watched for appetite, fever, discharge and ketosis. The udder product in our list offers nutritional support only, and any suspected mastitis has to be diagnosed and treated by a veterinarian.</p>
+                <p>Related items are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the daily ration, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected fresh cows and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen changes. Cooperatives can test dairy cattle feed supplements on a few comparable farms first and share the figures with members before any larger decision.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to family dairies and large farms</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Nakhon Ratchasima</h2>
-                <p>Everything that's in the mortar: a dairy cattle feed supplements supplier in Nakhon Ratchasima needs kilos of silage, straw, cassava, meal, as well as litres and days since calving.</p>
-                <p>Cooperatives pass on feed to hundreds of members. Dairy cattle feed supplements are best given out by the centre's technician, with a slip for each cow.</p>
-                <p>Order for the hot months by December.</p>
-                <p>Other things from the stall:</p>
+                <p>Send the current ration on a dry matter basis, with yield, fat, protein and cell count. A dairy cattle feed supplements supplier in Nakhon Ratchasima can match those figures with product data.</p>
+                <p>Large farms may use powder in the mixer, and family farms may top-dress each cow. Dairy cattle feed supplements need separate directions for these two methods.</p>
+                <p>Check the withdrawal and storage statements on every item used on the farm.</p>
+                <p>More options for milk producers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk brands might like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs to their own recipe</a>.</p>
+                <p>Collection centres can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">cooperative-branded packs</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Nakhon Ratchasima</h2>
-                <p>Class, registration, Thai label and any fat of animal origin are cleared by the importer. If you need a dairy cattle feed supplements exporter in Nakhon Ratchasima, get your nutritionist to choose the item.</p>
-                <p>The next order's at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Two? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Dairy orders often include several formulas, and each one needs its own review. If you need a dairy cattle feed supplements exporter in Nakhon Ratchasima, group the items by purpose and mark which are most urgent.</p>
+                <p>General order planning is shown on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">our export page</a>.</p>
+                <p>To discuss a cooperative programme, <a href="../contact-us.php" title="Contact Us">send us your herd figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How long should a mixed ration be mixed?</span>
+                        <span>How long should a total mixed ration be mixed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Until it is even, but with visible fibre. A shaker box shows whether too much has been cut to pieces.</p>
+                        <p>Until it is even but still has visible long fibre. A particle separator shows whether the feed has been cut too short.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much cassava can a dairy cow take?</span>
+                        <span>How much cassava pulp can a dairy cow receive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on fibre and protein beside it. Have it calculated, and use dried chips or treated pulp.</p>
+                        <p>It depends on moisture, fibre and protein in the whole ration. Ask a nutritionist to calculate a safe amount.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Will bypass fat help all cows in the heat?</span>
+                        <span>Will bypass fat help every cow in hot weather?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, only those in need of energy. A dairy cattle feed supplements supplier in Nakhon Ratchasima should ask about fans and water first.</p>
+                        <p>No, only those that need more energy. A dairy cattle feed supplements supplier in Nakhon Ratchasima should first ask about cooling, water and roughage.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you work with cooperatives?</span>
+                        <span>Can cooperatives order for their members?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, via the importer. Contact us as a dairy cattle feed supplements exporter in Nakhon Ratchasima with the number of members.</p>
+                        <p>Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Nakhon Ratchasima with member and cow numbers.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How long should a mixed ration be mixed?",
+      "name": "How long should a total mixed ration be mixed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Until it is even, but with visible fibre. A shaker box shows whether too much has been cut to pieces."
+        "text": "Until it is even but still has visible long fibre. A particle separator shows whether the feed has been cut too short."
       }
     },
     {
       "@type": "Question",
-      "name": "How much cassava can a dairy cow take?",
+      "name": "How much cassava pulp can a dairy cow receive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on fibre and protein beside it. Have it calculated, and use dried chips or treated pulp."
+        "text": "It depends on moisture, fibre and protein in the whole ration. Ask a nutritionist to calculate a safe amount."
       }
     },
     {
       "@type": "Question",
-      "name": "Will bypass fat help all cows in the heat?",
+      "name": "Will bypass fat help every cow in hot weather?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, only those in need of energy. A dairy cattle feed supplements supplier in Nakhon Ratchasima should ask about fans and water first."
+        "text": "No, only those that need more energy. A dairy cattle feed supplements supplier in Nakhon Ratchasima should first ask about cooling, water and roughage."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you work with cooperatives?",
+      "name": "Can cooperatives order for their members?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, via the importer. Contact us as a dairy cattle feed supplements exporter in Nakhon Ratchasima with the number of members."
+        "text": "Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Nakhon Ratchasima with member and cow numbers."
       }
     }
   ]

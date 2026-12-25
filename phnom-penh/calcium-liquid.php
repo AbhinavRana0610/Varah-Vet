@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Phnom Penh | Varah";
-  $description = "Calcium liquid from India for Phnom Penh layer farms, dairies, vets, farm shops and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid supplier in Phnom Penh: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for layer farms, dairies and vets.";
   $keyword = "Calcium Liquid manufacturer in Phnom Penh,Calcium Liquid supplier in Phnom Penh,Calcium Liquid exporter in Phnom Penh,Third party manufacturing of calcium liquid in Phnom Penh,Private label calcium liquid in Phnom Penh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Phnom Penh</h1>
-                    <p class="vpro-product-subtitle">The Village Stands on Legs Ten Metres Long, and in October You Step Out of the Door Into a Boat</p>
+                    <p class="vpro-product-subtitle">Calcium Support for Commercial Layers and Carefully Selected Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>In April it looks like a village on a cliff that's been stolen. Ladders, poles, crooked, thin as arms, and down in the dust the children play marbles. In October the lake's come, right up under the floorboards. The same house, and now it's a jetty. Every year after the water someone goes round and knocks on each leg. For layer farms, dairies, vets, shops and importers that need a calcium liquid manufacturer in Phnom Penh, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Egg farms are an important customer group around Phnom Penh, while specialised dairy herds are still few. This makes shell quality the most common reason to ask about calcium liquid here. For layer farms, dairies, vets, shops and importers that need a calcium liquid manufacturer in Phnom Penh, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
+                            <li><i class="fas fa-check"></i> For layers where the label includes poultry</li>
+                            <li><i class="fas fa-check"></i> For dairy cows at risk, on veterinary advice</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Knock on each leg once a year</li>
+                            <li><i class="fas fa-check"></i> Bottle and can sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Among the Tall Stilts</h2>
-                    <p class="vpro-science-desc">Knock, knock.</p>
+                    <h2 class="vpro-science-title">Reading Egg Shell Problems</h2>
+                    <p class="vpro-science-desc">The type of damage helps to find the cause.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Stilts</h3>
-                                <p>Bones and shells. They carry it all.</p>
+                                <h3>Thin Shells</h3>
+                                <p>Consider heat, bird age, feed intake, calcium particle size and disease.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Water</h3>
-                                <p>Laying, calving, heat. It gnaws.</p>
+                                <h3>Hairline Cracks</h3>
+                                <p>Check collection, cage floor, transport and the time eggs remain in the nest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The New Lashing</h3>
-                                <p>A liquid. It holds for some days.</p>
+                                <h3>Rough or Misshapen Eggs</h3>
+                                <p>Infection, crowding or disturbance may be involved and need investigation.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Knock,<br>Replace, Lash</h2>
+      <h2>Shell Quality<br>Check</h2>
       <p>
-        Before the lake comes.
+        Collect facts for seven days.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Knock</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Test shells and legs regularly.
+          Separate cracked, soft, dirty and normal eggs by house.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Replace</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Renew grit, feed, vitamin D.
+          Review feed intake, water, temperature, light and flock age.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Lash</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Tie the weak week together.
+          Correct feed or handling before planning a short calcium course.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Leg Sounds Hollow?</h2>
-                <p>If a leg's rotten you don't wind string round it, you put a new one in. A calcium liquid manufacturer in Phnom Penh's market sells the string and says that all the same. For hens the leg's called coarse lime, in the late afternoon, limestone or clean shells, like lentils. Those who only have flour in their feed have hollow legs.</p>
-                <p>The water that gnaws at it: thirty-eight degrees and damp. Hens pant, eat less, drink more. Wind, a high roof, water kept cool. Feed that's stood for two months in a hot store has lost vitamin D. Old flocks lay big thin eggs, that's age.</p>
-                <p>If all that's been seen to, a liquid can lash a weak week together, by the poultry label. Ducks only if they're on it.</p>
-                <p>Village cows almost never need any at calving. In dairies the vet picks a few, older ones, with a lot of milk. By mouth, standing, swallowing. One that's down and cold gets an infusion from the vet.</p>
-                <p>There's 6000 mg in 100 ml of Calcium Gold, and 3000 mg in Calcium Xtrapower. In both: D3, B12, phosphorus, Shatavari and Jivanti. The importer clears registration, species and plants.</p>
-                <p>Knock on the legs. The house is the big table, it's got eight chairs on it, and underneath stand eight broom handles, that's how high it's got to go, for the lake's coming tomorrow. The nephew crawls about beneath with a spoon. Knock: tock. Knock: tock. Knock: poff. That one! He's already unwinding the string, twenty times round it, a bow. Finished! The uncle upstairs sits down. Creeeak. Everybody screams. Down again. Unwind it, says the grandmother, and looks at the thing: crumbly, there's sand trickling out. That's the grit that was never there. New pole. The girl brings one that's good, from the pile, bamboo, thick, it goes tock like a bell. In with it, wedge it. Now the next, that one's sound, but it's wobbling at the top where it's tied, that's the week with thirty-nine degrees. That one gets string! Five times round, that's five days, and then you take it off again and look. The lake's coming, that's the aunt with the hose. Glug. It's rising, chair legs, table edge, the uncle's got his feet up. It's standing. In the evening they all sit up there with a lamp and fish through a gap in the boards. In the real village even the pigs and the school are up on poles. The policeman's got a boat, and if two people quarrel he rows round and round them till they stop.</p>
-                <p>New poles are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for cattle at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's string, for five days. Tock or poff?</p>
+                <h2>Calcium Use on Layer Farms and in Dairy Herds</h2>
+                <p>A layer farm loses money when cracks rise, but more calcium is not always the answer. A calcium liquid manufacturer in Phnom Penh's market should ask how eggs are collected and transported. Cracks that appear after packing may come from rough handling. Thin shells found directly under the birds suggest a different investigation. Counting both types separately prevents a wrong decision.</p>
+                <p>Calcium must be available when the hen forms the shell, mainly during the dark hours. Coarse limestone or oyster shell later in the day can provide a slow release. If birds eat less because of heat, the feed formula may supply too little even though its percentage looks correct. Cooling and early feeding should be reviewed together.</p>
+                <p>Water treatment needs technical checks. A calcium liquid can leave deposits in narrow nipple lines, especially with hard water. Test a small quantity, confirm compatibility and flush the line at the end. Do not combine it with vaccines, disinfectants or medicine unless a veterinarian has agreed. Use in ducks requires clear species permission on the label.</p>
+                <p>Low blood calcium in dairy cows is a separate condition. Older, high-yielding cows face the greatest risk within the first days after calving. An alert, standing cow may be given the labelled product under the farm's veterinary plan. Beef cows and draught cattle do not require routine doses at calving.</p>
+                <p>A cow that cannot rise must be treated as an emergency. Cold ears, sleepiness and a turned neck may point to milk fever, but injuries and infections can look similar. Give no drink or drench. Keep her on her chest and call a veterinarian. In flood conditions, move other animals and prepare safe access for the vet.</p>
+                <p>Product strength should be written on every order. The two options supply 6000 mg calcium per 100 ml in Calcium Gold and 3000 mg in Calcium Xtrapower. They contain phosphorus and vitamins D3 and B12, with Shatavari and Jivanti among the herbal ingredients. The dose must be taken from the label of the actual product.</p>
+                <p>More shell information is under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, dairy planning under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and routine ruminant minerals under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid has a defined place on farms that have checked feed, handling, disease and species directions first.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Phnom Penh</h2>
-                <p>How many cracked eggs in a hundred, how old are the hens, what's the grit like? A calcium liquid supplier in Phnom Penh knocks at those three first.</p>
-                <p>Layer farms round the city use canisters. Calcium liquid in half-litre bottles is for shops, and should say large which animal it's for.</p>
-                <p>Up on the shelf before the floods, away from the sun.</p>
-                <p>Other poles:</p>
+                <p>Layer farms should provide bird numbers, age, daily eggs, crack percentage and present calcium source. A calcium liquid supplier in Phnom Penh can then estimate quantity and suggest questions for the nutritionist.</p>
+                <p>Dairies should send expected calvings and cases from the past year. Calcium liquid for cows must be kept with clear restraint and swallowing instructions.</p>
+                <p>Clean measuring jugs after use, because dried mineral deposits affect the next dose.</p>
+                <p>Products for shells, birds and dairy cows:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Egg sellers might tie on <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Egg companies may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a product with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Phnom Penh</h2>
-                <p>Registration, plants, species, Khmer directions: importer. If you need a calcium liquid exporter in Phnom Penh, goods should be on the shelf by February, before the great heat.</p>
-                <p>Down the ladder to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Poff? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should ask separately about poultry and dairy use. If you need a calcium liquid exporter in Phnom Penh, state which species and strength must appear on the Khmer label.</p>
+                <p>Packing for liquids is discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To review shell records, <a href="../contact-us.php" title="Contact Us">send your seven-day count</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A few in a hundred. If it is more than about five, look for a cause, starting with grit and heat.</p>
+                        <p>It varies with bird age and handling. If the share rises above your usual level, check shells, collection, feed and heat without delay.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can ducks have the liquid?</span>
+                        <span>Can ducks receive calcium liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if they are named on the label. Otherwise ask a vet.</p>
+                        <p>Only if the label includes them or a veterinarian approves it. Do not transfer the dose given for hens.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do plough cattle need calcium liquid?</span>
+                        <span>Do draught cattle need calcium liquid?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Phnom Penh should point to minerals and straw treatment.</p>
+                        <p>Not as a routine. A calcium liquid supplier in Phnom Penh should first refer to forage, salt, minerals and a health check.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which pack for two thousand layers?</span>
+                        <span>Which pack suits a farm with two thousand layers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Canisters. Contact us as a calcium liquid exporter in Phnom Penh and we work out how many.</p>
+                        <p>It depends on the labelled dose and number of days. Contact us as a calcium liquid exporter in Phnom Penh to calculate the amount.</p>
                     </div>
                 </div>
             </div>
@@ -322,31 +322,31 @@
       "name": "How many cracked eggs are normal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A few in a hundred. If it is more than about five, look for a cause, starting with grit and heat."
+        "text": "It varies with bird age and handling. If the share rises above your usual level, check shells, collection, feed and heat without delay."
       }
     },
     {
       "@type": "Question",
-      "name": "Can ducks have the liquid?",
+      "name": "Can ducks receive calcium liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if they are named on the label. Otherwise ask a vet."
+        "text": "Only if the label includes them or a veterinarian approves it. Do not transfer the dose given for hens."
       }
     },
     {
       "@type": "Question",
-      "name": "Do plough cattle need calcium liquid?",
+      "name": "Do draught cattle need calcium liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Phnom Penh should point to minerals and straw treatment."
+        "text": "Not as a routine. A calcium liquid supplier in Phnom Penh should first refer to forage, salt, minerals and a health check."
       }
     },
     {
       "@type": "Question",
-      "name": "Which pack for two thousand layers?",
+      "name": "Which pack suits a farm with two thousand layers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Canisters. Contact us as a calcium liquid exporter in Phnom Penh and we work out how many."
+        "text": "It depends on the labelled dose and number of days. Contact us as a calcium liquid exporter in Phnom Penh to calculate the amount."
       }
     }
   ]

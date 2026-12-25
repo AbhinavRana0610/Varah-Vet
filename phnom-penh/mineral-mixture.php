@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Phnom Penh | Varah";
-  $description = "Mineral mixture from India for Phnom Penh cattle, goat and dairy keepers, mills, farm shops and importers from Varah Healthcare: calcium, zinc, vitamins.";
+  $description = "Mineral mixture supplier in Phnom Penh: Varah Healthcare, India, supplies calcium, phosphorus, zinc and vitamins for cattle, goats and dairies.";
   $keyword = "Mineral Mixture manufacturer in Phnom Penh,Mineral Mixture supplier in Phnom Penh,Mineral Mixture exporter in Phnom Penh,Third party manufacturing of mineral mixture in Phnom Penh,Private label mineral mixture in Phnom Penh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Phnom Penh</h1>
-                    <p class="vpro-product-subtitle">Every Morning the Little Dancers Bend Their Fingers Back Until They Nearly Touch the Arm, and Then a Bit Further</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Straw-Fed Cattle, Goats and Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Rows of girls on a wooden floor, eight years old, red sashes, bare feet. The teacher walks along with a stick that she never uses, only points. Four and a half thousand gestures: this one's a leaf, this one a bud, this one a fruit, this one falling. It takes ten years for a hand to be able to say flower. For cattle, goat and dairy keepers, mills, shops and importers that need a mineral mixture manufacturer in Phnom Penh, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Rice straw is one of the most available cattle feeds in Cambodia, but it has a weak mineral and protein supply. River plains, sandy fields and upland areas also produce forage of different quality. For cattle and goat farms, dairies, mills, shops and importers that need a mineral mixture manufacturer in Phnom Penh, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For rice straw, grass, cassava, bran and browse</li>
-                            <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A little every morning, for years</li>
+                            <li><i class="fas fa-check"></i> For straw, natural grass, bran and cassava</li>
+                            <li><i class="fas fa-check"></i> With vitamins and lactobacillus</li>
+                            <li><i class="fas fa-check"></i> Sizes from 1 kg to 20 kg</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Wooden Floor</h2>
-                    <p class="vpro-science-desc">Back straight.</p>
+                    <h2 class="vpro-science-title">Adjust the Amount to the Animal</h2>
+                    <p class="vpro-science-desc">Body size, stage and feed all matter.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Leaf</h3>
-                                <p>Calcium. Everything begins with it.</p>
+                                <h3>Small Native Cattle</h3>
+                                <p>Their need may be below a guide written for larger adults.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bud</h3>
-                                <p>Phosphorus. It lets things open.</p>
+                                <h3>Growing or Pregnant</h3>
+                                <p>Demand rises, so basic feed must improve at the same time.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fruit</h3>
-                                <p>Zinc and vitamins. Skin, hoof, calf.</p>
+                                <h3>Milking Cows</h3>
+                                <p>Milk removes calcium and phosphorus and calls for a calculated diet.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bend,<br>Hold, Repeat</h2>
+      <h2>A Daily Mineral<br>Routine</h2>
       <p>
-        Every morning.
+        Link it to an existing feeding time.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bend</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Begin with a small dose.
+          Use a scoop whose content has been weighed in grams.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hold</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Keep to the right amount.
+          Blend the powder with a little damp bran before adding it to straw.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Repeat</h3>
+        <h3>Step 3: Mark</h3>
         <p>
-          Tomorrow the same again.
+          Tick the calendar and do not double the amount after a missed day.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Can You Do It Again Tomorrow?</h2>
-                <p>Anybody can bend their fingers once. A mineral mixture manufacturer in Phnom Penh's market is up against something that every dance teacher knows: day three's still fun, day thirty isn't any more, and it's at day two hundred that you see it. A village cow on rice straw's got a calf every two years. With phosphorus, energy and worming it might be a good deal more often.</p>
-                <p>Rice straw's got hardly any phosphorus, not much calcium that she can use, little zinc. Cassava leaves have calcium. Bran's got phosphorus, though much of it's bound. Grass in the rains is watery. Salt's lacking away from the coast.</p>
-                <p>Our mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, vitamins, lactobacillus. The general guide's 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep. The small local cattle weigh two hundred and fifty kilos, so ask your livestock officer about somewhat less.</p>
-                <p>Mix it into damp bran, with a pinch of salt. Buffaloes: ask a vet first. Hens and pigs: no. Sheep: check the copper.</p>
-                <p>In the wet season it goes in a tin with a lid.</p>
-                <p>Practise. On the veranda they're sitting in a row, the uncle as well, and the girl's the teacher, because she can really do it. Hand up. Bend. The uncle's fingers look like a bunch of bananas. Crack. That's enough, she says, tomorrow again. What, that's it? That's it, and here's your scoop for the cow, level, off you go. Next morning. Crack. Scoop. On the fourth the nephew's missing, he's overslept. On the fifth he wants to do both days at once, and pulls on his thumb so hard that he yelps, and he gives the cow double as well. She has the runs. Not double! says the girl, the day's gone, go on as normal. She's drawn a row of little hands on the wall, one gets a dot every day. On day sixty the uncle can do something that with a bit of kindness might be a leaf. He shows it to everyone. The cow's been licking the wall less. By day one hundred and eighty the grandmother comes by, sees his hand in the evening light on the wall, and says: bud. And behind him in the shed something's rustling, something small, that hadn't been there the day before. There was a time when nearly all of the dancers were gone, and a few old women had it in their hands and nowhere else. They passed it on, finger by finger. Nothing's been written down of it to this day that you could really dance from.</p>
-                <p>Straw and cassava: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Bottle jaw: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Mineral mixture's a dot a day. Leaf, or bananas?</p>
+                <h2>Consistent Mineral Feeding on Cambodian Farms</h2>
+                <p>Regularity is easier when the task is linked with the evening feed. A mineral mixture manufacturer in Phnom Penh's market should give an amount in grams and show how the scoop relates to it. Many households estimate by hand, which can double or halve the intended supply. A one-week demonstration with weighed portions helps users see the correct amount.</p>
+                <p>The listed analysis is 25.5% calcium, 12.75% phosphorus and 9000 mg of zinc per kilogram, with added vitamins and lactobacillus. For adult cattle, 40 to 50 g daily is a general guide, and for calves, sheep and goats it is 20 to 25 g. A lower amount may be suitable for light native cattle after local advice.</p>
+                <p>Rice bran and minerals should be considered together. Bran contains considerable phosphorus, although not all of it is available, and large amounts can disturb the balance with calcium. Straw contributes little of either mineral. Listing the kilograms of each feed gives a livestock officer enough information to judge whether the product is suitable.</p>
+                <p>Minerals cannot correct every fertility problem. Cows may fail to return to heat because they are thin, still suckling a calf, infected or affected by worms. A dung test, body condition score and calving record should be reviewed before a mineral shortage is assumed. Any improvement in reproduction may take a season or longer to appear.</p>
+                <p>The product must not be used as salt for all animals in the yard. Poultry need another formula, sheep need a copper check and dairy cows close to calving often require less calcium. Store each species' feed separately. If several household animals eat from one container, an accurate dose is impossible.</p>
+                <p>Wet-season storage can damage a good product. Put the bag inside a closed container on a raised shelf, and remove only the daily amount. Write the batch code on the container if the pack is placed inside. Do not use powder that has been in flood water, even after it has dried.</p>
+                <p>Milking animals can be planned through <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, selected calving cows through <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and rumen changes through <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Mineral mixture works alongside straw, green forage, protein and water. It has little value when one of those basic parts is missing.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, grass, cassava and bran diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Phnom Penh</h2>
-                <p>How heavy are they really? A mineral mixture supplier in Phnom Penh asks that first, for local cattle are light. Then feed, number, months.</p>
-                <p>Shops need half-kilo and one-kilo bags. Mineral mixture for dairies comes in twenties with a scoop.</p>
-                <p>Print the row of little hands on the back, please.</p>
-                <p>More gestures:</p>
+                <p>Write down each group's body weight, feed and number of animals. A mineral mixture supplier in Phnom Penh can estimate one month of use and show how many packs are required.</p>
+                <p>Farm shops should ask whether another premix or lick is already used. Mineral mixture can then be added correctly or postponed until the total has been checked.</p>
+                <p>Offer smaller packs to families that cannot finish a large bag quickly.</p>
+                <p>Products to consider after the main ration:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Dealers can show <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral in their own name</a>.</p>
+                <p>Cooperatives may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a local mineral pack</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Phnom Penh</h2>
-                <p>Culture, vitamins, copper, registration, Khmer label: through the importer. If you need a mineral mixture exporter in Phnom Penh, order in September for January.</p>
-                <p>Bend, hold, and on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Crack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Cambodian labels should use grams per animal, species names and storage advice that are easy to understand. If you need a mineral mixture exporter in Phnom Penh, include the required language and pack sizes in the first enquiry.</p>
+                <p>Load planning is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>To calculate a supply for your area, <a href="../contact-us.php" title="Contact Us">send animal numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What if I forget a day?</span>
+                        <span>What should be done if a day is missed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Carry on as normal the next day. Never give double.</p>
+                        <p>Continue with the normal amount on the following day. Never give a double dose to catch up.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for a cow of 250 kilos?</span>
+                        <span>How much should a 250 kg cow receive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Probably less than the general guide. A mineral mixture supplier in Phnom Penh should have your livestock officer confirm it.</p>
+                        <p>She may need less than the general guide for adult cattle. A mineral mixture supplier in Phnom Penh should ask a livestock adviser to confirm the amount.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can buffaloes have it?</span>
+                        <span>Can buffalo receive this mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask a vet. The guide we give is for cattle, calves, goats and sheep.</p>
+                        <p>It is formulated for ruminants, but the general guide is given for cattle, calves, sheep and goats. Ask a veterinarian about buffalo.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long before cows calve more often?</span>
+                        <span>How soon could breeding results change?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At least one season, and only with enough feed and worming. Contact us as a mineral mixture exporter in Phnom Penh for a year's amount.</p>
+                        <p>Allow at least one season, with enough feed and health care. Contact us as a mineral mixture exporter in Phnom Penh to plan a longer supply.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What if I forget a day?",
+      "name": "What should be done if a day is missed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Carry on as normal the next day. Never give double."
+        "text": "Continue with the normal amount on the following day. Never give a double dose to catch up."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for a cow of 250 kilos?",
+      "name": "How much should a 250 kg cow receive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Probably less than the general guide. A mineral mixture supplier in Phnom Penh should have your livestock officer confirm it."
+        "text": "She may need less than the general guide for adult cattle. A mineral mixture supplier in Phnom Penh should ask a livestock adviser to confirm the amount."
       }
     },
     {
       "@type": "Question",
-      "name": "Can buffaloes have it?",
+      "name": "Can buffalo receive this mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask a vet. The guide we give is for cattle, calves, goats and sheep."
+        "text": "It is formulated for ruminants, but the general guide is given for cattle, calves, sheep and goats. Ask a veterinarian about buffalo."
       }
     },
     {
       "@type": "Question",
-      "name": "How long before cows calve more often?",
+      "name": "How soon could breeding results change?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At least one season, and only with enough feed and worming. Contact us as a mineral mixture exporter in Phnom Penh for a year's amount."
+        "text": "Allow at least one season, with enough feed and health care. Contact us as a mineral mixture exporter in Phnom Penh to plan a longer supply."
       }
     }
   ]

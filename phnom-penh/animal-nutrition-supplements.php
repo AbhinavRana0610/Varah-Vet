@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements in Phnom Penh | Varah";
-  $description = "Animal nutrition supplements supplier in Phnom Penh: Varah Healthcare, India, offers iron, liver, vitamin and energy support for vets, shops and importers.";
+  $description = "Animal nutrition supplements supplier in Phnom Penh: Varah Healthcare, India, offers iron, liver, vitamin and energy support for vets and shops.";
   $keyword = "Animal Nutrition Supplements manufacturer in Phnom Penh,Animal Nutrition Supplements supplier in Phnom Penh,Animal Nutrition Supplements exporter in Phnom Penh,Third party manufacturing of animal nutrition supplements in Phnom Penh,Private label animal nutrition supplements in Phnom Penh";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Phnom Penh</h1>
-                    <p class="vpro-product-subtitle">Two Hundred Stone Faces Smile From the Towers, and Each Tower Looks in All Four Directions at Once</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support After Flood Stress, Parasites or Illness</p>
 
                     <div class="vpro-product-features">
-                        <p>In the morning, when the light comes in at an angle, one after another opens its eyes. As tall as a house, moss on the cheeks, a crack across the lips, and always that smile. Whether it's kind or only knows more than you do, nobody's found out in eight hundred years. Wherever you walk, one of them's looking. For vets, village animal health workers, shops and importers that need an animal nutrition supplements manufacturer in Phnom Penh, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Wet land, flooding and long dry periods expose Cambodian livestock to very different health pressures within one year. Nutrition can support recovery, but fever, swelling and sudden deaths need professional attention first. For vets, village animal health workers, shops and importers that need an animal nutrition supplements manufacturer in Phnom Penh, VARAH HEALTHCARE offers iron, liver, vitamin and energy support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For vets, village health workers and farm shops</li>
-                            <li><i class="fas fa-check"></i> For cattle, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After floods, worms, fever, ploughing or calving</li>
-                            <li><i class="fas fa-check"></i> Look in four directions first</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves, goats and poultry by label</li>
+                            <li><i class="fas fa-check"></i> After flood stress, parasites, calving or illness</li>
+                            <li><i class="fas fa-check"></i> Used beside treatment and proper feed</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Before the Stone Smile</h2>
-                    <p class="vpro-science-desc">It has seen you.</p>
+                    <h2 class="vpro-science-title">Care After Flooding</h2>
+                    <p class="vpro-science-desc">Safety and clean feed come before supplements.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>North and South</h3>
-                                <p>Feed and water. Mouth and dung.</p>
+                                <h3>Move</h3>
+                                <p>Bring animals to dry ground with shade and enough space.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>East and West</h3>
-                                <p>Fever and wounds. Eyes and feet.</p>
+                                <h3>Inspect</h3>
+                                <p>Check wounds, feet, breathing, dung and signs of dehydration.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Smile</h3>
-                                <p>Support, once all four are clear.</p>
+                                <h3>Replace</h3>
+                                <p>Discard wet feed, supply clean water and offer dry forage.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Turn, Look</h2>
+      <h2>A Recovery Check<br>in Three Visits</h2>
       <p>
-        And once more.
+        The final visit is as important as the first.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: First Visit</h3>
         <p>
-          Start at the head.
+          Find the likely cause and call a veterinarian where needed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Second Visit</h3>
         <p>
-          Walk right round the animal.
+          Confirm that treatment, water and feeding instructions are being followed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look Again</h3>
+        <h3>Step 3: Third Visit</h3>
         <p>
-          From behind, with a vet.
+          Review strength and appetite, then end or change the supplement.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Side Have You Not Seen?</h2>
-                <p>From the front a cow can be smiling, while at the back there's something quite different going on. An animal nutrition supplements manufacturer in Phnom Penh's market gets a photograph of the head, along with: she's weak, what's good for it? Please walk round her. All the way.</p>
-                <p>What's often behind it: liver fluke from the flooded fields, that's a bottle jaw, thin, pale. Worms in calves and goats. Swelling at the throat and high fever in the rains, that's haemorrhagic septicaemia, a matter of hours. Lumps in the skin, blisters in the mouth: report, keep separate. Yoke sores. Hunger in April.</p>
-                <p>The vet or trained worker treats. After that we may come in with iron for proven anaemia, vitamins after months of straw, liver or energy support, as long as the species is on the label and only for those days.</p>
-                <p>Antibiotics from a stall, by guesswork, make things worse for everybody, people included.</p>
-                <p>Four hens dead by morning? Gloves, bag, phone.</p>
-                <p>Go round her. In the middle of the yard stands the brown cow, that's the aunt in a blanket, and she's smiling. Four people are standing round her, one at each point of the compass. North, that's the uncle by her head: all fine, she's chewing! He's got the tonic open already. Wait. East, the girl: her eye's running, and there's a fly. South, right at the back, that's the nephew, he'd rather have had another side. What do you see? Thin, he says, green, and it smells. Write it down. West, the grandmother runs her hand along the neck, finds something under the jaw: soft, like a purse full of water. Now all move on one place! They do it again, and everyone sees what the other had seen. The uncle's standing at the back. Oh, he says. He puts the lid back on. Fluke, says the vet, the paddy by the pond. Medicine by weight. The aunt goes on smiling. And next week you may come back with that tonic, from the front if you like, a capful, ten days, until her lids are pink. In those towers there was a restorer once who drew all the faces, for years. They're all different, he found out. One of them, quite high up, on the side that nobody sees from below, isn't smiling. He told only one person which.</p>
-                <p>To keep them smiling: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements come after the second time round. Who's standing at the south?</p>
+                <h2>Supporting Recovery in Cambodian Herds and Flocks</h2>
+                <p>Animal health workers need quick, unambiguous directions. An animal nutrition supplements manufacturer in Phnom Penh's market should state what the product contains, what it is intended to support and which signs require referral. Pictures may help, but they must be tested with users. An image of a cow does not tell the reader whether a calf or buffalo can receive the same amount.</p>
+                <p>Haemorrhagic septicaemia often appears around the rainy season and can be fatal within hours. High fever, difficult breathing and swelling of the throat are emergency signs in cattle and buffalo. A veterinarian must be called at once. Vaccination before the main risk period is the correct form of prevention, and a vitamin product cannot replace it.</p>
+                <p>Liver flukes are linked with snails in wet grazing areas. Large river plains, canals and rice land provide suitable conditions. Infected cattle may stay thin even when green grass is plentiful. The veterinarian should plan testing and treatment for the group. Liver support can then be considered beside protein, minerals and better feed.</p>
+                <p>Goats suffer quickly on flooded or muddy ground. They need a dry floor, clean cut feed and protection from wind and rain. Barber's pole worm can cause severe anaemia, visible in pale inner eyelids. Treatment should follow local advice. An iron supplement supports blood formation only when the label and cause make its use appropriate.</p>
+                <p>Draught cattle are less common than in the past, but some households still use them. Heavy work increases energy, water and salt needs and may cause shoulder wounds from a poor yoke. Rest, wound care, good straw and a protein source are the first measures. Do not hide pain or exhaustion with a tonic.</p>
+                <p>Shops must keep medicines and supplements clearly separated. Customers should be told that antibiotics require veterinary direction and withdrawal periods. Leftover drugs from another household are dangerous for animals and consumers. Every supplement course needs an end date, and unused liquid should remain in its original container.</p>
+                <p>Regular nutrition is described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, digestive support under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and bird health under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Give animal nutrition supplements for the labelled time and review the animal before buying more. If there is no improvement, the diagnosis and basic feeding have to be checked again.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Phnom Penh</h2>
-                <p>Four sentences, one for each side: that's enough for an animal nutrition supplements supplier in Phnom Penh. Then what the vet says, weight, what's been given.</p>
-                <p>Village workers go about by motorbike and boat. Animal nutrition supplements for them should float, that's to say, light, tight, unbreakable.</p>
-                <p>Drawings instead of small print.</p>
-                <p>On the other sides:</p>
+                <p>Describe the setting, such as a clinic, village network or farm shop, and list the main species. An animal nutrition supplements supplier in Phnom Penh can choose suitable technical sheets from that information.</p>
+                <p>Prepare a small reserve before the flood months. Animal nutrition supplements should be stored on a high shelf with a list of expiry dates.</p>
+                <p>Return damaged or unidentified packs to the distributor instead of selling them.</p>
+                <p>Products for other nutritional needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Distributors may carve <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a face of their own</a>.</p>
+                <p>Veterinary traders may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small branded recovery range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Phnom Penh</h2>
-                <p>Feed or medicine, registration, licence, language: cleared by the importer with the ministry. If you need an animal nutrition supplements exporter in Phnom Penh, begin with two items.</p>
-                <p>It's looking towards <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a> as well.</p>
-                <p>Still smiling? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Import review should cover ingredients, dose, claims and the Khmer warning text. If you need an animal nutrition supplements exporter in Phnom Penh, identify which products will be sold through clinics and which through shops.</p>
+                <p>Learn about batch papers under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For information on a recovery product, <a href="../contact-us.php" title="Contact Us">send the species and purpose</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What does a swelling under the jaw mean?</span>
+                        <span>What can swelling under the jaw indicate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often liver fluke or worms with anaemia. A vet can confirm it with dung and an eyelid check.</p>
+                        <p>Liver fluke, worms or poor protein status are common causes. A veterinarian should examine the dung and the animal's general condition.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which illness kills within a day in the rains?</span>
+                        <span>Which rainy-season disease can kill within a day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Haemorrhagic septicaemia, for one. High fever and a swollen throat mean call now.</p>
+                        <p>Haemorrhagic septicaemia is one example. High fever with a swollen throat or difficult breathing needs an immediate call to a veterinarian.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I give a tonic along with fluke medicine?</span>
+                        <span>Can a supplement be combined with fluke medicine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask the vet about the timing. An animal nutrition supplements supplier in Phnom Penh should not decide that.</p>
+                        <p>Ask the veterinarian about timing and need. An animal nutrition supplements supplier in Phnom Penh should not decide this without an examination.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply village worker networks?</span>
+                        <span>Can village health worker networks be supplied?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through an importer. Contact us as an animal nutrition supplements exporter in Phnom Penh for small bottles.</p>
+                        <p>Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Phnom Penh to discuss suitable pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does a swelling under the jaw mean?",
+      "name": "What can swelling under the jaw indicate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often liver fluke or worms with anaemia. A vet can confirm it with dung and an eyelid check."
+        "text": "Liver fluke, worms or poor protein status are common causes. A veterinarian should examine the dung and the animal's general condition."
       }
     },
     {
       "@type": "Question",
-      "name": "Which illness kills within a day in the rains?",
+      "name": "Which rainy-season disease can kill within a day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Haemorrhagic septicaemia, for one. High fever and a swollen throat mean call now."
+        "text": "Haemorrhagic septicaemia is one example. High fever with a swollen throat or difficult breathing needs an immediate call to a veterinarian."
       }
     },
     {
       "@type": "Question",
-      "name": "May I give a tonic along with fluke medicine?",
+      "name": "Can a supplement be combined with fluke medicine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask the vet about the timing. An animal nutrition supplements supplier in Phnom Penh should not decide that."
+        "text": "Ask the veterinarian about timing and need. An animal nutrition supplements supplier in Phnom Penh should not decide this without an examination."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply village worker networks?",
+      "name": "Can village health worker networks be supplied?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through an importer. Contact us as an animal nutrition supplements exporter in Phnom Penh for small bottles."
+        "text": "Yes, through an authorised importer. Contact us as an animal nutrition supplements exporter in Phnom Penh to discuss suitable pack sizes."
       }
     }
   ]

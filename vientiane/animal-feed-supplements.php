@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Vientiane | Varah";
-  $description = "Animal feed supplements from India for Vientiane importers, feed shops, cattle, buffalo, goat and poultry farms, made by Varah Healthcare to order.";
+  $description = "Animal feed supplements from India for Vientiane importers, feed shops, livestock projects, cattle, goat and poultry farms, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Vientiane,Animal feed supplements supplier in Vientiane,Animal feed supplements exporter in Vientiane,Third party manufacturing of animal feed supplements in Vientiane,Private label animal feed supplements in Vientiane,Veterinary feed supplements Vientiane";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Vientiane</h1>
-                    <p class="vpro-product-subtitle">Halfway Through the Steaming Somebody Takes the Bamboo Cone, Gives It One Jerk, and the Whole Lump of Sticky Rice Turns Over in the Air and Lands on Its Other Side</p>
+                    <p class="vpro-product-subtitle">Supplements for Lao Smallholders, Commercial Farms, Feed Shops and Livestock Projects</p>
 
                     <div class="vpro-product-features">
-                        <p>It soaked all night. Now it's sitting over a pot with a narrow waist, a cloth on top, steam. The bottom's done and the top's still hard. So: hup. A grandmother does it with one hand and talks to the neighbour. A beginner's got rice in their hair. Without soaking no jerk in the world will help. For importers, feed shops and farms that need an animal feed supplements manufacturer in Vientiane, VARAH HEALTHCARE makes cattle, buffalo, goat and poultry products at Saharanpur, India.</p>
+                        <p>Vientiane is the main business centre of Laos, and many imported farm products pass through the city before they reach the provinces. Most cattle, buffalo and goats belong to smallholders, while commercial poultry farms are found closer to the capital. For importers, feed shops, projects and farms that need an animal feed supplements manufacturer in Vientiane, VARAH HEALTHCARE makes cattle, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For importers, feed shops, mills and co-ops</li>
-                            <li><i class="fas fa-check"></i> For village cattle, buffalo, goats, dairy starts and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Soak first, then the jerk</li>
+                            <li><i class="fas fa-check"></i> For importers, feed shops, mills and projects</li>
+                            <li><i class="fas fa-check"></i> For cattle, buffalo, goats and poultry by label</li>
+                            <li><i class="fas fa-check"></i> Made in India, with import rules checked locally</li>
+                            <li><i class="fas fa-check"></i> Clear directions that can be translated into Lao</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Over the Pot With a Narrow Waist</h2>
-                    <p class="vpro-science-desc">Hup.</p>
+                    <h2 class="vpro-science-title">Livestock Systems Served From the Capital</h2>
+                    <p class="vpro-science-desc">Each one needs a different level of input.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Soaking</h3>
-                                <p>Straw, grass, bran. It takes the longest.</p>
+                                <h3>Free Grazing</h3>
+                                <p>Village cattle and buffalo use forest edges, fallow land and harvested rice fields.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Steam</h3>
-                                <p>Water and shade. Without them it stays hard.</p>
+                                <h3>Cut-and-Carry</h3>
+                                <p>Households with planted grass bring feed to penned cattle and goats.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Jerk</h3>
-                                <p>A supplement. Short, at the right moment.</p>
+                                <h3>Commercial Units</h3>
+                                <p>Egg, broiler and fattening farms buy prepared feed and keep records.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Soak,<br>Steam, Turn</h2>
+      <h2>From City Stock<br>to Provincial Farms</h2>
       <p>
-        With one hand.
+        Think about the last user from the start.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Soak</h3>
+        <h3>Step 1: Choose</h3>
         <p>
-          Put by enough feed before the dry months.
+          Take a few products that match the main species in each province.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Steam</h3>
+        <h3>Step 2: Explain</h3>
         <p>
-          Get water and shade right, every day.
+          Prepare a Lao leaflet with animal, amount, days and storage.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn</h3>
+        <h3>Step 3: Follow Up</h3>
         <p>
-          Add the small missing thing in good time.
+          Ask dealers which packs sell again and which questions return.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Soaked It Overnight?</h2>
-                <p>In April the fields are yellow, the buffaloes have ribs, and somebody's asking for a powder. An animal feed supplements manufacturer in Vientiane's market asks about November. Was rice straw stacked, on a platform, under a roof? Is there a patch of planted grass by the house, some tree leaves, cassava leaves that have been wilted? A few kilos of rice bran?</p>
-                <p>That's the soaking. After it a small thing turns the lump over: minerals for cows on straw, since there's little phosphorus in it, salt as well. Dewormed at the start of the rains, vaccinated against haemorrhagic septicaemia and foot and mouth. All of that's worth more than what we've got, and we say so.</p>
-                <p>Hens in the village: Newcastle vaccine from the village vet worker, a dry corner for chicks.</p>
-                <p>If you're a feed shop you know who's got ten cows and who's got two. Small packs, a scoop, a picture of the animal.</p>
-                <p>What may be imported, and with which permit, the importer clarifies with the livestock department. Pigs, elephants, horses, fish: not on our labels.</p>
-                <p>Hup! The uncle's got the steaming basket in his hand, he wants to show off for eleven guests. He jerks. It rains rice. It's hard as gravel, it's rattling on the roof. When did you soak it? asks the grandmother. Soak? He's got rice in both ears. The buffalo, that's the nephew in a grey blanket, is licking some off the step, he's thin, it's April. And when did you stack the straw? she asks. Straw? The girl's got a calendar, a big one, from the bank. She draws a hand on November: stack. In June a drop: worms. A needle: vaccine. For every day a spoon, a small one, says the vet, so much of this one for a grown one, half for that one there. The next night the uncle's sitting beside a bowl of water, he's guarding the rice. At six it's over the steam. She lets him. Hup. It turns over up there, quite slowly, it's gleaming, everybody's got their mouths open. Plop. One old woman couldn't lift the basket any more. Her granddaughter was home from the factory for the holidays, she'd never done it. The old one stood behind her and put two fingers under her elbow. Now, she said. Afterwards the young one asked how she'd known when. You could smell it, couldn't you? said the grandmother. The girl thought. Yes, she said. I could, actually.</p>
-                <p>For the turn: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements come after the soaking. What's in your bowl tonight?</p>
+                <h2>Choosing Feed Supplements for Lao Conditions</h2>
+                <p>Low-input farming is still the rule outside the main towns. The first task of an animal feed supplements manufacturer in Vientiane's market is therefore to show where a small expense makes sense. Free-grazing cattle benefit most from vaccination, parasite control, dry-season forage and minerals. A commercial broiler house has entirely different needs. Dealers who separate these customers can offer shorter and more useful advice.</p>
+                <p>The year is divided by water. From about May to October grass grows quickly, but wet ground increases worms, flukes and foot problems. Between November and April the plants mature and lose protein. Farmers who store straw and plant some forage early in the rains have more choices later. Supplements should be planned as an addition to that feed and never as its substitute.</p>
+                <p>Road distance adds cost to every kilogram. A concentrated product in a strong small pack can be transported more easily to Xieng Khouang or Savannakhet than a bulky feed. Dealers should still allow for rough roads, rain and long storage. A pack that stays closed and readable until it reaches the village is worth a little more.</p>
+                <p>Livestock projects sometimes supply products together with training. In that case the amount per household, the training period and the later source of supply need to be agreed at the beginning. Farmers lose confidence when a product disappears as soon as the project ends. Local shops should be involved early if they are expected to continue sales.</p>
+                <p>All import questions must be cleared by the authorised importer in Laos. This includes product category, ingredients, label language and any permit for sale. Our role is to supply composition, directions, pack details and batch information. We make no statement that any item in our range has already been approved by the Lao authorities.</p>
+                <p>Shops can improve results with three questions: which animal, what does it eat and is it healthy? Fever, swelling, bloody dung or several sick animals require a veterinarian or village veterinary worker. A thin animal without disease signs may first need more feed. Only then does the search for a mineral or vitamin gap make sense.</p>
+                <p>Ruminant keepers can read <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while egg and broiler farms will find relevant items under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Before ordering animal feed supplements, compare the cost per animal for the whole planned period and decide who will check the outcome.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Vientiane</h2>
-                <p>Straw, head, season, budget: an animal feed supplements supplier in Vientiane smells the steam first. Species and importer after that.</p>
-                <p>Shops on the road out to the villages sell by the kilo. Animal feed supplements in small sealed bags get there undamaged.</p>
-                <p>Dry, on a shelf, never on the ground in the rains.</p>
-                <p>In the same cone:</p>
+                <p>Tell us which provinces and species you serve, how products are transported and how much you expect to sell. An animal feed supplements supplier in Vientiane can plan a sensible first range from this information.</p>
+                <p>Include the importer's name and any known rules for Lao labels. Animal feed supplements for village sale should have large numbers and simple measuring instructions.</p>
+                <p>Keep cartons in a ventilated store, away from walls and wet floors.</p>
+                <p>Main groups in our range:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, buffalo and goats.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your own cloth on top: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Established traders may look into <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own product name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Vientiane</h2>
-                <p>Production's at one place in India, and each batch is tested. If you need an animal feed supplements exporter in Vientiane, first have the importer ask about registration, item by item.</p>
-                <p>Still steaming: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Hup? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Goods leave our units in India after testing and packing, and the importer arranges their entry into Laos. Companies looking for an animal feed supplements exporter in Vientiane should discuss the transit route together with the product list.</p>
+                <p>Details for landlocked delivery are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export supply page</a>.</p>
+                <p>To ask about products for Laos, <a href="../contact-us.php" title="Contact Us">send us a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you have a plant in Laos?</span>
+                        <span>Do you have a factory in Laos?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Production takes place at Pilkhani in the Saharanpur district of Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>I've only got two buffaloes. What makes sense?</span>
+                        <span>What should a farmer with two buffalo buy first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Straw, water, vaccines, worm control, salt and a small daily mineral. Little else.</p>
+                        <p>Good roughage, clean water, vaccination and parasite control come first. A mineral may follow if a veterinarian confirms that it suits the animals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I prepare for the dry season?</span>
+                        <span>When should dry-season feeding be prepared?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Right after harvest. An animal feed supplements supplier in Vientiane should tell you that in November and not in April.</p>
+                        <p>Plant forage early in the rains and store straw at harvest. An animal feed supplements supplier in Vientiane should also receive orders before roads and shops become busy.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for a price?</span>
+                        <span>What details are needed for a price?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Vientiane with those.</p>
+                        <p>Species, product, volume, pack size and importer. Contact us as an animal feed supplements exporter in Vientiane with this information.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you have a plant in Laos?",
+      "name": "Do you have a factory in Laos?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Production takes place at Pilkhani in the Saharanpur district of Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "I've only got two buffaloes. What makes sense?",
+      "name": "What should a farmer with two buffalo buy first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Straw, water, vaccines, worm control, salt and a small daily mineral. Little else."
+        "text": "Good roughage, clean water, vaccination and parasite control come first. A mineral may follow if a veterinarian confirms that it suits the animals."
       }
     },
     {
       "@type": "Question",
-      "name": "When do I prepare for the dry season?",
+      "name": "When should dry-season feeding be prepared?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Right after harvest. An animal feed supplements supplier in Vientiane should tell you that in November and not in April."
+        "text": "Plant forage early in the rains and store straw at harvest. An animal feed supplements supplier in Vientiane should also receive orders before roads and shops become busy."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for a price?",
+      "name": "What details are needed for a price?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Vientiane with those."
+        "text": "Species, product, volume, pack size and importer. Contact us as an animal feed supplements exporter in Vientiane with this information."
       }
     }
   ]

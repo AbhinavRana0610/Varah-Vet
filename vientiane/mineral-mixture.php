@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Vientiane | Varah Healthcare";
-  $description = "Mineral mixture from India for Vientiane cattle, buffalo, goat and dairy farms, co-ops, feed shops and importers from Varah Healthcare: phosphorus.";
+  $description = "Mineral mixture supplier in Vientiane: Varah Healthcare, India, supplies calcium, phosphorus, zinc and vitamins for cattle and goats, 1 to 20 kg.";
   $keyword = "Mineral Mixture manufacturer in Vientiane,Mineral Mixture supplier in Vientiane,Mineral Mixture exporter in Vientiane,Third party manufacturing of mineral mixture in Vientiane,Private label mineral mixture in Vientiane";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Vientiane</h1>
-                    <p class="vpro-product-subtitle">In the North They Pull Green Weed Out of the Clear River, Press It as Thin as Paper, Scatter Sesame, Tomato and Garlic Over It, and Dry It in the Sun Like Washing</p>
+                    <p class="vpro-product-subtitle">Daily Calcium, Phosphorus, Zinc and Vitamins for Lao Cattle, Goats and Dairy Animals</p>
 
                     <div class="vpro-product-features">
-                        <p>Women up to their hips in the cold water, rinsing, rinsing, there mustn't be any sand in it. Then on to a mat, patted flat. And now the sesame: from high up, with loose fingers, so that it falls evenly. One here, one there. If somebody tips it there's a hole on the left and a lump on the right. For cattle, buffalo, goat and dairy farms, co-ops, feed shops and importers that need a mineral mixture manufacturer in Vientiane, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Free-grazing animals in Laos receive different nutrients from forest plants, rice stubble, planted grass and village by-products. During the dry season, both feed quantity and mineral supply can fall. For cattle and goat farms, dairies, projects, shops and importers that need a mineral mixture manufacturer in Vientiane, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cattle, buffalo, calves, goats and copper-checked sheep</li>
-                            <li><i class="fas fa-check"></i> For rice straw, stubble, grass, cassava, bran and leaves</li>
+                            <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
+                            <li><i class="fas fa-check"></i> For stubble, straw, planted grass and cassava</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> From high up, with loose fingers</li>
+                            <li><i class="fas fa-check"></i> 1 kg to 20 kg packs for homes and farms</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Mat With Loose Fingers</h2>
-                    <p class="vpro-science-desc">One here, one there.</p>
+                    <h2 class="vpro-science-title">Three Ways to Offer Minerals</h2>
+                    <p class="vpro-science-desc">Choose the method the farm can manage every day.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Weed</h3>
-                                <p>Straw and grass. A big thin sheet.</p>
+                                <h3>In Bran</h3>
+                                <p>Mix the weighed amount into a small feed for each animal.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sesame</h3>
-                                <p>Minerals. Little, but spread over all of it.</p>
+                                <h3>On Damp Straw</h3>
+                                <p>Moisten chopped straw lightly so that the powder stays attached.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sand</h3>
-                                <p>Fluke and worms. Rinse those out first.</p>
+                                <h3>In a Covered Trough</h3>
+                                <p>Check group intake, since strong animals may take more than others.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Rinse,<br>Spread, Scatter</h2>
+      <h2>Supply for<br>One Month</h2>
       <p>
-        Not tipped.
+        A simple calculation prevents shortages and waste.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Rinse</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Clear worms and fluke on advice.
+          Write down adults, calves and goats separately.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Spread</h3>
+        <h3>Step 2: Multiply</h3>
         <p>
-          Lay out enough roughage for everybody.
+          Use the daily amount for each animal and thirty days.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Scatter</h3>
+        <h3>Step 3: Store</h3>
         <p>
-          Sprinkle minerals evenly over damp feed.
+          Close the bag, keep it dry and note the opening date.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is There a Hole on the Left?</h2>
-                <p>One buffalo's got three days' worth, the other none, as she's the timid one. That's tipped. A mineral mixture manufacturer in Vientiane's market scatters: on chopped grass or straw that's a bit damp, with a little bran, along the whole trough, room for everyone. Goats in their own.</p>
-                <p>What does the sheet lack? Rice straw's got very little phosphorus, hardly any protein, not much sodium. On old, washed-out soils zinc and copper often run short as well. If cows chew bones or don't come on heat that's a hint. With imported concentrate less is missing.</p>
-                <p>Ours has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, vitamins, lactobacillus. The general guide's 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep. For buffaloes ask what the label and your vet say.</p>
-                <p>Salt separately. If money's short: cows in calf and in milk first.</p>
-                <p>And no mineral grows out of nothing: she needs protein too, legume leaves, for instance.</p>
-                <p>Dry cows on a dairy farm before calving: another blend. Pigs, hens: no.</p>
-                <p>One here! On the bank there's a mat, on it a green sheet, as wide as a bed. The uncle's got a sack of sesame, he tips. Flump. A hill. On the left there's nothing, the buffalo's eating there, that's the nephew in a grey blanket, he's making a face. On the right the other one's got her nose in it up to her eyes, that's the aunt, she's got sesame on her lashes. Off with the hill, says the grandmother. She brushes it together, it's enough for eleven days. The girl's standing on a stool: from high up. Loose fingers. It's raining softly, one here, one there, right out to the edge. The vet's shown her how much is in her hand, for two grown ones, for the kid at the side hardly anything. First though they were both rinsed, that was fluke, on Monday. Now it's crackling everywhere. The uncle's allowed to do the tomatoes. A woman had left the river when she was young, across the ocean, to a city with snow. She kept one sheet in a biscuit tin, for special days, she broke off a corner each time. In the end there was one piece as big as a stamp. Her granddaughter found it. Can one still eat that? she asked. The old woman held it up to the window. You could see each seed. My mother was sitting on this side, she said, look, it's so even. And that's where I was.</p>
-                <p>Wet grass: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture goes on from high up. Who's standing on the left?</p>
+                <h2>Mineral Supply From Grazing Land to Farm Pens</h2>
+                <p>Regular handling is the main challenge in free-range herds. A mineral mixture manufacturer in Vientiane's market should therefore discuss how animals will receive the product, not only what it contains. Cattle that return to a pen each evening can be given a small measured feed. Herds that remain in the forest for weeks need another management plan and a longer observation period.</p>
+                <p>The mixture provides 25.5% calcium and 12.75% phosphorus. Zinc is present at 9000 mg per kg, and the formula also has vitamins and lactobacillus. General daily guidance is 40 to 50 g for adult cattle and 20 to 25 g for calves, sheep and goats. Local breeds are often small, so a livestock adviser may suggest a different amount.</p>
+                <p>Mature grass and straw can be low in phosphorus as well as protein. Cows may take longer to conceive or show unusual chewing of bones and wood. These signs are useful warnings but do not prove a deficiency. Remove bones because of the botulism risk, improve the diet and ask for veterinary advice.</p>
+                <p>Money may be limited, so decide which animals have the highest need. Pregnant cows, milking cows and growing calves usually come first. All selected animals must receive the amount regularly. Spreading a very small supply across a whole herd often has little effect and makes the outcome difficult to assess.</p>
+                <p>Goats and cattle should not automatically share one trough. Goats are smaller, eat more selectively and may need a different balance when their diet contains much bran. Sheep are less common, but owners must check total copper before using any mineral. The product is for ruminants and does not replace a poultry premix.</p>
+                <p>Humidity can turn powder into lumps during the rains. Keep the inner liner closed, use a dry scoop and place the bag above floor level. If the smell, colour or texture changes, compare it with the reference information before use. A pack that has been wet should not be dried in the sun and returned to the shelf.</p>
+                <p>For cows in milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for calving questions <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for penned animals <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Mineral mixture gives the most useful support when enough forage is available and the same daily routine can be maintained through the dry season.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, grass, leaves, cassava and bran</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Vientiane</h2>
-                <p>How many animals, what's in the trough, who gets pushed away? A mineral mixture supplier in Vientiane wants to know all three. Species, season.</p>
-                <p>Village groups can buy a big bag together and share it out with a measuring cup. Mineral mixture then has to stay dry in every house.</p>
-                <p>Shut, dry, up high.</p>
-                <p>On the same mat:</p>
+                <p>Provide the number of adults, calves and goats, their feed and how often they are handled. A mineral mixture supplier in Vientiane can work out a monthly quantity and practical pack size.</p>
+                <p>Projects may plan one bag per household for a fixed period. Mineral mixture should come with a Lao guide, a weighed scoop and the name of a local adviser.</p>
+                <p>Do not combine it with another mineral until both labels have been compared.</p>
+                <p>Other choices for ruminant and farm nutrition:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, buffalo and goats.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might press <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Projects and shops may develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a Lao mineral label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Vientiane</h2>
-                <p>If you need a mineral mixture exporter in Vientiane, compare the price per cow per day with freight in it, and not per sack. We'll do that sum with you.</p>
-                <p>Dried in the sun: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Evenly? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask the importer whether vitamins and lactobacillus affect the product category in Laos. If you need a mineral mixture exporter in Vientiane, include total weight and pallet size when requesting a transit quotation.</p>
+                <p>Route and document advice is given on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export supply page</a>.</p>
+                <p>To plan a dry-season supply, <a href="../contact-us.php" title="Contact Us">send your herd list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I mix it into straw?</span>
+                        <span>How is the mixture added to straw?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Chop the straw, dampen it, add a little bran, then sprinkle the minerals and turn it over well.</p>
+                        <p>Chop and lightly dampen the straw, add a little bran, sprinkle the weighed mineral and mix it thoroughly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do my cows chew bones?</span>
+                        <span>Why do cattle chew bones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often because of a lack of phosphorus. Take bones away, they can carry deadly germs, and give minerals daily.</p>
+                        <p>A lack of phosphorus is one possible cause. Remove the bones, because they can carry botulism toxin, and ask a veterinarian to check the diet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Who comes first if money's short?</span>
+                        <span>Which animals should come first on a small budget?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cows in calf and in milk. A mineral mixture supplier in Vientiane should tell you that frankly.</p>
+                        <p>Pregnant and milking cows, followed by growing calves. A mineral mixture supplier in Vientiane can help calculate the smallest practical supply.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for five cows a month?</span>
+                        <span>How much do five adult cattle need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 6 to 7.5 kilos by the general guide. Contact us as a mineral mixture exporter in Vientiane.</p>
+                        <p>About 6 to 7.5 kg by the general guide. Contact us as a mineral mixture exporter in Vientiane for suitable packs.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I mix it into straw?",
+      "name": "How is the mixture added to straw?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chop the straw, dampen it, add a little bran, then sprinkle the minerals and turn it over well."
+        "text": "Chop and lightly dampen the straw, add a little bran, sprinkle the weighed mineral and mix it thoroughly."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do my cows chew bones?",
+      "name": "Why do cattle chew bones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often because of a lack of phosphorus. Take bones away, they can carry deadly germs, and give minerals daily."
+        "text": "A lack of phosphorus is one possible cause. Remove the bones, because they can carry botulism toxin, and ask a veterinarian to check the diet."
       }
     },
     {
       "@type": "Question",
-      "name": "Who comes first if money's short?",
+      "name": "Which animals should come first on a small budget?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cows in calf and in milk. A mineral mixture supplier in Vientiane should tell you that frankly."
+        "text": "Pregnant and milking cows, followed by growing calves. A mineral mixture supplier in Vientiane can help calculate the smallest practical supply."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for five cows a month?",
+      "name": "How much do five adult cattle need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 6 to 7.5 kilos by the general guide. Contact us as a mineral mixture exporter in Vientiane."
+        "text": "About 6 to 7.5 kg by the general guide. Contact us as a mineral mixture exporter in Vientiane for suitable packs."
       }
     }
   ]

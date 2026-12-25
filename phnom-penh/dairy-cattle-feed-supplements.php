@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Phnom Penh</h1>
-                    <p class="vpro-product-subtitle">Twice a Day He Climbs Thirty Palms With Bamboo Tubes on His Belt, and Comes Down With Sweet Water</p>
+                    <p class="vpro-product-subtitle">Nutrition Support for Cambodia's Small but Developing Dairy Sector</p>
 
                     <div class="vpro-product-features">
-                        <p>Bare feet, a pole with notches in it, up to the crown in twenty seconds. There the flower stalks have been squeezed between two sticks, for days, gently, and now they're dripping. He hangs up an empty tube, takes down the full one. By nine it has to be in the pan on the fire, or it'll be vinegar. For young dairies, family cows, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Phnom Penh, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairy farming in Cambodia is limited compared with beef cattle and rice production, although fresh milk has a growing urban market. Farms have to solve forage supply, heat and wet housing at the same time. For dairies, investors, vets and importers that need a dairy cattle feed supplements manufacturer in Phnom Penh, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For the country's young dairies and small herds</li>
-                            <li><i class="fas fa-check"></i> For Napier, maize silage, straw, brewers' grains and bran</li>
-                            <li><i class="fas fa-check"></i> For wet heat, floods, dry months, calving and breeding</li>
-                            <li><i class="fas fa-check"></i> Squeeze gently, and be on time</li>
+                            <li><i class="fas fa-check"></i> For dairy farms, project planners and vets</li>
+                            <li><i class="fas fa-check"></i> For Napier, maize silage, bran and brewers' grains</li>
+                            <li><i class="fas fa-check"></i> For wet heat, floods, calving and early lactation</li>
+                            <li><i class="fas fa-check"></i> Used after forage and housing are assessed</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Up in the Palm Crown</h2>
-                    <p class="vpro-science-desc">Do not look down.</p>
+                    <h2 class="vpro-science-title">Risks on Low-Lying Dairy Farms</h2>
+                    <p class="vpro-science-desc">Each risk needs a plan before the rains.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tree</h3>
-                                <p>The cow. She must want for nothing.</p>
+                                <h3>Wet Beds</h3>
+                                <p>Moisture raises the risk of mastitis, lameness and stress.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gentle Squeeze</h3>
-                                <p>Calm milking, at fixed hours.</p>
+                                <h3>Lost Forage</h3>
+                                <p>Flooded grass may be dirty, damaged or impossible to cut.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tube</h3>
-                                <p>Clean, empty, and never late.</p>
+                                <h3>Transport Gaps</h3>
+                                <p>Closed roads can interrupt concentrate, milk collection and veterinary visits.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Climb,<br>Tap, Boil</h2>
+      <h2>A Forage Reserve<br>for High Water</h2>
       <p>
-        By nine.
+        Prepare it during the drier months.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Climb</h3>
+        <h3>Step 1: Estimate</h3>
         <p>
-          Go to each cow twice a day.
+          Calculate how much feed the herd needs if fields are unavailable for several weeks.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tap</h3>
+        <h3>Step 2: Conserve</h3>
         <p>
-          Feed well, milk with care.
+          Make silage or buy sound straw while roads and fields are dry.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Boil</h3>
+        <h3>Step 3: Protect</h3>
         <p>
-          Cool or heat milk at once.
+          Store feed on raised ground with drainage and a waterproof cover.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Rungs Did You Skip?</h2>
-                <p>If he's in a hurry he'll fall, or the flower dries up. A dairy cattle feed supplements manufacturer in Phnom Penh's market is dealing with people who are only just building up milk, with crossbreds and imported heifers in a country where a cow's always been a pair of shoulders in front of a plough. There every rung counts.</p>
-                <p>Rung one's shade and wind. In April it's thirty-nine degrees with wet air, and a Friesian cow can hardly bear that. High roof, fans, showers, water. Rung two, fodder: Napier cut young, silage for the floods, not just straw. Three's protein, from soya, cassava leaves, brewers' grains that are fresh. Four, minerals.</p>
-                <p>Bypass fat is rung seven, for herds with high yields and a calculated ration.</p>
-                <p>Rice bran turns rancid, brewers' grains sour, and maize grows moulds that end up in the milk.</p>
-                <p>Milk has to get to the cooler within two hours. Udders: dry floor, foremilk, dip. Ours isn't an antibiotic, and doesn't replace one.</p>
-                <p>Climb the palm. It's the ladder by the water tank, up there sits the aunt, she's a cow, with a straw hat, and she's chewing. The nephew's got plastic bottles on his belt, he takes three rungs at once. Mooh! He's slipped, one shoe's gone. Back down. Rung one, says the grandmother, and taps on it with her stick: is there a fan up there? No. So one's hung up. Rung two, what have you got in your hand for her? Straw. She looks away. The girl runs and brings Napier, this high, cut this morning. Three, a tin of grain that doesn't smell of beer from the day before yesterday. Four, a level scoop of the white. By now he's standing face to face with her, and he hasn't even squeezed yet. Warm hands. Slowly. Drip, drip, drip, into the bottle. How long's that going to take? asks the uncle from below, he's already got a glass in his hand. Tomorrow a bit more, says the vet, and the day after. He looks into the bottle: two fingers. What about the thing for more fat, in the shiny bag? That one's on the seventh rung, and you're on the fourth. So he screws the lid on, and runs. In the villages you hear them knocking before you see them: the tubes clack against each other when somebody's on his way. Children stand at the roadside with cups. It's sweet, tastes of smoke, and by evening you can get tipsy on it.</p>
-                <p>Calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, rung four's at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, stomachs are at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements begin on the fourth rung. Which one are you standing on?</p>
+                <h2>Building Reliable Milk Production in Cambodia</h2>
+                <p>Milk plans should begin with land, water and forage, since cows cannot perform on purchased concentrate alone. A dairy cattle feed supplements manufacturer in Phnom Penh's market should ask which feeds are available in August as well as in February. The answer often shows whether the main risk is a dry-season shortage, a flood-season shortage or both.</p>
+                <p>Napier grows quickly with water and fertiliser, but it becomes coarse if cutting is delayed. Maize silage offers a more even energy supply where good land is available. Farms close to the capital may also use brewers' grains. These wet materials heat and spoil fast, so delivery frequency must fit the size of the herd.</p>
+                <p>Air temperature alone does not describe heat stress. High humidity slows the evaporation of sweat and water, and warm nights give cows little recovery. Fans should move air across their bodies. Wetting must be followed by drying time. Shade over the feed area and enough water space should be in place before fat or yeast is added.</p>
+                <p>Udder infections often increase when yards are muddy. Keep the path to the milking area drained, provide dry resting space and use clean cloths for each cow. The udder supplement in our range does not treat clinical or hidden mastitis. A milk test and a veterinarian's instructions are needed when cell counts rise.</p>
+                <p>Fresh cows should not be mixed at once with strong older animals. Give them space, soft forage and small amounts of concentrate several times a day. Appetite, body temperature and discharge should be checked for the first ten days. Weight loss, sweet-smelling breath or sudden refusal of feed may point to ketosis or another disorder.</p>
+                <p>New farms sometimes import genetics that their management cannot support. Crossbred animals tolerate heat better and may suit a gradual start. Record calving interval, days in milk, forage use and involuntary losses along with daily yield. These figures show the real cost of milk more clearly than the best cow on her best day.</p>
+                <p>Compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the daily diet, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected calving cows and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery. Dairy cattle feed supplements become useful when the farm can name the missing nutrient or the stage that needs support and can measure the change.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to young dairies and small herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Phnom Penh</h2>
-                <p>Temperature in the shed at two o'clock, kind of fodder, litres, calving dates. That's what a dairy cattle feed supplements supplier in Phnom Penh climbs up with.</p>
-                <p>Dairies often set up new farms along with training. Dairy cattle feed supplements should be explained there with a scoop and a picture, and not with a lecture.</p>
-                <p>In the floods keep the stock high up.</p>
-                <p>Hanging from the belt:</p>
+                <p>Tell us whether the dairy is planned, newly opened or already in full production. A dairy cattle feed supplements supplier in Phnom Penh can then discuss only the relevant stage.</p>
+                <p>Send forage analysis and concentrate ingredients if available. Dairy cattle feed supplements that contain minerals must be included in the same calculation.</p>
+                <p>Keep opened bags on a raised shelf through the flood season.</p>
+                <p>Items to review with a dairy adviser:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairies may fill <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs of their own</a>.</p>
+                <p>Milk companies may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs for contracted farms</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Phnom Penh</h2>
-                <p>Registration, fat origin, Khmer label, licence: that's the importer. If you need a dairy cattle feed supplements exporter in Phnom Penh, order for the hot months in October.</p>
-                <p>Clack, clack, on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Lost a shoe? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Farms may need several products but only modest quantities of each. Buyers looking for a dairy cattle feed supplements exporter in Phnom Penh can ask their importer to combine items with matching approval status.</p>
+                <p>Combined orders and packing are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To share a dairy plan, <a href="../contact-us.php" title="Contact Us">write to Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can Holsteins live here?</span>
+                        <span>Can Holstein cows be kept in Cambodia?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With great effort on cooling and fodder. Crossbreds cope better. Ask your adviser before you import any.</p>
+                        <p>Yes, but they need strong cooling, good forage and skilled care. Crossbreds usually cope better with the climate.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long do brewers' grains keep?</span>
+                        <span>How long do fresh brewers' grains keep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Two or three days in the heat, longer if ensiled airtight.</p>
+                        <p>Only a few days in hot weather. Airtight ensiling extends storage, but spoiled material must be thrown away.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When does fat powder make sense?</span>
+                        <span>When is a fat supplement useful?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Once shade, fodder, protein and minerals are right. A dairy cattle feed supplements supplier in Phnom Penh should not begin with it.</p>
+                        <p>When cooling, forage and protein are right but energy is still short. A dairy cattle feed supplements supplier in Phnom Penh should not suggest it as the first step.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can new farms get training material?</span>
+                        <span>Can directions be prepared for new dairy workers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Simple label drawings, yes. Contact us as a dairy cattle feed supplements exporter in Phnom Penh through your dairy.</p>
+                        <p>Yes, simple draft directions can be supplied. Contact us as a dairy cattle feed supplements exporter in Phnom Penh, and have the Khmer text checked locally.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can Holsteins live here?",
+      "name": "Can Holstein cows be kept in Cambodia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With great effort on cooling and fodder. Crossbreds cope better. Ask your adviser before you import any."
+        "text": "Yes, but they need strong cooling, good forage and skilled care. Crossbreds usually cope better with the climate."
       }
     },
     {
       "@type": "Question",
-      "name": "How long do brewers' grains keep?",
+      "name": "How long do fresh brewers' grains keep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Two or three days in the heat, longer if ensiled airtight."
+        "text": "Only a few days in hot weather. Airtight ensiling extends storage, but spoiled material must be thrown away."
       }
     },
     {
       "@type": "Question",
-      "name": "When does fat powder make sense?",
+      "name": "When is a fat supplement useful?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once shade, fodder, protein and minerals are right. A dairy cattle feed supplements supplier in Phnom Penh should not begin with it."
+        "text": "When cooling, forage and protein are right but energy is still short. A dairy cattle feed supplements supplier in Phnom Penh should not suggest it as the first step."
       }
     },
     {
       "@type": "Question",
-      "name": "Can new farms get training material?",
+      "name": "Can directions be prepared for new dairy workers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Simple label drawings, yes. Contact us as a dairy cattle feed supplements exporter in Phnom Penh through your dairy."
+        "text": "Yes, simple draft directions can be supplied. Contact us as a dairy cattle feed supplements exporter in Phnom Penh, and have the Khmer text checked locally."
       }
     }
   ]

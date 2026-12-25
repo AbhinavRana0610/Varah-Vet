@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Nakhon Ratchasima</h1>
-                    <p class="vpro-product-subtitle">At Dusk They Pour Out of the Cave Like Smoke, Millions of Them, and They Never Collide</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for Clinics, Dairy Herds and Beef Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>At first it's only a rustling. Then a dark ribbon rises from the crack in the rock, twists, stretches over the fields, and doesn't come to an end for an hour. Bats, each no heavier than a coin. A hawk dives into them and mostly comes out with nothing. For vets, clinics, farm shops and importers that need an animal nutrition supplements manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Crossbred dairy and beef animals in Nakhon Ratchasima can be productive, yet they are often more sensitive to ticks, blood parasites and heat than local cattle. Nutrition after treatment helps them return to normal intake. For vets, cooperatives, farm shops and importers that need an animal nutrition supplements manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For clinics, livestock officers and farm shops</li>
-                            <li><i class="fas fa-check"></i> For cattle, goats, sheep, horses and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After blood parasites, worms, calving, floods or transport</li>
-                            <li><i class="fas fa-check"></i> Find the one that is falling behind</li>
+                            <li><i class="fas fa-check"></i> For veterinary clinics, cooperatives and farm shops</li>
+                            <li><i class="fas fa-check"></i> For cattle, buffalo, goats, sheep and poultry by label</li>
+                            <li><i class="fas fa-check"></i> After parasites, calving, transport or illness</li>
+                            <li><i class="fas fa-check"></i> Composition supplied for professional review</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Cave</h2>
-                    <p class="vpro-science-desc">Look up, mouth shut.</p>
+                    <h2 class="vpro-science-title">Tests That Guide Recovery Feeding</h2>
+                    <p class="vpro-science-desc">A result prevents the wrong purchase.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Ribbon</h3>
-                                <p>A healthy herd moves as one.</p>
+                                <h3>Blood Smear</h3>
+                                <p>Helps to identify tick-borne parasites in feverish or anaemic cattle.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Straggler</h3>
-                                <p>The first sign. Notice her.</p>
+                                <h3>Ketone Test</h3>
+                                <p>Shows whether a fresh cow is using too much body fat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hawk</h3>
-                                <p>Illness. It takes the slow one.</p>
+                                <h3>Faecal Egg Count</h3>
+                                <p>Indicates whether worms are likely to be the cause of poor growth.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wait,<br>Spot, Follow</h2>
+      <h2>A Written Plan<br>for Every Case</h2>
       <p>
-        Any moment now.
+        The next person on duty should understand it.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wait</h3>
+        <h3>Step 1: Identify</h3>
         <p>
-          Stand quietly at feeding time.
+          Record animal number, signs, temperature and test results.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Spot</h3>
+        <h3>Step 2: Prescribe</h3>
         <p>
-          Pick out who comes last.
+          The veterinarian sets medicine, route, dose and withdrawal period.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Follow</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Let a vet find out why.
+          Add feed changes and one labelled supplement with a finish date.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Is Coming Last?</h2>
-                <p>In the evening, when feed's put down, the herd's a ribbon as well. An animal nutrition supplements manufacturer in Nakhon Ratchasima's market gives you a tip that costs nothing: stand there for five minutes and see who arrives last. Three evenings running the same one, and you've got your patient, days before she stops eating.</p>
-                <p>Then there's a list for the vet. Pale and feverish after ticks and flies: blood parasites, quite common here. Goats with thick jaws in the rains: worms. Lumps in the skin, fever, many at once: lumpy skin disease, that's reported. Swollen feet after floods. Fresh cows with a sour smell: ketosis, or the stomach.</p>
-                <p>When she's being treated, products can come alongside: iron where a lack of blood's been shown, vitamins, liver, energy, all for the species and days printed.</p>
-                <p>For buffaloes ask us. Not every label names them, and without a named species the vet has to decide.</p>
-                <p>Injections from the market stall, without a name on them, can leave residues in milk, and then the tank's poured away.</p>
-                <p>Watch them fly out. You sit on the wall in front of the barn at half past five, all of you, with crisps, and the gate's opened. Out they come! A stream of brown and black, shoving. The nephew counts, twenty-six, twenty-seven. Finished? No, wait. The aunt keeps her finger in the air. A long while nothing, and then, slowly, number twenty-eight, she stops in the gateway and looks at the feed as if she'd got to think about it. Which one is it? The one with the white foot. Yesterday? I didn't look. All right, tomorrow at the same time, and today she gets a dab of blue on her hip. On the second evening: twenty-seven, long pause, blue. On the third the vet's sitting on the wall as well, she's got crisps and a thermometer. Forty and a half, gums like paper, a tube of blood. So it's a blood parasite. Injection, pen in the shade, water by her. From the fourth day on somebody brings a bottle, a week, it's on the slip. On the tenth evening, crackle, crackle, everybody's counting out loud: nineteen, twenty, blue! She's in the middle. The nephew claps, and three bats fly off. In front of the real cave there are people with folding chairs every evening. They all look up with their mouths open. There's a sign advising against that.</p>
-                <p>What the ribbon eats: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements are for the blue dab. What number was she?</p>
+                <h2>Clinical Recovery and Targeted Nutrition</h2>
+                <p>Veterinarians need to know exactly what a product adds to a treatment plan. An animal nutrition supplements manufacturer in Nakhon Ratchasima's veterinary market should state the amount of each active ingredient per dose, together with species and duration. A phrase such as general strength gives no basis for a clinical decision. Full composition also shows whether two items contain the same vitamins or minerals.</p>
+                <p>Tick-borne disease is a regular concern in cattle with a high share of European breeding. Fever, anaemia and weakness may develop within days. Treatment depends on the parasite found in the blood. Iron is not needed in every anaemic animal, since red cell destruction and blood loss are different conditions. The veterinarian should decide after the examination.</p>
+                <p>Fresh dairy cows may eat too little for the milk they produce. Those that lose condition fast are at risk of ketosis and a fatty liver. A quick test of blood or milk ketones identifies them early. Energy support can form part of the plan, while the ration of the whole transition group should be corrected at the same time.</p>
+                <p>Goat farms have increased in the region, and worms are a frequent reason for poor growth. Treating every animal on a calendar encourages drug resistance. Egg counts, body condition and eyelid colour help to select those that need treatment. Dry pens and raised feeders reduce reinfection. Vitamins or iron may follow for weak animals if the label includes goats.</p>
+                <p>Long truck journeys lead to shrinkage, dehydration and stress. On arrival, cattle need rest, water and good hay before concentrate is offered. New animals should be separated from the home herd and observed for fever, cough and skin lumps. An electrolyte or vitamin product may support them for a short time, but quarantine is the more important step.</p>
+                <p>Withdrawal periods must be followed when medicines are used in milking or meat animals. Supplements should also be checked for their directions in lactating cows. Keep the treatment record with the ear tag number so that milk from a treated animal is not added to the tank. This protects the farm, the cooperative and the consumer.</p>
+                <p>Once recovery is complete, return to a balanced ration with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> where needed. Dairy cases may link with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and digestive cases with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Animal nutrition supplements should have a diagnosis behind them, a limited course and a final check that is written in the same record.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Nakhon Ratchasima</h2>
-                <p>For three evenings, who's last? With that observation and the vet's finding you come to an animal nutrition supplements supplier in Nakhon Ratchasima well prepared.</p>
-                <p>Clinics on the road like flat plastic bottles. Animal nutrition supplements shouldn't lie in the back of a pick-up under the glass.</p>
-                <p>Send us species names exactly, buffalo isn't cow.</p>
-                <p>Others in the ribbon:</p>
+                <p>Clinics may send a list of the conditions for which they want nutritional support. An animal nutrition supplements supplier in Nakhon Ratchasima can reply with composition data by purpose and species.</p>
+                <p>Cooperative stores should train staff to refer sick animals. Animal nutrition supplements can be sold for planned support, but not as a substitute for an examination.</p>
+                <p>Protect vitamin liquids from light during storage and display.</p>
+                <p>Regular and stage-based products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics may have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own small range</a>.</p>
+                <p>Clinic groups can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a professional range with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Nakhon Ratchasima</h2>
-                <p>The importer finds out if the authority regards it as feed or as medicine. If you need an animal nutrition supplements exporter in Nakhon Ratchasima, please enquire about one item after another.</p>
-                <p>The stream flies on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Mouth shut? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Products near the border between feed and medicine need early classification. If you need an animal nutrition supplements exporter in Nakhon Ratchasima, give the importer the planned Thai claims as well as the ingredients.</p>
+                <p>Papers and packing are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export arrangements</a>.</p>
+                <p>To ask for technical sheets, <a href="../contact-us.php" title="Contact Us">contact us with the product names</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I spot blood parasites?</span>
+                        <span>How are blood parasites recognised?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Fever, pale or yellow gums, weakness, less milk. Only a blood test names the kind.</p>
+                        <p>Fever, pale or yellow gums, weakness and lower milk are typical signs. Only a blood test can identify the parasite.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are the products labelled for buffalo?</span>
+                        <span>Are all products labelled for buffalo?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not all of them. Ask for the item, and let your vet decide otherwise.</p>
+                        <p>No, not every item. Check the label of the product you need and ask your veterinarian if buffalo are not named.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can recovery support go in the milk tank cow?</span>
+                        <span>Can a cow in milk receive recovery support?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Check label and waiting time first. An animal nutrition supplements supplier in Nakhon Ratchasima should put it in writing.</p>
+                        <p>Check the label and any withdrawal period first. An animal nutrition supplements supplier in Nakhon Ratchasima should answer this in writing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a leaflet in Thai?</span>
+                        <span>Can you provide directions for a Thai leaflet?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A draft, which the importer has approved. Contact us as an animal nutrition supplements exporter in Nakhon Ratchasima for the item.</p>
+                        <p>Yes, as a draft for the importer to translate and approve. Contact us as an animal nutrition supplements exporter in Nakhon Ratchasima for the item concerned.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I spot blood parasites?",
+      "name": "How are blood parasites recognised?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fever, pale or yellow gums, weakness, less milk. Only a blood test names the kind."
+        "text": "Fever, pale or yellow gums, weakness and lower milk are typical signs. Only a blood test can identify the parasite."
       }
     },
     {
       "@type": "Question",
-      "name": "Are the products labelled for buffalo?",
+      "name": "Are all products labelled for buffalo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not all of them. Ask for the item, and let your vet decide otherwise."
+        "text": "No, not every item. Check the label of the product you need and ask your veterinarian if buffalo are not named."
       }
     },
     {
       "@type": "Question",
-      "name": "Can recovery support go in the milk tank cow?",
+      "name": "Can a cow in milk receive recovery support?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check label and waiting time first. An animal nutrition supplements supplier in Nakhon Ratchasima should put it in writing."
+        "text": "Check the label and any withdrawal period first. An animal nutrition supplements supplier in Nakhon Ratchasima should answer this in writing."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a leaflet in Thai?",
+      "name": "Can you provide directions for a Thai leaflet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A draft, which the importer has approved. Contact us as an animal nutrition supplements exporter in Nakhon Ratchasima for the item."
+        "text": "Yes, as a draft for the importer to translate and approve. Contact us as an animal nutrition supplements exporter in Nakhon Ratchasima for the item concerned."
       }
     }
   ]

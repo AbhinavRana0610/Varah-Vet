@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Nakhon Ratchasima</h1>
-                    <p class="vpro-product-subtitle">A Bamboo Rocket as Long as a Bus Is Meant to Tickle the Sky Until It Rains</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Products for Beef Lots, Dairy Young Stock and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>In May, when the fields are like stone, they stuff gunpowder into tubes, decorate them with dragons, carry them through the village with drums and rice whisky. Then it's lit. Whoosh, it's gone, straight up, or it goes sideways into the pond. Whoever's rocket doesn't fly gets thrown in the mud. For beef, goat, sheep and dairy farms, vets, shops and importers that need a livestock feed supplement manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Factory by-products give cattle farms in Nakhon Ratchasima an important cost advantage. Cassava pulp, maize stover and brewers' or ethanol residues can all be used, provided moisture, fibre and protein are controlled. For beef lots, goat farms, dairies, vets and importers that need a livestock feed supplement manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For beef crosses, goats, sheep, calves and dry cows</li>
-                            <li><i class="fas fa-check"></i> For rice straw, Napier, cassava pulp, corn stover and rain grass</li>
-                            <li><i class="fas fa-check"></i> For the dry months, first rains, fattening and transport</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For beef lots, goat farms and young dairy stock</li>
+                            <li><i class="fas fa-check"></i> For by-product, silage, stover and straw rations</li>
+                            <li><i class="fas fa-check"></i> For ration changes, arrival and dry months</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress items</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Launch Ramp</h2>
-                    <p class="vpro-science-desc">Fingers in your ears.</p>
+                    <h2 class="vpro-science-title">By-Product Feeds Need Control</h2>
+                    <p class="vpro-science-desc">A low purchase price can hide a feeding problem.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tube</h3>
-                                <p>Straw. Dry, long, half empty.</p>
+                                <h3>Moisture</h3>
+                                <p>Wet loads weigh more but may deliver fewer nutrients than expected.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Powder</h3>
-                                <p>Cassava, grain. Packed too fast: bang.</p>
+                                <h3>Imbalance</h3>
+                                <p>Most energy by-products need added protein, minerals and roughage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fuse</h3>
-                                <p>The days of change. Not too short.</p>
+                                <h3>Spoilage</h3>
+                                <p>Sour, mouldy or warm material should be examined before use.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill,<br>Light, Watch</h2>
+      <h2>Receiving New<br>Feedlot Cattle</h2>
       <p>
-        And run.
+        The first weeks influence the whole finishing period.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill</h3>
+        <h3>Step 1: Settle</h3>
         <p>
-          Balance straw with protein.
+          Give water, rest and long forage, and keep the group separate.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Light</h3>
+        <h3>Step 2: Adapt</h3>
         <p>
-          Raise energy over three weeks.
+          Bring in concentrate in small steps over about three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Watch</h3>
+        <h3>Step 3: Follow Up</h3>
         <p>
-          See dung, belly, appetite.
+          Check dung, lameness, intake and coughing every day.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Up, or Into the Pond?</h2>
-                <p>Rice straw alone's a tube without powder: it fills the belly, and nothing takes off. Pure cassava pulp's powder without a tube. A livestock feed supplement manufacturer in Nakhon Ratchasima's market gets orders in both cases, and in both the answer's in the mixture and not in our bag.</p>
-                <p>In the dry months straw needs nitrogen: urea treatment, if somebody can really do it, leucaena or cassava hay, a block. Then microbes get to work. For fattening it's the other way round: pulp and grain in small steps up, always straw with it, else acidosis, foam bloat, sore feet.</p>
-                <p>In those weeks of change a yeast, enzyme or herbal rumen product may help, for the days on the label.</p>
-                <p>With the first rain comes young grass, and with it scours, worms and haemorrhagic septicaemia, for which there's a vaccine for cattle and buffalo. Do it before the rockets.</p>
-                <p>The bloat bottle holds 100 ml, for mild cases. If she's gasping, get the vet. Goats: raised floor. Sheep: copper check. Lumpy skin and foot-and-mouth: report.</p>
-                <p>Build a rocket. Cardboard tube, paper fins, a dragon's head that looks more like a duck, and next to it bowls of whatever goes in. The nephew tips in cassava, all of it, right up to the top. He's going to win this. The uncle does his with straw, nothing but straw, neatly, that's how his father did it. Countdown! The uncle's says pfff. It wobbles, it leans over, it stays there. That's a steer in March, says the vet, three hundred kilos, since New Year three hundred kilos. The nephew's gives a bang. A real one! Duck's head on the roof, fins in the tree, and everyone's got pulp in their hair. That's one lying on his side on day two with foam at his mouth. In the mud with them, both! The daughter's been quiet all this time. A layer of straw, a finger of pulp, a handful of cassava hay, straw, two fingers of pulp, and at every layer she writes a date on the outside of the tube, up to day twenty-one. Between day four and eleven there's a strip of green paper stuck in, that's the rumen powder. Three, two, one. It doesn't go bang, it hums, it lifts off, slowly, it goes over the roof, past the duck's head. Everyone's counting. In the village they bet on the seconds, and the abbot's got the stopwatch. When it rains after that, it was the rocket. When it doesn't, it was the one that fell in the pond.</p>
-                <p>Grams: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Fever after ticks, with a vet: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's a strip of green paper. Pfff or bang?</p>
+                <h2>Building Safe Beef and Goat Rations From Local Materials</h2>
+                <p>Each delivery from a factory should be treated as a new feed. A livestock feed supplement manufacturer in Nakhon Ratchasima's market should ask for moisture and nutrient analysis before suggesting a rumen product. Changes at the factory can alter starch, acidity and dry matter from week to week. The mixer weights then need correction, even if the material looks similar.</p>
+                <p>Fresh cassava pulp keeps poorly in warm weather. It can be ensiled soon after delivery, alone or with a suitable dry ingredient, under an airtight cover. Begin with a limited amount and add long forage and protein. Cattle that receive too much too early may show loose dung, falling intake or sore feet.</p>
+                <p>Beef crosses arriving from different sources bring different immunity and feeding history. Hay should be available before concentrate. Weigh a sample of animals on arrival and again after the adjustment period. Stress support may be used for a short time by label, while cough, fever and nasal discharge require diagnosis and separation.</p>
+                <p>Acidosis is often mistaken for poor appetite. Bubbly or grey dung, lameness and uneven intake across the pen are useful warnings. Reduce rapidly fermented feed, provide fibre and seek advice. Yeast or buffer products may support a corrected ration, but adding more product to an unsafe mixture does not remove the cause.</p>
+                <p>Goats need a different plan from cattle. They choose leaves and refuse stale feed, and they are easily infected by worms on damp land. Slatted housing works well if the floor is cleaned and kept dry. Goats can also develop urinary stones when the balance of minerals is poor. Concentrate and mineral amounts should therefore be calculated for them separately.</p>
+                <p>Bloat is most dangerous when swelling develops quickly. An animal in distress, unable to swallow or falling down must be seen by a veterinarian at once. The 100 ml bloat product belongs in a plan for mild, alert cases agreed with the vet. After the event, review young legumes, finely processed feed and long gaps between meals.</p>
+                <p>Weaned calves can be compared with <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, regular minerals with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and recovery cases with <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A livestock feed supplement should enter the ration sheet with its own amount, dates and target, just like every other ingredient.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Nakhon Ratchasima</h2>
-                <p>What's in the tube, layer by layer? With that a livestock feed supplement supplier in Nakhon Ratchasima sees whether it's straw or powder that's missing. Add weight and head.</p>
-                <p>Fattening groups buy together. A livestock feed supplement can go in through their mixer, at a rate that's been worked out.</p>
-                <p>Before April and before the rains are the two dates.</p>
-                <p>More for the workshop:</p>
+                <p>Share the ration sheet, moisture results, animal weight and target gain. A livestock feed supplement supplier in Nakhon Ratchasima can identify which products are relevant and which would repeat nutrients.</p>
+                <p>Feedlots may ask for larger packs that match one mixer load. Goat farms usually need a livestock feed supplement that can be measured for small groups.</p>
+                <p>Do not combine several rumen products without technical advice.</p>
+                <p>Compare products by animal group:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, goat and sheep minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Beef groups can have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line with their own dragon</a>.</p>
+                <p>Feed mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded rumen or mineral line</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Nakhon Ratchasima</h2>
-                <p>Strains, enzymes, plants, species: the importer goes through them with the livestock department. If you need a livestock feed supplement exporter in Nakhon Ratchasima, give head count and season.</p>
-                <p>The next launch's <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who landed in the mud? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>For live yeast, the importer may ask for strain, count and storage temperature. If you need a livestock feed supplement exporter in Nakhon Ratchasima, request those details with the first sample.</p>
+                <p>See the full sequence on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the page about export orders</a>.</p>
+                <p>To review a by-product ration, <a href="../contact-us.php" title="Contact Us">send the feed analysis</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be, if amounts or time are wrong. Learn it from a livestock officer, and never let cattle drink urea water.</p>
+                        <p>It can be if the amount or treatment time is wrong. Learn the method from a livestock officer and never allow cattle to drink urea solution.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I start cassava pulp?</span>
+                        <span>How should cassava pulp be introduced?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A kilo or two, rising over three weeks, always with long straw and a protein source.</p>
+                        <p>Start with a small amount and increase it over about three weeks, always with long fibre and a protein source.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is the rumen product meant for all year?</span>
+                        <span>Should a rumen product be used all year?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, for the days printed. A livestock feed supplement supplier in Nakhon Ratchasima should point to weeks of change.</p>
+                        <p>Only if the label and ration support it. A livestock feed supplement supplier in Nakhon Ratchasima should first look at periods of feed change.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have packs for ten goats?</span>
+                        <span>Are there packs for small goat herds?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be planned with the importer. Contact us as a livestock feed supplement exporter in Nakhon Ratchasima with your numbers.</p>
+                        <p>Sizes can be planned with the importer. Contact us as a livestock feed supplement exporter in Nakhon Ratchasima with your herd numbers.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "Is urea treatment of straw dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be, if amounts or time are wrong. Learn it from a livestock officer, and never let cattle drink urea water."
+        "text": "It can be if the amount or treatment time is wrong. Learn the method from a livestock officer and never allow cattle to drink urea solution."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I start cassava pulp?",
+      "name": "How should cassava pulp be introduced?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A kilo or two, rising over three weeks, always with long straw and a protein source."
+        "text": "Start with a small amount and increase it over about three weeks, always with long fibre and a protein source."
       }
     },
     {
       "@type": "Question",
-      "name": "Is the rumen product meant for all year?",
+      "name": "Should a rumen product be used all year?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, for the days printed. A livestock feed supplement supplier in Nakhon Ratchasima should point to weeks of change."
+        "text": "Only if the label and ration support it. A livestock feed supplement supplier in Nakhon Ratchasima should first look at periods of feed change."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have packs for ten goats?",
+      "name": "Are there packs for small goat herds?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be planned with the importer. Contact us as a livestock feed supplement exporter in Nakhon Ratchasima with your numbers."
+        "text": "Sizes can be planned with the importer. Contact us as a livestock feed supplement exporter in Nakhon Ratchasima with your herd numbers."
       }
     }
   ]

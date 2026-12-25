@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Nakhon Ratchasima</h1>
-                    <p class="vpro-product-subtitle">The Cat Is Silver-Blue, Brings Luck, and Is Carried Through the Village in a Basket to Make It Rain</p>
+                    <p class="vpro-product-subtitle">Feed and Water Supplements for Mills, Contract Houses, Egg Farms and Native Breeds</p>
 
                     <div class="vpro-product-features">
-                        <p>Fur like a rain cloud, eyes like young rice. It's got its name from this province. In old times you gave a pair of them to a bride, never just one. And if the rain didn't come, a cat went from door to door in a bamboo cage and every household splashed water on it. The cat didn't think much of it. For feed mills, broiler and layer farms, vets, shops and importers that need a poultry feed supplements manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry production around Nakhon Ratchasima includes modern feed mills, closed broiler houses and egg farms. Buyers expect stable quality, clear inclusion rates and results that can be compared between flocks. For mills, integrators, egg farms, vets and importers that need a poultry feed supplements manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For large mills, contract farms, egg producers and yards</li>
-                            <li><i class="fas fa-check"></i> For maize, cassava, soya, rice bran and fish meal</li>
-                            <li><i class="fas fa-check"></i> For toxins, heat, gut, liver, shells and drinking lines</li>
-                            <li><i class="fas fa-check"></i> No wet cats, please</li>
+                            <li><i class="fas fa-check"></i> For feed mills, integrators and egg producers</li>
+                            <li><i class="fas fa-check"></i> For maize, cassava, soya and rice bran formulas</li>
+                            <li><i class="fas fa-check"></i> For toxins, gut, liver, shells and water systems</li>
+                            <li><i class="fas fa-check"></i> Data suitable for flock comparisons</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">With the Cat in Your Arms</h2>
-                    <p class="vpro-science-desc">It does not want to.</p>
+                    <h2 class="vpro-science-title">Information a Mill Needs</h2>
+                    <p class="vpro-science-desc">These points decide whether a product can be used.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Basket</h3>
-                                <p>A custom. Why do we do it?</p>
+                                <h3>Inclusion Rate</h3>
+                                <p>The amount per tonne must be large enough to mix evenly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Splash</h3>
-                                <p>A product, given to all.</p>
+                                <h3>Heat Stability</h3>
+                                <p>Vitamins and enzymes may lose activity during pelleting.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cloud</h3>
-                                <p>The real cause, further off.</p>
+                                <h3>Interaction</h3>
+                                <p>Binders, minerals and drugs can affect one another in the same formula.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Test, Try</h2>
+      <h2>Running a<br>Flock Comparison</h2>
       <p>
-        And dry the cat.
+        Similar houses give the most useful result.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Match</h3>
         <p>
-          Which habit has a reason?
+          Use the same breed, age, feed base and stocking density.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Repeat</h3>
         <p>
-          Feed, water, birds, in the lab.
+          Include several houses or cycles so that chance has less influence.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Try</h3>
+        <h3>Step 3: Evaluate</h3>
         <p>
-          One house with, one without.
+          Compare weight, feed conversion, losses, litter and cost.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Did It Rain Because of the Cat?</h2>
-                <p>It always rained in the end, so it must have been the cat. A poultry feed supplements manufacturer in Nakhon Ratchasima's market comes up against that a lot: a product was given, after a week the flock was better, so it was the product. Or it would've been anyway. Without a house beside it that got nothing, nobody knows.</p>
-                <p>That's why we like the large companies here, they test. Two houses, same age, same feed, one change. For three cycles. Whatever holds up in that stays.</p>
-                <p>Raw materials: maize after the rains needs an aflatoxin and fumonisin test per lot. Rice bran goes rancid within a couple of weeks. Cassava's got hardly any protein, so more soya's needed. A binder lowers part of some toxins, at the right rate.</p>
-                <p>Heat stress: evaporative cooling, air speed, water below twenty-five. Drinking lines grow slime, and you've got to clean them before you put anything in.</p>
-                <p>Eggs: shells by age, lime, heat, bronchitis. Antibiotics: by prescription, with withdrawal. Avian flu: law.</p>
-                <p>Carry the cat round. It's a soft toy, grey, in a colander, and it's being taken past every house on the farm, and at each people splash water on it and wish for something. House one: less wet litter! Splash. House two: more weight! Splash. House three wishes for nothing, because the uncle who lives there is asleep. A week later everybody meets in the yard with their notebooks. House one: litter drier! The cat! Two: forty grams more! The cat! And three? The uncle rubs his eyes, leafs through it. Drier too. And forty-five grams. Silence. The cat's dripping. So what was it? The girl's got the temperature sheet: since Wednesday it's been four degrees cooler. In all three houses. Oh. Poor cat, says the vet. Once more, properly: house one gets the product for the gut, two doesn't, both have the same chicks from the same day. Nobody splashes anything. At the end you weigh, count, open five from each. Yes, there's a difference, small, but it's there three times in a row. That one stays on the list. The other two tins are cancelled, and the cat gets rubbed dry and put on the radio, where it's warm. Real ones of that breed are said to be loyal and rather chatty. If it's raining they sit by the window and look out, quite unmoved, like someone who knows a thing or two but isn't going to say it.</p>
-                <p>Chicks: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Hens' calcium: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are measured against a house with nothing. Did you have a house three?</p>
+                <h2>Technical Support for Mills and Poultry Farms</h2>
+                <p>Large companies rarely change a formula because of a brochure. A poultry feed supplements manufacturer in Nakhon Ratchasima's market should provide composition, inclusion, stability and mixing data first. The nutritionist can then calculate nutrient supply and cost per tonne. If a product cannot be measured or mixed consistently, its other qualities have little value in a mill.</p>
+                <p>Maize quality depends on harvest weather and drying. Rapid tests at intake help to separate loads for poultry, cattle or rejection. A toxin binder is selected according to the toxin found, since no single material controls all of them equally. The bulk of the protection comes from sampling, drying, cleaning and strict limits.</p>
+                <p>Cassava can replace part of the maize in poultry feed, but the formula must change with it. Cassava has less protein and few natural pigments. Dusty meal reduces intake, and unprocessed roots carry a cyanide risk. The nutritionist should correct amino acids, oil, pigment and pellet quality before discussing an extra supplement.</p>
+                <p>Closed houses remove some weather risks but depend on equipment. Loss of airflow for a short time can be fatal in hot weather. Check alarms, generators, pads and fans before every flock. Vitamins or electrolytes may support birds during a defined period of heat, yet they cannot compensate for poor ventilation or crowded pens.</p>
+                <p>Gut disorders often follow several small faults at once, such as wet litter, a sudden feed change and coccidia pressure. Necropsy scores and laboratory work make the picture clearer. Gut or liver products can then be tested as part of a programme. Continuous use without a target makes it difficult to judge their value.</p>
+                <p>Export-oriented chicken companies apply strict residue controls. Every additive has to be recorded, and unapproved farm purchases may break the supply agreement. Contract farmers should ask before bringing any product into the house. Supplement labels should avoid drug claims, and all medicines must follow veterinary directions and withdrawal periods.</p>
+                <p>See <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the first week, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for the amino acid liquid and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for permitted layer use. Results from poultry feed supplements are most convincing when several matched flocks show the same direction and the extra cost has been included.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Nakhon Ratchasima</h2>
-                <p>Would you be willing to leave one house without it? If you say yes, a poultry feed supplements supplier in Nakhon Ratchasima will be delighted. Send purpose, age, tonnage, lab sheets.</p>
-                <p>Mills want a rate, stability at eighty-five degrees, certificates. Poultry feed supplements for fifty native hens want a teaspoon.</p>
-                <p>Clean the lines before the first dose.</p>
-                <p>Also in the colander:</p>
+                <p>Please provide formula type, pellet temperature, inclusion target and monthly tonnage. A poultry feed supplements supplier in Nakhon Ratchasima can check which technical data are relevant.</p>
+                <p>Farms with drinking systems should state pipe volume and dosing pump type. Poultry feed supplements for water need complete solubility at the recommended strength.</p>
+                <p>Hold back a sample from every batch until the flock has been completed.</p>
+                <p>Items for further comparison:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might run <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line under their own label</a>.</p>
+                <p>Mills may add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">supplements under a house brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Nakhon Ratchasima</h2>
-                <p>The importer clears class, registration, permitted substances and claims. If you need a poultry feed supplements exporter in Nakhon Ratchasima, send your test plan along, and we'll supply amounts for it.</p>
-                <p>The basket's carried on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Is it raining? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Integrators may request specifications, residue information and batch analysis in one file. If you need a poultry feed supplements exporter in Nakhon Ratchasima, let the importer and nutritionist review that file together.</p>
+                <p>The following steps are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>To discuss a flock comparison, <a href="../contact-us.php" title="Contact Us">send your flock details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How many houses do I need for a fair comparison?</span>
+                        <span>How many houses are needed for a fair comparison?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At least two alike, better four, over several cycles. Your vet can help with the evaluation.</p>
+                        <p>At least two similar houses, and preferably more over several cycles. Your veterinarian or nutritionist can help with the evaluation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I clean drinking lines?</span>
+                        <span>How should drinking lines be cleaned?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Flush, use an approved cleaner between flocks, flush again. Never mix it with vitamins.</p>
+                        <p>Flush them, use an approved cleaner between flocks and flush again. Never mix the cleaner with vitamins.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you guarantee better weights?</span>
+                        <span>Do you promise higher body weights?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A poultry feed supplements supplier in Nakhon Ratchasima should offer data and a comparison, not promises.</p>
+                        <p>No. A poultry feed supplements supplier in Nakhon Ratchasima should offer data and help with a comparison, without promising a result.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can samples be large enough for one house?</span>
+                        <span>Can a sample be large enough for laboratory work?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We can talk about amounts. Contact us as a poultry feed supplements exporter in Nakhon Ratchasima with birds and days.</p>
+                        <p>The amount can be discussed. Contact us as a poultry feed supplements exporter in Nakhon Ratchasima and state which tests are planned.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How many houses do I need for a fair comparison?",
+      "name": "How many houses are needed for a fair comparison?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At least two alike, better four, over several cycles. Your vet can help with the evaluation."
+        "text": "At least two similar houses, and preferably more over several cycles. Your veterinarian or nutritionist can help with the evaluation."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I clean drinking lines?",
+      "name": "How should drinking lines be cleaned?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Flush, use an approved cleaner between flocks, flush again. Never mix it with vitamins."
+        "text": "Flush them, use an approved cleaner between flocks and flush again. Never mix the cleaner with vitamins."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you guarantee better weights?",
+      "name": "Do you promise higher body weights?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A poultry feed supplements supplier in Nakhon Ratchasima should offer data and a comparison, not promises."
+        "text": "No. A poultry feed supplements supplier in Nakhon Ratchasima should offer data and help with a comparison, without promising a result."
       }
     },
     {
       "@type": "Question",
-      "name": "Can samples be large enough for one house?",
+      "name": "Can a sample be large enough for laboratory work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We can talk about amounts. Contact us as a poultry feed supplements exporter in Nakhon Ratchasima with birds and days."
+        "text": "The amount can be discussed. Contact us as a poultry feed supplements exporter in Nakhon Ratchasima and state which tests are planned."
       }
     }
   ]

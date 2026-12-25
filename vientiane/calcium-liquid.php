@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Vientiane | Varah Healthcare";
-  $description = "Calcium liquid from India for Vientiane dairy farms, egg farms, vets, feed shops and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid supplier in Vientiane: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for dairy cows, layers, vets and importers.";
   $keyword = "Calcium Liquid manufacturer in Vientiane,Calcium Liquid supplier in Vientiane,Calcium Liquid exporter in Vientiane,Third party manufacturing of calcium liquid in Vientiane,Private label calcium liquid in Vientiane";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Vientiane</h1>
-                    <p class="vpro-product-subtitle">Behind Every Second Office There's a Strip of Gravel, After Work the Steel Balls Come Out of the Boot, and Whoever Rolls Closest to the Little Wooden One Has Won</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Dairy Cows at Risk and Egg-Laying Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>The French left the game behind, and here they play it better. Barefoot, squatting, one eye shut. It isn't the hardest throw that counts. It's got to land there and stay there. Clack. Somebody fetches a string and measures. Two fingers. One. Everybody's bending over the pebbles. For dairy farms, egg farms, vets, feed shops and importers that need a calcium liquid manufacturer in Vientiane, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Calcium liquid has a limited market in Laos because most local cattle and buffalo produce only enough milk for their calves. Demand comes mainly from dairy units, vets and commercial egg farms. For these buyers and for importers that need a calcium liquid manufacturer in Vientiane, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
-                            <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
-                            <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Close to the little one, not over the fence</li>
+                            <li><i class="fas fa-check"></i> For dairy cows selected by a veterinarian</li>
+                            <li><i class="fas fa-check"></i> For layers where species directions permit</li>
+                            <li><i class="fas fa-check"></i> Two strengths, 6000 mg and 3000 mg per 100 ml</li>
+                            <li><i class="fas fa-check"></i> Supplied from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Gravel With One Eye Shut</h2>
-                    <p class="vpro-science-desc">Clack.</p>
+                    <h2 class="vpro-science-title">Separate the Three User Groups</h2>
+                    <p class="vpro-science-desc">The product is not equally useful to all.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Little One</h3>
-                                <p>The hour of calving. That's what you aim at.</p>
+                                <h3>Dairy Units</h3>
+                                <p>Older cows with high early milk yield can have a real calcium risk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ball</h3>
-                                <p>One dose. Measured, for one cow.</p>
+                                <h3>Egg Farms</h3>
+                                <p>Calcium intake, particle size and hen age influence shell strength.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The String</h3>
-                                <p>The label. In case anybody argues.</p>
+                                <h3>Village Herds</h3>
+                                <p>Weak local cows usually need another explanation and a health check.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Aim,<br>Throw, Measure</h2>
+      <h2>Prepare Before<br>the Calving Date</h2>
       <p>
-        Two fingers.
+        Planning reduces rushed decisions at night.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Aim</h3>
+        <h3>Step 1: Identify</h3>
         <p>
-          Know which cow and roughly which day.
+          Mark older dairy cows and those with a previous milk fever case.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Throw</h3>
+        <h3>Step 2: Equip</h3>
         <p>
-          Give one dose, close to calving.
+          Keep water, bedding, the label and the vet's number close by.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Measure</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Check her, and repeat only by the label.
+          Check standing, appetite, udder, discharge and placenta after birth.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Close Did You Get?</h2>
-                <p>A bottle a week for every cow on the farm is a ball over the fence. A calcium liquid manufacturer in Vientiane's market aims at one small thing. Local cows with a litre or two for their calf hardly ever get milk fever. It's crossbreds and black and white ones with fifteen litres and more, from the third calf, and ones that have lain down before. A handful on most farms, on many none.</p>
-                <p>For them: after calving, standing, swallowing, one dose. The next by the label. That's all the throwing there is.</p>
-                <p>If one's lying there, head on her side, cold ears, that's no longer a game: vet, a drip into the vein, slowly. Nothing in her mouth, she'd breathe it in.</p>
-                <p>Weeks before: dry cows get grass and straw, minerals without much calcium, shade. No bag of lime, that makes her lazy.</p>
-                <p>Laying hens need calcium all year, but as shell: crushed snail or oyster shell, or limestone, coarse, in the late afternoon. The liquid when it's very hot, by the label if hens are on it.</p>
-                <p>In Calcium Gold there are 6000 mg per 100 ml, in Calcium Xtrapower 3000 mg. Both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Clack! On the gravel behind the shed it's the final. The uncle's got eleven balls, he's throwing them all at the same time. Two in the pond, one through the window, one's hit the bucket. The cow, that's the aunt in a black and white sheet, had her calf an hour ago, right by the little wooden one, and nothing's landed near her. Barefoot, says the grandmother. Squat. Shut one eye. The girl's got a list on her knee: number three, third calf, fifteen litres, she's standing. That's the one. The vet's got one bottle in her hand, she's weighing it, up to here. Now. It rolls, slowly, over the pebbles, past the uncle's foot. Clack. Everybody bends down. The string! A finger's width. Tomorrow another, that's what it says on the label. The local cow behind the fence, that's the nephew in a brown one, looks on and chews. She's not in the game at all. Two brothers hadn't spoken for years, because of a field. They played in the same club all the same, always on opposite sides. In one game it was so close that nobody could see it. The string was lost. The elder one knelt down and put out his hand, thumb and little finger. The younger one next to him, his. They'd exactly the same hands. For a moment nobody knew whose ball it was. Neither did they.</p>
-                <p>Before the game: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's one ball. Where's your little one lying?</p>
+                <h2>Suitable Uses of Calcium Liquid in Laos</h2>
+                <p>Selling calcium for every calving would add cost without a clear reason. A calcium liquid manufacturer in Vientiane's market should explain the difference between local cows and specialised dairy animals. The amount of milk produced in the first days largely determines the calcium demand. A small native cow that is weak after birth may be underfed, injured or infected, so calcium should not be assumed to be the answer.</p>
+                <p>Dairy farms can lower risk through dry cow feeding. Avoid excess calcium and potassium in the final weeks, and make sure that magnesium, protein and energy are adequate. Local grass varies, so a veterinarian or nutritionist should review the actual feed. A plan designed for another country may not fit the forage used near Vientiane.</p>
+                <p>A suitable cow for oral support can stand and swallow without difficulty. The dose is given slowly at the side of the mouth, with pauses. Do not pull her tongue or lift her nose high. Choking, coughing or resistance means that giving must stop. Wait for professional advice before trying again.</p>
+                <p>When the cow is down, cold or half asleep, time matters. Keep her on her chest, dry and shaded, and remove hard objects around her. Nothing should be poured into her mouth. A veterinarian may need to give calcium by injection while checking the heart. Injections given by untrained people can be fatal.</p>
+                <p>Egg farms should first look at the daily ration. Layers need sufficient calcium in a form they can use, including coarse particles that remain in the gizzard. Heat reduces feed intake and therefore mineral intake. Good ventilation, fresh water and evening feeding may improve the situation before any liquid is added for the labelled period.</p>
+                <p>The strength appears in the product choice. Xtrapower supplies 3000 mg calcium in 100 ml, whereas Gold supplies 6000 mg. Vitamin D3, B12 and phosphorus are included in both, along with the herbs Shatavari and Jivanti. Follow the exact label, because the volume used for one product cannot simply be applied to the other.</p>
+                <p>Read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for wider transition advice, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg farms and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily ruminant feeding. Order calcium liquid according to the number of at-risk dairy cows or permitted layers, not according to the total number of animals in the district.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Vientiane</h2>
-                <p>Breed, calf number, litres: a calcium liquid supplier in Vientiane squats down and aims with those. For hens age, heat, cracks.</p>
-                <p>Shops needn't recommend it to everyone. Calcium liquid belongs with the few dairy farms, and there on a shelf in the shade.</p>
-                <p>Cool, dark, shut.</p>
-                <p>On the same gravel:</p>
+                <p>State whether the product is for cows or hens and how many are in the target group. A calcium liquid supplier in Vientiane can calculate a likely pack mix from that information.</p>
+                <p>Dealers may prefer a small stock because the user group is limited. Calcium liquid that remains unsold in a hot shop will lose remaining shelf life quickly.</p>
+                <p>Teach staff to recognise an emergency before they open a bottle.</p>
+                <p>Items for dairies and egg farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Clinics might roll out <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Vet businesses can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded calcium pack</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Vientiane</h2>
-                <p>Bottles are heavy and the road's long, so work out which size pays. If you need a calcium liquid exporter in Vientiane, we'll give weight per carton and pallet for that.</p>
-                <p>Clack: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Two fingers? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquid freight is heavy, so choose bottle size and carton weight with the full transit route in mind. If you need a calcium liquid exporter in Vientiane, request leak-test details before the shipment is packed.</p>
+                <p>Transport planning continues on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the page for overseas orders</a>.</p>
+                <p>To estimate quantities, <a href="../contact-us.php" title="Contact Us">give us your cow or hen numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hardly ever. They give little milk. Grass, water, salt and minerals do more for them.</p>
+                        <p>Rarely as a routine, because they produce little milk. Good feed, water and a health check are usually more important.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I give hens?</span>
+                        <span>What calcium source should laying hens have?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Coarse shell or limestone in the late afternoon. The liquid's for certain days by the label.</p>
+                        <p>A complete layer feed with some coarse limestone or shell. A liquid is only for the period and species shown on its label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's down after calving. What do I do?</span>
+                        <span>What should be done for a cow that is down after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Call a vet, prop her up on her chest, shade. A calcium liquid supplier in Vientiane mustn't tell you to drench her.</p>
+                        <p>Call a veterinarian and support her on her chest. A calcium liquid supplier in Vientiane must tell you to give her nothing by mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which pack sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Vientiane.</p>
+                        <p>Sizes range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Vientiane to discuss quantity and carton weight.</p>
                     </div>
                 </div>
             </div>
@@ -323,31 +322,31 @@
       "name": "Do local cows need calcium after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hardly ever. They give little milk. Grass, water, salt and minerals do more for them."
+        "text": "Rarely as a routine, because they produce little milk. Good feed, water and a health check are usually more important."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I give hens?",
+      "name": "What calcium source should laying hens have?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Coarse shell or limestone in the late afternoon. The liquid's for certain days by the label."
+        "text": "A complete layer feed with some coarse limestone or shell. A liquid is only for the period and species shown on its label."
       }
     },
     {
       "@type": "Question",
-      "name": "She's down after calving. What do I do?",
+      "name": "What should be done for a cow that is down after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call a vet, prop her up on her chest, shade. A calcium liquid supplier in Vientiane mustn't tell you to drench her."
+        "text": "Call a veterinarian and support her on her chest. A calcium liquid supplier in Vientiane must tell you to give her nothing by mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which pack sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Vientiane."
+        "text": "Sizes range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Vientiane to discuss quantity and carton weight."
       }
     }
   ]

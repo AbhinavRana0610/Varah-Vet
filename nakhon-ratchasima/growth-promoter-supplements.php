@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Nakhon Ratchasima</h1>
-                    <p class="vpro-product-subtitle">One Banyan Tree Has Become a Whole Wood, Because Every Root That Touched the Ground Became a Trunk</p>
+                    <p class="vpro-product-subtitle">Species-Specific Growth Nutrition for Broilers and Calves in Managed Production</p>
 
                     <div class="vpro-product-features">
-                        <p>On an island in the river you walk in under the leaves, and you're in a hall with a hundred pillars. Which one was the first? Nobody knows any longer. Roots hang from the branches like ropes, reach the ground, get thick, hold up the next branch. It's three hundred and fifty years old, and it's still walking. For broiler farms, calf rearers, vets, shops and importers that need a growth promoter supplements manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Growth in modern farming is measured through weight, feed conversion and health, and supplements should be judged in the same way. Poultry and calves also need completely separate products. For broiler growers, calf units, vets, mills and importers that need a growth promoter supplements manufacturer in Nakhon Ratchasima, VARAH HEALTHCARE offers a poultry nutrient liquid and the herbal calf product Calf Expert.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
-                            <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
-                            <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> First a root, then a branch</li>
+                            <li><i class="fas fa-check"></i> Poultry liquid with soya protein hydrolysate</li>
+                            <li><i class="fas fa-check"></i> Calf Expert with herbs, vitamins and minerals</li>
+                            <li><i class="fas fa-check"></i> For farms that weigh and record their stock</li>
+                            <li><i class="fas fa-check"></i> No listed antibiotics or hormones</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Banyan</h2>
-                    <p class="vpro-science-desc">It is cool in here.</p>
+                    <h2 class="vpro-science-title">Useful Growth Measurements</h2>
+                    <p class="vpro-science-desc">Choose a figure that can be checked again.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Branch</h3>
-                                <p>Weight. It wants to go out far.</p>
+                                <h3>Broilers</h3>
+                                <p>Body weight, feed conversion, uniformity and mortality for each house.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hanging Root</h3>
-                                <p>Gut, bones, lungs. Support.</p>
+                                <h3>Dairy Calves</h3>
+                                <p>Birth weight, weaning weight, starter intake and disease days.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ground</h3>
-                                <p>Milk or feed, dry and steady.</p>
+                                <h3>Beef Calves</h3>
+                                <p>Weight at weaning and the gain during the next two months.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Root,<br>Hold, Reach</h2>
+      <h2>Set a Baseline<br>Before Use</h2>
       <p>
-        Pillar by pillar.
+        Without it, nobody can judge the result.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Root</h3>
+        <h3>Step 1: Baseline</h3>
         <p>
-          Care most in the first weeks.
+          Collect normal weights and intake before a product is introduced.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hold</h3>
+        <h3>Step 2: Course</h3>
         <p>
-          Let frame and gut catch up.
+          Follow the species, amount and number of days on the label.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Reach</h3>
+        <h3>Step 3: Result</h3>
         <p>
-          Then feed for more weight.
+          Compare gain, health and total cost with an untreated group.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is Holding Up the Branch?</h2>
-                <p>A branch that shoots out with no root under it breaks off in a storm. A growth promoter supplements manufacturer in Nakhon Ratchasima's market sees it in broilers that put on weight so fast that legs and heart can't keep up, and in calves that are fat and coughing.</p>
-                <p>The word growth promoter stands on our website as a category. In this country it's a sensitive one, because antibiotics for growth and hormones are banned. So, plainly: the poultry liquid has soya protein hydrolysate, amino acids and vitamins, and Calf Expert for calves is herbal, with vitamins and minerals, in 500 ml and 1 litre. No antibiotic and no hormone's listed. The importer decides on the Thai name.</p>
-                <p>For contract broilers with company feed there's usually no gap, and additions are forbidden. For native chickens and small layers' cockerels that live on rice and scraps, protein's what's short.</p>
-                <p>Dairy calves: colostrum, six litres a day, single pens off the ground, flies, shade, starter. After that Calf Expert by the label, if there's a reason.</p>
-                <p>Piglets, of which there are many here, buffalo calves, kids: not on the label.</p>
-                <p>Be a tree. The biggest one's the trunk, the uncle, he stretches out his arm, and that's the weight, and the nephew's hanging on to it. More! Out goes the arm, further, the second one hangs on as well. It's trembling. Where's the root? Nobody thought of that. Crack, all of them on the grass. That was day thirty-two, says the vet, forty degrees, two thousand eight hundred grams, heart. Once more from the start. Arm out, a short one. The girl goes under it, kneels down, puts her hands up: I'm the legs, lights off for a few hours so that they can lie down. Holds! A bit further. The aunt gets under: I'm the gut, dry litter. Further! Someone else: I'm air. The nephew's hanging there and swinging, and nothing's shaking. And where does the bottle go? Everybody looks. Up there on the branch there's a small shoot that's drooping, the cockerels in the yard who only get rice. The daughter waters it, by the label, twice, and puts a bowl of soya beside it. Now everyone's a trunk and nobody can say who was the first. In front of the real one there's a small shrine to the lady who lives in it. Nobody cuts anything there, not even a root across the path. They've built the path round it.</p>
-                <p>Roots: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for birds, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for calves after milk. Growth promoter supplements water a shoot. Who's kneeling underneath?</p>
+                <h2>Growth Support Judged by Farm Records</h2>
+                <p>A faster start is valuable only if animals remain healthy. A growth promoter supplements manufacturer in Nakhon Ratchasima's market should therefore discuss mortality, leg strength and uniformity as well as weight. Broilers that grow very quickly place heavy demands on heart, lungs and skeleton. Suitable light periods, ventilation and feed programmes support growth without ignoring these limits.</p>
+                <p>Soya protein hydrolysate is the base of the poultry liquid, with amino acids and vitamins added. It is not a complete protein source and does not correct a badly formulated feed. The nutritionist should compare its contribution per bird with the standard ration. Use may be considered for a short, labelled period, for example when intake has dropped after stress.</p>
+                <p>Calf units have different priorities. Colostrum quality can be checked with a refractometer, and early intake should be recorded for every newborn. Clean feeding equipment, sufficient milk solids and fresh starter encourage steady development. Many calves on dairy farms also benefit from extra shade and airflow, because heat reduces starter intake.</p>
+                <p>Calf Expert is made for calves and contains herbs, vitamins and minerals. It is supplied in 500 ml and 1 litre bottles. The product may be compared in two groups of similar age, with the same milk and housing. It does not prevent or treat scours, pneumonia or parasites, and sick calves need a separate treatment decision.</p>
+                <p>Weaning is a useful point for review. Calves should be eating starter reliably for several days before milk is withdrawn. A pause in growth often shows that rumen development or group housing was not ready. Changing pen, diet and companions on the same day should be avoided whenever possible.</p>
+                <p>The wording on the label needs legal review. In several markets, growth promoters are associated with antibiotics or hormones, and neither is listed in our formulas. The importer should decide whether the category and name can be used in Thailand. Sales staff must not describe the products as medicines or promise a certain gain.</p>
+                <p>Use <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for early vitamins, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for later flock support and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> after calves are weaned. Growth promoter supplements deserve further use only where measured gain, health records and total cost all support the decision.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Nakhon Ratchasima</h2>
-                <p>What's holding it up so far? Tell that to a growth promoter supplements supplier in Nakhon Ratchasima: feed, litter, hours of light, or milk, pen and starter.</p>
-                <p>Pig farmers ask often, and are told no. Growth promoter supplements of ours don't have pigs on the label.</p>
-                <p>One leaflet for birds, one for calves, never on the same sheet.</p>
-                <p>More pillars:</p>
+                <p>Broiler companies should send feed specification and water system details, while calf units should send milk and starter plans. A growth promoter supplements supplier in Nakhon Ratchasima can then discuss the correct product alone.</p>
+                <p>Keep poultry and calf stock under different item codes. Growth promoter supplements with a similar purpose can still have very different ingredients.</p>
+                <p>Weigh animals at the same time of day throughout the comparison.</p>
+                <p>Related choices for young stock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>A name that causes no trouble grows out of <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Alternative naming can be planned with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private label brief</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Nakhon Ratchasima</h2>
-                <p>Name, class, herbs, claims: the importer clears them one product at a time. If you need a growth promoter supplements exporter in Nakhon Ratchasima, show the livestock department our composition before our category name.</p>
-                <p>The path round the tree leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Crack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Mixed enquiries should be divided into a poultry file and a calf file. If you need a growth promoter supplements exporter in Nakhon Ratchasima, attach the proposed Thai product name so that the importer can check it.</p>
+                <p>More order information is available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For composition data, <a href="../contact-us.php" title="Contact Us">name the product and species</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do fast broilers die suddenly at the end?</span>
+                        <span>Why do some fast-growing broilers die suddenly near sale age?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often heart failure from fast growth and heat. Lighting, ventilation and feed programme help. Ask your vet.</p>
+                        <p>Rapid growth, heart strain and heat can contribute. Review lighting, ventilation and feed, and ask a veterinarian for a post-mortem.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I use the liquid in contract houses?</span>
+                        <span>Can the poultry liquid be used in contract houses?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not without the company's permission.</p>
+                        <p>Only with permission from the contracting company and in line with its feeding programme.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it a substitute for soya in native chicken feed?</span>
+                        <span>Does it replace soybean meal in native chicken feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it is small support. A growth promoter supplements supplier in Nakhon Ratchasima should advise a protein source first.</p>
+                        <p>No, its nutrient contribution is small. A growth promoter supplements supplier in Nakhon Ratchasima should recommend a proper protein source first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does Calf Expert suit buffalo calves?</span>
+                        <span>Is Calf Expert suitable for buffalo calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The label must name them. Contact us as a growth promoter supplements exporter in Nakhon Ratchasima and let your vet decide.</p>
+                        <p>The label must include them, or a veterinarian must decide. Contact us as a growth promoter supplements exporter in Nakhon Ratchasima for the current label.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do fast broilers die suddenly at the end?",
+      "name": "Why do some fast-growing broilers die suddenly near sale age?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often heart failure from fast growth and heat. Lighting, ventilation and feed programme help. Ask your vet."
+        "text": "Rapid growth, heart strain and heat can contribute. Review lighting, ventilation and feed, and ask a veterinarian for a post-mortem."
       }
     },
     {
       "@type": "Question",
-      "name": "May I use the liquid in contract houses?",
+      "name": "Can the poultry liquid be used in contract houses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not without the company's permission."
+        "text": "Only with permission from the contracting company and in line with its feeding programme."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it a substitute for soya in native chicken feed?",
+      "name": "Does it replace soybean meal in native chicken feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it is small support. A growth promoter supplements supplier in Nakhon Ratchasima should advise a protein source first."
+        "text": "No, its nutrient contribution is small. A growth promoter supplements supplier in Nakhon Ratchasima should recommend a proper protein source first."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Calf Expert suit buffalo calves?",
+      "name": "Is Calf Expert suitable for buffalo calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The label must name them. Contact us as a growth promoter supplements exporter in Nakhon Ratchasima and let your vet decide."
+        "text": "The label must include them, or a veterinarian must decide. Contact us as a growth promoter supplements exporter in Nakhon Ratchasima for the current label."
       }
     }
   ]
