@@ -68,13 +68,13 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Private Label Animal Feed Supplement Manufacturer in Port-au-Prince</h1>
-                    <p class="vpro-product-subtitle">Out of an Old Oil Drum They Cut a Tree Full of Birds, With a Chisel and a Hammer, and Not One Straight Line</p>
+                    <p class="vpro-product-subtitle">Simple Formulas and Clear Labels for Shops, Co-ops and Farm Projects</p>
 
                     <div class="vpro-product-features">
-                        <p>First it's burnt out, with banana leaves. Then slit, jumped on, hammered flat, a sheet as big as a table. He draws on it with chalk. Tock, tock, tock, along the line, and what drops out isn't needed. In the evening there's a mermaid lying there, and in one corner, if you look carefully, the smith's name. For companies that need a private label animal feed supplement manufacturer in Port-au-Prince, VARAH HEALTHCARE offers formula, sampling, tested production, label guidance and packing from India.</p>
+                        <p>A private label for small farms has to be easy to recognise, easy to measure and suitable for local storage. Fewer claims and better instructions usually make a stronger product. For companies that need a private label animal feed supplement manufacturer in Port-au-Prince, VARAH HEALTHCARE offers formula, sampling, tested production, label guidance and packing from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For farm shops, co-ops, projects and distributors</li>
-                            <li><i class="fas fa-check"></i> Cut away whatever is not needed</li>
+                            <li><i class="fas fa-check"></i> One product, one purpose and a clear dose</li>
                             <li><i class="fas fa-check"></i> Samples assessed before artwork</li>
                             <li><i class="fas fa-check"></i> Trademark, permits and final label by you</li>
                         </ul>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Smiths' Street</h2>
-                    <p class="vpro-science-desc">Tock, tock.</p>
+                    <h2 class="vpro-science-title">What to Put on the Front of the Pack</h2>
+                    <p class="vpro-science-desc">Leave out anything that does not help the user.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Flat Sheet</h3>
-                                <p>A plain formula, clean and tested.</p>
+                                <h3>Animal</h3>
+                                <p>A clear picture and name of the species.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Chalk Line</h3>
-                                <p>Design. It can still be wiped off.</p>
+                                <h3>Purpose</h3>
+                                <p>One short nutritional statement approved by the importer.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Name in the Corner</h3>
-                                <p>Yours. Small, but answerable.</p>
+                                <h3>Content</h3>
+                                <p>Net weight, product form and brand. Full directions go on the back.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Flatten,<br>Chalk, Cut</h2>
+      <h2>Simplify, Sample<br>and Sign</h2>
       <p>
-        Along the line.
+        Good preparation avoids costly corrections.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Flatten</h3>
+        <h3>Step 1: Simplify</h3>
         <p>
-          Remove what clouds the purpose.
+          Reduce the brief to one species group and one use.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Chalk</h3>
+        <h3>Step 2: Sample</h3>
         <p>
-          Draft name, dose and words.
+          Try scoop, seal and product in a warm, humid place.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cut</h3>
+        <h3>Step 3: Sign</h3>
         <p>
-          Print after all have agreed.
+          Approve formula, text and artwork before printing.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Can Fall Out?</h2>
-                <p>A chisel doesn't add anything. That's a good school. A private label animal feed supplement manufacturer in Port-au-Prince's market gets a draft with eleven benefits, four animals, two flags and a doctor. Tock: the doctor. Tock: nine benefits. Tock: the hen, because it's a mineral for cattle and goats. Now there's something left that you can see from across the street.</p>
-                <p>In the beginning there's a sheet of clean metal: one species group, one purpose, one amount, one pack that a family can pay for. Then a sample. Try it with a wet spoon in a hot kitchen.</p>
-                <p>We'll take care of the formula, tests, mixing, filling, sealing, coding, a retained sample.</p>
-                <p>You'll take care of the trademark, permit, claims, French and Creole, and the name of the company that's responsible. No cure. Made in India stays on. And before that your advisers clear whether trade, payment and insurance are possible at all.</p>
-                <p>Every design has its minimum run, so begin with one.</p>
-                <p>Cut. In the yard there's a sheet of cardboard as large as a door, and the uncle's drawn on it with chalk, everything he likes: a bull, a sun, a rocket, his phone number, a second bull. The girl's got the scissors. Which of these does the goat need? asks the vet. Hm. Snip, the rocket sails to the floor. Snip, second bull. The uncle's catching the bits and holding them to his chest. The aunt's standing at the end of the yard with one hand over her eye, that's the customer in the sun. What do you see? A goat, she calls, a spoon, a word. Which word? She squints. Something with M. Bigger! Snip round it. Now there's a bird in the hole where the sun was, that's quite by accident, it's just what was left over. Leave it, says the grandmother, that's the best thing about it. In the bottom corner the uncle's allowed to write his name, quite small, with the phone number after all, since somebody has to be reachable. Then they hold it against the wall, light comes through it, and on the wall behind stands the whole thing again in shadow. The first smith in that village was making crosses for graves, until someone asked him if he could do something that was alive. He thought about it for a day. Then he cut a rooster.</p>
-                <p>Good sheets: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A private label animal feed supplement gets clearer by cutting. What's lying on your floor?</p>
+                <h2>Designing a Label for Small-Scale Farmers</h2>
+                <p>The first draft of a label often promises too much and explains too little. A private label animal feed supplement manufacturer in Port-au-Prince's market should help the brand owner to reduce it. A mineral for cattle and goats does not need pictures of hens, a list of ten benefits or medical symbols. Users need to know the animal, the daily amount and the warnings.</p>
+                <p>Pack size should follow a real household. At 20 to 25 g a day, one kilo of mineral lasts a single goat about forty to fifty days. Three goats use it in roughly two weeks. Work through the same calculation for each target customer. A pack that remains open for months may take up moisture and lose quality.</p>
+                <p>Practical tests are easy to arrange. Give the draft label to several people who keep animals and ask them to show the dose. Try the scoop with a wet hand and close the pack several times. If users make the same mistake, the design needs improvement. Pictures can be helpful, provided that they cannot be misunderstood. Ask people who do not know the product, since staff members tend to overlook unclear points.</p>
+                <p>Our work covers the agreed formula, raw material checks, mixing, testing, filling, sealing and batch coding. The brand owner covers trademark, permits, responsible company details, claims and the approved French or Creole text. India remains stated as the origin. Product names that sound like medicines should be avoided.</p>
+                <p>Before any artwork is ordered, the buyer's advisers must confirm that trade, payment and insurance are lawful and possible. The importer checks the category and ingredients. This order may seem slow, but printed bags cannot be used if a name, statement or component is refused later.</p>
+                <p>Begin with the product that your shops or members request most often. Each additional design brings its own minimum quantity, printing cost and expiry risk. Keep records of sales and complaints by batch. After several months, this information will show whether another size or species is justified. Withdraw slow products before their expiry date becomes a problem.</p>
+                <p>Suitable product groups are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A private label animal feed supplement becomes useful to a community when families can afford the pack, understand it and give the correct amount.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Help with new or existing formulas</li>
                     <li><i class="fas fa-check-circle"></i> Samples and label content review</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Private Label Animal Feed Supplement Supplier in Port-au-Prince</h2>
-                <p>A goat, a spoon, a word: a private label animal feed supplement supplier in Port-au-Prince starts from there. Pack, volume, price range, importer, and your advisers' answer.</p>
-                <p>Samples take weeks. A private label animal feed supplement is made when formula, sample and text have been signed and the way's lawful.</p>
-                <p>Let the smallest shop judge the draft.</p>
-                <p>Sheets to cut from:</p>
+                <p>To prepare an answer, a private label animal feed supplement supplier in Port-au-Prince needs the user group, animal, purpose, pack size, volume and importer.</p>
+                <p>Organisations may already have a formula or logo. A private label animal feed supplement can use these if the formula is safe, the rights are clear and the importer agrees.</p>
+                <p>Name the person who will approve the final translation.</p>
+                <p>Suitable groups for a simple range:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle and goats.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chick sellers.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and shops.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
                 </div>
-                <p>The whole street's on <a href="animal-feed-supplements.php" title="Animal Feed Supplements">the range page</a>.</p>
+                <p>For other options, open <a href="animal-feed-supplements.php" title="Animal Feed Supplements">the product overview</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Private Label Animal Feed Supplement Exporter in Port-au-Prince</h2>
-                <p>What was signed is what's cut, and the code tells the day. If you need a private label animal feed supplement exporter in Port-au-Prince, have bank and insurer say yes before the chalk's dry.</p>
-                <p>Next forge: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
-                <p>Tock? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production follows signed samples, approved text and a written quotation. If you need a private label animal feed supplement exporter in Port-au-Prince, finish the trade checks and permit questions before paying for printed packs.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a> for the required steps.</p>
+                <p>Who will use your product? <a href="../contact-us.php" title="Contact Us">Send us a short brief</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>What the law asks, and what customers read. Both can fit if you cut the rest.</p>
+                        <p>The importer confirms what the rules require. Creole directions and pictures can help users even where French is needed.</p>
                     </div>
                 </div>
 
@@ -278,17 +278,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, their needs differ. A private label animal feed supplement supplier in Port-au-Prince should make two.</p>
+                        <p>No, their mineral needs differ. A private label animal feed supplement supplier in Port-au-Prince should prepare separate products.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What can a small family pack hold?</span>
+                        <span>How long does one kilo of mineral last a goat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Half a kilo is common, about three weeks for one goat at the general guide.</p>
+                        <p>About forty to fifty days at 20 to 25 g a day. The label and the full diet decide the correct amount.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>You do, if you made or bought it. Contact us as a private label animal feed supplement exporter in Port-au-Prince with the files.</p>
+                        <p>You do, if you created it or hold the rights. Contact us as a private label animal feed supplement exporter in Port-au-Prince with the artwork files.</p>
                     </div>
                 </div>
             </div>
@@ -316,7 +316,7 @@
       "name": "French or Creole on the pack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "What the law asks, and what customers read. Both can fit if you cut the rest."
+        "text": "The importer confirms what the rules require. Creole directions and pictures can help users even where French is needed."
       }
     },
     {
@@ -324,15 +324,15 @@
       "name": "Can one pack cover goats and hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, their needs differ. A private label animal feed supplement supplier in Port-au-Prince should make two."
+        "text": "No, their mineral needs differ. A private label animal feed supplement supplier in Port-au-Prince should prepare separate products."
       }
     },
     {
       "@type": "Question",
-      "name": "What can a small family pack hold?",
+      "name": "How long does one kilo of mineral last a goat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Half a kilo is common, about three weeks for one goat at the general guide."
+        "text": "About forty to fifty days at 20 to 25 g a day. The label and the full diet decide the correct amount."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Who owns the design?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You do, if you made or bought it. Contact us as a private label animal feed supplement exporter in Port-au-Prince with the files."
+        "text": "You do, if you created it or hold the rights. Contact us as a private label animal feed supplement exporter in Port-au-Prince with the artwork files."
       }
     }
   ]

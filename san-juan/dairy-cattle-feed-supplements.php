@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in San Juan | Varah";
-  $description = "Dairy cattle feed supplements from India for San Juan dairies, nutritionists, vets, feed mills and importers from Varah Healthcare: energy, udder.";
+  $description = "Dairy cattle feed supplements from India for San Juan importers, dairies, vets and nutritionists. Varah Healthcare offers energy, calcium and udder items.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in San Juan,Dairy Cattle Feed Supplements supplier in San Juan,Dairy Cattle Feed Supplements exporter in San Juan,Third party manufacturing of dairy cattle feed supplements in San Juan,Private label dairy cattle feed supplements in San Juan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in San Juan</h1>
-                    <p class="vpro-product-subtitle">On a Moonless Night the Bay Is Black, and When You Put a Hand In, It Lights Up Blue Between Your Fingers</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Dairies in a Humid Climate</p>
 
                     <div class="vpro-product-features">
-                        <p>You paddle through a tunnel of mangroves, seeing nothing, bumping into each other. Then it opens up. A fish goes by like a comet. Somebody laughs and scoops with both hands and it's running down his arms, stars. There are millions of tiny living things in every bucketful. They only light up if something moves. Without the right mud, the narrow mouth and the old trees it goes out. For dairies, nutritionists, vets, mills and importers that need a dairy cattle feed supplements manufacturer in San Juan, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Puerto Rico's dairies are concentrated in the northwest, around Hatillo, Arecibo and Camuy. Cows there combine tropical forage with purchased concentrate and live with heat and humidity for most of the year. For dairies, nutritionists, vets, mills and importers that need a dairy cattle feed supplements manufacturer in San Juan, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For northwest dairies and smaller herds</li>
                             <li><i class="fas fa-check"></i> For tropical grass, hay, bought concentrate and by-products</li>
                             <li><i class="fas fa-check"></i> For heat, humidity, power cuts, transition and milk solids</li>
-                            <li><i class="fas fa-check"></i> It lights up only if all the rest is right</li>
+                            <li><i class="fas fa-check"></i> Data sheets for ration calculation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Dark Bay</h2>
-                    <p class="vpro-science-desc">Put your hand in.</p>
+                    <h2 class="vpro-science-title">Early Signs of Heat Stress</h2>
+                    <p class="vpro-science-desc">Act when the first cows show them.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tiny Things</h3>
-                                <p>Rumen microbes. Millions to a spoon.</p>
+                                <h3>Fast Breathing</h3>
+                                <p>More than about 60 breaths a minute shows that a cow is struggling to lose heat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stirring</h3>
-                                <p>Feeding, pushing up, cud, movement.</p>
+                                <h3>Standing in Groups</h3>
+                                <p>Cows crowd around shade or water and lie down less.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mangroves</h3>
-                                <p>Shade, water, fibre. They keep it going.</p>
+                                <h3>Lower Intake</h3>
+                                <p>Feed is left in the trough, and milk and fat test follow downwards.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Shade,<br>Stir, Glow</h2>
+      <h2>Cool, Feed<br>and Evaluate</h2>
       <p>
-        No moon needed.
+        Cooling makes every other measure more effective.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Shade</h3>
+        <h3>Step 1: Cool</h3>
         <p>
-          Cool the cows before anything else.
+          Provide shade, fans, soakers and clean water near the feed.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stir</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Offer fresh feed often, at night too.
+          Offer fresh feed more often, mainly in the evening and early morning.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Glow</h3>
+        <h3>Step 3: Evaluate</h3>
         <p>
-          See it in milk, solids and heat.
+          Follow milk, components, body condition and pregnancies each month.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Put the Light Out?</h2>
-                <p>In a glass of it on the kitchen table it's dead by morning. A dairy cattle feed supplements manufacturer in San Juan's market knows that microbes are easily offended: a night without power and fans, sour feed at the bottom of the trough, concentrate all at once because labour's short, and it goes dark in the rumen. In the tank you'll see it on the third day.</p>
-                <p>The mangroves here are called shade and fans, soakers over the trough, a generator that starts, water for two days. Grass cut young, not after sixty days, when it's straw. Hay for structure. Concentrate split up. Then a nutritionist who does the sums with the prices of the week, because the ships dictate those.</p>
-                <p>Protected fat for fresh cows in the hot months: energy without extra heat. A few hundred grams, and only if it pays.</p>
-                <p>Udder: humid beds are the enemy. Dry, lime if advised, dip, cultures, vet. A feed mustn't promise to treat mastitis under federal law, so the importer looks at every word.</p>
-                <p>Ticks: control plan, vet.</p>
-                <p>Light it. The swimming pool's got a black cover underneath, the uncle's sitting in the canoe, it's as dark as in a cow. Stir! he shouts, and hits it with the paddle. Splash. Nothing. Only wet. He hits harder. Still nothing. What was here yesterday? asks the vet from the edge. Yesterday the power was off, says the nephew, and we tipped in a whole sack at once, so as not to have to come again. She smells it: sour. Drain a bit off. Fresh in. Roots in at the edge, long ones, that's hay, the girl's hanging them down. The grandmother's holding a parasol over it, at night, on principle. Now wait. A small scoop, at eight, at eleven, at two. In the third night the uncle's nearly asleep, his hand has slipped over the side. There's something between his fingers. He moves them. Blue! He whispers it. The whole pool, wherever anyone breathes on it. For the three who've just calved there's a spoonful of energy in it, says the vet, for the hot weeks. The others are shining by themselves. After the great storm it was black for months. Fishermen went out each evening, put a hand in, and came back. In the bar nobody asked. One night one of them walked in and didn't say anything either. He only held up his arm, still wet, and switched off the light.</p>
-                <p>Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Daily: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. A change of feed: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements won't light up a pool that's gone sour. Did you put your hand in?</p>
+                <h2>Keeping Cows Productive Through Humid Weather</h2>
+                <p>Humid air prevents a cow from cooling herself efficiently, and nights often bring little relief. A dairy cattle feed supplements manufacturer in San Juan's market must treat cooling as the first investment. Shade over the feed bunk, moving air and soakers with large droplets protect intake. Holstein cows with a short, slick coat, a type well known in Puerto Rico, tolerate heat better but still need shade and water.</p>
+                <p>Forage quality decides how much concentrate is required. Many tropical grasses are best harvested at about 30 to 45 days. Later cuttings contain more fibre and less protein, so cows eat less and need more purchased feed. An analysis for each cutting group allows the nutritionist to adjust the ration before milk production falls.</p>
+                <p>Concentrate should not be fed in a few large meals. Too much starch at once lowers rumen pH, particularly in cows that eat quickly after a hot afternoon. Spread it through the day, keep enough effective fibre in the ration and watch chewing and dung. Live yeast may be considered if the ingredient is accepted under US feed rules.</p>
+                <p>Protected fat provides energy with less fermentation heat than starch. It can suit cows in early lactation during hot months. The amount belongs in the ration calculation, and the total fat level needs a limit. Compare the price per cow and day with the response in milk, body condition and fertility.</p>
+                <p>Power failures affect milking, cooling and water at the same time. Test the generator under load, keep fuel in a safe place and know how water can reach the troughs without the main pump. After an interruption, milk cows as soon as possible, check for swollen quarters and discard feed that has heated.</p>
+                <p>Mastitis is mainly a question of clean, dry beds, correct milking and teat dipping. The udder product in our range is nutritional. Under federal law a feed label cannot claim to treat or prevent mastitis. Cows with abnormal milk need a culture and veterinary advice, and milk must be withheld for the period stated for any medicine.</p>
+                <p>Use <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> only for selected cows at calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> where the ration shows a shortage and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> during feed changes. Dairy cattle feed supplements deserve a place in the budget when their effect can be seen in the herd records.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to larger and family dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in San Juan</h2>
-                <p>Days of grass growth, hours without power, meals a day: with that a dairy cattle feed supplements supplier in San Juan puts a hand in. Litres, solids, days in milk after.</p>
-                <p>Mills mix for most of the dairies. Dairy cattle feed supplements for them need ingredient names a control officer will recognise.</p>
-                <p>Fat goes soft in the heat. Cool store.</p>
-                <p>In the same bay:</p>
+                <p>Send cow numbers, average milk, components, forage analysis and concentrate label. With this information a dairy cattle feed supplements supplier in San Juan can prepare useful data for your nutritionist.</p>
+                <p>Consultants often manage several herds. Dairy cattle feed supplements should be compared on nutrient content per dollar and not only on price per bag.</p>
+                <p>State whether products will be mixed at the mill or fed by hand on the farm.</p>
+                <p>Items that dairies often compare:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Mills may light <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Milk groups can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in San Juan</h2>
-                <p>Ingredient names, claims, registrations, verification: importer with an adviser. If you need a dairy cattle feed supplements exporter in San Juan, the energy item's list is a good thing to begin with.</p>
-                <p>Through the tunnel: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Blue? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Feed for dairy cows is examined closely, since it can affect milk. Buyers seeking a dairy cattle feed supplements exporter in San Juan should have origin, ingredients and claims reviewed before samples are ordered.</p>
+                <p>See how we prepare documents for <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Would your nutritionist like a data sheet? <a href="../contact-us.php" title="Contact Us">Request one</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What do I do for the cows in a power cut?</span>
+                        <span>What should cows receive first in a power cut?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Generator for milking, water and fans first. Feed small fresh meals, open the sides.</p>
+                        <p>Water, shade and air movement come first, together with a generator for milking. Feed small fresh meals and open the sides of the barn.</p>
                     </div>
                 </div>
 
@@ -282,7 +282,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, that would be a drug claim. A dairy cattle feed supplements supplier in San Juan should know that.</p>
+                        <p>No, that would be a drug claim under US rules. A dairy cattle feed supplements supplier in San Juan should advise you against such wording.</p>
                     </div>
                 </div>
 
@@ -307,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What do I do for the cows in a power cut?",
+      "name": "What should cows receive first in a power cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Generator for milking, water and fans first. Feed small fresh meals, open the sides."
+        "text": "Water, shade and air movement come first, together with a generator for milking. Feed small fresh meals and open the sides of the barn."
       }
     },
     {
@@ -326,7 +326,7 @@
       "name": "Can the label say it helps mastitis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, that would be a drug claim. A dairy cattle feed supplements supplier in San Juan should know that."
+        "text": "No, that would be a drug claim under US rules. A dairy cattle feed supplements supplier in San Juan should advise you against such wording."
       }
     },
     {

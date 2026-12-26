@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Angola | Varah Healthcare";
-  $description = "Mineral mixture from India for Angola cattle, goat, sheep and dairy farms, ranches, dealers and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Angola cattle, goat, sheep and dairy farms, ranches and importers by Varah Healthcare: calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Angola,Mineral Mixture supplier in Angola,Mineral Mixture exporter in Angola,Third party manufacturing of mineral mixture in Angola,Private label mineral mixture in Angola";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Angola</h1>
-                    <p class="vpro-product-subtitle">An Instrument Made From a Bent Stick, a Wire and Half a Gourd, You Can Only Play One Note on It, Until Somebody Holds a Little Pebble Against the Wire, and Then There Are Two and It's Music</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Savanna Grazing and Mixed Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Tock, tock, tock, on the wire with a thin cane. The gourd's open against his tummy, closer, further away, wah, wah. Without the pebble you go home after a minute. With it people stay standing there with their shopping. It's smooth, black, from the river. He's got it in his trouser pocket and is always feeling to see if it's still there. For cattle, goat, sheep and dairy farms, ranches, dealers and importers that need a mineral mixture manufacturer in Angola, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Cattle on poor savanna soils may receive enough bulk from grass but too little phosphorus and other minerals. The result can be slow growth, weak fertility and bone chewing. For cattle, goat, sheep and dairy farms, ranches, dealers and importers that need a mineral mixture manufacturer in Angola, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For natural pasture, stalks, cassava, bran, cake and hay</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A pebble in your trouser pocket</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg for farms of different sizes</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Wire With a Pebble</h2>
-                    <p class="vpro-science-desc">Tock. Tack!</p>
+                    <h2 class="vpro-science-title">Mineral Needs Through the Year</h2>
+                    <p class="vpro-science-desc">Combine them with the feed that is available.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Stick</h3>
-                                <p>Grass. Bent by drought or by rain.</p>
+                                <h3>Rainy Season</h3>
+                                <p>Growing and suckling cattle can make good use of phosphorus on green grass.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gourd</h3>
-                                <p>The rumen. It makes it resound.</p>
+                                <h3>Dry Season</h3>
+                                <p>Protein and energy usually need correction before minerals can help fully.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pebble</h3>
-                                <p>Phosphorus and co. Tiny, and there's a second note.</p>
+                                <h3>All Seasons</h3>
+                                <p>Clean water, covered troughs and regular intake checks are necessary.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Bend,<br>Strike, Hold</h2>
+      <h2>Make Every<br>Trough Count</h2>
       <p>
-        Is it still there?
+        Good access is part of the dose.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Bend</h3>
+        <h3>Step 1: Position</h3>
         <p>
-          Make sure there's enough feed at all.
+          Choose a dry place that the whole herd visits.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Strike</h3>
+        <h3>Step 2: Protect</h3>
         <p>
-          Listen to what the herd's telling you.
+          Use a roof and remove wet or dirty material.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Hold</h3>
+        <h3>Step 3: Calculate</h3>
         <p>
-          Give the little stone daily, all year.
+          Compare monthly use with the number of adults and young animals.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Notes Has Your Herd Got?</h2>
-                <p>One note: they live. A calf every other year, thin in October, chewing on bones and turtle shells. A mineral mixture manufacturer in Angola's market knows that sound from the sandy south and the old red soils of the plateau. That's phosphorus, and bones from the veld are dangerous on top of it, botulism, that kills within days.</p>
-                <p>In the pebble there's 12.75% phosphorus, 25.5% calcium, 9000 mg zinc to the kilogram, vitamins, lactobacillus. As a general guide adult cattle get 40 to 50 grams daily, calves, goats and sheep 20 to 25. Salt apart, and with it you can steer how much they lick: more salt, less licking.</p>
-                <p>In the rains, when the grass is green, phosphorus is short most of all, for that's when they're growing and in milk. Many only put a lick out in the dry season. In the dry season it's mainly protein that's missing, so there you need cake or legumes too, and the pebble alone won't make a tune.</p>
-                <p>Troughs with a roof, by the water, enough space, moved now and then. Count sacks against cattle once a month.</p>
-                <p>Sheep: look at the copper. Dairy cows before calving: another one. Horses, hens, pigs: no.</p>
-                <p>Tock. Tock. Tock. The uncle's got a bow as long as the shed, with eleven gourds on it, he's playing, everyone's got cotton wool in their ears. The cow, that's the nephew in a brown jumper, is standing there and has got an old bone in his mouth, he's sucking it. Take that away from him, quickly, says the vet, that can kill him. The grandmother puts a hand in her pocket. A pebble. She holds it against the wire. Tack. In a wooden trough with a little roof on, down by the water, the girl puts a spoonful, with salt, today, tomorrow, also at Christmas when it's raining. The nephew drops the bone. Tock, tack, wah. By the next rains there's a small second voice beside him, on four thin legs. An old musician had lost his pebble, he'd had it for fifty years, it'd come from the river of his childhood. His granddaughter went on a school trip, eleven hours by bus, to the south. She came back with a sock full, forty of them, she hadn't known which one it'd be. He sat on the bed and held one after another against the wire. At number twenty-six she saw his face. That's not it, he said. Give me that one.</p>
-                <p>First rain: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture is a pebble, all year round. Can you hear a second note?</p>
+                <h2>Practical Mineral Feeding for Angolan Herds</h2>
+                <p>A cow chewing a bone may be trying to correct a phosphorus shortage. The habit is dangerous because old bones and carcasses can carry botulism toxin. A mineral mixture manufacturer in Angola's market should recommend prompt removal of such material and a veterinary discussion about vaccination. Mineral feeding addresses only the nutritional part of the risk.</p>
+                <p>One kilogram of Varah's mineral mixture has 9000 mg zinc, with calcium at 25.5% and phosphorus at 12.75%. It also includes vitamins and lactobacillus. Adult cattle generally receive 40 to 50 grams a day, while calves, sheep and goats receive 20 to 25 grams. An adviser should adjust this guide to the full diet.</p>
+                <p>The green months are important for growth, milk and breeding. Phosphorus is often most useful then, provided that grass supplies enough protein and energy. During the dry months, cattle on old grass usually need a protein source as well. A mineral trough cannot compensate for overgrazed land or long distances to water.</p>
+                <p>Two hundred adult cattle at the general rate need about 240 to 300 kilograms in thirty days. Use this calculation to plan transport and compare actual consumption. If the trough empties too soon, some animals may be eating too much. If it stays full, check palatability, water salt, position and competition.</p>
+                <p>Salt can help to control intake where the water is not already saline. The proportion should be chosen by a nutritionist and mixed evenly. Provide more than one trough for a large group so that timid animals also have access. Refill regularly and record the date, amount and number of cattle.</p>
+                <p>Sheep must not receive extra copper by accident, so review the batch analysis and every other source. Poultry require different minerals and should not be given this product. In dairy herds, a calcium-rich mineral may be unsuitable shortly before calving. A veterinarian or nutritionist can recommend another plan for those weeks.</p>
+                <p>Further reading is available under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture is a daily tool that works best with sufficient forage, sensible stocking and careful measurement.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For savanna grass, stalks, cassava and bran</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Angola</h2>
-                <p>Do they chew bones, how many calves in a hundred, what month? A mineral mixture supplier in Angola listens to that. Species, head, troughs.</p>
-                <p>Ranches could mix it with coarse salt on the spot. Mineral mixture lasts for the right number of weeks then.</p>
-                <p>Dry, shut, off the ground.</p>
-                <p>On the same wire:</p>
+                <p>Province, species, head count, present lick and signs in the herd are useful starting details. A mineral mixture supplier in Angola will also welcome grass, water or blood test results.</p>
+                <p>Ranches can calculate a monthly requirement, while farm shops may need small packs for goat keepers. Mineral mixture must remain dry in both cases and reach the user with its label intact.</p>
+                <p>Do not leave opened bags beside an uncovered trough.</p>
+                <p>Products that support the mineral plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Ranches might tune <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Ranch groups can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral product with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Angola</h2>
-                <p>For a ranch with a thousand head that's more than a tonne a month, so it's worth talking about a whole load. If you need a mineral mixture exporter in Angola, say if you've got salt there yourselves.</p>
-                <p>Wah: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>In your pocket? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Large herds may justify a planned shipment, while smaller quantities can be combined by the importer. Contact a mineral mixture exporter in Angola with the monthly requirement, destination and any analysis requested by the importer.</p>
+                <p>For the next stage, see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To calculate a suitable quantity, <a href="../contact-us.php" title="Contact Us">send your herd numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,17 +274,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually for want of phosphorus. Take the bones away, they can carry botulism, and give minerals daily.</p>
+                        <p>A phosphorus shortage is the usual reason. Remove the bones, because they can carry botulism toxin, and ask an adviser about minerals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When's the lick most important?</span>
+                        <span>When is the lick most important?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Phosphorus in the rains, protein in the dry months. Keep minerals out all the year.</p>
+                        <p>Phosphorus is often most useful in the rains, while protein becomes the main need in the dry months. A nutritionist can prepare separate recommendations for each period.</p>
                     </div>
                 </div>
 
@@ -300,11 +300,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for two hundred cattle a month?</span>
+                        <span>How much do two hundred cattle need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 240 to 300 kilos by the general guide. Contact us as a mineral mixture exporter in Angola.</p>
+                        <p>About 240 to 300 kilograms by the general guide. Contact us as a mineral mixture exporter in Angola for a quotation.</p>
                     </div>
                 </div>
             </div>
@@ -322,15 +322,15 @@
       "name": "Why do my cattle chew bones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually for want of phosphorus. Take the bones away, they can carry botulism, and give minerals daily."
+        "text": "A phosphorus shortage is the usual reason. Remove the bones, because they can carry botulism toxin, and ask an adviser about minerals."
       }
     },
     {
       "@type": "Question",
-      "name": "When's the lick most important?",
+      "name": "When is the lick most important?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Phosphorus in the rains, protein in the dry months. Keep minerals out all the year."
+        "text": "Phosphorus is often most useful in the rains, while protein becomes the main need in the dry months. A nutritionist can prepare separate recommendations for each period."
       }
     },
     {
@@ -343,10 +343,10 @@
     },
     {
       "@type": "Question",
-      "name": "How much for two hundred cattle a month?",
+      "name": "How much do two hundred cattle need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 240 to 300 kilos by the general guide. Contact us as a mineral mixture exporter in Angola."
+        "text": "About 240 to 300 kilograms by the general guide. Contact us as a mineral mixture exporter in Angola for a quotation."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Pretoria | Varah Healthcare";
-  $description = "Mineral mixture from India for Pretoria beef, dairy, sheep and goat farmers, feed firms, co-ops and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Pretoria beef, dairy, sheep and goat farmers, feed firms and importers by Varah Healthcare: calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Pretoria,Mineral Mixture supplier in Pretoria,Mineral Mixture exporter in Pretoria,Third party manufacturing of mineral mixture in Pretoria,Private label mineral mixture in Pretoria";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Pretoria</h1>
-                    <p class="vpro-product-subtitle">Three Kilometres Down They Break a Tonne of Rock for as Much Gold as Would Fit on a Fingernail</p>
+                    <p class="vpro-product-subtitle">Balanced Minerals for Sweetveld, Sourveld, Hay and Mixed Ration Diets</p>
 
                     <div class="vpro-product-features">
-                        <p>The lift falls for minutes. Down there the rock's sixty degrees hot, so they blow ice in. The reef's as thin as a book, and slants. You can't see anything shining. They drill, blast, haul it up, crush it to flour, and at the very end there are a few grams lying in a bowl. Everything up above, streets, towers, universities, was paid for with that. For beef, dairy, sheep and goat farmers, feed firms, co-ops and importers that need a mineral mixture manufacturer in Pretoria, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Early veterinary research in South Africa showed how phosphorus-poor grazing, bone chewing and botulism are connected. That lesson still matters when farmers choose a lick for summer. For beef, dairy, sheep and goat farmers, feed firms, co-ops and importers that need a mineral mixture manufacturer in Pretoria, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For sweet and sour veld, stover, hay, maize and oilcake</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A few grams that carry a city</li>
+                            <li><i class="fas fa-check"></i> Guaranteed levels to be checked against local rules</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Three Kilometres Down</h2>
-                    <p class="vpro-science-desc">Mind your head.</p>
+                    <h2 class="vpro-science-title">Three Sources of Useful Evidence</h2>
+                    <p class="vpro-science-desc">One test alone can be misleading.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Rock</h3>
-                                <p>Feed. Tonnes of it, mostly bulk.</p>
+                                <h3>Veld or Feed</h3>
+                                <p>Shows what the grazing or ration is able to supply.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Thin Reef</h3>
-                                <p>Phosphorus. It decides the rest.</p>
+                                <h3>Animal Samples</h3>
+                                <p>Blood, bone or liver results help to confirm a shortage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Grams</h3>
-                                <p>Zinc and others. Lost if not looked for.</p>
+                                <h3>Herd Records</h3>
+                                <p>Calving rate, growth and lameness show whether production is affected.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Drill,<br>Crush, Assay</h2>
+      <h2>Set the Right<br>Daily Intake</h2>
       <p>
-        Before you pay.
+        Calculate it for each group.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Drill</h3>
+        <h3>Step 1: Estimate</h3>
         <p>
-          Take blood, liver, grass samples.
+          Multiply animals by the target grams per day.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Crush</h3>
+        <h3>Step 2: Supply</h3>
         <p>
-          Break results down by group.
+          Put out enough covered trough space for the group.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Assay</h3>
+        <h3>Step 3: Verify</h3>
         <p>
-          Compare them with what you feed.
+          Weigh what remains and compare it with the plan.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does the Assay Say?</h2>
-                <p>Nobody sinks a shaft on a feeling. A mineral mixture manufacturer in Pretoria's market recommends a sample first. It was near here, by the way, that a vet found out a hundred years ago why cattle were chewing bones and dying: the veld had no phosphorus in it, and in the bones sat the poison of botulism. Since then phosphorus is what one thinks of here in summer, and vaccines.</p>
-                <p>In summer, then, phosphorus, when the grass is growing. In winter protein comes first, and phosphorus by itself does little. Zinc, copper, selenium, cobalt vary from district to district.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, plus vitamins and lactobacillus. The general guide's 40 to 50 grams a day for adult cattle, and 20 to 25 for calves, goats and sheep. On the veld that needs a trough with a roof, salt to steer the intake, and an adviser who does the sums from the bags.</p>
-                <p>The label's got to give guaranteed levels, and the importer has it registered.</p>
-                <p>Sheep here often have copper trouble: check it. No use for hens, horses, pigs, game.</p>
-                <p>Go down. The cellar stairs are the shaft, everyone's got a colander on their head with a torch on it, the uncle's in front with a hammer. Here! he cries, and wants to knock a hole in the wall. Drill first, says the vet, and pushes a straw into the potato crate: sample. They hold it up to the lamp. Hay, hay, hay, dust. How much is there in it? The girl sieves. One crate, that's a day for a cow, ten kilos. In the bottom of the sieve there are three crumbs. The big one's phosphorus. How big should it be? She lays a pea next to it. Oh. And this is zinc, says the nephew, and has sneezed it away. That's how little it is, says the vet, and that's how you notice when it's gone. They carry the bucket up. A level scoop goes in, forty-five grams, and now the pea's there, and the speck of dust as well. The uncle wants to tip in the bag, since gold's gold. Up there, he says, they never had enough! And down here you've got a poisoned sheep, says the grandmother. The miners have a saying for the moment when the cage starts and daylight closes over you like an eye. They don't tell it to visitors. But they touch the rock when they get out, with a flat hand, like a cow you want to get past.</p>
-                <p>Grass and stover: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's three crumbs in ten kilos. Have you sieved yet?</p>
+                <h2>Mineral Supplements for Different Veld Types</h2>
+                <p>Phosphorus deserves attention on much of the country's natural grazing, but conditions vary by district. A mineral mixture manufacturer in Pretoria's market should ask for local advice and samples before recommending a yearly quantity. Sweetveld, sourveld, planted pasture and crop residues each provide a different mineral supply, and fertiliser history changes the picture again.</p>
+                <p>Cattle normally respond best to phosphorus when grass is green and their protein and energy intake is good. In winter the need is often for protein first. A cow that loses condition on dry veld will not recover through minerals alone. Farmers can therefore plan one lick for summer and another for winter with their adviser.</p>
+                <p>Each kilogram of our product contains 9000 mg zinc, together with 25.5% calcium and 12.75% phosphorus. Vitamins and lactobacillus are included. The usual guidance is 40 to 50 grams daily for adult cattle, and 20 to 25 grams for calves, sheep and goats. Forty-five grams a day for one hundred cows equals 135 kilograms in thirty days.</p>
+                <p>Intake on veld is never perfectly even. Dominant cows may visit the trough often, and shy animals may hardly use it. More trough space, better placement and salt at a level advised by a nutritionist can improve control. Check salty water first. Refill in small amounts so that rain and dust do not spoil the product. A monthly note of head count and kilograms used is enough to show whether the plan is being followed.</p>
+                <p>Copper needs separate attention. Some areas have a shortage, but sheep may be poisoned when copper from feed, licks and environmental sources adds up. Compare the batch analysis with all other sources. The same caution applies to selenium and any product that adds more trace minerals by injection or bolus.</p>
+                <p>Bone chewing calls for more than a new lick. Remove carcasses, arrange botulism vaccination with the veterinarian and investigate phosphorus status. Dairy cows close to calving also need care, because a high-calcium mineral may increase the risk of milk fever. Poultry must never receive this ruminant mixture.</p>
+                <p>Read <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for grazing and feedlot stock, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking herds. A mineral mixture brings the best return when test results, target intake and season all point in the same direction.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For sweetveld, sourveld and stover diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Pretoria</h2>
-                <p>District, veld type, season, group: that's the drill core for a mineral mixture supplier in Pretoria. Blood or liver values, if you've got them, and head.</p>
-                <p>Feed firms could use it as a base for licks of their own. Mineral mixture for villages goes by the kilo, at the dip tank or the co-op.</p>
-                <p>A roof over it, or the first storm eats the lot.</p>
-                <p>In the next gallery:</p>
+                <p>Please provide the district, veld type, animal groups, season and any laboratory values. A mineral mixture supplier in Pretoria can compare our standard levels with the shortage you want to correct.</p>
+                <p>Feed firms may examine the product as part of a wider lick recipe. Mineral mixture for smallholders is easier to use in modest packs with a clear measuring guide.</p>
+                <p>A covered trough and dry store prevent avoidable waste.</p>
+                <p>Products connected with mineral feeding:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops may sink <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a shaft of their own</a>.</p>
+                <p>Co-ops can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Pretoria</h2>
-                <p>Guaranteed levels, heavy metals, culture, copper, registration: importer. If you need a mineral mixture exporter in Pretoria, begin in autumn, so it's on the veld by the first rain.</p>
-                <p>Back up in the cage to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Three crumbs? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks declared nutrient levels, heavy metals, live culture, copper statements and registration. Contact a mineral mixture exporter in Pretoria in autumn if the product is meant for the following summer.</p>
+                <p>Transport information is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare our levels with your analysis, <a href="../contact-us.php" title="Contact Us">send the figures</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -290,21 +290,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can game have the mixture?</span>
+                        <span>Is the mixture safe for sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it is not labelled for them. A mineral mixture supplier in Pretoria should send you to a wildlife vet.</p>
+                        <p>Only after copper from every feed and lick has been checked. A mineral mixture supplier in Pretoria should provide the batch analysis for that calculation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many bags for a hundred cows a month?</span>
+                        <span>How much is needed for a hundred cows a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 135 kilos at 45 grams a day, so seven of twenty kilos. Contact us as a mineral mixture exporter in Pretoria.</p>
+                        <p>About 135 kilograms at 45 grams a day, or seven bags of 20 kilograms. Contact us as a mineral mixture exporter in Pretoria for a quotation.</p>
                     </div>
                 </div>
             </div>
@@ -335,18 +335,18 @@
     },
     {
       "@type": "Question",
-      "name": "Can game have the mixture?",
+      "name": "Is the mixture safe for sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it is not labelled for them. A mineral mixture supplier in Pretoria should send you to a wildlife vet."
+        "text": "Only after copper from every feed and lick has been checked. A mineral mixture supplier in Pretoria should provide the batch analysis for that calculation."
       }
     },
     {
       "@type": "Question",
-      "name": "How many bags for a hundred cows a month?",
+      "name": "How much is needed for a hundred cows a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 135 kilos at 45 grams a day, so seven of twenty kilos. Contact us as a mineral mixture exporter in Pretoria."
+        "text": "About 135 kilograms at 45 grams a day, or seven bags of 20 kilograms. Contact us as a mineral mixture exporter in Pretoria for a quotation."
       }
     }
   ]

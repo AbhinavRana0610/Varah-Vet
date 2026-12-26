@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements in Port-au-Prince | Varah";
-  $description = "Dairy cattle feed supplements supplier in Port-au-Prince: Varah Healthcare, India, offers energy, calcium, udder and breeding support for small herds.";
+  $description = "Dairy cattle feed supplements supplier in Port-au-Prince: Varah Healthcare, India, offers energy, calcium, udder and breeding items for small dairies.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Port-au-Prince,Dairy Cattle Feed Supplements supplier in Port-au-Prince,Dairy Cattle Feed Supplements exporter in Port-au-Prince,Third party manufacturing of dairy cattle feed supplements in Port-au-Prince,Private label dairy cattle feed supplements in Port-au-Prince";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Port-au-Prince</h1>
-                    <p class="vpro-product-subtitle">Each Man Has a Bamboo Tube That Can Play Only One Note, and Together They Make a Tune That Nobody Is Playing</p>
+                    <p class="vpro-product-subtitle">Feeding Advice and Product Options for Family Cows and Small Dairy Units</p>
 
                     <div class="vpro-product-features">
-                        <p>Long ones, short ones, cut from the hedge, a strip of inner tube round the end. One goes hoo. The next goes hee, a bit higher, a bit later. By themselves it's nothing, a cow on a hill. Then they fall into step, eight of them, down the road, and suddenly something's dancing in the air between them. For small dairies, milk collectors, family cows, vets and importers that need a dairy cattle feed supplements manufacturer in Port-au-Prince, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>A family cow in Haiti may give only a few litres a day, yet that milk is valuable as food and income. More water, green forage and regular minerals often improve results before special products are needed. For small dairies, milk collectors, family cows, vets and importers that need a dairy cattle feed supplements manufacturer in Port-au-Prince, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For family cows, small dairies and milk collection points</li>
                             <li><i class="fas fa-check"></i> For grass, cane tops, maize stalks, legumes and mango peel</li>
-                            <li><i class="fas fa-check"></i> For heat, dry months, calving and coming back on heat</li>
-                            <li><i class="fas fa-check"></i> One note each, but in its place</li>
+                            <li><i class="fas fa-check"></i> For heat, dry months, calving and breeding</li>
+                            <li><i class="fas fa-check"></i> Small packs with a clear daily measure</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Road at Dusk</h2>
-                    <p class="vpro-science-desc">Hoo. Hee.</p>
+                    <h2 class="vpro-science-title">Low-Cost Steps That Support Milk</h2>
+                    <p class="vpro-science-desc">Start with those that need no purchase.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Long Tube</h3>
-                                <p>Forage. A deep note, all the time.</p>
+                                <h3>Water Beside the Cow</h3>
+                                <p>She can drink when she needs to, instead of once or twice a day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Short Ones</h3>
-                                <p>Water, protein, minerals, hygiene.</p>
+                                <h3>Young Green Forage</h3>
+                                <p>Grass and legume leaves cut early provide more protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gap</h3>
-                                <p>Where a note is missing. Listen.</p>
+                                <h3>Shade at Midday</h3>
+                                <p>A cooler cow eats and rests for longer.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cut,<br>Blow, March</h2>
+      <h2>Water, Forage<br>and Minerals</h2>
       <p>
-        In step.
+        Improve one point after another.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cut</h3>
+        <h3>Step 1: Water</h3>
         <p>
-          Match feed to the cow you have.
+          Bring clean water several times a day.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Blow</h3>
+        <h3>Step 2: Forage</h3>
         <p>
-          Let each part sound by itself.
+          Plant and cut feed for the dry months.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: March</h3>
+        <h3>Step 3: Minerals</h3>
         <p>
-          Then keep them all in order.
+          Add a measured amount that suits the cow's size.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Note Is Missing?</h2>
-                <p>If the third man's drinking coffee there's a hole in the song. A dairy cattle feed supplements manufacturer in Port-au-Prince's market usually hears the same gap: water. A cow that's led to the stream once a day gives two litres. If a bucket's standing next to her she gives three, and it hasn't cost anything.</p>
-                <p>Next comes the long tube: green stuff all year round. Elephant grass and legume shrubs along the edge of the field, cut young. Cane tops chopped up small. Maize stalks out of the rain. Mango peel fresh and not too much.</p>
-                <p>Then minerals, for the slopes are washed out. And protein from leaves.</p>
-                <p>Fat powder's a trumpet, and for that there's no man standing here. It's for herds that give a great deal of milk.</p>
-                <p>One calf a year depends on food, a bull, health. Our uterine and breeding items go in after a vet's finding, by the label.</p>
-                <p>Udder: clean hands, dry cloth, the calf's not to be the only one who looks. Boil the milk.</p>
-                <p>Blow. Six are standing in a row in the yard with lengths of drainpipe. The uncle's got the longest: hoo. That's grass. The aunt: hee, water. The girl: hup, leaves. The nephew's got one the length of a finger, pip, that's minerals, and he's insulted. March! Hoo, hee, hup... hoo, hee, hup... Something's limping. Again, says the vet, and beats time on a bucket. Hoo, hee, hup, pip! There it is, a tune, it goes round the corner of the house. The neighbour's come out with a golden trumpet from a catalogue and blows right into it. TARAA! They stop. That was the thing with energy, for cows with twenty-five litres. How many has yours got? Three. He puts it down on the wall. Off again, and the uncle's dreaming, hoo comes too late. The grass is old, the aunt says. He cuts a younger one. It's getting dark, they're going past the third house, and children hang on behind. Every one of them's just got his one note, and still nobody would want to be missing, or the whole street would hear it. The tubes are cut in spring, played for some weeks, and then thrown away. It's no pity, say the men. Bamboo grows again. What you've got to keep is who comes after whom.</p>
-                <p>Pip's at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, a rumbling belly's at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are one of the short ones. Who's having coffee?</p>
+                <h2>Improving Milk From Family Cows</h2>
+                <p>Many local cows walk to a stream and then return to a rope in the sun. They cannot drink enough for good milk production in this way. A dairy cattle feed supplements manufacturer in Port-au-Prince's market should mention this simple point first. A bucket of clean water beside the cow, filled several times a day, may help more than an expensive powder.</p>
+                <p>Forage can be grown in narrow strips along fields and paths. Elephant grass, gliricidia and leucaena are useful when they suit the site. Cut the grass before it becomes hard. Give tree legumes as part of the diet, not as the only feed, and follow local advice on the safe share, especially with leucaena.</p>
+                <p>Sugar cane tops and maize stalks give bulk in the dry season but contain little protein. Chop them, remove mouldy parts and mix them with green leaves. Mango peel may be offered fresh in small amounts. Whole stones can block the throat, so they must be removed. A sudden load of ripe fruit can upset the rumen.</p>
+                <p>A cow that is too thin may not come back in heat for many months after calving. Better feeding in late pregnancy and early lactation supports fertility. Uterine or breeding products should follow an examination. Foul discharge, fever or a retained afterbirth needs professional care and must not be handled by pulling or home remedies.</p>
+                <p>Bypass fat is designed for cows with high energy demand. It is usually unnecessary for a local cow that gives a few litres. Money is better spent on forage, minerals or a covered place to store feed. A specialised dairy near the city can ask a nutritionist whether protected fat fits its ration.</p>
+                <p>Clean hands, a washed udder and a covered bucket protect milk quality. If a quarter is hot, hard or gives clots, call a trained person. The udder supplement does not cure an infection. Milk from a treated cow must be kept out for the stated time, and family milk should be boiled before use.</p>
+                <p>For daily balance read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for changes of forage <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and for a cow at risk near calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Dairy cattle feed supplements should match the milk that a cow can realistically produce.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to family cows and small dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Port-au-Prince</h2>
-                <p>How often does she drink, what does she get, when did she calve? A dairy cattle feed supplements supplier in Port-au-Prince listens for the gap in that.</p>
-                <p>Collection points know their farmers by name. Dairy cattle feed supplements would be best handed out there, together with one sentence of explanation.</p>
-                <p>Everything in small bags, shut.</p>
-                <p>The other tubes:</p>
+                <p>A dairy cattle feed supplements supplier in Port-au-Prince should receive the number of cows, usual litres, available forage and month of calving. This is enough for a first discussion.</p>
+                <p>Milk collection points can keep one or two suitable items in small packs. Dairy cattle feed supplements for high-yielding herds should not be sold routinely to families with local cows.</p>
+                <p>Teach the daily measure with a spoon or cup of known weight.</p>
+                <p>Pages for cow keepers and dairies:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -230,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk collectors might play <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Milk projects may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Port-au-Prince</h2>
-                <p>Lawful purchase, payment, insurance, transport first, by the buyer's advisers; then permit and label by the importer. If you need a dairy cattle feed supplements exporter in Port-au-Prince, a mineral's enough at the start.</p>
-                <p>In step to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Hoo? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks permission, ingredients and label wording. If you need a dairy cattle feed supplements exporter in Port-au-Prince, first confirm that payment, insurance and transport are possible and lawful.</p>
+                <p>Then continue with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>How much milk do the cows give now? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What raises milk most cheaply?</span>
+                        <span>What can raise milk at the lowest cost?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Water next to the cow, day and night. Then young green fodder.</p>
+                        <p>Start with clean water beside the cow, shade and young green forage. Minerals can follow when the basic diet is adequate.</p>
                     </div>
                 </div>
 
@@ -273,7 +272,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Fresh and in small amounts, yes. Whole stones can choke them.</p>
+                        <p>Yes, fresh and in small amounts with other forage. Remove whole stones, because they can block the throat.</p>
                     </div>
                 </div>
 
@@ -283,7 +282,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A dairy cattle feed supplements supplier in Port-au-Prince should begin with water, fodder and minerals.</p>
+                        <p>Usually not. A dairy cattle feed supplements supplier in Port-au-Prince should look at water, forage and minerals first.</p>
                     </div>
                 </div>
 
@@ -293,7 +292,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, in small packs. Contact us as a dairy cattle feed supplements exporter in Port-au-Prince with your number of cows.</p>
+                        <p>They can enquire through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Port-au-Prince with cow numbers and pack size.</p>
                     </div>
                 </div>
             </div>
@@ -308,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What raises milk most cheaply?",
+      "name": "What can raise milk at the lowest cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Water next to the cow, day and night. Then young green fodder."
+        "text": "Start with clean water beside the cow, shade and young green forage. Minerals can follow when the basic diet is adequate."
       }
     },
     {
@@ -319,7 +318,7 @@
       "name": "Can cows have mango peel?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fresh and in small amounts, yes. Whole stones can choke them."
+        "text": "Yes, fresh and in small amounts with other forage. Remove whole stones, because they can block the throat."
       }
     },
     {
@@ -327,7 +326,7 @@
       "name": "Do local cows need bypass fat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A dairy cattle feed supplements supplier in Port-au-Prince should begin with water, fodder and minerals."
+        "text": "Usually not. A dairy cattle feed supplements supplier in Port-au-Prince should look at water, forage and minerals first."
       }
     },
     {
@@ -335,7 +334,7 @@
       "name": "Can milk collection points order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, in small packs. Contact us as a dairy cattle feed supplements exporter in Port-au-Prince with your number of cows."
+        "text": "They can enquire through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Port-au-Prince with cow numbers and pack size."
       }
     }
   ]

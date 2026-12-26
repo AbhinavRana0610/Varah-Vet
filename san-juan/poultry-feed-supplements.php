@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in San Juan | Varah";
-  $description = "Poultry feed supplements from India for San Juan feed mills, layer and broiler farms, vets, distributors and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements from India for San Juan feed mills, egg farms, broiler growers and importers. Varah Healthcare offers toxin, gut and shell items.";
   $keyword = "Poultry Feed Supplements manufacturer in San Juan,Poultry Feed Supplements supplier in San Juan,Poultry Feed Supplements exporter in San Juan,Third party manufacturing of poultry feed supplements in San Juan,Private label poultry feed supplements in San Juan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in San Juan</h1>
-                    <p class="vpro-product-subtitle">When the Lights Come Back On After a Power Cut the Whole Street Shouts It Out, Three Words, From Every Balcony at the Same Time</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Products for Layers and Broilers</p>
 
                     <div class="vpro-product-features">
-                        <p>First a click, and it's black. No fan. Someone laughs, someone swears, someone's looking for a match. Then candles, folding chairs on the pavement, dominoes. After four hours, or four days, the fridges begin to hum. And there it goes, down the entire hill, children, grandfathers, people who can't stand each other: the light's come back! For feed mills, layer and broiler farms, vets, distributors and importers that need a poultry feed supplements manufacturer in San Juan, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Local egg and broiler producers compete with imported products, so losses from heat, feed spoilage or a failed fan are expensive. Good housing and clean feed form the basis on which supplements can work. For feed mills, layer and broiler farms, vets, distributors and importers that need a poultry feed supplements manufacturer in San Juan, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and yards</li>
                             <li><i class="fas fa-check"></i> For mainland maize, soya, by-products and complete feeds</li>
                             <li><i class="fas fa-check"></i> For heat, power cuts, toxins, gut, liver, shells and water</li>
-                            <li><i class="fas fa-check"></i> It will go out. Then what?</li>
+                            <li><i class="fas fa-check"></i> Support after the cause has been corrected</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Pavement, in the Dark</h2>
-                    <p class="vpro-science-desc">Got a match?</p>
+                    <h2 class="vpro-science-title">Emergency Points in a Poultry House</h2>
+                    <p class="vpro-science-desc">Check them before the hot season.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Click</h3>
-                                <p>A power cut. Minutes count in heat.</p>
+                                <h3>Air</h3>
+                                <p>Backup power, side openings and an alarm for failed fans.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Candle</h3>
-                                <p>The plan. Tested, and within reach.</p>
+                                <h3>Water</h3>
+                                <p>A reserve tank that can feed the lines without the main pump.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Shout</h3>
-                                <p>It is over. Then check them all.</p>
+                                <h3>People</h3>
+                                <p>A clear list of who does what, with telephone numbers.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Test,<br>Switch, Check</h2>
+      <h2>Protect, Restore<br>and Support</h2>
       <p>
-        Before it goes dark.
+        Use this order after a heat or power problem.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Test</h3>
+        <h3>Step 1: Protect</h3>
         <p>
-          Run the generator each week, loaded.
+          Open the house or start backup ventilation at once.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Switch</h3>
+        <h3>Step 2: Restore</h3>
         <p>
-          Open sides, start fans, carry water.
+          Bring back cool water first and then small amounts of feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Check</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Afterwards look at birds and feed.
+          Consider vitamins or electrolytes for a few days.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Minutes Have You Got?</h2>
-                <p>With closed houses it's about twenty, in August, before the first ones lie down. A poultry feed supplements manufacturer in San Juan's market can't think of any bottle that'd stop that. A generator with diesel in it, that somebody starts every week. Curtains that fall by themselves. Water in a high tank, that comes without a pump. A list on the wall with a telephone number.</p>
-                <p>Open sheds have it easier, if they stand across the wind.</p>
-                <p>After it's over: they've had hours of heat, drunk too little, eaten nothing. Then they storm the troughs. Cool water first, then feed, in portions. The hens will lay less for days, and with thin shells.</p>
-                <p>That's when some help for a few days makes sense: vitamins and electrolytes by the label, something for the liver or gut if the vet thinks so. Coarse limestone at four.</p>
-                <p>Feed comes a long way by ship. In a damp silo it gets warm, so look for lumps, smell it, test for toxins. Binders are sold in the US under strict rules on what they may claim, so the importer looks at that first.</p>
-                <p>Drugs: by the vet, prescription, withdrawal times. Bird flu: report.</p>
-                <p>Lights out. The uncle's under a blanket with nineteen hens, that's to say with nineteen rubber gloves, and it's lovely and cool, as the nephew's standing outside with a hairdryer set on cold. Click. The nephew says: oh. Under the blanket it's quiet. Then: it's getting warm in here. Ha, ha. Hello? The girl's got a stopwatch. Four minutes. Where's the generator? In the garage, behind the bicycles, under the Christmas tree. It coughs. It's empty. Eleven minutes. Blanket up on the left! calls the grandmother, now on the right, across the wind! She's fanning with a tray. The vet pours water out of a can that's up on the ladder, it runs by itself. Out crawls the uncle, boiled, with a glove on his head. Fifteen. That was close. When the thing's humming again they don't get the big bowl straight away. A drink, slowly, in it there's something for five days. The feed: a handful, and another. On Sunday at ten the generator's started, every Sunday, with a coffee, it's in the calendar with a red ring. After the great storm it took some valleys eleven months. An old man had crossed off every day on his door frame. When it came he didn't shout. He sat there in the kitchen under his bulb and looked at his hands. Then he went and opened the window, so he could hear the others.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements come after the shout. What's behind your bicycles?</p>
+                <h2>Protecting Flocks From Heat and Spoiled Feed</h2>
+                <p>In a closed house, birds can begin to die within a short time after the fans stop on a hot day. A poultry feed supplements manufacturer in San Juan's market cannot offer a product that replaces moving air. Test alarms and generators regularly, train more than one person to open the house and write the steps beside the control panel.</p>
+                <p>Birds that survive severe heat need a quiet recovery. Make cool water available everywhere and offer feed in small amounts during the evening. Expect fewer eggs and thinner shells for some days. A vitamin or electrolyte product can be used according to the label, and the salt already present in feed and water should be considered.</p>
+                <p>Maize and soya travel a long way before they reach the mill. Moisture may rise in a hold, a silo or a truck. Examine every delivery for heating, lumps, insects and mould, and send samples for toxin analysis when there is doubt. Clean silos fully from time to time instead of filling fresh feed onto old remains.</p>
+                <p>Toxin binders are a sensitive subject under US rules. Certain clays and yeast products may be sold for uses such as flow or nutrition, while claims about binding toxins may not be accepted. The importer has to clarify the ingredient and the wording. No binder makes heavily contaminated grain suitable for feeding.</p>
+                <p>Shell quality depends on several factors at once. Hen age, calcium, phosphorus, vitamin D3, particle size of limestone, lighting, heat and disease should all be reviewed. Coarse limestone offered in the afternoon supports shell formation overnight. If only one house has weak shells, compare its water and temperature with the others.</p>
+                <p>Avian influenza and Newcastle disease threaten every flock. Keep wild birds out, provide separate footwear and limit visits. Rising deaths, a sudden drop in eggs or breathing trouble must be reported and examined. Antibiotics important in human medicine require veterinary oversight, and withdrawal times apply to eggs and meat.</p>
+                <p>Continue with <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the first week, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for layers named on its label. Poultry feed supplements should be introduced singly and judged by water use, feed intake, eggs and losses.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in San Juan</h2>
-                <p>How long can your house manage without power? That's what a poultry feed supplements supplier in San Juan asks before age, number, feed lot.</p>
-                <p>Mills need recognised ingredient names and claims that'll stand. Poultry feed supplements for yards come in small bags, in two languages.</p>
-                <p>High up, dry, in a bin that shuts.</p>
-                <p>On the folding chairs:</p>
+                <p>Give a poultry feed supplements supplier in San Juan the bird numbers, age, house type, feed source and a short description of the change you have seen.</p>
+                <p>Mills need inclusion rates, particle size and stability data. Poultry feed supplements for water systems should dissolve fully, or they may block nipples and filters.</p>
+                <p>Store them in a closed room at moderate temperature.</p>
+                <p>Products by age and purpose:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills may switch on <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills and egg brands can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in San Juan</h2>
-                <p>Recognised ingredients, claims, island registration: importer. If you need a poultry feed supplements exporter in San Juan, the vitamin item's quicker than the toxin one.</p>
-                <p>With a candle: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Click? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Enzymes, clays, yeasts and herbs each need an ingredient review. If you need a poultry feed supplements exporter in San Juan, let your adviser approve the intended claims before a label is designed.</p>
+                <p>Documents are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>What do your last two weeks of records show? <a href="../contact-us.php" title="Contact Us">Send them</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Open the house or start the generator, then water. Do both within minutes. Leave feed till later.</p>
+                        <p>Start backup power or open the house at once, then secure cool water. Feed can wait until the birds have settled.</p>
                     </div>
                 </div>
 
@@ -279,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cool water, small feeds, quiet. Expect fewer eggs for several days.</p>
+                        <p>They need cool water, small feeds and quiet. Expect fewer eggs for several days and ask a vet if losses continue.</p>
                     </div>
                 </div>
 
@@ -317,7 +316,7 @@
       "name": "What do I do first in a power cut?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Open the house or start the generator, then water. Do both within minutes. Leave feed till later."
+        "text": "Start backup power or open the house at once, then secure cool water. Feed can wait until the birds have settled."
       }
     },
     {
@@ -325,7 +324,7 @@
       "name": "How do birds recover afterwards?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cool water, small feeds, quiet. Expect fewer eggs for several days."
+        "text": "They need cool water, small feeds and quiet. Expect fewer eggs for several days and ask a vet if losses continue."
       }
     },
     {

@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Windhoek | Varah Healthcare";
-  $description = "Chick feed supplements from India for Windhoek hatcheries, broiler growers, egg farms, village flocks and importers from Varah Healthcare: vitamins.";
+  $description = "Chick feed supplements from India for Windhoek hatcheries, broiler growers, egg farms, village flocks and importers by Varah Healthcare: early vitamins.";
   $keyword = "Chick Feed Supplements manufacturer in Windhoek,Chick Feed Supplements supplier in Windhoek,Chick Feed Supplements exporter in Windhoek,Third party manufacturing of chick feed supplements in Windhoek,Private label chick feed supplements in Windhoek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Windhoek</h1>
-                    <p class="vpro-product-subtitle">A Father in the Desert Flies Thirty Kilometres to a Waterhole Each Morning, Lets His Belly Feathers Soak It Up Like a Sponge, and Flies Back So the Chicks Can Suck It Out</p>
+                    <p class="vpro-product-subtitle">Early Care for Chicks Facing Long Transport, Dry Heat and Cold Nights</p>
 
                     <div class="vpro-product-features">
-                        <p>A sandgrouse, brown, not much to look at. He wades in, rocks to and fro, for a quarter of an hour, although there's a falcon up there. Then he takes off, heavy. At home three fluffy balls run to him, he stands up tall like someone showing his waistcoat. They drink off him. He's lost some on the way, but it's enough. For hatcheries, broiler growers, egg farms, village flocks and importers that need a chick feed manufacturer in Windhoek, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Day-old chicks may travel for many hours before they reach a Namibian farm. They arrive in need of clean water, steady warmth and easily found starter feed. For hatcheries, broiler growers, egg farms, village flocks and importers that need a chick feed manufacturer in Windhoek, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India for use as each label directs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For hatcheries, broiler houses, egg farms and village hens</li>
                             <li><i class="fas fa-check"></i> For broilers, layers and local chicks</li>
                             <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> Short courses, followed by plain clean water</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Waterhole With a Wet Tummy</h2>
-                    <p class="vpro-science-desc">Quick, drink!</p>
+                    <h2 class="vpro-science-title">Arrival Priorities</h2>
+                    <p class="vpro-science-desc">Prepare everything before opening the boxes.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Thirty Kilometres</h3>
-                                <p>The journey. They arrive dry.</p>
+                                <h3>Water First</h3>
+                                <p>Provide shallow, clean drinkers that every chick can reach.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Belly</h3>
-                                <p>Water first. Before feed, before anything.</p>
+                                <h3>Feed Soon After</h3>
+                                <p>Place fresh starter crumbs on paper beside the water.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Shade</h3>
-                                <p>Hot days, icy nights. They need both seen to.</p>
+                                <h3>Steady Warmth</h3>
+                                <p>Protect chicks from cold nights as well as midday heat.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Carry,<br>Water, Shade</h2>
+      <h2>Receive, Settle<br>and Monitor</h2>
       <p>
-        Rock to and fro.
+        The first evening needs special attention.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Carry</h3>
+        <h3>Step 1: Receive</h3>
         <p>
-          Bring them home fast, in the cool hours.
+          Collect chicks promptly and avoid leaving boxes in a vehicle.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Water</h3>
+        <h3>Step 2: Settle</h3>
         <p>
-          Let every chick drink at once.
+          Show a few chicks the water by gently dipping their beaks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Shade</h3>
+        <h3>Step 3: Monitor</h3>
         <p>
-          Guard against noon heat and night frost.
+          Check behaviour, crops and drinkers through the night.
         </p>
       </div>
     </div>
@@ -198,15 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Drunk Already?</h2>
-                <p>Eight hours in a box on the gravel road, at thirty-five degrees. Chicks lose a tenth of their weight on that. A chick feed manufacturer in Windhoek's market has only one question at the door: water? Cool, not cold, clean, shallow, a drinker for every fifty. Dip beaks. Feed an hour later.</p>
-                <p>What kind of water? Many boreholes are salty, and what a cow puts up with kills a chick. Have it tested, and if need be fetch other water for the first two weeks.</p>
-                <p>Then the temperature, and it does somersaults there. At noon forty under the tin roof, in the early hours of a July day zero. So thirty-two to thirty-three degrees at the chicks, less by three a week, insulation, curtains, somebody who gets up at four.</p>
-                <p>After such a journey vitamins in the water for some days are worthwhile, by the label. Then stop.</p>
-                <p>Village chicks: hen, basket, a tin of water in the shade, crushed millet, Newcastle drops. Jackals, hawks, cats.</p>
-                <p>Many dying: report it, don't sell them.</p>
-                <p>Quick, drink! The uncle's coming up the road, he's run all the way, he'd wanted to do it like the bird. He's jumped into the trough in his jumper and flopped back here, thirty yards. In the box there are nineteen yellow ones with their beaks open. He stands up tall. Drink! It's dripping off him, brown, there's a button in it. Eleven of them are looking at the button. Thanks, says the grandmother, that was well meant. She's got shallow dishes, with little stones. The girl tastes the water first: bleh, salty, that's from the old borehole. She gets some from the other tank. One dip each, there, now they've got it. The vet stirs something in, for four mornings, because of the road. At noon the grandmother hangs a wet sheet at the window. At four in the morning it's freezing, and there's a light on in the kitchen. The uncle's sitting there in a dry jumper with a hot-water bottle on each side, he's holding the lamp. He's rocking to and fro. A father had worked far away at the mine and came home every second weekend, seven hours by bus. He always had something in his jacket for the children, mostly it had melted. His daughter's a driver on that line today. An old man got on at the last stop with his jacket buttoned all the way up in that heat. What have you got there? she asked. He looked. It used to be ice cream, he said.</p>
-                <p>When they've had enough to drink: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are for four mornings. What does your water taste like?</p>
+                <h2>Giving Travelled Chicks a Better Start</h2>
+                <p>Water is the first question after a long journey. A chick feed manufacturer in Windhoek's market can provide vitamins, but these are useful only when birds have clean water and start drinking quickly. Use small drinkers at a suitable height and place feed close by. Remove weak or injured chicks for individual attention and follow veterinary advice. Count the birds on arrival and note any losses in the box for the hatchery.</p>
+                <p>Borehole water that cattle accept may still be too salty for young chicks. Test it for dissolved salts, nitrate and bacteria before the first flock arrives. Treat or replace it if the result is unsuitable. Cool storage tanks and covered pipes prevent water from becoming hot during the day.</p>
+                <p>The central highlands can combine strong sun with cold nights. A shed may be too warm at noon and too cold before sunrise. Keep about 32 to 33 degrees at chick level at the beginning, then follow the breed guide as birds grow. Insulation, adjustable curtains and safe ventilation make this easier.</p>
+                <p>Look at the whole group. Chicks spread evenly and moving calmly are usually comfortable. Tight clusters suggest cold or a draught, while panting and spread wings show too much heat. Check the crops of a sample after several hours and again the next morning. Most should contain a soft mixture of feed and water.</p>
+                <p>Vitamin support can be planned for a few days after travel if the label permits. Prepare a fresh solution every day and discard the remainder. Hard or salty water may cause some powders to settle, so test a small quantity first. Do not mix the product with vaccine or medicine unless a veterinarian agrees.</p>
+                <p>Village flocks need simple protection too. Keep chicks with the hen in a dry, secure place at night and offer suitable small feed and clean water. Newcastle vaccination can be arranged through a veterinarian or animal health worker. Predators, cold rain and dirty drinkers cause many losses that a supplement cannot prevent.</p>
+                <p>Unusual deaths, twisted necks, bloody droppings or breathing trouble should be reported and examined. Do not sell surviving birds from an affected group. Keep other poultry away, wash hands and clean equipment while waiting for professional instructions.</p>
+                <p>Older birds can move on to the advice in <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins have done their work once the labelled course is finished and the flock is drinking, eating and resting normally.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -224,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Windhoek</h2>
-                <p>Hours on the road, salt in the water, night temperature: a chick feed supplier in Windhoek asks about water three times. Number, breed.</p>
-                <p>Shops that sell boxes of chicks could keep a drinker ready by the till. Chick feed vitamins can go straight in.</p>
-                <p>In the shade, dry, shut.</p>
-                <p>At the same waterhole:</p>
+                <p>Travel time, water analysis, night temperature, flock size and breed help a chick feed supplier in Windhoek to suggest a suitable pack.</p>
+                <p>Shops that sell day-old chicks can prepare a basic arrival list for customers. Chick feed vitamins may be placed on it after water, starter, bedding and safe heating.</p>
+                <p>Close packs immediately, since even dry-climate stores can be humid after rain.</p>
+                <p>Products for growing birds and hens:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -236,7 +236,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                 </div>
-                <p>Hatcheries might carry <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a brand of their own</a>.</p>
+                <p>Hatcheries may order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small packs with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Windhoek</h2>
-                <p>Some powders clump in hard or salty water. If you want a chick feed exporter in Windhoek, send your water analysis, and we'll try it in something similar.</p>
-                <p>Soaked through: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Drunk yet? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Pack weight should match the amount of water a small flock drinks in a day. For a useful offer from a chick feed exporter in Windhoek, include flock size, water hardness and import requirements.</p>
+                <p>Read <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a> for the next step.</p>
+                <p>Before chicks are ordered, <a href="../contact-us.php" title="Contact Us">ask about suitable packs</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,11 +265,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is borehole water all right for chicks?</span>
+                        <span>Is borehole water suitable for chicks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if it's low in salt and clean. Have it tested before the first flock.</p>
+                        <p>Only if it is clean and low in salt. Have it tested before the first flock arrives.</p>
                     </div>
                 </div>
 
@@ -295,11 +295,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are there small sachets?</span>
+                        <span>Are small sachets available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned by litres. Contact us as a chick feed exporter in Windhoek.</p>
+                        <p>They can be planned by the litres of water used. Contact us as a chick feed exporter in Windhoek with your flock size.</p>
                     </div>
                 </div>
             </div>
@@ -314,10 +314,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is borehole water all right for chicks?",
+      "name": "Is borehole water suitable for chicks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if it's low in salt and clean. Have it tested before the first flock."
+        "text": "Only if it is clean and low in salt. Have it tested before the first flock arrives."
       }
     },
     {
@@ -338,10 +338,10 @@
     },
     {
       "@type": "Question",
-      "name": "Are there small sachets?",
+      "name": "Are small sachets available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned by litres. Contact us as a chick feed exporter in Windhoek."
+        "text": "They can be planned by the litres of water used. Contact us as a chick feed exporter in Windhoek with your flock size."
       }
     }
   ]

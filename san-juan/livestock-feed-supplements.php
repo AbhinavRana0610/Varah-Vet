@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in San Juan | Varah";
-  $description = "Livestock feed supplement range from India for San Juan beef, dairy, goat and sheep farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for San Juan importers, cattle, goat and sheep farms. Varah Healthcare offers rumen, bloat, iron and bone items.";
   $keyword = "Livestock Feed Supplements manufacturer in San Juan,Livestock Feed Supplements supplier in San Juan,Livestock Feed Supplements exporter in San Juan,Third party manufacturing of livestock feed supplements in San Juan,Private label livestock feed supplements in San Juan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in San Juan</h1>
-                    <p class="vpro-product-subtitle">The Rider Carries a Full Glass in One Hand, the Horse Runs Under Him With Tiny Quick Steps, and Not a Drop Goes Over</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Products for Cattle, Goats and Hair Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>They've laid out a board, twelve metres long, so you can hear it. Tacatacatacataca, like a sewing machine. All four legs one after another, none ever in the air for long. The rider's sitting there like in an armchair, white hat, little finger out. His shoulders aren't moving. If anyone jerks at the reins it's over. For beef, dairy, goat and sheep farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in San Juan, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>A delayed ship, a storm or a change of pasture can force a farm to alter its ration at short notice. Ruminants need a gradual transition, even when feed supply does not make that easy. For beef, dairy, goat and sheep farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in San Juan, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For hill cattle, goats, hair sheep, calves and dairies</li>
                             <li><i class="fas fa-check"></i> For tropical grass, hay, by-products, concentrate and molasses</li>
                             <li><i class="fas fa-check"></i> For feed changes, storms, weaning and transport</li>
-                            <li><i class="fas fa-check"></i> Small steps, quick ones, no jumps</li>
+                            <li><i class="fas fa-check"></i> For planned transitions and short stress periods</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Sounding Board</h2>
-                    <p class="vpro-science-desc">Listen.</p>
+                    <h2 class="vpro-science-title">Situations That Upset the Rumen</h2>
+                    <p class="vpro-science-desc">Each can be prepared for in advance.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tiny Steps</h3>
-                                <p>Feed changes, a little each day.</p>
+                                <h3>A New Concentrate</h3>
+                                <p>A different brand can contain other grains and more starch.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Glass</h3>
-                                <p>Rumen acid. Full to the brim.</p>
+                                <h3>Fresh Wet Growth</h3>
+                                <p>Young grass after rain is low in fibre and passes quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Reins</h3>
-                                <p>Your hand. Steady, without a jerk.</p>
+                                <h3>Days Without Feed</h3>
+                                <p>Hungry animals overeat when a trough is suddenly filled.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hold,<br>Step, Glide</h2>
+      <h2>Reserve, Blend<br>and Observe</h2>
       <p>
-        Little finger out.
+        Preparation prevents abrupt changes.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hold</h3>
+        <h3>Step 1: Reserve</h3>
         <p>
-          Keep fibre and hours constant.
+          Keep about two weeks of the present feed in stock.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Step</h3>
+        <h3>Step 2: Blend</h3>
         <p>
-          Change a tenth, then another tenth.
+          Replace a small share at a time with the new feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Glide</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Arrive without anyone noticing.
+          Check dung, chewing and leftovers before each increase.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Did Anything Go Over?</h2>
-                <p>The sack was empty, so I gave them the other stuff. A livestock feed supplement manufacturer in San Juan's market hears the reins jerk in that sentence. Concentrate comes by ship, and when it's late or dear there's a change of brand, from one day to the next. The bacteria in there need two weeks for that.</p>
-                <p>So always keep ten days of the old one, and mix: a tenth of the new, two tenths, and so on. Grass or hay first. The same hours each day. Molasses by weight, never from an open drum. By-products from rum or fruit: a little at a time, fresh, and ask what's in them.</p>
-                <p>After a hurricane there's often no pasture, only mud and leaves. Hay from the store, water, slowly. Trees that have fallen can be poisonous, so fence them off.</p>
-                <p>Weaning and moving: not in the same week.</p>
-                <p>In a change like that yeast, enzymes or herbs may help for the days on the label, if US law recognises them as feed. The importer looks each one up. The 100 ml bloat bottle too. If she's gasping there's no time for a bottle: vet.</p>
-                <p>Sheep: copper, in every bag. Horses aren't on our labels, not even ones that can dance.</p>
-                <p>Carry the glass. The plank's lying on the lawn, and the uncle's the horse, on his back sits the grandmother with a glass of water, right up to the rim. Giddy-up! He gallops. SPLASH. She's sitting there with wet glasses. That was Monday, says the vet, from old feed to new in one leap. Fill up. Again. This time in small steps, tacatacata. He's red in the face, he's counting under his breath, a tenth, two tenths. In the middle there's a gap in the plank, that's the ship that didn't come. The nephew quickly pushes a piece of board in, that's the ten days in the store. Tacatacata, across it. Between the third step and the ninth the girl's holding something under his nose, on a spoon, for the stomach, he licks it up as he goes. The grandmother's looking straight ahead. Her little finger's out. At the end she gets off, lifts up the glass, against the sun. The water's trembling a bit, that's all. She drinks it. Every horse of the breed goes back to a few stallions, and everybody's got a grandfather who knew one of them. An old rider used to train at night, without a lamp, on the asphalt. The neighbours couldn't sleep, but no one ever complained. When he died they said it was so uneven, the silence.</p>
-                <p>Every day: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After ticks and worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's on the spoon from the third step to the ninth. Is your glass still full?</p>
+                <h2>Feed Changes on Island Farms</h2>
+                <p>The microbes in the rumen are adapted to yesterday's diet. When the grain source changes overnight, acid builds up and animals may stop eating. A livestock feed supplement manufacturer in San Juan's market should first ask how the change will be managed. A transition over two weeks with enough long fibre protects cattle and goats better than any product added after the problem appears.</p>
+                <p>Local by-products can lower feed costs. Fruit pulp, brewery grains and distillery residues contain useful nutrients, but their moisture and composition vary. Accept only fresh material from a known source, analyse it when possible and store it for a short time. Introduce it slowly and discard any part with mould or an unusual smell.</p>
+                <p>After a hurricane, pasture can be covered with leaves, branches and debris. Some damaged trees and ornamental plants are poisonous to livestock. Move animals to a clean area, offer hay and safe water and inspect the fence line before grazing resumes. Your agricultural extension office can help to identify dangerous plants.</p>
+                <p>Yeast, enzymes and herbal products may be considered for the transition period. In the United States each must have an accepted use in feed, so the importer checks the exact strain and plant before purchase. If an item is accepted, use it for the period on the label and stop when intake and dung are normal.</p>
+                <p>Bloat can develop within hours. An animal with a swollen left side, discomfort and laboured breathing needs a veterinarian immediately. Our 100 ml product may be discussed with a professional for mild cases and is no answer to an emergency. Find the cause as well, such as a sudden change, a blocked throat or lush growth.</p>
+                <p>Hair sheep and goats are popular on hill farms, partly because they need little space. They should not automatically share a mineral. Goats tolerate more copper than sheep, and a mixture that suits one species can harm the other. Hoof care, dry resting places and regular eyelid checks are equally important in wet districts.</p>
+                <p>Regular minerals are listed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery products under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and items for milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can ease a planned change, while a feed reserve makes that plan possible.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, goats and sheep</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in San Juan</h2>
-                <p>What was in the last bag, what's in the new one? A livestock feed supplement supplier in San Juan compares the two labels first. Species, weight, head.</p>
-                <p>Shops notice first when a ship's late. A livestock feed supplement could be on the shelf for just those weeks.</p>
-                <p>Live yeast needs cooling, even without power.</p>
-                <p>On the same board:</p>
+                <p>Let a livestock feed supplement supplier in San Juan know which feed is being replaced, what the new ration contains, the animal weights and the number of days available.</p>
+                <p>Shops may prefer small packs for keepers of a few goats. A livestock feed supplement sold this way needs a measuring cup and a dose table by body weight.</p>
+                <p>Close the pack after use, because humid air shortens its useful life.</p>
+                <p>Other products for farm stock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills may ride with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a livestock line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in San Juan</h2>
-                <p>Yeast by strain, enzymes by source, herbs one by one: the importer has them checked under feed law. If you need a livestock feed supplement exporter in San Juan, begin with the yeast.</p>
-                <p>Smoothly on: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Taca? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live cultures, enzymes and plant materials are reviewed one by one. If you need a livestock feed supplement exporter in San Juan, ask for strain names and botanical names in the first exchange.</p>
+                <p>The process continues under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Are you planning a feed change? <a href="../contact-us.php" title="Contact Us">Share the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My usual brand has run out. How do I change?</span>
+                        <span>My usual feed has run out. How do I change?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Stretch the rest and mix the new one in over ten to fourteen days, with more hay.</p>
+                        <p>Mix what is left with the new feed and raise the new share over ten to fourteen days. If nothing is left, begin with hay and small amounts.</p>
                     </div>
                 </div>
 
@@ -279,17 +278,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay and clean water first, small amounts, damaged trees fenced off. Ask the livestock office about poisonous ones.</p>
+                        <p>Offer hay and clean water first, in small amounts. Fence off damaged trees and ask the extension office which plants are poisonous.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it for my horse?</span>
+                        <span>Is it suitable for my horse?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in San Juan should point out that horses aren't on the label.</p>
+                        <p>Only where the label names horses. A livestock feed supplement supplier in San Juan should check the species with you before you buy.</p>
                     </div>
                 </div>
 
@@ -299,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, by dose and days. Contact us as a livestock feed supplement exporter in San Juan.</p>
+                        <p>Pack size can be planned from the daily dose and the number of animals. Contact us as a livestock feed supplement exporter in San Juan with both figures.</p>
                     </div>
                 </div>
             </div>
@@ -314,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My usual brand has run out. How do I change?",
+      "name": "My usual feed has run out. How do I change?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stretch the rest and mix the new one in over ten to fourteen days, with more hay."
+        "text": "Mix what is left with the new feed and raise the new share over ten to fourteen days. If nothing is left, begin with hay and small amounts."
       }
     },
     {
@@ -325,15 +324,15 @@
       "name": "What do I feed after a hurricane?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay and clean water first, small amounts, damaged trees fenced off. Ask the livestock office about poisonous ones."
+        "text": "Offer hay and clean water first, in small amounts. Fence off damaged trees and ask the extension office which plants are poisonous."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it for my horse?",
+      "name": "Is it suitable for my horse?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in San Juan should point out that horses aren't on the label."
+        "text": "Only where the label names horses. A livestock feed supplement supplier in San Juan should check the species with you before you buy."
       }
     },
     {
@@ -341,7 +340,7 @@
       "name": "Do you have packs for a hill farm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, by dose and days. Contact us as a livestock feed supplement exporter in San Juan."
+        "text": "Pack size can be planned from the daily dose and the number of animals. Contact us as a livestock feed supplement exporter in San Juan with both figures."
       }
     }
   ]

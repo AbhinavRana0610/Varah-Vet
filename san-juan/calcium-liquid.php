@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in San Juan | Varah Healthcare";
-  $description = "Calcium liquid from India for San Juan dairies, egg farms, vets, distributors and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for San Juan dairies, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in San Juan,Calcium Liquid supplier in San Juan,Calcium Liquid exporter in San Juan,Third party manufacturing of calcium liquid in San Juan,Private label calcium liquid in San Juan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in San Juan</h1>
-                    <p class="vpro-product-subtitle">The City Wall Is as Thick as a House Is Deep, Two Skins of Stone With Sand Between Them, and Rain Is Its Worst Enemy</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Selected Fresh Cows and for Layers Named on the Label</p>
 
                     <div class="vpro-product-features">
-                        <p>Cannonballs simply got stuck in it. You can walk along the bottom, by the sea, and there's one still in there, rusty, like a raisin. For two hundred and fifty years they were piling it up. Every so often they'd rub the outside with lime, sand and water, so that nothing got in. Then nobody did it for a while, there was no enemy any more. And one night a piece fell on the street. For dairies, egg farms, vets, distributors and importers that need a calcium liquid manufacturer in San Juan, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever is best prevented during the dry period, long before a bottle is opened. Oral calcium can then support individual cows whose age, yield or history puts them at risk. For dairies, egg farms, vets, distributors and importers that need a calcium liquid manufacturer in San Juan, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Not the cannonball, the rain</li>
+                            <li><i class="fas fa-check"></i> Herbal ingredients to be cleared for US feed use first</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Foot of the Wall</h2>
-                    <p class="vpro-science-desc">Put your hand on it.</p>
+                    <h2 class="vpro-science-title">Risk Factors Before Calving</h2>
+                    <p class="vpro-science-desc">Look for them three weeks ahead.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Stone Skins</h3>
-                                <p>Bone. Thick, and slow to build.</p>
+                                <h3>High Potassium</h3>
+                                <p>Heavily fertilised or manured grass can upset the mineral balance.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Plaster</h3>
-                                <p>Daily upkeep. It is easily forgotten.</p>
+                                <h3>Heat Stress</h3>
+                                <p>Dry cows without shade eat less just when they need steady intake.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Trowelful</h3>
-                                <p>A dose, where a piece is coming loose.</p>
+                                <h3>Age and History</h3>
+                                <p>Cows from the third calving onward need closer attention.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tap,<br>Plaster, Patch</h2>
+      <h2>Dry Period,<br>Calving, Follow-Up</h2>
       <p>
-        Before the rain.
+        Prevention takes more time than treatment.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tap</h3>
+        <h3>Step 1: Dry Period</h3>
         <p>
-          Find out which cows sound hollow.
+          Control potassium, magnesium, intake and body condition.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Plaster</h3>
+        <h3>Step 2: Calving</h3>
         <p>
-          Keep the dry-cow plan going.
+          Observe the cow and decide whether she belongs to the risk group.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Patch</h3>
+        <h3>Step 3: Follow-Up</h3>
         <p>
-          Dose only the marked spots.
+          Check appetite, standing and milk over the next two days.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Did You Last Plaster?</h2>
-                <p>Everyone's afraid of the big bang, a cow that's down on Christmas Eve. A calcium liquid manufacturer in San Juan's market asks about the rain: weeks of tropical grass with lots of potassium, dry cows forgotten behind the shed in the sun, no shade, no one looking. That washes it out from inside.</p>
-                <p>Plaster, for the last three weeks: grass away, hay, a ration with little potassium, magnesium, acidic salts as the nutritionist's worked them out, urine pH. Shade and a fan for the dry cows as well, they're usually the last to get one.</p>
-                <p>Then patches for those on the vet's list: from the third calving, high yield, down before. By mouth, standing, swallowing, at calving and once more later, following the label. If she's down it goes in the vein, through the vet.</p>
-                <p>Beef cows in the hills: seldom.</p>
-                <p>Hens: complete feed, coarse limestone in the afternoon, D3, cool water, air. After a storm or in a hot week some days of liquid, if hens are named.</p>
-                <p>Calcium Gold's got 6000 mg calcium per 100 ml, Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari, Jivanti. Those last two are the question in the United States: whether they may be used in feed has to be cleared before anything else.</p>
-                <p>Plaster it. The garden wall's as high as the uncle, and he's in front of it with a saucepan on his head, waiting for cannonballs. The nephew's throwing tennis balls. Boing. Boing. They don't do anything to it! It's holding! He beats his chest. It's drizzling a bit. The grandmother has got her ear against the stone. Tock, tock, tock, tuck. Here. What's there? There's nothing in there any more, she says, it's been trickling out for weeks, look, at the bottom, sand. That's number 14, says the vet, third row, she's due on Thursday. A bucket: lime, sand, water, that's straw and shade and magnesium, and the girl's putting it on in thin layers, all along, for each and every dry one, every day a bit. It's boring. The uncle would've preferred cannonballs. And for the tuck there's a trowelful extra, on Thursday, and another on Friday. Then it's raining properly. They're standing behind it with a torch. Dry. On top of the old wall there are little houses painted in all colours, and a cemetery, right over the sea. A mason works on the plaster there all year. When he's come round to the far end he starts again at the beginning. A visitor asked him when he'd be done. He looked out at the clouds. I'll ask, he said.</p>
-                <p>Plaster comes from <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens from <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a trowelful on Thursday. Tock or tuck?</p>
+                <h2>Prevention and Safe Use of Oral Calcium</h2>
+                <p>A cow does not need calcium simply because she has calved. A calcium liquid manufacturer in San Juan's market should recommend a risk list prepared with the veterinarian. First-calf heifers seldom belong on it. Older Holsteins with high production, overweight cows and those with earlier milk fever often do. Selecting animals saves labour and avoids unnecessary handling on a busy day.</p>
+                <p>Tropical grass can hold a great deal of potassium, especially on land that receives dairy manure. For close-up cows, the nutritionist may choose other forage and adjust magnesium. Some herds use acidifying diets, which require accurate mixing and urine pH checks. Rich mineral supplements should not be continued without review in this period.</p>
+                <p>Dry cows also need cooling. Heat stress before calving can lower milk in the next lactation and affects the unborn calf. Shade, fans and space at the trough are useful for this group, although it brings in no milk at the time. Steady feed intake reduces the danger of several metabolic problems together.</p>
+                <p>Before giving any liquid, make sure that the cow is standing, alert and swallowing normally. Keep the head in a natural position and allow time between mouthfuls. The label determines the amount and the interval. If the cow coughs or struggles, stop and reassess her instead of pushing the bottle deeper.</p>
+                <p>A cow that cannot rise, has cold ears or appears sleepy should receive nothing by mouth. Call the veterinarian. While waiting, prop her on her breastbone with bales, turn her away from slopes and keep other cattle back. Treatment into a vein needs professional judgement, because calcium given too fast may stop the heart.</p>
+                <p>In 100 ml, Calcium Gold provides 6000 mg calcium and Calcium Xtrapower 3000 mg. The other listed components are vitamin D3, B12, phosphorus, Shatavari and Jivanti. The two plants must not be assumed to be acceptable in US animal feed. If the review does not support them, the product cannot be marketed there in its present form.</p>
+                <p>Egg farms should first check limestone, vitamin D3, heat and hen age, as described under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. For cows read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calcium liquid has a narrow purpose, and good dry cow care reduces the number of animals that need it.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in San Juan</h2>
-                <p>Where do your dry cows stand, and in whose shade? A calcium liquid supplier in San Juan knocks there first. For hens weeks, grit, heat.</p>
-                <p>Vets want single bottles in the truck. Calcium liquid in canisters is for egg farms with a dosing pump.</p>
-                <p>Cool, dark, above flood level.</p>
-                <p>Along the same wall:</p>
+                <p>A calcium liquid supplier in San Juan should hear how many cows calve each month, how many milk fever cases occurred last year and which dry cow ration is fed.</p>
+                <p>Veterinary distributors may need both strengths for comparison. Calcium liquid in smaller bottles suits individual cows, while larger canisters fit farms with trained staff and regular use.</p>
+                <p>Store the containers upright in a cool, shaded room.</p>
+                <p>Pages for herd and flock planning:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Distributors can plaster on <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Distributors may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own bottle label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in San Juan</h2>
-                <p>The two plants, feed or drug, words in two languages: importer and adviser. If you need a calcium liquid exporter in San Juan, let the plants be looked at before you count bottles.</p>
-                <p>Along the sea: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Boing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids need tight closures, inner cartons and protection from heat in transit. If you want a calcium liquid exporter in San Juan, obtain the ingredient decision before asking for packed samples.</p>
+                <p>Packing and papers are described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Would you like the composition for review? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

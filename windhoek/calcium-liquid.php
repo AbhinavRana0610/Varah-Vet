@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Windhoek | Varah Healthcare";
-  $description = "Calcium liquid from India for Windhoek dairy farms, egg farms, vets, feed shops and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Windhoek dairy farms, egg farms, vets, feed shops and importers by Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Windhoek,Calcium Liquid supplier in Windhoek,Calcium Liquid exporter in Windhoek,Third party manufacturing of calcium liquid in Windhoek,Private label calcium liquid in Windhoek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Windhoek</h1>
-                    <p class="vpro-product-subtitle">The Rivers Here Are Sand All Year Round, Then Somebody Rings Up and Shouts It's Coming, and the Whole Town Drives to the Bridge With Folding Chairs to See the Water Arrive</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Dairy and Layer Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>First you hear it. Then there's foam, branches, a football, a brown tongue pushing itself along over dry sand, no faster than a person walking. Children run in front of it. Grandfather's got his hat off. Tomorrow or the day after it'll be over, and there'll be sand again. Nobody waits on the bridge in July. For dairy farms, egg farms, vets, feed shops and importers that need a calcium liquid manufacturer in Windhoek, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Most range cows in Namibia feed only their own calves and rarely need a liquid calcium product. Dairy cows with high yields are different, especially during the first days after calving. For dairy farms, egg farms, vets, feed shops and importers that need a calcium liquid manufacturer in Windhoek, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dairy cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> It's coming! For a day or two</li>
+                            <li><i class="fas fa-check"></i> For short, planned use according to the label</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bridge With a Folding Chair</h2>
-                    <p class="vpro-science-desc">Do you hear it?</p>
+                    <h2 class="vpro-science-title">Dairy Cows, Range Cows and Hens</h2>
+                    <p class="vpro-science-desc">Their calcium needs are not the same.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Sand</h3>
-                                <p>Most of the year. Nobody needs a bottle.</p>
+                                <h3>Dairy Cow</h3>
+                                <p>The risk of milk fever rises around calving, mainly from the third lactation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Brown Tongue</h3>
-                                <p>Milk's coming in. Calcium's running out.</p>
+                                <h3>Range Cow</h3>
+                                <p>Bone chewing more often points to phosphorus than to calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Phone Call</h3>
-                                <p>Your list of due dates. It warns you.</p>
+                                <h3>Laying Hen</h3>
+                                <p>Daily shell production requires a steady calcium supply in the ration.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ring,<br>Run, Fold Up</h2>
+      <h2>Be Ready<br>for Calving</h2>
       <p>
-        Hat off.
+        A calendar is the most useful tool.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ring</h3>
+        <h3>Step 1: Record</h3>
         <p>
-          Let everybody know when she's close.
+          Write due dates, lactation number and earlier problems.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Run</h3>
+        <h3>Step 2: Watch</h3>
         <p>
-          Be there as she calves, with one dose.
+          Check cows closely from calving through the next two days.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fold Up</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          After two days put the chair away.
+          Offer oral support only when the cow and the plan are suitable.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Coming Yet?</h2>
-                <p>For range cattle the river hardly ever comes: a cow with her calf in the bush gives five, six litres, and milk fever's rare there. What she lacks is phosphorus, and for that this bottle's the wrong one. A calcium liquid manufacturer in Windhoek's market says that first.</p>
-                <p>On dairy farms with thirty litres it's different. From the third calf, after a dry period on lucerne, overweight, been down before: that's where you put your chair. After calving, if she's standing and swallowing, a dose. The next one as it says on the label. Then it's sand again.</p>
-                <p>If one's lying there, neck to one side, cold in the heat: a vet, a drip, slowly, shade over her. Nothing by mouth.</p>
-                <p>Upstream, three weeks earlier: no lucerne, but grass hay, magnesium, perhaps acid salts with the vet.</p>
-                <p>Hens: coarse lime or shell each afternoon. In heat the liquid on certain days by the label.</p>
-                <p>6000 mg in 100 ml, that's Calcium Gold. 3000 mg, that's Calcium Xtrapower. With D3, B12, phosphorus, Shatavari and Jivanti, both plants to be named in the registration.</p>
-                <p>It's coming! shouts the uncle. He's been sitting on the plank across the ditch since Easter, with a folding chair, a hat, eleven sandwiches a day. Sand. The cow, that's the aunt in a black and white sheet, isn't due till August. And that one over there, that's the nephew in a red-brown one, is a range cow, he's got his calf running beside him, he's chewing thorns. Him too! calls the uncle, with a bottle. He doesn't need it, says the grandmother, he's licking bones, that's something else, there's another sack for that. She sends the uncle home. The girl's got a calendar next to the phone. In August, at half past two at night, it rings. It's coming, she whispers. Everyone runs. First there's foam. Then feet. The aunt's up, she's swallowing, says the vet, now, once, up to the line. This afternoon again. By the next day it's quiet, the calf's asleep in the sand. The uncle's just got there with his chair. A boy had grown up in a town like that and had gone to sea, he'd seen every ocean. In the harbour in Rotterdam he got a message, just one word, from his mother: coming. He rang at once. She was standing on the bridge and holding the phone over the railing. All he could hear was hissing. Around him there was water everywhere, up to the horizon. He put a finger in his other ear.</p>
-                <p>In the sand months: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's for the day it comes. Is the phone by the calendar?</p>
+                <h2>Correct Use of Liquid Calcium</h2>
+                <p>A product should be matched to the farm before its price is discussed. A calcium liquid manufacturer in Windhoek's market can be of real help to dairies and some egg farms, but most cattle ranchers have other priorities. When range cattle chew bones, phosphorus status and botulism vaccination should be examined. Pouring calcium into those animals does not address the usual cause.</p>
+                <p>High-yielding cows use large quantities of calcium for colostrum. Their bones contain a reserve, but releasing it takes time. Cows in later lactations, fat cows and those with past milk fever are more likely to struggle. The veterinarian can mark them on a list several weeks before calving.</p>
+                <p>Feed during the dry period influences this process. Irrigated lucerne is rich in calcium and potassium and should not dominate the diet just before calving. Suitable grass hay and enough magnesium are helpful. Anionic salts are effective in some herds, but they require a calculated ration, good intake and urine testing.</p>
+                <p>When oral support is advised, the cow must be standing and able to swallow. Give the measured dose slowly without pulling her head high. Note the time and follow the label before repeating it. Continue checking temperature, appetite and udder, because weakness after calving also has other causes. If she does not improve, ask the veterinarian to examine her instead of giving more bottles.</p>
+                <p>A cow lying down with a bent neck and cool ears needs a veterinarian without delay. Keep her chest upright, provide shade or warmth and do not drench her. Intravenous calcium is a medical procedure. Remote farms need an emergency agreement with a clinic before the calving season, along with a working telephone number at the shed.</p>
+                <p>Layers obtain most of their calcium from the ration, with coarse limestone or shell grit adding a slow supply. Give it later in the day and keep drinking water cool. Calcium Gold contains 6000 mg per 100 ml and Calcium Xtrapower 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are included in both.</p>
+                <p>For the daily diet, compare <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid should stay in the store until there is a suitable animal, a clear reason and a correct label dose.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Windhoek</h2>
-                <p>Dairy or range? A calcium liquid supplier in Windhoek asks that first and sometimes goes home again afterwards. Lactation, litres, dry-cow feed.</p>
-                <p>Shops in cattle country will sell little of it. Calcium liquid belongs near the dairies and egg farms.</p>
-                <p>In the shade, shut, upright.</p>
-                <p>On the same bridge:</p>
+                <p>Start the enquiry with dairy or poultry. A calcium liquid supplier in Windhoek also needs milk yield, lactation number and dry cow feed, or hen age, laying rate and shell problems.</p>
+                <p>Feed shops in beef areas may need very little stock. Calcium liquid is more relevant near dairies and commercial egg farms with regular demand.</p>
+                <p>Store containers upright and shaded, with the oldest expiry date at the front.</p>
+                <p>Products for dairy, poultry and mineral needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Clinics might ring up with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Clinics can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a private bottle label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Windhoek</h2>
-                <p>It's mostly weight you're paying for, bottles aren't cheap by lorry. If you need a calcium liquid exporter in Windhoek, compare 500 ml with 5 litres per dose including freight.</p>
-                <p>With a football: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Hear it? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Freight can form a large part of the cost of liquids. Compare bottle sizes on a delivered cost per dose, and ask a calcium liquid exporter in Windhoek for carton weight, pallet plan and cap testing.</p>
+                <p>Further planning advice is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For a comparison of both strengths, <a href="../contact-us.php" title="Contact Us">request details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -281,31 +280,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My cow chews bones. Is that calcium?</span>
+                        <span>My cow chews bones. Does she need calcium?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly phosphorus. Remove the bones because of botulism, and ask about a lick.</p>
+                        <p>A lack of phosphorus is more likely. Remove the bones because of the botulism risk, and ask an adviser about a suitable lick.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>She's down and cold. What now?</span>
+                        <span>What if a cow is down and cold after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Vet, shade, prop her up on her chest. A calcium liquid supplier in Windhoek mustn't recommend drenching.</p>
+                        <p>Call a veterinarian, provide shelter and support her on her chest. A calcium liquid supplier in Windhoek must not recommend drenching her.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Windhoek.</p>
+                        <p>Packs range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Windhoek for details.</p>
                     </div>
                 </div>
             </div>
@@ -328,26 +327,26 @@
     },
     {
       "@type": "Question",
-      "name": "My cow chews bones. Is that calcium?",
+      "name": "My cow chews bones. Does she need calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly phosphorus. Remove the bones because of botulism, and ask about a lick."
+        "text": "A lack of phosphorus is more likely. Remove the bones because of the botulism risk, and ask an adviser about a suitable lick."
       }
     },
     {
       "@type": "Question",
-      "name": "She's down and cold. What now?",
+      "name": "What if a cow is down and cold after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Vet, shade, prop her up on her chest. A calcium liquid supplier in Windhoek mustn't recommend drenching."
+        "text": "Call a veterinarian, provide shelter and support her on her chest. A calcium liquid supplier in Windhoek must not recommend drenching her."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Windhoek."
+        "text": "Packs range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Windhoek for details."
       }
     }
   ]

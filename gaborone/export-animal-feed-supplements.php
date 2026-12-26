@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Gaborone</h1>
-                    <p class="vpro-product-subtitle">A Railway Line, a Tarred Road, and No Sea in Sight</p>
+                    <p class="vpro-product-subtitle">Sea Freight, Overland Transit and Border Papers for a Landlocked Market</p>
 
                     <div class="vpro-product-features">
-                        <p>The nearest harbour lies in another country, whichever way you look. So everything that comes here has crossed at least one more border, and has seen giraffes. For companies that need an export animal feed manufacturer in Gaborone, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Botswana has no seaport, so goods from India travel by ship to a neighbouring country and then continue by road or rail. The papers have to stay correct through every stage. For companies that need an export animal feed manufacturer in Gaborone, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For registered importers, feed firms and cooperatives</li>
                             <li><i class="fas fa-check"></i> By sea and then overland, as the forwarder advises</li>
                             <li><i class="fas fa-check"></i> Two borders, one set of papers that agree</li>
-                            <li><i class="fas fa-check"></i> Packs for heat, corrugations and long waits</li>
+                            <li><i class="fas fa-check"></i> Packs prepared for heat, long roads and waiting time</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">A Country Without a Coast</h2>
-                    <p class="vpro-science-desc">Bring a flask.</p>
+                    <h2 class="vpro-science-title">The Route From Factory to Depot</h2>
+                    <p class="vpro-science-desc">Each stage has a different responsible party.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Ship</h3>
-                                <p>As far as the neighbour's port.</p>
+                                <h3>Sea Leg</h3>
+                                <p>Goods leave India for the port chosen by the buyer's forwarder.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Transit</h3>
-                                <p>Sealed, listed, unbroken.</p>
+                                <h3>Transit Leg</h3>
+                                <p>The load crosses a neighbouring country under customs control.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gate</h3>
-                                <p>Here the importer takes over.</p>
+                                <h3>Entry</h3>
+                                <p>The importer clears the goods at the Botswana border and moves them to the depot.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Plan,<br>Seal, Follow</h2>
+      <h2>Prepare, Pack<br>and Track</h2>
       <p>
-        Watch for kudu at dusk.
+        Agree on the details before production.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Plan</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Port, border post, driver, depot.
+          Confirm permit, formula, label, port and border post.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Seal</h3>
+        <h3>Step 2: Pack</h3>
         <p>
-          Number noted and photographed.
+          Use full pallet layers, strong film and a recorded seal number.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Follow</h3>
+        <h3>Step 3: Track</h3>
         <p>
-          A call at every stop.
+          Ask the forwarder for an update at each handover.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>One More Border Than You Think</h2>
-                <p>With an inland country the sea freight's the simple part. An export animal feed manufacturer in Gaborone's trade network has to plan for transit too: the neighbour's customs, a bond, the lorry or the train, the border, the time of day when the post closes. A forwarder who does this route weekly is worth more than a cheap quotation.</p>
-                <p>First the importer clears the matter at home: import permit, product registration, animal-origin ingredients, any conditions because of disease control, label. In a beef-exporting country, feed is looked at closely, and rightly. We'll provide composition and specifications for that, and wait for the written answer.</p>
-                <p>All documents should show the same consignee, the same product name, the same weights and the same seal number. On a transit route each mismatch is found twice.</p>
-                <p>Corrugated roads shake a pallet until the bottom cartons are dust. Strong boxes, edge protectors, tight film, no half-empty layers.</p>
-                <p>Fix the shelf life so there's enough left even if the lorry has to stand for ten days.</p>
-                <p>Drive the route on the kitchen floor. With masking tape you mark the coast, two borders and the depot, and a toy lorry's loaded with sugar cubes, twelve, each marked with a batch number. There's a seal too, a hair grip through the tailgate. One's the driver, one's customs at the port, one's the border, one's the kudu. Off you go. At the port there's a check: how many cubes, what number's on the grip? Good. Then a long stretch, shake the lorry, because that's what the road does. At dusk the kudu jumps out from behind the table leg. Whoever's still driving now has lost, you stop for the night. Where, by the way, and who's got the phone number? Nobody? Write it down. At the border the post closed an hour ago. So wait until morning, with a load that's standing in the sun, put a lamp over it. Then the papers: on one of them it says eleven cubes. Which of you ate one? Back to the start. By the third drive you've got a list on the fridge: opening hours, telephone numbers, two drivers, seal photographed, no travelling in the dark. When the lorry's reached the depot, someone opens the grip, reads out the number and counts twelve. Now you can have them in your tea. The kudu gets two.</p>
-                <p>Feed firms generally begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, ranch suppliers with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, poultry firms with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Send one export animal feed product down the masking tape first. It's getting dark. Stop!</p>
+                <h2>Planning a Shipment to an Inland Market</h2>
+                <p>Ocean freight is only part of the cost of supplying an inland country. An export animal feed manufacturer in Gaborone's trade network also has to prepare goods for transit formalities, transfer to a truck or train and one more border. Importers should ask forwarders for a price that covers the whole route, including transit security, port storage and waiting time.</p>
+                <p>Permission comes before production. The importer checks whether each product needs registration or a permit, whether ingredients of animal origin are accepted and what the label must show. Because beef exports matter to Botswana, feed products may receive careful attention. We provide the composition and specifications needed for this review and wait for written confirmation.</p>
+                <p>Documents must agree with one another. The consignee, product name, batch number, number of packs, net weight and seal number should be the same on the invoice, packing list and transport papers. A small difference may be questioned in the transit country and then again at the Botswana border. One person on each side should compare the final set.</p>
+                <p>Long road stages are hard on cartons. Vibration can crush the lowest layer and loosen caps. Full pallet layers, corner protection, tight wrapping and no overhang reduce the damage. Liquids need leak-tested closures and should stay upright. Photographs taken at loading are helpful if a claim has to be made later.</p>
+                <p>Shelf life has to cover the voyage, transit, clearance, storage and the time a farmer needs to use the pack. The buyer should state the minimum remaining life required on arrival. Products meant for the dry season should be ordered well ahead, since no supplier can control port congestion or border delays.</p>
+                <p>Responsibility should be written into the order. The agreed delivery term shows who books freight, who insures the goods and where risk passes to the buyer. Permits, transit, duty, storage and sale in Botswana belong to the importer. We do not promise clearance or a fixed arrival date.</p>
+                <p>New importers often begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while ranch suppliers look at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and poultry firms at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Taking one export animal feed product through permits, transit and clearance shows how the route works before the range is widened.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Gaborone</h2>
-                <p>An export animal feed supplier in Gaborone's trade network asks for importer, permit status, product, volume, port of entry, transit agent, border post and depot.</p>
-                <p>Write next to each stage who's liable. Export animal feed standing at a border with no owner costs money by the hour.</p>
-                <p>Bring forward the order if the dry season's what it's meant for.</p>
-                <p>For the first lorry:</p>
+                <p>The details that an export animal feed supplier in Gaborone's trade network needs are the importer's name, permit status, product, quantity, pack size, port, border post and depot address.</p>
+                <p>Write the name of the responsible company beside each stage of the route. Export animal feed that waits at a border without a clear contact can quickly collect storage charges.</p>
+                <p>Artwork should be printed only after the importer approves the final wording.</p>
+                <p>Products often considered for a first order:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy herds.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and shops.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>With your own name on the tailgate: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Goods can also be packed under your name through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Gaborone</h2>
-                <p>We're contacted from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Gaborone, we supply goods, tests and batch data, while permit, transit, customs, duties, storage and sale are in the importer's hands.</p>
-                <p>There's no promised arrival date. Ask the kudu.</p>
-                <p>What's on your fridge? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Gaborone's trade network, we prepare the agreed goods, batch analysis, invoice and packing list for dispatch.</p>
+                <p>Your forwarder remains the best source for current routes and border hours.</p>
+                <p>To start a shipment review, <a href="../contact-us.php" title="Contact Us">send us the route and product</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Full layers, strong film, edge protection and no overhang. Contact us as an export animal feed exporter in Gaborone for pallet plans.</p>
+                        <p>Use full layers, strong film, edge protection and no overhang. Contact us as an export animal feed exporter in Gaborone's trade network to agree on a pallet plan.</p>
                     </div>
                 </div>
             </div>
@@ -340,7 +340,7 @@
       "name": "How do we avoid damaged cartons?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Full layers, strong film, edge protection and no overhang. Contact us as an export animal feed exporter in Gaborone for pallet plans."
+        "text": "Use full layers, strong film, edge protection and no overhang. Contact us as an export animal feed exporter in Gaborone's trade network to agree on a pallet plan."
       }
     }
   ]

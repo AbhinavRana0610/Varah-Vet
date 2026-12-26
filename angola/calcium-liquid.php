@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Angola | Varah Healthcare";
-  $description = "Calcium liquid from India for Angola dairy farms, egg farms, vets, dealers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Angola dairy farms, egg farms, vets, dealers and importers by Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Angola,Calcium Liquid supplier in Angola,Calcium Liquid exporter in Angola,Third party manufacturing of calcium liquid in Angola,Private label calcium liquid in Angola";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Angola</h1>
-                    <p class="vpro-product-subtitle">The Flower of the Giant Fat Tree Opens in the Evening, You Can Watch It Happen, White, as Big as a Plate, a Bat Comes, and by Morning It's Brown and Lying on the Ground</p>
+                    <p class="vpro-product-subtitle">Targeted Calcium Support for High-Yielding Cows and Commercial Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>A thousand years old, that tree, and it's got one night. Towards six the bud gives a jerk. Another one. Then the petals roll back like sleeves. The smell isn't nice, the bat likes it. Children sit underneath and wait with their mouths open. Who comes at breakfast can only pick up brown rags. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Angola, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Traditional cattle that produce milk only for a calf seldom need a liquid calcium product at calving. Higher-yielding dairy cows and laying hens have much greater daily demands. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Angola, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> One evening</li>
+                            <li><i class="fas fa-check"></i> Clear selection by species, risk and label</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Fat Tree Towards Six</h2>
-                    <p class="vpro-science-desc">It jerked!</p>
+                    <h2 class="vpro-science-title">Calcium Need by Farm Type</h2>
+                    <p class="vpro-science-desc">Decide where the product belongs before ordering.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bud</h3>
-                                <p>The last three weeks. Don't pull at it.</p>
+                                <h3>Grazing Herds</h3>
+                                <p>Phosphorus, protein and water are usually more relevant.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The White Plate</h3>
-                                <p>Calved, up, swallowing. That's the night.</p>
+                                <h3>Specialised Dairies</h3>
+                                <p>Older and high-yielding cows can be at risk around calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Brown Rag</h3>
-                                <p>She's down. Then a vet, not a bottle.</p>
+                                <h3>Egg Farms</h3>
+                                <p>Shell quality depends on ration, hen age, heat and particle size.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sit,<br>Watch, Give</h2>
+      <h2>Prepare a Safe<br>Calving Routine</h2>
       <p>
-        With your mouth open.
+        Staff should practise it in advance.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sit</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Be there in good time for those at risk.
+          List cows at risk and check the dry cow ration.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Watch</h3>
+        <h3>Step 2: Assess</h3>
         <p>
-          Wait for calf and cow to be on their feet.
+          Look for standing, normal swallowing, appetite and warm ears.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Give</h3>
+        <h3>Step 3: Act</h3>
         <p>
-          One dose, slowly, the next by the label.
+          Give the labelled dose or call the veterinarian, as the case requires.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Evening Yet?</h2>
-                <p>Who pulls at a bud gets no flower. A calcium liquid manufacturer in Angola's market says that about the weeks before calving: no bottle, no legume hay in heaps, no lime in the feed. Grass, some magnesium, shade. Her body's rolling its sleeves up by itself.</p>
-                <p>For most cows there it does. A Nguni, a Barotse, a ranch cow with a bit of milk for her calf don't get milk fever. Where dairy cows from abroad stand on the plateau, eighteen litres, fourth calf, there a vet may say, that one, sit with her. When she's calved and standing there's one dose, another by the label, that's the night over.</p>
-                <p>When she's lying flat with cold ears in the morning it isn't one any longer. Nothing by mouth, she'd get it in her lungs. A vet, a drip, prop her up, shade over her.</p>
-                <p>Hens flower every night. Crushed shell from the coast, coarse, washed of its salt, or limestone from four in the afternoon. The liquid in the hot months with cracked eggs, for days, if hens are on the label.</p>
-                <p>In Calcium Gold there are 6000 mg per 100 ml, in Calcium Xtrapower 3000 mg, with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>It jerked! whispers the girl. No, that was the uncle. He's sitting up in the tree, he's got no patience, he's got a can opener. He's opened eleven buds by hand, they're hanging there like wet handkerchiefs. The cow, that's the aunt in a black and white sheet, is standing below, he's got a bottle for her too, there's still a fortnight to go. Down with you, says the grandmother. She's brought a blanket. They sit down. The aunt's chewing grass. Nothing happens, for twelve evenings. The uncle's learned the names of eleven stars. On the thirteenth there's a jerk, that's to say, a swish, a sneeze. Something small and wet's trying out its legs. The aunt turns round. Now, says the vet. One bottle, up to the line, slowly. Above them something white's opening, nobody'd been looking. At breakfast there's the second dose. A couple had sat under that tree on their first evening, long ago, they were eighteen and they'd missed the flower because they were talking. They came back each year and there was always something. A child was crying. It rained. In the fiftieth year they sat there, wrapped up warmly, and it opened, quite slowly, the whole of it. She'd nodded off on his shoulder. He didn't wake her. He told her about it at breakfast. You're making that up, she said.</p>
-                <p>In the bud weeks: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's for one night. Who's sitting with her?</p>
+                <h2>Using Calcium at the Right Time</h2>
+                <p>A calcium product should not be given just because a cow has calved. The first task for a calcium liquid manufacturer in Angola's market is to separate low-risk grazing cattle from specialised dairy cows. A cow in her third or later lactation with high colostrum output may benefit from planned oral support. A beef cow with one calf normally does not.</p>
+                <p>During the last weeks before calving, a very high calcium or potassium intake can interfere with the cow's natural adjustment. Large servings of legume hay may therefore be unsuitable. Balanced dry cow feed, magnesium and good body condition offer better prevention. The veterinarian or nutritionist should review minerals given at this stage.</p>
+                <p>Oral liquid is only for a cow that is awake, standing and able to swallow without difficulty. Hold the head in a natural position and allow pauses. Follow the product label for dose and interval, and write down the time. Check her appetite and movement again after a few hours. Do not mix the liquid with medicines or other drenches unless the veterinarian has approved it.</p>
+                <p>If the cow is flat, cold or confused, stop and call for emergency help. Keep her on her chest and protect her from sun and rain. Never pour liquid into her mouth. A veterinarian can distinguish milk fever from injury, infection, toxaemia or other causes that also make a fresh cow weak.</p>
+                <p>Egg farms need a separate calculation. Clean, coarse shell grit or limestone may be offered later in the day for shell formation. Marine shells should be washed and free of excess salt. High shed temperature, old hens, infection and poor vitamin D supply can weaken shells even when calcium intake is sufficient. Compare cracked eggs by house and hen age before changing the ration, because a problem in one house may come from its equipment.</p>
+                <p>Calcium Gold supplies 6000 mg calcium in 100 ml, while Calcium Xtrapower supplies 3000 mg. The common ingredients include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer checks the label for permitted species, herbal ingredients and claims before the products enter the market.</p>
+                <p>Combine this advice with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> according to the farm. Calcium liquid is best treated as a short, targeted support beside a well-planned daily ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Angola</h2>
-                <p>Breed, litres, which calf: a calcium liquid supplier in Angola looks to see whether there's a flower at all. For hens age, shell, heat.</p>
-                <p>Egg farms will be the bigger buyers. Calcium liquid for dairy cows would better go through the vets on the plateau.</p>
-                <p>Shaded, shut, upright.</p>
-                <p>Under the same tree:</p>
+                <p>Say whether you serve dairies or egg farms. A calcium liquid supplier in Angola can then ask for lactation and milk yield, or for bird age, feed intake and percentage of cracked eggs.</p>
+                <p>Dealers near dairy areas may prefer handy bottles, while poultry farms often consider larger containers. Calcium liquid should be ordered in sizes that will be used within the period stated after opening.</p>
+                <p>Store closed containers upright and out of the sun.</p>
+                <p>Products for calving, laying and daily minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Dealers might let <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a> open.</p>
+                <p>Dealers can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with a Portuguese brand label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Angola</h2>
-                <p>Liquids are heavy, and freight's charged by weight or space, whichever's more. If you need a calcium liquid exporter in Angola, a mixed load with light powders works out better.</p>
-                <p>By moonlight: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>A jerk? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids add weight and need more protection than powders. A calcium liquid exporter in Angola can compare bottle sizes and carton plans once you provide the target species, port and approximate annual volume.</p>
+                <p>General shipping steps are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For product strengths, <a href="../contact-us.php" title="Contact Us">request the calcium details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As a rule no. They've got little milk. Phosphorus in the daily mineral is more important.</p>
+                        <p>Usually not, because they produce little milk. Phosphorus in the daily mineral is generally more important.</p>
                     </div>
                 </div>
 
@@ -290,21 +290,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My cow's down since last night. What do I give?</span>
+                        <span>My cow has been down since last night. What do I give?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Nothing by mouth. A calcium liquid supplier in Angola should tell you to call a vet straight away.</p>
+                        <p>Nothing by mouth. A calcium liquid supplier in Angola should tell you to call a veterinarian immediately.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which sizes are there?</span>
+                        <span>Which sizes are available?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Angola.</p>
+                        <p>Packs range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Angola for details.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Do ranch cattle need calcium at calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As a rule no. They've got little milk. Phosphorus in the daily mineral is more important."
+        "text": "Usually not, because they produce little milk. Phosphorus in the daily mineral is generally more important."
       }
     },
     {
@@ -335,18 +335,18 @@
     },
     {
       "@type": "Question",
-      "name": "My cow's down since last night. What do I give?",
+      "name": "My cow has been down since last night. What do I give?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nothing by mouth. A calcium liquid supplier in Angola should tell you to call a vet straight away."
+        "text": "Nothing by mouth. A calcium liquid supplier in Angola should tell you to call a veterinarian immediately."
       }
     },
     {
       "@type": "Question",
-      "name": "Which sizes are there?",
+      "name": "Which sizes are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Angola."
+        "text": "Packs range from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Angola for details."
       }
     }
   ]

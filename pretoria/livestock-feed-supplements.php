@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Pretoria | Varah";
-  $description = "Livestock feed supplement range from India for Pretoria feedlots, beef, sheep and goat farmers, co-ops, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Pretoria feedlots, beef, sheep and goat farms, co-ops and importers by Varah Healthcare: rumen and stress.";
   $keyword = "Livestock Feed Supplements manufacturer in Pretoria,Livestock Feed Supplements supplier in Pretoria,Livestock Feed Supplements exporter in Pretoria,Third party manufacturing of livestock feed supplements in Pretoria,Private label livestock feed supplements in Pretoria";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Pretoria</h1>
-                    <p class="vpro-product-subtitle">Every Hide Has a Name Here: the Eggs of the Lark, the Stones in the River, the Woman Who Crosses Over</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Feedlots, Veld and Village Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>White with fine brown speckles, that's the lark's nest. Black with light patches along its flank, that's the gaps between the branches against the sky. The old herdsman doesn't count his cattle in the evening. He recites them. If one's missing he can hear it, since the verse limps. There are hundreds of names, and he knows who was whose daughter. For feedlots, beef, sheep and goat farmers, co-ops, vets and importers that need a livestock feed supplement manufacturer in Pretoria, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Weaners arriving at a feedlot, cows on winter sourveld and goats kept near a village face different feeding risks. A useful supplement plan recognises those differences and starts with roughage and water. For feedlots, beef, sheep and goat farmers, co-ops, vets and importers that need a livestock feed supplement manufacturer in Pretoria, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feedlots, veld herds, village cattle, sheep and goats</li>
                             <li><i class="fas fa-check"></i> For veld grass, stover, hay, maize, molasses and oilcake</li>
                             <li><i class="fas fa-check"></i> For weaning, arrival, dry winter, first rain and long hauls</li>
-                            <li><i class="fas fa-check"></i> Know them so well that the verse limps</li>
+                            <li><i class="fas fa-check"></i> Label directions for species, amount and duration</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Kraal Gate</h2>
-                    <p class="vpro-science-desc">Recite them.</p>
+                    <h2 class="vpro-science-title">Critical Weeks in the Livestock Year</h2>
+                    <p class="vpro-science-desc">Extra observation is worthwhile at these times.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Name</h3>
-                                <p>One animal, seen as itself.</p>
+                                <h3>Feedlot Arrival</h3>
+                                <p>Respiratory disease and poor intake are common after transport.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Verse</h3>
-                                <p>The herd in its normal order.</p>
+                                <h3>Late Winter</h3>
+                                <p>Dry grass lacks protein, and pregnant cows can lose condition quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Limp</h3>
-                                <p>The gap. Who is not eating?</p>
+                                <h3>First Rains</h3>
+                                <p>Green shoots, bloat and poisonous plants create new dangers.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Name,<br>Recite, Miss</h2>
+      <h2>Daily Checks<br>at the Trough</h2>
       <p>
-        At sunset.
+        Early signs are easy to miss in a large group.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Name</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Learn each animal's usual ways.
+          Make sure every animal comes to feed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Recite</h3>
+        <h3>Step 2: Look</h3>
         <p>
-          Go over them at each feeding.
+          Check rumen fill, dung, breathing and gait.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Miss</h3>
+        <h3>Step 3: Act</h3>
         <p>
-          Notice who falls out of line.
+          Separate affected animals and call for advice the same day.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Verse Is Limping?</h2>
-                <p>With forty you can do it by heart, with forty thousand you need riders in the pens. A livestock feed supplement manufacturer in Pretoria's market has customers with both. The question's the same: who didn't come to the trough today? On day three in the feedlot that's a lung, or acid.</p>
-                <p>Arrival: water, hay, rest, then vaccines and dip by the vet's plan. Maize is raised in steps over about three weeks. In those days yeast, a buffer or herbs may steady the rumen, for the time on the label.</p>
-                <p>On the veld it's a different verse. In winter the grass is yellow, and the bugs in the rumen starve for want of nitrogen. That's what winter licks are for, often with urea, and urea kills if it gets wet or is gulped down hungry. We have no urea product. Ask your adviser about licks.</p>
-                <p>First rain: green shoots, bloat, poisonous plants such as slangkop come up first. Don't let them out hungry.</p>
-                <p>The 100 ml bottle's for mild bloat, on advice. She's down, gasping: vet.</p>
-                <p>Moving cattle? Check the state vet's rules for foot-and-mouth first.</p>
-                <p>Recite. At the garden gate stands the grandmother, it's getting dark, and past her walks the family on all fours, in blankets. Eggs of the lark, she says: that's the aunt, spotted. Stones in the river: the girl, grey. Fly in the buttermilk: the nephew, white with a black dot. The one who... She falters. There's something missing. The uncle! He's called the Cloud That Brings No Rain. Where is he? They go back with a torch. He's lying behind the compost, on his left side a hump like a balloon. What have you been eating? Something green, he groans, it was the first. How much? All of it. The vet kneels down, taps: bom. Up with you, walk, the small bottle, the right amount, and she stays beside him. Burp. The whole street can hear it. Next day he's given hay before he's allowed out, and only an hour, and for eight days there's something in his bran for the rumen. In the evening they walk past again. Lark, stones, fly, cloud. It scans. She shuts the gate. A cattleman once made a book of it, with an artist, and they went from kraal to kraal and wrote it all down. At one place an old man listened to the names, for an hour, with his eyes shut. At the end he said: you've left out three. They're dead, but they belong in it.</p>
-                <p>For the whole herd: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After ticks and worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's for the cloud, for eight days. What do you call yours?</p>
+                <h2>Safer Feed Changes for Cattle, Sheep and Goats</h2>
+                <p>An animal that stays away from the trough is often the first warning of a larger problem. A livestock feed supplement manufacturer in Pretoria's market can support good feeding, but it cannot replace daily observation. In a small herd the owner usually knows each animal. Feedlots depend on trained pen riders, clear records and a separate place for sick cattle.</p>
+                <p>New arrivals need water, clean hay and rest before processing. Vaccination, dipping and other treatment should follow the veterinarian's arrival programme. Maize-based rations are then increased in planned steps over about three weeks. Yeast, buffers, enzymes or herbs may be included for a labelled period, while the nutritionist controls starch, roughage and particle size.</p>
+                <p>Winter grazing in sourveld areas becomes stemmy and poor in protein. A suitable winter lick can help rumen microbes to use this roughage. Many such licks contain urea, which is poisonous when intake is uncontrolled or water collects in the trough. Buy them from a registered local source, follow the directions exactly and keep hungry animals away.</p>
+                <p>The first green flush after rain can be dangerous. Hungry cattle may graze poisonous plants because these appear before grass has grown. Fill animals with hay before moving them and walk through the camp in advance. If several cattle show diarrhoea, weakness or sudden collapse, remove the group and contact a veterinarian.</p>
+                <p>Bloat may follow wet lucerne, clover or a sudden rise in grain. Our 100 ml product is intended for mild cases with veterinary advice. Marked swelling on the left side, distress and difficult breathing mean that minutes count. Emergency care by a veterinarian takes priority over any oral product.</p>
+                <p>Animal movement needs planning because of foot-and-mouth disease and other controls. Check the current rules with the state veterinarian before buying, selling or transporting cloven-hoofed animals. Keep new stock separate and record their source. Calm loading and sensible vehicle space reduce injury and weight loss.</p>
+                <p>For everyday needs choose <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for recovery <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for milking cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should have an exact place in the feeding calendar and a named person who records how much is used.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Pretoria</h2>
-                <p>Feedlot, veld or village? With that a livestock feed supplement supplier in Pretoria knows which verse we're in. Mass, ration, day on feed, head.</p>
-                <p>Feedlots buy by cost per kilo gained, and want proof. A livestock feed supplement for people with six cattle has to be explained at the dip tank.</p>
-                <p>Live yeast can't stand a tin shed in January.</p>
-                <p>More names:</p>
+                <p>Feedlot managers can send a livestock feed supplement supplier in Pretoria the arrival weight, adaptation schedule and main ingredients. Veld farmers should describe grass type, season and water supply instead.</p>
+                <p>Large buyers compare cost with weight gain, while smallholders need affordable packs. A livestock feed supplement sold at village level should have a scoop and drawings on the label.</p>
+                <p>Use live yeast only when it can be stored within its temperature limits.</p>
+                <p>Supplements for different herd needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Co-ops can name <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Co-ops may develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a livestock line of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Pretoria</h2>
-                <p>Yeast, enzymes, herbs, claims and farm feed registration: importer. If you need a livestock feed supplement exporter in Pretoria, ask for trial data honestly, and we'll tell you honestly what there is.</p>
-                <p>Out of the gate to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Does it scan? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast strains, enzymes, plant ingredients and claims are checked during import review. If a livestock feed supplement exporter in Pretoria is on your list, ask for species directions and carrier details with the composition.</p>
+                <p>Next steps are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For support with product selection, <a href="../contact-us.php" title="Contact Us">tell us about your stock</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you have a winter lick with urea?</span>
+                        <span>Can cattle on winter veld receive a urea lick?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Buy that from a registered local firm and keep strictly to its directions.</p>
+                        <p>Only healthy adult ruminants with enough roughage, following a registered product's directions exactly. Wet or uncontrolled licks can kill quickly.</p>
                     </div>
                 </div>
 
@@ -285,21 +284,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What can goats at the dip tank have?</span>
+                        <span>What suits goats in a small village herd?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A mineral, and after worms perhaps a tonic. A livestock feed supplement supplier in Pretoria should look at eyelids first.</p>
+                        <p>Browse, clean water and a ruminant mineral come first. A livestock feed supplement supplier in Pretoria should also ask about worms and eyelid colour.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there data on gain?</span>
+                        <span>What technical information can we receive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask per product, and we send what exists. Contact us as a livestock feed supplement exporter in Pretoria.</p>
+                        <p>We provide composition, directions and batch analysis for the chosen item. Contact us as a livestock feed supplement exporter in Pretoria with the product name.</p>
                     </div>
                 </div>
             </div>
@@ -314,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you have a winter lick with urea?",
+      "name": "Can cattle on winter veld receive a urea lick?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Buy that from a registered local firm and keep strictly to its directions."
+        "text": "Only healthy adult ruminants with enough roughage, following a registered product's directions exactly. Wet or uncontrolled licks can kill quickly."
       }
     },
     {
@@ -330,18 +329,18 @@
     },
     {
       "@type": "Question",
-      "name": "What can goats at the dip tank have?",
+      "name": "What suits goats in a small village herd?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A mineral, and after worms perhaps a tonic. A livestock feed supplement supplier in Pretoria should look at eyelids first."
+        "text": "Browse, clean water and a ruminant mineral come first. A livestock feed supplement supplier in Pretoria should also ask about worms and eyelid colour."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there data on gain?",
+      "name": "What technical information can we receive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask per product, and we send what exists. Contact us as a livestock feed supplement exporter in Pretoria."
+        "text": "We provide composition, directions and batch analysis for the chosen item. Contact us as a livestock feed supplement exporter in Pretoria with the product name."
       }
     }
   ]

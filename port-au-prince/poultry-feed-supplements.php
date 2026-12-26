@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements in Port-au-Prince | Varah";
-  $description = "Poultry feed supplements supplier in Port-au-Prince: Varah Healthcare, India, offers toxin, gut, liver, shell and vitamin support for egg farms.";
+  $description = "Poultry feed supplements supplier in Port-au-Prince: Varah Healthcare, India, offers toxin, gut, liver, shell and water items for farms and shops.";
   $keyword = "Poultry Feed Supplements manufacturer in Port-au-Prince,Poultry Feed Supplements supplier in Port-au-Prince,Poultry Feed Supplements exporter in Port-au-Prince,Third party manufacturing of poultry feed supplements in Port-au-Prince,Private label poultry feed supplements in Port-au-Prince";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Port-au-Prince</h1>
-                    <p class="vpro-product-subtitle">If You Want to Get Off You Knock on the Tin With a Coin, Tap Tap, and That Is What the Bus Is Called</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Egg, Broiler and Yard Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>It's painted from the exhaust to the roof, footballers, lions, thank you mother. Inside there are fourteen on two benches, knees like a zip. There's no bell. The driver can't see you, only hear you, over the music, the engine, a rooster. Two knocks. He listens in a way that nobody else does, and brakes. For egg farms, broiler growers, shops, vets and importers that need a poultry feed supplements manufacturer in Port-au-Prince, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry farms near Port-au-Prince depend heavily on purchased feed, and that feed may be exposed to heat and moisture before it is used. Household flocks face a different problem, because their diet is rarely complete. For egg farms, broiler growers, shops, vets and importers that need a poultry feed supplements manufacturer in Port-au-Prince, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For egg farms, broiler rooms, shops and yard flocks</li>
                             <li><i class="fas fa-check"></i> For shipped feed, maize, bran, manioc and fish meal</li>
                             <li><i class="fas fa-check"></i> For toxins, wet heat, gut, liver, shells and water</li>
-                            <li><i class="fas fa-check"></i> Somebody back there is knocking</li>
+                            <li><i class="fas fa-check"></i> Different formats for farms and yard flocks</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Squeezed on the Bench</h2>
-                    <p class="vpro-science-desc">Tap tap.</p>
+                    <h2 class="vpro-science-title">A Five-Minute Flock Check</h2>
+                    <p class="vpro-science-desc">Do it quietly at the same time every day.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Knock</h3>
-                                <p>A small change in the flock.</p>
+                                <h3>Listen</h3>
+                                <p>Sneezing, rattling or unusual silence deserves attention.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Driver's Ear</h3>
-                                <p>You, each morning, with no music.</p>
+                                <h3>Look</h3>
+                                <p>Notice panting, huddling, dirty vents and uneven groups.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stop</h3>
-                                <p>Look into it. Then drive on.</p>
+                                <h3>Count</h3>
+                                <p>Write down eggs, deaths, feed used and water refilled.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hear,<br>Brake, Look</h2>
+      <h2>Store, Inspect<br>and Respond</h2>
       <p>
-        Over the music.
+        Safe feed prevents many problems.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hear</h3>
+        <h3>Step 1: Store</h3>
         <p>
-          Notice drinking, droppings, sound.
+          Keep sacks dry, raised and protected from rats.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Brake</h3>
+        <h3>Step 2: Inspect</h3>
         <p>
-          Change nothing until you know.
+          Check smell, lumps, insects, date and seal before use.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Look</h3>
+        <h3>Step 3: Respond</h3>
         <p>
-          Find who knocked, and why.
+          Remove unsafe feed, correct the fault and ask a vet about sick birds.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Did You Hear That?</h2>
-                <p>Four hundred hens make quite a noise, and one knock gets lost in it. A poultry feed supplements manufacturer in Port-au-Prince's market asks for quiet once a day: stand in the doorway, five minutes, without a phone. Is there sneezing? Are they panting? Is there more round the drinker than round the feed? Tap tap.</p>
-                <p>Feed here has often been on a long trip and in hot stores. So look at the date, smell it, and test maize if you've got a lab for it. A binder can catch some of certain toxins as long as there's little. Mouldy stuff's thrown away, not given to the goats.</p>
-                <p>When feed gets scarce it's tempting to stretch it with bran. The hens notice it within the week, and you do two weeks after.</p>
-                <p>Shells: grit in the afternoon. Heat: roof, wind, water changed at noon.</p>
-                <p>Gut and liver products have their place after a finding, for the days on the label. Antibiotics only through a vet, and with a waiting time for eggs.</p>
-                <p>Several dead by morning: shut the gate, call for help, sell nothing.</p>
-                <p>Get on. The bus is the shed with a bench on either side, the uncle's driving with a frying pan, he's turned the radio up loud, in the back there are nine passengers with feathers stuck in their hair. Off they go! Tap tap, goes the aunt with a coin. He sings. Tap tap! He's singing the second verse. The girl leans forward and turns off the radio. TAP TAP. Oh! He brakes, everyone slides forward. Who was that? The third on the left. What is it? Thirsty, says the aunt, the drinker's been blocked since Wednesday. He blows it through. On we go, without music. Rumble, rumble. Tap. That was only one, says the nephew. One counts too. It's a soft egg, on the right at the back, and beside it there's an empty dish, that's where the grit was. Fill it. On. For a while nothing. Then, very faintly, tap tap tap, from under the seat: there's the old bag. The vet sniffs, says bah, and it gets off at once, on to the rubbish heap. And for those who'd been eating it there's something in the water, for the liver, ten days, to the line. At the terminus the uncle wants to know if he can have his radio back. In the evenings, says the grandmother, when they're asleep. On the back of one of those buses, over the lights, somebody's painted: Patience. On the one behind it: I've been waiting since the last one.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements get on when you know who knocked. Tap tap?</p>
+                <h2>Feed Quality, Heat and Health in Small Poultry Units</h2>
+                <p>A sack of feed may look normal from outside and still contain heated or mouldy lumps. A poultry feed supplements manufacturer in Port-au-Prince's market should advise farms to open and inspect every delivery. Buy from sellers with fast turnover, read the production date and avoid sacks that have been wet. A binder may lower the effect of some toxins, but mouldy feed must be destroyed.</p>
+                <p>Mouldy poultry feed should not be passed on to goats, cattle or pigs, since the toxins can harm them too. It should also be kept away from yard hens. Bury or otherwise dispose of it according to local advice. Clean the storage place before a new sack is put there.</p>
+                <p>Bran is often added when feed becomes expensive. A larger share lowers energy, protein and calcium, so egg numbers fall soon afterwards. If money is short, a nutritionist may find a safer mix from local ingredients. Reducing the number of unproductive birds can also be wiser than feeding every bird too little.</p>
+                <p>High temperature affects layers and broilers every day. Use a reflective or thatched roof, open sides, shade trees and clean, cool water. Give feed early and late. If a pump depends on electricity, fill a reserve tank in advance. Vitamins or electrolytes may help during a short hot period when used as directed.</p>
+                <p>Yard hens need protection at night, clean water and a source of protein in addition to maize and scraps. A small quantity of complete feed is often more useful than several powders. Provide coarse limestone for hens in lay. Vaccination against Newcastle disease protects the family's birds and those of nearby farms.</p>
+                <p>Gut and liver products are chosen after the cause of loose droppings or poor growth has been considered. Antibiotics need veterinary direction and a withdrawal period for eggs and meat. When several birds die suddenly, close the house, keep people away and report the case. Do not sell the remaining flock in a hurry.</p>
+                <p>Young birds are covered in <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids in <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and calcium for labelled layer use in <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements work best with sound feed, clean water and records that show what has changed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Port-au-Prince</h2>
-                <p>Five minutes in the doorway, then write to a poultry feed supplements supplier in Port-au-Prince what you heard. Age, number, date on the bag.</p>
-                <p>Small farms mix by hand. Poultry feed supplements for the water are easier for them, with a line on the cup.</p>
-                <p>Buy a month's worth, not a year's.</p>
-                <p>Other stops:</p>
+                <p>Describe the birds, their age, feed brand, storage time, water supply and main sign to a poultry feed supplements supplier in Port-au-Prince.</p>
+                <p>Farms may prefer products per tonne of feed or per hundred litres of water. Poultry feed supplements for families need much smaller measures and a drawing of the correct spoon.</p>
+                <p>Never mix two products without checking both labels.</p>
+                <p>More information for flock owners:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                 </div>
-                <p>Shops might paint <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bus of their own</a>.</p>
+                <p>Shops can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry pack with their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Port-au-Prince</h2>
-                <p>May it be bought, paid for, insured, carried? Buyer's advisers. May it enter, and with which words? Importer. If you need a poultry feed supplements exporter in Port-au-Prince, choose packs that get used up in a month.</p>
-                <p>Next stop: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Did you hear that? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ingredient acceptance, permit and label are confirmed by the importer. If you need a poultry feed supplements exporter in Port-au-Prince, send the required formats once law, payment, insurance and transport have been checked.</p>
+                <p>The next page to read is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>What did you notice in the flock today? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Sneezing, rattling, or a sudden silence. Then watch drinking and droppings.</p>
+                        <p>Sneezing, rattling or sudden silence can be early signs. Check breathing, drinking and droppings, and ask a vet if several birds are affected.</p>
                     </div>
                 </div>
 
@@ -279,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A little lowers the cost, more lowers the eggs. Have a feed adviser work it out.</p>
+                        <p>Not without a calculation. More bran lowers energy, protein and calcium, and egg production can fall.</p>
                     </div>
                 </div>
 
@@ -289,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it harms them too. A poultry feed supplements supplier in Port-au-Prince should tell you to discard it.</p>
+                        <p>No, mould toxins can harm them too. A poultry feed supplements supplier in Port-au-Prince should advise you to destroy it safely.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a product for the drinking water?</span>
+                        <span>Is there a product for drinking water?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, several. Contact us as a poultry feed supplements exporter in Port-au-Prince with litres per day.</p>
+                        <p>Yes, several items are used in water. Contact us as a poultry feed supplements exporter in Port-au-Prince with bird numbers and litres per day.</p>
                     </div>
                 </div>
             </div>
@@ -317,7 +316,7 @@
       "name": "What should I listen for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sneezing, rattling, or a sudden silence. Then watch drinking and droppings."
+        "text": "Sneezing, rattling or sudden silence can be early signs. Check breathing, drinking and droppings, and ask a vet if several birds are affected."
       }
     },
     {
@@ -325,7 +324,7 @@
       "name": "May I stretch layer feed with bran?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A little lowers the cost, more lowers the eggs. Have a feed adviser work it out."
+        "text": "Not without a calculation. More bran lowers energy, protein and calcium, and egg production can fall."
       }
     },
     {
@@ -333,15 +332,15 @@
       "name": "Can goats have mouldy hen feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it harms them too. A poultry feed supplements supplier in Port-au-Prince should tell you to discard it."
+        "text": "No, mould toxins can harm them too. A poultry feed supplements supplier in Port-au-Prince should advise you to destroy it safely."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a product for the drinking water?",
+      "name": "Is there a product for drinking water?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, several. Contact us as a poultry feed supplements exporter in Port-au-Prince with litres per day."
+        "text": "Yes, several items are used in water. Contact us as a poultry feed supplements exporter in Port-au-Prince with bird numbers and litres per day."
       }
     }
   ]

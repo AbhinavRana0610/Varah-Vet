@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement in Port-au-Prince | Varah";
-  $description = "Livestock feed supplement supplier in Port-au-Prince: Varah Healthcare, India, offers rumen, bloat, iron and stress lines for cattle, goats and farm shops.";
+  $description = "Livestock feed supplement supplier in Port-au-Prince: Varah Healthcare, India, offers rumen, bloat, iron, bone and stress items for goats and cattle.";
   $keyword = "Livestock Feed Supplements manufacturer in Port-au-Prince,Livestock Feed Supplements supplier in Port-au-Prince,Livestock Feed Supplements exporter in Port-au-Prince,Third party manufacturing of livestock feed supplements in Port-au-Prince,Private label livestock feed supplements in Port-au-Prince";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,10 +68,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Port-au-Prince</h1>
-                    <p class="vpro-product-subtitle">Half the World's Perfume Starts With a Root That Goes Straight Down Three Metres and Holds the Hill Up</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Tethered and Hillside Animals</p>
 
                     <div class="vpro-product-features">
-                        <p>From above it's only grass, a tuft, nothing special. But below there's a curtain of roots, fine, tough, that smells of earth and smoke. Planted in a row across the slope it stops the soil when it rains, and behind each row a step grows. If you dig it up too early the hill goes with it, down to the sea. For cattle and goat keepers, co-ops, vets, shops and importers that need a livestock feed supplement manufacturer in Port-au-Prince, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Forage in Haiti changes sharply between dry periods and the first rains. Animals that have lived on stalks may suddenly find soft, wet growth and overeat. For cattle and goat keepers, co-ops, vets, shops and importers that need a livestock feed supplement manufacturer in Port-au-Prince, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For tethered cattle, goats, sheep, calves and dry cows</li>
                             <li><i class="fas fa-check"></i> For hedge leaves, cane tops, stalks, grass and peelings</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Steep Slope</h2>
-                    <p class="vpro-science-desc">Hold on to it.</p>
+                    <h2 class="vpro-science-title">Feeds From Field and Hedge</h2>
+                    <p class="vpro-science-desc">Combine them instead of relying on one.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tuft</h3>
-                                <p>What you see. Coat, belly, back.</p>
+                                <h3>Dry Stalks</h3>
+                                <p>Useful bulk, but poor in protein and difficult to digest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Roots</h3>
-                                <p>Fibre, water, rest. They hold.</p>
+                                <h3>Legume Leaves</h3>
+                                <p>A source of protein that should be increased gradually.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Row</h3>
-                                <p>Habit. One after another, across.</p>
+                                <h3>Roots and Peelings</h3>
+                                <p>Energy feeds that may spoil or contain natural toxins.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Plant,<br>Hold, Step</h2>
+      <h2>Store, Mix<br>and Move</h2>
       <p>
-        Across the slope.
+        Three habits help animals through the year.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Plant</h3>
+        <h3>Step 1: Store</h3>
         <p>
-          Grow fodder before you need it.
+          Keep dry forage under a roof before it loses its leaves.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hold</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Keep fibre in every meal.
+          Combine dry bulk with a smaller amount of green feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Step</h3>
+        <h3>Step 3: Move</h3>
         <p>
-          Change feed one stage at a time.
+          Change the tethering place daily and check water and shade.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is Holding It Up Below?</h2>
-                <p>The rain takes away whatever's lying loose. A livestock feed supplement manufacturer in Port-au-Prince's market sees bellies like that after the first downpour: weeks of dry stalks, then all at once young wet green, as much as they like, and by the evening she's blown up on the left. A row of dry stuff beforehand, and she'd have stayed on the hill.</p>
-                <p>So let there be roots: legume shrubs and elephant grass in hedges across the slope. They feed goats and hold the soil. Stalks kept under a roof. Cane tops with leaves, not by themselves. Manioc peel only dried or well cooked, never bitter and fresh.</p>
-                <p>Change over in stages, over two weeks. For those days a herbal, enzyme or yeast product might be useful, for the time on the label.</p>
-                <p>There's a 100 ml bottle for mild bloat, on advice. Gasping or lying down: get help straight away.</p>
-                <p>The rope: a new place every day, water within reach, a collar that doesn't cut.</p>
-                <p>Hold the hill. The staircase is the slope, on every other step lies a rolled-up towel, that's a row, and at the bottom's the sea, that's the hall carpet. At the top stands the uncle with a bucket of ping-pong balls, that's the soil, and beneath him, on step nine, stands the aunt, the goat, on a rope. Rain! He tips it out. Tick tick tick tick, down they come, and bounce against the first towel. A few hop over. The second one catches them. In the sea there's three. Good hill, says the girl. Now without. The nephew's cleared away the towels, for they were in his way. Rain! TRRRRRR, everything down, the aunt with it, sitting, bump, bump, bump. She's holding her stomach. What had she eaten? Three days of dry stuff, then all the green at once. Towels back, says the vet. One: hay from the hedge, in the morning, first. Two: only an hour of green. Three: for eight days a small spoon of something for the rumen, with her cane tops. Four: water. Rain again. Tick, tick. The aunt's sitting on step nine, chewing, and catches a ball with her hand. The women who dig out the roots do it after a year at the earliest, and put half of each tuft straight back into the ground. In Paris somebody dabs it behind their ear, and says it smells of something, they can't think what. Of a hill that's still there.</p>
-                <p>For the everyday: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's towel number three. What's at the bottom of your stairs?</p>
+                <h2>Feeding Goats and Cattle Through Dry and Wet Periods</h2>
+                <p>The first good rain brings relief and also a risk. Young leaves contain much water and ferment quickly. A livestock feed supplement manufacturer in Port-au-Prince's market should advise dry forage before green grazing and a short first period on fresh growth. Extend this over about two weeks. A rumen product may support the change, but it does not make overeating safe.</p>
+                <p>Hedges can provide feed and protect a slope. Grass strips and legume shrubs planted along the contour slow the water and supply leaves for cutting. Ask an agricultural adviser which species suit the altitude and rainfall. Do not remove all leaves at once, since the plants need time to recover before the dry months.</p>
+                <p>Cassava peel and leaves need care because they can release cyanide, especially when fresh or from bitter varieties. Proper drying, wilting or ensiling reduces the danger, but uncertain material should not be fed. Avoid mouldy peelings and large pieces that could block the throat. Introduce every energy feed slowly.</p>
+                <p>Tethered animals cannot search for shade, water or a dry place. Choose a new spot each day, remove rubbish and plastic and make sure that the rope cannot tighten. Goats should not be tied near a road or a steep edge. Better handling reduces stress more reliably than a supplement given after the event.</p>
+                <p>A mild case of bloat should be discussed with a trained person before the 100 ml product is used. Severe swelling, repeated lying down or difficult breathing is an emergency. Keep the animal upright and seek veterinary help immediately. Do not force oil or another liquid into an animal that cannot swallow.</p>
+                <p>Transport and long walks to market cause weight loss. Travel during cooler hours, allow rest and give clean water. Sick, lame or heavily pregnant animals should stay at home. Stress products can be considered only under their label, and they do not make an unfit animal ready for a journey.</p>
+                <p>Daily minerals are described in <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, support after worms in <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should accompany a gradual feeding plan with enough water, fibre and protein.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for cattle, goats and sheep</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Port-au-Prince</h2>
-                <p>How steep, how dry, how long's the rope? For a livestock feed supplement supplier in Port-au-Prince those aren't odd questions. Species, kilos, last change of feed.</p>
-                <p>Shops sell to people with two goats. A livestock feed supplement in single-animal sachets fits that purse.</p>
-                <p>Up off the earth floor, please.</p>
-                <p>In the next rows:</p>
+                <p>A livestock feed supplement supplier in Port-au-Prince should be told which leaves, stalks and residues are fed, how many animals there are and what they weigh.</p>
+                <p>Local goats and cattle can be smaller than those in standard tables. Each livestock feed supplement must be measured for actual body weight as the label directs.</p>
+                <p>Without a cool store, avoid live yeast that needs low temperatures.</p>
+                <p>Additional products for ruminant keepers:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle and goat minerals.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Co-ops can plant <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line in their own name</a>.</p>
+                <p>Co-ops may develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack for their members</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Port-au-Prince</h2>
-                <p>Trade, bank, insurer and carrier are cleared by the buyer; herbs, yeast and permit by the importer. If you need a livestock feed supplement exporter in Port-au-Prince, ask for something that doesn't mind heat.</p>
-                <p>One step further: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Tick tick? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks herbs, enzymes, live cultures and claims. If you need a livestock feed supplement exporter in Port-au-Prince, explain the storage conditions so that unsuitable formulas can be excluded early.</p>
+                <p>Order preparation is described in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>What do your animals eat after the first rain? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Young wet leaves ferment fast. Give dry fodder first and only an hour of green.</p>
+                        <p>Hungry goats eat young, wet leaves too quickly. Give dry forage first and limit the first hours on green growth.</p>
                     </div>
                 </div>
 
@@ -278,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only young leaves, and not very nourishing. It is better at holding the soil.</p>
+                        <p>Only young leaves have some feeding value. The plant is more useful for holding soil on slopes.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not for long. A livestock feed supplement supplier in Port-au-Prince should suggest herbs or enzymes if there is no cool store.</p>
+                        <p>It loses strength in warm storage. A livestock feed supplement supplier in Port-au-Prince should ask about your store before offering it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have packs for one goat?</span>
+                        <span>Do you have packs for a few goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Sachets can be made. Contact us as a livestock feed supplement exporter in Port-au-Prince with days and dose.</p>
+                        <p>Small packs can be planned. Contact us as a livestock feed supplement exporter in Port-au-Prince with body weight, daily dose and days of use.</p>
                     </div>
                 </div>
             </div>
@@ -316,7 +316,7 @@
       "name": "Why do goats bloat after the first rain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Young wet leaves ferment fast. Give dry fodder first and only an hour of green."
+        "text": "Hungry goats eat young, wet leaves too quickly. Give dry forage first and limit the first hours on green growth."
       }
     },
     {
@@ -324,7 +324,7 @@
       "name": "Is vetiver good fodder?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only young leaves, and not very nourishing. It is better at holding the soil."
+        "text": "Only young leaves have some feeding value. The plant is more useful for holding soil on slopes."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Can live yeast stand the heat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not for long. A livestock feed supplement supplier in Port-au-Prince should suggest herbs or enzymes if there is no cool store."
+        "text": "It loses strength in warm storage. A livestock feed supplement supplier in Port-au-Prince should ask about your store before offering it."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have packs for one goat?",
+      "name": "Do you have packs for a few goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sachets can be made. Contact us as a livestock feed supplement exporter in Port-au-Prince with days and dose."
+        "text": "Small packs can be planned. Contact us as a livestock feed supplement exporter in Port-au-Prince with body weight, daily dose and days of use."
       }
     }
   ]

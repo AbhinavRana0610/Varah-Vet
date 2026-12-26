@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Pretoria | Varah Healthcare";
-  $description = "Calcium liquid from India for Pretoria wholesalers, dairies, vets, egg producers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Pretoria wholesalers, dairies, vets, egg producers and importers by Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Pretoria,Calcium Liquid supplier in Pretoria,Calcium Liquid exporter in Pretoria,Third party manufacturing of calcium liquid in Pretoria,Private label calcium liquid in Pretoria";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Pretoria</h1>
-                    <p class="vpro-product-subtitle">Under the Sand of the Desert Lie Ostrich Eggs Full of Water, Buried by Someone for the Dry Months, With a Plug of Grass</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Dairy Cows at Risk and Suitable Layer Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>One small hole at the top, blown out, rinsed, filled at the time of the rains. A litre and more fits in, and the shell's as thick as a cup. They carried them out in nets, half a day's walk, scraped out a hollow, sand over it. A scratch on the shell said whose it was. Nobody took someone else's. For wholesalers, dairies, vets, egg producers and importers that need a calcium liquid manufacturer in Pretoria, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever is best prevented during the dry period, but some cows still need extra calcium support when they calve. Choosing them in advance makes treatment decisions calmer and safer. For wholesalers, dairies, vets, egg producers and importers that need a calcium liquid manufacturer in Pretoria, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Buried in the rains, drunk in the drought</li>
+                            <li><i class="fas fa-check"></i> Bottles for clinics and larger packs for farms</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Hot Sand</h2>
-                    <p class="vpro-science-desc">Dig here.</p>
+                    <h2 class="vpro-science-title">Matching the Product to the Situation</h2>
+                    <p class="vpro-science-desc">A quick look at the animal comes first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Thick Shell</h3>
-                                <p>Bone and egg. Made over time.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>Oral calcium may suit a listed cow that swallows normally.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Buried Store</h3>
-                                <p>Reserves, laid down beforehand.</p>
+                                <h3>Down or Drowsy</h3>
+                                <p>Give nothing by mouth and call the veterinarian.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sip</h3>
-                                <p>A liquid, on the driest days.</p>
+                                <h3>Layer Flock</h3>
+                                <p>Review the ration and grit before considering a liquid.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill,<br>Bury, Sip</h2>
+      <h2>Prevention Through<br>the Dry Period</h2>
       <p>
-        And mark the place.
+        Work begins weeks before calving.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill</h3>
+        <h3>Step 1: Plan</h3>
         <p>
-          Build up stores in the good months.
+          Design a dry cow ration with suitable calcium, potassium and magnesium.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Bury</h3>
+        <h3>Step 2: Identify</h3>
         <p>
-          Do not touch them too soon.
+          Prepare a list of cows with age or previous cases as risk factors.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sip</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          A measured dose, on the day.
+          Follow the label for selected cows on calving day.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Did Anyone Bury One?</h2>
-                <p>In the drought it's too late for burying. A calcium liquid manufacturer in Pretoria's market would like to talk about May when you ring in August. A dairy cow's got kilos of calcium in her bones, but she can only get at it if she's been trained during the dry period: little calcium in the feed, little potassium, enough magnesium, acidic salts perhaps, with urine tests. Lucerne hay for dry cows spoils that.</p>
-                <p>On calving day a sip may help older cows on the vet's list, twice, by the label, if they're standing and can swallow. One that's lying there with her neck bent to the side needs it in the vein, from someone who listens to her heart as they do it.</p>
-                <p>With hens the store's in the hollow bones, and it's filled before the first egg. After that coarse grit in the afternoon, D3, phosphorus, cool water. The bigger the egg the thinner the shell, that's age.</p>
-                <p>For broilers and beef cattle on the veld it isn't meant. With those it's nearly always phosphorus.</p>
-                <p>Calcium Gold contains 6000 mg per 100 ml, Calcium Xtrapower 3000 mg. Both have D3, B12, phosphorus, Shatavari and Jivanti. If it's a feed or a remedy, and whether the plants are accepted, the importer clears before anything else.</p>
-                <p>Bury. The sandpit's the desert, the uncle's got a straw hat on, a net, five big plastic eggs. It's raining, that's the watering can, so fill them, says the girl. He fills four. The fifth he drinks up straight away, since it's just so nice and cold. Now bury them. Scratch a sign on them. He draws a cow, it looks like a sofa. Sand over it. Then for two weeks nothing. On day three he's digging. Hands off! says the grandmother, that's the dry period, she's got to learn to find it by herself. He sits down on his hands. On day fourteen the sun comes, that's a floodlight, everything's glaring, the aunt's staggering through the sand: calving. Where was it? By the third bush. She digs, there, a sofa. A gulp. Half a day later another one. That's enough, she says, wipes her mouth, gets up. The nephew's younger, he's walking past, and isn't thirsty at all. He doesn't get any. What about the one that was drunk up? There's a hole in the ground there, says the vet, that's the cow with lucerne till the last day. For that one I've got to come at night. Archaeologists have found pieces of such eggs with lines scratched in them, sixty thousand years old, always the same few patterns. Mine, perhaps. Or: here. Or: leave some.</p>
-                <p>Filling's done at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a gulp by the third bush. Who's drunk theirs already?</p>
+                <h2>Reducing Calcium Problems in Cows and Hens</h2>
+                <p>Most of a cow's calcium is stored in her skeleton. The amount in her blood is small, and heavy colostrum production can use it faster than her body replaces it. A careful calcium liquid manufacturer in Pretoria's market will ask about the dry cow diet before talking about bottles, because prevention depends mainly on what happens before calving.</p>
+                <p>Lucerne hay is excellent for many milking cows but often unsuitable in large amounts for those about to calve. It brings a high level of calcium and potassium. Maize silage, grass hay, enough magnesium and, under supervision, anionic salts may form a better transition ration. Urine pH testing shows whether an acidifying diet is working.</p>
+                <p>Older cows, Jerseys, very fat cows and those with an earlier case deserve closer observation. When the veterinarian recommends oral support, give it slowly to a standing cow according to the product label. Check her again some hours later. Record appetite, temperature, dung and movement along with the time of each dose. These notes help the veterinarian if she becomes worse.</p>
+                <p>A cow that lies with her head turned to one side may be in the later stage of milk fever. Prop her on her chest, protect her from sun or cold and keep her mouth empty. Calcium given into a vein can affect the heart, so it must be handled by a veterinarian or under direct veterinary instructions.</p>
+                <p>Hens build a special calcium store in their bones shortly before lay begins. A pre-lay ration at the correct stage helps this process, but feeding full layer calcium levels far too early can harm young birds. Later, coarse grit in the afternoon supports night-time shell formation. Shells also become weaker as hens age and eggs get larger.</p>
+                <p>The two products differ in strength. Calcium Gold provides 6000 mg calcium in every 100 ml, and Calcium Xtrapower provides 3000 mg. Each includes vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer checks whether the content and claims place them among farm feeds or stock remedies.</p>
+                <p>Complete the plan with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, or with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg farms. Calcium liquid is a short-term support for the right animal and should never hide a weakness in the regular ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Pretoria</h2>
-                <p>What did the dry cows eat, how many cases in a hundred? A calcium liquid supplier in Pretoria digs there first. With hens it's age, grit, egg mass.</p>
-                <p>Wholesalers to clinics want bottles that can be drenched from. Calcium liquid in twenty litres is for large egg farms with dosing pumps.</p>
-                <p>Never on the bakkie's dashboard.</p>
-                <p>Marked with other signs:</p>
+                <p>Share the dry cow ration, calving numbers and percentage of milk fever cases. For hens, a calcium liquid supplier in Pretoria needs age, egg weight, feed intake and the form of limestone used.</p>
+                <p>Clinics generally choose bottles that are easy to handle beside a cow. Calcium liquid in larger containers is more practical for farms with a dosing system and quick turnover.</p>
+                <p>Shake if the label says so, and close the cap after every use.</p>
+                <p>Related support for dairy and egg farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers can scratch <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sign of their own</a> on it.</p>
+                <p>Wholesalers can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own bottle label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Pretoria</h2>
-                <p>Class, plants, species, claims, registration: the importer first. If you need a calcium liquid exporter in Pretoria, ask that person which register it belongs in.</p>
-                <p>Through the dunes to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>A sofa? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Plant ingredients, target species and registration need review before import. Give a calcium liquid exporter in Pretoria the preferred strength, bottle size and yearly quantity for a useful quotation.</p>
+                <p>Leak protection and freight are covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For Calcium Gold or Xtrapower details, <a href="../contact-us.php" title="Contact Us">ask for a data sheet</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

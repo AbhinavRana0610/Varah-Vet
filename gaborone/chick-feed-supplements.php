@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Gaborone | Varah Healthcare";
-  $description = "Chick feed supplements from India for Gaborone broiler farms, layer farms, hatcheries, village keepers and importers from Varah Healthcare: early vitamins.";
+  $description = "Chick feed supplements from India for Gaborone broiler farms, layer farms, hatcheries, small keepers and importers by Varah Healthcare: early vitamins.";
   $keyword = "Chick Feed Supplements manufacturer in Gaborone,Chick Feed Supplements supplier in Gaborone,Chick Feed Supplements exporter in Gaborone,Third party manufacturing of chick feed supplements in Gaborone,Private label chick feed supplements in Gaborone";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Gaborone</h1>
-                    <p class="vpro-product-subtitle">The Weaver Bird Builds Forty Nests, and His Wife Tests Every One</p>
+                    <p class="vpro-product-subtitle">Early Vitamin and Liver Support for Chicks After Long Journeys</p>
 
                     <div class="vpro-product-features">
-                        <p>He knots grass at the tip of a thorn branch, hangs upside down and flutters. She comes, tugs at it, sniffs, and tears it down if it is loose. Then he starts afresh. Strict, but no chick falls out. For broiler farms, layer farms, hatcheries, village keepers and importers that need a chick feed manufacturer in Gaborone, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Many broiler projects around Gaborone start with a few hundred chicks that have already spent hours on the road. Their first need is warmth, water and fresh starter feed. For broiler farms, layer farms, hatcheries, village keepers and importers that need a chick feed manufacturer in Gaborone, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India for short, labelled use.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For broiler projects, layer rearing and village hens</li>
                             <li><i class="fas fa-check"></i> For chicks that have travelled a long way</li>
-                            <li><i class="fas fa-check"></i> Vitamins for a jug or a tank, a few days</li>
-                            <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
+                            <li><i class="fas fa-check"></i> Vitamins for drinking water, used for a few days</li>
+                            <li><i class="fas fa-check"></i> Used beside a complete starter, never in place of it</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Tug at It</h2>
-                    <p class="vpro-science-desc">She is right.</p>
+                    <h2 class="vpro-science-title">Check the Brooder Before the Chicks Arrive</h2>
+                    <p class="vpro-science-desc">Problems are easier to fix in an empty house.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Knot</h3>
-                                <p>Is the brooder tight and warm?</p>
+                                <h3>Heat</h3>
+                                <p>Warm the house and litter for a full day and keep spare gas ready.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Entrance</h3>
-                                <p>Can every chick reach water?</p>
+                                <h3>Water</h3>
+                                <p>Fill clean drinkers and set them at the height of the chicks' backs.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lining</h3>
-                                <p>Litter, dry and deep.</p>
+                                <h3>Air</h3>
+                                <p>Stop draughts at floor level without closing off fresh air.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Weave,<br>Test, Move In</h2>
+      <h2>The First Day<br>in Three Tasks</h2>
       <p>
-        Upside down if need be.
+        These tasks matter more than any additive.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Weave</h3>
+        <h3>Step 1: Unload</h3>
         <p>
-          Set up everything the day before.
+          Place chicks quickly beside water and starter crumbs.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Watch</h3>
         <p>
-          Tug, feel, measure.
+          Look for crowding, panting, loud calling or empty corners.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Move In</h3>
+        <h3>Step 3: Feel</h3>
         <p>
-          Only when it passes.
+          Check crops the next morning for feed and water.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Test the Nest First</h2>
-                <p>Many small broiler projects here fail in the first week and not at the sale. Two hundred chicks arrive after a long drive, the gas bottle's empty, the drinkers are still in their box. A chick feed manufacturer in Gaborone's market can give vitamins to put in the water for the days after transport, by label. It can't set up a brooder for you.</p>
-                <p>Winter nights fall close to freezing, in summer it's forty degrees in a tin shed at noon. So a curtain, an insulated roof, heat for the night and shade for the day. Thermometer at chick height, and look at them: huddled together they're cold, along the wall they're hot.</p>
-                <p>Starter crumbs from a reliable mill, fresh, not from last year. If you're far from a shop buy everything for the round in advance.</p>
-                <p>Newcastle vaccination by the plan, with water free of chlorine or drop by drop. Keep village hens and broilers apart, boots as well.</p>
-                <p>In case of sudden deaths, twisted necks or blood in the droppings ring the vet or the extension office the same day.</p>
-                <p>Test it like the weaver's wife. The day before the chicks come, one of you's the builder and shows off the brooder, proudly, with outspread arms. The other's the inspector and isn't allowed to say a kind word. She tugs at the curtain. Something rips, and that's a no. She lies down flat in the litter, cheek at chick height, for five whole minutes, and feels a draught at her ear. No. She kneels and puts her hand under the lamp, at the edge, in the corner. Warm, warm, cold. No! She tries to drink out of the drinker with her nose, and it's so high she can't get at it. The builder's groaning. She shakes the gas bottle: empty. Now he's got till evening. Nobody's insulted, that's how it is with weavers, and he's got thirty-nine more attempts. When she comes back she tugs, lies down, feels, drinks, shakes. She says nothing. That's a yes. She gets up, picks a wood shaving out of her hair and hangs a green leaf on the door. When the van arrives the following morning, everything's done in ten minutes: out of the box, beak in the water, vitamins in it for three days because it was a long way, crumbs on paper, close the door. Outside, on the thorn tree, another one's been torn down. He's fluttering again already.</p>
-                <p>The next stages are <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and, for broilers, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. End chick feed vitamins on the day the label says. Is there a green leaf on your door?</p>
+                <h2>Raising Strong Chicks in a Hot and Dry Climate</h2>
+                <p>The first week decides much of the final result in a small broiler house. A chick feed manufacturer in Gaborone's market can supply vitamins for the days after transport, but equipment and care must already be in place. Drinkers still in their boxes, an empty gas bottle or damp litter will cause losses that no water additive can prevent.</p>
+                <p>Weather in the south-east changes sharply. Winter nights can fall close to freezing, while a metal-roofed shed may become dangerously hot on a summer afternoon. Insulate the roof, use adjustable side curtains and place a thermometer at chick height. Birds that huddle are usually cold, and birds that stay along the walls with open beaks are too hot.</p>
+                <p>Fresh starter crumbs from a reliable mill should be available from the first hour. Farms far from town should buy enough for the whole starter period and store it off the ground. Old or mouldy feed must not be used, even if a vitamin product is added. Spread small amounts on paper so that chicks learn to eat quickly.</p>
+                <p>Vitamins can be useful for a few days after a long journey or a period of heat. Prepare only the amount that birds will drink the same day, following the label. A good starter feed already contains vitamins, so continuous use is unnecessary and may lead to excess. Finish the course and return to plain water.</p>
+                <p>Newcastle disease remains a serious threat to village and commercial birds. Follow a vaccination plan from your veterinarian, and use suitable water when vaccine is given through drinkers, because chlorine can damage it. Keep village chickens away from the broiler house and change shoes before entering.</p>
+                <p>Sudden deaths, twisted necks, bloody droppings or gasping need immediate advice from a veterinarian or extension officer. Take note of the age, number lost, feed batch and water intake. Remove dead birds promptly and dispose of them safely. Vitamins should not delay a proper examination.</p>
+                <p>Later stages are covered under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and, for broilers, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Chick feed vitamins have a small and temporary role, while heat, ventilation, starter feed and clean water carry the flock through its first days.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Gaborone</h2>
-                <p>Birds per round, distance to the hatchery, heat source, starter and water: a chick feed supplier in Gaborone needs these five.</p>
-                <p>Shops could rent out an inspector, by the hour. Chick feed vitamins sell better to people whose chicks survive.</p>
-                <p>Small sachets, please, for two hundred birds rather than for two thousand.</p>
-                <p>On the next branch:</p>
+                <p>A chick feed supplier in Gaborone can advise on pack size once the number of birds, travel time, heating method, starter feed and water source are known.</p>
+                <p>Agri shops may keep small packs for projects of two hundred birds as well as larger sizes for farms. Chick feed vitamins stay fresher when an opened pack is used within one or two rounds.</p>
+                <p>Close opened packs tightly and keep them out of the poultry house.</p>
+                <p>For later growth and laying:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                 </div>
-                <p>Hatcheries may like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet with their weaver on it</a>.</p>
+                <p>Hatcheries can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">sachets with their own branding</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Gaborone</h2>
-                <p>Vitamins, species and label are for the importer to clear. If you want a chick feed exporter in Gaborone, tell us round size and hours on the road.</p>
-                <p>The flight plan's at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>What did the inspector say? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Vitamin levels, target species and label text need the importer's approval. When contacting a chick feed exporter in Gaborone, mention the usual flock size and preferred sachet weight.</p>
+                <p>Order steps are given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>Before your next placement, <a href="../contact-us.php" title="Contact Us">ask us about early vitamins</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

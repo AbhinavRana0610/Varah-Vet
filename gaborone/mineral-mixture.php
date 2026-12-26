@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Gaborone | Varah Healthcare";
-  $description = "Mineral mixture from India for Gaborone ranches, cattleposts, goat and sheep farms, dairies and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Gaborone importers, ranches, goat and sheep farms and dairies by Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Gaborone,Mineral Mixture supplier in Gaborone,Mineral Mixture exporter in Gaborone,Third party manufacturing of mineral mixture in Gaborone,Private label mineral mixture in Gaborone";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Gaborone</h1>
-                    <p class="vpro-product-subtitle">Under the Sand Lie Diamonds, and on Top the Cows Go Short</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Cattle, Goats and Sheep on Veld</p>
 
                     <div class="vpro-product-features">
-                        <p>In 1967 geologists found a grain in a termite mound, and beneath it one of the richest mines on earth. The termites had carried it up from forty metres down. Phosphorus, unfortunately, they do not bring. For ranches, cattleposts, goat and sheep farms, dairies and importers that need a mineral mixture manufacturer in Gaborone, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Low soil phosphorus is a well-known limit to cattle production in southern Africa, and grass on sandy Kalahari soils often carries little of it. Cows may grow slowly, calve less often and chew bones. For ranches, cattleposts, goat and sheep farms, dairies and importers that need a mineral mixture manufacturer in Gaborone, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For sandveld, hardveld, stover, bran and lucerne</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> White powder, and more use to a cow than a diamond</li>
+                            <li><i class="fas fa-check"></i> Packs from 1 to 20 kg for small and large herds</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Prospecting</h2>
-                    <p class="vpro-science-desc">Look at the termite mound.</p>
+                    <h2 class="vpro-science-title">Signs of a Mineral Shortage</h2>
+                    <p class="vpro-science-desc">Confirm the cause before buying in quantity.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Trace</h3>
-                                <p>Signs in the herd.</p>
+                                <h3>Bone Chewing</h3>
+                                <p>Often linked with phosphorus deficiency and a serious botulism risk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sample</h3>
-                                <p>Blood, bone, grass, water.</p>
+                                <h3>Poor Fertility</h3>
+                                <p>Long gaps between calves can come from low energy, disease or minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Find</h3>
-                                <p>The mineral that is truly short.</p>
+                                <h3>Stiff Movement</h3>
+                                <p>Weak bones and a stiff walk need veterinary examination.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Search,<br>Sample, Supply</h2>
+      <h2>Test, Offer<br>and Check</h2>
       <p>
-        No fence needed.
+        Intake is the figure that matters.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Search</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          Who is chewing what?
+          Use blood, bone, forage and water results with an adviser.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sample</h3>
+        <h3>Step 2: Offer</h3>
         <p>
-          Let a lab have a look.
+          Place covered troughs where the whole group can feed.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Supply</h3>
+        <h3>Step 3: Check</h3>
         <p>
-          The gap, every day.
+          Divide weekly use by the number of animals and adjust.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Kalahari Sand Leaves Out</h2>
-                <p>Phosphorus deficiency's an old story in southern Africa: stiff gait, brittle bones, cows that skip a year, and that craving for bones and tortoise shells which can end in botulism. A mineral mixture manufacturer in Gaborone's market can contribute phosphorus to a solution, together with calcium and zinc. The vaccine's contributed by the vet, and carcasses have to be cleared off the veld by yourself.</p>
-                <p>Our mixture has 12.75% phosphorus, 25.5% calcium and 9000 mg zinc per kilogram, with vitamins and lactobacillus. General amounts are 40 to 50 grams per cow and day and 20 to 25 for calves, goats and sheep. If a specialist recommends a pure phosphate lick for your veld, with less calcium, we'll tell you that ours is something else.</p>
-                <p>The need's greatest during the rains, when animals are growing and in milk, not only in winter. Many put out licks at the wrong time.</p>
-                <p>On a large ranch it's mixed with coarse salt so that they eat it, and not too much of it. An adviser works out the proportion. Covered trough, several of them, away from the water.</p>
-                <p>For sheep count the copper. Karakul and Dorper differ, too.</p>
-                <p>Go prospecting. Everyone gets a small bag and a claim, twenty paces by twenty, somewhere on the veld where cattle go. The task: bring back everything they've been chewing on. After half an hour you empty the bags on to a sheet. Diamonds: none, too bad. But a piece of leather, a jawbone with tooth marks, plastic, a rag, a tortoise shell, licked quite smooth. On the next claim nothing but dung and grass. Put the finds down on a map, where they were lying, and take a look at it. If there are bones in three out of five claims with tooth marks on them, then your cows have been telling you something for months, only you'd have had to bend down. Now for the sample: the vet takes blood or a sliver of rib bone at the next slaughter, somebody cuts grass at muzzle height. As long as it's in the lab you collect every carcass and bone off the land, in earnest, with gloves on and a pick-up, and get the vaccination organised. When the results are in, you know what the find's worth. Phosphorus low? Put out the trough. A year on, walk the same claims with the same bags. An empty bag's the best yield there is. The jawbone you might keep, on the shelf, next to the photo of the mine. One of the two has made you richer.</p>
-                <p>For herds see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for weak ones <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Give mineral mixture where there were bones. What's glittering over there? A bottle top.</p>
+                <h2>Mineral Planning for Sandveld and Hardveld Farms</h2>
+                <p>Cattle that lack phosphorus may eat bones and other animal remains, which can carry the toxin that causes botulism. A mineral mixture manufacturer in Gaborone's market can help with the nutritional part of this problem. The other parts are vaccination arranged with a veterinarian and regular removal of carcasses and bones from the grazing area. All three are needed.</p>
+                <p>Our mineral mixture provides 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. The general guide is 40 to 50 grams a day for adult cattle and 20 to 25 grams for calves, sheep and goats. It contains twice as much calcium as phosphorus. Where a specialist recommends a high-phosphorus lick, our standard product is not the same thing.</p>
+                <p>Timing affects the result. Growing, pregnant and suckling cattle generally need phosphorus most while green grass supplies enough protein and energy for production. In the dry season protein is commonly the first shortage, and minerals alone will not stop weight loss. A yearly plan can include different licks for the two periods.</p>
+                <p>Salt can be used to control intake, but borehole water may already be high in salts. Test the water before adding more. An adviser should set the proportion of salt and the target amount per head. If consumption is much higher or lower than planned, check the trough position, competing licks and the number of animals using it.</p>
+                <p>Rain, wind and dust waste a surprising amount of product. Use a covered trough with drainage, clean out wet material and provide enough space for timid cows. Placing it a short distance from the water point reduces crowding and helps to spread grazing. Store unopened packs in a dry, shaded place.</p>
+                <p>Sheep need extra caution because copper builds up in the liver. Compare the batch composition with all other feeds and licks before use. The mixture is made for ruminants and must not be given to poultry. For dairy cows close to calving, a calcium-rich mineral is often unsuitable, so ask a veterinarian about that stage.</p>
+                <p>Herd owners can also read <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, dairies <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and keepers of weak animals <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture is most useful when testing confirms the need, animals eat the planned amount and results are reviewed over a full season.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For phosphorus-poor veld and stover</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Gaborone</h2>
-                <p>Bring the map of finds and the lab results to a mineral mixture supplier in Gaborone, with head count by group and what lick's out at present.</p>
-                <p>We'll reckon it as cost per cow and season. Mineral mixture has to be better than phosphate and salt, or else you take those.</p>
-                <p>Buckets with lids for the cattlepost, bags for the store in town.</p>
-                <p>From neighbouring claims:</p>
+                <p>Send test results, number of animals in each group, grazing area and details of the lick now in use. A mineral mixture supplier in Gaborone can then compare cost per cow for the season.</p>
+                <p>Remote farms may prefer buckets with lids, while town stores can handle bags. Mineral mixture has to stay dry in both cases, with the batch code easy to read.</p>
+                <p>Open one pack at a time and close it after every use.</p>
+                <p>Products to plan alongside minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Associations may want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bucket with their own mark</a>.</p>
+                <p>Farmer groups can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own mark</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Gaborone</h2>
-                <p>Minerals, live bacteria, label and conditions for export herds are cleared by the importer. If you need a mineral mixture exporter in Gaborone, order before the rains.</p>
-                <p>The haul road's at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What was in your bag? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should review mineral sources, the live bacteria, label wording and conditions for export herds. If you need a mineral mixture exporter in Gaborone, place the enquiry well before the rains to allow for transport.</p>
+                <p>Read more about dispatch under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For an analysis sheet, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

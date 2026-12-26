@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Windhoek | Varah";
-  $description = "Animal feed supplements from India for Windhoek importers, feed shops, cattle, sheep, goat, dairy and poultry farms, made by Varah Healthcare to order.";
+  $description = "Animal feed supplements from India for Windhoek importers, feed shops and co-ops serving cattle, sheep, goat, dairy and poultry farms, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Windhoek,Animal feed supplements supplier in Windhoek,Animal feed supplements exporter in Windhoek,Third party manufacturing of animal feed supplements in Windhoek,Private label animal feed supplements in Windhoek,Veterinary feed supplements Windhoek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Windhoek</h1>
-                    <p class="vpro-product-subtitle">A Little Black Beetle Climbs to the Top of the Dune Before Sunrise, Stands on Its Head in the Fog, and Waits Until a Drop Has Run Down Its Back Into Its Mouth</p>
+                    <p class="vpro-product-subtitle">Seasonal Supplements for Namibian Cattle, Sheep, Goat, Dairy and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>It hardly ever rains there. But in the morning the fog comes from the sea, white, cold, for an hour. Everyone who lives in the sand knows that hour. The beetle's wing cases have tiny bumps on them, that's where the water settles. At eight the sun's there, and it's all over. It's drunk almost half its own weight. For importers, feed shops and farms that need an animal feed supplements manufacturer in Windhoek, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Namibia is one of the driest countries in southern Africa, and most of its livestock lives on natural grazing. The short green season and the long dry period call for different supplements. For importers, feed shops, co-ops and farms that need an animal feed supplements manufacturer in Windhoek, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed shops, mills and co-ops</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats, dairies and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> On your head, at the right hour</li>
+                            <li><i class="fas fa-check"></i> Product choice based on season, species and grazing</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Crest With Your Tail in the Air</h2>
-                    <p class="vpro-science-desc">Don't move. It's coming.</p>
+                    <h2 class="vpro-science-title">A Feeding Calendar for Dry Country</h2>
+                    <p class="vpro-science-desc">Dates vary with district and rainfall.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Fog</h3>
-                                <p>The rains. Grass is good for a short while.</p>
+                                <h3>Green Season</h3>
+                                <p>From about January to April, phosphorus and salt are often the main additions for cattle.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drop</h3>
-                                <p>A supplement. Tiny, for what's truly scarce.</p>
+                                <h3>Early Dry Season</h3>
+                                <p>Grazing is still available, but its protein value is falling.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Eight O'Clock</h3>
-                                <p>The dry months. You have to be ready then.</p>
+                                <h3>Late Dry Season</h3>
+                                <p>Protein, roughage and lower stock numbers matter more than minerals.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Climb,<br>Tilt, Drink</h2>
+      <h2>Plan Before<br>the Season Changes</h2>
       <p>
-        For an hour.
+        Early decisions give more choices.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Climb</h3>
+        <h3>Step 1: Estimate</h3>
         <p>
-          Plan before the season turns, not after.
+          Compare available grazing with the number of animals and months ahead.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tilt</h3>
+        <h3>Step 2: Decide</h3>
         <p>
-          Set water, grazing and stock numbers right.
+          Set dates for buying feed, selling stock and changing licks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Drink</h3>
+        <h3>Step 3: Order</h3>
         <p>
-          Take up what's missing, at the time it's missing.
+          Allow time for registration, shipping and delivery to the farm.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Scarce, and When?</h2>
-                <p>In March the veld's green and needs hardly anything. In September it's straw. An animal feed supplements manufacturer in Windhoek's market asks about the month before asking about the product. In the rains it's phosphorus that's low nearly everywhere there, and that's when cows can use it. In the dry season it's protein, and no mineral makes up for that, you need a lick with protein or bush feed or fewer mouths.</p>
-                <p>So first count: how much grass, how many animals, until when? Selling early in a drought hurts less than burying in November. Then water, how far, how salty?</p>
-                <p>After that the drop: phosphorus, salt, trace elements, for sheep without copper that isn't needed. Vaccines against botulism and anthrax, as the state vet lays down.</p>
-                <p>Feeds need registering there under a law of their own. The importer applies, and we supply papers. North of the veterinary fence there are other rules for moving animals and products, ask locally.</p>
-                <p>Horses, donkeys, ostriches, game, dogs: not on our labels.</p>
-                <p>Don't move! On the dune behind the shed the uncle's standing on his head, his trousers have slipped, he's got his mouth open. It's noon. There's sand running in. Fog! he calls. The goat, that's the nephew with a wool beard, is licking his foot. What month is it? asks the grandmother. He doesn't know, he's upside down. She turns him round. October. Then there's no point in that bucket there, that's for the rains, says the girl, she's reading the sack. He's got eleven sacks. What are they short of now? The vet's picking up a handful of grass, it crumbles. Protein. So pods, chopped bush, that lick there, and those five go to the auction on Friday, before they've got ribs. In January, says the grandmother, when it's green, then we'll fetch out the other sack, a spoonful each. She writes the hour on it. In January they're all standing in the wet grass, the uncle's got his tongue out, one drop. A biologist had come for a week to look at that beetle, she stayed for fifty years. In the beginning she had a tent. On one of the last mornings somebody pushed her up the dune in a chair with fat tyres. They sat there, it was grey, quite quiet. One came up, stood on its head. She leaned forward a bit, till her hair was wet. A drop ran down her nose. Eight o'clock, she said.</p>
-                <p>For the right hour: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are a drop. What month have you got?</p>
+                <h2>Supplement Planning for Namibian Farms</h2>
+                <p>The calendar is as important as the product list in Namibia. An animal feed supplements manufacturer in Windhoek's market has to know whether a customer is preparing for green grass or for the last dry months. Phosphorus can be valuable while cattle are growing and producing milk on green veld. By September the same animals may need protein and roughage much more urgently.</p>
+                <p>Stocking rate comes before supplementation. When the rains fail, farmers have to compare the remaining grass with the number of animals and decide early which stock to sell. Waiting until cattle are weak lowers their value and raises the feed bill. A supplement can improve the use of dry grass, but only if there is still enough grass to eat.</p>
+                <p>Livestock farming changes from region to region. Cattle dominate much of the centre and north, while sheep and goats are more important in the arid south. Dairies and poultry houses depend mainly on bought or irrigated feed. A shop in the capital that supplies all these customers needs clear species labels and separate shelves for ruminant and poultry products.</p>
+                <p>Water quality should be part of every enquiry. Many farms rely on boreholes, and some supplies contain high levels of salts, fluoride or nitrate. Salty water changes how much lick animals take and can affect powders dissolved for poultry. A laboratory report helps the adviser to choose a suitable carrier and inclusion rate.</p>
+                <p>Feed products generally need registration before sale, and import conditions also have to be met. The importer makes the application and checks the label with the competent authority. Different movement rules apply on each side of the veterinary cordon fence, so farmers should ask the veterinary service before moving animals or animal products.</p>
+                <p>Outlying farms may collect supplies only once every few weeks. Moisture-proof packs with an easily read batch number are useful on such routes. Store them in shade, above the floor and away from diesel, dip and rodent bait. Buy an amount that will be finished before the expiry date.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for grazing stock, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for feed changes and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks. Animal feed supplements give useful support when season, grazing and water have been considered together and intake is checked regularly.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Windhoek</h2>
-                <p>Month, veld, head, water: an animal feed supplements supplier in Windhoek stands on their head for that first. Species, importer.</p>
-                <p>Co-ops know which district's had rain. Animal feed supplements for the green season can be ordered there in October.</p>
-                <p>In the shade, dry, off the floor.</p>
-                <p>On the same dune:</p>
+                <p>Month, district, grazing condition, species and head count are the first details that an animal feed supplements supplier in Windhoek needs. Add the water analysis if one is available.</p>
+                <p>Co-ops can use branch sales and local rainfall to plan the next order. Animal feed supplements for the green season should be discussed several months before the first rain.</p>
+                <p>State whether the farms sell to export abattoirs, since this may limit ingredients.</p>
+                <p>Products for the main farming systems:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your own mark in the sand: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Shops and co-ops can also request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Windhoek</h2>
-                <p>Everything's made in one place in India and tested batch by batch. If you need an animal feed supplements exporter in Windhoek, let the importer find out how long registration takes, then count back from the rains.</p>
-                <p>Before eight: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Is it coming? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We manufacture in India and test each batch before dispatch. An animal feed supplements exporter in Windhoek can prepare a realistic schedule after the importer has asked how long registration and permits may take.</p>
+                <p>The order stages are listed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To plan for the coming season, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,17 +278,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Above all protein and enough roughage. Minerals on their own don't fill a cow.</p>
+                        <p>Mainly protein and enough roughage. Minerals alone cannot maintain body condition when the grazing is poor or nearly finished.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>And in the rains?</span>
+                        <span>What do cattle need in the rains?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often phosphorus and salt. An animal feed supplements supplier in Windhoek should ask about your district and grass.</p>
+                        <p>Often phosphorus and salt. An animal feed supplements supplier in Windhoek should ask about your district, water and grass.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, item, volume, importer. Contact us as an animal feed supplements exporter in Windhoek with those.</p>
+                        <p>The species, product, volume, pack size and importer. Contact us as an animal feed supplements exporter in Windhoek with these details.</p>
                     </div>
                 </div>
             </div>
@@ -324,15 +324,15 @@
       "name": "What do cattle need in the dry season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Above all protein and enough roughage. Minerals on their own don't fill a cow."
+        "text": "Mainly protein and enough roughage. Minerals alone cannot maintain body condition when the grazing is poor or nearly finished."
       }
     },
     {
       "@type": "Question",
-      "name": "And in the rains?",
+      "name": "What do cattle need in the rains?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often phosphorus and salt. An animal feed supplements supplier in Windhoek should ask about your district and grass."
+        "text": "Often phosphorus and salt. An animal feed supplements supplier in Windhoek should ask about your district, water and grass."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "What do you need for a price?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, item, volume, importer. Contact us as an animal feed supplements exporter in Windhoek with those."
+        "text": "The species, product, volume, pack size and importer. Contact us as an animal feed supplements exporter in Windhoek with these details."
       }
     }
   ]

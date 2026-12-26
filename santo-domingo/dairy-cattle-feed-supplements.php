@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements in Santo Domingo | Varah";
-  $description = "Dairy cattle feed supplements supplier in Santo Domingo: Varah Healthcare, India, offers energy, calcium and udder items for dairies and vets.";
+  $description = "Dairy cattle feed supplements supplier in Santo Domingo: Varah Healthcare, India, offers energy, calcium, udder and breeding items for farms and co-ops.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Santo Domingo,Dairy Cattle Feed Supplements supplier in Santo Domingo,Dairy Cattle Feed Supplements exporter in Santo Domingo,Third party manufacturing of dairy cattle feed supplements in Santo Domingo,Private label dairy cattle feed supplements in Santo Domingo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Santo Domingo</h1>
-                    <p class="vpro-product-subtitle">Before Easter They Cook a Sweet Cream From Red Beans, in Pots So Big That It Has to Be Given Away Up and Down the Street</p>
+                    <p class="vpro-product-subtitle">Feeding Support for Dual-Purpose Herds, Specialised Dairies and Cheese Producers</p>
 
                     <div class="vpro-product-features">
-                        <p>Beans, boiled soft, put through a sieve. Coconut milk, cow's milk, sweet potato, cinnamon, cloves, raisins. Stir. On top float little round biscuits with a cross on. Then the children go round with yoghurt pots: from number four to number nine, from number nine to number four. By evening every fridge has six kinds in it, and everyone says their mother's is better. For dairies, co-ops, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Santo Domingo, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>A large share of Dominican milk comes from dual-purpose herds, in which crossbred cows raise a calf and are milked for sale or cheese making. Specialised dairies with higher yields need a different feeding plan. For dairies, co-ops, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Santo Domingo, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dual-purpose herds, dairies and cheese makers</li>
                             <li><i class="fas fa-check"></i> For tropical grass, cane, silage, citrus pulp, bran and concentrate</li>
                             <li><i class="fas fa-check"></i> For heat, calving, breeding, ticks and milk solids</li>
-                            <li><i class="fas fa-check"></i> A big pot, fairly shared out</li>
+                            <li><i class="fas fa-check"></i> Feeding by stage of lactation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Big Pot</h2>
-                    <p class="vpro-science-desc">Got a yoghurt pot?</p>
+                    <h2 class="vpro-science-title">Three Groups With Different Needs</h2>
+                    <p class="vpro-science-desc">Even a small herd can be fed this way.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Beans</h3>
-                                <p>Fodder. Most of it, and cooked long.</p>
+                                <h3>Fresh Cows</h3>
+                                <p>The first hundred days bring the highest demand for energy and protein.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Raisins</h3>
-                                <p>Extras. Lovely, but only for some.</p>
+                                <h3>Mid to Late Lactation</h3>
+                                <p>Good forage may cover most needs when yield is moderate.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Biscuits</h3>
-                                <p>Bought feed. By number, not by handful.</p>
+                                <h3>Dry Cows</h3>
+                                <p>They need steady condition, shade and a suitable mineral plan.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sieve,<br>Stir, Share</h2>
+      <h2>Sort, Balance<br>and Follow Up</h2>
       <p>
-        From door to door.
+        Coloured neckbands make groups easy to recognise.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sieve</h3>
+        <h3>Step 1: Sort</h3>
         <p>
-          Sort cows by stage and yield.
+          Mark each cow by lactation stage and expected calving date.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stir</h3>
+        <h3>Step 2: Balance</h3>
         <p>
-          Mix a base ration all can eat.
+          Share forage and concentrate according to need.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Share</h3>
+        <h3>Step 3: Follow Up</h3>
         <p>
-          Give the extras by need.
+          Record milk, condition, heat and pregnancy results.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Gets the Raisins?</h2>
-                <p>All get the same ladle, that's how it's done, because it's quick. A dairy cattle feed supplements manufacturer in Santo Domingo's market would like to introduce you to three pots. One for those who calved less than three months ago. One for those in the middle. One for those going dry. The base is the same, the raisins aren't.</p>
-                <p>In the base: young grass, cut at five weeks, chopped cane with protein, silage for the dry months. Citrus pulp's got plenty of energy, get her used to it slowly, and watch the calcium in it. Water: a hundred litres, in the shade.</p>
-                <p>The heat takes most of it. Crossbreds bear it, black-and-whites pant. So milk earlier, shade cloth, a sprinkler and a fan in the waiting yard, feed at night.</p>
-                <p>Protected fat's for the first pot, some weeks, provided that yield and price make it worth it.</p>
-                <p>Ticks: plan, rotation, a vet. Udder: hands, cloths, dip. Cheese from pasteurised milk.</p>
-                <p>Share it out. In the washing tub there's red cream, eleven litres, the uncle's stirring with an oar, and all over it there are raisins, he's just emptied in the whole lot. First come, first served! The big one goes first, the neighbour, she's got a bucket. She fishes. Raisins gone. Then comes a thin one, she'd had a baby last week, she gets bean. Hm, says the vet. The girl puts three pots down: blue, yellow, white. In the tub now there's only cream, good, thick, the same for everybody. The raisins are in a jar, with a lid, and that's in the grandmother's apron. Blue? Four spoons, says the slip, you've just calved, for ten weeks. Yellow: one. White: none, my dear, you're already round. But I like raisins! says the neighbour. I know. The nephew goes from door to door with it, and gets a different one back each time, he's got six moustaches by now. At night in the fridge the uncle tries number nine's. It's better than theirs. He won't tell anyone about that. In one street there's a house where the mother died in January. She'd always made the biggest pot. In Lent her children didn't know how much sugar. That afternoon there were nineteen yoghurt pots on the doorstep. They tasted every one. That one, said the youngest, at the seventh. It was from the woman mother hadn't been speaking to.</p>
-                <p>In the base: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. New feeds: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are in the apron. Blue, yellow or white?</p>
+                <h2>Better Use of Forage and Concentrate in Milk Herds</h2>
+                <p>Giving every cow the same scoop is quick, but it wastes feed. Late-lactation cows may become fat while fresh cows lose too much weight. A dairy cattle feed supplements manufacturer in Santo Domingo's market should therefore ask how many animals are in each stage. Products can then be directed to the cows with a real need instead of being spread across the whole herd.</p>
+                <p>Good forage is the cheapest support for milk. Cut tropical grass young, reserve part of the rainy season growth as silage and keep cows off flooded paddocks. Chopped cane can help in the dry months, together with a planned protein source. If the basic ration is short, fertility declines before many owners notice the loss of milk.</p>
+                <p>Citrus pulp can replace part of the grain where it is available. It contains digestible fibre and energy, and it is rich in calcium but low in phosphorus. Introduce it over two weeks and have the mineral balance adjusted. Fresh pulp spoils quickly in warm weather, so small deliveries are safer than a large heap.</p>
+                <p>Cows need water within easy reach and shade during the hottest hours. Crossbreds with zebu blood cope better than Holsteins, but they also reduce intake in humid heat. Early milking, night grazing and sprinklers with fans in the waiting yard are practical measures. High-energy powders have little effect when a cow is too hot to eat.</p>
+                <p>Protected fat is best limited to fresh cows with enough production to use the extra energy. Dry cows and low producers rarely need it. In dual-purpose herds, the calf's milk share also matters. Weigh calves and record saleable milk together, because an apparent gain in the bucket may come at the expense of calf growth.</p>
+                <p>Clean milk is essential for farms that produce cheese. Wash hands, dry teats, use a separate cloth for each cow and cool milk promptly. The udder item is a supplement and does not cure mastitis. Milk from sick or treated cows must be kept out for the full withdrawal period, and pasteurisation protects people from diseases such as brucellosis.</p>
+                <p>For minerals read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for cows at risk near calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for new feeds <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should follow the lactation stage and be reviewed whenever pasture or yield changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to dual-purpose and dairy herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Santo Domingo</h2>
-                <p>How many are in blue, yellow and white? That's a dairy cattle feed supplements supplier in Santo Domingo's first question. Litres, breed, shade after that.</p>
-                <p>Cheese makers know by the vat whose milk is thin. Dairy cattle feed supplements could be recommended there, farm by farm.</p>
-                <p>Cool store. Fat goes rancid in the heat.</p>
-                <p>In the next fridge:</p>
+                <p>Tell a dairy cattle feed supplements supplier in Santo Domingo how many cows are fresh, in late lactation and dry, along with the forages and concentrate used for each group.</p>
+                <p>Co-operatives can collect this information on one form for all members. Dairy cattle feed supplements may then be ordered in suitable quantities without treating every farm alike.</p>
+                <p>Add the average milk yield if records are available.</p>
+                <p>Useful pages for milk producers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops might cook <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pot of their own</a>.</p>
+                <p>Dairy groups may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Santo Domingo</h2>
-                <p>Fat source, registration, Spanish directions: the importer's job. If you need a dairy cattle feed supplements exporter in Santo Domingo, tell us how many calve in which month.</p>
-                <p>Door to door: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Got a pot? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ingredients, origin and label text have to be reviewed for food-producing animals. If you need a dairy cattle feed supplements exporter in Santo Domingo, ask your importer which documents are required for each formula.</p>
+                <p>The working order is shown under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you keep a dual-purpose herd or a specialised dairy? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -262,7 +262,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Same fodder for all, extras by hand at milking, marked with coloured neckbands.</p>
+                        <p>Offer all cows the same good forage and give concentrate individually at milking. Coloured neckbands show who should receive more.</p>
                     </div>
                 </div>
 
@@ -282,7 +282,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually not. A dairy cattle feed supplements supplier in Santo Domingo should save you that money.</p>
+                        <p>Usually not. A dairy cattle feed supplements supplier in Santo Domingo should look at body condition and forage before suggesting one.</p>
                     </div>
                 </div>
 
@@ -292,7 +292,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Number per group, litres, fodder. Contact us as a dairy cattle feed supplements exporter in Santo Domingo.</p>
+                        <p>The number of cows per group, average litres and main forages. Contact us as a dairy cattle feed supplements exporter in Santo Domingo with these figures.</p>
                     </div>
                 </div>
             </div>
@@ -310,7 +310,7 @@
       "name": "How do I feed by group with twenty cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Same fodder for all, extras by hand at milking, marked with coloured neckbands."
+        "text": "Offer all cows the same good forage and give concentrate individually at milking. Coloured neckbands show who should receive more."
       }
     },
     {
@@ -326,7 +326,7 @@
       "name": "Do dry cows need energy products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually not. A dairy cattle feed supplements supplier in Santo Domingo should save you that money."
+        "text": "Usually not. A dairy cattle feed supplements supplier in Santo Domingo should look at body condition and forage before suggesting one."
       }
     },
     {
@@ -334,7 +334,7 @@
       "name": "What do you need for an offer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Number per group, litres, fodder. Contact us as a dairy cattle feed supplements exporter in Santo Domingo."
+        "text": "The number of cows per group, average litres and main forages. Contact us as a dairy cattle feed supplements exporter in Santo Domingo with these figures."
       }
     }
   ]

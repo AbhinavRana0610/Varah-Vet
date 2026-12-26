@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Santo Domingo | Varah";
-  $description = "Calcium liquid from India for Santo Domingo dairies, egg farms, vets, wholesalers and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Santo Domingo dairies, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Santo Domingo,Calcium Liquid supplier in Santo Domingo,Calcium Liquid exporter in Santo Domingo,Third party manufacturing of calcium liquid in Santo Domingo,Private label calcium liquid in Santo Domingo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Santo Domingo</h1>
-                    <p class="vpro-product-subtitle">Down in the Cave There Is a Lake, and a Man Pulls You Across It on a Raft, Hand Over Hand Along a Rope, in the Dark</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Defined Uses in Cows and Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>In the middle of the city, behind a car park. Three hundred and something steps down, ferns, dripping. The roof's limestone, the water's blue as ink. He says: sit in the middle, please. Then he takes hold of the wet rope and pulls. No engine, no paddle. It's sixty metres. You hear only drops, and him breathing. On the other side there's a hole in the ceiling, and daylight. For dairies, egg farms, vets, wholesalers and importers that need a calcium liquid manufacturer in Santo Domingo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>The need for extra calcium is greatest in a short period around calving, and only some cows require it. Laying hens have a daily need that should be met mainly by their feed. For dairies, egg farms, vets, wholesalers and importers that need a calcium liquid manufacturer in Santo Domingo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Just for the crossing</li>
+                            <li><i class="fas fa-check"></i> Liquid formats from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Raft</h2>
-                    <p class="vpro-science-desc">Sit in the middle.</p>
+                    <h2 class="vpro-science-title">Three Periods Around Calving</h2>
+                    <p class="vpro-science-desc">Each one needs a different approach.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Near Shore</h3>
-                                <p>The dry weeks. Feed prepares her.</p>
+                                <h3>Three Weeks Before</h3>
+                                <p>Control the diet, body condition, heat and potassium-rich forage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rope</h3>
-                                <p>A dose or two, by a vet's plan.</p>
+                                <h3>Day of Calving</h3>
+                                <p>Observe selected cows closely and consider oral support.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Far Shore</h3>
-                                <p>Eating, standing. No more needed.</p>
+                                <h3>Following Days</h3>
+                                <p>Encourage feed and water intake, and call a vet if a cow weakens.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Board,<br>Pull, Land</h2>
+      <h2>Risk List,<br>Safe Dose, Rest</h2>
       <p>
-        Sixty metres.
+        The routine should be known before the first calving.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Board</h3>
+        <h3>Step 1: Risk List</h3>
         <p>
-          Pick who needs taking across.
+          Include age, milk yield and earlier cases.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pull</h3>
+        <h3>Step 2: Safe Dose</h3>
         <p>
-          Dose at calving, as labelled.
+          Use the labelled amount in a standing cow that can swallow.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Land</h3>
+        <h3>Step 3: Rest</h3>
         <p>
-          Stop when she is eating well.
+          Give her water, forage, shade and a quiet place.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Wide Is Your Lake?</h2>
-                <p>It's about two days wide. A calcium liquid manufacturer in Santo Domingo's market sees people rowing on it for months. It's in that short stretch from just before to just after calving that milk draws more calcium than the bones let go. Before that she needs a different ration, after it she eats her own.</p>
-                <p>Near shore, three weeks: not on freshly fertilised grass with all its potassium, magnesium, shade, a middling condition. A nutritionist can set acidic salts, and they test the urine for it.</p>
-                <p>The rope's for those on the vet's list: older, high-yielding, been down before. By mouth, standing, swallowing, at the times on the label. A cross with six litres swims across by herself.</p>
-                <p>Lying, cold, neck bent: no bottle. Vet, vein.</p>
-                <p>For hens the lake's a hot week. Complete feed, D3, coarse limestone in the afternoon, cool water, then some days of liquid, if hens are named.</p>
-                <p>Calcium Gold's got 6000 mg calcium in 100 ml, Calcium Xtrapower 3000 mg, plus D3, B12, phosphorus, Shatavari, Jivanti. The importer clears the plants.</p>
-                <p>Pull. The cellar's under water, up to the ankles, a pipe's burst, and the uncle makes the best of it: he's lying on the airbed with a torch. The nephew's to be ferried over. Off! With what? He paddles with his hands. They're turning in a circle. In the middle they stop, it's dark, something's dripping. Help, says the nephew, quite quietly. Then: light. The girl's stretched the washing line from the banister to the boiler. Hold on to that, she says. Hand over hand. Swish. It moves. On the stairs over here sits the grandmother, she's been feeding him up for three weeks, not too much, not too little. On the other side's the vet with a towel. One pull at the start, one in the middle, that's at twelve hours, more it doesn't say on it. Bump. There. He gets off, and he's hungry. The uncle would like to pull him back again, and over, and back, he's got the hang of it now. What for? asks the girl. He's across. The ferryman down in the cave has been doing it for thirty years. His palms are like leather. He's worked out that he's pulled himself round the earth once, or almost. He was asked if he didn't want to go there for once. He looked over at the hole with the light. He goes there forty times a day, he said.</p>
-                <p>Near shore: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a rope of sixty metres. Who's in the middle just now?</p>
+                <h2>Calcium Support Around Calving and in Egg Production</h2>
+                <p>A crossbred cow that gives six litres a day rarely faces the same calcium demand as a high-yielding Holstein. A calcium liquid manufacturer in Santo Domingo's market should explain this difference before discussing drums or bottles. Specialised dairies may have several animals on the risk list each month. A dual-purpose herd may have none for a whole season.</p>
+                <p>The dry cow ration deserves the first correction. Forage from heavily fertilised land can contain high potassium, and calcium-rich feeds such as citrus pulp may be unsuitable close to calving. Magnesium also influences how calcium is used. A nutritionist can compare these factors and decide whether an acidifying diet is practical on the farm.</p>
+                <p>Oral products are for cows that stand and swallow without difficulty. Speak quietly, keep the head level and give the liquid in small amounts. Read the label for the interval between doses. More bottles do not mean more safety, and a healthy cow should return to forage and water as soon as possible.</p>
+                <p>If a cow lies down with cold ears, muscle weakness or her head turned to the flank, stop all oral products. She may be unable to swallow. Contact a veterinarian straight away and support her on her breastbone in the shade. Injections of calcium into a vein must be left to a trained professional.</p>
+                <p>Egg farms should compare feed intake, water temperature, hen age and limestone particle size when shells become weak. Heat makes hens eat less and changes their breathing, which can reduce shell strength. Better airflow and coarse limestone in the afternoon are basic measures. A liquid is considered only if the label includes layers and gives a dose.</p>
+                <p>Calcium Gold supplies 6000 mg calcium in each 100 ml, while Calcium Xtrapower supplies 3000 mg. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are also listed. The importer must check the plants, the vitamin content and the claims. Choose the strength with your veterinarian and not simply by the higher number.</p>
+                <p>Continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for lactation, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily ruminant needs and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for shell problems. Calcium liquid should remain a planned measure for selected animals, with the dose and time written down.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Santo Domingo</h2>
-                <p>Who's calving, how many times before, how many litres? A calcium liquid supplier in Santo Domingo looks along the shore first. For hens weeks, heat, grit.</p>
-                <p>Vets like half litres, big dairies five. Calcium liquid in canisters makes sense for layer houses with a dosing pump.</p>
-                <p>As cool as the cave, if you can.</p>
-                <p>On the same lake:</p>
+                <p>Number of calvings, average milk, previous milk fever cases and layer numbers are the main facts for a calcium liquid supplier in Santo Domingo.</p>
+                <p>Farms with few cases can choose small bottles. Calcium liquid in canisters makes sense only when a regular, documented need exists and the opened container can be stored correctly.</p>
+                <p>Shake or mix the product only as the label directs.</p>
+                <p>Pages that complete the plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers can pull <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a raft of their own</a>.</p>
+                <p>Wholesalers may choose <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Santo Domingo</h2>
-                <p>The two plants, class, registration, Spanish dosing text: importer. If you need a calcium liquid exporter in Santo Domingo, please state both strengths in the request.</p>
-                <p>To the daylight: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>In the middle? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Sea transport requires tight caps, upright packing and strong cartons. If you need a calcium liquid exporter in Santo Domingo, agree with the importer on ingredients, bottle size and Spanish directions before production.</p>
+                <p>Shipment planning is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Is your enquiry for cows or layers? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As labelled, usually around calving only. After that good feed should do it.</p>
+                        <p>Follow the label. Oral calcium is normally used only around calving, and a suitable ration should cover the need afterwards.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do crossbreds need it?</span>
+                        <span>Do crossbred cows need it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Seldom at low yields. Let a vet name the exceptions.</p>
+                        <p>Seldom at low yields. Ask your veterinarian to name the individual cows that may benefit, based on age and history.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can it replace the drip?</span>
+                        <span>Can it replace an injection from the vet?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Never in a cow that's down. A calcium liquid supplier in Santo Domingo should say that before selling.</p>
+                        <p>No. If a cow is down, call a veterinarian and give nothing by mouth. A calcium liquid supplier in Santo Domingo should state this before selling.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which size for a layer house?</span>
+                        <span>Which size suits a layer house?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually canisters. Contact us as a calcium liquid exporter in Santo Domingo with litres of water per day.</p>
+                        <p>That depends on the daily water use and the labelled dose. Contact us as a calcium liquid exporter in Santo Domingo with the number of hens.</p>
                     </div>
                 </div>
             </div>
@@ -323,31 +322,31 @@
       "name": "How many doses does a cow need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As labelled, usually around calving only. After that good feed should do it."
+        "text": "Follow the label. Oral calcium is normally used only around calving, and a suitable ration should cover the need afterwards."
       }
     },
     {
       "@type": "Question",
-      "name": "Do crossbreds need it?",
+      "name": "Do crossbred cows need it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Seldom at low yields. Let a vet name the exceptions."
+        "text": "Seldom at low yields. Ask your veterinarian to name the individual cows that may benefit, based on age and history."
       }
     },
     {
       "@type": "Question",
-      "name": "Can it replace the drip?",
+      "name": "Can it replace an injection from the vet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Never in a cow that's down. A calcium liquid supplier in Santo Domingo should say that before selling."
+        "text": "No. If a cow is down, call a veterinarian and give nothing by mouth. A calcium liquid supplier in Santo Domingo should state this before selling."
       }
     },
     {
       "@type": "Question",
-      "name": "Which size for a layer house?",
+      "name": "Which size suits a layer house?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually canisters. Contact us as a calcium liquid exporter in Santo Domingo with litres of water per day."
+        "text": "That depends on the daily water use and the labelled dose. Contact us as a calcium liquid exporter in Santo Domingo with the number of hens."
       }
     }
   ]

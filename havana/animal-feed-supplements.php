@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Havana | Varah";
-  $description = "Animal feed supplements from India for Havana importers, farm co-operatives, cattle, goat, dairy and poultry farms, made by Varah Healthcare to order.";
+  $description = "Animal feed supplements from India for Havana importers, co-operatives and farms with cattle, goats, sheep or poultry, made to order by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Havana,Animal feed supplements supplier in Havana,Animal feed supplements exporter in Havana,Third party manufacturing of animal feed supplements in Havana,Private label animal feed supplements in Havana,Veterinary feed supplements Havana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Havana</h1>
-                    <p class="vpro-product-subtitle">A 1953 Chevrolet, Kept Alive by Patience and a Borrowed Pump</p>
+                    <p class="vpro-product-subtitle">Cattle, Goat, Sheep and Poultry Supplements for Importers and Farm Co-operatives</p>
 
                     <div class="vpro-product-features">
-                        <p>It is turquoise, it shines, and under the bonnet hardly one part is where Detroit put it. The driver knows each rattle by name. He does not add things for fun, he fits what is missing and leaves the rest alone. For importers, co-operatives and farms that need an animal feed supplements manufacturer in Havana, VARAH HEALTHCARE makes cattle, goat, sheep and poultry products at Saharanpur, India.</p>
+                        <p>Farms that supply Havana work with tropical grass, sugar cane, crop residues and whatever concentrate can be obtained. The gap in the ration changes with the season, so the product should follow from the feed and not the other way round. For importers, co-operatives and farms that need an animal feed supplements manufacturer in Havana, VARAH HEALTHCARE makes cattle, goat, sheep and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For authorised importers and farm co-operatives</li>
                             <li><i class="fas fa-check"></i> For cattle, goats, sheep and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, legal checks completed by the buyer first</li>
-                            <li><i class="fas fa-check"></i> Fit the missing part, not a spare one</li>
+                            <li><i class="fas fa-check"></i> Product choice based on the present ration</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Bonnet</h2>
-                    <p class="vpro-science-desc">Careful, it is hot.</p>
+                    <h2 class="vpro-science-title">How the Cuban Feeding Year Affects Product Choice</h2>
+                    <p class="vpro-science-desc">Rainfall decides most of what grazing animals eat.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Engine</h3>
-                                <p>Pasture, forage, water.</p>
+                                <h3>Rainy Months</h3>
+                                <p>From about May to October grass grows quickly, but it is watery and loses quality when it is grazed late.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rattle</h3>
-                                <p>The sign that something is short.</p>
+                                <h3>Dry Months</h3>
+                                <p>Pasture slows down, and cut forage, cane and stored feed have to fill the gap.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Part</h3>
-                                <p>One product, properly fitted.</p>
+                                <h3>Hot Weather</h3>
+                                <p>Shade and water come before any additive, for cattle and poultry alike.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Open, Fit</h2>
+      <h2>From Farm Data<br>to Product List</h2>
       <p>
-        Engine off, please.
+        Collect the facts before comparing products.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: List</h3>
         <p>
-          What changed, and since when?
+          Write down species, numbers, ages and present feeds.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Open</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Look at the ration and the animal.
+          Find out which nutrient is short and by how much.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fit</h3>
+        <h3>Step 3: Select</h3>
         <p>
-          Add only what is missing.
+          Choose the smallest range that closes the gap.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Fit What Is Missing</h2>
-                <p>A mechanic who has kept one car running for forty years does not believe in miracle additives. An animal feed supplements manufacturer in Havana's market should talk to farmers in the same spirit. What do the animals eat now, what did they eat in the dry months, and which part is worn out? The answer may be a mineral, or it may be a water trough.</p>
-                <p>There is an earlier question, however. Before we discuss any product, the buyer should have the legal position checked by their own advisers: applicable law, sanctions, bank, insurance and transport. We give no advice on these matters and suggest no way round them. If the answer is no, the conversation ends there in a friendly manner.</p>
-                <p>If it is yes, the authorised importer confirms how each item is classed, which registration it needs and how the Spanish label must read. We supply composition, specification and batch information.</p>
-                <p>Heat, salt air and hurricanes are hard on a store. Keep cartons high, dry and away from the window, and know which wall the water came through last time.</p>
-                <p>No product here treats disease. Fever, wounds with maggots, or several sick animals at once are for a vet, and quickly.</p>
-                <p>Repair a cow by sound. Bring a stool into the yard at dawn, close your eyes for five minutes and note each noise on a card: chewing, a cough, a chain, a bucket that is scraped empty, hooves on wet concrete. Now open your eyes and go under the bonnet. Which noise came from which animal? The scraping came from the trough of the heifers, who have been out of water since midnight. That's no job for a powder, it's a job for a float valve, and there's one in the drawer with the bent nails. The cough comes from the corner beside the dust heap. The one that isn't chewing stands at the back, and you'd not have seen her with your eyes open, as she looks quite decent from here. Put the cards in a row and write under each the part that's missing: washer, broom, vet, more grass, minerals. Only for the last do you need to buy something. A true mechanic now does one more thing. He fits a single part, starts the engine and listens again, before touching the next. So change one item, wait two weeks, and come back with the stool. If the yard sounds rounder, it was the right part. The car outside, incidentally, has a pump from a washing machine. It wasn't made for it, but somebody measured first.</p>
-                <p>Milk herds can turn to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, grazing stock to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, flocks to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Choose animal feed supplements like spare parts, by measurement.</p>
+                <h2>Choosing Supplements for Mixed Farms Around Havana</h2>
+                <p>A co-operative may keep dairy cows, working oxen, goats, sheep and hens on neighbouring plots. Each group needs its own feeding plan. An animal feed supplements manufacturer in Havana's market should therefore ask for a list of animals and feeds before recommending anything. The answer is often a short one: a mineral for the ruminants, a water-soluble vitamin for young birds and one product kept for periods of stress.</p>
+                <p>Forage quality deserves attention first. Tropical grasses such as king grass and guinea grass are most useful when cut or grazed young. After a long regrowth they contain more fibre and much less protein. No vitamin or mineral can replace the missing protein and energy, so harvesting on time is usually the cheapest improvement a farm can make.</p>
+                <p>Poultry and ruminants must never share a product by default. A mineral made for cattle contains far too much calcium and zinc for hens, and a poultry liquid has no place in a calf bucket. Mark each pack with the species in large letters, and keep separate scoops. This matters most where several people take turns with the feeding.</p>
+                <p>The importer has work to do before an order is prepared. Product class, registration, permitted ingredients and Spanish label text need to be confirmed with the competent authority. We supply composition, specification and batch analysis for that review. We do not claim that any of our items is registered in Cuba.</p>
+                <p>Warm, humid and salty air shortens the life of opened packs. Store cartons on pallets, away from walls and direct sun, and choose sizes that are used up within a few weeks. During the hurricane season, which runs from June to November, feed should also be kept above any level that water has reached before.</p>
+                <p>Supplements have limits that buyers ought to know. Fever, sudden deaths, wounds with fly larvae or several sick animals at once call for a veterinarian without delay. Feeding products can support recovery afterwards, provided that the cause has been found and treated. They are not medicines and should not be sold as such.</p>
+                <p>Milk producers can continue with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, grazing herds with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and egg or broiler units with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are worth their cost when the shortage is known, the daily amount is measured and somebody checks the result after three or four weeks.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Havana</h2>
-                <p>In a first message to an animal feed supplements supplier in Havana, name the importing organisation, state that its legal and banking checks are complete, and list species and quantities.</p>
-                <p>Co-operatives may hold several kinds of stock. Animal feed supplements for each should be listed separately, so that nobody has to share a pack that was never meant for them.</p>
-                <p>Ask a farmer to read the Spanish dosing line aloud before it is printed.</p>
-                <p>Other drawers in the workshop:</p>
+                <p>An animal feed supplements supplier in Havana can answer quickly when the first message names the importing organisation, the species, the number of animals and the main feeds.</p>
+                <p>Groups that buy for several farms should list the needs of each farm separately. Animal feed supplements can then be packed in sizes that nobody has to open and divide in a humid store.</p>
+                <p>Please have the Spanish directions read by a farmer before the label is approved.</p>
+                <p>Products for different farm types:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Havana</h2>
-                <p>We manufacture and test in India, and supply is possible only where law, payment and transport allow it. If you need an animal feed supplements exporter in Havana, please settle those points first.</p>
-                <p>The order of steps is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What did you hear at dawn? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>Manufacture and testing take place in India. Buyers who need an animal feed supplements exporter in Havana should first have the law, sanctions rules, payment and transport checked by their own advisers.</p>
+                <p>The order of steps is set out on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you have your animal and feed list ready? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -288,7 +288,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on the ration. An animal feed supplements supplier in Havana should ask what is missing before naming anything.</p>
+                        <p>That depends on the ration. An animal feed supplements supplier in Havana should ask about species, forage and present minerals before naming a product.</p>
                     </div>
                 </div>
 
@@ -332,7 +332,7 @@
       "name": "Which product should a mixed farm start with?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on the ration. An animal feed supplements supplier in Havana should ask what is missing before naming anything."
+        "text": "That depends on the ration. An animal feed supplements supplier in Havana should ask about species, forage and present minerals before naming a product."
       }
     },
     {

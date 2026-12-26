@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Pretoria | Varah";
-  $description = "Dairy cattle feed supplements from India for Pretoria dairies, feed firms, vets and importers from Varah Healthcare: energy, calcium, udder and breeding.";
+  $description = "Dairy cattle feed supplements from India for Pretoria dairies, feed firms, vets and importers by Varah Healthcare: energy, calcium, udder and breeding.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Pretoria,Dairy Cattle Feed Supplements supplier in Pretoria,Dairy Cattle Feed Supplements exporter in Pretoria,Third party manufacturing of dairy cattle feed supplements in Pretoria,Private label dairy cattle feed supplements in Pretoria";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Pretoria</h1>
-                    <p class="vpro-product-subtitle">In the Dry Country a Steel Flower Turns on a Tower, Creaks, and With Every Round Brings Up One Cupful of Water</p>
+                    <p class="vpro-product-subtitle">Nutrition Support for Total Mixed Ration Herds and Pasture Dairies</p>
 
                     <div class="vpro-product-features">
-                        <p>There's nothing else around as far as the horizon, bushes, stones, a dam of corrugated iron. The wind comes in the afternoon. The tail turns it into the wind, creak, the rod goes up, down, up, and out of the pipe comes a gush, as thick as a thumb. A cup. Another. By evening the sheep have had a drink, all of them. For dairies, feed firms, vets, co-ops and importers that need a dairy cattle feed supplements manufacturer in Pretoria, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>South African milk comes from two very different systems. Inland herds often receive a total mixed ration based on maize silage and lucerne, while many coastal herds graze kikuyu and ryegrass. For dairies, feed firms, vets, co-ops and importers that need a dairy cattle feed supplements manufacturer in Pretoria, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For total mixed ration herds, pasture dairies and small keepers</li>
                             <li><i class="fas fa-check"></i> For maize silage, lucerne, kikuyu, ryegrass and oilcake</li>
                             <li><i class="fas fa-check"></i> For transition, highveld heat, breeding and milk solids</li>
-                            <li><i class="fas fa-check"></i> One cup per turn, all day</li>
+                            <li><i class="fas fa-check"></i> Suitable for review by the herd nutritionist</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">By the Iron Dam</h2>
-                    <p class="vpro-science-desc">Creak.</p>
+                    <h2 class="vpro-science-title">Where Each System Needs Attention</h2>
+                    <p class="vpro-science-desc">The ration should be corrected before products are added.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Wind</h3>
-                                <p>Fodder. It drives the whole thing.</p>
+                                <h3>Mixed Ration Herds</h3>
+                                <p>Check particle length, sorting, mixing time and starch level.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rod</h3>
-                                <p>The rumen. Up and down, evenly.</p>
+                                <h3>Pasture Herds</h3>
+                                <p>Check spring magnesium, potassium, fibre and grazing allocation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drop of Oil</h3>
-                                <p>A supplement, where it squeaks.</p>
+                                <h3>Small Herds</h3>
+                                <p>Check total feed, clean water and the condition of the cow at calving.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Turn,<br>Lift, Fill</h2>
+      <h2>Three Questions<br>for a Better Ration</h2>
       <p>
-        Cup by cup.
+        Answer them with measurements.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Turn</h3>
+        <h3>Step 1: Intake</h3>
         <p>
-          Point the ration the right way.
+          How much dry matter does the average cow really eat?
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Lift</h3>
+        <h3>Step 2: Output</h3>
         <p>
-          Feed and milk at even hours.
+          What are the litres, fat, protein and days in milk?
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fill</h3>
+        <h3>Step 3: Gap</h3>
         <p>
-          Let small gains add up.
+          Which nutrient is missing, and for which group?
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Does It Squeak?</h2>
-                <p>If there's no wind blowing then oil's no use. A dairy cattle feed supplements manufacturer in Pretoria's market knows two kinds of dairies: those with a mixer wagon, silage and lucerne inland, and those with kikuyu and ryegrass by the coast. In the first there's sometimes too little fibre that's long enough. In the second there's too much potassium in spring and too little magnesium.</p>
-                <p>Oil's for the squeaking spot. Bypass fat if high yielders in the first hundred days can't eat enough, in the heat above all, as it gives energy without heat from the rumen. Not for fat cows, not instead of silage. Yeast, buffer, minerals: work out what the feed firm's already put in.</p>
-                <p>Water. Forty degrees, a hundred and fifty litres. A trough that's empty for two hours costs more than any powder.</p>
-                <p>When there's no power the parlour and the tank stand still: generator, milking times, cooling. That's part of the ration, too.</p>
-                <p>Udder: dip, dry cows with a plan, vet, waiting times. Our udder item's a feed. Its name mustn't sound like a remedy, the importer checks.</p>
-                <p>Oil it. On top of the clothes pole there's an umbrella frame with tin lids on it, that's the wind pump, and the uncle's blowing at it from beneath. Creeeak. A cup of water comes out of the hosepipe that the nephew's holding. Again! Creeeak. A cup. How many a day? asks the girl. The vet works it out: thirty litres, that's a cow. The uncle's fetched an oil can, a big one, and is pouring over everything, lids, pole, nephew. Now it's running like the devil! Whirr. And the cup's empty. Why's it empty? It's turning, says the vet, but the rod's not hooked in. That's silage that's been cut too fine, it rushes through and lifts nothing. They hook it in: some long hay. Now it's going up again, slower. Creak, there, listen, only in that one place, when she's fresh and it's hot. One drop. For a hundred days, by the label, for that group there. The rest is wiped off, off the nephew too. In the evening there's a bath full of it, from single cups, and the dog's lying in it. Farmers used to climb up there every winter to grease it, with a rope round their stomachs and a hen's feather for the grease. A lot of them are standing still now, there are solar panels. One old woman has left hers unhooked. It doesn't pump, she says. But at night I hear where the wind's coming from.</p>
-                <p>The first day's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, minerals are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, acid's at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are one drop of oil. Is your rod hooked in?</p>
+                <h2>Adding Supplements to a Sound Dairy Ration</h2>
+                <p>A supplement performs only as well as the ration around it. The first question from a dairy cattle feed supplements manufacturer in Pretoria's market should be whether the herd is on a mixer wagon, on pasture or on a combination of both. Silage chopped too finely can reduce chewing. Lush spring grass can carry high potassium and low magnesium. These two situations need different solutions.</p>
+                <p>High-producing cows lose condition in early lactation because milk output rises faster than appetite. Rumen-protected fat can raise energy density without adding starch, and it may be useful for part of this period. It is seldom suitable for cows that are already fat. The importer must also check the source of the fat against local rules on feeding ruminants.</p>
+                <p>Inland summers bring hot afternoons, and coastal areas add humidity. Provide shade, fans or sprinklers where practical, and enough trough space for several cows to drink together after milking. Feeding a larger share at night helps to maintain intake. Salts and buffers can then be adjusted by the nutritionist to suit the ration.</p>
+                <p>Power interruptions affect milking, cooling and water pumps at the same time. A maintained generator, stored water and a written emergency routine protect both cows and milk. No feed ingredient can make up for a missed milking or an empty trough during hot weather. Test the generator before summer storms begin.</p>
+                <p>Calving is the period of greatest risk. Dry cows should not receive large amounts of lucerne or a calcium-rich mineral close to calving unless a professional has designed the ration. Watch fresh cows for poor appetite, fever and slow movement. An animal that cannot stand or swallow needs a veterinarian and nothing by mouth.</p>
+                <p>Udder health starts with clean teats, a well-serviced milking machine and correct dry cow management. Our udder product is a nutritional supplement and not a mastitis treatment. Uterine and breeding products also have a supporting role only. Repeat breeding, discharge or abortion must be investigated, with brucellosis kept in mind.</p>
+                <p>Continue with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows at calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily minerals and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support. Dairy cattle feed supplements should enter the ration sheet with a dose, a group, a cost and a review date.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to mixed-ration and pasture dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Pretoria</h2>
-                <p>Wagon or pasture? Litres, solids, days in milk, noon heat. A dairy cattle feed supplements supplier in Pretoria listens for the squeak in those.</p>
-                <p>Feed firms look after most of the big herds, with their own nutritionists. Dairy cattle feed supplements get to them by way of a data sheet and a price per cow per day.</p>
-                <p>Keepers with two cows want a scoop and a picture.</p>
-                <p>Further along the fence:</p>
+                <p>When contacting a dairy cattle feed supplements supplier in Pretoria, describe the feeding system and attach the latest ration sheet. Milk solids and days in milk are also valuable.</p>
+                <p>Many large herds work with a feed company. Dairy cattle feed supplements can be offered through that company with a data sheet and a calculated cost per cow per day.</p>
+                <p>Small producers need a measuring scoop and a plain feeding table.</p>
+                <p>Products to consider with the dairy ration:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Feed firms can put up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mill of their own</a>.</p>
+                <p>Feed companies can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">dairy products in their own packs</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Pretoria</h2>
-                <p>Registration, fat source, veterinary conditions, claims: the importer has them settled. If you need a dairy cattle feed supplements exporter in Pretoria, begin in winter for the heat in November.</p>
-                <p>With the wind to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Creak? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Fat source, herbal ingredients, registration and claims all need checking by the importer. Buyers planning for summer demand should contact a dairy cattle feed supplements exporter in Pretoria during winter.</p>
+                <p>Freight and paperwork are discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare products by lactation stage, <a href="../contact-us.php" title="Contact Us">send your ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -262,7 +262,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Water everywhere, feeding at night, good fibre and dense energy. Ask your nutritionist about salts.</p>
+                        <p>Shade, plenty of clean water, more feed at night and good fibre. Ask your nutritionist whether the ration needs extra salts.</p>
                     </div>
                 </div>
 
@@ -310,7 +310,7 @@
       "name": "What helps in a heatwave besides fans?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Water everywhere, feeding at night, good fibre and dense energy. Ask your nutritionist about salts."
+        "text": "Shade, plenty of clean water, more feed at night and good fibre. Ask your nutritionist whether the ration needs extra salts."
       }
     },
     {

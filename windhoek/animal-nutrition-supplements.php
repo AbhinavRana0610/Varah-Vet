@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Windhoek | Varah";
-  $description = "Animal nutrition supplements from India for Windhoek vets, clinics, feed shops and importers from Varah Healthcare: iron, liver, vitamins and energy.";
+  $description = "Animal nutrition supplements from India for Windhoek vets, clinics, feed shops and importers by Varah Healthcare: iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Windhoek,Animal Nutrition Supplements supplier in Windhoek,Animal Nutrition Supplements exporter in Windhoek,Third party manufacturing of animal nutrition supplements in Windhoek,Private label animal nutrition supplements in Windhoek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Windhoek</h1>
-                    <p class="vpro-product-subtitle">In the Dry Riverbed an Old Elephant Cow Stops, Feels With Her Foot, Digs With Her Trunk, and After a While There's Water, and When She's Gone Everybody Else Comes to Drink</p>
+                    <p class="vpro-product-subtitle">Recovery Nutrition After Drought, Parasites, Transport or Calving</p>
 
                     <div class="vpro-product-features">
-                        <p>She learnt it from her mother, and her mother in the bad year of long ago. Nothing to see up there, sand, stones. She scrapes, blows it aside, waits until it's clear, takes a sip. The little ones get to drink before her. Behind her baboons are queuing, a giraffe, a jackal. Whoever digs anywhere just gets tired. For vets, clinics, feed shops and importers that need an animal nutrition supplements manufacturer in Windhoek, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>A drought can leave cattle, sheep and goats thin, but hunger is not the only possible cause. Ticks, worms, poor teeth, mineral shortage and disease can produce similar signs. For vets, clinics, feed shops and importers that need an animal nutrition supplements manufacturer in Windhoek, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India for animals recovering after proper care.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For clinics, animal health workers, feed shops and importers</li>
                             <li><i class="fas fa-check"></i> For cattle, sheep, goats and poultry by label</li>
                             <li><i class="fas fa-check"></i> After drought, parasites, tick diseases, trucking or birth</li>
-                            <li><i class="fas fa-check"></i> Feel with your foot first</li>
+                            <li><i class="fas fa-check"></i> Separate purposes for iron, liver, vitamins and energy</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Riverbed, Quite Quiet</h2>
-                    <p class="vpro-science-desc">There. Dig there.</p>
+                    <h2 class="vpro-science-title">Cases That Cannot Wait</h2>
+                    <p class="vpro-science-desc">Telephone for veterinary advice immediately.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Foot</h3>
-                                <p>Examination. Slow, before anybody digs.</p>
+                                <h3>Paralysis</h3>
+                                <p>Weak legs, difficulty swallowing or a limp tongue may point to botulism.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Digging</h3>
-                                <p>Treatment. That's the vet's trunk.</p>
+                                <h3>Sudden Death With Bleeding</h3>
+                                <p>Do not open the carcass. Anthrax endangers people, so inform the state veterinary service.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Those Who Come After</h3>
-                                <p>Recovery. That's where a supplement stands.</p>
+                                <h3>Mouth or Foot Lesions</h3>
+                                <p>Keep all animals in place and inform the state veterinary service.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Feel,<br>Dig, Let Settle</h2>
+      <h2>A Careful Path<br>to Recovery</h2>
       <p>
-        Until it's clear.
+        Each step supports the next.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Feel</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          Check the animal, the flock and the veld.
+          Examine the animal, the group, the grazing and the water.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dig</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Treat the one cause that's been found.
+          Treat disease and provide suitable feed in small amounts.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Let Settle</h3>
+        <h3>Step 3: Continue</h3>
         <p>
-          Give rest and support, by the label.
+          Use a labelled supplement for the period agreed with the vet.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Do You Dig?</h2>
-                <p>Thin cows after a drought, everyone's digging: vitamins, tonic, iron, dewormer on top. An animal nutrition supplements manufacturer in Windhoek's market stands still and feels. Are they thin because there's nothing to eat? Then feed, slowly, or they'll die of acidosis on the first good day. Are the lids white? Ticks, worms, blood. Stiff gait and chewing bones, one's lying there, tongue out: that could be botulism, and there's no cure at the feed shop. Vaccinate the others.</p>
-                <p>Lots dead at once, blood from the nose: don't open them, ring the state vet, anthrax. Mouths and feet with blisters, fever: the same, because of the borders.</p>
-                <p>Poisonous plants after the first rain, when they're hungry: hay before you turn them out.</p>
-                <p>Once the vet's dug and the water's running clear, something for a body that's rebuilding may come after, by advice, for the days on the label: vitamins, vitamin A in particular after months without green, energy, liver, iron with proven anaemia.</p>
-                <p>Not a medicine. How each item's registered the importer clears up.</p>
-                <p>There! In the dry ditch behind the house the uncle's digging, he's got a spade, he's got eleven holes, one deeper than the other, he's only visible as a hat. Nothing. The goat, that's the nephew with a wool beard, is lying at the edge, she's thin, she's looking in every hole. The uncle's thrown something in each one: tonic, iron, vitamins. Come out, says the grandmother. She takes off her shoe. She puts down her foot, here, there. She's quiet. The girl's quiet. The vet pulls down the goat's lower lid, white. She looks in her ears: ticks, a whole village. There, she says. So that's where they dig: something against those, that's medicine, and blood gets looked at. Then hay, a handful, not a barrow. Then wait till it clears. On the fourth day comes the spoon from the small bottle, ten days, after the rest. She's eating again. The uncle's filling in holes, it takes until Sunday. A ranger had known one old elephant for thirty years, she'd found water in three droughts. In the fourth she stood in a place where there'd never been any and dug. He thought she'd lost her mind. He sat there in the jeep. She dug for two hours. Nothing came. Then she laid her trunk in the hole, quite still. When she'd left he went and looked. There was a jawbone in it, small. He put the sand back.</p>
-                <p>So that wells don't run dry: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements come after the digging. How many holes have you got?</p>
+                <h2>Helping Weak Livestock Without Guesswork</h2>
+                <p>Buying one bottle for every sign can become expensive and may do no good. An animal nutrition supplements manufacturer in Windhoek's market should encourage the customer to find the main cause. Thin animals with pale eyelids need a check for worms and ticks. Thin animals with normal eyelids may simply have too little to eat, although other diseases also have to be considered.</p>
+                <p>Starved cattle need patience. Offer clean water, moderate amounts of hay and several small feeds rather than unlimited grain. A sudden starch meal can cause fatal acidosis. Concentrate may be introduced gradually when the animals are stronger. A veterinarian should prepare a separate plan for those that are down, pregnant or suckling.</p>
+                <p>Grazing without green leaves for many months can lower vitamin A intake. A veterinarian may recommend a supplement or injection after considering age, pregnancy and feed history. Dose control is important because vitamins A and D remain in the body. More product does not mean faster recovery. Write the date and amount on the animal's record so that another worker does not repeat the dose.</p>
+                <p>Iron belongs in the plan when blood loss or a proven shortage makes it useful. Heavy tick or worm burdens must be reduced first. Protein is also needed to rebuild blood, so a tonic without good feed has limited value. Clean water and a quiet place away from stronger animals also help. Eyelid checks repeated over several weeks show whether the animal is recovering.</p>
+                <p>Farms far from town should agree on an emergency procedure with their veterinarian. Clear photographs, body temperature, age, number affected and recent movements can support a telephone consultation. Staff must not put liquid into the mouth of an animal that cannot swallow, because it may enter the lungs.</p>
+                <p>Some deaths are linked to poisonous plants or contaminated bones rather than infection. Note where the animals grazed and what they were eating. Move the remaining group only when this is allowed and safe. No vitamin or liver product acts as an antidote to an unknown poison.</p>
+                <p>After recovery, plan normal feeding with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements should then be stopped and kept for cases with a clear reason and veterinary advice.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Windhoek</h2>
-                <p>Lids, ticks, veld, what's died: an animal nutrition supplements supplier in Windhoek feels with a foot first. Species, weight, treatment.</p>
-                <p>On distant farms the nearest vet's a phone call and a photograph. Animal nutrition supplements should be named in that call, not before.</p>
-                <p>Dark, cool, out of the bakkie.</p>
-                <p>In the same riverbed:</p>
+                <p>Useful information for an animal nutrition supplements supplier in Windhoek includes species, weight, signs, diagnosis, treatment already given and the recovery goal.</p>
+                <p>Clinics can hold a small stock for common recovery stages. Animal nutrition supplements in feed shops should be sold with a reminder to seek help when an animal is feverish, paralysed or unable to stand.</p>
+                <p>Dark, cool storage protects vitamins better than a hot vehicle or metal shed.</p>
+                <p>Supplements for everyday management:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics might well up with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Clinics can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a recovery range under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Windhoek</h2>
-                <p>Bottles get to fifty degrees in a parked lorry, and vitamins don't like that. If you need an animal nutrition supplements exporter in Windhoek, plan a cool store at the port and a night drive.</p>
-                <p>Quite clear: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>There? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Temperature during port storage and inland transport should be discussed for vitamin liquids. Ask an animal nutrition supplements exporter in Windhoek for the storage limits and send them to your forwarder.</p>
+                <p>The preparation stage is covered in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For a composition sheet, <a href="../contact-us.php" title="Contact Us">name the species and purpose</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,21 +274,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>One's lying there paralysed with its tongue out. What is it?</span>
+                        <span>What should I do with a paralysed cow whose tongue is limp?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps botulism. Ring a vet, remove carcasses and bones, vaccinate the herd.</p>
+                        <p>Call a veterinarian at once, as botulism is possible. Give nothing by mouth, remove carcasses and bones, and ask about vaccinating the herd.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have something against ticks?</span>
+                        <span>Do these products control ticks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. An animal nutrition supplements supplier in Windhoek has to refer you to a vet for that.</p>
+                        <p>No, they do not. An animal nutrition supplements supplier in Windhoek should refer you to a veterinarian for a suitable tick control plan.</p>
                     </div>
                 </div>
 
@@ -321,18 +321,18 @@
     },
     {
       "@type": "Question",
-      "name": "One's lying there paralysed with its tongue out. What is it?",
+      "name": "What should I do with a paralysed cow whose tongue is limp?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps botulism. Ring a vet, remove carcasses and bones, vaccinate the herd."
+        "text": "Call a veterinarian at once, as botulism is possible. Give nothing by mouth, remove carcasses and bones, and ask about vaccinating the herd."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have something against ticks?",
+      "name": "Do these products control ticks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. An animal nutrition supplements supplier in Windhoek has to refer you to a vet for that."
+        "text": "No, they do not. An animal nutrition supplements supplier in Windhoek should refer you to a veterinarian for a suitable tick control plan."
       }
     },
     {

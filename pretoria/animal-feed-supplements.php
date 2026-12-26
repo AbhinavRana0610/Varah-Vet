@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Pretoria | Varah";
-  $description = "Animal feed supplements from India for Pretoria importers, feed firms, co-ops, dairy, beef, goat and poultry farms, made by Varah Healthcare to an order.";
+  $description = "Animal feed supplements from India for Pretoria importers, feed firms, co-ops and farm stores serving dairy, beef, sheep, goat and poultry farms, by Varah.";
   $keyword = "Animal feed supplements manufacturer in Pretoria,Animal feed supplements supplier in Pretoria,Animal feed supplements exporter in Pretoria,Third party manufacturing of animal feed supplements in Pretoria,Private label animal feed supplements in Pretoria,Veterinary feed supplements Pretoria";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Pretoria</h1>
-                    <p class="vpro-product-subtitle">Turn Left at the Robot, They Say, and They Mean the Traffic Light, and They Are Coming Now-Now, Which Is Not Now</p>
+                    <p class="vpro-product-subtitle">A Supplement Range for South African Feedlots, Dairies, Veld Herds and Poultry Houses</p>
 
                     <div class="vpro-product-features">
-                        <p>There's now, that's some time. There's just now, that's later, perhaps. And there's now-now, that's nearly at once, once the tea's been drunk. A visitor waits on the corner beside a traffic light, looking for a machine with arms. After a year you've got it in your ear, and say it yourself, and mean it kindly. For importers, feed firms and farms that need an animal feed supplements manufacturer in Pretoria, VARAH HEALTHCARE makes cattle, goat and poultry products at Saharanpur, India.</p>
+                        <p>South Africa has highly specialised feedlots and dairies as well as village herds that live almost entirely on natural grazing. A buyer in Pretoria may serve both, so one product and one pack size will rarely be enough. For importers, feed firms, co-ops and farm stores that need an animal feed supplements manufacturer in Pretoria, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed firms, co-ops and farm stores</li>
                             <li><i class="fas fa-check"></i> For dairy, beef, sheep, goats, layers and broilers</li>
                             <li><i class="fas fa-check"></i> Made in India, registration and entry checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Say which now you mean</li>
+                            <li><i class="fas fa-check"></i> Formula and analysis supplied for the importer's review</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Red Robot</h2>
-                    <p class="vpro-science-desc">Which now?</p>
+                    <h2 class="vpro-science-title">Sort Each Enquiry by Urgency</h2>
+                    <p class="vpro-science-desc">This protects animals and saves the buyer's time.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Now-Now</h3>
-                                <p>Ill, bloated, down. Ring the vet.</p>
+                                <h3>Emergency</h3>
+                                <p>A cow that is down, severe bloat or sudden deaths need a veterinarian immediately.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Just Now</h3>
-                                <p>This week. Check feed and water.</p>
+                                <h3>This Week</h3>
+                                <p>Falling intake or milk calls for a check of feed, water and health.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Now</h3>
-                                <p>This season. Plan minerals.</p>
+                                <h3>This Season</h3>
+                                <p>Mineral and supplement plans can be prepared months in advance.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Sort, Go</h2>
+      <h2>How to Prepare<br>an Enquiry</h2>
       <p>
-        On green.
+        Four facts are enough to begin.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Identify</h3>
         <p>
-          How urgent is it, honestly?
+          State the species, age group and number of animals.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sort</h3>
+        <h3>Step 2: Explain</h3>
         <p>
-          Put it in one of three nows.
+          Describe the present ration or veld type and the month.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go</h3>
+        <h3>Step 3: Confirm</h3>
         <p>
-          Do that, in that order.
+          Name the importer or the company that will hold the registration.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Now Is Yours?</h2>
-                <p>Whoever mixes up the three comes too late or for nothing. An animal feed supplements manufacturer in Pretoria's market gets a message at night, urgent, cow down. That's now-now, and it's for the vet, not for a firm seven thousand kilometres off. In the morning somebody writes that the weaners are thin. That's just now. And there's the one who asks in July what to put out in September. That's a pleasure.</p>
-                <p>The country's got everything: feedlots with tens of thousands, dairies on pasture by the coast, layer and broiler houses, sheep in the dry west, goats and a few cattle in the villages. Winter grass here's yellow and has hardly any protein. In summer it's phosphorus that's short.</p>
-                <p>The importer clears it with the state: a farm feed usually has to be registered before it's sold, with a formula, label and responsible person, and there are import permits and veterinary conditions as well. Some claims make a feed into a stock remedy, and that's a different register. We provide the composition, specification and an analysis for each batch, and claim no registration.</p>
-                <p>Foot-and-mouth, bird flu, Rift Valley fever: follow the state vet, movement rules included.</p>
-                <p>Pigs, horses, ostriches, game: not on our labels.</p>
-                <p>Cross over. In the drive the nephew's the robot, he's got three torches, red, amber, green, and he's standing on a crate. The uncle comes up with a wheelbarrow, in it there's a list as long as a towel. Red. Read out the first one! Weaners cough. When? Now! Which now? asks the girl. Hm. Since yesterday, two have a fever. That's now-now, green, off to the phone! He runs, comes back. Next: the bulls lick the wall. Since? Since Christmas. That's now, amber, on the list for spring, minerals. Next: hens are drinking a lot. Just now, today still, have a look at the pipe. The queue behind him's getting longer, the aunt's hooting. In the end there are three heaps lying there, a small one, a middling one, and a big one which would've lost its urgency by itself. Which is yours for the shop? asks the vet. Just that one, says the uncle, astonished, and holds up two slips. When the power's off the robots are dark, and then something strange happens: everybody stops, looks at one another, and lets the others go, one at a time. A man in a yellow vest has put himself in the middle of the crossing, nobody's asked him to. He's dancing a bit as he does it.</p>
-                <p>On amber: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements belong to now, seldom to now-now. What colour have you got?</p>
+                <h2>Matching Supplements to Commercial and Village Farming</h2>
+                <p>A large feedlot buys supplements through a nutritionist, while the owner of six cattle may ask for advice at a co-op counter. Any animal feed supplements manufacturer in Pretoria's market has to supply information that works for both. Feed firms need a specification and batch analysis. Small farmers need the species, daily measure and warnings in simple words, ideally supported by drawings.</p>
+                <p>Season has a strong effect on demand in the summer rainfall area. Winter grass turns yellow and loses much of its protein, so cattle may lose weight even when plenty of dry material remains. During the green months, phosphorus is more often the limiting nutrient. Selling the same lick all year ignores this difference and can waste the farmer's money.</p>
+                <p>Registration should be settled before a product is advertised. Farm feeds sold in South Africa generally need to be registered, with attention to formula, label and the responsible local company. Claims about treating disease may place an item in the separate class of stock remedies. The importer checks these points along with import permits and veterinary conditions. Varah claims no registration there.</p>
+                <p>Disease control rules can change how farms buy and move feed and animals. Foot-and-mouth disease, avian influenza and brucellosis are matters for the state veterinary service and the farm's own veterinarian. Follow current movement restrictions, clean vehicles and report suspicious signs. Supplements have no part in treating or containing these diseases.</p>
+                <p>Storage conditions are easy to overlook. A metal store becomes very hot in January, and a summer thunderstorm can ruin bags near an open door. Pallets, a sound roof and stock rotation protect the value of each batch. Keep ruminant and poultry products apart, with old labels removed from reused containers.</p>
+                <p>Price comparisons should use cost per animal per day. A concentrated product with a small dose may be cheaper than a larger bag, but only if the dose is measured correctly. Ask for the active levels, carrier, pack size and shelf life in the same quotation to make the comparison fair.</p>
+                <p>Farmers can move from here to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements serve a customer well when the need has been identified, the total ration is known and the product is legally suitable for sale.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Pretoria</h2>
-                <p>Animal, number, month, how urgent: for an animal feed supplements supplier in Pretoria that's a good beginning. Importer or registration holder comes next.</p>
-                <p>Co-ops sell to commercial farms and to people with four goats. Animal feed supplements need two pack sizes there, and one clear language.</p>
-                <p>Drawings help across eleven or more mother tongues.</p>
-                <p>At the next robot:</p>
+                <p>Tell an animal feed supplements supplier in Pretoria which customers you serve, what they farm and how much they are likely to use in a year. The products and packs can then be narrowed down quickly.</p>
+                <p>Co-ops often need animal feed supplements in two sizes, one for commercial herds and one for people with a few animals. The directions should remain the same quality on both.</p>
+                <p>Ask for label drafts early if you need more than one language.</p>
+                <p>Main products for feed firms and co-ops:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Straight on for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Businesses with their own brand can look at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Pretoria</h2>
-                <p>Everything's made and tested in India. The importer brings it in and answers for it here. If you need an animal feed supplements exporter in Pretoria, ask about registration now, not just now.</p>
-                <p>Left at the robot: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Green? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Manufacture, testing and packing are completed in India before dispatch. An animal feed supplements exporter in Pretoria can only plan a shipment properly once the importer has checked registration and entry conditions.</p>
+                <p>The complete sequence is available on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To send your four facts, <a href="../contact-us.php" title="Contact Us">use our contact page</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How soon do you answer?</span>
+                        <span>What information do you need for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually within working days, really now-now. Contact us as an animal feed supplements exporter in Pretoria with the four details.</p>
+                        <p>Species, number of animals, purpose, pack size and importer. Contact us as an animal feed supplements exporter in Pretoria with these details.</p>
                     </div>
                 </div>
             </div>
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "How soon do you answer?",
+      "name": "What information do you need for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually within working days, really now-now. Contact us as an animal feed supplements exporter in Pretoria with the four details."
+        "text": "Species, number of animals, purpose, pack size and importer. Contact us as an animal feed supplements exporter in Pretoria with these details."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements in Port-au-Prince | Varah";
-  $description = "Animal nutrition supplements supplier in Port-au-Prince: Varah Healthcare, India, offers iron, liver, vitamin and energy support for vets and farm shops.";
+  $description = "Animal nutrition supplements supplier in Port-au-Prince: Varah Healthcare, India, offers iron, vitamin and energy support for vets and farm shops.";
   $keyword = "Animal Nutrition Supplements manufacturer in Port-au-Prince,Animal Nutrition Supplements supplier in Port-au-Prince,Animal Nutrition Supplements exporter in Port-au-Prince,Third party manufacturing of animal nutrition supplements in Port-au-Prince,Private label animal nutrition supplements in Port-au-Prince";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Port-au-Prince</h1>
-                    <p class="vpro-product-subtitle">Whoever Loses at Dominoes Gets a Clothes Peg on His Face, and Some Go Home Looking Like a Washing Line</p>
+                    <p class="vpro-product-subtitle">Support for Weak Cattle, Goats and Poultry After Examination and Treatment</p>
 
                     <div class="vpro-product-features">
-                        <p>A wooden table under a tree, four men, clack, clack. After round one there's a peg on his ear. After round two one on his eyebrow. He plays on as if nothing had happened, dignified, with six pegs, and everyone who passes can see at once how things stand with him. For vets, animal health workers, farm shops and importers that need an animal nutrition supplements manufacturer in Port-au-Prince, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>A thin goat with a rough coat may have worms, too little feed or a serious infection. A tonic cannot show which of these is present. For vets, animal health workers, farm shops and importers that need an animal nutrition supplements manufacturer in Port-au-Prince, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For vets, village animal health workers and farm shops</li>
                             <li><i class="fas fa-check"></i> For cattle, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After worms, drought, hard calving, sores or a long walk</li>
-                            <li><i class="fas fa-check"></i> Count the pegs before you play</li>
+                            <li><i class="fas fa-check"></i> After worms, dry months, difficult calving, wounds or transport</li>
+                            <li><i class="fas fa-check"></i> For recovery, after the cause is treated</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Table Under the Tree</h2>
-                    <p class="vpro-science-desc">Clack!</p>
+                    <h2 class="vpro-science-title">Signs to Check in a Goat or Cow</h2>
+                    <p class="vpro-science-desc">Several signs together call for help quickly.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>One Peg</h3>
-                                <p>A bad day. Keep an eye on her.</p>
+                                <h3>Eyelids and Gums</h3>
+                                <p>A pale colour may indicate blood loss from worms or ticks.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Three Pegs</h3>
-                                <p>Something is up. Have her seen.</p>
+                                <h3>Jaw and Coat</h3>
+                                <p>Swelling below the jaw and a rough coat often belong to long-term problems.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pegs Come Off</h3>
-                                <p>Treated. Now support has a place.</p>
+                                <h3>Behaviour</h3>
+                                <p>An animal that will not eat, stand or follow the group should be examined.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Count,<br>Call, Remove</h2>
+      <h2>Look, Get Help<br>and Rebuild</h2>
       <p>
-        One by one.
+        Do not begin with the bottle.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Count</h3>
+        <h3>Step 1: Look</h3>
         <p>
-          Note each sign you can see.
+          Check temperature, eyelids, dung, wounds and breathing.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Call</h3>
+        <h3>Step 2: Get Help</h3>
         <p>
-          Let a trained person judge.
+          Call a vet or trained health worker and follow the treatment.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Remove</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          Take off the cause, then help.
+          Feed leaves, clean water and a labelled supplement for some days.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Has She Got?</h2>
-                <p>With a man you can see them. With a goat you've got to look. An animal nutrition supplements manufacturer in Port-au-Prince's market suggests hanging up each sign: pale lids, one. Rough hair, two. Dirty tail, three. A swelling under the jaw, four. From three on it isn't a tiredness that a bottle would cure.</p>
-                <p>What's behind it's often worms, in goats above all, ticks, hunger at the end of the dry months, a wound from the rope. Swollen glands, blisters, fever, animals that stagger: a vet, soon, and keep people away, for with some things they catch it too.</p>
-                <p>There are few vets, and more people who've been trained in the villages. Treatment and doses are their affair.</p>
-                <p>After that a tonic may help somebody back on to her feet: iron, if anaemia's been found, vitamins after months of dry leaves, energy, liver support. For the species and days on the label. The best tonic's still a bucket of leaves in the shade.</p>
-                <p>Dead birds don't go in the pot.</p>
-                <p>Hang them up. The table's under the mango tree, on the chair sits the aunt with a bell round her neck, she's the goat, and the nephew's got a basket of pegs. He turns down her eyelid: white. Clack, one on her ear. He feels her back: like a saw. Clack, on her sleeve. Tail. She gives him a look. Dirty, he says quickly, clack. The uncle arrives with a bottle, it's got a lion on it: that gives strength! He pours, and nothing falls off. Six spoons. All the pegs are still there. Strange. The girl's fetched the woman from up the road, who's got a bag and a piece of paper with weights on it. How heavy? Eighteen kilos. So this much against worms. Wait a few days. The one on the tail drops off by itself. Ha! Move the rope each day, leaves from up high: the one on her sleeve drops off. The last one's still hanging, white lids. Now you can have your bottle, she says to the uncle, but the one with iron, a small spoon, twelve days, and not for the hen. On day eleven it's hanging by a thread. On day twelve the goat sneezes. At real tables they say the pegs hurt less than the jokes. The one with the most in a year was a tailor. He never bought any again.</p>
-                <p>So there are fewer to hang: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are for the last peg. How many can you count?</p>
+                <h2>Recovery Feeding Where Veterinary Help Is Limited</h2>
+                <p>Animal health workers often travel far and have to decide with few instruments. An animal nutrition supplements manufacturer in Port-au-Prince's market can support them with compact packs, clear dose tables and honest limits. The label should say when a product must not be used. It should also remind the user to ask for help if the animal does not improve.</p>
+                <p>Worms are a frequent reason for weak goats, especially after rain. Medicine must be chosen and dosed by body weight. An amount that is too small may leave resistant worms behind. Afterwards, move the animals to cleaner grazing and offer leaves cut above the ground. Iron may be useful if anaemia has been found.</p>
+                <p>Tethering can cause deep wounds around the neck or leg. Change the position of the rope, use a wide collar and check the skin every day. Clean small injuries and protect them from flies. A wound with larvae, swelling or a bad smell needs trained care. Vitamins alone will not make it heal.</p>
+                <p>Long dry periods leave animals short of energy, protein and vitamin A. Bring them back to better feed slowly. A starving animal can become ill if it receives a large amount of grain or molasses at once. Small meals of green leaves and hay, with safe water, are a better beginning. An energy product may assist later.</p>
+                <p>Some animal diseases can pass to people. Blisters, sudden death, swollen glands, abortion or strange behaviour should be treated with caution. Avoid touching blood and fluids without protection, and do not open the carcass. Inform the veterinary authority or a trained worker. Meat from an animal that died of an unknown cause must not be eaten.</p>
+                <p>Shops need a simple rule for sales. If the customer describes fever, several sick animals or an animal that cannot swallow, the shop refers the case instead of selling a tonic. Nothing should be poured into the mouth of an animal that is lying flat. Liquid can enter the lungs and cause death.</p>
+                <p>Healthy animals should receive <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> or <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> according to need, and flocks can be checked under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Keep animal nutrition supplements for recovery, with a daily amount and final date written on the pack.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Port-au-Prince</h2>
-                <p>Number of pegs and where they are: with that an animal nutrition supplements supplier in Port-au-Prince can begin. Species, kilos, who's looked at her.</p>
-                <p>Village workers walk for hours. Animal nutrition supplements should fit in their bags, in plastic bottles with a measuring cap.</p>
-                <p>Out of the sun, away from children.</p>
-                <p>More at the table:</p>
+                <p>Tell an animal nutrition supplements supplier in Port-au-Prince which cases your team sees, which species are involved and how far products must be carried.</p>
+                <p>Light plastic bottles and small sachets suit field bags. Animal nutrition supplements in glass or oversized containers are more difficult to transport and may break or spoil.</p>
+                <p>Ask for the leaflet in the language approved by the importer.</p>
+                <p>Other pages for health workers and shops:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
-                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For early days.</span></a>
+                    <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Distributors could play with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own set</a>.</p>
+                <p>Projects can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own field range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Port-au-Prince</h2>
-                <p>Is it lawful, payable, insurable? The buyer's advisers say. Is it feed or medicine? The importer asks. If you need an animal nutrition supplements exporter in Port-au-Prince, two items are enough to test the way.</p>
-                <p>The next round: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Clack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A product may be treated as feed or veterinary medicine, and the importer has to find out which applies. If you need an animal nutrition supplements exporter in Port-au-Prince, share this decision with us before choosing pack sizes.</p>
+                <p>More information is available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>Which cases do you meet in the field? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When is a goat ill rather than tired?</span>
+                        <span>When does a weak goat need professional help?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If you find three signs or more, or fever, have her looked at. Do not wait for the market day.</p>
+                        <p>Seek help at once for fever, pale eyelids, swelling, refusal to eat or inability to stand. Do not wait for the next market day.</p>
                     </div>
                 </div>
 
@@ -278,17 +278,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Medicine by weight first, then clean ground, then perhaps a tonic.</p>
+                        <p>No. The correct medicine by body weight comes first. A supplement may support recovery later.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Who may I ask if there is no vet?</span>
+                        <span>Who can help if there is no vet nearby?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A trained animal health worker. An animal nutrition supplements supplier in Port-au-Prince cannot examine her from afar.</p>
+                        <p>Ask a trained animal health worker. An animal nutrition supplements supplier in Port-au-Prince cannot examine an animal from a distance.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, small plastic ones. Contact us as an animal nutrition supplements exporter in Port-au-Prince for sizes.</p>
+                        <p>Small plastic packs can be discussed. Contact us as an animal nutrition supplements exporter in Port-au-Prince with the sizes you need.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When is a goat ill rather than tired?",
+      "name": "When does a weak goat need professional help?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you find three signs or more, or fever, have her looked at. Do not wait for the market day."
+        "text": "Seek help at once for fever, pale eyelids, swelling, refusal to eat or inability to stand. Do not wait for the next market day."
       }
     },
     {
@@ -324,15 +324,15 @@
       "name": "Is a tonic good against worms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Medicine by weight first, then clean ground, then perhaps a tonic."
+        "text": "No. The correct medicine by body weight comes first. A supplement may support recovery later."
       }
     },
     {
       "@type": "Question",
-      "name": "Who may I ask if there is no vet?",
+      "name": "Who can help if there is no vet nearby?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A trained animal health worker. An animal nutrition supplements supplier in Port-au-Prince cannot examine her from afar."
+        "text": "Ask a trained animal health worker. An animal nutrition supplements supplier in Port-au-Prince cannot examine an animal from a distance."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Do you have bottles for field bags?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, small plastic ones. Contact us as an animal nutrition supplements exporter in Port-au-Prince for sizes."
+        "text": "Small plastic packs can be discussed. Contact us as an animal nutrition supplements exporter in Port-au-Prince with the sizes you need."
       }
     }
   ]

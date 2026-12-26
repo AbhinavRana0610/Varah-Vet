@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Gaborone | Varah";
-  $description = "Animal feed supplements from India for Gaborone importers, agri shops, cattle, goat, sheep and poultry farms, supplied by Varah Healthcare.";
+  $description = "Animal feed supplements from India for Gaborone importers, agri shops and cooperatives serving cattle, goat, sheep and poultry farms, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Gaborone,Animal feed supplements supplier in Gaborone,Animal feed supplements exporter in Gaborone,Third party manufacturing of animal feed supplements in Gaborone,Private label animal feed supplements in Gaborone,Veterinary feed supplements Gaborone";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Gaborone</h1>
-                    <p class="vpro-product-subtitle">Pula Means Rain, and Money, and Cheers</p>
+                    <p class="vpro-product-subtitle">Cattle, Goat, Sheep and Poultry Supplements for a Semi-Arid Farming Country</p>
 
                     <div class="vpro-product-features">
-                        <p>People shout it at weddings, print it on banknotes and whisper it in October when the sky is white. One word for everything good, because everything good comes from one thing. For importers, agri shops, cooperatives and farms that need an animal feed supplements manufacturer in Gaborone, VARAH HEALTHCARE supplies cattle, small-ruminant, horse and poultry products made at Saharanpur, India.</p>
+                        <p>Gaborone is where many of Botswana's feed buyers, agri shops and importers do business, while most of the cattle graze far away on communal land and ranches. Products sold here must therefore travel well and be easy to use at a remote cattlepost. For companies that need an animal feed supplements manufacturer in Gaborone, VARAH HEALTHCARE makes cattle, small-ruminant and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, agri shops, cooperatives and cattleposts</li>
-                            <li><i class="fas fa-check"></i> For cattle, goats, sheep, horses and poultry</li>
-                            <li><i class="fas fa-check"></i> Made in India, contents plainly listed</li>
-                            <li><i class="fas fa-check"></i> A word that means one thing at a time</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats, sheep and poultry</li>
+                            <li><i class="fas fa-check"></i> Made in India, with contents plainly listed</li>
+                            <li><i class="fas fa-check"></i> Composition and batch papers for the importer</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Three Meanings</h2>
-                    <p class="vpro-science-desc">Shout it if you like.</p>
+                    <h2 class="vpro-science-title">How the Seasons Change Feeding Needs</h2>
+                    <p class="vpro-science-desc">Rainfall decides what grazing can provide.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Rain</h3>
-                                <p>Grass. It is worth more than any bag.</p>
+                                <h3>Rainy Months</h3>
+                                <p>Grass grows from about November to March, and phosphorus is often the first shortage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Money</h3>
-                                <p>What does a day per head cost?</p>
+                                <h3>Dry Months</h3>
+                                <p>From May to October the veld loses protein, energy and vitamin A value.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Cheers</h3>
-                                <p>When the animals are thriving.</p>
+                                <h3>Drought Years</h3>
+                                <p>Roughage, water and early sale of stock come before any supplement.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look Up,<br>Count, Cheer</h2>
+      <h2>Choosing a Product<br>in Three Steps</h2>
       <p>
-        In that order.
+        Start from the animals and the grazing.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look Up</h3>
+        <h3>Step 1: Describe</h3>
         <p>
-          What does the season allow?
+          Note species, numbers, grazing condition and water source.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Heads, days, grams, pula.
+          Multiply the daily amount by animals and days to find the real cost.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Cheer</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Later. Once it has worked.
+          Check body condition after four weeks and decide whether to continue.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Rain Cannot Be Bought</h2>
-                <p>Two years out of five are dry, and in those years people are ready to buy anything that promises growth. An animal feed supplements manufacturer in Gaborone's market has to stay calm then and say what a supplement is: a small part, for a gap you know about. It's no replacement for grass, and it won't fill a borehole.</p>
-                <p>Beef's a source of national pride here and part of it goes to demanding export markets. That's why a farmer needs to know what's in a product, down to the last ingredient. We send composition and batch papers. The importer checks registration, permitted ingredients, label, and whatever the export abattoir demands of its suppliers.</p>
-                <p>Shops in town serve farmers who come in at the weekend from the cattlepost and have three hours before the drive back. Pallet at the front, dose on the front, calculation on the wall.</p>
-                <p>A supply for four months has to last through heat and dust in a tin hut. Choose closed buckets rather than open sacks, and don't store them beside dip chemicals.</p>
-                <p>In illness it's the vet or the extension officer who's needed. Our range doesn't treat anything.</p>
-                <p>Shout pula. Get everybody together in the yard, each with a product, a bag or a bottle, in their hand. One after another they step forward and say what it does, in one sentence. If the sentence is true, clear and useful, the others shout pula, as loudly as they can, and the product goes to the right. If it's vague, there's silence. Silence in a yard's something quite awful, you'll see. This one here gives general well-being. Nothing. A hen scratches. This one supplies phosphorus to cows on dry grass, fifty grams a day, from June to November. Pula! Somebody throws his hat. This one's for all animals in every situation. You can hear the fridge in the shop. Those holding the silent ones may have another go after reading the back, and sometimes a proper sentence is hiding there in small print. If not, don't reorder. When you've got through all of them, the hoarse ones get cold water, and the row on the right's photographed for the shop window, along with the sentences. In the evening somebody notices a cloud. Just one, small, over Kgale Hill. Nobody shouts. You don't want to scare it off.</p>
-                <p>Ranchers go on to <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, milk producers to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, chicken farmers to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Say your sentence about animal feed supplements out loud. Pula? Or a hen scratching?</p>
+                <h2>Buying Supplements for Botswana's Farms</h2>
+                <p>Dry years are common in Botswana, and that is when farmers are most likely to buy whatever promises quick improvement. An animal feed supplements manufacturer in Gaborone's market has to be honest about what such products can do. A supplement fills a known gap in a diet that already provides enough roughage and water. It cannot replace grass, and starving cattle need feed or an early sale first.</p>
+                <p>Beef is an important export for the country, and some overseas buyers set strict conditions on what cattle may receive. Farmers who sell into those channels need the full composition of every product. We provide ingredient lists and batch documents. The importer then confirms registration, permitted ingredients, label wording and any extra requirement set by the abattoir or the competent authority.</p>
+                <p>Many customers visit town once or twice a month and then drive several hours back to their animals. Agri shops can serve them better with a short range, clear shelf labels and a printed dose for each species. A worked example showing how many days one bag lasts for forty head helps to prevent mistakes in ordering.</p>
+                <p>Heat, dust and rodents are the main storage problems at a cattlepost. Closed buckets protect the contents better than open sacks, especially when stock has to last three or four months. Supplements should be kept off the floor, out of the sun and well away from dip chemicals, fuel and poisons.</p>
+                <p>Different species need separate decisions. Goats browse shrubs and pods and may do well where cattle lose weight. Sheep are sensitive to copper, so the total from every source has to be checked. Poultry need their own products and must never receive a mineral mixture designed for ruminants. Clear species names on each pack help staff avoid mix-ups.</p>
+                <p>Supplements do not treat disease. Fever, sudden weakness, blisters on the mouth or feet and unexplained deaths have to be reported to a veterinarian or the nearest veterinary office. In a country that relies on disease control zones, quick reporting protects neighbouring herds as well.</p>
+                <p>Ranchers can continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, milk producers with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and chicken farmers with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements are worth buying when the shortage is known, the daily cost is clear and somebody is responsible for checking the result.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant, horse and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Gaborone</h2>
-                <p>For an animal feed supplements supplier in Gaborone these details count: which districts your customers farm in, what stock they keep, which months are lean, and whether they sell for export.</p>
-                <p>Then the list gets short. Animal feed supplements for people who drive four hours home have to be easy to explain and hard to spill.</p>
-                <p>If a customer needs halal evidence, name the item and we'll check what exists.</p>
-                <p>Worth a shout:</p>
+                <p>Please list the districts your customers farm in, the species they keep, the difficult months and whether their cattle are sold for export. This information helps an animal feed supplements supplier in Gaborone prepare a short and relevant product list.</p>
+                <p>Animal feed supplements for distant farms need strong packs and simple directions. If a customer asks for halal evidence, name the item so that the available documents can be checked.</p>
+                <p>Order before the dry season, because sea and road transport both take time.</p>
+                <p>Main product groups for importers and shops:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>Cooperatives with an idea of their own can go to <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Cooperatives with their own customers can also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Gaborone</h2>
-                <p>Goods are made, tested and coded in India. Permit, transit, storage and sale are the importer's side. If you need an animal feed supplements exporter in Gaborone, tell us species, district and dry months.</p>
-                <p>For the full order of things see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Any clouds? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Production, testing and batch coding take place in India. Permits, transit, storage and local sale are arranged by the importer. When you contact an animal feed supplements exporter in Gaborone, include the species, district and expected annual quantity.</p>
+                <p>Shipping and import steps are set out on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss a product list, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India, and deliver to importers.</p>
+                        <p>No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India, and supply importers who handle permits, storage and sale in Botswana.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually minerals and protein come first. An animal feed supplements supplier in Gaborone should ask what grazing is left.</p>
+                        <p>First check how much grazing and water remain. Protein is usually the main shortage, and an animal feed supplements supplier in Gaborone should ask about both before suggesting minerals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which size suits a cattlepost?</span>
+                        <span>Which pack suits a cattlepost?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Closed buckets that last a counted number of weeks. Contact us as an animal feed supplements exporter in Gaborone with head count and visits.</p>
+                        <p>Choose closed buckets that will last until the next planned visit. Contact us as an animal feed supplements exporter in Gaborone with head count and visit dates.</p>
                     </div>
                 </div>
             </div>
@@ -316,7 +316,7 @@
       "name": "Do you have a depot in Botswana?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India, and deliver to importers."
+        "text": "No. We manufacture at Pilkhani, Saharanpur, Uttar Pradesh, India, and supply importers who handle permits, storage and sale in Botswana."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "What should I stock before a dry winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually minerals and protein come first. An animal feed supplements supplier in Gaborone should ask what grazing is left."
+        "text": "First check how much grazing and water remain. Protein is usually the main shortage, and an animal feed supplements supplier in Gaborone should ask about both before suggesting minerals."
       }
     },
     {
       "@type": "Question",
-      "name": "Which size suits a cattlepost?",
+      "name": "Which pack suits a cattlepost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Closed buckets that last a counted number of weeks. Contact us as an animal feed supplements exporter in Gaborone with head count and visits."
+        "text": "Choose closed buckets that will last until the next planned visit. Contact us as an animal feed supplements exporter in Gaborone with head count and visit dates."
       }
     }
   ]

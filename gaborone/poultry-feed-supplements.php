@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Gaborone | Varah";
-  $description = "Poultry feed supplements from India for Gaborone feed mills, broiler and layer farms, agri shops and importers from Varah Healthcare: toxin, gut, liver.";
+  $description = "Poultry feed supplements from India for Gaborone feed mills, broiler and layer farms, agri shops and importers by Varah Healthcare: toxin and gut support.";
   $keyword = "Poultry Feed Supplements manufacturer in Gaborone,Poultry Feed Supplements supplier in Gaborone,Poultry Feed Supplements exporter in Gaborone,Third party manufacturing of poultry feed supplements in Gaborone,Private label poultry feed supplements in Gaborone";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Gaborone</h1>
-                    <p class="vpro-product-subtitle">Seswaa Is Only Meat, Water, Salt, and a Strong Arm With a Stick</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Broilers and Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>Boiled for hours in a three-legged iron pot, then pounded until it falls into threads. No spices. If you ask for the recipe you are looked at kindly: there is none, only time. For broiler and layer farms, mills, shops and importers that need a poultry feed supplements manufacturer in Gaborone, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Good poultry results depend on fresh feed, suitable water and a house that stays comfortable through hot afternoons and cold nights. Supplements can support a flock when one of these areas is under pressure. For broiler and layer farms, mills, shops and importers that need a poultry feed supplements manufacturer in Gaborone, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For contract broilers, layer farms and small projects</li>
                             <li><i class="fas fa-check"></i> For maize, sorghum, sunflower, soya and bran</li>
                             <li><i class="fas fa-check"></i> For heat, borehole water, gut and shells</li>
-                            <li><i class="fas fa-check"></i> Three legs under the pot, then talk of extras</li>
+                            <li><i class="fas fa-check"></i> Options for mixing in feed or dissolving in water</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Three-Legged Pot</h2>
-                    <p class="vpro-science-desc">It never wobbles.</p>
+                    <h2 class="vpro-science-title">Common Causes of Poor Flock Results</h2>
+                    <p class="vpro-science-desc">Look here before choosing a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Leg One</h3>
-                                <p>A complete, fresh feed.</p>
+                                <h3>Feed</h3>
+                                <p>Old stock, mould, separation during transport or a changed recipe.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Leg Two</h3>
-                                <p>Water, tested and cool.</p>
+                                <h3>Water</h3>
+                                <p>Hard or salty borehole water, blocked nipples and warm pipes.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Leg Three</h3>
-                                <p>Air, litter, hygiene.</p>
+                                <h3>House</h3>
+                                <p>Heat, ammonia, poor lighting or too many birds per square metre.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Boil,<br>Pound, Serve</h2>
+      <h2>Narrow Down<br>the Problem</h2>
       <p>
-        Without a recipe.
+        Use house records and simple measurements.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Boil</h3>
+        <h3>Step 1: Compare</h3>
         <p>
-          Give basics time.
+          Check intake, water use, weight, eggs and deaths by house.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pound</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Break a problem into threads.
+          Send feed, water or birds for examination where needed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Serve</h3>
+        <h3>Step 3: Correct</h3>
         <p>
-          One extra, if it is missing.
+          Fix the cause and add a product only if a gap remains.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Simple Food, Well Made</h2>
-                <p>The best broilers in the district often come from farms where nothing special's done. Good chicks, fresh feed, water, clean litter, a round that starts and stops on time. A poultry feed supplements manufacturer in Gaborone's market has to respect that and shouldn't talk anyone into spices. It's when one of the three legs is short, and can't be lengthened straight away, that a supplement can be useful.</p>
-                <p>Borehole water's often hard and salty. It blocks nipples, ruins vaccines and medicines, and makes droppings wet. Test it before you think about the gut. Some water products react with lime, so ask us, with the analysis to hand.</p>
-                <p>Sorghum's a good grain for hens if it's low in tannin. Maize from a wet harvest or a leaky silo gets examined for mould. Poultry feed supplements against toxins support clean feed, no more than that.</p>
-                <p>In the hot months feed before sunrise and after dark, flush the pipes at noon, fans, fewer birds per metre. After a hot spell a vitamin product by label may be reasonable for a few days.</p>
-                <p>Vaccination, disinfection, empty weeks. Antibiotics only from the vet, with the waiting period.</p>
-                <p>Pound the problem. Take a big wooden spoon and an upside-down bucket, and somebody says what's wrong: my hens aren't laying. Boom, one blow. Too thick. What does that mean? Seventy-eight per cent instead of eighty-eight. Boom. Since when? Since the twelfth. Boom. All the houses? Only house two. Boom. With each blow the lump gets thinner, and by now you can see the first threads. What's different in house two? The lamp at the far end, says somebody, it's been flickering. Since when? Erm. Boom, boom. That's how it goes on, until there's nothing on the table but fine threads that everybody can understand: a lamp, a drinker line with half the pressure, and four sacks of feed from another delivery. Each of those you can pick up with two fingers and sort out. The lamp costs eleven pula. If after a fortnight one thread's left over that can't be explained by light, water, feed, or illness, then you have a look on our list to see whether there's something for it. More often than not you won't get that far. The bucket has a dent in it now, and your arm hurts. That's how it should be. You only get good seswaa and good answers if somebody really pounds. Without spices. Salt's allowed.</p>
-                <p>The small ones are at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids for broilers at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, calcium at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Pound before you reach for poultry feed supplements. Boom. Who's next?</p>
+                <h2>Feed, Water and Heat Management for Local Flocks</h2>
+                <p>Successful farms are often the ones that do ordinary tasks well every day. A poultry feed supplements manufacturer in Gaborone's market should respect that and avoid presenting additives as a shortcut. Healthy chicks, a complete feed, dry litter and a rest period between flocks give the foundation. A supplement is useful when a specific need remains after those points have been checked.</p>
+                <p>Borehole water can contain salts and hardness that block nipple drinkers and cause wet droppings. It may also reduce the effect of vaccines and medicines given through the water line. Ask a laboratory for a mineral and bacterial analysis at least once a year. Share the result with us before selecting a water-soluble product, because some mixtures form deposits in hard water.</p>
+                <p>Maize and sorghum are the usual energy grains. Low-tannin sorghum can replace part of the maize, although egg yolks may become paler and the recipe should be adjusted by a nutritionist. Grain from a wet harvest or leaking store has to be checked for mould. Toxin binders may support feed safety, but contaminated grain must still be rejected.</p>
+                <p>Birds eat less when the house is hot. Offer feed early in the morning and in the evening, keep air moving over the birds and flush warm water from the pipes at midday. Lower stocking density in the hottest months. A vitamin or electrolyte product may be considered for a few days when its label suits the flock.</p>
+                <p>Weak shells have several causes. Hen age, heat, infection, vitamin D, phosphorus balance and the size of limestone particles all play a part. Adding more calcium without checking the layer ration can reduce feed intake. Coarse limestone in the afternoon is a sensible first step for many flocks.</p>
+                <p>Vaccination, cleaning and controlled entry protect birds from the most damaging infections. Antibiotics should be used only on a veterinarian's prescription, with the full withdrawal period before eggs or meat are sold. Contract growers also need permission from their company before adding any product.</p>
+                <p>Young birds are discussed under <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acid support under <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and shell support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements should have a clear reason, a measured dose and a result that can be seen in the farm records.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Gaborone</h2>
-                <p>The thinner the threads you send to a poultry feed supplements supplier in Gaborone, the better the answer: house, date, percentage, feed batch, water analysis.</p>
-                <p>Mills enquire about rate per tonne, heat stability and batch papers. Poultry feed supplements travel far to get here, so shelf life matters.</p>
-                <p>Contract growers should ask the company beforehand what's permitted.</p>
-                <p>Beside the pot:</p>
+                <p>The most helpful information for a poultry feed supplements supplier in Gaborone is bird type, age, house number, date of change, feed batch and water analysis.</p>
+                <p>Feed mills may also ask for inclusion rate, heat stability and particle size. Poultry feed supplements for mills need batch data that can be filed with each production run.</p>
+                <p>Store packs in a cool, dry room and protect them from rats.</p>
+                <p>Poultry and farm products to compare:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry pack in their own name</a>.</p>
+                <p>Feed mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">poultry packs in their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Gaborone</h2>
-                <p>Registration, permitted additives, species and label belong to the importer. If you need a poultry feed supplements exporter in Gaborone, enclose the water analysis.</p>
-                <p>The rest's simmering at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>What did you find in the threads? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Permitted additives, registration, species and label are reviewed by the importer. A request to a poultry feed supplements exporter in Gaborone should state whether the product will be mixed in feed or given in water.</p>
+                <p>Packing and route details appear on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>With your flock records at hand, <a href="../contact-us.php" title="Contact Us">get in touch</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

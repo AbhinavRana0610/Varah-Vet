@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Havana | Varah Healthcare";
-  $description = "Calcium liquid from India for Havana milk farms, vets, layer farms, co-ops and importers from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Havana milk farms, vets, egg farms, co-operatives and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Havana,Calcium Liquid supplier in Havana,Calcium Liquid exporter in Havana,Third party manufacturing of calcium liquid in Havana,Private label calcium liquid in Havana";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Havana</h1>
-                    <p class="vpro-product-subtitle">At Nine Every Evening a Cannon Fires and People Set Their Watches</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Centuries ago the shot meant that the city gates were closing. The gates are gone, but soldiers in old uniforms still light the fuse, and all over town somebody says: nine o'clock. A signal is good when it comes on time. For milk farms, vets, layer farms, co-operatives and importers that need a calcium liquid manufacturer in Havana, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Most crossbred cows with a modest yield calve without calcium trouble. Older cows with more milk, or with an earlier case of milk fever, deserve closer attention in the days around calving. For milk farms, vets, egg farms, co-operatives and importers that need a calcium liquid manufacturer in Havana, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> When the shot is fired, the gate closes</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Before the Shot</h2>
-                    <p class="vpro-science-desc">Cover your ears.</p>
+                    <h2 class="vpro-science-title">Who May Need Oral Calcium</h2>
+                    <p class="vpro-science-desc">Use history and condition to decide.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Eight O'Clock</h3>
-                                <p>She is dry. Prepare.</p>
+                                <h3>Older, Better Milkers</h3>
+                                <p>The risk of milk fever rises with age and with yield.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Nine O'Clock</h3>
-                                <p>Calving. Act on time.</p>
+                                <h3>Previous Cases</h3>
+                                <p>A cow that was affected once should be on the list for the next calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Ten O'Clock</h3>
-                                <p>Close the bottle.</p>
+                                <h3>Layers in Hot Weather</h3>
+                                <p>Low feed intake can reduce calcium supply and weaken shells.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Load,<br>Light, Close</h2>
+      <h2>List, Observe<br>and Support</h2>
       <p>
-        Stand well back.
+        Prepare before the calving season begins.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Load</h3>
+        <h3>Step 1: List</h3>
         <p>
-          List the cows with a history.
+          Let the veterinarian mark the cows considered at risk.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Light</h3>
+        <h3>Step 2: Observe</h3>
         <p>
-          Give by label, standing cow only.
+          Check that the cow stands, swallows and is alert.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Close</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          End on the stated day.
+          Give the labelled amount slowly and write down the time.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Timing Is Everything</h2>
-                <p>Calcium by mouth is a matter of hours. Given to the right cow at calving it can support her while her own system catches up. Given a week later, or to every cow for good luck, it does nothing worth paying for. A calcium liquid manufacturer in Havana's market sells a signal, one that must be fired on time and then fall silent.</p>
-                <p>Which cow is the right one? Mostly the older, better milker, or one who had milk fever last time. Many tropical crosses with a modest yield calve without any such help. Let your vet draw up the list.</p>
-                <p>She must stand and swallow. Pour slowly into the cheek, head level, with breaks. If she is down, cold and drowsy, call the vet at once, prop her on her chest in the shade, and give nothing by mouth.</p>
-                <p>Before calving, the diet matters more. Ask an adviser about minerals and forage in the last three weeks, for too much calcium then can make things worse afterwards.</p>
-                <p>Thin eggshells come from heat, age, disease or a lack of coarse lime. Calcium Gold has 6000 mg in 100 ml and Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti. For hens go strictly by the label.</p>
-                <p>Fire a cannon. Not a real one, a saucepan lid and a wooden spoon will do. For the whole calving season it hangs on a nail beside the pens, and there is one rule: whoever sees a listed cow start to calve strikes it once, loudly, at any hour. All those who hear it know what is to be done, as it was settled beforehand on a sheet of paper. One brings the lamp, one the bottle, one stays with the telephone. No one runs, no one asks where the key is. After the calf is on its legs and the cow has had the amount on the label, the time is written on the wall in chalk. The next morning compare. How many minutes were there between the bang and the lamp? Eleven? Try it dry, with no cow, on a quiet afternoon, and you'll get it down to three. It also shows who can't hear the lid because of the radio. But the other half of the ceremony is more important still. At a fixed hour the lid is struck twice, and that means closed: the course is over, the bottle's corked, the date noted. Somebody will say, one more for safety. No. The gates are shut, my friend, come back tomorrow and look at how she's eating. In a season with four listed cows you have eight signals, and the neighbours will be setting their clocks by you. Tell them it's nine. It is always nine somewhere.</p>
-                <p>On the following days it is <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and for shells <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Two strokes on the lid. The calcium liquid is closed.</p>
+                <h2>Oral Calcium at the Right Time</h2>
+                <p>Milk production starts suddenly after calving, and the cow has to release calcium from her bones faster than before. Some older animals cannot keep up. A calcium liquid manufacturer in Havana's market should explain that oral calcium supports such cows for a short period. It is not a tonic for the whole herd and it has no lasting effect when given weeks later.</p>
+                <p>The diet before calving has more influence than the bottle. During the last three weeks, mineral mixtures and legumes rich in calcium are often unsuitable, and heavily fertilised grass can bring too much potassium. A nutritionist can suggest a better forage for this group. Shade, water and moderate body condition also lower the risk.</p>
+                <p>A cow must be standing and able to swallow before anything is given by mouth. Hold the head level and pour slowly into the side of the mouth, with pauses. Lifting the nose high or forcing the liquid can send it into the lungs. Follow the interval and total amount stated on the label.</p>
+                <p>Staggering, cold ears, drowsiness or a cow lying with her neck bent to the side are emergency signs. Give nothing by mouth. Call a veterinarian immediately, support her in an upright position on her chest and protect her from sun and rain. Calcium into the vein can affect the heart and belongs in trained hands.</p>
+                <p>Laying hens need calcium every day from their feed. Complete layer feed with coarse limestone is the basis, and part of the limestone is best offered in the afternoon. During hot weeks hens eat less, so shells may become thin. Improve air movement and water first. A liquid may help for some days if the label names laying hens.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml and Calcium Xtrapower contains 3000 mg per 100 ml. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer should ask whether these two plants are accepted and how the product will be classified before a label is prepared.</p>
+                <p>For the weeks after calving look at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and for hens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. A calcium liquid is most useful when the cows are selected beforehand, the bottle is close by and the course ends on the planned day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Havana</h2>
-                <p>Tell a calcium liquid supplier in Havana how many listed cows calve in which month, the pack you prefer, and that the importer's checks are done.</p>
-                <p>Co-operatives can store a small reserve centrally. Calcium liquid ought to be reachable at night, or it is only decoration.</p>
-                <p>Keep it cool and out of the sun.</p>
-                <p>After the shot:</p>
+                <p>Tell a calcium liquid supplier in Havana how many selected cows calve in each month and whether egg farms are part of the order as well.</p>
+                <p>Co-operatives can keep a small reserve at a central place that is open at night. Calcium liquid is needed at short notice, so its location should be known to every herdsman.</p>
+                <p>Protect bottles from direct sun and close them firmly after use.</p>
+                <p>Products for the time before and after:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Havana</h2>
-                <p>Law, bank and transport are cleared by the buyer, ingredients and label by the importer. If you need a calcium liquid exporter in Havana, write once both have answered.</p>
+                <p>Bottles and canisters need leak checks and firm cartons for a sea journey. If you need a calcium liquid exporter in Havana, contact us when the importer has reviewed the ingredients and your advisers have cleared the trade.</p>
                 <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for the order of steps.</p>
-                <p>How many minutes was it? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>When do your cows calve? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -290,11 +290,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What are signs that need a vet?</span>
+                        <span>Which signs need a vet?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Staggering, lying with a bent neck, cold ears, drowsiness. Give nothing by mouth then.</p>
+                        <p>Staggering, lying with a bent neck, cold ears and drowsiness. In that case give nothing by mouth and call at once.</p>
                     </div>
                 </div>
 
@@ -335,10 +335,10 @@
     },
     {
       "@type": "Question",
-      "name": "What are signs that need a vet?",
+      "name": "Which signs need a vet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Staggering, lying with a bent neck, cold ears, drowsiness. Give nothing by mouth then."
+        "text": "Staggering, lying with a bent neck, cold ears and drowsiness. In that case give nothing by mouth and call at once."
       }
     },
     {

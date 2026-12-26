@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Gaborone | Varah";
-  $description = "Animal nutrition supplements from India for Gaborone vets, agri shops, cattle, goat and horse owners and importers from Varah Healthcare: iron, liver.";
+  $description = "Animal nutrition supplements from India for Gaborone vets, agri shops, livestock owners and importers by Varah Healthcare: iron, liver and vitamin support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Gaborone,Animal Nutrition Supplements supplier in Gaborone,Animal Nutrition Supplements exporter in Gaborone,Third party manufacturing of animal nutrition supplements in Gaborone,Private label animal nutrition supplements in Gaborone";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Gaborone</h1>
-                    <p class="vpro-product-subtitle">At the Kgotla Everyone May Speak, but One After Another</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support After Diagnosis and Treatment</p>
 
                     <div class="vpro-product-features">
-                        <p>Under a big tree, on low chairs, the village discusses its affairs. The youngest can speak and so can the oldest, and nobody interrupts. A chief is a chief by the people, the saying goes. In the end there is one decision, not twelve. For vets, agri shops, farms and importers that need an animal nutrition supplements manufacturer in Gaborone, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Weak or thin animals at the end of a Botswana dry season may be short of feed, carrying worms, infected by ticks or affected by several of these at once. Finding the cause comes first. For vets, agri shops, farms and importers that need an animal nutrition supplements manufacturer in Gaborone, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India for the recovery period.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For vets, para-vets, shops and owners</li>
-                            <li><i class="fas fa-check"></i> For cattle, goats, sheep and horses by label</li>
-                            <li><i class="fas fa-check"></i> For after drought, ticks, worms and transport</li>
-                            <li><i class="fas fa-check"></i> Iron, liver, vitamins, energy, immunity</li>
+                            <li><i class="fas fa-check"></i> For vets, para-vets, agri shops and owners</li>
+                            <li><i class="fas fa-check"></i> For cattle, goats and sheep as each label states</li>
+                            <li><i class="fas fa-check"></i> For recovery after drought, ticks, worms or transport</li>
+                            <li><i class="fas fa-check"></i> A named purpose and an end date for each product</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Tree</h2>
-                    <p class="vpro-science-desc">Take a low chair.</p>
+                    <h2 class="vpro-science-title">Warning Signs That Need a Veterinarian</h2>
+                    <p class="vpro-science-desc">Do not try a tonic first in these cases.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Animal</h3>
-                                <p>Speaks first, with its body.</p>
+                                <h3>Fever With Nervous Signs</h3>
+                                <p>High steps, trembling or convulsions in tick areas may point to heartwater.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Vet</h3>
-                                <p>Asks, tests, decides.</p>
+                                <h3>Blisters and Drooling</h3>
+                                <p>Stop all animal movement and report the case immediately.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bottle</h3>
-                                <p>Listens. Its turn comes later.</p>
+                                <h3>Swelling Under the Jaw</h3>
+                                <p>In goats and sheep this often means blood loss or low protein from worms.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Gather,<br>Hear, Decide</h2>
+      <h2>From Diagnosis<br>to Recovery Feeding</h2>
       <p>
-        No interrupting.
+        Keep the steps in this order.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Gather</h3>
+        <h3>Step 1: Examine</h3>
         <p>
-          Signs, history, season.
+          Record signs, history, temperature and test results.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hear</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          What does the test say?
+          Complete the treatment prescribed by the veterinarian.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Decide</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          One plan with an end date.
+          Give suitable feed and one supplement for a set period.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>One Decision, Not Twelve</h2>
-                <p>A lame ox at the cattlepost gets advice from everyone who drives past. Salt, engine oil, a red bottle, prayer. An animal nutrition supplements manufacturer in Gaborone's market would like the vet to have the last word. If the cause has been found and treated, a product with iron, liver support, vitamins or energy may help the animal get its strength back, for a limited time.</p>
-                <p>At the end of the dry season many are simply starved. Then what counts is hay, protein in small amounts, water, and perhaps early sale. Vitamin A can be short after eight months without green, and a vet can judge that better than a label can.</p>
-                <p>Heartwater, redwater and gallsickness come with the ticks. Fever, high steps, trembling: ring at once. No product in our range has anything to do with this.</p>
-                <p>Goats with bottle jaw have worms. Look at the eyelids, treat those that need it, not all of them, or the wormers soon stop working.</p>
-                <p>Drooling, blisters on mouth or feet: move nothing, report it straight away. In a country with disease control zones, a single phone call protects everybody's herd.</p>
-                <p>Call a kgotla. Low chairs in a half circle, a tree or a sunshade, and in the middle stands the animal, or its picture. The rule: whoever's holding the stick speaks, and everyone else keeps quiet, which is harder than you'd think. The stick first goes to the person who looks after it every day. What have you seen? Not: what do you think it is. She stopped at the gate on Monday. She's been lying down twice as long. Next, the person who drove her here. The person who bought the feed. A child, they notice the strangest things: she only drinks when nobody's looking. Somebody writes it all down. Finally the stick goes to the vet, in person or on the phone, and the list's read out. Now the vet asks three questions, and these go round the circle again. At the end there's one sentence, and it's spoken aloud: we'll treat this, with that, till then, and afterwards she'll get this for ten days. Anybody who still wants to do something else on the side has to ask for the stick, stand up and say it in front of everyone. Nobody's going to. That's the whole magic of it. The bottle from the pick-up goes back in the pick-up. And the animal? She's been standing there listening the whole time. She was the only one who didn't interrupt.</p>
-                <p>For stock in good health look at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Give animal nutrition supplements the stick last, and only briefly. Who'd like to speak?</p>
+                <h2>Using Recovery Products With Care</h2>
+                <p>Owners often receive many different suggestions when an animal is sick, and several products may be given on the same day. An animal nutrition supplements manufacturer in Gaborone's market should support a simpler approach. Once the veterinarian has found and treated the cause, one product with iron, liver nutrients, vitamins or energy may help during recovery. Its purpose, dose and last day should be written down.</p>
+                <p>By October many cattle are thin because the veld no longer supplies enough protein and energy. A vitamin bottle will not change that. These animals need roughage, a controlled protein source and clean water, and some may have to be sold before they weaken further. After a long period without green feed, vitamin A can also run low, which a veterinarian can assess.</p>
+                <p>Ticks spread heartwater, redwater and anaplasmosis, which many farmers call gallsickness. Each can kill quickly and needs veterinary treatment. Iron or liver support has no effect on the organisms that cause them. Tick control should follow a programme suited to the area, because poor use of dips leads to resistance.</p>
+                <p>Worms are a frequent cause of pale eyelids in goats. Checking eyelid colour and testing dung samples helps to select the animals that need treatment. Dosing the whole flock again and again makes the medicines less effective. Iron and protein can assist blood formation afterwards, provided that the parasite burden has been dealt with.</p>
+                <p>Long journeys reduce feed and water intake. Rest, shade, clean water and hay should be ready on arrival, and weak animals should be kept apart from stronger ones. Energy or vitamin support may be considered where the label covers the species. An animal that is down or cannot swallow must not be given anything by mouth.</p>
+                <p>Two tonics can contain the same vitamins under different names. Too much iron, vitamin A or vitamin D is harmful, so labels have to be compared before products are combined. Shops can help by asking what the animal is already receiving and whether it has been examined.</p>
+                <p>For healthy stock, regular needs are better covered by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements belong to a limited recovery period. If the animal does not improve within the expected time, the diagnosis should be reviewed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Gaborone</h2>
-                <p>Vets tell an animal nutrition supplements supplier in Gaborone what they treat most, and what they'd like to have for the time afterwards.</p>
-                <p>Shops can put the three questions up on the counter: what, since when, who's looked at it? Animal nutrition supplements shouldn't be sold without an answer to the third.</p>
-                <p>Choose bottles that survive a corrugated road.</p>
-                <p>Others in the circle:</p>
+                <p>Vets can tell an animal nutrition supplements supplier in Gaborone which conditions they treat most often and what kind of support they want afterwards. This keeps the product list short.</p>
+                <p>For agri shops, a small card with emergency signs is a useful addition to the shelf. Animal nutrition supplements should not be sold as an answer to fever, collapse or sudden deaths.</p>
+                <p>Choose strong bottles that can travel on gravel roads.</p>
+                <p>For regular feeding and other stages:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or broilers, by label.</span></a>
                 </div>
-                <p>Vet shops may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line under their name</a>.</p>
+                <p>Veterinary shops can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Gaborone</h2>
-                <p>Product class, claims and permit go to the importer, the need to the vet. If you need an animal nutrition supplements exporter in Gaborone, send us the one sentence.</p>
-                <p>The discussion carries on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who's got the stick? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Claims about curing or preventing disease can change how a product is regulated. Buyers who need an animal nutrition supplements exporter in Gaborone should let the importer check category, claims and permit first.</p>
+                <p>The next steps are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For composition sheets, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -288,7 +288,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By eyelid colour and dung test, not all at once. An animal nutrition supplements supplier in Gaborone can support only the recovery.</p>
+                        <p>Use eyelid colour and a dung test, and treat those that need it. An animal nutrition supplements supplier in Gaborone can support only the recovery that follows.</p>
                     </div>
                 </div>
 
@@ -332,7 +332,7 @@
       "name": "How do I choose goats for worming?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By eyelid colour and dung test, not all at once. An animal nutrition supplements supplier in Gaborone can support only the recovery."
+        "text": "Use eyelid colour and a dung test, and treat those that need it. An animal nutrition supplements supplier in Gaborone can support only the recovery that follows."
       }
     },
     {

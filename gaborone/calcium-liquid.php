@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Gaborone | Varah Healthcare";
-  $description = "Calcium liquid from India for Gaborone dairy farms, vets, layer farms, agri shops and importers from Varah Healthcare: Calcium Gold and Xtrapower, D3.";
+  $description = "Calcium liquid from India for Gaborone dairy farms, vets, layer farms, agri shops and importers by Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Gaborone,Calcium Liquid supplier in Gaborone,Calcium Liquid exporter in Gaborone,Third party manufacturing of calcium liquid in Gaborone,Private label calcium liquid in Gaborone";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Gaborone</h1>
-                    <p class="vpro-product-subtitle">The Okavango Is Late: the Flood Comes When It Is Dry</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Selected Dairy Cows and Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>It rains in Angola in summer, and the water takes months to get here. It arrives in the middle of the dry season, when nobody would expect a flood, and turns sand into blue. The water was there all along, just not in the right place yet. For dairies, vets, layer farms, shops and importers that need a calcium liquid manufacturer in Gaborone, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Calcium demand rises sharply when a dairy cow calves and begins to produce milk, and her body may need a day or two to adjust. High-yielding and older cows carry the greatest risk. For dairies, vets, layer farms, shops and importers that need a calcium liquid manufacturer in Gaborone, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For high-yielding cows a vet has listed</li>
-                            <li><i class="fas fa-check"></i> For layers by label, after grit and shade</li>
+                            <li><i class="fas fa-check"></i> For high-yielding cows selected by a veterinarian</li>
+                            <li><i class="fas fa-check"></i> For layers where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> For the wait until the flood arrives</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Way</h2>
-                    <p class="vpro-science-desc">It takes time.</p>
+                    <h2 class="vpro-science-title">Which Cows May Need Oral Calcium</h2>
+                    <p class="vpro-science-desc">Selection is safer than dosing the whole herd.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>In the Hills</h3>
-                                <p>Calcium in the bones. Lots.</p>
+                                <h3>Higher Risk</h3>
+                                <p>Holstein and Jersey cows from the third calving, fat cows and earlier milk fever cases.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Upstream</h3>
-                                <p>On its way, but slowly.</p>
+                                <h3>Lower Risk</h3>
+                                <p>First-calf heifers and beef or Tswana cows with modest milk yields.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>In the Delta</h3>
-                                <p>Needed today. Bridge it.</p>
+                                <h3>Emergency</h3>
+                                <p>A cow that is down, cold or unable to swallow needs a veterinarian.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wait,<br>Bridge, Stop</h2>
+      <h2>Planning the<br>Calving Period</h2>
       <p>
-        The hippos were here first.
+        Prepare before the first cow is due.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wait</h3>
+        <h3>Step 1: List</h3>
         <p>
-          No calcium long before calving.
+          Mark cows at risk with the help of your veterinarian.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Bridge</h3>
+        <h3>Step 2: Observe</h3>
         <p>
-          At calving, for risk cows.
+          Check that a fresh cow stands, eats, drinks and swallows normally.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stop</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          As soon as her own supply runs.
+          Write down the product, dose and time for each cow.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Water Is on Its Way</h2>
-                <p>A cow that calves suddenly needs lots of calcium in her blood. She's got kilos of it in her bones, but that starts out from far away. A calcium liquid manufacturer in Gaborone's market has something for the hours in between, for certain cows: Holsteins and good crosses from the third calf on, those with a history, those that are too fat. A Tswana cow with one calf hardly ever gets into this trouble.</p>
-                <p>The vet draws up the list. By label, by mouth, only to a cow who's standing, looking at you and swallowing. If she's lying there with cold ears and a dry nose, then it's a phone call, shade, bales on both sides, and nothing in her mouth. On farms far from town arrange beforehand who'll come at night, and which emergency steps the vet permits you to take.</p>
-                <p>The dry cow needs hay rather than lucerne, minerals on advice, clean borehole water and no surplus of salt.</p>
-                <p>With layers the usual order's shade, cool water, coarse limestone in the afternoon, a check of age and disease. If eggs still crack, the label says whether and for how many days hens can have some. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg.</p>
-                <p>The bottles also contain D3, B12, phosphorus, Shatavari and Jivanti. Don't combine them with other calcium or vitamin D without counting.</p>
-                <p>Send off a flood. Dig a long furrow with a stick, from the tap across the whole yard to a small hollow with a twig in it, that's the cow. At the tap lies calving day. Open it, and now somebody watches the hollow. Nothing. The sand's drinking. A minute passes, two, and the water's barely a third of the way. All the while a child scoops an imaginary cupful from the hollow every ten seconds, that's the calf at the udder, and calls: empty! Empty! You get nervous, don't you? Everybody would like to run over with a bucket. Good, one's allowed to, with one cup, once, and once more later. That keeps the twig wet until you hear a very faint gurgling, and there comes the tip of the water, with foam and an ant on it. It's arrived. Put the cup down. Now try it a second time, only this time you pour ten cups into the hollow the day before. What's happened to the furrow? It's collapsed, since no one was paying attention to it. That's what too much calcium before calving does. Third round, a small twig, a Tswana cow. She waits, chewing. The water comes. She hadn't even looked up. Let it run on a bit to the lemon tree. Then turn off the tap. This isn't Angola.</p>
-                <p>Beyond the hollow there are <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for eggs <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. One cup of calcium liquid, perhaps two. Do you hear the gurgling?</p>
+                <h2>Calcium Support Around Calving and in Layer Flocks</h2>
+                <p>A cow keeps large calcium reserves in her bones, but she cannot release them instantly when milk production starts. A calcium liquid manufacturer in Gaborone's market can offer short-term oral support for cows known to be at risk. It is not a routine product for every animal. Beef cows and local breeds that feed only their calves seldom develop milk fever.</p>
+                <p>The dry period is the best time for prevention. Lucerne supplies plenty of calcium and potassium, and large amounts shortly before calving may slow the cow's own adjustment. Grass hay, sufficient magnesium and a mineral meant for dry cows are better choices. Dairies using anionic salts should do so under professional supervision with regular urine tests.</p>
+                <p>Give an oral product only to a cow that is standing, alert and swallowing normally. Keep her head level and pour slowly, allowing time to swallow. Follow the label for the amount and any repeat dose. Force and speed can send liquid into the lungs, which may cause fatal pneumonia.</p>
+                <p>A cow that cannot rise, has cold ears or holds her neck in an S shape needs urgent treatment. Put nothing in her mouth. Support her upright on her breastbone, give shade and call the veterinarian. Farms several hours from a clinic should agree in advance on whom to call at night and what staff are allowed to do.</p>
+                <p>Layers need calcium each day for shell formation. Coarse limestone or shell grit offered in the afternoon, cool water and shade are the first points to check when shells become thin. Hen age, disease and low feed intake may also be responsible. A liquid can be considered for a short period where the label includes poultry.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml and Calcium Xtrapower contains 3000 mg. Both also provide vitamin D3, B12, phosphorus, Shatavari and Jivanti. Add up vitamin D and calcium from all products before combining them. Importers should confirm that the herbs, claims and target species are acceptable.</p>
+                <p>Related information is available under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while egg producers can read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid gives the best value when it is reserved for listed cows, used at the right time and stopped as the label directs.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Gaborone</h2>
-                <p>Let a calcium liquid supplier in Gaborone know calvings, breed, litres, the vet's list and how far you're from the nearest clinic.</p>
-                <p>Shops ask the buyer: is she standing? Calcium liquid isn't handed over the counter for one that's down.</p>
-                <p>Don't leave it in the pick-up. In January it's seventy degrees in there.</p>
-                <p>Around the delta:</p>
+                <p>A calcium liquid supplier in Gaborone will want to know the breed, number of calvings, milk yield, previous milk fever cases and distance to the nearest veterinarian.</p>
+                <p>Shops should ask whether the cow is standing before making a sale. Calcium liquid must not be handed over as treatment for an animal that is already down.</p>
+                <p>Do not leave bottles in a parked vehicle, where summer heat can damage the contents.</p>
+                <p>Also relevant for dairies and egg farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Shops with several branches can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their own name</a>.</p>
+                <p>Shops with several branches can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Gaborone</h2>
-                <p>Herbs, vitamin level, species and permit are cleared by the importer. If you need a calcium liquid exporter in Gaborone, say cow or hen, and how many.</p>
-                <p>It flows on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Has it arrived yet? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Leak-tested caps, upright cartons and protection from heat matter on a long route. When asking a calcium liquid exporter in Gaborone for a quotation, state whether the product is for cows or hens and which size you prefer.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for transport planning.</p>
+                <p>To choose between the two strengths, <a href="../contact-us.php" title="Contact Us">ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -294,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As the label states, usually only round calving. A calcium liquid supplier in Gaborone should not suggest daily use for all.</p>
+                        <p>Follow the label, usually only around calving. A calcium liquid supplier in Gaborone should not suggest daily use for every cow.</p>
                     </div>
                 </div>
 
@@ -338,7 +338,7 @@
       "name": "How often is it given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As the label states, usually only round calving. A calcium liquid supplier in Gaborone should not suggest daily use for all."
+        "text": "Follow the label, usually only around calving. A calcium liquid supplier in Gaborone should not suggest daily use for every cow."
       }
     },
     {

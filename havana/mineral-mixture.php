@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Havana</h1>
-                    <p class="vpro-product-subtitle">Red Earth That Never Quite Washes Out of a White Shirt</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Ruminants on Grass and Cane</p>
 
                     <div class="vpro-product-features">
-                        <p>Drive out of town to the south and the fields turn the colour of rust. Farmers there can be recognised by their boots, and laundry on the line by its pink edge. Iron there is in plenty. Of other things, less. For dairy, cattle, goat and sheep farms, co-operatives and importers that need a mineral mixture manufacturer in Havana, VARAH HEALTHCARE makes a mixture with calcium, phosphorus, zinc and vitamins in India.</p>
+                        <p>The red soils south of Havana are productive, but their colour says little about the minerals in the grass. Phosphorus, zinc and sodium can be short even where iron is plentiful. For dairy, cattle, goat and sheep farms, co-operatives and importers that need a mineral mixture manufacturer in Havana, VARAH HEALTHCARE makes a mixture with calcium, phosphorus, zinc and vitamins in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and sheep by label</li>
                             <li><i class="fas fa-check"></i> For tropical grass, cut cane, bagasse and hay</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A red shirt is not a soil test</li>
+                            <li><i class="fas fa-check"></i> Small packs for humid storage conditions</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Laundry Line</h2>
-                    <p class="vpro-science-desc">Check the hems.</p>
+                    <h2 class="vpro-science-title">Signs That Minerals May Be Short</h2>
+                    <p class="vpro-science-desc">Confirm them with feed data and advice.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Red</h3>
-                                <p>Iron. You can see it.</p>
+                                <h3>Poor Fertility</h3>
+                                <p>Cows take long to come back in heat after calving.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>White</h3>
-                                <p>Calcium and phosphorus. You cannot.</p>
+                                <h3>Unusual Appetite</h3>
+                                <p>Animals chew bones, wood or soil.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Invisible</h3>
-                                <p>Zinc. Hooves and skin know.</p>
+                                <h3>Weak Skin and Hooves</h3>
+                                <p>Zinc is one possible reason, but parasites and wet ground must be checked too.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Weigh, Mix</h2>
+      <h2>Calculate, Mix<br>and Protect</h2>
       <p>
-        Wear old clothes.
+        Regular small amounts work better than occasional large ones.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Calculate</h3>
         <p>
-          What is the basic feed?
+          Multiply the daily amount by the number of animals.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Weigh</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          The scoop, once and properly.
+          Blend it evenly into chopped forage, bran or concentrate.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mix</h3>
+        <h3>Step 3: Protect</h3>
         <p>
-          Evenly, into feed, each day.
+          Use a covered trough and close the bag after each feeding.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Red Soil, Pale Bones</h2>
-                <p>A strong soil colour makes people think that everything is in there. Often it is only iron, and iron even holds on to phosphorus, so that the grass gets little of it. A mineral mixture manufacturer in Havana's market begins with that quiet shortage. Cane, tops and old tropical grass are poor in minerals as well, and cows giving milk pay the difference out of their own bones.</p>
-                <p>Our mixture has 25.5% calcium and 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins and lactobacillus. As general amounts, adult cattle take 40 to 50 grams a day, and calves, sheep and goats 20 to 25. The label decides, and also what else is being fed.</p>
-                <p>Mix it into a feed that everybody eats: chopped cane, a little bran, silage. In an open trough in the rain it goes hard, and the boss cow eats for five.</p>
-                <p>Salt is a separate need. Sweating, working animals should have it available together with clean water, according to local advice.</p>
-                <p>For sheep the copper in all feeds must be added up. For hens the mixture is wrong altogether.</p>
-                <p>Hang out the washing. Stretch a line across the yard and peg on it, side by side, five white rags. Each is rubbed with something out of your cattle's day: red soil, the juice of cut cane, a crushed handful of old grass, molasses, and the last with a pinch of mineral mixture stirred into water. Let them dry in the sun. Now everybody guesses which one feeds the bones. The red one is chosen first, always, as it looks so powerful. The brown one gets two votes, for it smells good. Nobody votes for the last, which is nearly as white as before. That is exactly the point: what you can see isn't what is missing. Read out the label of the mixture while the rags flutter, number by number, calcium, phosphorus, zinc, and hold it against the white one. Then fetch the scoop from the feed room and weigh what is in it when the usual person fills it in the usual way. Do it three times. Forty, seventy, fifty-five? Paint a line on it in red, there is enough of that about. Next to the last rag peg a sheet with the number of animals and the date on which the bag must be empty if the line is kept to. When that day comes, look inside. Too much left means forgotten mornings, too little means a generous hand. Take the rags down in the evening. The red one won't come clean any more, not after three washes. Keep it for the boots.</p>
-                <p>For milk read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for the rumen <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture does not show on a shirt. It shows on a cow, slowly.</p>
+                <h2>Mineral Balance on Tropical Forage</h2>
+                <p>Iron-rich red soils can bind phosphorus and make it less available to plants. Mature grass is also poor in phosphorus, and sugar cane supplies very few minerals. A mineral mixture manufacturer in Havana's market should therefore ask what the animals eat in each season. Cows in milk, pregnant cows and growing heifers feel a shortage first.</p>
+                <p>Our mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg, with vitamins and lactobacillus. The general guide is 40 to 50 g a day for adult cattle and 20 to 25 g for calves, sheep and goats. The label and the complete ration decide the final amount, especially where concentrate already contains minerals.</p>
+                <p>Even mixing is important. Put the daily quantity into a small portion of bran or chopped forage first, then spread it over the full trough. If animals are fed as a group, allow enough space for timid ones. A mineral left in an open box can become wet and hard, and dominant animals may take several times their share.</p>
+                <p>Salt is planned separately. Working oxen and cows in milk lose sodium in the heat, and tropical grasses may contain little of it. Provide clean water whenever salt is offered. Never let animals that have been short of salt eat unlimited amounts at once, because that can be dangerous when water is scarce.</p>
+                <p>Special cases need advice. In the last three weeks before calving, a mixture rich in calcium is often unsuitable for dairy cows. Sheep require a check of the copper in all their feeds. Poultry must not receive this product, since the mineral levels are made for ruminants. Our listed values do not include copper, cobalt or selenium, so a suspected lack of these needs a separate test.</p>
+                <p>Good planning avoids waste. Forty cows at 50 g a day use about 60 kg in thirty days. Write the opening date on each bag and compare actual use with this figure. If much is left, animals were missed or feeding days were skipped. If the bag is empty early, the scoop is probably too large.</p>
+                <p>Milk herds can combine this page with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, grazing animals with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and selected cows at calving with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. A mineral mixture shows its value slowly, through fertility, growth and bone strength over several months.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to grass, cane and hay rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Havana</h2>
-                <p>A mineral mixture supplier in Havana works from herd numbers, main forage, present minerals or salt, and the authorised importer's details.</p>
-                <p>Co-operatives with several small herds should order small packs. Mineral mixture from a large open bag takes up moisture and turns to stone.</p>
-                <p>Give each herd its own scoop with a line on it.</p>
-                <p>On the same line:</p>
+                <p>A mineral mixture supplier in Havana needs the number of cattle, sheep and goats, their main forages and the analysis of any mineral or concentrate already in use.</p>
+                <p>Small herds should choose small packs. Mineral mixture from a large bag that stays open for months absorbs moisture and becomes difficult to measure.</p>
+                <p>Weigh the scoop once and mark the correct level on it.</p>
+                <p>Products to use beside daily minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-operatives can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bucket in their own colours</a>.</p>
+                <p>Co-operatives can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack with their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Havana</h2>
-                <p>Law, sanctions, bank, insurance and carrier are for the buyer's advisers, levels and label for the importer. If you need a mineral mixture exporter in Havana, write to us with those points settled.</p>
+                <p>The importer checks mineral levels, the lactobacillus culture and the label. If you need a mineral mixture exporter in Havana, please complete the legal, banking and transport checks before requesting a final quotation.</p>
                 <p>Continue with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Which rag did you choose? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>How many animals do you feed each day? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It mainly shows iron. Phosphorus in particular can be low, so go by feed and advice.</p>
+                        <p>No. The colour mainly shows iron. Phosphorus in particular can be low, so go by feed analysis and advice.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Closed, off the floor and dry. Contact us as a mineral mixture exporter in Havana about small packs.</p>
+                        <p>Keep it closed, off the floor and dry. Contact us as a mineral mixture exporter in Havana about small packs.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Is red soil a sign of mineral-rich grass?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It mainly shows iron. Phosphorus in particular can be low, so go by feed and advice."
+        "text": "No. The colour mainly shows iron. Phosphorus in particular can be low, so go by feed analysis and advice."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "How should it be stored near the sea?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Closed, off the floor and dry. Contact us as a mineral mixture exporter in Havana about small packs."
+        "text": "Keep it closed, off the floor and dry. Contact us as a mineral mixture exporter in Havana about small packs."
       }
     }
   ]

@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Angola</h1>
-                    <p class="vpro-product-subtitle">At Carnival Each Neighbourhood Dances Past the Judges on the Seafront, There's Got to Be a King, a Queen, a Commander, a Flag and Even a Nurse, and if One of Them's Missing That's Points Off</p>
+                    <p class="vpro-product-subtitle">Documents, Portuguese Labels and Freight Planning for Angolan Importers</p>
 
                     <div class="vpro-product-features">
-                        <p>They've been rehearsing since October, in a yard behind the fish market. The drummers are good, the costumes blue and gold. And where's the nurse? She's on the bus. The commander looks at his watch, he blows his whistle, they're on in four minutes. You can dance like gods, there's a list. For companies that need an export animal feed manufacturer in Angola, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Luanda, Lobito and Namibe serve different parts of Angola, so the best port depends on where the goods will be sold. Permits, label text and payment arrangements should be ready before the vessel is chosen. For companies that need an export animal feed manufacturer in Angola, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, dealers and distributors</li>
                             <li><i class="fas fa-check"></i> By sea to Luanda, Lobito or Namibe, then up-country</li>
                             <li><i class="fas fa-check"></i> Licence, inspection, certificates, Portuguese label</li>
-                            <li><i class="fas fa-check"></i> And where's the nurse?</li>
+                            <li><i class="fas fa-check"></i> Document drafts shared before final printing</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Seafront With a Whistle</h2>
-                    <p class="vpro-science-desc">Four minutes.</p>
+                    <h2 class="vpro-science-title">Three Files to Prepare Together</h2>
+                    <p class="vpro-science-desc">Differences between them can cause delays.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The King</h3>
-                                <p>The import licence. He walks in front.</p>
+                                <h3>Product File</h3>
+                                <p>Composition, specification, directions, batch analysis and origin.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Drums</h3>
-                                <p>The goods. Everyone hears them, no one checks.</p>
+                                <h3>Import File</h3>
+                                <p>Licence, product permission and other papers requested by the authority.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Nurse</h3>
-                                <p>The paper nobody's thought of. Think of her.</p>
+                                <h3>Freight File</h3>
+                                <p>Invoice, packing list, weights, marks and transport documents.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Rehearse,<br>Line Up, Dance</h2>
+      <h2>Approve the Order<br>Before Loading</h2>
       <p>
-        In your place.
+        Check drafts while changes are still easy.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Rehearse</h3>
+        <h3>Step 1: Verify</h3>
         <p>
-          Go through the list with drafts, no goods.
+          The importer confirms category, licence and payment method.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Line Up</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Have each paper standing in its place.
+          Both sides review Portuguese text and commercial papers.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Dance</h3>
+        <h3>Step 3: Load</h3>
         <p>
-          Ship once the commander's nodded.
+          Sealed and coded goods leave after written agreement.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Still on the Bus?</h2>
-                <p>An export animal feed manufacturer in Angola's trade network has got a whistle and asks for each one. King: a licence to import, taken out before shipping, in the electronic system, with the right tariff number. Queen: approval from the veterinary or agriculture side for this item. Commander: the importer, registered for this kind of goods. Flag: Portuguese on the label. And the nurse, that varies: a cargo tracking note, a certificate from an inspection company, a legalised invoice. Which one's called for now, the importer asks, for the list changes.</p>
-                <p>No goods before that. We send drafts of everything, they go through with a pencil.</p>
-                <p>What do we contribute? Composition, specification, batch analysis, origin, invoice, packing list, and photos of the loaded box.</p>
-                <p>Then the parade route: port, a yard, a lorry, seven hundred kilometres. So strong sacks, on pallets, wrapped, with desiccant, and what's going to the south unloaded in the south if a ship calls there.</p>
-                <p>Payment in foreign currency can take time at the bank. Settle that before production as well.</p>
-                <p>Four minutes! In the yard the uncle's leading a parade, he's got a drum as big as a tractor tyre and eleven trumpets. The crate, that's the nephew in cardboard with gold paper on, is dancing divinely. Stop, says the grandmother at the garden gate. She's got a table, a pencil and glasses. King? The girl's holding up the licence. There. Queen? There. Flag? The nephew turns round, on his back it's all in Portuguese. Commander? That's the uncle, he looks at his shoes. And the nurse? It goes quiet. A trumpet makes a small noise. She's got to be somewhere. They look under the drum. They look in the bus. The vet comes round the corner on a bicycle, out of breath, she's got a white coat on and a sheet in her teeth. It's called a tracking note. There! Points. And now you may drum. One woman had been the nurse in her group for thirty-five years. She was a real one, she'd come straight from the night shift. She was never in a photo. In the year she retired the judges called for the group, and nobody came. Then they did, thirty dancers, king, queen, drummers, and all of them had a white coat on.</p>
-                <p>In the parade: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Is your export animal feed's nurse on the bus?</p>
+                <h2>Planning Freight From India to Angola</h2>
+                <p>An import order brings together several organisations, and each may look at the same goods from a different angle. An export animal feed manufacturer in Angola's trade network should give all of them one consistent description. The importer first confirms the product category, tariff classification, licence and permission from the competent authority. Names and weights should then remain identical in every document.</p>
+                <p>The list of supporting papers has to be checked for each order. A certificate of origin, veterinary statement, inspection report or cargo tracking document may be requested, depending on the product and current rules. We can prepare factory documents, but official approvals must come from the responsible organisations. The buyer should not rely on an old checklist. Ask the clearing agent for the present requirements in writing and send us the complete list before artwork and production are approved.</p>
+                <p>Portuguese text needs early attention. We can place supplied and approved wording in the artwork, while the importer remains responsible for its legal content. The label should explain species, composition, directions, storage, batch, dates and local contact as required. A technical term translated in two ways can create confusion during clearance.</p>
+                <p>Port choice affects the inland cost. Lobito may be useful for some central destinations, while Namibe can be closer to southern cattle areas. Vessel service, customs capacity, road condition and trucking price must be compared by a forwarder. Goods for several provinces may also require different delivery plans.</p>
+                <p>Humidity near the coast can damage powders before they reach a dry inland store. Use suitable liners, closed bags, stable pallets and a clean container. Liquids need leak-tested caps and upright packing. The buyer should inspect the seal and cartons on arrival and store any damaged goods separately.</p>
+                <p>Discuss currency, banking documents and the payment schedule before production begins. The written quotation shows quantity, price terms, delivery point and payment conditions. Import licence, duty, clearance, inland transport and sale are the buyer's responsibility. Varah provides progress information until dispatch but does not promise an arrival date.</p>
+                <p>A first review may cover <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. When an export animal feed order is planned around a clear list, the importer can see quickly which document or approval is still missing.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Angola</h2>
-                <p>An export animal feed supplier in Angola's trade network goes down the line with a pencil. Importer, item, species, volume, pack, port.</p>
-                <p>Ranchers in the south buy before June. Export animal feed for them starts rehearsing at New Year.</p>
-                <p>Whistle round your neck.</p>
-                <p>In the same group:</p>
+                <p>The first message to an export animal feed supplier in Angola's trade network should name the importer, item, species, pack, volume, preferred port and final province.</p>
+                <p>Southern buyers usually prepare for the dry season. Export animal feed for that period has to be discussed months earlier because licensing, shipping and inland transport follow one another.</p>
+                <p>Give every draft a date so that old wording is not printed by mistake.</p>
+                <p>Products available for import discussions:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics and dealers.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies and projects.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>In your colours, blue and gold: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Importers can also arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a> in approved Portuguese packs.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Angola</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Angola's trade network, we answer for goods and papers as far as dispatch. Licence, currency, port, duty, road and sale are for the importer.</p>
-                <p>No nurse, no drums.</p>
-                <p>On in four? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We hear from buyers in Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Angola's trade network, we prepare the agreed goods, tests, codes and factory papers for the shipment.</p>
+                <p>The importer keeps contact with Angolan authorities, bank and clearing agent.</p>
+                <p>For a document discussion, <a href="../contact-us.php" title="Contact Us">send your item and port</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does it have to be in Portuguese?</span>
+                        <span>Does the label have to be in Portuguese?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The label, yes, as a rule. An export animal feed supplier in Angola's trade network prepares a draft for your importer to correct.</p>
+                        <p>As a rule, yes. An export animal feed supplier in Angola's trade network can prepare a draft for your importer to correct.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which port's best for the south?</span>
+                        <span>Which port is best for the south?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Lobito or Namibe may be closer. Your forwarder knows which ships call there.</p>
+                        <p>Namibe or Lobito may be closer than Luanda. Your forwarder knows which ships call there.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you do part loads?</span>
+                        <span>Can we order more than one product together?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, combined if possible. Contact us as an export animal feed exporter in Angola's trade network.</p>
+                        <p>Yes, if each item has the necessary permission and papers. Contact us as an export animal feed exporter in Angola's trade network with the full list.</p>
                     </div>
                 </div>
             </div>
@@ -321,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "Does it have to be in Portuguese?",
+      "name": "Does the label have to be in Portuguese?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The label, yes, as a rule. An export animal feed supplier in Angola's trade network prepares a draft for your importer to correct."
+        "text": "As a rule, yes. An export animal feed supplier in Angola's trade network can prepare a draft for your importer to correct."
       }
     },
     {
       "@type": "Question",
-      "name": "Which port's best for the south?",
+      "name": "Which port is best for the south?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lobito or Namibe may be closer. Your forwarder knows which ships call there."
+        "text": "Namibe or Lobito may be closer than Luanda. Your forwarder knows which ships call there."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you do part loads?",
+      "name": "Can we order more than one product together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, combined if possible. Contact us as an export animal feed exporter in Angola's trade network."
+        "text": "Yes, if each item has the necessary permission and papers. Contact us as an export animal feed exporter in Angola's trade network with the full list."
       }
     }
   ]

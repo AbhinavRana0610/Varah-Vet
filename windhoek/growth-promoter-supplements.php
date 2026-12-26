@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Windhoek | Varah";
-  $description = "Growth promoter supplements from India for Windhoek broiler growers, calf rearers, vets, feed shops and importers from Varah Healthcare: a poultry liquid.";
+  $description = "Growth promoter supplements from India for Windhoek broiler growers, calf rearers, vets and importers by Varah Healthcare: poultry liquid and Calf Expert.";
   $keyword = "Growth Promoter Supplements manufacturer in Windhoek,Growth Promoter Supplements supplier in Windhoek,Growth Promoter Supplements exporter in Windhoek,Third party manufacturing of growth promoter supplements in Windhoek,Private label growth promoter supplements in Windhoek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Windhoek</h1>
-                    <p class="vpro-product-subtitle">There's a Plant in the Gravel That Has Two Leaves All Its Life, It Never Gets a Third, They Just Keep on Growing, and Some of Them Are Fifteen Hundred Years Old</p>
+                    <p class="vpro-product-subtitle">Nutritional Growth Support for Poultry and Hand-Reared Calves</p>
 
                     <div class="vpro-product-features">
-                        <p>It looks like something that's fallen off a lorry: frayed ribbons, a wooden lump in the middle. The wind tears the leaves, goats have nibbled at the ends, the sun's burnt them. From the inside they go on being pushed out, a hand's width a year. It stood there when there weren't any roads. It's never been in a hurry. For broiler growers, calf rearers, vets, feed shops and importers that need a growth promoter supplements manufacturer in Windhoek, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Healthy growth depends on regular feed, water, shelter and disease control over many weeks. A supplement can add support at a selected stage but cannot replace any of these. For broiler growers, calf rearers, vets, feed shops and importers that need a growth promoter supplements manufacturer in Windhoek, VARAH HEALTHCARE offers a nutrient liquid for poultry and the separate herbal product Calf Expert from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Two leaves. That's enough</li>
+                            <li><i class="fas fa-check"></i> Full composition available for buyers and importers</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Your Knees in the Gravel</h2>
-                    <p class="vpro-science-desc">Is that all?</p>
+                    <h2 class="vpro-science-title">The Right Product for the Right Animal</h2>
+                    <p class="vpro-science-desc">Read the species name before each use.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The First Leaf</h3>
-                                <p>Milk or starter. Enough, every day.</p>
+                                <h3>Poultry Only</h3>
+                                <p>A liquid with soya protein hydrolysate, amino acids and vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Second Leaf</h3>
-                                <p>Health. Water, shade, ticks and worms.</p>
+                                <h3>Calves Only</h3>
+                                <p>Calf Expert supplies herbs, vitamins and minerals in 500 ml or 1 litre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Frayed End</h3>
-                                <p>A bad month. It goes on from the inside.</p>
+                                <h3>Range Calves</h3>
+                                <p>The condition and milk supply of the mother usually matter most.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Root,<br>Unfold, Persist</h2>
+      <h2>Build Steady<br>Growth</h2>
       <p>
-        A hand's width.
+        Regular care brings better results than late correction.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Root</h3>
+        <h3>Step 1: Start</h3>
         <p>
-          Get mother and first milk right.
+          Secure colostrum for calves or warmth and feed for chicks.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Unfold</h3>
+        <h3>Step 2: Maintain</h3>
         <p>
-          Keep both leaves going without a break.
+          Avoid gaps in feeding, water, parasite control and shelter.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Persist</h3>
+        <h3>Step 3: Assess</h3>
         <p>
-          Weigh now and then, and stay with it.
+          Weigh a sample group and investigate slow growth early.
         </p>
       </div>
     </div>
@@ -198,16 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Two Leaves Have You Got?</h2>
-                <p>People ask for a third one. A growth promoter supplements manufacturer in Windhoek's market kneels down and counts: is there enough to eat, and is it healthy? On the veld the first leaf's called the mother. If she's in poor condition at calving, short of phosphorus, there's little milk, and no bottle for the calf changes that. So look after the cow in the rains. In dry years wean early, at three, four months, on to good feed, then both of them survive.</p>
-                <p>The second leaf: ticks, worms by dung test, vaccines on the vet's plan, blackleg, botulism, for heifers brucellosis by law. Water that isn't bitter.</p>
-                <p>Creep feeding for calves pays in some years and not in others, do the sum.</p>
-                <p>Broilers: also two leaves. Good starter and good air, with cold nights in mind.</p>
-                <p>To help at the beginning, by its label: for poultry a nutrient liquid, soya protein hydrolysate, amino acids, vitamins. For calves that are reared by hand Calf Expert, herbal, with vitamins and minerals, 500 ml, 1 litre. There's no antibiotic or hormone listed in either.</p>
-                <p>Beef buyers abroad ask about growth promoters, some markets forbid hormones altogether, so keep papers, and choose a careful name.</p>
-                <p>Lambs, kids, game, ostriches, foals: no.</p>
-                <p>Is that all? asks the uncle. In the gravel behind the shed there's the plant with its two leaves. He's stuck a third one on, out of cardboard, a fourth, eleven, painted green. The calf, that's the nephew in a red-brown jumper, has likewise got everything tied on him: horns, a hump, a bigger bottom made of cushions. The wind comes. The grandmother picks up the cushions. Two, she says. The girl holds up one finger: milk, his mother's thin, so she gets the good hay, and he gets a bottle as well. The vet a second finger: ticks off him, the needle, shade. And that? asks the uncle, pointing to the small bottle in her pocket. That's not a leaf, that's dew, twelve days, as it says here, since he's being raised by hand. In autumn he's up to here. A young botanist put a pin in one of those leaves, to measure how much came out in a year. She went back every year. Then she'd got children, then she was a professor, then a grandmother. The pin moved outward, a hand's width, a hand's width. One year it had reached the end, it was hanging by a thread in the wind. She caught it. She knelt down, right in the middle, and stuck it in again at the very beginning. Your turn, she said to her granddaughter.</p>
-                <p>The leaves: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are dew, twelve days. How many have you counted?</p>
+                <h2>Growth Planning for Calves and Broilers</h2>
+                <p>Beef buyers and abattoirs may ask whether growth products contain hormones or antibiotics. A growth promoter supplements manufacturer in Windhoek's market should provide a plain written composition. Neither substance is listed in our poultry liquid or in Calf Expert. The importer and buyer still have to confirm category, name and suitability, particularly when an animal may enter an export programme.</p>
+                <p>A calf on the veld grows mainly from its mother's milk and later from good grazing. A cow in poor condition cannot provide enough of either milk or protection. Correct her phosphorus and protein supply at the proper season. This often helps the calf more than giving it a separate product while the cow continues to lose weight.</p>
+                <p>Early weaning may be considered during drought to protect the cow. It requires suitable calf feed, clean water, shade and careful grouping. Calves that are too young, light or sick need special attention. A local adviser should decide whether the plan is suitable and calculate whether the feed cost can be recovered.</p>
+                <p>Hand-reared calves need colostrum, regular milk of the correct strength and clean equipment. Calf Expert may be used as nutritional support according to its label. Diarrhoea calls for fluids and veterinary advice, not a larger dose of a herbal product. Solid feed should be introduced early and milk withdrawn gradually. Keep a record of each calf's birth date, feeding and treatment, so that the person on duty can see at once which animal is falling behind.</p>
+                <p>Broilers use nutrients well when the starter is fresh and the temperature is steady. Cold nights in the highlands can reduce intake and growth. The poultry liquid may supply extra amino acids and vitamins for a short labelled period. Check the basic feed first, since unnecessary protein can increase cost and litter moisture.</p>
+                <p>Ticks, worms, blackleg and other diseases can hold back a whole calf group. Vaccines and parasite treatment should follow the veterinarian's calendar. For broilers, unexplained uneven growth may require a post-mortem or feed test. A growth product should not be used to hide the signs of illness.</p>
+                <p>Follow the next stages through <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, or <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> after weaning. Growth promoter supplements have a place only when their composition is accepted and records show a benefit.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -225,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Windhoek</h2>
-                <p>What condition are the mothers in, when are you weaning? A growth promoter supplements supplier in Windhoek kneels down with those. For birds nights, litter.</p>
-                <p>Shops should keep this well away from injectable stuff. Growth promoter supplements of this kind are feeds.</p>
-                <p>Two shelves, in the shade.</p>
-                <p>In the same gravel:</p>
+                <p>For calves, mention age, weight, milk and weaning plan. For broilers, a growth promoter supplements supplier in Windhoek needs flock age, starter feed, night temperature and recent weights.</p>
+                <p>Feed shops should display growth promoter supplements away from injectable medicines and implants. This makes their nutritional purpose clear to customers.</p>
+                <p>Keep the bird and calf products apart, both in storage and on the invoice.</p>
+                <p>Feeding products after the starting stage:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -237,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>A careful name grows through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A more suitable local name can be discussed under <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -248,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Windhoek</h2>
-                <p>If your calves go on to an export abattoir, ask there first what mustn't be used. If you need a growth promoter supplements exporter in Windhoek, we'll give you the composition in writing for that.</p>
-                <p>A hand's width: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Only two? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Farmers selling to an export abattoir should obtain its written agreement before use. A growth promoter supplements exporter in Windhoek can provide the composition needed for that decision.</p>
+                <p>Import documents are covered by <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For either product, <a href="../contact-us.php" title="Contact Us">state the species and quantity</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -266,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My veld calves are growing slowly. Do they need a bottle?</span>
+                        <span>My veld calves grow slowly. Do they need a supplement?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually the mother needs feeding and phosphorus. Look at ticks and worms as well.</p>
+                        <p>First check the mother's condition, milk, phosphorus supply and grazing. Ticks and worms also need to be ruled out before a product is chosen.</p>
                     </div>
                 </div>
 
@@ -290,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In drought, from about three months, if you've got good feed for the calves. Ask your adviser.</p>
+                        <p>Mainly in drought, from about three months of age, if good calf feed is available. Ask your adviser first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which one's the right one?</span>
+                        <span>Which product is right for my animals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Poultry: the liquid. Hand-reared calves: Calf Expert. Contact us as a growth promoter supplements exporter in Windhoek.</p>
+                        <p>The liquid is for poultry and Calf Expert is for calves. Contact us as a growth promoter supplements exporter in Windhoek for composition sheets.</p>
                     </div>
                 </div>
             </div>
@@ -315,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My veld calves are growing slowly. Do they need a bottle?",
+      "name": "My veld calves grow slowly. Do they need a supplement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually the mother needs feeding and phosphorus. Look at ticks and worms as well."
+        "text": "First check the mother's condition, milk, phosphorus supply and grazing. Ticks and worms also need to be ruled out before a product is chosen."
       }
     },
     {
@@ -334,15 +332,15 @@
       "name": "When does early weaning make sense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In drought, from about three months, if you've got good feed for the calves. Ask your adviser."
+        "text": "Mainly in drought, from about three months of age, if good calf feed is available. Ask your adviser first."
       }
     },
     {
       "@type": "Question",
-      "name": "Which one's the right one?",
+      "name": "Which product is right for my animals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Poultry: the liquid. Hand-reared calves: Calf Expert. Contact us as a growth promoter supplements exporter in Windhoek."
+        "text": "The liquid is for poultry and Calf Expert is for calves. Contact us as a growth promoter supplements exporter in Windhoek for composition sheets."
       }
     }
   ]

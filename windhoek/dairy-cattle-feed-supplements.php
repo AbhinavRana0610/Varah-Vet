@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Windhoek | Varah";
-  $description = "Dairy cattle feed supplements from India for Windhoek dairy farms, processors, vets and importers from Varah Healthcare: energy, calcium, udder, breeding.";
+  $description = "Dairy cattle feed supplements from India for Windhoek dairy farms, processors, vets and importers by Varah Healthcare: energy, calcium and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Windhoek,Dairy Cattle Feed Supplements supplier in Windhoek,Dairy Cattle Feed Supplements exporter in Windhoek,Third party manufacturing of dairy cattle feed supplements in Windhoek,Private label dairy cattle feed supplements in Windhoek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Windhoek</h1>
-                    <p class="vpro-product-subtitle">You Climb the Big Red Dune Along the Ridge, in the Footprints of the Person in Front, Because Anybody Who Goes Straight Up the Side Slips Back Two Steps for Each One They Take</p>
+                    <p class="vpro-product-subtitle">Transition, Heat, Energy and Udder Support for Dairies in a Dry Climate</p>
 
                     <div class="vpro-product-features">
-                        <p>It's the color of apricots, on the left still black shade, on the right light already. Shoes off. One's running up the slope, he's young, he's red in the face, he's not getting anywhere. On the ridge an old lady's going past him with a handbag. At the top they all sit in a row and empty their socks. For dairy farms, processors, vets and importers that need a dairy cattle feed supplements manufacturer in Windhoek, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Milk production in Namibia depends on irrigated fodder, purchased concentrate and good protection from the sun. Feed often travels a long way, so waste and poor intake are expensive. For dairy farms, processors, vets and importers that need a dairy cattle feed supplements manufacturer in Windhoek, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For large dry-lot dairies, small farms and processors</li>
                             <li><i class="fas fa-check"></i> For irrigated lucerne, maize silage, hay, chop and by-products</li>
                             <li><i class="fas fa-check"></i> For heat, cold nights, transition, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Along the ridge, not up the side</li>
+                            <li><i class="fas fa-check"></i> Products selected for a stage and a set number of weeks</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Ridge With Your Shoes in Your Hand</h2>
-                    <p class="vpro-science-desc">In my footprints.</p>
+                    <h2 class="vpro-science-title">Basics That Protect Milk Yield</h2>
+                    <p class="vpro-science-desc">These areas give the first return.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Slope</h3>
-                                <p>Pushing yield against heat. You slide back.</p>
+                                <h3>Shade</h3>
+                                <p>Cover resting and feeding areas so cows continue to eat in hot weather.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ridge</h3>
-                                <p>Shade, water, fibre, routine. That carries.</p>
+                                <h3>Water</h3>
+                                <p>Provide clean, cool water with room for several cows at once.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Footprints</h3>
-                                <p>What worked last season. Step into those.</p>
+                                <h3>Fibre</h3>
+                                <p>Offer enough long roughage to support chewing and milk fat.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Rest,<br>Step, Climb</h2>
+      <h2>Strengthen the Ration<br>Step by Step</h2>
       <p>
-        Empty your socks.
+        Avoid several changes in one week.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Rest</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Give shade and cold water before more feed.
+          Record feed intake, milk solids, dung and body condition.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Step</h3>
+        <h3>Step 2: Adjust</h3>
         <p>
-          Raise energy only as she can take it.
+          Balance forage, concentrate, minerals and feeding times.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Climb</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Reach the peak by a line that holds.
+          Add one product for a group with a proven need.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Are You Going Up the Side?</h2>
-                <p>More concentrate, she's got to give more! Then she's hot, eats less hay, fat falls, feet hurt, and you're further down than before. A dairy cattle feed supplements manufacturer in Windhoek's market looks for the ridge.</p>
-                <p>In that dry air cooling by water works splendidly: wet to the skin, wind, dry, and again. Shade nets high up, two square metres and more a cow better still, troughs in the shade, a hundred and fifty litres a day each. At night the cold's sharp, so wind-breaks for calves.</p>
-                <p>Lucerne's nearly all there is of home-grown roughage in some places, much calcium, much potassium. Fine for milkers, wrong for dry cows just before calving. Hay that's come five hundred kilometres is dear, so test it, chop it, don't let it blow away.</p>
-                <p>When she's standing firm and loses condition after calving all the same, protected fat may lift her for some weeks, worked out by the nutritionist.</p>
-                <p>Udder: dust and dung mixed, that's an infection. Dry dung removed, dip, culture. Our udder item's a feed and no cure.</p>
-                <p>In my footprints! says the grandmother, she's got her shoes in her hand. The uncle isn't listening. He's going straight up the sand behind the shed, with eleven buckets of concentrate, he's pulling the cow behind him, that's the nephew in a black and white sheet. One step up. Two back. They're under the shed. One step. The nephew's panting like a dog. Shade, says the grandmother. They sit under the net. A bucket of water, she drinks half, the other half goes on his back, and the wind's coming. Aah. Now along the edge. The girl goes first, she makes small steps: hay, chopped. Step. A little from the bucket. Step. The vet, behind: he's just calved, so a ladle from this tin, eight weeks, there, where it gets steep, afterwards no more. At six they're at the top. The buckets are still standing down there. The uncle comes at seven, on all fours. Did you fly? An old guide had been up that dune four thousand times, always first, always at the same pace. One morning his knee wouldn't. Halfway he sat down in the sand. The people behind him sat down too, one after another, forty of them, they thought that's what one did. The sun came up. It was quite a different view from there. Nobody'd ever seen it from halfway. Next day he led them only that far.</p>
-                <p>For each step: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Rumen: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are for the steep bit, eight weeks. Whose footprints are you in?</p>
+                <h2>Feeding Dairy Cows Where Fodder Is Scarce</h2>
+                <p>Adding more concentrate is a common reaction when milk falls, yet it can make matters worse. Hot cows eat less roughage, the rumen becomes acidic and milk fat drops. A dairy cattle feed supplements manufacturer in Windhoek's market should first ask about shade, water and fibre. Once these are in order, the real nutrient gap becomes easier to see.</p>
+                <p>Dry air makes evaporative cooling effective. Cows can be wetted and then exposed to moving air, with time to dry before the next cycle. Water use must be controlled so that bedding does not become muddy. Shade nets should be high enough for air to move. Calves need protection from cold winter nights as well as the midday sun.</p>
+                <p>Irrigated lucerne is a useful protein source for milking cows. It also contains plenty of calcium and potassium, which makes it a poor main forage in the last weeks before calving. Grass hay, straw and a properly designed transition mix may be safer for this group. Ask a nutritionist to include every mineral source in the calculation.</p>
+                <p>Long-distance hay has a high cost per tonne. Weigh loads, test samples and protect stacks from sun, wind and rain. Feeding in troughs rather than on sand reduces waste and lowers the amount of sand that cows swallow. These steps can improve the ration without increasing the amount purchased.</p>
+                <p>Rumen-protected fat may help some cows that lose condition after calving. It should be used for selected weeks and matched with fibre and protein. Heat during transport can soften certain fats, so buyers should compare melting point, packing and storage advice. The importer also needs to check the source.</p>
+                <p>Dust, manure and damaged teats increase the risk of mastitis. Clean resting areas, dry teats before milking, a maintained machine and post-milking dip are the foundation of control. The udder item from Varah is nutritional and cannot treat infection. A milk culture helps the veterinarian to choose correct treatment.</p>
+                <p>Read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily feeding, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for the calving period and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support. Dairy cattle feed supplements are easiest to assess when milk, feed cost and body condition are recorded both before and after use.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to hot, dry and dry-lot dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Windhoek</h2>
-                <p>Barn temperature, water, share of lucerne: a dairy cattle feed supplements supplier in Windhoek walks along the edge with those. Litres, fat, calvings.</p>
-                <p>Processors feel summer in the tanker. Dairy cattle feed supplements only help where shade's been bought first.</p>
-                <p>Cool, shaded, shut.</p>
-                <p>On the same ridge:</p>
+                <p>A dairy cattle feed supplements supplier in Windhoek can give a better answer with litres, milk fat, ration, share of lucerne, barn temperature and recent calving problems.</p>
+                <p>Milk processors sometimes advise several farms. Dairy cattle feed supplements can form part of that advice, provided that shade, water and hygiene are reviewed at the same time.</p>
+                <p>Keep fat powders and liquids in the coolest dry store available.</p>
+                <p>Items for different stages of lactation:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Processors might climb with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Processors and co-ops can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">dairy packs with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Windhoek</h2>
-                <p>From port to farm it's hours through heat, so ask for the fat's melting point and load at night. If you need a dairy cattle feed supplements exporter in Windhoek, we'll send it with the specification.</p>
-                <p>Socks empty: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>At the top? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask for storage temperature and ingredient origin along with the price. When you ask a dairy cattle feed supplements exporter in Windhoek for a quotation, mention the hottest months on your route. The importer confirms whether the product is accepted locally.</p>
+                <p>More information is given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To review a ration gap, <a href="../contact-us.php" title="Contact Us">send your dairy details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -262,7 +262,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Very much, if she's soaked through, wind follows and she can dry again. Keep the beds dry.</p>
+                        <p>Yes, if the cow is properly wetted, air moves over her and she can dry again. Keep the bedding dry.</p>
                     </div>
                 </div>
 
@@ -272,17 +272,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better not in the last three weeks. It's high in calcium and potassium. Use grass hay or straw.</p>
+                        <p>It should not be the main forage in the last three weeks, because it is high in calcium and potassium. Grass hay or straw is safer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>More concentrate, more milk?</span>
+                        <span>Does more concentrate always mean more milk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only up to a point. A dairy cattle feed supplements supplier in Windhoek looks at fibre and heat before that.</p>
+                        <p>No, only up to a point. A dairy cattle feed supplements supplier in Windhoek should look at fibre, water and heat first.</p>
                     </div>
                 </div>
 
@@ -292,7 +292,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, yes. Contact us as a dairy cattle feed supplements exporter in Windhoek.</p>
+                        <p>Yes, through an importer who meets local requirements. Contact us as a dairy cattle feed supplements exporter in Windhoek with herd size and preferred packs.</p>
                     </div>
                 </div>
             </div>
@@ -310,7 +310,7 @@
       "name": "Does spraying water help in dry heat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Very much, if she's soaked through, wind follows and she can dry again. Keep the beds dry."
+        "text": "Yes, if the cow is properly wetted, air moves over her and she can dry again. Keep the bedding dry."
       }
     },
     {
@@ -318,15 +318,15 @@
       "name": "Is lucerne right for dry cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better not in the last three weeks. It's high in calcium and potassium. Use grass hay or straw."
+        "text": "It should not be the main forage in the last three weeks, because it is high in calcium and potassium. Grass hay or straw is safer."
       }
     },
     {
       "@type": "Question",
-      "name": "More concentrate, more milk?",
+      "name": "Does more concentrate always mean more milk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only up to a point. A dairy cattle feed supplements supplier in Windhoek looks at fibre and heat before that."
+        "text": "No, only up to a point. A dairy cattle feed supplements supplier in Windhoek should look at fibre, water and heat first."
       }
     },
     {
@@ -334,7 +334,7 @@
       "name": "Do you supply small dairies?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, yes. Contact us as a dairy cattle feed supplements exporter in Windhoek."
+        "text": "Yes, through an importer who meets local requirements. Contact us as a dairy cattle feed supplements exporter in Windhoek with herd size and preferred packs."
       }
     }
   ]

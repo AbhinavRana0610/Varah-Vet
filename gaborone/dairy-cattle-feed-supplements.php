@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Gaborone | Varah";
-  $description = "Dairy cattle feed supplements from India for Gaborone dairy farms, small herds, vets and importers from Varah Healthcare: energy, calcium, udder support.";
+  $description = "Dairy cattle feed supplements from India for Gaborone dairy farms, small herds, vets and importers by Varah Healthcare: energy, calcium and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Gaborone,Dairy Cattle Feed Supplements supplier in Gaborone,Dairy Cattle Feed Supplements exporter in Gaborone,Third party manufacturing of dairy cattle feed supplements in Gaborone,Private label dairy cattle feed supplements in Gaborone";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Gaborone</h1>
-                    <p class="vpro-product-subtitle">Madila Hangs in a Bag and Drips Until It Is Ready</p>
+                    <p class="vpro-product-subtitle">Energy, Calcium, Udder and Breeding Support for Herds Facing Heat and Costly Feed</p>
 
                     <div class="vpro-product-features">
-                        <p>Sour milk is hung up in a leather bag or a sack, the whey drips out, and after days something thick, white and sour is left that goes with any porridge. Nobody can speed it up by squeezing. For dairy farms, small herds, vets and importers that need a dairy cattle feed supplements manufacturer in Gaborone, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Botswana buys a large share of its milk from outside the country, so local dairies compete with imported products while paying for purchased feed, borehole water and cooling. Each supplement has to earn its place in the ration. For dairy farms, small herds, vets and importers that need a dairy cattle feed supplements manufacturer in Gaborone, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For Holstein and Jersey herds, crosses and Tswana cows</li>
-                            <li><i class="fas fa-check"></i> For lucerne, sorghum, stover, bran and bought meal</li>
-                            <li><i class="fas fa-check"></i> For heat, dear feed and the weeks round calving</li>
-                            <li><i class="fas fa-check"></i> Drip by drip instead of all at once</li>
+                            <li><i class="fas fa-check"></i> For lucerne, sorghum, stover, bran and purchased meal</li>
+                            <li><i class="fas fa-check"></i> For heat, high feed costs and the weeks around calving</li>
+                            <li><i class="fas fa-check"></i> Products chosen by lactation stage, not for the whole herd</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Bag</h2>
-                    <p class="vpro-science-desc">Do not squeeze.</p>
+                    <h2 class="vpro-science-title">Three Pressures on Local Dairy Herds</h2>
+                    <p class="vpro-science-desc">Deal with these before adding a product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Whey</h3>
-                                <p>Waste and spillage. Let it go.</p>
+                                <h3>Heat</h3>
+                                <p>Shade, cool water and feeding at cooler hours protect intake on hot days.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Curd</h3>
-                                <p>Feed, water, shade. Keep it.</p>
+                                <h3>Feed Cost</h3>
+                                <p>Home-grown forage and less waste can reduce the need for bought lucerne.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Patience</h3>
-                                <p>Two weeks per change.</p>
+                                <h3>Water Quality</h3>
+                                <p>Boreholes may carry salts or nitrate, so the water should be tested.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hang,<br>Drip, Scoop</h2>
+      <h2>Plan Supplements<br>by Cow Group</h2>
       <p>
-        With porridge.
+        A small herd can do this on one page.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hang</h3>
+        <h3>Step 1: Group</h3>
         <p>
-          Choose one cow group.
+          Separate fresh cows, later-lactation cows and dry cows.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Drip</h3>
+        <h3>Step 2: Balance</h3>
         <p>
-          Add little, regularly.
+          Compare each ration with milk yield and body condition.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Scoop</h3>
+        <h3>Step 3: Add</h3>
         <p>
-          See what is left in the tank.
+          Use a product for one group and a fixed number of days.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Dear Feed, Precious Litres</h2>
-                <p>Much of the milk in this country comes over the border by lorry. Anyone milking here is up against that, with purchased lucerne, forty degrees, and water from a borehole. A dairy cattle feed supplements manufacturer in Gaborone's market has to think in pula per litre. Every gram has to earn something. So first weigh what's fed, what's left in the trough, and what's blown away by the wind.</p>
-                <p>Home-grown sorghum or millet for silage, in a pit with a sheet and old tyres on top, takes the pressure off the budget. Stover's filler, and a cow in milk needs more than filler. Lab results for home-grown and purchased feed pay for themselves.</p>
-                <p>In the heat: shade cloth, a trough in the shade that fills quickly, milking early and late, feed in the cool. A cow that's panting at ten in the morning has already lost her midday meal.</p>
-                <p>When ration and water are right, dairy cattle feed supplements can help some cows at some times, energy for thin fresh ones, calcium for those at risk, minerals daily. Choose with the vet.</p>
-                <p>Tswana cows kept at the cattlepost give their calf the milk and the family the rest. A mineral and enough grass are all they generally need.</p>
-                <p>Hang up the bag. Take an old pillowcase, hang it on a branch and put into it, as lentils, everything your dairy buys in a month, one spoonful for each hundred pula: feed, transport, power, medicine, tubs. Now cut a small hole in the bottom corner. What's trickling out? That's the waste, and as it runs, each person says what it is. Lucerne leaves blown away by the wind, a leaking trough, meal for the cow that's been dry since Tuesday, a tub that's out of date. After every item the hole's held shut with a finger, and somebody says how you'd mend it. A windbreak. A washer for one pula fifty. A chalk mark on the dry cow. When all that's been mended, tie a knot in the corner and lift the bag down. Weigh it in your hand. There's a good deal more in it than last month, and you haven't bought a thing. Now, and not before, you may talk about whether a spoonful of something should go in at the top, for which cow and for how many days. The lentils on the ground belong to the chickens. They've been waiting there since the word hole. As for real madila, it takes about as long as it takes. Ask your grandmother, she'll say: longer.</p>
-                <p>For minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, for the rumen <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements go in once the hole's knotted. Still dripping?</p>
+                <h2>Making Every Pula Spent on Feed Count</h2>
+                <p>Feed is normally the largest cost on a dairy farm, and much of it arrives by road. A dairy cattle feed supplements manufacturer in Gaborone's market should therefore talk about cost per litre and not only cost per bag. Weigh the feed offered, the refusals left in the trough and the amount lost to wind or spoilage. These figures often show savings that need no new product.</p>
+                <p>Sorghum and millet can be made into silage when the crop is cut at the right stage, chopped, pressed firmly and sealed from air. It gives a steadier supply through the dry months. Stover is useful as roughage, but it is too low in energy and protein to support a milking cow by itself. A laboratory test of each main feed makes the ration more accurate.</p>
+                <p>High temperatures reduce both appetite and milk. Shade over the feed trough and the waiting area, a drinker that refills quickly and a larger evening feed all help cows to keep eating. Fast breathing or open-mouth panting in the morning means that the cooling arrangements are not good enough. Supplements cannot correct that.</p>
+                <p>Fresh cows usually need the most attention. Energy support, including rumen-protected fat, may suit thin cows in early lactation once the basic ration is balanced. Oral calcium can be useful for selected older or high-yielding cows around calving. The herd's veterinarian or nutritionist should choose the animals, amount and period.</p>
+                <p>Dry cows need a different plan. A calcium-rich mineral or large amounts of lucerne just before calving can make milk fever more likely in dairy breeds. Good grass hay, controlled energy and a mineral chosen for this stage are generally safer. Normal minerals can return after calving on the adviser's instructions.</p>
+                <p>Mastitis needs treatment, and our udder product is only a feed supplement. Clots, swelling or a painful quarter call for examination and proper treatment, with milk withheld for the period on the medicine label. Clean hands, dry bedding and post-milking teat dipping do more to protect udders than any feed additive.</p>
+                <p>For the daily mineral see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for rumen products <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Introduce dairy cattle feed supplements one at a time, keep a few similar cows without the product and compare milk income with cost after four weeks.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to family cows and dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Gaborone</h2>
-                <p>What does a dairy cattle feed supplements supplier in Gaborone have to know? Cows in milk, litres, ration with prices, borehole analysis and the hour at which they start to pant.</p>
-                <p>We'll do the sum per litre with you. Dairy cattle feed supplements that cost more than they bring in stay in India.</p>
-                <p>Vets add which cows were ill last season.</p>
-                <p>From the same branch:</p>
+                <p>Share the number of cows in milk, average litres, feeds and prices, and a borehole analysis if you have one. A dairy cattle feed supplements supplier in Gaborone can then compare products on cost per cow per day.</p>
+                <p>Veterinarians may add the problems seen last season around calving. Dairy cattle feed supplements are easier to select when the records show which cows struggled and when.</p>
+                <p>Keep opened bags closed and use the oldest batch first.</p>
+                <p>Related products for milking herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For good milkers at calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Dairies supplying their neighbours might like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs of their own</a>.</p>
+                <p>Dairies and co-ops with a local name may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own packaging</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Gaborone</h2>
-                <p>Class, permit and label are confirmed by the importer before we fill anything. If you need a dairy cattle feed supplements exporter in Gaborone, attach ration and prices.</p>
-                <p>More at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What trickled out? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Feed category, permit and label must be confirmed before production begins. If you are looking for a dairy cattle feed supplements exporter in Gaborone, attach the ration and any import conditions already known to your importer.</p>
+                <p>Packing and documents are covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For help with a product comparison, <a href="../contact-us.php" title="Contact Us">send us your herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -282,7 +282,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly not beyond minerals. A dairy cattle feed supplements supplier in Gaborone should tell you that openly.</p>
+                        <p>Usually they need only enough grazing, water and a suitable mineral. A dairy cattle feed supplements supplier in Gaborone should say this openly to owners of low-yielding cows.</p>
                     </div>
                 </div>
 
@@ -326,7 +326,7 @@
       "name": "Do Tswana cows need dairy supplements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly not beyond minerals. A dairy cattle feed supplements supplier in Gaborone should tell you that openly."
+        "text": "Usually they need only enough grazing, water and a suitable mineral. A dairy cattle feed supplements supplier in Gaborone should say this openly to owners of low-yielding cows."
       }
     },
     {

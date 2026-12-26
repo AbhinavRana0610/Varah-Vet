@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Port-au-Prince | Varah";
-  $description = "Calcium liquid from India for Port-au-Prince egg farms, milk keepers, vets, farm shops and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid supplier in Port-au-Prince: Varah Healthcare, India, offers Calcium Gold and Calcium Xtrapower for egg farms, dairies and vets.";
   $keyword = "Calcium Liquid manufacturer in Port-au-Prince,Calcium Liquid supplier in Port-au-Prince,Calcium Liquid exporter in Port-au-Prince,Third party manufacturing of calcium liquid in Port-au-Prince,Private label calcium liquid in Port-au-Prince";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Port-au-Prince</h1>
-                    <p class="vpro-product-subtitle">The Fortress on the Mountain Is Held Together by Lime, Molasses and Hooves Boiled Down to Glue</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for Layers and Selected Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>Nine hundred metres up, walls four metres thick, sharp at the front like a ship's bow. Twenty thousand people carried the stones up. The mortar was mixed on the spot, from what there was: quicklime, sugar syrup, the blood and hooves of cattle. Two hundred years, several earthquakes. The joints have held. For egg farms, milk keepers, vets, shops and importers that need a calcium liquid manufacturer in Port-au-Prince, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Weak eggshells and milk fever both involve calcium, but they are different problems. Hens need a balanced daily supply, whereas a cow at risk may need support for a short time around calving. For egg farms, milk keepers, vets, shops and importers that need a calcium liquid manufacturer in Port-au-Prince, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Lime by itself holds nothing</li>
+                            <li><i class="fas fa-check"></i> Species and dose taken from the label</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Foot of the Wall</h2>
-                    <p class="vpro-science-desc">Feel the joint.</p>
+                    <h2 class="vpro-science-title">What Hens Need for Strong Shells</h2>
+                    <p class="vpro-science-desc">Calcium is only one part of the answer.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Lime</h3>
-                                <p>Calcium. The part you can see.</p>
+                                <h3>Complete Layer Feed</h3>
+                                <p>It should provide calcium, phosphorus, vitamin D3 and protein in balance.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Syrup</h3>
-                                <p>D3 and phosphorus. They bind it.</p>
+                                <h3>Coarse Particles</h3>
+                                <p>Limestone or clean shell pieces stay longer in the gizzard than powder.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Patch</h3>
-                                <p>A liquid, where a joint is weak.</p>
+                                <h3>Cool Conditions</h3>
+                                <p>Shade, moving air and fresh water help hens to keep eating.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Burn,<br>Mix, Point</h2>
+      <h2>Check Feed,<br>Bird and Water</h2>
       <p>
-        Stone by stone.
+        Find the reason before giving a liquid.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Burn</h3>
+        <h3>Step 1: Check Feed</h3>
         <p>
-          Supply good grit every day.
+          Read the date and make sure that it is really a layer feed.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Mix</h3>
+        <h3>Step 2: Check Birds</h3>
         <p>
-          Add sun, feed and fresh vitamins.
+          Consider age, disease, body weight and egg numbers.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Point</h3>
+        <h3>Step 3: Check Water</h3>
         <p>
-          Fill single gaps for a few days.
+          Look at supply, temperature and cleanliness.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is Your Mortar Made Of?</h2>
-                <p>Pure lime's just dust when it's dry. A calcium liquid manufacturer in Port-au-Prince's market explains it with the wall: calcium's no good to a hen without vitamin D3 and phosphorus in the right amount, without a gut that takes it up. That's what good layer feed's got in it, as long as it's fresh and hasn't been stretched with bran.</p>
-                <p>Grit's the cheapest stone: limestone or clean seashells, broken up to the size of lentils, in a bowl of its own, in the afternoon. Shade, a breeze, cool water, for hens that pant lay thin shells.</p>
-                <p>A liquid helps out for a few days in heat or after a change of feed, by the poultry label.</p>
-                <p>Family cows hardly ever need it. Where there's a cow with a lot of milk, older, or one that's been down before, the vet decides. By mouth only if she's standing and swallowing. If she's lying down cold it's got to be an infusion.</p>
-                <p>In 100 ml there's 6000 mg of calcium in Calcium Gold and 3000 mg in Calcium Xtrapower, along with D3, B12, phosphorus, Shatavari and Jivanti. The importer clears the plants, the species, the permit.</p>
-                <p>Build a bit of wall. In the yard there are nineteen stones, and the uncle's mixing: lime out of a bag, that's flour, with nothing else. He slaps it between two of them, lets go. Crumble. Drier! No, says the grandmother, and she's got a jug: syrup. That's the sun, and what's in fresh feed. Stir. It starts to pull strings. The nephew's dipped his finger in. Mmm. Out of there! And that? asks the girl, holding up a bone. That's phosphorus, a little, or it'll get brittle, says the vet. Now it sticks. One stone, joint, one stone. By noon the wall's up to their hips, and curved, like everything the uncle does. Then comes the earthquake, that's the neighbour's lorry reversing: rrrr. Everybody holds their breath. One joint, on the left, in the sun, has got a crack in it. Tear it all down? No. That one place, she says, and squeezes something in with her thumb, morning and evening, for five days, until it's cooler. The rest is holding. Up in the real one there are cannonballs lying in heaps, thousands of them, neatly stacked, and hundreds of cannon that were dragged up there. No one ever attacked it. A guard once said that's exactly what it was for, and lent back against the wall, which was warm.</p>
-                <p>The daily mortar's at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for cows at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's a thumb in one crack. Does yours pull strings?</p>
+                <h2>Eggshell Quality and Safe Support at Calving</h2>
+                <p>Adding fine lime to poor feed often brings little improvement. A calcium liquid manufacturer in Port-au-Prince's market should explain that hens also need vitamin D3, suitable phosphorus and a healthy gut. Old feed may have lost part of its vitamins, and feed stretched with bran contains less calcium in every mouthful. These points should be checked before a liquid is purchased.</p>
+                <p>Provide clean, coarse limestone or washed shell pieces in a separate container, especially in the afternoon. This supplies calcium while shells are formed at night. Do not use dusty building lime, because burnt or slaked lime can injure birds. Bones and other animal remains can carry disease and are not a safe home-made substitute.</p>
+                <p>Hot hens pant and eat less, which can lead to thin shells even with a good formula. Improve shade, open the sides of the house and replace warm water. A calcium liquid may be considered for several days if laying hens are listed on the label. Stop at the end of the stated period.</p>
+                <p>Local cows with low milk yields seldom suffer from milk fever. Older or more productive cows, and those with a previous case, deserve attention. Discuss them with a veterinarian before they calve. High-calcium minerals just before calving are often unsuitable, so the usual feeding plan may have to change.</p>
+                <p>Oral calcium is only for a cow that stands, is awake and can swallow. Give it slowly with the head level. A cow that lies down, feels cold or cannot hold up her head needs a veterinarian at once. Put nothing in her mouth. Keep her on her chest in the shade until help arrives.</p>
+                <p>Calcium Gold provides 6000 mg calcium per 100 ml. Calcium Xtrapower provides 3000 mg per 100 ml. Both formulas include D3, B12, phosphorus, Shatavari and Jivanti. The importer reviews the herbs, target species and permitted claims. The stronger product is not automatically the right one.</p>
+                <p>Egg producers can find more under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, while cattle owners should read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid may help in a defined situation, but it cannot repair a poor daily ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Port-au-Prince</h2>
-                <p>What sort of feed, how old, what grit? A calcium liquid supplier in Port-au-Prince looks at the joint before the bottle. Number and age of hens belong to it.</p>
-                <p>For small shops there's the half litre. Calcium liquid in a canister needs somebody who measures out properly.</p>
-                <p>In the shade, with its lid on.</p>
-                <p>More stones:</p>
+                <p>Say whether hens or cows are involved when you contact a calcium liquid supplier in Port-au-Prince. Add the number, age, present feed and signs that you have noticed.</p>
+                <p>Small egg farms may use smaller containers that stay fresh. Calcium liquid should not be poured into unmarked bottles, because the species, dose and expiry date would be lost.</p>
+                <p>Keep it closed, cool and away from children.</p>
+                <p>Related feeding pages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                 </div>
-                <p>Egg farms might put <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own name on it</a>.</p>
+                <p>Egg businesses can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a liquid with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Port-au-Prince</h2>
-                <p>Lawful trade, bank and insurance are for the buyer's advisers; plants, species and text for the importer. If you need a calcium liquid exporter in Port-au-Prince, clear the first three before the last three.</p>
-                <p>Up the path to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Crumble? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids must withstand heat, stacking and long handling. If you need a calcium liquid exporter in Port-au-Prince, ask for packing details after the importer has reviewed the formula and the buyer has completed all trade checks.</p>
+                <p>Those checks are listed on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you need information for hens or cows? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,17 +274,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps it is powder, not grit, or D3 is missing in old feed. Heat does it too.</p>
+                        <p>The lime may be too fine, the feed old or the hens too hot. Vitamin D3, age and disease also influence shells.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I boil up bones for the hens?</span>
+                        <span>Can I boil bones for the hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Do not feed animal remains without advice. Use limestone or clean shells.</p>
+                        <p>No, animal remains can carry disease. Use coarse feed-grade limestone or clean shell pieces instead.</p>
                     </div>
                 </div>
 
@@ -294,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if a vet sees a risk. A calcium liquid supplier in Port-au-Prince should ask about milk and earlier cases.</p>
+                        <p>Usually not. A calcium liquid supplier in Port-au-Prince should ask a vet's opinion on age, milk and earlier cases.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The one your label and vet point to. Contact us as a calcium liquid exporter in Port-au-Prince for both leaflets.</p>
+                        <p>Use a product that names layers and follow its dose. Contact us as a calcium liquid exporter in Port-au-Prince for both composition sheets.</p>
                     </div>
                 </div>
             </div>
@@ -322,15 +322,15 @@
       "name": "Why are shells thin although I give lime?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps it is powder, not grit, or D3 is missing in old feed. Heat does it too."
+        "text": "The lime may be too fine, the feed old or the hens too hot. Vitamin D3, age and disease also influence shells."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I boil up bones for the hens?",
+      "name": "Can I boil bones for the hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Do not feed animal remains without advice. Use limestone or clean shells."
+        "text": "No, animal remains can carry disease. Use coarse feed-grade limestone or clean shell pieces instead."
       }
     },
     {
@@ -338,7 +338,7 @@
       "name": "Does my cow need it before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if a vet sees a risk. A calcium liquid supplier in Port-au-Prince should ask about milk and earlier cases."
+        "text": "Usually not. A calcium liquid supplier in Port-au-Prince should ask a vet's opinion on age, milk and earlier cases."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "What strength suits a small layer farm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The one your label and vet point to. Contact us as a calcium liquid exporter in Port-au-Prince for both leaflets."
+        "text": "Use a product that names layers and follow its dose. Contact us as a calcium liquid exporter in Port-au-Prince for both composition sheets."
       }
     }
   ]

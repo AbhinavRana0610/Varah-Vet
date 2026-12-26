@@ -1,5 +1,5 @@
 <?php $page_title = "Growth Promoter Supplements Supplier in Gaborone | Varah";
-  $description = "Growth promoter supplements from India for Gaborone calf rearers, broiler farms, agri shops and importers from Varah Healthcare: herbal Calf Expert.";
+  $description = "Growth promoter supplements from India for Gaborone calf rearers, broiler farms, agri shops and importers by Varah Healthcare, including Calf Expert.";
   $keyword = "Growth Promoter Supplements manufacturer in Gaborone,Growth Promoter Supplements supplier in Gaborone,Growth Promoter Supplements exporter in Gaborone,Third party manufacturing of growth promoter supplements in Gaborone,Private label growth promoter supplements in Gaborone";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Gaborone</h1>
-                    <p class="vpro-product-subtitle">The Mophane Worm Grows Four Thousandfold in Six Weeks</p>
+                    <p class="vpro-product-subtitle">Calf Expert for Calves and a Separate Nutrient Liquid for Poultry</p>
 
                     <div class="vpro-product-features">
-                        <p>It eats leaves, nothing but leaves, day and night, and gets as thick as a finger. Then it is dried, fried and eaten with tomatoes. No one gave it anything to help. It had enough to eat and somewhere to sit. For calf rearers, broiler farms, shops and importers that need a growth promoter supplements manufacturer in Gaborone, VARAH HEALTHCARE offers herbal Calf Expert and a separate nutrient liquid for poultry from India.</p>
+                        <p>The term growth promoter is used for many products, including hormones and antibiotics that can create serious problems for farmers selling export beef. Our two products are nutritional. For calf rearers, broiler farms, shops and importers that need a growth promoter supplements manufacturer in Gaborone, VARAH HEALTHCARE offers herbal Calf Expert and a separate amino acid liquid for poultry from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> Calf Expert for calves, by label</li>
-                            <li><i class="fas fa-check"></i> A nutrient liquid just for poultry</li>
+                            <li><i class="fas fa-check"></i> Calf Expert for calves, as the label directs</li>
+                            <li><i class="fas fa-check"></i> A nutrient liquid for poultry only</li>
                             <li><i class="fas fa-check"></i> For dairy calves, early-weaned calves and broilers</li>
-                            <li><i class="fas fa-check"></i> No hormone or antibiotic in the listed formulas</li>
+                            <li><i class="fas fa-check"></i> No hormone or antibiotic listed in either formula</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Leaf After Leaf</h2>
-                    <p class="vpro-science-desc">Do not disturb.</p>
+                    <h2 class="vpro-science-title">Two Products for Two Different Users</h2>
+                    <p class="vpro-science-desc">Never exchange one for the other.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Enough</h3>
-                                <p>Milk or feed, without gaps.</p>
+                                <h3>Calf Expert</h3>
+                                <p>A herbal product with vitamins and minerals in 500 ml and 1 litre bottles.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Undisturbed</h3>
-                                <p>No fear, no cold, no worms.</p>
+                                <h3>Poultry Liquid</h3>
+                                <p>Soya protein hydrolysate, amino acids and vitamins for birds.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Time</h3>
-                                <p>Six weeks for one, six months for another.</p>
+                                <h3>Export Herds</h3>
+                                <p>Ask the authority and buyer to accept every ingredient before use.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Settle,<br>Eat, Grow</h2>
+      <h2>Support Growth<br>in the Right Order</h2>
       <p>
-        Repeat.
+        Feeding and health come first.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Settle</h3>
+        <h3>Step 1: Provide</h3>
         <p>
-          A dry place in the shade.
+          Give enough milk or complete feed at regular times.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Eat</h3>
+        <h3>Step 2: Protect</h3>
         <p>
-          Every day the same.
+          Control ticks, worms, cold, wet bedding and infection.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Grow</h3>
+        <h3>Step 3: Measure</h3>
         <p>
-          Leave that to the calf.
+          Weigh a sample group and compare with your target.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Nothing Secret About It</h2>
-                <p>Hormone implants, antibiotics in the feed, powders from the boot of a car: under the word growth promoter all sorts of things are offered. In a country that sells beef to strict markets, one such thing can close a door for everybody. A growth promoter supplements manufacturer in Gaborone's market has to be fully open for that reason. In our two formulas neither hormones nor antibiotics are listed. Have the importer check composition, category name, and suitability for export herds.</p>
-                <p>Calf Expert's herbal, with vitamins and minerals, for calves by label, in 500 ml and 1 litre bottles. It could make sense with dairy calves and with those weaned early because their mothers are too thin. But these need calf meal, good hay and water first of all.</p>
-                <p>The liquid for poultry holds soya protein hydrolysate, amino acids and vitamins. If your broiler feed's right, leave it out. If a nutritionist finds a gap, then for a time.</p>
-                <p>At the cattlepost a calf's gain is decided by whether its mother finds grass, and by how much of her milk the herdsman takes for himself. No bottle alters that.</p>
-                <p>With ticks, scours, coughing or navel infections, go to a vet first.</p>
-                <p>Be a worm. Lie down on the ground on your stomach, in front of you there's a bowl of lettuce, and for five minutes you eat without using your hands and without stopping. The others are the world. One comes along with a wet cloth and lays it on your back, that's a night without a roof. You flinch and stop eating. One tickles your feet, that's ticks. One takes the bowl away and brings it back two minutes later, that's irregular milk. One claps right by your ear: the dog. After five minutes you count the leaves. Eleven. Then the second round: same bowl, same worm, only now the world keeps quiet. Nobody touches you, the bowl's always full. How many? Thirty-four, and you feel rather ill. The difference is twenty-three leaves, and nobody's given you anything to help. Take a pencil and write down for your calves what tickled, what was cold, what clapped, what was missing for two minutes. That's your list for Monday. Only if they're growing worse than their neighbours though they've got peace and quiet do you ask the vet about worms, or about a bottle. Would anybody like some more lettuce? In December, by the way, when the real ones are sitting in the mopane trees, you can stand underneath and listen. It rustles. That's the sound of growth. It's chewing.</p>
-                <p>After weaning <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> continue, for birds <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Growth promoter supplements don't rustle. The calf does. Listen.</p>
+                <h2>Healthy Growth Without Hidden Ingredients</h2>
+                <p>Botswana's beef reaches markets where hormone growth promoters are not accepted, so careless use on one farm could harm confidence in many others. A growth promoter supplements manufacturer in Gaborone's market has to give a complete ingredient list. No hormones or antibiotics are listed in our two formulas. The importer should still confirm composition, product name and suitability for export herds.</p>
+                <p>Calf Expert is intended for calves only. It may be considered for dairy calves or for calves weaned early because their mothers have become too thin. These animals first need a palatable calf meal, good hay, clean water and protection from bullying. The herbal product can support that programme but cannot supply the energy and protein missing from it.</p>
+                <p>Early weaning can protect the cow during drought, since she no longer has to produce milk. It also places more responsibility on the farmer. Calves should be eating solid feed well before milk is removed, and small or weak ones may need more time. A veterinarian or extension officer can advise on age, weight and ration.</p>
+                <p>At a cattlepost, a calf's growth depends largely on its mother's milk. Taking too much for household use leaves the calf short, especially late in the dry season. Better grazing for the cow and a fair share of milk for the calf usually make more difference than any bottle.</p>
+                <p>Scours, navel infection, coughing, tick-borne disease and worms all slow growth. They need examination and proper treatment. A calf with diarrhoea needs fluids and electrolytes without delay, and one that cannot swallow must not be drenched. Nutritional support can be discussed once the animal is stable.</p>
+                <p>The poultry liquid contains soya protein hydrolysate, amino acids and vitamins. A broiler feed that is complete and fresh normally supplies these nutrients already. If a nutritionist finds a gap, or if birds are eating less for a short time, the product may be used according to its label.</p>
+                <p>For the next stages, see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for calves, or <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for birds. Growth promoter supplements should be judged by weight records, health and cost, and stopped if they bring no clear benefit.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Separate formulas and shelves</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Gaborone</h2>
-                <p>Shops ask a growth promoter supplements supplier in Gaborone for the full composition, the batch analysis, and a sheet that can be shown to the abattoir.</p>
-                <p>Ranchers check with their buyer before anything's bought. Growth promoter supplements that raise a question there aren't worth a kilo.</p>
-                <p>Keep calf and poultry on two shelves.</p>
-                <p>More leaves:</p>
+                <p>Specify calves or poultry in the first message. A growth promoter supplements supplier in Gaborone must provide a separate composition sheet, label and quantity for each product.</p>
+                <p>Ranchers should obtain their buyer's agreement before use. Growth promoter supplements that raise doubts at the abattoir are not worth the risk.</p>
+                <p>Keep the two liquids on different shelves with the species clearly marked.</p>
+                <p>Products for the following growth stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For weaned cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For growing ruminants.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>If you'd rather avoid the word, there's <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>If another product name is needed, consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Gaborone</h2>
-                <p>Name, ingredients, export suitability, permit: all with the importer, all in writing. If you need a growth promoter supplements exporter in Gaborone, mention straight away whether the herd's registered for export.</p>
-                <p>Then crawl on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>How many leaves? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Permission, product name and claims have to be settled in writing. If you need a growth promoter supplements exporter in Gaborone, mention at the start whether the cattle are intended for export markets.</p>
+                <p>Document preparation is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For either composition sheet, <a href="../contact-us.php" title="Contact Us">send a request</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Too little milk, ticks, worms, cold nights and dirty water. Contact us as a growth promoter supplements exporter in Gaborone after dealing with those.</p>
+                        <p>Too little milk, ticks, worms, cold nights and dirty water. Correct these first, then contact us as a growth promoter supplements exporter in Gaborone if a nutritional gap remains.</p>
                     </div>
                 </div>
             </div>
@@ -340,7 +340,7 @@
       "name": "What slows calves down most?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Too little milk, ticks, worms, cold nights and dirty water. Contact us as a growth promoter supplements exporter in Gaborone after dealing with those."
+        "text": "Too little milk, ticks, worms, cold nights and dirty water. Correct these first, then contact us as a growth promoter supplements exporter in Gaborone if a nutritional gap remains."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Port-au-Prince | Varah";
-  $description = "Mineral mixture from India for Port-au-Prince cattle and goat keepers, co-ops, farm shops and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Port-au-Prince cattle and goat keepers, co-ops, shops and importers from Varah Healthcare: calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Port-au-Prince,Mineral Mixture supplier in Port-au-Prince,Mineral Mixture exporter in Port-au-Prince,Third party manufacturing of mineral mixture in Port-au-Prince,Private label mineral mixture in Port-au-Prince";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Port-au-Prince</h1>
-                    <p class="vpro-product-subtitle">The Old Wooden Houses With Lace Along Their Eaves Swayed, Creaked, and Stood, While Heavy Ones Came Down</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Goats, Cattle and Copper-Checked Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>Turrets, tall doors, balconies, and round it all a border sawn out of wood, as if someone had baked it. People took them for decoration. But inside there's a frame with a lot of small braces, crosswise, pegged, and it can give a hand's breadth and come back. What held them weren't the beams. It was the little ones. For cattle and goat keepers, co-ops, shops and importers that need a mineral mixture manufacturer in Port-au-Prince, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Erosion has reduced soil fertility on many Haitian hillsides, and dry stalks or cane tops add few minerals to the diet. Goats and cattle need regular small amounts, together with enough forage. For cattle and goat keepers, co-ops, shops and importers that need a mineral mixture manufacturer in Port-au-Prince, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For hill grass, stalks, cane tops, leaves and peelings</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> It is the little braces that hold</li>
+                            <li><i class="fas fa-check"></i> A small daily amount, measured by species</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Lace Eaves</h2>
-                    <p class="vpro-science-desc">Do not slam the door.</p>
+                    <h2 class="vpro-science-title">Animals That Need Priority</h2>
+                    <p class="vpro-science-desc">Begin with them when supplies are limited.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Beams</h3>
-                                <p>Calcium and phosphorus. Bone.</p>
+                                <h3>Pregnant and Milking Animals</h3>
+                                <p>They need minerals for the young animal and for milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Little Braces</h3>
-                                <p>Zinc and the rest. Milligrams.</p>
+                                <h3>Growing Kids and Calves</h3>
+                                <p>Bones and muscles develop quickly during this stage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Give</h3>
-                                <p>Health. It bends and comes back.</p>
+                                <h3>Animals on Stalks</h3>
+                                <p>A diet of crop residues supplies very little phosphorus or zinc.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Peg,<br>Brace, Sway</h2>
+      <h2>Weigh, Moisten<br>and Feed</h2>
       <p>
-        A hand's breadth.
+        A simple method for a few animals.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Peg</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Fix a daily time for minerals.
+          Find out how much product your spoon or cup really holds.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Brace</h3>
+        <h3>Step 2: Moisten</h3>
         <p>
-          Measure small amounts exactly.
+          Mix the dose into slightly damp chopped feed or bran.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sway</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Then let bad weeks come.
+          Give each animal its portion and remove leftovers.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Brace Has Dropped Out?</h2>
-                <p>You don't notice it on a still day. A mineral mixture manufacturer in Port-au-Prince's market sees it when the dry months shake things: a cow that doesn't come back on heat, a goat with cracked skin round her mouth, a calf that licks the wall of the house. Then something small's missing, and it's been missing for a long time.</p>
-                <p>The slopes have lost their soil, and with it phosphorus and trace elements. Cane tops, stalks and dry grass have hardly any of it. Leaves from legume hedges are better. Salt isn't enough, it's only one peg.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide: 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats, sheep. Small local animals may need less, so ask someone who knows them.</p>
-                <p>Mix it into something damp, chopped cane tops or a handful of bran. Each day.</p>
-                <p>It doesn't replace food. A hungry cow with minerals is a hungry cow.</p>
-                <p>Not for hens, not for pigs. For sheep read the copper.</p>
-                <p>Shake it. On the table there are two houses made of ice-lolly sticks. The uncle's is of four thick ones, glued, solid, he knocks on it: that'll stand! The girl's is of sixty, thin ones, crossed, with thread round them, and along the roof there's a border cut out of a doily. Pretty, he says, kindly. Table! calls the vet, and they shake it, all together, five seconds. Four thick ones lie flat. The other one's swinging, creak, creak, and stops. He walks round it. Which one's holding it? None, says the girl, all of them. The nephew's allowed to pull one out, down at the back, where nobody looks. Shake. It's still standing, but it's leaning. That's zinc, says the vet, you see it on the hooves. Another one: and that's phosphorus, now there won't be a calf. Put them back. How? One each day, that's a level scoop, forty grams, in the damp cane tops. The uncle wants to put in twenty at once so as to be finished. They won't hold like that, they need the thread. So he sits there, day after day, peg, thread. After ninety he's got a border on his, too, made out of a coffee filter. Some of the old houses have trees growing through the balcony now. Joiners who still know the joints are few. One of them says he learnt it by taking apart what was broken, and laying out the small bits in a row, on newspaper, so he'd not think that one was left over.</p>
-                <p>Fodder: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's the little braces. Is one lying on your newspaper?</p>
+                <h2>Using Minerals Correctly in Small Herds</h2>
+                <p>Poor skin, weak growth, bone chewing or a late return to heat may be connected with mineral shortage. They may also result from hunger, worms or disease. A mineral mixture manufacturer in Port-au-Prince's market should not promise that one bag will solve all of them. Look at the feed first, control parasites and then correct the likely shortage with a measured product.</p>
+                <p>Each kilogram of our mixture provides 9000 mg zinc, and the listed calcium and phosphorus contents are 25.5% and 12.75%. Vitamins and lactobacillus are included. The general guide is 40 to 50 g daily for adult cattle and 20 to 25 g for calves, sheep and goats. Small local animals may need less, so ask an adviser and follow the label.</p>
+                <p>A kitchen scale helps to prepare a measure. Weigh one level spoon or cup, mark it and use it only for the mineral. Guessing can double the dose. Feed animals separately where possible, because a strong goat may push others away. If several people share the work, record who has already fed the group.</p>
+                <p>Table salt supplies sodium and chloride but not the full range of minerals. It cannot take the place of a mixture. Likewise, the mixture cannot replace leaves, grass or protein. A hungry animal needs feed first. Provide safe water every day, and be especially careful if salt is also offered.</p>
+                <p>Sheep are easily harmed by too much copper. Check the analysis and every other feed before they receive this product. Hens and pigs have different needs, so the mixture is not suitable for them. A dairy cow close to calving should be discussed with a vet, because high calcium just before calving can be unhelpful.</p>
+                <p>Bags should be closed tightly and stored above the floor. A co-op that divides a larger bag must use clean, dry containers and copy the product name, dose, batch, expiry date and warnings to each one. Unmarked plastic bags are unsafe. Factory-filled small packs reduce this work and protect the contents.</p>
+                <p>Continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for forage changes, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for cows in milk and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery after diagnosis. A mineral mixture should become a regular part of feeding, supported by better forage and simple records.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For hillside and stalk-based diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Port-au-Prince</h2>
-                <p>What do they eat in March, and what's the coat like? A mineral mixture supplier in Port-au-Prince reads the braces from that. Head, weight, months.</p>
-                <p>Co-ops can share a twenty-kilo sack, if there's a scale. Mineral mixture for shops comes in one-kilo bags with a scoop.</p>
-                <p>Shut it again straight away.</p>
-                <p>More joints:</p>
+                <p>Goat and cattle numbers, approximate weights, common feeds and desired pack size are the main points for a mineral mixture supplier in Port-au-Prince.</p>
+                <p>Five goats at 20 g each use 3 kg in thirty days. Mineral mixture can be planned with this simple calculation, so that a family does not buy more than it can use.</p>
+                <p>Keep the measure inside a clean cover, not in the open powder.</p>
+                <p>Suitable pages for the next questions:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle and goats.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops could build <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral in their own name</a>.</p>
+                <p>Co-ops and projects can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small pack with their name</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Port-au-Prince</h2>
-                <p>Lawful purchase, bank, insurance, carriage: the buyer's advisers. Culture, vitamins, permit, words: the importer. If you need a mineral mixture exporter in Port-au-Prince, it's the item that waits best, being dry.</p>
-                <p>Through the tall door to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Creak? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Analysis, vitamins, live culture and label must be reviewed by the importer. If you need a mineral mixture exporter in Port-au-Prince, tell us the pack size and shelf life you require after the buyer's trade checks.</p>
+                <p>All stages are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>How many goats or cattle will be fed? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It brings sodium only. Phosphorus and zinc must come from leaves or a mixture.</p>
+                        <p>No. It mainly supplies sodium and chloride. Phosphorus, zinc and other nutrients must come from the diet or a suitable mixture.</p>
                     </div>
                 </div>
 
@@ -285,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About three weeks at 45 grams a day. A small cow may need less, so it lasts longer.</p>
+                        <p>About three weeks at 45 g a day. A small cow may need less, so ask an adviser for the right amount.</p>
                     </div>
                 </div>
 
@@ -295,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Get leaves or other protein first. A mineral mixture supplier in Port-au-Prince cannot replace feed.</p>
+                        <p>Find leaves or another protein source first. A mineral mixture supplier in Port-au-Prince cannot replace missing feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can a co-op divide a big sack?</span>
+                        <span>Can a co-op divide a large bag?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, by scale, into dry labelled bags. Contact us as a mineral mixture exporter in Port-au-Prince for small packs instead.</p>
+                        <p>Yes, by scale into clean, dry and fully labelled packs. Contact us as a mineral mixture exporter in Port-au-Prince about ready-made small packs.</p>
                     </div>
                 </div>
             </div>
@@ -323,7 +322,7 @@
       "name": "Is salt enough for my goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It brings sodium only. Phosphorus and zinc must come from leaves or a mixture."
+        "text": "No. It mainly supplies sodium and chloride. Phosphorus, zinc and other nutrients must come from the diet or a suitable mixture."
       }
     },
     {
@@ -331,7 +330,7 @@
       "name": "How long does one kilo last a cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About three weeks at 45 grams a day. A small cow may need less, so it lasts longer."
+        "text": "About three weeks at 45 g a day. A small cow may need less, so ask an adviser for the right amount."
       }
     },
     {
@@ -339,15 +338,15 @@
       "name": "What if I have only stalks to feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Get leaves or other protein first. A mineral mixture supplier in Port-au-Prince cannot replace feed."
+        "text": "Find leaves or another protein source first. A mineral mixture supplier in Port-au-Prince cannot replace missing feed."
       }
     },
     {
       "@type": "Question",
-      "name": "Can a co-op divide a big sack?",
+      "name": "Can a co-op divide a large bag?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, by scale, into dry labelled bags. Contact us as a mineral mixture exporter in Port-au-Prince for small packs instead."
+        "text": "Yes, by scale into clean, dry and fully labelled packs. Contact us as a mineral mixture exporter in Port-au-Prince about ready-made small packs."
       }
     }
   ]

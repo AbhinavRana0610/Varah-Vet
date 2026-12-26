@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Port-au-Prince | Varah";
-  $description = "Animal feed supplements from India for Port-au-Prince importers, farm shops, cattle, goat and poultry keepers, made by Varah Healthcare to order.";
+  $description = "Animal feed supplements from India for Port-au-Prince importers, farm shops and co-ops serving cattle, goat and poultry keepers, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Port-au-Prince,Animal feed supplements supplier in Port-au-Prince,Animal feed supplements exporter in Port-au-Prince,Third party manufacturing of animal feed supplements in Port-au-Prince,Private label animal feed supplements in Port-au-Prince,Veterinary feed supplements Port-au-Prince";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Port-au-Prince</h1>
-                    <p class="vpro-product-subtitle">Krik? Asks the Old Woman in the Dark, and Not Until Everyone Has Shouted Krak! Does She Begin</p>
+                    <p class="vpro-product-subtitle">Practical Supplements for Haiti's Smallholders, Goat Keepers and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>If there's only one krak she waits. Louder. The children have moved closer together, there's no lamp, the crickets are going. Krik? KRAK! Then she tells of a fellow with a big belly and a clever one with a small one, and in the middle she stops and asks again, to see if everybody's still there. For importers, farm shops, co-ops and farms that need an animal feed supplements manufacturer in Port-au-Prince, VARAH HEALTHCARE makes cattle, goat and poultry products at Saharanpur, India.</p>
+                        <p>Most livestock in Haiti is kept in small numbers: a few goats, one or two tethered cattle and some hens near the house. Products for these families must be affordable to use, simple to measure and clearly labelled. For importers, farm shops, co-ops and farms that need an animal feed supplements manufacturer in Port-au-Prince, VARAH HEALTHCARE makes cattle, goat, sheep and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, farm shops, co-ops and farm projects</li>
                             <li><i class="fas fa-check"></i> For tethered cattle, calves, goats, layers and broilers</li>
                             <li><i class="fas fa-check"></i> Made in India, lawful supply checked by the buyer first</li>
-                            <li><i class="fas fa-check"></i> No story without an answer</li>
+                            <li><i class="fas fa-check"></i> Packs planned for a small number of animals</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Step at Night</h2>
-                    <p class="vpro-science-desc">Krik?</p>
+                    <h2 class="vpro-science-title">What Small Farms Need Most</h2>
+                    <p class="vpro-science-desc">Basic care decides whether a supplement can help.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Krik</h3>
-                                <p>A question. We ask it first.</p>
+                                <h3>Regular Water</h3>
+                                <p>Tethered animals depend completely on people to bring it or to lead them there.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Krak</h3>
-                                <p>Your answer: animal, feed, place.</p>
+                                <h3>Enough Forage</h3>
+                                <p>Leaves, grass and crop residues must be available through the dry months.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Story</h3>
-                                <p>A product. It comes after that.</p>
+                                <h3>Simple Directions</h3>
+                                <p>A dose per animal is easier to follow than a rate per tonne.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Answer, Tell</h2>
+      <h2>Ask, Match<br>and Explain</h2>
       <p>
-        Louder!
+        Good advice at the shop prevents waste.
       </p>
     </div>
 
@@ -154,7 +154,7 @@
         </div>
         <h3>Step 1: Ask</h3>
         <p>
-          What do you see in the animal?
+          How many animals are there, and what do they eat now?
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Answer</h3>
+        <h3>Step 2: Match</h3>
         <p>
-          Say it plainly, with numbers.
+          Choose one product for one clear purpose.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Tell</h3>
+        <h3>Step 3: Explain</h3>
         <p>
-          Then hear what may help.
+          Show the measure, the number of days and the warnings.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is Everybody Still There?</h2>
-                <p>If nobody answers she's talking to the night. An animal feed supplements manufacturer in Port-au-Prince's market would rather ask twice than send one wrong bag. How many? Goats or cattle? Tied up or on the hill? What have they eaten since the rains?</p>
-                <p>Most families have a few animals: a cow on a rope, three goats, hens round the house. They're the savings book, for school, for illness. They eat roadside grass, maize stalks, sugar-cane tops, mango peel, leaves. Round the city there were always layer houses that lived on feed from abroad. Pigs belong to it, too, but none of our labels is meant for them.</p>
-                <p>Before anything else the buyer clears with their own advisers whether purchase, payment, insurance and transport are lawful and safe at present, sanctions rules included. We check separately on our side whether we can take the order. Only after that come import permit, health papers, a label in French or Creole.</p>
-                <p>We give the composition, specification and a batch analysis.</p>
-                <p>Fever, abscesses, sudden deaths: a vet or trained animal health worker, not a sack.</p>
-                <p>Tell one. It's dark on the veranda, the girl's sitting on the top step in her grandmother's scarf. Krik? Krak, says the uncle, with his mouth full. She waits. KRAK! Good. There was once a man who had a goat, and the goat was thin. So he bought a powder. The end, says the nephew. No! Krik? KRAK! What did she eat, the goat? Nobody knows. Then I can't go on, says the girl, and folds her hands. They whisper. Dry leaves, calls the aunt, and always by the same tree! On a rope this short, calls the uncle. Aha. So the goat stood in her own dung, and the worms came, first one, then a wedding. Krik? KRAK! Did the powder help? The powder, says the vet from out of the dark, went into the goat, and the worms said grace. They laugh. So he moved the rope, every day. He got medicine, by weight. And when she could see out of both eyes again there was a pinch of minerals, every day, and that's when the powder suited. What became of her? She had two kids, and the uncle says one of them's looking at him now. The old storytellers always end with someone giving them a kick, right up into the air, and that's how they landed here, tonight, with us, to tell it.</p>
-                <p>With a proper krak: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Animal feed supplements come in the second half. Krik?</p>
+                <h2>Selecting Products for Small Herds and Flocks</h2>
+                <p>A family with three goats does not need a twenty-kilo bag. An animal feed supplements manufacturer in Port-au-Prince's market should plan packs around the number of animals and the days of use. Small, well-sealed units cost more per kilo, but less is lost to humidity. They also allow a shop to serve customers who can buy only what they need for the coming weeks.</p>
+                <p>The usual feeds include roadside grass, maize and sorghum stalks, sugar cane tops, tree leaves and kitchen peelings. These change with the season. After harvest there may be plenty of dry stalks but little protein. Leaves from legume trees can improve such a diet when they are introduced slowly. A mineral or rumen product then has a better basis.</p>
+                <p>Around the city there are also layer and broiler farms that rely on purchased feed. Their needs are different from those of household flocks. They should compare feed quality, water supply and house temperature first. Products for poultry must be stored apart from ruminant minerals, with the species written on every container.</p>
+                <p>Importers have to complete checks on both the transaction and the goods. Their own advisers should review the law, sanctions rules, payment, insurance and transport. The competent authority decides on import permission, health papers and labels. We provide composition, specification and batch analysis, and we decide separately on our side whether an order can be accepted.</p>
+                <p>Labels need special thought. French or Haitian Creole may be required or useful, and drawings help people who do not read easily. Show the animal, the measure and the time of feeding. A shop employee should be able to explain the same instructions aloud. If the explanation is difficult, the label is probably too complicated.</p>
+                <p>Supplements do not treat fever, abscesses, sudden deaths or infected wounds. A veterinarian or trained animal health worker should examine these cases. An animal that dies suddenly must not be opened, sold or eaten, because some diseases also threaten people. Keep other animals and children away until advice has been received.</p>
+                <p>The most common starting points are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for cattle and goats, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for feed changes. Animal feed supplements are most useful to small farms when one product solves one known problem at a manageable cost.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Port-au-Prince</h2>
-                <p>Animal, number, feed, rope: that's the krak an animal feed supplements supplier in Port-au-Prince is waiting for. The importer's name comes straight after.</p>
-                <p>Farm shops sell by the cupful. Animal feed supplements in small sealed bags let a family buy for a month.</p>
-                <p>Drawings help, for the label's often read out by a child.</p>
-                <p>Stories for later:</p>
+                <p>Please give an animal feed supplements supplier in Port-au-Prince the animal species, typical herd size, preferred pack, yearly quantity and name of the authorised importer.</p>
+                <p>Co-ops can collect the needs of their members before writing. Animal feed supplements ordered in this way fit real demand and do not remain on a hot shelf until they expire.</p>
+                <p>Use older stock first and keep cartons off the ground.</p>
+                <p>Products for small farms and shops:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                 </div>
-                <p>One told in your own voice is <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Farm shops with their own brand may read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Port-au-Prince</h2>
-                <p>Everything's made and tested in India. An authorised importer brings it in, if the way's lawful and insurable. If you need an animal feed supplements exporter in Port-au-Prince, begin with those questions, not with a price.</p>
-                <p>The tale goes on at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Krak? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We manufacture in India and have no local branch. If you need an animal feed supplements exporter in Port-au-Prince, complete the legal, banking and transport checks before asking for production.</p>
+                <p>The full sequence is available on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which animals do your customers keep? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,17 +268,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. All goods are made at our units in Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have pig products?</span>
+                        <span>Can one product be given to all animals?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Our labels here cover cattle, goats, sheep and poultry as printed.</p>
+                        <p>No. Needs and doses differ between species. Use a product only for the animals named on its label.</p>
                     </div>
                 </div>
 
@@ -288,7 +288,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Law, sanctions, bank, insurance and transport, with your own advisers. An animal feed supplements supplier in Port-au-Prince checks its own side separately.</p>
+                        <p>The buyer's own advisers check law, sanctions, bank, insurance and transport. An animal feed supplements supplier in Port-au-Prince's market also has to check its own side.</p>
                     </div>
                 </div>
 
@@ -298,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an authorised importer. Contact us as an animal feed supplements exporter in Port-au-Prince with species, amount and importer.</p>
+                        <p>They can enquire through an authorised importer. Contact us as an animal feed supplements exporter in Port-au-Prince with species, quantity and importer details.</p>
                     </div>
                 </div>
             </div>
@@ -316,15 +316,15 @@
       "name": "Do you produce in Haiti?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. All goods are made at our units in Pilkhani, Saharanpur, Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have pig products?",
+      "name": "Can one product be given to all animals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Our labels here cover cattle, goats, sheep and poultry as printed."
+        "text": "No. Needs and doses differ between species. Use a product only for the animals named on its label."
       }
     },
     {
@@ -332,7 +332,7 @@
       "name": "What must be settled before an order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Law, sanctions, bank, insurance and transport, with your own advisers. An animal feed supplements supplier in Port-au-Prince checks its own side separately."
+        "text": "The buyer's own advisers check law, sanctions, bank, insurance and transport. An animal feed supplements supplier in Port-au-Prince's market also has to check its own side."
       }
     },
     {
@@ -340,7 +340,7 @@
       "name": "Can farm projects buy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an authorised importer. Contact us as an animal feed supplements exporter in Port-au-Prince with species, amount and importer."
+        "text": "They can enquire through an authorised importer. Contact us as an animal feed supplements exporter in Port-au-Prince with species, quantity and importer details."
       }
     }
   ]

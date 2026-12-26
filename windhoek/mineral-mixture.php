@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Windhoek | Varah Healthcare";
-  $description = "Mineral mixture from India for Windhoek cattle, sheep, goat and dairy farms, co-ops, feed shops and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Windhoek cattle, sheep, goat and dairy farms, feed shops and importers by Varah Healthcare: calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Windhoek,Mineral Mixture supplier in Windhoek,Mineral Mixture exporter in Windhoek,Third party manufacturing of mineral mixture in Windhoek,Private label mineral mixture in Windhoek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Windhoek</h1>
-                    <p class="vpro-product-subtitle">At the Market They Slice Beef Straight From the Grill on to Newspaper, and Beside It There's a Little Heap of Chilli and Salt That Everybody Dips Each Piece Into</p>
+                    <p class="vpro-product-subtitle">Mineral Support for Veld, Bush Feed, Hay and Dairy Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>Smoke, knives, a dozen stalls in a row. You eat standing up, with your fingers, you may try before you buy. A strip of meat, a dab, in it goes. If there's no heap there people go to the next stall. If you take too much you cough, and the cook's grinning. It costs nothing. It simply belongs there. For cattle, sheep, goat and dairy farms, co-ops, feed shops and importers that need a mineral mixture manufacturer in Windhoek, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Phosphorus shortage has long been recognised on many Namibian grazing areas, especially in growing and suckling cattle. Soil, rainfall, water and the type of feed all affect the best response. For cattle, sheep, goat and dairy farms, co-ops, feed shops and importers that need a mineral mixture manufacturer in Windhoek, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For veld, bush feed, pods, hay, lucerne and concentrate</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A dab with each piece</li>
+                            <li><i class="fas fa-check"></i> Daily guide amounts for adult and young ruminants</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Grill With Newspaper in Your Hand</h2>
-                    <p class="vpro-science-desc">Dip it.</p>
+                    <h2 class="vpro-science-title">What to Check Before Choosing a Lick</h2>
+                    <p class="vpro-science-desc">These results can change the formula.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Meat</h3>
-                                <p>Grass. It's the meal, if there is any.</p>
+                                <h3>Grazing</h3>
+                                <p>Test grass from the areas that cattle actually use.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Little Heap</h3>
-                                <p>Minerals. Within reach every single day.</p>
+                                <h3>Borehole Water</h3>
+                                <p>Measure salts, because they influence lick intake.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cough</h3>
-                                <p>Too much. Salt and thirst tell you.</p>
+                                <h3>Animal Condition</h3>
+                                <p>Look at calving, growth, bone chewing and body condition together.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Grill,<br>Dab, Repeat</h2>
+      <h2>Control Intake<br>in the Camp</h2>
       <p>
-        Try some.
+        A simple weekly record is enough.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Grill</h3>
+        <h3>Step 1: Place</h3>
         <p>
-          Save grazing so that there's a meal at all.
+          Set covered troughs where the herd passes regularly.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dab</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Put the mineral where they pass daily.
+          Record the kilograms offered and the kilograms left.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Repeat</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Refill, measure, and adjust by season.
+          Ask an adviser to change salt or carrier when intake is wrong.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is There a Heap Beside It?</h2>
-                <p>Cows with stiff legs, cracked bones in their mouths, only every second one in calf: that's the picture of too little phosphorus, and it's an old story in that country. A mineral mixture manufacturer in Windhoek's market takes it seriously, since bones from carcasses carry botulism. So burn or bury carcasses, vaccinate, and give phosphorus when it's needed most, in the green months.</p>
-                <p>Ours contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc a kilogram, with vitamins and lactobacillus. For veld with lots of lime and very little phosphorus one with more phosphorus in relation to calcium may be better, so show us your grass test, we'd rather say it than sell the wrong thing.</p>
-                <p>The general guide: 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats, sheep. On the veld it goes through a lick trough, mixed with salt, and salt regulates how much they take. Weigh each week. If the borehole's salty they won't touch it, then it needs another carrier.</p>
-                <p>In the dry season add protein. Minerals alone won't fill anyone.</p>
-                <p>Sheep: check copper, there's enough of it in some areas. Dairy cows before calving: another one. Horses, ostriches, hens: no.</p>
-                <p>Dip it! The uncle's got a stall in the yard, smoke's rising. On his newspaper there's no meat, only spice, a mountain as high as eleven hats. Come and get it! The cow, that's the nephew in a red-brown jumper, takes a mouthful. He coughs. He runs to the trough, and the water's salty too, he comes back at once. Where's the meat? asks the grandmother. She pushes the mountain aside and puts down a bundle of grass, long, golden. That's what one eats. Next to it a little heap, as much as fits in the vet's palm: that yellow stuff first, he hasn't got it, he's been sucking a bone since Sunday, give it here. She pulls it out of his mouth and throws it on the fire. A bit of salt, not so much, because of the borehole. He dips. He chews. The girl's hanging a scale on the nail and writes: this week, eleven cows, so much. One cook's stall had been next to another's for twenty years, they'd never said a friendly word, on account of a customer long ago. One morning she'd forgotten her tin of spice. The first people came, looked, went on. She was turning her meat. Then there was a heap lying on her newspaper. She looked across. The other one was slicing, quite absorbed, with her back to her.</p>
-                <p>First rain: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's the little heap beside it. Who's sucking bones at yours?</p>
+                <h2>Using Minerals With Grazing, Water and Season</h2>
+                <p>Bones in the mouth of a cow are a warning that should not be ignored. A mineral mixture manufacturer in Windhoek's market can help to supply phosphorus, but the farmer also needs to remove carcasses and arrange botulism vaccination. A veterinarian should examine cattle that walk stiffly, become weak or cannot swallow.</p>
+                <p>The most useful time for phosphorus is generally the green season, when animals are growing, producing milk or preparing to conceive. Protein becomes the greater concern as grass dries. Giving the same lick for twelve months may cost more and achieve less than a seasonal plan based on grazing quality.</p>
+                <p>Varah's mixture contains 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, along with vitamins and lactobacillus. Our general daily guide is 40 to 50 grams for adult cattle and 20 to 25 grams for calves, sheep and goats. On calcium-rich veld, a lick with proportionally more phosphorus may be the better choice.</p>
+                <p>Salt often helps to regulate how much lick cattle eat. This becomes difficult when the borehole already supplies salty water. Animals may avoid the trough or drink more than expected, and the planned mineral intake is no longer reached. Test the water, then let a nutritionist choose a carrier and target intake. Do not keep adding salt without knowing the total amount.</p>
+                <p>Bush feed and pods contribute useful roughage, but their mineral content is variable. Dairy rations with lucerne may already contain plenty of calcium. Mixed farms should therefore avoid using one recipe for every group. The whole diet must be considered before minerals are added to a feed mixer or trough.</p>
+                <p>Copper can accumulate in sheep and cause sudden illness. Compare the batch analysis with other feeds and any copper treatment. Do not offer the ruminant mixture to poultry. Dairy cows in the final weeks before calving also need a separate plan, since a calcium-rich mineral may not be suitable at that stage.</p>
+                <p>More feeding advice is available at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A mineral mixture should remain within reach of the animals it was planned for, protected from rain and measured often enough to notice a change.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For veld, bush feed, pods, hay and concentrate</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Windhoek</h2>
-                <p>Grass test, water test, bone-chewers, month: a mineral mixture supplier in Windhoek looks at the meat before the heap. Species, head, camps.</p>
-                <p>Co-ops could lend out hanging scales in the rains. Mineral mixture's too dear to be guessed at.</p>
-                <p>Under a roof, dry, off the ground.</p>
-                <p>At the same grill:</p>
+                <p>Grass and water results, current lick, district, species and head count allow a mineral mixture supplier in Windhoek to judge whether the standard formula is a reasonable match.</p>
+                <p>Some co-ops may wish to order for several districts. Mineral mixture can be packed in different sizes, but one formula may not suit every grazing area.</p>
+                <p>Store bags under a roof and move older batches to the front.</p>
+                <p>Products for herds, flocks and recovery:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might season <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Co-ops can examine <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a regional mineral under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Windhoek</h2>
-                <p>Where does the phosphate come from, and how much fluorine's in it? Ask every supplier, us too. If you need a mineral mixture exporter in Windhoek, we'll state it in the batch analysis if it's agreed.</p>
-                <p>In newspaper: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Dipped? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask every supplier about the phosphate source and fluorine level. When requesting a quotation from a mineral mixture exporter in Windhoek, list the tests that the importer wants on the batch analysis.</p>
+                <p>The delivery process is outlined in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To check whether the formula suits your grazing, <a href="../contact-us.php" title="Contact Us">send your test results</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In the green season, when they're growing, milking and conceiving. In the dry months protein comes first.</p>
+                        <p>In the green season, when they are growing, producing milk and conceiving. In the dry months protein comes first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>They won't touch the lick. Why?</span>
+                        <span>Why do cattle refuse the lick?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps the water's salty or there's too much salt in it. Test the water and change the carrier.</p>
+                        <p>The water may be salty, the lick may contain too much salt or the trough may be badly placed. Test the water and ask an adviser about another carrier.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is yours right for limey soils?</span>
+                        <span>Is your mixture right for calcium-rich soils?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Possibly there's too much calcium. A mineral mixture supplier in Windhoek should compare it with your grass test.</p>
+                        <p>It may supply too much calcium there. A mineral mixture supplier in Windhoek should compare it with your grass test.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for a hundred cows a month?</span>
+                        <span>How much do a hundred cows need in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 120 to 150 kilos by the general guide, plus salt if it's a lick. Contact us as a mineral mixture exporter in Windhoek.</p>
+                        <p>About 120 to 150 kilograms by the general guide, with any salt added separately. Contact us as a mineral mixture exporter in Windhoek.</p>
                     </div>
                 </div>
             </div>
@@ -322,31 +322,31 @@
       "name": "When do cattle on the veld need phosphorus most?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the green season, when they're growing, milking and conceiving. In the dry months protein comes first."
+        "text": "In the green season, when they are growing, producing milk and conceiving. In the dry months protein comes first."
       }
     },
     {
       "@type": "Question",
-      "name": "They won't touch the lick. Why?",
+      "name": "Why do cattle refuse the lick?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps the water's salty or there's too much salt in it. Test the water and change the carrier."
+        "text": "The water may be salty, the lick may contain too much salt or the trough may be badly placed. Test the water and ask an adviser about another carrier."
       }
     },
     {
       "@type": "Question",
-      "name": "Is yours right for limey soils?",
+      "name": "Is your mixture right for calcium-rich soils?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly there's too much calcium. A mineral mixture supplier in Windhoek should compare it with your grass test."
+        "text": "It may supply too much calcium there. A mineral mixture supplier in Windhoek should compare it with your grass test."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for a hundred cows a month?",
+      "name": "How much do a hundred cows need in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 120 to 150 kilos by the general guide, plus salt if it's a lick. Contact us as a mineral mixture exporter in Windhoek."
+        "text": "About 120 to 150 kilograms by the general guide, with any salt added separately. Contact us as a mineral mixture exporter in Windhoek."
       }
     }
   ]

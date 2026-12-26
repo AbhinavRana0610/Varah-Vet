@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Windhoek | Varah";
-  $description = "Poultry feed supplements from India for Windhoek feed mills, egg farms, broiler growers, vets and importers from Varah Healthcare: toxin, gut, liver.";
+  $description = "Poultry feed supplements from India for Windhoek feed mills, egg farms, broiler growers, vets and importers by Varah Healthcare: toxin and gut support.";
   $keyword = "Poultry Feed Supplements manufacturer in Windhoek,Poultry Feed Supplements supplier in Windhoek,Poultry Feed Supplements exporter in Windhoek,Third party manufacturing of poultry feed supplements in Windhoek,Private label poultry feed supplements in Windhoek";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Windhoek</h1>
-                    <p class="vpro-product-subtitle">In the Abandoned Diamond Town the Sand's Lying Knee-Deep in the Drawing Room, There Used to Be a Man for Every Street Who Did Nothing but Sweep It Out Each Morning</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Dry-Climate Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Ballroom, skittle alley, an ice factory, a hospital with an X-ray machine. Then the diamonds were found further south, and they left, leaving the doors open. At first there was only a little heap in the hall. The wallpaper's still there, blue flowers, and the dune's leaning on it. It didn't take a storm. It just took no one coming with a broom. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Windhoek, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Dust, salty water, imported grain and wide temperature changes can slowly reduce flock performance. The loss may be only a few eggs each week, so good records are essential. For feed mills, egg farms, broiler growers, vets and importers that need a poultry feed supplements manufacturer in Windhoek, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and village flocks</li>
                             <li><i class="fas fa-check"></i> For maize, mahangu, sorghum, sunflower, soya and fish meal</li>
                             <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, heat, dust and water</li>
-                            <li><i class="fas fa-check"></i> A broom, every morning</li>
+                            <li><i class="fas fa-check"></i> Support chosen after inspection and testing</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Drawing Room With Sand in Your Shoes</h2>
-                    <p class="vpro-science-desc">Somebody ought to...</p>
+                    <h2 class="vpro-science-title">Small Faults That Reduce Results</h2>
+                    <p class="vpro-science-desc">Check these during a routine house visit.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Little Heap</h3>
-                                <p>Dust, spilt feed, one wet spot. Day one.</p>
+                                <h3>Equipment</h3>
+                                <p>Scale in nipples, dirty fans and uneven feeders.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Man With the Broom</h3>
-                                <p>Routine. The cheapest thing you own.</p>
+                                <h3>Feed Storage</h3>
+                                <p>Old feed, rodent holes, damp corners and broken bags.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dune in the Room</h3>
-                                <p>Coughs, mites, mould. It crept in.</p>
+                                <h3>Bird Comfort</h3>
+                                <p>Dust, heat, red mites, poor light or crowded perches.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Open,<br>Sweep, Shut</h2>
+      <h2>Inspect, Clean<br>and Record</h2>
       <p>
-        Before breakfast.
+        A fixed routine catches problems early.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Open</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Look into each corner once a day.
+          Walk through the house at the same times every day.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sweep</h3>
+        <h3>Step 2: Clean</h3>
         <p>
-          Clear out dust, damp and old feed.
+          Remove spilled feed, wet litter and dust before they build up.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Shut</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          Close bins, gaps and doors after you.
+          Write down eggs, water, feed, deaths and repairs.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Was Somebody Last There With a Broom?</h2>
-                <p>Nothing's happened, says the owner, they've just been laying a bit less, since June, a little every week. A poultry feed supplements manufacturer in Windhoek's market finds sand: scale in the nipples, two fingers of old meal in the trough's corner, dust on the fan blades so it's only turning half as well, a hole behind the silo, that's where the mice have been going.</p>
-                <p>Dry air makes dust, and dust makes lungs ill. Damp litter very slightly, let air in from the lee side, sweep feed passages.</p>
-                <p>Maize and soya come from far away. A sample from each load, moisture, aflatoxin and fumonisin. Mahangu's a good feed and goes mouldy less easily, a mill can work it in. If a test shows a little a binder can take up part of certain toxins.</p>
-                <p>Water: salt. Hens get wet droppings and thin shells from it. Have it tested before you blame the feed. Heat: feed at five and at seven in the evening, tank in the shade, white roof.</p>
-                <p>With a finding there's something for gut, liver, shells, vitamins, by the label. Medicines from the vet, waiting times for eggs.</p>
-                <p>Newcastle plan. Bird flu: away from wild birds, report it. Ostriches aren't on our label.</p>
-                <p>Somebody ought to... says the uncle. He's sitting in the armchair in the henhouse, the sand's up to his knees. When did that come in? No idea, a little at a time. The hen, that's the nephew in a feather hat, is coughing, on top of the dune. The uncle's ordered eleven powders for coughs. The grandmother puts a broom in his hand. That's not a powder! Exactly. She sweeps, he sweeps, the girl goes ahead opening doors. Behind the silo there's a hole, that's where it's trickling in. In the corner of the trough, under the sand, there's a green layer, the vet scrapes it off, sniffs, shuts it in a bag. The rest goes on the heap. The nephew isn't coughing any more. For two who've been eating out of that corner there's something for the liver, ten days. One woman was born in that town, she was six when they left. At eighty she came back with a group. She found the room by the blue flowers. The guide wanted to go on. She'd taken off her scarf, she was kneeling in front of the window sill. It took her a quarter of an hour. Then there was one clean spot, as big as a book. My mother would've been ashamed, she said.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements come after the broom, ten days. Where's it trickling in?</p>
+                <h2>Protecting Flock Performance in Dry Conditions</h2>
+                <p>A gradual fall in egg numbers often has more than one cause. The task of a poultry feed supplements manufacturer in Windhoek's market is to help customers look carefully before they add something to the feed. Hen age, daylight, blocked drinkers, mites and stale feed are common points to check. If several small faults are repaired, laying may improve without another additive.</p>
+                <p>Fine dust can irritate the airways and carry germs through the house. Clean fans, avoid throwing feed and keep litter in a workable condition. Ventilation should remove ammonia without creating a cold draught at night. Coughing or swollen eyes require a veterinarian, because dust and infection can occur together.</p>
+                <p>Maize and soya often travel a long distance before they reach the mill. Test moisture and possible mycotoxins, then rotate stock and keep bins sealed. Pearl millet, known locally as mahangu, can replace part of the maize when the ration is balanced correctly. Toxin binders have specific limits and cannot repair spoiled ingredients.</p>
+                <p>Salty water may cause wet droppings, high water intake and weaker shells. A laboratory analysis should be compared with the salt already present in feed. Clean the line and check nipple flow at the furthest point. Before adding a water-soluble supplement, prepare a small mixture and see whether it clouds, foams or settles. Repeat the water test when a new borehole is connected or the season changes.</p>
+                <p>During hot weather, feed early and late, shade tanks and keep air moving. Provide coarse calcium in the afternoon for layers. Vitamins or electrolytes can be used for a short period if the label and total salt level are suitable. They support birds under stress, but cooling remains the first priority.</p>
+                <p>A feed store attracts rats, mice and wild birds when spills remain on the floor. These animals waste feed and may carry disease. Close gaps, use covered bins and place bait safely according to its label. Restrict contact with wild birds and report suspected Newcastle disease or avian influenza immediately.</p>
+                <p>For chicks read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, for amino acids <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and for shell support <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements work best in a clean house where the need has been confirmed and the course has a finish date.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Windhoek</h2>
-                <p>Since when has it been getting less, and who sweeps? A poultry feed supplements supplier in Windhoek looks behind the silo first. Age, number, water test.</p>
-                <p>Mills could give a hand brush away with every tenth sack. Poultry feed supplements work better in a swept house.</p>
-                <p>Shaded, dry, shut.</p>
-                <p>In the same street:</p>
+                <p>Give the start date of the problem, bird age, laying or weight records and a water report. A poultry feed supplements supplier in Windhoek can then identify which questions still need an answer.</p>
+                <p>Mills should request particle size, dose per tonne and heat stability. Poultry feed supplements for smaller farms are easier to handle when each pack matches a fixed amount of feed or water.</p>
+                <p>Dry, closed and rodent-proof storage protects both quality and cost.</p>
+                <p>Products by age, purpose and feeding method:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might polish up <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can also create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">poultry supplements in their own bags</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Windhoek</h2>
-                <p>Ask your importer if a binder's registered as a feed or as something else, that changes papers and time. If you need a poultry feed supplements exporter in Windhoek, begin with the item you've got a test for.</p>
-                <p>Swept: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Got a broom? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Binders, enzymes and liver products may face different registration questions. Ask the importer to review them one by one before contacting a poultry feed supplements exporter in Windhoek for the final quantity.</p>
+                <p>Details of packing are available on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss flock records, <a href="../contact-us.php" title="Contact Us">contact Varah Healthcare</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>They're laying a little less each week. Why?</span>
+                        <span>Why are my hens laying a little less each week?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Look at age, light, water, dust, mites and old feed one by one. It's often several small things.</p>
+                        <p>Check age, light, water, dust, mites and feed freshness one by one. Several small faults often act together.</p>
                     </div>
                 </div>
 
@@ -285,11 +284,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a supplement help with dust?</span>
+                        <span>Does a supplement solve dust problems?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A poultry feed supplements supplier in Windhoek should recommend a broom and air there.</p>
+                        <p>No. Clean the house and improve ventilation and litter first. A poultry feed supplements supplier in Windhoek should also refer coughing birds to a veterinarian.</p>
                     </div>
                 </div>
 
@@ -314,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "They're laying a little less each week. Why?",
+      "name": "Why are my hens laying a little less each week?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Look at age, light, water, dust, mites and old feed one by one. It's often several small things."
+        "text": "Check age, light, water, dust, mites and feed freshness one by one. Several small faults often act together."
       }
     },
     {
@@ -330,10 +329,10 @@
     },
     {
       "@type": "Question",
-      "name": "Does a supplement help with dust?",
+      "name": "Does a supplement solve dust problems?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A poultry feed supplements supplier in Windhoek should recommend a broom and air there."
+        "text": "No. Clean the house and improve ventilation and litter first. A poultry feed supplements supplier in Windhoek should also refer coughing birds to a veterinarian."
       }
     },
     {

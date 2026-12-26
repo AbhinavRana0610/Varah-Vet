@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Pretoria</h1>
-                    <p class="vpro-product-subtitle">By Night a Beetle Rolls His Ball in a Straight Line, Because He Climbs On Top First and Looks at the Milky Way</p>
+                    <p class="vpro-product-subtitle">Poultry Amino Acids and Herbal Calf Support, Without Hormones or Antibiotics Listed</p>
 
                     <div class="vpro-product-features">
-                        <p>It's bigger than he is. He's standing on his head and pushes it with his back legs, over tufts, down holes, up again. Every so often he climbs on top, turns round once, as if he were dancing. Then on, dead straight. If they put a little cap on him he goes round in circles. Under a cloudy sky, too. For broiler farms, calf rearers, feed firms, vets and importers that need a growth promoter supplements manufacturer in Pretoria, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>In South Africa the phrase growth promoter can refer to registered hormone implants or medicated feed. The products described here belong to neither group. For broiler farms, calf rearers, feed firms, vets and importers that need a growth promoter supplements manufacturer in Pretoria, VARAH HEALTHCARE offers a nutrient liquid for poultry and the separate herbal product Calf Expert for calves.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Climb up, look, then push on</li>
+                            <li><i class="fas fa-check"></i> Local product name and category checked by the importer</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Top of the Ball</h2>
-                    <p class="vpro-science-desc">Which way?</p>
+                    <h2 class="vpro-science-title">What Each Formula Contains</h2>
+                    <p class="vpro-science-desc">Ask for a separate sheet for each product.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Ball</h3>
-                                <p>Weight. It grows as it rolls.</p>
+                                <h3>For Birds</h3>
+                                <p>Soya protein hydrolysate with amino acids and vitamins, supplied as a liquid.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dance on Top</h3>
-                                <p>Weighing, at fixed intervals.</p>
+                                <h3>For Calves</h3>
+                                <p>Calf Expert with herbs, vitamins and minerals, in 500 ml or 1 litre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Milky Way</h3>
-                                <p>The target curve for the breed.</p>
+                                <h3>For Buyers</h3>
+                                <p>Neither composition lists a hormone or an antibiotic.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Roll,<br>Climb, Correct</h2>
+      <h2>Follow Growth<br>With Regular Weighing</h2>
       <p>
-        Dead straight.
+        A target curve gives each result a meaning.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Roll</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Feed evenly from the first day.
+          Weigh broilers weekly and calves about once a month.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Climb</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Stop and measure regularly.
+          Set the result beside the breed or farm target.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Correct</h3>
+        <h3>Step 3: Improve</h3>
         <p>
-          A small turn, then go on.
+          Correct feed, housing or health before adding a product.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>When Did You Last Climb Up?</h2>
-                <p>Pushing's something everybody can do, and in a circle too. A growth promoter supplements manufacturer in Pretoria's market meets rearers who work hard and don't know where they are, since they've no scale. Get up on the ball: day seven for broilers, once a month for calves, and hold it against the breed's curve.</p>
-                <p>The term means something else here than elsewhere. In feedlots there are registered hormone implants and growth-promoting antibiotics by law and prescription. Ours isn't any of that, neither list has one on it. For poultry there's a liquid of soya protein hydrolysate, amino acids and vitamins. For calves there's Calf Expert, herbal, with vitamins and minerals, 500 ml, 1 litre. Which class and which name are possible here the importer clears.</p>
-                <p>Buyers for export want beef and chicken without this and that. Give them the composition beforehand.</p>
-                <p>Calves: colostrum, milk by the clock, clean bucket, starter, water, dip against ticks. Broilers: warmth, starter, space.</p>
-                <p>Not for lambs, kids, piglets, ostrich chicks.</p>
-                <p>Roll it. In the yard there's a gym ball, brown, and the uncle's in a handstand against it and is pushing with his feet. He's getting on well! After ten minutes he's back at the letterbox where he'd started. Again. Past the letterbox. What've you got on your head? asks the girl. A cap, because of the sun. Off with it. Climb up! He wobbles, turns round, arms out wide. What do you see? The curve, says the vet, and she's painted it over the garage, white dots on a black cloth, day one, day thirty, day sixty. Where are you? He squints: there, a bit to the left below. Why? He was tied up in the shade, no milk on Sunday, ticks. Get down, correct: that much. Push. For two weeks somebody's putting a small spoonful on the ball, from the calf bottle, it sticks, it gets a bit rounder. Up again! Closer. The nephew's got the little ball, that's the chick, he climbs up every seven days, much quicker, and his spoonful comes from a different bottle. In the evening the two of them roll past the letterbox, straight on, out of the gate. Hey! calls the grandmother. In a planetarium they once let the beetles in, for an experiment, with tiny boots on because of hot sand, that was another one, and switched the stars on and off. Without the stars they wandered about. With only the bright band they walked straight. The scientists got a prize for it that's meant to make people laugh, and then think.</p>
-                <p>Along the way: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements don't replace the stars. Have you still got your cap on?</p>
+                <h2>Growth Support That Can Be Explained to Buyers</h2>
+                <p>Retailers, abattoirs and export customers may ask exactly what an animal has received. A growth promoter supplements manufacturer in Pretoria's market must therefore separate nutritional products from hormones and medicines. We provide the listed composition for each formula. The programme owner or buyer decides whether it fits a hormone-free or antibiotic-free scheme, and that answer should be recorded.</p>
+                <p>Broiler growth depends on a warm start, balanced starter, clean water and enough space. The poultry liquid may add amino acids and vitamins when feed intake is temporarily low or a nutritionist has identified a need. It should not be poured into the water continuously as insurance. Follow the label and clean the line afterwards.</p>
+                <p>Dairy calves need sufficient clean colostrum soon after birth, followed by regular milk, water and fresh starter. Calf Expert can be discussed as extra nutritional support for a defined period. It is not a milk replacer and does not take the place of colostrum. Calves with fever, diarrhoea or breathing problems must be examined first.</p>
+                <p>Weaning is safer when a calf eats a steady amount of starter for several days. Age alone is a poor guide. Keep the same pen, group and feed for a short time after milk is withdrawn, because several changes together increase stress. A heart-girth tape is a practical substitute when no scale is available.</p>
+                <p>Ticks, worms and poor hygiene can remove any gain from better feeding. Prepare a calf health plan with the veterinarian that covers vaccination, dipping and parasite checks. Broiler growers should use a similar plan for coccidiosis and respiratory disease. Supplements are added after these foundations have been reviewed.</p>
+                <p>Labels should show the species in large type. Do not give the poultry product to calves or Calf Expert to birds. Neither should be used for another species unless its label expressly allows this. Separate storage prevents costly mistakes when several workers mix feed. Write the opening date on each bottle, follow the storage directions and discard any product that has passed its expiry date. A simple chart with species, dose and finish date can hang beside the mixing area.</p>
+                <p>Chicken farmers can read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Weaned calves are better served by <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements deserve continued use only when weight, health and cost all show a worthwhile result.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Pretoria</h2>
-                <p>Two weights with dates: that's enough for a growth promoter supplements supplier in Pretoria to see the direction. Species, feed, milk, breed.</p>
-                <p>Co-ops should put them beside starter and tape measure, not beside the implants. Growth promoter supplements from us are feed.</p>
-                <p>One ball for calves, one for chicks.</p>
-                <p>Under the same stars:</p>
+                <p>Send recent weights with dates, the feed used and the number of birds or calves. A growth promoter supplements supplier in Pretoria can use the trend to ask better questions.</p>
+                <p>Co-ops should display growth promoter supplements beside starter feed and measuring tools. A shelf with veterinary implants would give customers the wrong idea.</p>
+                <p>Check the species name before opening any bottle.</p>
+                <p>Products for birds, calves and weaned stock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>A name that can't be mistaken comes by <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A clearer trade name can be used through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Pretoria</h2>
-                <p>Class, name, claims, plants, two registrations: importer. If you need a growth promoter supplements exporter in Pretoria, say at once that it isn't about implants.</p>
-                <p>Straight ahead: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Round in circles? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Two formulas may mean two registrations and two labels. When speaking with a growth promoter supplements exporter in Pretoria, state clearly that the enquiry concerns nutritional products and not implants.</p>
+                <p>Read about documents under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To compare the two formulas, <a href="../contact-us.php" title="Contact Us">request both sheets</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is this like a feedlot implant?</span>
+                        <span>Is this similar to a feedlot implant?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It contains no hormone and is given as feed, by label.</p>
+                        <p>No. These are oral nutritional products for poultry or calves, and neither formula lists a hormone.</p>
                     </div>
                 </div>
 
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it for ostrich chicks?</span>
+                        <span>Can the poultry liquid be given to calves?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, they are not on the label. Contact us as a growth promoter supplements exporter in Pretoria for poultry and calves.</p>
+                        <p>No, it is for poultry only. Contact us as a growth promoter supplements exporter in Pretoria for the separate Calf Expert composition.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is this like a feedlot implant?",
+      "name": "Is this similar to a feedlot implant?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It contains no hormone and is given as feed, by label."
+        "text": "No. These are oral nutritional products for poultry or calves, and neither formula lists a hormone."
       }
     },
     {
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "Is it for ostrich chicks?",
+      "name": "Can the poultry liquid be given to calves?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, they are not on the label. Contact us as a growth promoter supplements exporter in Pretoria for poultry and calves."
+        "text": "No, it is for poultry only. Contact us as a growth promoter supplements exporter in Pretoria for the separate Calf Expert composition."
       }
     }
   ]

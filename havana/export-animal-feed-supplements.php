@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Havana</h1>
-                    <p class="vpro-product-subtitle">On the Malecon You Learn to Read the Sea Before You Sit Down</p>
+                    <p class="vpro-product-subtitle">Legal, Banking and Transport Checks Come Before Any Order for Cuba</p>
 
                     <div class="vpro-product-features">
-                        <p>On calm evenings half the city sits on the wall by the water, with guitars, fishing lines and plans. When a northerly blows, waves leap over it and wash the road. Those who live here look at the horizon first. For organisations that need an export animal feed manufacturer in Havana, VARAH HEALTHCARE makes cattle, livestock and poultry products in India, with agreed formulas, labels and packing.</p>
+                        <p>Trade with Cuba needs careful preparation, because a sound product alone does not make a shipment possible. The buyer has to know that the transaction is lawful, payable, insurable and transportable. For organisations that need an export animal feed manufacturer in Havana, VARAH HEALTHCARE makes cattle, livestock and poultry products in India, with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For authorised importers with completed checks</li>
                             <li><i class="fas fa-check"></i> Law, sanctions, bank, insurance and carrier first</li>
                             <li><i class="fas fa-check"></i> Registration and Spanish label before production</li>
-                            <li><i class="fas fa-check"></i> No short cuts and no detours</li>
+                            <li><i class="fas fa-check"></i> Production starts after written clearance</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Looking at the Horizon</h2>
-                    <p class="vpro-science-desc">Sit down later.</p>
+                    <h2 class="vpro-science-title">Five Answers Needed Before a Quotation</h2>
+                    <p class="vpro-science-desc">Each one should be available in writing.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Flat Sea</h3>
-                                <p>All permissions in writing.</p>
+                                <h3>Law and Sanctions</h3>
+                                <p>The buyer's own legal advisers decide whether the transaction is permitted for every party.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>White Caps</h3>
-                                <p>One open question. Wait.</p>
+                                <h3>Bank and Insurance</h3>
+                                <p>The bank confirms that it will handle payment, and the insurer confirms cover.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Over the Wall</h3>
-                                <p>A refusal. Go home dry.</p>
+                                <h3>Carrier</h3>
+                                <p>A forwarder confirms that the goods can be accepted for the intended route.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Ask, Sit</h2>
+      <h2>Clear, Specify<br>and Produce</h2>
       <p>
-        The wall is patient.
+        No stage begins before the previous one is complete.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Clear</h3>
         <p>
-          Buyer's advisers check the rules.
+          Finish the legal, banking, insurance and transport checks.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ask</h3>
+        <h3>Step 2: Specify</h3>
         <p>
-          Importer clears product and label.
+          Agree on product, registration needs, label and quantity.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sit</h3>
+        <h3>Step 3: Produce</h3>
         <p>
-          Only now: quotation and order.
+          Manufacture, test, seal and code the approved goods.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>First the Weather, Then the Wall</h2>
-                <p>We say it at the top of this page, because it saves everybody time. An export animal feed manufacturer in Havana's trade network cannot begin with a price list. The buyer first asks their own legal advisers whether the transaction is allowed for all parties concerned, whether sanctions rules apply, whether their bank will handle the payment, and whether an insurer and a carrier will take the goods. We offer no legal opinion and arrange no detours. Without clear answers there is no order.</p>
-                <p>If the horizon is clear, the technical work follows. The authorised importer finds out the product's class, the registration needed, permitted ingredients and the rules for the Spanish label. We contribute composition, specification, batch analysis, packing data and draft texts, and we say so plainly when a document does not exist.</p>
-                <p>Payment terms are fixed in writing before we buy raw materials. That protects both sides and is part of a normal quotation.</p>
-                <p>Then there is the climate. Warm, humid holds and salty air demand tight seals, strong cartons and a sensible remaining shelf life on arrival. Hurricane season belongs in the plan as well.</p>
-                <p>Start with one product. A single approved mineral teaches you more about the route than a catalogue of twenty.</p>
-                <p>Read the sea with your team. Mark a wall on the floor with a row of chairs, and in front of it hang five sheets on a line, one for each wave that could come: law, sanctions, bank, insurance, transport. On the back of each is written who will answer, in a professional capacity, with name and letterhead. Now all stand behind the chairs and nobody sits. The first sheet is turned round. Is there a letter? Not a friend who knows someone, not something that was read, a letter. If so, one step forward. If not, everyone stays where they are, and the sheet gets a date. Turn the next. It is tempting to sit down after three, as the evening is so mild and the guitar has already started. Don't. It's always the fifth wave that comes over the wall, and then it's not only your shoes that get wet. If one of the letters says no, fold up the chairs. That's not a failure, it has been a cheap evening, and you'll all go home dry and wish each other good night. If there are five letters lying on the wall, with stones on them because of the wind, you may finally sit down, dangle your legs and talk about calcium, bag sizes and colours. That conversation is the pleasant part, and it is remarkable how relaxed it is when nobody has to keep glancing at the horizon.</p>
-                <p>Then <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> are worth a look. Choose one export animal feed product, and look out to sea once more before you sign.</p>
+                <h2>Preparing an Order for Cuba</h2>
+                <p>The first conversation is not about price. An export animal feed manufacturer in Havana's trade network needs to know that the buyer's advisers have examined the law, applicable sanctions, payment, insurance and transport. We give no legal opinion on these questions and we propose no alternative arrangements. If one of the answers is negative, the enquiry stops at that point and neither side loses money on preparation.</p>
+                <p>When the answers are positive, the authorised importer turns to the product. Classification as feed, feed additive or veterinary item influences the registration, the documents and the claims that may be made. Ingredients of animal origin, live cultures and herbal extracts deserve an early question, because they are often treated separately. A short formula is easier to review than a long one.</p>
+                <p>Our part is technical. We can provide composition, specification, batch analysis, packing data and a draft of the label content. If a requested document does not exist, we say so before production. The importer passes the information on, collects the decision of the competent authority and sends us the approved wording.</p>
+                <p>Spanish label text should be clear for the person who opens the pack. Species, daily amount, storage, batch, expiry date, net weight and country of origin belong on it, together with everything the local rules add. One agreed version is signed before printing. Later changes to a printed bag cost far more than a second reading.</p>
+                <p>Humidity and heat affect goods on the voyage and in the port. We discuss liners, seals, carton strength and pallet height for the chosen pack. Shelf life on arrival needs enough margin for clearance and distribution. The forwarder should also consider the hurricane season when arranging a sailing.</p>
+                <p>A small product range makes the first import easier to manage. Registration, labels and stock control become more demanding with each additional item. It is sensible to complete the process with one mineral or poultry product, study how long each step took and then decide about a second one.</p>
+                <p>Products often reviewed first are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. An export animal feed order should be signed only when every check, document and responsibility is on paper.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Havana</h2>
-                <p>An export animal feed supplier in Havana's trade network needs three things in the first letter: the importer, the outcome of the legal and banking checks, and the product wanted.</p>
-                <p>Leave a doubtful point open and marked. Export animal feed should never move on an assumption.</p>
-                <p>Formula, quotation and label share one version number.</p>
-                <p>To discuss when the sea is calm:</p>
+                <p>Please tell an export animal feed supplier in Havana's trade network who the importer is, what the legal and banking checks concluded and which product is wanted.</p>
+                <p>Open questions should be listed and not assumed. Export animal feed papers need the same product name, quantity and version number on every page.</p>
+                <p>Send the pack size and yearly volume too, since both affect the quotation.</p>
+                <p>Items to compare first:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, goats and sheep.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For milk farms.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For veterinary services.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>Packs in your own name are described at <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Packs in your own name are described under <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Havana</h2>
-                <p>We are answerable for goods, tests and batch papers. As an export animal feed exporter in Havana's trade network, we rely on the buyer for legal clearance and on the importer for registration, duties and local sale.</p>
-                <p>We give no arrival promise, and we report until dispatch.</p>
-                <p>How many letters are on the wall? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We are responsible for the agreed goods, tests and batch papers. As an export animal feed exporter in Havana's trade network, we depend on the buyer for legal clearance and on the importer for registration, customs and local sale.</p>
+                <p>You receive progress updates until dispatch, but we do not promise an arrival date.</p>
+                <p>Are the checks complete? <a href="../contact-us.php" title="Contact Us">Send us the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>

@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Gaborone | Varah";
-  $description = "Livestock feed supplement range from India for Gaborone agri shops, ranches, cattleposts, goat farms and importers from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement range from India for Gaborone shops, ranches, goat farms and importers by Varah Healthcare: rumen, bloat and iron support.";
   $keyword = "Livestock Feed Supplements manufacturer in Gaborone,Livestock Feed Supplements supplier in Gaborone,Livestock Feed Supplements exporter in Gaborone,Third party manufacturing of livestock feed supplements in Gaborone,Private label livestock feed supplements in Gaborone";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Gaborone</h1>
-                    <p class="vpro-product-subtitle">The God With the Wet Nose</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron, Bone and Stress Support for Ranches, Cattleposts and Feedlots</p>
 
                     <div class="vpro-product-features">
-                        <p>That is what an old Tswana praise poem calls the cow: Modimo o nko e metsi. If she is there you do not sleep for worry, and if she is not there you do not sleep for hunger. There is no better way of putting it. For ranches, cattleposts, goat farms, shops and importers that need a livestock feed supplement manufacturer in Gaborone, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Cattle in Botswana may walk long distances between water and grazing for most of their lives and then finish on a grain ration in a feedlot. Goats and sheep often share the same land. For ranches, cattleposts, goat farms, shops and importers that need a livestock feed supplement manufacturer in Gaborone, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For Tswana, Brahman, Bonsmara and crosses, goats and sheep</li>
+                            <li><i class="fas fa-check"></i> For Tswana, Brahman, Bonsmara and crossbred cattle, goats and sheep</li>
                             <li><i class="fas fa-check"></i> For dry veld, stover, lucerne, bran and pods</li>
-                            <li><i class="fas fa-check"></i> For the lean months, weaning, feedlot and transport</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For lean months, weaning, feedlot entry and transport</li>
+                            <li><i class="fas fa-check"></i> Separate advice for grazing herds and feedlots</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Wet Nose</h2>
-                    <p class="vpro-science-desc">Go close. Slowly.</p>
+                    <h2 class="vpro-science-title">Different Needs in Different Systems</h2>
+                    <p class="vpro-science-desc">The same product may not suit both.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Wet</h3>
-                                <p>She is well. Sleep.</p>
+                                <h3>Dry Veld</h3>
+                                <p>Protein is usually the first shortage and limits how much rough grass cattle can digest.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Dry and Warm</h3>
-                                <p>Take her temperature.</p>
+                                <h3>Green Veld</h3>
+                                <p>Phosphorus often matters most for growing, pregnant and suckling cattle.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Dusty</h3>
-                                <p>She is not licking. Why?</p>
+                                <h3>Feedlot</h3>
+                                <p>Starch intake must rise slowly to protect the rumen.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Greet,<br>Look, Provide</h2>
+      <h2>Move Stock Safely<br>Between Feeds</h2>
       <p>
-        By name, please.
+        Allow two to three weeks for a major change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Greet</h3>
+        <h3>Step 1: Rest</h3>
         <p>
-          Walk through them every visit.
+          Offer water and hay when animals arrive.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Adapt</h3>
         <p>
-          Nose, ribs, dung, gait.
+          Raise concentrate in small steps with roughage available.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Provide</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Water, grass, then the rest.
+          Hold the ration if animals leave feed or pass loose dung.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>From Cattlepost to Feedlot</h2>
-                <p>Two worlds: at the cattlepost forty head walk ten kilometres between water and grass, and in the feedlot four hundred stand in front of a trough. A livestock feed supplement manufacturer in Gaborone's market has to keep the two apart. Outside, what's missing in the dry months is above all protein and phosphorus. Inside, there's too much starch too fast.</p>
-                <p>For the feedlot the change from veld to grain takes two to three weeks, with plenty of roughage at first and a new step only when no one's off their feed. Rumen products with yeast, enzymes and herbs can go along with that by label. In a market with strict export conditions have each ingredient checked first.</p>
-                <p>On dry veld a lick with some protein keeps the rumen working. Licks with urea are sold by others, and they kill if rain gets in or if hungry animals reach them. Follow their instructions to the letter.</p>
-                <p>Goats eat pods of acacia and mopane leaves and get through nearly anything, except for cold rain on the first night after kidding. Weaning, loading and journeys: rest and water before and after.</p>
-                <p>For mild bloat there's a 100 ml bottle by label. If an animal's blown up hard and falling, call a vet. Copper for sheep only by calculation.</p>
-                <p>Praise your cow. It's an old custom, and you can't do it if you don't know her. So walk to the kraal with everyone who's got an opinion, choose an animal, and each says one line about her, slowly and with a solemn voice, the way poets do. You with the crooked horn who's always first at the gate. You who jumped the fence in the year of the locusts. You whose ribs I can count today, eleven, twelve. Oops. There it goes quiet. That's the good thing about it, for if you have to praise you've got to look, and then you see. Carry on. You whose nose is dry this morning. You who stand behind the others and only drink once they've gone. Somebody should write along, and at the end you've got a poem that's at the same time a health report, and with the best will in the world you couldn't have made anybody write one of those. Take care of the lines that hurt: the ribs, the nose, the last one at the trough. For the ribs there's protein and an honest look at the grass, for the nose a thermometer, for the timid one a second trough. Whether one of the lines calls for a product you'll see after that. Recite the poem again in four weeks. Eleven, twelve? Ten. You can only make out ten.</p>
-                <p>For minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for weak ones <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, for milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement gets one line in the poem, near the end. Go on. How does it begin?</p>
+                <h2>Feeding From Cattlepost to Feedlot</h2>
+                <p>A cattlepost and a feedlot present almost opposite problems. For this reason a livestock feed supplement manufacturer in Gaborone's market has to ask about the feeding system before recommending anything. Cattle on dry grass lack nutrients that help the rumen to work. Cattle in a feedlot receive plenty of energy, and the danger is that they eat too much of it too soon.</p>
+                <p>Moving from veld to a grain ration should take two to three weeks. Begin with mainly roughage and raise the concentrate only when all animals are eating steadily. Rumen products with yeast, enzymes or herbs may accompany this change according to the label. They do not make a sudden change safe.</p>
+                <p>On winter veld, a lick that provides protein can help cattle to eat and digest more dry grass. Some licks contain urea, which can be fatal if rain dissolves it or if hungry animals eat too much at once. Such products must be used exactly as directed, and never offered to horses, donkeys or young calves.</p>
+                <p>Goats use shrubs, leaves and pods that cattle leave behind, so they often stay in better condition during drought. Even so, heavy pod feeding should be introduced gradually. Newborn kids are at risk on cold, wet nights and need dry shelter. Sheep share some feeds with goats, but copper intake has to be checked for them separately.</p>
+                <p>Poisonous plants are a further risk when grazing is poor or when new green shoots appear before the rains. Hungry animals should not be released into areas where such plants are known to grow. Sudden deaths after moving to a new camp need veterinary investigation. No feed supplement is an antidote.</p>
+                <p>The bloat product comes in a 100 ml bottle for mild cases on veterinary advice. An animal with a tightly swollen left side, difficult breathing or signs of collapse is an emergency, and a veterinarian must be called at once. Transport stress is reduced by calm loading, space, rest and water.</p>
+                <p>Related pages for herd owners are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should be linked to a season, an animal group and a planned finish date, with body condition scored before and after.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Gaborone</h2>
-                <p>Veld or feedlot is what a livestock feed supplement supplier in Gaborone asks first. Then come numbers, feed, distance to water, sales month and export status.</p>
-                <p>Shops might draw up a calendar with the lean months. A livestock feed supplement sold in August ought to have been ordered in March.</p>
-                <p>Live yeast needs a cool store. If you've none, choose something else.</p>
-                <p>More lines:</p>
+                <p>Begin by telling a livestock feed supplement supplier in Gaborone whether the animals are on veld or in a feedlot. Then add numbers, current feed, distance to water, planned sale month and export status.</p>
+                <p>Shops can plan stock around the farming calendar. A livestock feed supplement needed in August has to be ordered months earlier to allow for shipping.</p>
+                <p>Live yeast needs cool storage, so choose another option if none is available.</p>
+                <p>Useful products for mixed farms:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and checked sheep.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For cattle, goats and copper-checked sheep.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Farmers' associations can think of <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a tub with their own brand mark</a>.</p>
+                <p>Farmers' associations can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a product with their own mark</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Gaborone</h2>
-                <p>Live organisms, herbs, species and label are checked by the importer, export requirements included. If you need a livestock feed supplement exporter in Gaborone, tell us veld or feedlot.</p>
-                <p>The trek continues at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many ribs? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should check live organisms, herbs, species and label wording, including requirements for export cattle. For a livestock feed supplement exporter in Gaborone, these answers decide which formula can be offered.</p>
+                <p>Shipment planning continues under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To describe your herd and feeding system, <a href="../contact-us.php" title="Contact Us">message us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,21 +274,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply urea licks?</span>
+                        <span>Can a urea lick be used on dry veld?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. If you use one from others, follow its instructions exactly and keep rain and hungry stock away from it.</p>
+                        <p>It can help adult cattle with enough dry grass, but wrong use kills. Follow an adviser's directions, keep rain out and never offer it to hungry stock.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What does cattle on dry veld lack most?</span>
+                        <span>What do cattle on dry veld lack most?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Generally protein and phosphorus. A livestock feed supplement supplier in Gaborone should ask for grazing and water before naming a product.</p>
+                        <p>Usually protein, energy and later phosphorus. A livestock feed supplement supplier in Gaborone should ask about grazing and water before naming a product.</p>
                     </div>
                 </div>
 
@@ -321,18 +321,18 @@
     },
     {
       "@type": "Question",
-      "name": "Do you supply urea licks?",
+      "name": "Can a urea lick be used on dry veld?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. If you use one from others, follow its instructions exactly and keep rain and hungry stock away from it."
+        "text": "It can help adult cattle with enough dry grass, but wrong use kills. Follow an adviser's directions, keep rain out and never offer it to hungry stock."
       }
     },
     {
       "@type": "Question",
-      "name": "What does cattle on dry veld lack most?",
+      "name": "What do cattle on dry veld lack most?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Generally protein and phosphorus. A livestock feed supplement supplier in Gaborone should ask for grazing and water before naming a product."
+        "text": "Usually protein, energy and later phosphorus. A livestock feed supplement supplier in Gaborone should ask about grazing and water before naming a product."
       }
     },
     {

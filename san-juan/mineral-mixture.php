@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in San Juan | Varah Healthcare";
-  $description = "Mineral mixture from India for San Juan dairy, beef, goat and sheep farms, co-ops, feed mills and importers from Varah Healthcare: calcium, zinc.";
+  $description = "Mineral mixture from India for San Juan importers, dairy, beef, goat and sheep farms from Varah Healthcare: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in San Juan,Mineral Mixture supplier in San Juan,Mineral Mixture exporter in San Juan,Third party manufacturing of mineral mixture in San Juan,Private label mineral mixture in San Juan";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in San Juan</h1>
-                    <p class="vpro-product-subtitle">Every Freezer on the Island Has an Ice Cube Tray With Something Green in It, and Without It Nobody Would Know How to Cook</p>
+                    <p class="vpro-product-subtitle">Daily Minerals for Cattle, Goats and Copper-Checked Hair Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>Small sweet peppers, long coriander, onion, garlic, whizzed up on Sunday, a whole basin of it. Then into ice cube trays. All week it goes: hot pan, one cube, tssss, and the stairwell smells of home. For beans, one. For rice, one. The daughter up north gets a shoebox of it on the plane, wrapped in newspaper, and she's never once been asked what it is. For dairy, beef, goat and sheep farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in San Juan, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Soils change quickly across Puerto Rico, from limestone hills in the north to acid soils in the wet interior. The mineral content of grass changes with them, and purchased concentrate adds another variable. For dairy, beef, goat and sheep farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in San Juan, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked hair sheep</li>
                             <li><i class="fas fa-check"></i> For tropical grass, hay, by-products and farm-mixed feed</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> One cube, every day</li>
+                            <li><i class="fas fa-check"></i> Amounts adjusted to concentrate and forage</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Freezer</h2>
-                    <p class="vpro-science-desc">Just one.</p>
+                    <h2 class="vpro-science-title">Who Usually Needs Extra Minerals</h2>
+                    <p class="vpro-science-desc">Total intake is more important than the product alone.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Basin</h3>
-                                <p>The mix. Made evenly, in one go.</p>
+                                <h3>Beef Cows on Grass</h3>
+                                <p>They may receive no other mineral source during the year.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cube</h3>
-                                <p>A measured share. Always the same.</p>
+                                <h3>Goats Near the House</h3>
+                                <p>Leaves and cut grass seldom give a balanced supply.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pan</h3>
-                                <p>The daily feed. That is where it goes.</p>
+                                <h3>Dairy Cows</h3>
+                                <p>Concentrate often covers a large part, so calculate before adding more.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Blend,<br>Portion, Drop In</h2>
+      <h2>Analyse, Add Up<br>and Feed Daily</h2>
       <p>
-        One for each pot.
+        Use figures from labels and forage tests.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Blend</h3>
+        <h3>Step 1: Analyse</h3>
         <p>
-          Start with a tested, even mix.
+          Test the main grass, at least once in each season.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Portion</h3>
+        <h3>Step 2: Add Up</h3>
         <p>
-          Set grams by weight and species.
+          Count minerals from concentrate, licks and water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Drop In</h3>
+        <h3>Step 3: Feed Daily</h3>
         <p>
-          Add it to each day's feed.
+          Give the remaining need in small, regular amounts.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>One Cube, or the Tray?</h2>
-                <p>Whoever's got a guest coming throws in three. A mineral mixture manufacturer in San Juan's market sees minerals the same way: nothing for weeks, then a big scoop on Saturday because someone from the farm office is coming. One a day, that's the entire secret.</p>
-                <p>What's lacking? In the northwest the soil's limestone, red clay over it: calcium in the grass, phosphorus often short, copper and zinc too. In the wet central hills the soils are sour, and it's a different list. Bought concentrate mostly has minerals in it, so for dairy cows add up first. Goats in the yard on grass and leaves usually have nothing.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide 40 to 50 grams daily for adult cattle, 20 to 25 for calves, goats and sheep. With concentrate less, or nothing.</p>
-                <p>Under US rules the label has to give guaranteed amounts, and for sheep a warning if copper's been added. Selenium has its own legal limits. The importer checks that, the culture as well.</p>
-                <p>Into feed, not into an open box in the rain. Not for horses, hens, pigs.</p>
-                <p>Drop it in. The kitchen's steaming, and the uncle's cooking for the goats, he's got the entire tray in his hand. Eleven at once, it's Saturday, they're supposed to have it nice! Tsssss. It smells as far as the church. The goats sniff at it, and go away. And on the other six days? asks the girl. He thinks. On the other six there was nothing in it. They're standing there on Friday licking the fence. The vet takes the pan away from him. How many goats? Four. How heavy? She's writing: twenty grams each, that's one cube, eighty in all. The nephew's filling a new tray, level, strikes it off with a knife, twenty-eight little squares, a week. MONDAY, he writes above it. The grandmother's looking at the big sack: does it say copper on it? How much? The two sheep in the back get theirs from a different tray, a blue one. Tss. One. In the evening everybody would like to know if you notice anything. No, she says. You'd notice if it wasn't in there. At the airport up there the dogs are sitting in a row by the baggage belt. When a certain shoebox goes by one of them always starts wagging its tail. The officer opens it, sees the newspaper, and shuts it again. He's from the south coast. Two cubes for beans, his mother says. They haven't spoken about it since.</p>
-                <p>Rainy weeks: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's one square a day. What day is it on your tray?</p>
+                <h2>Matching Minerals to Soil, Grass and Concentrate</h2>
+                <p>Cattle on limestone land may obtain a fair amount of calcium from forage and still lack phosphorus, copper or zinc. On acid mountain soils the picture can be different. A mineral mixture manufacturer in San Juan's market should not sell one amount for every farm. A forage analysis costs little compared with a year of unnecessary or unsuitable supplementation.</p>
+                <p>The listed composition is 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg, together with vitamins and lactobacillus. Our general guide is 40 to 50 grams daily for adult cattle and 20 to 25 grams for calves, sheep and goats. Animals that receive a mineralised concentrate may need less or none at all.</p>
+                <p>Regular feeding is safer than a large portion once a week. The body stores some minerals for a time, but others are needed continuously, and an overdose can disturb absorption or cause illness. Mix the daily amount into concentrate or chopped forage. Teach every person who feeds the animals to use the same level measure.</p>
+                <p>US labels normally state guaranteed amounts, and products with added copper may need a warning for sheep. Selenium is strictly limited in animal feed. The importer has to check these rules, the lactobacillus culture and the vitamin sources. We provide the analysis and do not claim that the mixture is registered in Puerto Rico.</p>
+                <p>Sheep and goats are often kept together, but their copper needs differ. If the full copper intake is not known, feed the two species separately. Never use this ruminant product for poultry. For dairy cows in the last three weeks before calving, ask a nutritionist first, because its high calcium level is often unsuitable then.</p>
+                <p>Rain is a practical problem in open troughs. Wet minerals form a crust, lose palatability and are often thrown away. A roofed feeder placed on firm ground protects the product. If consumption suddenly rises, check whether salt has been missing, new animals have joined the group or the pasture has become poor.</p>
+                <p>Animals facing a feed change can be planned with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and herds in milk with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Pale or thin animals should be examined before <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> are chosen. A mineral mixture works through steady daily use, supported by enough forage and clean water.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For tropical grass, hay and yard diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in San Juan</h2>
-                <p>Concentrate label, soil, species, number of days in a week you really do it: a mineral mixture supplier in San Juan asks all four. Weight as well.</p>
-                <p>Yard keepers buy a kilo at a time. Mineral mixture for co-ops comes in twenties, and the label goes with each small bag.</p>
-                <p>Lid on. The air here's drinkable.</p>
-                <p>In the same freezer:</p>
+                <p>Useful facts for a mineral mixture supplier in San Juan are the species, head count, location, forage analysis and a photograph of the concentrate label.</p>
+                <p>Co-operatives can buy for several farms together. Mineral mixture in packs of 1 to 20 kg allows each member to take only what can be used while fresh.</p>
+                <p>Do not remove batch codes when bags are divided or displayed.</p>
+                <p>Products for the same farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops can freeze <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a tray of their own</a>.</p>
+                <p>Mills may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own formula and name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in San Juan</h2>
-                <p>Guaranteed analysis, copper warning, culture, selenium, registration: importer. If you need a mineral mixture exporter in San Juan, this is where most people start.</p>
-                <p>In a shoebox: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Tsss? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Guaranteed values, culture and vitamins are part of the import review. If you need a mineral mixture exporter in San Juan, share the review questions with us before the pack size is fixed.</p>
+                <p>More about papers is given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have a recent forage test? <a href="../contact-us.php" title="Contact Us">Send it</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. The body can't store most of it, and too much can harm. A bit each day.</p>
+                        <p>No. An overdose can harm the animal, and several minerals are needed every day. Feed a small measured amount daily.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About twelve days at 20 grams each. Contact us as a mineral mixture exporter in San Juan for larger bags.</p>
+                        <p>About twelve days at 20 grams each. Contact us as a mineral mixture exporter in San Juan for larger packs.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Can I give a week's worth at once?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The body can't store most of it, and too much can harm. A bit each day."
+        "text": "No. An overdose can harm the animal, and several minerals are needed every day. Feed a small measured amount daily."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "How long does a kilo last four goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About twelve days at 20 grams each. Contact us as a mineral mixture exporter in San Juan for larger bags."
+        "text": "About twelve days at 20 grams each. Contact us as a mineral mixture exporter in San Juan for larger packs."
       }
     }
   ]

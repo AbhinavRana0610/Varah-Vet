@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Windhoek</h1>
-                    <p class="vpro-product-subtitle">In the Middle of the Desert a Steamer's Lying on Its Side, a Good Walk From the Sea, It Ran Aground in the Fog in 1909, and Since Then the Coast Has Simply Moved Away</p>
+                    <p class="vpro-product-subtitle">Registration, Sea Freight and Road Delivery for Namibian Feed Importers</p>
 
                     <div class="vpro-product-features">
-                        <p>Rusty ribs, sand up to the deck, a jackal lives in the engine room. The captain had been in water, no doubt about that. If you look at the old chart it's right. If you stand there you hear the sea quite faintly. The coast isn't a line there, it's a habit. Whoever sails by yesterday's chart gets a dry ship. For companies that need an export animal feed manufacturer in Windhoek, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Walvis Bay gives Namibia direct access to sea freight, and goods for the capital continue inland by road or rail. A smooth order still depends on current registration, permits and matching documents. For companies that need an export animal feed manufacturer in Windhoek, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed shops, mills and distributors</li>
-                            <li><i class="fas fa-check"></i> By sea to Walvis Bay, or through a neighbour, then by road</li>
-                            <li><i class="fas fa-check"></i> Rules move. Ask again each time</li>
-                            <li><i class="fas fa-check"></i> A new chart for every ship</li>
+                            <li><i class="fas fa-check"></i> By sea to the agreed port, then inland by road or rail</li>
+                            <li><i class="fas fa-check"></i> Rules checked again by the importer for each order</li>
+                            <li><i class="fas fa-check"></i> Dated documents for every batch</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Deck in the Middle of the Sand</h2>
-                    <p class="vpro-science-desc">Can you hear the sea?</p>
+                    <h2 class="vpro-science-title">Information to Update for Every Order</h2>
+                    <p class="vpro-science-desc">Last year's file may no longer be enough.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Old Chart</h3>
-                                <p>What was asked for last time.</p>
+                                <h3>Registration</h3>
+                                <p>Check the holder, approved composition, label and expiry date.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Coast</h3>
-                                <p>Today's rules, forms, fees, limits.</p>
+                                <h3>Import Conditions</h3>
+                                <p>Ask about permits, veterinary papers and restricted ingredients.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fog</h3>
-                                <p>Things assumed. That's where ships run aground.</p>
+                                <h3>Route</h3>
+                                <p>Confirm port, clearing agent, inland carrier and storage.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sound,<br>Chart, Sail</h2>
+      <h2>Review, Prepare<br>and Dispatch</h2>
       <p>
-        Two fathoms.
+        Use one checklist on both sides.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sound</h3>
+        <h3>Step 1: Review</h3>
         <p>
-          Ask the authority what applies this month.
+          Obtain current written requirements from the importer.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Chart</h3>
+        <h3>Step 2: Prepare</h3>
         <p>
-          Write it down with date and name.
+          Match formula, label, batch analysis and commercial papers.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sail</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Send goods on that, and on nothing older.
+          Load only when the agreed documents have been checked.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Old's Your Chart?</h2>
-                <p>Last time that paper was enough! That's how the steamer got where it is. An export animal feed manufacturer in Windhoek's trade network asks the importer to sound the depth again for every order.</p>
-                <p>What's to be asked? Is the item registered as a farm feed, in whose name, until when, with which composition? If we change one thing does it start again? Is an import permit needed as well, a veterinary one? What do they say about plant ingredients, about animal ones, with ruminant protein for ruminants that's a clear no. Which analyses, by which laboratory? What has to be on the label? How does the customs union treat goods that come in via a neighbour?</p>
-                <p>For that we deliver: composition, specification, batch analysis, origin, a free sale certificate where it can be had, drafts. Every sheet's got a date on it. We throw old ones away.</p>
-                <p>Walvis Bay's got fog and salt air, and then there's a day of sun on the road. So liners, wrapped pallets, liquids in the shade. Small volume? Combine.</p>
-                <p>If the soundings say no, for one item, then it doesn't sail.</p>
-                <p>Land in sight! The uncle's standing on the bridge, that's a stepladder in a wheelbarrow, he's got a chart, it's from his grandfather. Full speed ahead! Crunch. They're in the flower bed, the pond's over there. That's where the pond is! he says, and taps on the chart. It was dug up in the spring, says the aunt. The crate, that's the nephew in cardboard, is lying under a geranium. The grandmother's got a stick. She wades in, in front, she pokes: here it's deep enough. Here it isn't. The girl's drawing, she writes today's date on the edge. That paper there used to be all right, now they want another one. The vet's calling from the shore: and on Monday ask again! Now the wheelbarrow, slowly, after the stick. It's floating. The uncle's looked at his grandfather's chart for a while. He folds a hat from it. There was a lighthouse keeper on that coast whose sea was drawing back, a few yards a year. In the end the light stood so far inland that no captain could use it. They wrote him that it was being shut down. He kept it burning for one more night, and went on foot to the water, with a lantern, a good hour. When he got there he turned round. You could still see it. All right, he said.</p>
-                <p>By today's chart: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. When did you last sound the depth for your export animal feed?</p>
+                <h2>Keeping an Import Order Accurate and Current</h2>
+                <p>Import rules, forms and product registrations can change between two orders. An export animal feed manufacturer in Windhoek's trade network should therefore ask the importer to confirm requirements each time. A paper that was accepted last year may need a new date, a different statement or an updated formula. Checking early is far cheaper than correcting a file while goods wait at the port.</p>
+                <p>The importer has to establish the product category, registration holder, ingredient limits and label content. Questions about ruminant protein, live cultures and plant materials should be answered before production. If a formula is changed, the importer must also ask whether the existing registration still covers it. No assumption should be made from another country's approval.</p>
+                <p>From our side, the file can include composition, specification, production details, batch analysis, invoice, packing list and origin information. Other certificates depend on the item and on whether the responsible office in India can issue them. We ask for the exact wording at the start, so that an impossible request is discovered in time. Drafts should be read by the importer before the final papers are signed, with every correction sent in one message.</p>
+                <p>Coastal air at the port is humid, while the inland road can be hot and dry. Liners, sealed bags and stable cartons protect powders against moisture and vibration. Liquids need secure caps and shade. The forwarder should know the storage limits and avoid leaving sensitive products on an exposed yard. On arrival, the importer should count the cartons, check the seal and photograph any damage before signing the delivery note.</p>
+                <p>Smaller importers may consider combining several items to use freight more efficiently. This works only when each product is cleared for sale and the papers identify it correctly. One incomplete file can delay the whole shipment. For a first order, fewer items may be the more practical option.</p>
+                <p>Farm demand often rises just before the rains. Work backwards from that date and include registration, artwork, production, sea freight, clearance and road delivery. We can keep the buyer informed up to dispatch, but we do not promise the time taken by ports or authorities.</p>
+                <p>The first items to compare are <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. An export animal feed order becomes easier to repeat when every approved document has a clear date and version number.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Windhoek</h2>
-                <p>An export animal feed supplier in Windhoek's trade network asks for the date on the registration. Then importer, item, species, volume, pack.</p>
-                <p>Farms order for the rains, everybody at once. Export animal feed that's to be there in November has to be settled by winter.</p>
-                <p>Poke ahead.</p>
-                <p>On the same coast:</p>
+                <p>Please send the importer's name, registration details, item, species, pack, quantity and destination. An export animal feed supplier in Windhoek's trade network can then prepare a relevant document list.</p>
+                <p>Export animal feed needed before the rainy season should be settled during the previous winter. This leaves time to answer questions and correct artwork.</p>
+                <p>Agree on who receives the original papers and who holds copies.</p>
+                <p>Product groups for the document review:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics and shops.</span></a>
-                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For large dairies.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
+                    <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>With your name on the bow: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>The same process applies to <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Windhoek</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Windhoek's trade network, we answer for goods and papers as far as dispatch. Registration, permit, port, duty, road and sale lie with the importer.</p>
-                <p>We've got no charts from 1909.</p>
-                <p>Hear the sea? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Buyers in Asia, Africa, Europe, the Middle East and the Americas send us enquiries. As an export animal feed exporter in Windhoek's trade network, we prepare agreed products and papers, while import registration, clearance, duty and sale stay with the buyer's side.</p>
+                <p>Dispatch follows written approval and payment terms in the quotation.</p>
+                <p>To begin the checklist, <a href="../contact-us.php" title="Contact Us">send your product and route</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,31 +274,31 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I send the papers from last year?</span>
+                        <span>Can I use the papers from last year?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better not without asking. An export animal feed supplier in Windhoek's trade network puts a date on every sheet.</p>
+                        <p>Only if your importer confirms that they are still valid. An export animal feed supplier in Windhoek's trade network should put a date on every document.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I order for the rains?</span>
+                        <span>When should I order for the rains?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About half a year ahead, and earlier if registration's still open.</p>
+                        <p>About half a year ahead, and earlier if registration is still pending.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you do part loads?</span>
+                        <span>Can several products share one shipment?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, combined if possible. Contact us as an export animal feed exporter in Windhoek's trade network.</p>
+                        <p>Yes, if every item has its own clearance and papers. Contact us as an export animal feed exporter in Windhoek's trade network with quantities and pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -321,26 +321,26 @@
     },
     {
       "@type": "Question",
-      "name": "Can I send the papers from last year?",
+      "name": "Can I use the papers from last year?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better not without asking. An export animal feed supplier in Windhoek's trade network puts a date on every sheet."
+        "text": "Only if your importer confirms that they are still valid. An export animal feed supplier in Windhoek's trade network should put a date on every document."
       }
     },
     {
       "@type": "Question",
-      "name": "When do I order for the rains?",
+      "name": "When should I order for the rains?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About half a year ahead, and earlier if registration's still open."
+        "text": "About half a year ahead, and earlier if registration is still pending."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you do part loads?",
+      "name": "Can several products share one shipment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, combined if possible. Contact us as an export animal feed exporter in Windhoek's trade network."
+        "text": "Yes, if every item has its own clearance and papers. Contact us as an export animal feed exporter in Windhoek's trade network with quantities and pack sizes."
       }
     }
   ]
