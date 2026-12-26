@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Brasília | Varah Healthcare";
-  $description = "Mineral mixture from India for Brasília ranches, dairies, sheep and goat farms, shops and importers from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture for Brasília dairy farms, ranches, cooperatives and importers from Varah Healthcare, India: calcium, phosphorus, zinc and vitamins.";
   $keyword = "Mineral Mixture manufacturer in Brasília,Mineral Mixture supplier in Brasília,Mineral Mixture exporter in Brasília,Third party manufacturing of mineral mixture in Brasília,Private label mineral mixture in Brasília";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,10 +74,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Brasília</h1>
-                    <p class="vpro-product-subtitle">Red Earth on the Boots, the Socks and the White Cow</p>
+                    <p class="vpro-product-subtitle">Concentrated Calcium, Phosphorus and Zinc for Mixing Into Ruminant Feed</p>
 
                     <div class="vpro-product-features">
-                        <p>It gets everywhere: into the car, into the bread, into wedding photos. The soil of the cerrado is deep, old and beautifully red, and that very colour tells you who is holding on to the phosphorus. For ranches, dairies, sheep and goat farms, shops and importers that need a mineral mixture manufacturer in Brasília, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Cerrado soils are naturally acid and low in available phosphorus, and zinc is often short as well. Pasture grown on them can leave cattle with a gap. For farms, cooperatives, mills and importers that need a mineral mixture manufacturer in Brasília, VARAH HEALTHCARE supplies a mix with calcium, phosphorus, zinc, vitamins and lactobacillus, made in India for controlled feeding.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, goats, calves and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For Brachiaria, Panicum, cane, silage and maize</li>
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What the Red Is Holding</h2>
-                    <p class="vpro-science-desc">It does not let go easily.</p>
+                    <h2 class="vpro-science-title">Feed Mix or Field Salt</h2>
+                    <p class="vpro-science-desc">The two are used in different ways.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Iron</h3>
-                                <p>Plenty. That is the colour.</p>
+                                <h3>Feed Mineral</h3>
+                                <p>Weighed into the daily ration, so that each group gets a known amount.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Phosphorus</h3>
-                                <p>Bound tight, scarce in grass.</p>
+                                <h3>Mineralised Salt</h3>
+                                <p>Made for troughs in open pasture, where animals take it freely.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Zinc</h3>
-                                <p>Low on many cerrado soils.</p>
+                                <h3>Our Product</h3>
+                                <p>A concentrated feed mix that has to stay dry.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Scrape,<br>Test, Supply</h2>
+      <h2>From Label<br>to Daily Grams</h2>
       <p>
-        Boots stay outside.
+        Simple arithmetic avoids double feeding.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Scrape</h3>
+        <h3>Step 1: Add Up</h3>
         <p>
-          Get past the green surface.
+          List calcium and phosphorus from forage and concentrate.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Subtract</h3>
         <p>
-          Soil, grass and water.
+          Compare the total with the need given by your adviser.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Supply</h3>
+        <h3>Step 3: Mix</h3>
         <p>
-          What is short, in grams.
+          Weigh the amount for the group and blend it evenly.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Phosphorus, Zinc and Other Absentees</h2>
-                <p>Agronomists have known for sixty years that these soils are short of phosphorus and often of zinc. Cattle knew it earlier, and chewed bones. A mineral mixture manufacturer in Brasília's market doesn't have to convince anyone of the need, but has to be precise about the how. Our product's a concentrated mix for feed and not a ready salt lick for open pasture. Large ranches with troughs in the field do better with a mineralised salt formulated for that.</p>
-                <p>One kilogram contains 25.5% calcium, 12.75% phosphorus, 9000 mg of zinc, vitamins and lactobacillus. As a general rate cows receive 40 to 50 grams daily in their feed, calves, goats and sheep 20 to 25. Thirty dairy cows need 1.2 to 1.5 kilos a day, that's 36 to 45 a month. So two 20 kg packs, roughly.</p>
-                <p>With cane or silage as the main dish calcium and phosphorus are easily lacking, with plenty of concentrate they may be there already. The label of the concentrate is part of the calculation. Read it, multiply, subtract.</p>
-                <p>Never let cattle chew carcass bones. Botulism's in there. Clear them away, vaccinate as advised by a vet, and close the phosphorus gap.</p>
-                <p>Rain dissolves, clumps and washes out. Hence: under a roof, dry, closed, used up within weeks. For sheep the copper in the total ration has to be checked before the first gram.</p>
-                <p>Wash a boot. Take one that's been in the pasture for a week, scrape the red off with a knife on to a white plate, and put it on the table between coffee and bread. Everyone looks at it. This is what it's all about, says somebody. In there is phosphorus, quite a lot in fact, only the iron isn't giving it up. Pour vinegar over it, stir, it fizzes a bit or it doesn't, for the children it's a highlight either way. Then take a handful of grass from the same spot and lay it alongside. How much of what's on the plate has got into the blade? The laboratory knows. Send both of them off, soil and grass, with the name of the paddock. The answer comes in ten days. On the plate: plenty. In the blade: about half of what a cow in milk requires. The remainder's standing there, red, unmoved, and staining the tablecloth. Now you see the gap with your own eyes. And you can fill it, in grams, from a tin. The tablecloth never does come clean again. Hang it up in the feed room. It's the most convincing chart you'll ever have. The boot goes outside. It'll be red again tomorrow.</p>
-                <p>For milk see <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for beef and flocks <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mix mineral mixture into the feed, dry and to the gram. White cow, you say? She was, once.</p>
+                <h2>Correcting Mineral Gaps on Cerrado Farms</h2>
+                <p>The need for phosphorus is well known in this region. The harder question is how to deliver it. A mineral mixture manufacturer in Brasília's market should explain that a feed mix suits dairy cows, stall-fed animals and feedlots. Cattle on distant pasture are usually better served by a mineralised salt that is formulated for rain, trough and free intake.</p>
+                <p>One kilogram of our product contains 9000 mg zinc, and the main minerals are 25.5% calcium and 12.75% phosphorus. Vitamins and lactobacillus are included. The usual guide is 40 to 50 grams per day for adult cattle and 20 to 25 grams for calves, sheep and goats, always counted together with the rest of the ration.</p>
+                <p>A herd of thirty cows needs roughly 1.2 to 1.5 kilograms a day at this rate. That is 36 to 45 kilograms in a month, or about two packs of 20 kg. Working out the figure in advance keeps the stock fresh and shows quickly when someone uses too much or forgets a group.</p>
+                <p>Sugar cane and tropical grass silage supply little phosphorus, while commercial concentrates may already contain a full mineral premix. Read the concentrate label before adding more. Too much calcium or phosphorus does not improve milk, and an imbalance can affect other minerals. Cows close to calving often need a different, lower-calcium plan.</p>
+                <p>Bone chewing is a serious sign on phosphorus-poor pasture. Cattle that chew the remains of dead animals can die from botulism. Collect and dispose of carcasses safely, ask the vet about vaccination and correct the diet. Weakness that begins in the hind legs needs immediate veterinary attention.</p>
+                <p>Buyers can request information on fluorine and heavy metals in the phosphate source, and the importer confirms which limits apply. Check copper from all feeds before sheep receive the mix. Poultry have different needs, so this ruminant product should not go into their feed. Discard any mix that has become wet or mouldy.</p>
+                <p>Look at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking herds, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for beef cattle and small ruminants, and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows at risk around calving. Mineral mixture gives reliable value when it is weighed, kept dry and fed every day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For cerrado grass, cane and silage</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Brasília</h2>
-                <p>Tell a mineral mixture supplier in Brasília whether you've got a covered trough or an open lick, plus analyses, concentrate and head count. The first question decides whether we suit you at all.</p>
-                <p>Dairies and smallholdings are the usual customers for this mix. Mineral mixture for three thousand head at pasture is another trade.</p>
-                <p>In the rains order less, but more often.</p>
-                <p>Same colour, other shelf:</p>
+                <p>Please send forage type, concentrate label, species and head count. A mineral mixture supplier in Brasília can then estimate the monthly amount and point out possible overlap.</p>
+                <p>Dairies use steady amounts, feedlots buy for a cycle and smallholders need small bags. Mineral mixture is available in packs from 1 to 20 kg to cover these needs.</p>
+                <p>Store it indoors, on a pallet, away from fertiliser and pesticides.</p>
+                <p>Useful next to a mineral programme:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairy cows.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For beef, sheep and goats.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk around calving, on advice.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For birds, with other minerals.</span></a>
                 </div>
-                <p>Cooperatives might want <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dairy mineral under their name</a>.</p>
+                <p>Mills and cooperatives can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Brasília</h2>
-                <p>Element limits, fluorine data, live bacteria, vitamins and label have to be cleared by the importer. If you need a mineral mixture exporter in Brasília, attach what the ministry's asking for.</p>
-                <p>How it gets up to the plateau is at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What colour is the tablecloth? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Lactobacillus, vitamins and phosphate source are typical points in an import review. If you need a mineral mixture exporter in Brasília, ask for these data before the label is drafted.</p>
+                <p>The way to Brazil's interior is explained in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To check quantities for your herd, <a href="../contact-us.php" title="Contact Us">send us the numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Iron and aluminium compounds bind it, so grass takes up little. Test forage to see what reaches the cow.</p>
+                        <p>Iron and aluminium compounds bind it, so grass takes up little. A forage test shows what reaches the cow.</p>
                     </div>
                 </div>
 
@@ -330,7 +330,7 @@
       "name": "Why is phosphorus low although the soil contains it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Iron and aluminium compounds bind it, so grass takes up little. Test forage to see what reaches the cow."
+        "text": "Iron and aluminium compounds bind it, so grass takes up little. A forage test shows what reaches the cow."
       }
     },
     {

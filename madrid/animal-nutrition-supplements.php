@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Madrid | Varah";
-  $description = "Animal nutrition supplements from India for Madrid vets, farms, stables, shops and importers from Varah Healthcare: iron, liver, vitamins and energy.";
+  $description = "Animal nutrition supplements from India for Madrid vets, farms, shops and importers. Varah Healthcare offers iron, liver, vitamin and energy support.";
   $keyword = "Animal Nutrition Supplements manufacturer in Madrid,Animal Nutrition Supplements supplier in Madrid,Animal Nutrition Supplements exporter in Madrid,Third party manufacturing of animal nutrition supplements in Madrid,Private label animal nutrition supplements in Madrid";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Madrid</h1>
-                    <p class="vpro-product-subtitle">The Painter Has Painted Himself, and in the Mirror Stand the King and Queen</p>
+                    <p class="vpro-product-subtitle">Recovery Nutrition for Livestock After Diagnosis and Treatment</p>
 
                     <div class="vpro-product-features">
-                        <p>Visitors stand in front of the huge picture and look at the little princess. After a while they notice the dog. Then the man with the brush, who's looking straight at them. And only after ten minutes the mirror at the back, and with it the people it's all about. For vets, farms, stables, shops and importers that need an animal nutrition supplements manufacturer in Madrid, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Thin or weak animals can look alike even when the causes are very different. Parasites, tooth loss, infection and simple underfeeding each require their own plan. For vets, farms, shops and importers that need an animal nutrition supplements manufacturer in Madrid, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For practices, farms, riding stables and shops</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, goats, horses and poultry by label</li>
+                            <li><i class="fas fa-check"></i> For practices, farms, dealers and shops</li>
+                            <li><i class="fas fa-check"></i> For the species printed on each label</li>
                             <li><i class="fas fa-check"></i> After disease, drought, lambing or transport</li>
-                            <li><i class="fas fa-check"></i> Look at the back of the picture</li>
+                            <li><i class="fas fa-check"></i> Purpose, dose and duration stated clearly</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Picture</h2>
-                    <p class="vpro-science-desc">Two metres' distance.</p>
+                    <h2 class="vpro-science-title">Cases That Cannot Wait</h2>
+                    <p class="vpro-science-desc">Contact a veterinarian without delay.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Princess</h3>
-                                <p>What everybody sees first.</p>
+                                <h3>Muzzle Sores and Lameness</h3>
+                                <p>These may indicate a notifiable disease spread by midges.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dog</h3>
-                                <p>A detail lying in the front.</p>
+                                <h3>Sudden Weakness</h3>
+                                <p>A collapsed animal needs an examination, not a tonic.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mirror</h3>
-                                <p>What it is really about.</p>
+                                <h3>Several Animals Ill</h3>
+                                <p>Separate the group and stop movement until advice is given.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stand,<br>Step Back, Find</h2>
+      <h2>Three Stages<br>of Recovery</h2>
       <p>
-        Ten whole minutes.
+        Do not begin with the last one.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stand</h3>
+        <h3>Step 1: Cause</h3>
         <p>
-          Do not decide at first sight.
+          Use the history, examination and suitable laboratory tests.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Step Back</h3>
+        <h3>Step 2: Care</h3>
         <p>
-          See group, place and season.
+          Provide treatment, water, shade and feed that is easy to eat.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Find</h3>
+        <h3>Step 3: Nutrition</h3>
         <p>
-          Ask the vet about the mirror.
+          Add a labelled product when the animal can benefit from it.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Is in the Mirror?</h2>
-                <p>A lame cow with a runny nose and a crusty muzzle: that's the princess, everybody's looking at her. In the mirror at the back there may be a tiny midge that's brought haemorrhagic disease or bluetongue on to the farm. An animal nutrition supplements manufacturer in Madrid's market is no expert on pictures. That's a vet, and in this case the authority too, since both are notifiable.</p>
-                <p>What a supplement can do comes afterwards: help an animal that's survived and isn't eating yet. Soft feed, water at its head, shade and pain relief from the vet are the frame round it.</p>
-                <p>With goats and sheep in the dry season thinness often comes simply from too little feed, or from bad teeth, or paratuberculosis. A blood test's dearer than a bottle and cheaper than ten.</p>
-                <p>Iron after proven anaemia, liver support, vitamins and energy: species, dose, days, as printed. Sheep and copper, always.</p>
-                <p>Horses for riding and competition: the ingredients go to the vet before they go in the bucket.</p>
-                <p>Hang up a picture. Somebody takes a photograph in the pen, not a nice one, just as it is, and you print it out as large as possible and stick it on the barn door. Then everybody's to look for ten minutes, without a word, and after that each may name one thing, but nothing that's already been said. The thin goat! Naturally, the princess, that's the first one gone. The dog. Ha ha. No, really, he's lying in the rack, on the hay. Aha. The third one says: they're all standing on the left. Why? The trough's on the right. The fourth goes closer, up to the paper, and there on the right, by the trough, is a dark patch in the shadow, and that's a wasps' nest. Uproar. So they don't drink enough, for they're scared! The fifth hasn't got anything left, thinks he hasn't, squints, and says, who took this picture, actually? The one with the camera's in it as a reflection in the window. And behind her, through the door, you can see the neighbour's flock, coughing. Coughing can't be seen, of course, but their heads are low. The vet's rung about that, today. The thin goat gets water, away from the wasps, and for a while something to get her strength back, if the vet nods. She was in the front the whole time, and she wasn't the point. In the museum there are people who come every Thursday, for thirty years now, and stand in front of that one picture. They say that it changes. The attendant says it doesn't.</p>
-                <p>Healthy ones in the background find their things at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements stand at the edge of the picture. What did the fifth one see?</p>
+                <h2>Finding the Right Role for a Recovery Supplement</h2>
+                <p>The first useful question is why the animal lost strength. An animal nutrition supplements manufacturer in Madrid's market can describe ingredients, but it cannot diagnose a flock from a message. A vet may check temperature, gums, teeth, dung and blood. The result decides whether the animal needs medicine, a different ration, isolation or time.</p>
+                <p>Midges carry the viruses of bluetongue and epizootic haemorrhagic disease. Affected animals may have fever, sore mouths, swelling or lameness. The farm should report suspicion and follow veterinary instructions. During recovery, place water and soft feed within reach. A supplement may be considered later, once swallowing is normal and the vet agrees.</p>
+                <p>Goats and sheep often lose condition at the end of a dry season. If the whole group is thin, begin with the amount and quality of feed. If only a few are affected, look at teeth, feet, parasites and long-term disease such as paratuberculosis. Tests cost money, but repeated bottles without a diagnosis may cost more. Keep thin animals together for a while and give them enough trough space to eat without being pushed away.</p>
+                <p>Iron has a place after blood loss or proven anaemia. Liver products may be used when the vet sees a nutritional reason. Vitamins can help after limited access to green feed. Give each item for a named species and period, then stop. Long use can lead to an excess, particularly of vitamins A and D or of selenium. Sheep products also need a copper check, and the figures from compound feed and boluses should be included.</p>
+                <p>Records protect the animal and the buyer. Note its number, signs, treatment, feed, supplement and date. Medicines must have their own withdrawal period, and a feed product does not change it. If the animal becomes worse, refuses water or develops fever, end the plan and call the vet again.</p>
+                <p>Clinics and rural shops should agree on a short set of questions. Is the animal eating? Can it stand? How many are affected? Has it recently been moved? These answers help staff to send urgent cases to a vet. They also reduce the chance that a general energy product is sold for a serious infection.</p>
+                <p>Healthy groups can be planned with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> or <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements are for a limited recovery period, and their use should end when normal appetite and condition return.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Madrid</h2>
-                <p>Practices tell an animal nutrition supplements supplier in Madrid what mostly turned up in the mirror last year, and for which species.</p>
-                <p>Shops shouldn't hand out anything for a crusty muzzle except a telephone number. Animal nutrition supplements are for the weeks that follow.</p>
-                <p>Protect vitamins from the August sun, also in the car.</p>
-                <p>In the next room:</p>
+                <p>Name the species, reason for use, advice already received and preferred pack. An animal nutrition supplements supplier in Madrid can return the relevant data sheets.</p>
+                <p>Dealers should avoid mixed bundles sold as a cure for weakness. Animal nutrition supplements need individual directions and a clear stopping point.</p>
+                <p>Rotate stock by expiry date and protect it from light.</p>
+                <p>Other products by purpose:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Practices with a taste for it can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small collection of their own</a>.</p>
+                <p>Practice groups can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a limited own-brand selection</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Madrid</h2>
-                <p>Whether something may be sold here as feed at all isn't up to the maker but to the importer and authority. If you need an animal nutrition supplements exporter in Madrid, we'll supply the full list of contents for the decision.</p>
-                <p>The gallery continues with <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Who took the photograph? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Classification comes before sales planning because feed and medicine are regulated separately. Companies that need an animal nutrition supplements exporter in Madrid should give the importer every ingredient and proposed claim.</p>
+                <p>The preparation stages are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export work</a>.</p>
+                <p>Do you need label data for a vet? <a href="../contact-us.php" title="Contact Us">Ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My cow has crusts on her muzzle and is lame. What now?</span>
+                        <span>A cow has muzzle crusts and is lame. What should we do?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Call a vet at once. It may be a notifiable disease carried by midges.</p>
+                        <p>Call a vet at once. These signs may belong to a notifiable disease carried by midges.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When may I give a supplement after bluetongue?</span>
+                        <span>When may support begin after bluetongue?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>When the animal is swallowing again and the vet agrees. It supports, and does not treat the virus.</p>
+                        <p>Wait until the animal swallows normally and the vet agrees. The product supports recovery and does not act on the virus.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Causes run from feed to teeth to chronic disease. An animal nutrition supplements supplier in Madrid should ask for tests.</p>
+                        <p>No. The cause may be feed, teeth, parasites or chronic disease. An animal nutrition supplements supplier in Madrid should ask about tests.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you sell to riding stables?</span>
+                        <span>How can a shop review a product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer and shop, by label. Contact us as an animal nutrition supplements exporter in Madrid for the ingredients.</p>
+                        <p>Ask the importer to assess composition and claims. Contact us as an animal nutrition supplements exporter in Madrid for the data sheet.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My cow has crusts on her muzzle and is lame. What now?",
+      "name": "A cow has muzzle crusts and is lame. What should we do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call a vet at once. It may be a notifiable disease carried by midges."
+        "text": "Call a vet at once. These signs may belong to a notifiable disease carried by midges."
       }
     },
     {
       "@type": "Question",
-      "name": "When may I give a supplement after bluetongue?",
+      "name": "When may support begin after bluetongue?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the animal is swallowing again and the vet agrees. It supports, and does not treat the virus."
+        "text": "Wait until the animal swallows normally and the vet agrees. The product supports recovery and does not act on the virus."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Is there one product for all thin goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Causes run from feed to teeth to chronic disease. An animal nutrition supplements supplier in Madrid should ask for tests."
+        "text": "No. The cause may be feed, teeth, parasites or chronic disease. An animal nutrition supplements supplier in Madrid should ask about tests."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you sell to riding stables?",
+      "name": "How can a shop review a product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer and shop, by label. Contact us as an animal nutrition supplements exporter in Madrid for the ingredients."
+        "text": "Ask the importer to assess composition and claims. Contact us as an animal nutrition supplements exporter in Madrid for the data sheet."
       }
     }
   ]

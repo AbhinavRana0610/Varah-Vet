@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Salvador | Varah";
-  $description = "Dairy cattle feed supplements from India for Salvador dairies, co-ops, vets, feed mills and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements for Salvador importers and dairy farms from Varah Healthcare, India: energy, calcium, udder and breeding support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Salvador,Dairy Cattle Feed Supplements supplier in Salvador,Dairy Cattle Feed Supplements exporter in Salvador,Third party manufacturing of dairy cattle feed supplements in Salvador,Private label dairy cattle feed supplements in Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Salvador</h1>
-                    <p class="vpro-product-subtitle">The City Has a Downstairs and an Upstairs, With a Cliff in Between, and for a Few Cents a Lift Takes You Up in Half a Minute</p>
+                    <p class="vpro-product-subtitle">Dry Cow, Fresh Cow and Heat Support for Tropical Dairy Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>Below are the harbour, the banks, the heat. Up on top are the churches, the breeze, the ice cream. Seventy metres sheer. In the old days sacks and people were pulled up on ropes. Now there are four cabins, a bell, everybody looks at the ceiling. Twenty-two seconds. You step out, and it's a different town. If you were to do that by yourself, with shopping, you'd arrive as a wet rag. For dairies, co-ops, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Salvador, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairy farming in Bahia ranges from family herds that rely on cactus and native pasture to larger farms with silage and concentrate. Heat, ticks and a long dry season affect all of them. For farms, cooperatives, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Salvador, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For crossbred herds, family dairies and larger farms</li>
                             <li><i class="fas fa-check"></i> For tropical grass, cactus, silage, cottonseed and soya</li>
-                            <li><i class="fas fa-check"></i> For heat, dry months, ticks, transition and milk solids</li>
-                            <li><i class="fas fa-check"></i> From the dry floor to the milk floor</li>
+                            <li><i class="fas fa-check"></i> For heat, dry months and the weeks around calving</li>
+                            <li><i class="fas fa-check"></i> For use beside a calculated ration</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Lift</h2>
-                    <p class="vpro-science-desc">Going up?</p>
+                    <h2 class="vpro-science-title">Six Weeks That Shape a Lactation</h2>
+                    <p class="vpro-science-desc">Three before calving and three after.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Downstairs</h3>
-                                <p>The dry cow. Little to do, big belly.</p>
+                                <h3>Before Calving</h3>
+                                <p>Move the cow to shade, good fibre and a small amount of her later feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cliff</h3>
-                                <p>Calving. Seventy metres in three weeks.</p>
+                                <h3>Calving Day</h3>
+                                <p>Provide clean water, a quiet place and regular observation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cabin</h3>
-                                <p>Transition care. It carries most of it.</p>
+                                <h3>After Calving</h3>
+                                <p>Increase concentrate gradually and check appetite each day.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Wait,<br>Ride, Step Out</h2>
+      <h2>Improve the Base,<br>Then Supplement</h2>
       <p>
-        Mind the gap.
+        This order protects the farm budget.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Wait</h3>
+        <h3>Step 1: Forage</h3>
         <p>
-          Bring dry cows to the door in shape.
+          Test silage, chop cactus and add fibre.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Ride</h3>
+        <h3>Step 2: Comfort</h3>
         <p>
-          Move feed up in stages for weeks.
+          Provide shade, water and a dry place to rest.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Step Out</h3>
+        <h3>Step 3: Product</h3>
         <p>
-          Keep her eating on the new floor.
+          Choose an item for the group that still has a gap.
         </p>
       </div>
     </div>
@@ -192,15 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is She Taking the Stairs?</h2>
-                <p>Most cows take the stairs, with shopping. A dairy cattle feed supplements manufacturer in Salvador's market asks what happens in the three weeks before calving and the three weeks after. Very often nothing. She's dry, so she's been standing on the worst pasture, and on the day she calves she's put in the milking parlour and given the full bucket of concentrate. Then she's down, or won't eat, or her womb's inflamed.</p>
-                <p>The cabin: move her three weeks earlier, shade, same feed as later, only less, enough fibre, not too fat, water. After calving a bit more each day. In the heat with fans or trees. Look in twice.</p>
-                <p>Tropical grass gets coarse quickly, cactus is water and sugar and needs fibre and protein with it. With urea be very careful, and only with advice.</p>
-                <p>Protected fat can ride along for a few weeks with high-yielding ones. With eight litres it's not worth it.</p>
-                <p>Ticks and what they carry are the main reason for bad milk here: vet, plan, crossbreeding.</p>
-                <p>Udder: dip, dry, vet. Ours is a feed. The importer checks the name.</p>
-                <p>Going up. The shed ladder's leaning on the wall, up at the top there's a bucket with GOOD MILK on it, and at the bottom stands the aunt with a cushion under her jumper, and she's in a hurry, she's due today. Go on! shouts the uncle. She's climbing. Third rung. She's puffing. The nephew hands her a sack of concentrate as well. Fifth. She's sitting down on it, and she doesn't want to eat any more, and her leg's gone stiff. Everybody down! says the vet. We'll build a cabin. It's the wheelbarrow, on two ropes over the apple branch. Three weeks earlier, please. Get in. Straw in it, a parasol on top, the girl hands her a bowl, half of what there'll be up there. Pull. A metre. Wait. Pull. The grandmother's looking at her eyes, at her ears, are they warm. In the middle there's a jolt, that's the calving, somebody slips her something from a bottle, by the line, since she's on the list. Pull. Ding! She steps out, straightens her jumper, and asks what's for supper. The uncle's still holding the rope, with a red face. That was heavy, he says. It always was, says the grandmother, only it used to be her who pulled. When there's a power cut everybody walks down through the steep lanes, quite cheerfully, and meets the ones on the way up. They've got names for each landing. Nobody can remember who gave them.</p>
-                <p>On the way: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for some, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for all, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> at a change of feed. Dairy cattle feed supplements travel in the cabin. When does yours leave?</p>
+                <h2>Feeding Dairy Cows in Heat and Drought</h2>
+                <p>Dry cows are often sent to the poorest pasture because they give no milk. Three weeks later they are expected to eat a full concentrate ration. A dairy cattle feed supplements manufacturer in Salvador's market should point to this break in feeding. Bringing cows in earlier, on a small amount of the later diet, lets the rumen adapt before production begins.</p>
+                <p>Forage cactus is a valuable reserve in the interior. It contains a lot of water and energy, but little fibre and protein, and cows fed too much of it may get loose dung and lose condition. Hay, bagasse or silage should be part of the mix, with a protein source calculated by an adviser.</p>
+                <p>Urea is sometimes used with cactus or cane. Mistakes can be fatal, so it needs exact weighing, even mixing and slow adaptation under professional guidance. Keep it locked away from animals and children. Hungry cows must never find a pile of poorly mixed feed or drink water in which urea has dissolved.</p>
+                <p>Heat stress is present on the coast for most of the year. Cows need shade, plenty of clean water and air movement at milking, with the main feed offered in the cooler hours. Minerals for hot weather should be calculated from the whole diet. Cows that pant with an open mouth need cooling immediately.</p>
+                <p>Protected fat is intended for cows whose milk exceeds what they can eat. A low-yielding cow gains little from it. Better pasture management, stored forage or tick control will usually pay more. Before an order, the importer must check the source of fats and other ingredients against Brazilian rules for ruminant feed.</p>
+                <p>Teat dipping, dry bedding and correct milking machines protect the udder. Our udder supplement does not cure mastitis. Swelling, clots or fever require a veterinarian, as do foul discharge and repeated failure to conceive. Keep these cases out of any product comparison, because treatment would hide the real effect.</p>
+                <p>For support on calving day see <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, for the daily ration <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and for rumen products <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be assigned to a group, with a measured dose and a review after a few weeks.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to crossbred and family dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -218,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Salvador</h2>
-                <p>What happens three weeks before calving? If there's a silence a dairy cattle feed supplements supplier in Salvador knows where to begin. Litres, breed, feed, head after that.</p>
-                <p>Co-ops with a milk lorry can bring things along on the way back. Dairy cattle feed supplements travel cheaply like that.</p>
-                <p>Shade for the sacks, no tin shed.</p>
-                <p>On other floors:</p>
+                <p>Milk per cow, calving months, forage type and herd size give us a good start. A dairy cattle feed supplements supplier in Salvador can then separate dry-cow, fresh-cow and general items.</p>
+                <p>Milk cooperatives can arrange technical meetings before a product is sold. Dairy cattle feed supplements are used more accurately when members see the dose weighed out.</p>
+                <p>Keep powders off damp floors and replace broken lids.</p>
+                <p>Items for milking and dry cows:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
@@ -230,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops could run <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a cabin of their own</a>.</p>
+                <p>Dairy cooperatives may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a cooperative label</a>.</p>
             </div>
         </div>
     </section>
@@ -241,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Salvador</h2>
-                <p>Registration, fat source, Portuguese label: importer, ministry. If you need a dairy cattle feed supplements exporter in Salvador, start the papers before you start the calculations.</p>
-                <p>Ding: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Up or down? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask the importer about ruminant feed restrictions at the very beginning. When you need a dairy cattle feed supplements exporter in Salvador, we can provide the origin and level of listed ingredients.</p>
+                <p>Read how goods are prepared under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss the coming calving months, <a href="../contact-us.php" title="Contact Us">contact Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -259,11 +258,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When should she come off the poor pasture?</span>
+                        <span>When should dry cows leave poor pasture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About three weeks before calving, on to feed like the later one, in smaller amounts.</p>
+                        <p>About three weeks before calving. Give them feed like the later ration, in smaller amounts and with enough fibre.</p>
                     </div>
                 </div>
 
@@ -273,27 +272,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only as a part, with fibre, protein and minerals. Alone it causes scours and weight loss.</p>
+                        <p>Only as part of the diet, with fibre, protein and minerals. Alone it can cause loose dung and weight loss.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is fat worth it at eight litres?</span>
+                        <span>Is protected fat worthwhile at eight litres?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A dairy cattle feed supplements supplier in Salvador should tell you to look at fodder and ticks.</p>
+                        <p>Usually not. A dairy cattle feed supplements supplier in Salvador should direct you to forage, shade and tick control first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply co-ops?</span>
+                        <span>Do you supply cooperatives?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through an importer. Contact us as a dairy cattle feed supplements exporter in Salvador with numbers and litres.</p>
+                        <p>Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Salvador with cow numbers and average milk.</p>
                     </div>
                 </div>
             </div>
@@ -308,10 +307,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When should she come off the poor pasture?",
+      "name": "When should dry cows leave poor pasture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About three weeks before calving, on to feed like the later one, in smaller amounts."
+        "text": "About three weeks before calving. Give them feed like the later ration, in smaller amounts and with enough fibre."
       }
     },
     {
@@ -319,23 +318,23 @@
       "name": "Can cows live on cactus?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only as a part, with fibre, protein and minerals. Alone it causes scours and weight loss."
+        "text": "Only as part of the diet, with fibre, protein and minerals. Alone it can cause loose dung and weight loss."
       }
     },
     {
       "@type": "Question",
-      "name": "Is fat worth it at eight litres?",
+      "name": "Is protected fat worthwhile at eight litres?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A dairy cattle feed supplements supplier in Salvador should tell you to look at fodder and ticks."
+        "text": "Usually not. A dairy cattle feed supplements supplier in Salvador should direct you to forage, shade and tick control first."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply co-ops?",
+      "name": "Do you supply cooperatives?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through an importer. Contact us as a dairy cattle feed supplements exporter in Salvador with numbers and litres."
+        "text": "Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Salvador with cow numbers and average milk."
       }
     }
   ]

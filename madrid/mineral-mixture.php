@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Madrid | Varah Healthcare";
-  $description = "Mineral mixture from India for Madrid importers, mills, dairy, beef, goat and sheep farms and co-operatives from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture from India for Madrid mills, co-operatives, cattle, sheep and goat farms. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Madrid,Mineral Mixture supplier in Madrid,Mineral Mixture exporter in Madrid,Third party manufacturing of mineral mixture in Madrid,Private label mineral mixture in Madrid";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Madrid</h1>
-                    <p class="vpro-product-subtitle">A Hundred and Fifty Flowers for One Gram of Saffron, Picked Before Sunrise</p>
+                    <p class="vpro-product-subtitle">Measured Mineral Support for Dehesa, Stubble, Lucerne and Silage Diets</p>
 
                     <div class="vpro-product-features">
-                        <p>At the end of October the fields on the high plain are purple for a week. Women bend down in the cold, pick blossom after blossom, and then sit round a table and pull out three red threads from each. By evening there's a mountain of petals on the floor, and in the saucer a little pinch. For mills, dairy, beef, goat and sheep farms, co-operatives and importers that need a mineral mixture manufacturer in Madrid, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Trace elements are needed in small amounts, and more is not always better. A correct dose begins with the forage, concentrate and number of animals. For mills, dairy, beef, goat and sheep farms, co-operatives and importers that need a mineral mixture manufacturer in Madrid, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For straw, stubble, dehesa, alfalfa and silage</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Weigh it like saffron</li>
+                            <li><i class="fas fa-check"></i> Dose based on ration and species</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Round the Table</h2>
-                    <p class="vpro-science-desc">Do not sneeze.</p>
+                    <h2 class="vpro-science-title">Mineral Patterns in Spanish Feeds</h2>
+                    <p class="vpro-science-desc">Analysis should confirm each one.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Petals</h3>
-                                <p>Bulk feed. A whole mountain.</p>
+                                <h3>Straw and Stubble</h3>
+                                <p>Low feed value often includes little phosphorus and few vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Threads</h3>
-                                <p>Trace elements, in milligrams.</p>
+                                <h3>Lucerne</h3>
+                                <p>Calcium may already be plentiful, so more can unbalance the diet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Scales</h3>
-                                <p>So fine that a breath counts.</p>
+                                <h3>Oak Pasture</h3>
+                                <p>Acid soils can bring gaps in phosphorus or certain trace elements.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pick,<br>Pull, Weigh</h2>
+      <h2>Sample,<br>Calculate, Weigh</h2>
       <p>
-        Before the sun.
+        Use real daily quantities.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pick</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          Sample your own forages.
+          Collect forage from several places and label it clearly.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pull</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Find what is missing in them.
+          Add concentrate, lick, forage and drinking water minerals.
         </p>
       </div>
 
@@ -192,7 +192,7 @@
         </div>
         <h3>Step 3: Weigh</h3>
         <p>
-          Give exactly that much.
+          Measure one day's product for the whole group.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Too Much Saffron Makes It Bitter</h2>
-                <p>No cook throws saffron in by the handful, and not only because of the price. Too much, and the rice tastes of medicine. A mineral mixture manufacturer in Madrid's market has the same to say about zinc, copper and selenium. The threads are in the saucer, and there's a law about how many may go in the pan.</p>
-                <p>In the Union maximum amounts apply for trace elements in the whole ration. Ours contains 9000 mg zinc per kilogram, so your nutritionist has to do the sum with the concentrate and any lick. If it doesn't work out, then it's the wrong product.</p>
-                <p>The rest: 25.5% calcium, 12.75% phosphorus, vitamins and lactobacillus, whose strain the importer checks for authorisation. General guide per day: 40 to 50 grams for adult cattle, 20 to 25 for calves, sheep and goats, provided the local label confirms it.</p>
-                <p>What's missing? On straw and dry stubble it's nearly everything, phosphorus first. Under holm oaks on acid sand phosphorus, copper, selenium. With a lot of alfalfa there's calcium to spare. Four regions, four saucers.</p>
-                <p>Dairy ewes are sensitive to copper just like all the others.</p>
-                <p>Pull threads. On the kitchen table's a heap of hay, one of straw, one of concentrate, and everybody sits round it with rolled-up sleeves. In front of each is a saucer. Now you call out the flowers, that is, the analysis: hay, one kilo, zinc, twenty-three milligrams. One of you puts twenty-three grains of salt in his saucer. Straw, eight. That's hardly worth bending down for. Concentrate, a hundred and twenty! The salt cellar's tipped up. When a whole day's ration's been called out, you push the saucers together and look with a magnifying glass. So much is there, so much she needs, and so much is allowed, that's a line drawn on the plate with a felt pen. There's a gap as wide as a fingernail. Aunt Consuelo takes a teaspoon of the mixture and wants to put it in. Wait! Reckon up first. Half a teaspoon, and it's full. The other half would go over the line, and that's not thrown in on the off chance. Everyone's breathing very carefully by now. That's what it feels like, handling small amounts. Then the window blows open, and the lot's gone. Good, so you know as well why there's a lid on the tub. The women on the plain have yellow fingertips until Christmas. They say you can recognise the real thing by the fact that it takes its time to colour. The other sort's red at once.</p>
-                <p>For milk there's <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for flocks and sucklers <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture's weighed and not scattered. How wide's your gap?</p>
+                <h2>Accurate Mineral Use in Spanish Herds and Flocks</h2>
+                <p>A product can be sound and still be wrong for a particular ration. A mineral mixture manufacturer in Madrid's market should be willing to say so. Lucerne may already supply generous calcium, while straw may leave several gaps. Compound feed changes the calculation again. The formula should be compared with all of these sources before the first bag is opened. Ask the mill for the declared mineral levels and use the forage results from the present season, not from an earlier harvest.</p>
+                <p>The main values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. As general guidance, an adult cow or bull is given 40 to 50 grams a day. The usual guide for calves, sheep and goats is 20 to 25 grams. The importer and nutritionist must confirm use in Spain.</p>
+                <p>Here is a simple example. Sheep given 20 grams receive 5.1 grams of calcium, about 2.6 grams of phosphorus and 180 mg of zinc from the mixture. The zinc figure must be added to the rest of the diet and compared with Union limits. If the calculation leaves no room, a different formula is needed.</p>
+                <p>Dry stubble and straw lack more than minerals. Protein and digestible energy often limit performance, so ewes may stay thin even when phosphorus is corrected. Improve the diet for late pregnancy and milk. Put covered troughs in several places, because dominant animals can prevent others from getting their share. Watch the group while it eats and move any animal that is regularly pushed away.</p>
+                <p>Dairy ewes, meat sheep and lambs all need protection from excess copper. Read cattle feed labels carefully when several species share a store. Our mixture is made for ruminants and should not be given to poultry. Close-up dairy cows may require a mineral with a different calcium level, as planned by a nutritionist.</p>
+                <p>Mix the daily amount with a little moist feed when powder might be blown away or sorted. Use a calibrated scoop and check it with a scale. If the group leaves product behind, look at trough space, taste and other minerals. Do not raise the amount simply because some animals have eaten too little. Write the batch number and opening date in the feed record at the same time.</p>
+                <p>For related needs, compare <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture gives useful support when the shortage is known and the daily amount has been weighed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, stubble, dehesa and alfalfa diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Madrid</h2>
-                <p>Forage analysis and concentrate label come first, after that species, numbers and region: a mineral mixture supplier in Madrid can then say yes or no.</p>
-                <p>Mills need the exact zinc source and the additive codes. Mineral mixture can be reformulated for larger volumes, if the operator clears it.</p>
-                <p>In the dehesa it needs a covered trough that a bull can't tip over.</p>
-                <p>In other saucers:</p>
+                <p>Send the feed labels, forage results, species and head count. A mineral mixture supplier in Madrid can then check whether the standard formula deserves further review.</p>
+                <p>Mills may request a different calcium to phosphorus ratio or zinc level. Mineral mixture can be reformulated for suitable volumes after the operator has approved the change.</p>
+                <p>Ask for a certificate from an actual batch, not only a brochure.</p>
+                <p>Compare mineral needs with:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef cattle.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-operatives could have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral of their own</a> for each region.</p>
+                <p>Feed mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Madrid</h2>
-                <p>Zinc source, totals, strain, species, Spanish text: until the operator has weighed that, the lid stays on. If you need a mineral mixture exporter in Madrid, ask for the certificate of a real batch.</p>
-                <p>The road over the plain leads to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who left the window open? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks trace element sources, total levels, the lactobacillus strain and the Spanish directions. If you need a mineral mixture exporter in Madrid, attach any national questions to your first request.</p>
+                <p>Shipping and approval work is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Need help reading our analysis? <a href="../contact-us.php" title="Contact Us">Ask for the data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,33 +274,33 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>To protect soil, water and animals. It applies to the complete ration and not to one product alone.</p>
+                        <p>It protects animals and the environment. The limit applies to the complete ration, not to one product alone.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do sheep on stubble lack most?</span>
+                        <span>What do sheep on stubble often lack?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually protein and phosphorus, then trace elements. Have straw and stubble analysed once.</p>
+                        <p>Protein and phosphorus are common concerns, along with some trace elements. A feed analysis should confirm this.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give half the general amount?</span>
+                        <span>Can less than the general amount be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If your calculation shows that. A mineral mixture supplier in Madrid should prefer it to a full scoop on suspicion.</p>
+                        <p>Yes, when the ration calculation supports it. A mineral mixture supplier in Madrid should respect the nutritionist's figure.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Will you send a sample certificate?</span>
+                        <span>Can you send a sample batch certificate?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -322,28 +322,28 @@
       "name": "Why is there a limit for zinc?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "To protect soil, water and animals. It applies to the complete ration and not to one product alone."
+        "text": "It protects animals and the environment. The limit applies to the complete ration, not to one product alone."
       }
     },
     {
       "@type": "Question",
-      "name": "What do sheep on stubble lack most?",
+      "name": "What do sheep on stubble often lack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually protein and phosphorus, then trace elements. Have straw and stubble analysed once."
+        "text": "Protein and phosphorus are common concerns, along with some trace elements. A feed analysis should confirm this."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give half the general amount?",
+      "name": "Can less than the general amount be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If your calculation shows that. A mineral mixture supplier in Madrid should prefer it to a full scoop on suspicion."
+        "text": "Yes, when the ration calculation supports it. A mineral mixture supplier in Madrid should respect the nutritionist's figure."
       }
     },
     {
       "@type": "Question",
-      "name": "Will you send a sample certificate?",
+      "name": "Can you send a sample batch certificate?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes, from a produced batch. Contact us as a mineral mixture exporter in Madrid and name the pack size."

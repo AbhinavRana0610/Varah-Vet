@@ -1,5 +1,5 @@
-<?php $page_title = "Livestock Feed Supplement in Saint John’s | Varah";
-  $description = "Livestock feed supplement supplier in Saint John’s: Varah Healthcare, India, offers rumen, bloat and stress items for goat, sheep and cattle keepers.";
+<?php $page_title = "Livestock Feed Supplement Supplier in Saint John’s | Varah";
+  $description = "Livestock feed supplement range for Saint John’s co-ops, shops and importers from Varah Healthcare, India: rumen, bloat, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Saint John’s,Livestock Feed Supplements supplier in Saint John’s,Livestock Feed Supplements exporter in Saint John’s,Third party manufacturing of livestock feed supplements in Saint John’s,Private label livestock feed supplements in Saint John’s";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Saint John’s</h1>
-                    <p class="vpro-product-subtitle">The Goats Had Eaten the Whole Rock Bare, So They Were Fetched Off It by Helicopter, With Blindfolds On and Their Horns Padded</p>
+                    <p class="vpro-product-subtitle">Support for Goats, Sheep and Cattle on Dry Pasture and Browse</p>
 
                     <div class="vpro-product-features">
-                        <p>For three hundred years they'd been living out there on their own. No tree left, no bush, just stones and ribs. Then people came, caught them with a great deal of patience, put them in slings, and they hovered across the sea to the big island, legs dangling. A year later the rock was green, from top to bottom. The seeds had only been waiting. For goat, sheep and cattle keepers, shops, vets and importers that need a livestock feed supplement manufacturer in Saint John’s, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Livestock on Antigua and Barbuda often feeds on thorn bush, dry grass and whatever grows after rain. Rumen products can help during feed changes, but stocking rate and stored forage decide the basic diet. For goat, sheep and cattle keepers, vets, co-ops and importers that need a livestock feed supplement manufacturer in Saint John’s, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For goats, sheep, cattle and calves on dry land</li>
-                            <li><i class="fas fa-check"></i> For thorn bush, dry grass, hay, molasses and bought feed</li>
-                            <li><i class="fas fa-check"></i> For droughts, first rain, moving and storm weeks</li>
-                            <li><i class="fas fa-check"></i> Not too many on one rock</li>
+                            <li><i class="fas fa-check"></i> For browse, dry grass, hay, molasses and bought feed</li>
+                            <li><i class="fas fa-check"></i> For drought, first rains, transport and storm weeks</li>
+                            <li><i class="fas fa-check"></i> Species and dose stated on each label</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Bare Rock</h2>
-                    <p class="vpro-science-desc">Who's next?</p>
+                    <h2 class="vpro-science-title">Pasture and Herd Balance</h2>
+                    <p class="vpro-science-desc">Take these decisions before feed becomes short.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Stones</h3>
-                                <p>Land with too many mouths on it.</p>
+                                <h3>Numbers</h3>
+                                <p>Keep only as many animals as the dry months can support.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Sling</h3>
-                                <p>A move. Calm, padded, in the cool.</p>
+                                <h3>Rest</h3>
+                                <p>Leave part of the land empty so that plants can recover.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Seeds</h3>
-                                <p>What comes back if you let it rest.</p>
+                                <h3>Reserve</h3>
+                                <p>Cut and dry surplus growth during the wet season.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Count,<br>Move, Rest</h2>
+      <h2>When Rain Brings<br>Fresh Grass</h2>
       <p>
-        With a great deal of patience.
+        Protect hungry animals from a sudden change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Count</h3>
+        <h3>Step 1: Fill</h3>
         <p>
-          Match numbers to feed and water.
+          Offer hay or browse before opening the green area.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Move</h3>
+        <h3>Step 2: Limit</h3>
         <p>
-          Change place and feed gently.
+          Allow short grazing periods during the first days.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Rest</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Leave each patch time to grow.
+          Look for bloat, loose dung and animals that stand apart.
         </p>
       </div>
     </div>
@@ -198,16 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Can Your Rock Carry?</h2>
-                <p>No supplement makes anything grow on stones. A livestock feed supplement manufacturer in Saint John’s market has to say: count first. In February, when it's still possible to sell, not in May, when everybody's selling. Fewer and full beats many and thin.</p>
-                <p>Then rest: three patches, rope or fence, one of them's always empty. In the wet months cut something and keep it. Thorn bush leaves, legume trees, that's protein in the drought.</p>
-                <p>The dangerous moment's the first rain. They've been empty, and all of a sudden there's soft green: scours, bloat, enterotoxaemia. Hay in the belly beforehand, vaccine, short hours.</p>
-                <p>If one's taken from bare land and put in front of a full trough, that's just as dangerous. Water, hay, then slowly more. For that change yeast or herbs may help for the label's days. Mild bloat: the 100 ml bottle, on advice. Gasping: get help straight away.</p>
-                <p>Molasses: a little, with protein, never free from the drum.</p>
-                <p>Moving: in the morning, in the shade, no legs tied, water on arrival.</p>
-                <p>Copper: sheep, look it up.</p>
-                <p>Fetch them. On the garage roof there are nine people with horns made of cardboard, and nothing else up there but gravel and one dandelion. That was one dandelion. The uncle's on the ladder in a pilot's cap, and he's got a sling, that's the hammock. First goat, that's the aunt. Eyes covered, tea cosies on her horns, and she's floating down, singing. Down below the table's been laid. Everything there is! calls the uncle, and pushes her chin into the bowl. Stop! says the vet, she's had gravel for three years. Water, a sip. Hay, a handful. Tomorrow two. Into the third one the girl's crumbling something from a paper, for a week, for the stomach that's forgotten how it goes. The nephew's floating down upside down, he likes that. By evening they're all at the bottom, chewing, slowly, and the roof's empty. Who's going back up? asks the uncle. Nobody. Nobody? Till when? The grandmother's gone up the ladder by herself. She's kneeling there. She's looking at something between two stones. Come up here, she says, but take off your shoes. It's no bigger than a comma. Scientists counted lizards, one kind of them lives only there, black ones, there'd been a few dozen. They counted again later. They thought at first they'd made a mistake. They hadn't fed them, and hadn't brought any. They'd only taken something away.</p>
-                <p>For the few on good land: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Cow: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's for the week after the flight. How many are on your roof?</p>
+                <h2>Feeding Ruminants Through Drought and Rain</h2>
+                <p>Overgrazed land gives less each year, and no bag can reverse that. A livestock feed supplement manufacturer in Saint John’s market should be honest about it. Decide in February which animals can be fed until the rains, while there is still time to sell the others in fair condition. Resting small areas in turn protects roots and soil.</p>
+                <p>Leaves from browse plants and legume trees provide protein that dry grass lacks. Not every tree is safe in large amounts, so ask the livestock office which local species are suitable. Mix leaves with grass or hay. Yeast and herbal products can support digestion for a time, but microbes still need nitrogen and fibre.</p>
+                <p>The first good rain is a risky moment. Hungry animals gorge on soft growth and may develop bloat, scours or enterotoxaemia. Feed dry forage first and lengthen grazing slowly. Vaccination against clostridial disease should be discussed with the veterinarian before the season changes.</p>
+                <p>Starved animals need equal care when bought feed arrives. Give water, hay and small meals, then increase the ration over two to three weeks. A full bucket of grain or free access to molasses can kill an unadapted animal. Keep them in groups of similar size so that all get their share.</p>
+                <p>The 100 ml bloat product is reserved for mild cases, as the label and vet advise. A tight left side with heavy breathing is an emergency. Do not spend time looking for a home remedy. Phone the vet or livestock service and keep the animal on its feet if possible.</p>
+                <p>Transport animals in the cool hours, give them enough space and never leave them in a closed vehicle. Offer water on arrival and keep new stock apart while checking for ticks and disease. A stress product may be used if the species is on the label. Sheep must not receive a cattle product before the copper level is checked.</p>
+                <p>For daily minerals see <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for recovery <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for milking cows <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is suitable for a limited feed change, not as a cover for a shortage of forage or water.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for goats, sheep and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -225,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Saint John’s</h2>
-                <p>How many head, how much land, how much is in the haystack? With that a livestock feed supplement supplier in Saint John’s can say if you need one at all.</p>
-                <p>Shops could have the small bottle in stock before the first rain. A livestock feed supplement in single packs is easier to sell than one in drums.</p>
-                <p>Yeast in the cool, or don't stock it.</p>
-                <p>On the green side:</p>
+                <p>Send the number of goats, sheep or cattle, their usual feed and the reason for your enquiry. A livestock feed supplement supplier in Saint John’s can then say which item is worth considering.</p>
+                <p>Shops serve many keepers who measure by hand. The livestock feed supplement pack should include a grams-per-animal table and, if possible, a small measure.</p>
+                <p>Keep yeast products cool, dry and tightly closed.</p>
+                <p>Compare items for grazing animals:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily goat, sheep and cattle minerals.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Co-ops might fly in <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>A co-op can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a goat and sheep line with its logo</a>.</p>
             </div>
         </div>
     </section>
@@ -248,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Saint John’s</h2>
-                <p>Herbs, yeast, permits, wording: importer. If you need a livestock feed supplement exporter in Saint John’s, have the goods here before the wet season.</p>
-                <p>In the sling: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Any dandelions? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Plant ingredients, enzymes and yeast should be listed one by one in the permit request. If you need a livestock feed supplement exporter in Saint John’s, we will provide these names for the importer.</p>
+                <p>Packing for the sea journey is described in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export section</a>.</p>
+                <p>Before the next dry season, <a href="../contact-us.php" title="Contact Us">talk to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -266,31 +264,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How many goats can an acre carry here?</span>
+                        <span>How many goats can one acre carry?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It varies greatly with rain. Ask the livestock office, and go by the dry months, not the green ones.</p>
+                        <p>It varies greatly with rain and plants. Ask the livestock office and plan by the dry months, not the green ones.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I feed very thin animals up?</span>
+                        <span>How should very thin animals be fed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Water, hay, small amounts, more over two to three weeks. A vet should check for worms.</p>
+                        <p>Give water, hay and small meals, then more over two to three weeks. A vet should check them for worms and disease.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can they lick molasses freely?</span>
+                        <span>Can animals lick molasses freely?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A livestock feed supplement supplier in Saint John’s should warn of poisoning and acidosis from too much.</p>
+                        <p>No. A livestock feed supplement supplier in Saint John’s should warn that too much can cause acidosis and poisoning.</p>
                     </div>
                 </div>
 
@@ -300,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, by dose and days. Contact us as a livestock feed supplement exporter in Saint John’s through your shop.</p>
+                        <p>Tell us their weight and the planned days. Contact us as a livestock feed supplement exporter in Saint John’s through your shop or importer.</p>
                     </div>
                 </div>
             </div>
@@ -315,26 +313,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How many goats can an acre carry here?",
+      "name": "How many goats can one acre carry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It varies greatly with rain. Ask the livestock office, and go by the dry months, not the green ones."
+        "text": "It varies greatly with rain and plants. Ask the livestock office and plan by the dry months, not the green ones."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I feed very thin animals up?",
+      "name": "How should very thin animals be fed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Water, hay, small amounts, more over two to three weeks. A vet should check for worms."
+        "text": "Give water, hay and small meals, then more over two to three weeks. A vet should check them for worms and disease."
       }
     },
     {
       "@type": "Question",
-      "name": "Can they lick molasses freely?",
+      "name": "Can animals lick molasses freely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A livestock feed supplement supplier in Saint John’s should warn of poisoning and acidosis from too much."
+        "text": "No. A livestock feed supplement supplier in Saint John’s should warn that too much can cause acidosis and poisoning."
       }
     },
     {
@@ -342,7 +340,7 @@
       "name": "Do you have a pack for ten goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, by dose and days. Contact us as a livestock feed supplement exporter in Saint John’s through your shop."
+        "text": "Tell us their weight and the planned days. Contact us as a livestock feed supplement exporter in Saint John’s through your shop or importer."
       }
     }
   ]

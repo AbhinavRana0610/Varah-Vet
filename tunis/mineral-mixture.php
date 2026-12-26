@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Tunis | Varah Healthcare";
-  $description = "Mineral mixture from India for Tunis dairy, beef, sheep and goat farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Tunis dairy, beef, sheep and goat farms, co-ops and importers. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Tunis,Mineral Mixture supplier in Tunis,Mineral Mixture exporter in Tunis,Third party manufacturing of mineral mixture in Tunis,Private label mineral mixture in Tunis";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Tunis</h1>
-                    <p class="vpro-product-subtitle">On Every Table There's a Little Dish of Red Paste Made From Dried Peppers, Garlic, Caraway and Salt, With Olive Oil on Top, and Without It Even a King Would Say: Is That All?</p>
+                    <p class="vpro-product-subtitle">Daily Mineral Support for Oat Hay, Straw, Olive Cake and Stubble Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>In autumn strings of peppers hang from the house walls, whole façades of them. Soak, take the seeds out, pound, and grandmother's got gloves on and nobody's allowed to rub their eyes. A jar lasts the winter. A knife tip in the soup, a smear on the bread. A spoonful, and a visitor's running round the block. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Tunis, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>A ration of straw, bran and olive cake can look generous while still lacking several minerals. Green fodder changes that balance again when winter rain is good. For dairy, beef, sheep and goat farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Tunis, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For straw, oat hay, olive cake, bran, stubble and green fodder</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A knife tip, every day</li>
+                            <li><i class="fas fa-check"></i> A measured daily amount for each animal group</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Kitchen With Gloves On</h2>
-                    <p class="vpro-science-desc">Don't rub your eyes!</p>
+                    <h2 class="vpro-science-title">What Common Tunisian Feeds Supply</h2>
+                    <p class="vpro-science-desc">Mineral levels vary, so testing gives the best answer.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Peppers</h3>
-                                <p>Calcium and phosphorus. The body of it.</p>
+                                <h3>Straw and Stubble</h3>
+                                <p>Usually low in phosphorus, trace elements and vitamin A.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Garlic and Caraway</h3>
-                                <p>Zinc, copper, vitamins. Little, but strong.</p>
+                                <h3>Bran</h3>
+                                <p>Contains much phosphorus and little calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Oil on Top</h3>
-                                <p>A shut lid. It keeps the damp out.</p>
+                                <h3>Green Fodder</h3>
+                                <p>Often supplies more calcium and potassium than dry cereal feeds.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pound,<br>Measure, Stir In</h2>
+      <h2>Calculate, Mix<br>and Repeat</h2>
       <p>
-        Is that all?
+        Small daily portions are safer than one large serving.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pound</h3>
+        <h3>Step 1: Calculate</h3>
         <p>
-          A finely mixed product, the same in each spoon.
+          Total the minerals already supplied by forage, concentrate, premix and salt.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Weigh the daily amount, then mark a scoop.
+          Distribute the weighed amount evenly through a moist feed.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stir In</h3>
+        <h3>Step 3: Repeat</h3>
         <p>
-          Fold it into moist feed, never in heaps.
+          Give it daily and check total use at the end of each week.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>A Knife Tip, or a Spoonful?</h2>
-                <p>Straw, olive cake and bran fill you up and taste of nothing. A mineral mixture manufacturer in Tunis's market puts the small dish beside them. In dry stalks there's hardly any phosphorus, zinc, copper, or vitamin A. In olive cake there's nearly none of anything. Bran's got phosphorus and no calcium. Green fodder's got calcium and potassium. So taste first, that's to say test, and then you know which dish.</p>
-                <p>Ours: 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. As a general guide 40 to 50 grams daily for adult cattle, 20 to 25 for calves, goats and sheep. That's a knife tip. Three times as much isn't three times as good, it's a visitor running round the block, and with sheep and copper it's worse.</p>
-                <p>Salt alongside, separately. In drought years carry on, that's when it's needed most.</p>
-                <p>Give it in damp bran or cake, mixed until you can't see it any more. A string of small rations, not one festive one on Fridays.</p>
-                <p>Dry cows shortly before calving: a dish of their own. Horses, camels, hens: no.</p>
-                <p>The importer looks at the culture, phosphate source, heavy metals, label.</p>
-                <p>Is that all? On the table there's straw, steaming. The cow, that's the nephew in a brown jumper, is pushing it from left to right. The uncle comes with the jar. He's got a soup spoon. One, two, three, eleven! It's as red as a fire engine. The nephew takes a mouthful. Then he's off, once round the block, twice, he's got his head in the rain barrel. The grandmother takes the spoon away and gives the uncle a knife. The tip. No, the TIP. The vet's reading what's in the straw: none of this, none of that, there's enough of that one in the bran. So a tip of this dish, stir it in till it's gone. The girl's made a scratch on a small scoop in case someone's lost the knife. The nephew comes back, he's dripping, he sniffs, suspicious. He's tasting. Oh! For the sheep there's another jar, right at the other end, with a white lid. A student had gone abroad, his mother had packed him a jar in his suitcase, wrapped up in three jumpers. It lasted till March. Then he scraped, he rinsed it out with oil, he drank that. He rang her up and said everything was fine. She listened. What have you eaten today? she asked. Potatoes, he said. The parcel was there by Thursday.</p>
-                <p>First green: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's a knife tip, every day. How big's your spoon?</p>
+                <h2>Building a Balanced Ruminant Ration</h2>
+                <p>Olive cake provides fibre and some fat, but only modest mineral value. A mineral mixture manufacturer in Tunis's market should look at the complete daily ration, including bran, straw, hay and concentrate. Bran raises phosphorus, while legumes and green fodder may raise calcium. The best mineral choice depends on the combination and not on one feed viewed alone.</p>
+                <p>Our mixture shows 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with added vitamins and lactobacillus. General daily guidance is 40 to 50 grams for adult cattle and 20 to 25 grams for calves, sheep and goats. If a premix or fortified concentrate is present, reduce duplication before setting the amount.</p>
+                <p>Doubling the portion does not double the benefit. Excess minerals can interfere with one another and may be harmful over time. Sheep need special care with copper because the gap between enough and too much is small. Read the batch figure and count the copper already supplied by other feeds, licks and by-products.</p>
+                <p>Mix the product evenly into slightly damp bran or another palatable feed. Provide enough trough space so that strong animals do not take most of it. A weekly calculation is useful. If ten cows should eat about 3 to 3.5 kg in seven days, a much lower use shows that portions are missing.</p>
+                <p>Dry years often require more attention, since stored straw and stubble contain little phosphorus or vitamin A. Animals still need sufficient energy and protein before minerals can support production. Ask for a forage test, compare body condition and avoid buying a mineral as the only response to hunger.</p>
+                <p>Dry cows close to calving should have a separate mineral plan. Calcium-rich mixtures may be unsuitable in the final weeks, even if they were useful during lactation. Fattening lambs on grain also need individual advice, because extra phosphorus can increase the risk of urinary stones. Do not feed this ruminant product to hens.</p>
+                <p>For by-product feeding see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for recovery <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for dairy herds <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Mineral mixture works through regular, measured use as part of a ration that has already been calculated.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, hay, olive cake, bran and green fodder</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Tunis</h2>
-                <p>What's on the plate, straw, cake, bran, green? A mineral mixture supplier in Tunis tastes it before opening the jar. Species, head, months.</p>
-                <p>Milk centres could sell it by the month and put a scoop in. Mineral mixture then doesn't get given by the shovel on feast days.</p>
-                <p>Dry, lid on, cool.</p>
-                <p>On the same table:</p>
+                <p>Prepare a daily feed list for cows, calves, ewes or lambs and state any premix. A mineral mixture supplier in Tunis can calculate the nutrients shown by the label and discuss a suitable quantity.</p>
+                <p>Feed mills and farm shops use the same information in different ways. Mineral mixture for mills needs an inclusion rate, while a farm pack should give grams per head and a level-scoop guide.</p>
+                <p>Keep different animal formulas on separate pallets.</p>
+                <p>Related choices for ruminant farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might pound <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a jar of their own</a>.</p>
+                <p>Co-ops may plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral adapted to regional feeds</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Tunis</h2>
-                <p>Steady demand, long shelf life: a good first item for a new importer. If you need a mineral mixture exporter in Tunis, we'll split pallets into one, five and twenty kilos as you need.</p>
-                <p>Wrapped in three jumpers: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Is that all? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Request phosphate source, copper, heavy metal and culture data before the importer begins approval. If you need a mineral mixture exporter in Tunis, include a sample of the desired label format with the technical questions.</p>
+                <p>The complete procedure is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To check your present mineral balance, <a href="../contact-us.php" title="Contact Us">send the full ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is double the amount better?</span>
+                        <span>Will a double portion give better results?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It costs money and some elements do harm in excess. Keep to the guide or the ration sum.</p>
+                        <p>No. It can waste money or cause harm. Use the labelled guide or an amount calculated by a nutritionist.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do I give it in dry years too?</span>
+                        <span>Is the mineral useful during drought?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Especially then, along with enough feed. Dry stalks have hardly any phosphorus or vitamin A.</p>
+                        <p>It may be, if animals also receive enough feed and water. Stored straw often contains little phosphorus and vitamin A.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can sheep and cattle share a bag?</span>
+                        <span>Can sheep use the same bag as cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after a copper check. A mineral mixture supplier in Tunis should give you the figure without being asked.</p>
+                        <p>Only when the copper level and dose are suitable. A mineral mixture supplier in Tunis should provide the exact composition before use.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for ten cows a month?</span>
+                        <span>How much do ten adult cows need each month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 12 to 15 kilos by the general guide. Contact us as a mineral mixture exporter in Tunis.</p>
+                        <p>About 12 to 15 kg in thirty days by the general guide. Contact us as a mineral mixture exporter in Tunis for pack choices.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is double the amount better?",
+      "name": "Will a double portion give better results?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It costs money and some elements do harm in excess. Keep to the guide or the ration sum."
+        "text": "No. It can waste money or cause harm. Use the labelled guide or an amount calculated by a nutritionist."
       }
     },
     {
       "@type": "Question",
-      "name": "Do I give it in dry years too?",
+      "name": "Is the mineral useful during drought?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Especially then, along with enough feed. Dry stalks have hardly any phosphorus or vitamin A."
+        "text": "It may be, if animals also receive enough feed and water. Stored straw often contains little phosphorus and vitamin A."
       }
     },
     {
       "@type": "Question",
-      "name": "Can sheep and cattle share a bag?",
+      "name": "Can sheep use the same bag as cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after a copper check. A mineral mixture supplier in Tunis should give you the figure without being asked."
+        "text": "Only when the copper level and dose are suitable. A mineral mixture supplier in Tunis should provide the exact composition before use."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for ten cows a month?",
+      "name": "How much do ten adult cows need each month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 12 to 15 kilos by the general guide. Contact us as a mineral mixture exporter in Tunis."
+        "text": "About 12 to 15 kg in thirty days by the general guide. Contact us as a mineral mixture exporter in Tunis for pack choices."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements in Saint John’s | Varah";
-  $description = "Animal nutrition supplements supplier in Saint John’s: Varah Healthcare, India, offers iron, liver, vitamin and energy items for vets and shops.";
+  $description = "Animal nutrition supplements supplier in Saint John’s: Varah Healthcare, India, offers iron, liver, vitamin and energy items for vets and farm shops.";
   $keyword = "Animal Nutrition Supplements manufacturer in Saint John’s,Animal Nutrition Supplements supplier in Saint John’s,Animal Nutrition Supplements exporter in Saint John’s,Third party manufacturing of animal nutrition supplements in Saint John’s,Private label animal nutrition supplements in Saint John’s";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Saint John’s</h1>
-                    <p class="vpro-product-subtitle">In the Old Dockyard They Pulled the Whole Warship Over on Its Side, Until the Belly Lay Bare, and Scraped</p>
+                    <p class="vpro-product-subtitle">Recovery Support After Worms, Ticks, Drought and Storm Stress</p>
 
                     <div class="vpro-product-features">
-                        <p>Everything out first, cannon, barrels, the captain's bed. Then ropes from the masts to the big iron capstans, men in a circle, pushing. She groans, she leans, further, she's lying there like a cow with a stomach ache. And there it is, green beard, shells as thick as your hand, worms in the planks. Scrape, burn off, new boards, tar. Only then paint. For vets, shops, livestock officers and importers that need an animal nutrition supplements manufacturer in Saint John’s, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Goats, sheep and cattle on the island can lose condition through worms, ticks or a long dry spell. Feed and nutrition help them recover, but the cause must be dealt with first. For vets, livestock advisers, co-ops, shops and importers that need an animal nutrition supplements manufacturer in Saint John’s, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For vets, livestock officers, co-ops and farm shops</li>
+                            <li><i class="fas fa-check"></i> For vets, livestock advisers, co-ops and farm shops</li>
                             <li><i class="fas fa-check"></i> For goats, sheep, cattle and poultry by label</li>
                             <li><i class="fas fa-check"></i> After worms, ticks, drought, storms, kidding or illness</li>
-                            <li><i class="fas fa-check"></i> Belly first, paint last</li>
+                            <li><i class="fas fa-check"></i> For use after examination and treatment</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Capstan</h2>
-                    <p class="vpro-science-desc">Heave!</p>
+                    <h2 class="vpro-science-title">Common Causes of a Thin Goat</h2>
+                    <p class="vpro-science-desc">More than one may be present.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Green Beard</h3>
-                                <p>Parasites. You cannot see them afloat.</p>
+                                <h3>Worms</h3>
+                                <p>Pale eyelids, a swollen jaw and weakness suggest blood loss.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Scraper</h3>
-                                <p>The right treatment, from a vet.</p>
+                                <h3>Poor Diet</h3>
+                                <p>Dry grass alone lacks protein, energy and several vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Paint</h3>
-                                <p>A tonic. It sticks only on clean wood.</p>
+                                <h3>Teeth, Feet or Skin</h3>
+                                <p>Pain and infection keep animals from feeding.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Heel,<br>Scrape, Paint</h2>
+      <h2>Examine, Treat,<br>Rebuild</h2>
       <p>
-        And then right her again.
+        Keep a short record at every stage.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Heel</h3>
+        <h3>Step 1: Examine</h3>
         <p>
-          Look where you normally do not.
+          Check eyelids, jaw, teeth, feet, skin and body condition.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Scrape</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Get rid of what is slowing her.
+          Use medicine only as the vet directs, by actual weight.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Paint</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          Then help the surface to heal.
+          Offer feed, water and a labelled supplement for a set time.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Growing Underneath?</h2>
-                <p>From above she's a fine ship, just a bit slow. An animal nutrition supplements manufacturer in Saint John’s market knows the sentence: she's eating, but she isn't putting on. Tip her over. Eyelids: white? Barber's pole worm, that's the first suspect once the rain's been. Under the tail, between the toes, in the ears: ticks, and with some ticks here come diseases that turn skin into crusts or kill quickly. Call a vet for those.</p>
-                <p>Then the scraper. The right wormer by weight, only for those that need it, so that it goes on working for years. Tick control by plan. Feet.</p>
-                <p>Then you look at the planks: what did the drought take out of her? She's thin, dull, has no reserves. Feed's the wood. After that the paint: iron for proven anaemia, vitamins after months without green, energy, liver on advice. Each for the species and days on the label.</p>
-                <p>Before the storm season have a box ready. After a storm clean water and shelter first.</p>
-                <p>What the importer needs to know is if the item counts as feed or medicine. We don't promise a cure.</p>
-                <p>Heave. The rowing boat's lying on the lawn, with a goat's head drawn on the bow, and the uncle's standing next to it with a tin of paint, red, he's already begun. She's going to be gorgeous! She's slow, says the girl, she was slow all last week. Another coat, then! The grandmother puts a rope round the apple tree. Heave! says the vet. All pull. The boat groans and tips over, and the uncle, who was just doing the top edge, gets the tin over his feet. There's the belly. Oh. Mussels, weeds, something with legs. How long's that been there? Since the rain, says the vet, that's worms, and pulls out her scraper, weighs up, forty kilos. Krrk, krrk. The nephew finds a soft board: that was the summer without hay, new wood goes in there. Two weeks. And now? Now, uncle. He gets a small brush, and only for the seam, iron and vitamins, nine days, there's a line for each on the bow. Heave the other way. Splash. She's gliding off by herself, with him running alongside. The capstans are still standing there, black, and as tall as a man. Yachts worth millions moor next to them now. In the evenings children turn them, five on each bar, for fun. If it's quiet you can hear one of the skippers walk to the rail and check, quickly, that his ropes aren't tied to them.</p>
-                <p>Clean for longer: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are for the seam. When did you last tip her over?</p>
+                <h2>Helping Small Ruminants Regain Condition</h2>
+                <p>An animal that eats but stays thin needs an examination. An animal nutrition supplements manufacturer in Saint John’s market should ask about eyelid colour, dung, feet, teeth and skin before recommending anything. In the wet months, barber's pole worm is a leading suspect. A tonic given while worms are still feeding on blood does not solve the problem.</p>
+                <p>Treating the whole flock again and again makes worm drugs less effective. Advisers often recommend checking eyelids and treating the animals that need it, with the correct dose for goats or sheep. Goats may need a different dose from sheep, so ask the vet. Resting wet paddocks and feeding above the ground also help.</p>
+                <p>The tropical bont tick has been a problem in Antigua. It is linked with severe crusting skin disease and can carry heartwater, which may kill quickly. Sudden fever, nervous signs or spreading crusts call for a veterinarian. Tick control should follow a local plan, and animals with ticks should not be moved to clean areas.</p>
+                <p>Iron may help an animal rebuild blood after confirmed anaemia, when the worms or ticks have been treated. Vitamin support can suit animals that have had no green feed for a long time. Energy products are for short periods of weakness. Each one has its own species, amount and number of days on the label.</p>
+                <p>Protein and rest do more for recovery than several bottles used together. Keep weak animals in shade, near water and away from stronger ones. Offer good hay or leaves and a small amount of balanced feed, increased slowly. Weigh or tape them each week, because progress is hard to judge by eye. Write the figure beside the animal's name or tag number.</p>
+                <p>A farm emergency box should contain clean water containers, gloves, a thermometer, bandages and the numbers of the vet and livestock service. After a storm, look for injuries, check fences and provide clean water. Supplements can wait until animals are calm, dry and eating.</p>
+                <p>Healthy stock can use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> as directed, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> during feed changes and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> in flocks. Animal nutrition supplements are reserved for a known recovery period with a clear finish.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Saint John’s</h2>
-                <p>Eyelids, weight, ticks, last treatment: an animal nutrition supplements supplier in Saint John’s would like to see the belly. Then species and number.</p>
-                <p>With few vets on the island the label's got to be good. Animal nutrition supplements need big letters and a cup with lines.</p>
-                <p>Shade, lid, no glass.</p>
-                <p>Along the quay:</p>
+                <p>Tell us the species and the recovery cases you meet most often. An animal nutrition supplements supplier in Saint John’s can then send data for two or three suitable items.</p>
+                <p>Shops should keep the livestock service number beside the shelf. Animal nutrition supplements are not suitable for unexplained deaths, high fever or animals that cannot stand.</p>
+                <p>Keep liquids cool and do not use them after the expiry date.</p>
+                <p>Products for other needs:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Shops might paint <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a name of their own</a>.</p>
+                <p>Veterinary practices can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own pack design</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Saint John’s</h2>
-                <p>Class, permit, claims, label: these go through the importer. If you need an animal nutrition supplements exporter in Saint John’s, an iron item and a vitamin item are a good pair.</p>
-                <p>Out of the harbour: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Heave? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should ask whether an item is treated as feed or as medicine. If you need an animal nutrition supplements exporter in Saint John’s, we can provide the composition and proposed directions for that decision.</p>
+                <p>What follows is described in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>For product data, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Should I worm all my goats at once?</span>
+                        <span>Should all goats be wormed at once?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Better only those with pale lids or bad condition. Then the wormer will work for longer. Ask your vet.</p>
+                        <p>Often it is better to treat only those that need it, since this slows resistance. Ask your vet for a plan and dose.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What are the crusts on their skin?</span>
+                        <span>What causes crusts on the skin?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Possibly a disease that comes with ticks. Have a vet look, and control the ticks.</p>
+                        <p>A tick-associated skin disease is one possibility, and there are others. Have a vet examine the animal and advise on ticks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When do I give iron?</span>
+                        <span>When should iron be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With proven anaemia, after the worms are treated. An animal nutrition supplements supplier in Saint John’s should ask about that first.</p>
+                        <p>After anaemia is confirmed and worms or ticks are treated. An animal nutrition supplements supplier in Saint John’s should ask about both.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What belongs in the storm box?</span>
+                        <span>What belongs in a farm emergency box?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Water purifier, gloves, wound care, thermometer, phone numbers. Contact us as an animal nutrition supplements exporter in Saint John’s for the feed items.</p>
+                        <p>Gloves, bandages, thermometer, clean containers and phone numbers. Contact us as an animal nutrition supplements exporter in Saint John’s for feed items only.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Should I worm all my goats at once?",
+      "name": "Should all goats be wormed at once?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Better only those with pale lids or bad condition. Then the wormer will work for longer. Ask your vet."
+        "text": "Often it is better to treat only those that need it, since this slows resistance. Ask your vet for a plan and dose."
       }
     },
     {
       "@type": "Question",
-      "name": "What are the crusts on their skin?",
+      "name": "What causes crusts on the skin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Possibly a disease that comes with ticks. Have a vet look, and control the ticks."
+        "text": "A tick-associated skin disease is one possibility, and there are others. Have a vet examine the animal and advise on ticks."
       }
     },
     {
       "@type": "Question",
-      "name": "When do I give iron?",
+      "name": "When should iron be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With proven anaemia, after the worms are treated. An animal nutrition supplements supplier in Saint John’s should ask about that first."
+        "text": "After anaemia is confirmed and worms or ticks are treated. An animal nutrition supplements supplier in Saint John’s should ask about both."
       }
     },
     {
       "@type": "Question",
-      "name": "What belongs in the storm box?",
+      "name": "What belongs in a farm emergency box?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Water purifier, gloves, wound care, thermometer, phone numbers. Contact us as an animal nutrition supplements exporter in Saint John’s for the feed items."
+        "text": "Gloves, bandages, thermometer, clean containers and phone numbers. Contact us as an animal nutrition supplements exporter in Saint John’s for feed items only."
       }
     }
   ]

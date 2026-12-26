@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Tripoli</h1>
-                    <p class="vpro-product-subtitle">The Water in the Tap Fell as Rain When There Were Still Elephants Here, It Lies Deep Under the Desert, and Pipes You Could Drive a Car Through Bring It to the Coast</p>
+                    <p class="vpro-product-subtitle">Calcium Support for At-Risk Cows and for Layers During Libyan Summer Heat</p>
 
                     <div class="vpro-product-features">
-                        <p>They'd been drilling for something else, and they hit water. Thirty thousand years old. So now it flows through the sand for days, and at the other end a woman's rinsing a cup. The question's only ever how quickly you can get it up when everybody turns the tap on at the same time. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Tripoli, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>A dairy cow has a large calcium reserve in her bones, yet she can fall ill when milk production begins suddenly. Good preparation before calving is therefore more important than a quick drench. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Tripoli, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A bucket until the pump's running</li>
+                            <li><i class="fas fa-check"></i> Individual cow selection with your veterinarian</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Tap With an Empty Cup</h2>
-                    <p class="vpro-science-desc">It's on its way.</p>
+                    <h2 class="vpro-science-title">Why Blood Calcium Falls at Calving</h2>
+                    <p class="vpro-science-desc">The body needs time to release its own reserve.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Deep Water</h3>
-                                <p>Bone. Kilos of calcium, locked up below.</p>
+                                <h3>Sudden Demand</h3>
+                                <p>Colostrum and milk draw calcium from the blood within hours.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pump</h3>
-                                <p>Hormones and D3. They need a day to start.</p>
+                                <h3>Slow Response</h3>
+                                <p>Older cows release calcium from bone less quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bucket</h3>
-                                <p>A dose by mouth. For that one day.</p>
+                                <h3>Unsuitable Dry Ration</h3>
+                                <p>Much calcium or potassium before calving can delay the response.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Prime,<br>Bridge, Refill</h2>
+      <h2>Prepare Three Weeks<br>Before Calving</h2>
       <p>
-        Everybody's turning it on.
+        Decisions made late have less effect.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Prime</h3>
+        <h3>Step 1: Separate</h3>
         <p>
-          Get the pump going before calving.
+          Move close-up cows to their own feeding group.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Bridge</h3>
+        <h3>Step 2: Adjust</h3>
         <p>
-          Help the slow ones over the first day.
+          Limit lucerne and review potassium and magnesium with an adviser.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Refill</h3>
+        <h3>Step 3: Plan</h3>
         <p>
-          Give back over months what was drawn.
+          Mark older, fat or previously affected cows for observation.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is Your Pump Running Yet?</h2>
-                <p>A cow's got seven, eight kilos of calcium in her bones and falls over for want of a few grams. A calcium liquid manufacturer in Tripoli's market finds that remarkable every time. It's only that the pump's been asleep, for the dry cow had lucerne, so much calcium that nothing had to be brought up. Then she calves, all the taps are opened, and nothing comes.</p>
-                <p>So let the pump practise. Three weeks before calving no lucerne, but straw and barley in moderation, less potassium, magnesium. Then it's running by the first day.</p>
-                <p>With old cows it starts slowly. The vet lists them. For those a bucket: a dose after calving, standing, swallowing, and another one by the label.</p>
-                <p>If she's lying there, cold, with her neck bent, no bucket helps. A vet, a drip, slowly.</p>
-                <p>With hens the store is in their long bones too, and at forty degrees they pant and eat little. Coarse limestone at evening, cool water, D3. The liquid for the days on the label, where hens are listed.</p>
-                <p>In 100 ml Calcium Gold there are 6000 mg, in Calcium Xtrapower 3000 mg. D3, B12, phosphorus, Shatavari and Jivanti are in both.</p>
-                <p>Nothing's coming! In the yard the uncle's standing at the tap, he's turning it, he's shaking it, eleven people are standing behind him with cups. So why's nothing coming? The girl lies down on the ground and listens. The pump's asleep, she says. How long for? All summer, he had so much in the barrel on the roof that nobody needed it. That's the lucerne, says the vet. Now it's got to wake up. Tock. Tock. The old cow, that's the aunt in a brown jumper, calved an hour ago, she's got her cup in her hand, she's trembling. One bucket for her, says the grandmother, she's got it ready behind the door. And one towards evening. Tock, tock, tock. In the morning it splutters, brown first, then clear. Next year the barrel comes off the roof three weeks before, so that the thing can practise. An old man had dug wells his whole life, by hand, sixty metres down. When the big pipe came to his village they let him turn it on. He did. He drank. It tastes of when I was a boy, he said. How can that be? they asked. It's thirty thousand years old! That's what I mean, he said, and had another cup.</p>
-                <p>The refilling: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a bucket behind the door, and one towards evening. Has your pump been practising?</p>
+                <h2>Preventing Calcium Problems in Cows and Laying Hens</h2>
+                <p>Irrigated lucerne is good feed for milk, but it often does not suit the last weeks before calving. A calcium liquid manufacturer in Tripoli's market should raise this point first. Its calcium and potassium can slow the natural adjustment that a cow needs. Straw or another tested low-potassium forage may be used with balanced protein, energy and magnesium.</p>
+                <p>Your veterinarian can identify cows with greater risk by age, milk yield, body condition and past illness. Oral calcium may be used for these animals around calving. The cow must stand steadily and swallow normally. The label and vet determine the amount and whether a second dose is suitable several hours later.</p>
+                <p>Cold ears, weakness, trembling or a cow that cannot rise require urgent veterinary care. Nothing should be poured into the mouth of a recumbent animal, because it can enter the lungs. Intravenous calcium may be lifesaving, but it can also stop the heart when given too fast. It is not a job for guesswork.</p>
+                <p>Laying hens draw on both feed and bone to form shells. When temperatures approach forty degrees, they pant, drink more and eat less. Coarse limestone in the late afternoon, cool water and moving air should be arranged first. A calcium liquid can be considered for the days stated on a label that includes hens.</p>
+                <p>Saline water can make layer management harder, as it affects droppings, shell quality and drinking. Test the well before using water-soluble products. Total salt from feed, water and electrolytes has to remain within safe limits. Clean the tank and lines so that old deposits do not interfere with dosing.</p>
+                <p>In each 100 ml, Calcium Gold supplies 6000 mg calcium and Calcium Xtrapower supplies 3000 mg. The formulas also list vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer must review these ingredients, the species named and all claims before a product is placed on sale.</p>
+                <p>Related information is found under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid should support a prepared animal at the correct time, while the dry-cow ration and layer feed continue to carry the main responsibility.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Tripoli</h2>
-                <p>What was she eating three weeks beforehand? A calcium liquid supplier in Tripoli asks that ahead of age and litres. For hens heat, cracks, lime.</p>
-                <p>Dairies on irrigated land have lucerne everywhere. Calcium liquid's needed less often there if a small plot of something else is grown for dry cows.</p>
-                <p>Not in the sun, tightly shut.</p>
-                <p>On the same pipe:</p>
+                <p>Please provide the number of close-up cows, dry-cow forage and past milk fever cases. For hens, add age and water analysis. A calcium liquid supplier in Tripoli can then advise on relevant strengths and sizes.</p>
+                <p>Clinics and dairies use liquids in different quantities. Calcium liquid is available in sizes from 500 ml to 20 litres, so opened containers need not remain in the store longer than necessary.</p>
+                <p>Mark the opening date and protect the label from spills.</p>
+                <p>Products linked to calving and eggshells:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Pharmacies might tap <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Pharmacies may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own calcium label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Tripoli</h2>
-                <p>First law, sanctions, bank, insurance and carriage, checked by your advisers, and our side by us. Then registration, with two herbs to explain. If you need a calcium liquid exporter in Tripoli, that's the order of the taps.</p>
-                <p>To the coast: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Is it coming? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Heat expansion and rough handling can damage poorly sealed liquids. Firms that need a calcium liquid exporter in Tripoli should agree on inner seals, carton strength and shelf life after all transaction checks have been completed.</p>
+                <p>Order planning continues on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss cows or hens, <a href="../contact-us.php" title="Contact Us">send the basic herd or flock data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why does a cow lack calcium when her bones are full of it?</span>
+                        <span>Why can a cow lack calcium when her bones contain so much?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Drawing on it takes about a day to get going. Too much calcium in the dry ration makes that slower.</p>
+                        <p>Releasing it takes time. Milk may remove calcium from the blood faster than the body can replace it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I feed before calving instead of lucerne?</span>
+                        <span>What can replace lucerne before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Straw or low-potassium hay, moderate barley, magnesium, worked out by a vet or nutritionist.</p>
+                        <p>A tested low-potassium hay or straw may form part of the ration. A vet or nutritionist should calculate the full diet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I drench a cow that's lying down?</span>
+                        <span>Can a cow that is lying down be drenched?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it can go into her lungs. A calcium liquid supplier in Tripoli has to send you to a vet at once.</p>
+                        <p>No. A calcium liquid supplier in Tripoli should tell you to call a vet immediately and give nothing by mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What sizes do you have?</span>
+                        <span>Which pack sizes are offered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Tripoli.</p>
+                        <p>Sizes run from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tripoli and state the intended species.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why does a cow lack calcium when her bones are full of it?",
+      "name": "Why can a cow lack calcium when her bones contain so much?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drawing on it takes about a day to get going. Too much calcium in the dry ration makes that slower."
+        "text": "Releasing it takes time. Milk may remove calcium from the blood faster than the body can replace it."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I feed before calving instead of lucerne?",
+      "name": "What can replace lucerne before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Straw or low-potassium hay, moderate barley, magnesium, worked out by a vet or nutritionist."
+        "text": "A tested low-potassium hay or straw may form part of the ration. A vet or nutritionist should calculate the full diet."
       }
     },
     {
       "@type": "Question",
-      "name": "May I drench a cow that's lying down?",
+      "name": "Can a cow that is lying down be drenched?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it can go into her lungs. A calcium liquid supplier in Tripoli has to send you to a vet at once."
+        "text": "No. A calcium liquid supplier in Tripoli should tell you to call a vet immediately and give nothing by mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "What sizes do you have?",
+      "name": "Which pack sizes are offered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Tripoli."
+        "text": "Sizes run from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tripoli and state the intended species."
       }
     }
   ]

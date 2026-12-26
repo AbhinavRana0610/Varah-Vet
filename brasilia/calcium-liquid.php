@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Brasília | Varah Healthcare";
-  $description = "Calcium liquid from India for Brasília dairies, vets, layer farms and importers from Varah Healthcare: Calcium Gold and Xtrapower with vitamin D3.";
+  $description = "Calcium liquid from India for Brasília dairy farms, layer farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower packs.";
   $keyword = "Calcium Liquid manufacturer in Brasília,Calcium Liquid supplier in Brasília,Calcium Liquid exporter in Brasília,Third party manufacturing of calcium liquid in Brasília,Private label calcium liquid in Brasília";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,10 +74,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Brasília</h1>
-                    <p class="vpro-product-subtitle">The Sky Is So Big That the Calf Looks Up First</p>
+                    <p class="vpro-product-subtitle">Two Oral Strengths for Dairy Cows at Risk and for Labelled Use in Layers</p>
 
                     <div class="vpro-product-features">
-                        <p>Architects call the sky the sea of this city. It begins at the height of your knees and stops nowhere. The calf has been in the world for nine minutes, has wet eyelashes and no idea what that blue thing is. For dairies, vets, layer farms and importers that need a calcium liquid manufacturer in Brasília, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk fever is mainly a concern for older, high-yielding cows, including heavy-milking Holstein crosses in the herds around the Federal District. For dairy farms, layer farms, vets, dealers and importers that need a calcium liquid manufacturer in Brasília, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, each with vitamin D3, B12, phosphorus and herbal ingredients.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For dairy cows a vet has listed as at risk</li>
                             <li><i class="fas fa-check"></i> For layers, if the label includes them</li>
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">First Minutes Under a Big Sky</h2>
-                    <p class="vpro-science-desc">Look, but do not touch.</p>
+                    <h2 class="vpro-science-title">Judging the Cow First</h2>
+                    <p class="vpro-science-desc">Behaviour decides what may be done next.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>He Sees Blue</h3>
-                                <p>Breathing, blinking, all right.</p>
+                                <h3>Standing and Alert</h3>
+                                <p>Oral calcium may be possible for a listed cow that swallows well.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>She Sees Him</h3>
-                                <p>Licking starts at the head.</p>
+                                <h3>Unsteady</h3>
+                                <p>Stop, keep her calm and get veterinary advice at once.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>You See Her</h3>
-                                <p>Up? Alert? Eating?</p>
+                                <h3>Lying and Cold</h3>
+                                <p>This is an emergency. Give nothing by mouth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Shade,<br>Water, Watch</h2>
+      <h2>Prepare for<br>Calving Heat</h2>
       <p>
-        The horizon will wait.
+        Do this before the first cow is due.
       </p>
     </div>
 
@@ -160,7 +160,7 @@
         </div>
         <h3>Step 1: Shade</h3>
         <p>
-          A clean paddock with a tree.
+          Choose a clean, grassy paddock with shade and water, close to the house.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Water</h3>
+        <h3>Step 2: List</h3>
         <p>
-          Twenty metres away, not two hundred.
+          Record age, yield, condition and earlier cases with your vet.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Watch</h3>
+        <h3>Step 3: Stock</h3>
         <p>
-          Morning and evening, for days.
+          Keep only the amount needed for listed cows, within its date.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Selective Calcium for Tropical Dairies</h2>
-                <p>A Gir cow with ten litres seldom gets milk fever. A Holstein cross in her fifth lactation with thirty-five may well. So a calcium liquid manufacturer in Brasília's market shouldn't be selling to the herd but to a list, and the vet writes that. Age, yield, previous cases, body condition. Everyone else is given shade, water and peace.</p>
-                <p>The liquid is for a cow that's standing, attentive and swallowing properly, in the amount and at the intervals on the label or in the vet's plan. For one that's lying, cold, drowsy or wobbly nothing by mouth. Fetch the vet, prop her on her chest, put her in the shade. In this sun an animal lying down overheats in half an hour.</p>
-                <p>In the last three weeks before calving dry cows need a separate ration, not the leftovers of the milkers. Whether anionic salts make sense is something the nutritionist decides, with urine tests.</p>
-                <p>A retained placenta, fever or a foul smell after calving is a matter for treatment. Calcium isn't an all-purpose cleaner.</p>
-                <p>On layer farms shells depend on heat, lime, age and health. Coarse lime in the afternoon, cool drinking water, then, if needed, the liquid by label. Calcium Gold has 6000 mg in 100 ml and Calcium Xtrapower 3000 mg.</p>
-                <p>Move the paddock. Take a folding chair out to the place where cows calve at your farm and sit down in it at two in the afternoon, without a hat. You're the cow. You've got a hundred minutes' work ahead of you. What do you see? A great deal of sky. What else? No tree. The trough's over there, at the other end, shimmering. A tractor passes. Two dogs. A visitor who says how sweet. After fifteen minutes you'd like to get up and go somewhere else, and she thinks so too, only she can't tell anybody. So pick up the chair and walk until you find a place where you'd stay: under the mango tree, close to the water, twenty metres from the shed but not on the way to it. Sit down. It's quiet. You can see the house, so the house can see you. Drive in a post here. This is the new calving paddock, it's cost one afternoon and some wire. Put up the list beside it, waterproof, with the numbers of the three who need a plan. And leave the chair there. In the coming night somebody else will need it, and then the sky above will be black, with rather too many stars in it.</p>
-                <p>Then it's on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Put calcium liquid back in the cool, date facing forwards. He's looked at the sky for long enough. Now he's looking for milk.</p>
+                <h2>Calcium Support in Crossbred Dairy Herds</h2>
+                <p>Breed and yield change the risk. A Gir cow with moderate milk seldom develops milk fever, while a Holstein cross in her fifth lactation may. A calcium liquid manufacturer in Brasília's market should therefore ask for a cow list and not for herd size alone. The veterinarian can mark the animals that need a plan and leave the others undisturbed.</p>
+                <p>Dry cows need their own ration during the last three weeks. Leftovers from the milking group often contain too much calcium or potassium, which slows the cow's natural adjustment. A nutritionist can decide on forage, magnesium and possibly anionic salts. If those are used, urine tests show whether the ration works as planned.</p>
+                <p>Give an oral product only to a cow that stands steadily, is alert and swallows normally. Hold her head level, let her swallow between small amounts and follow the label for repeats. A bottle emptied quickly into a raised head can send liquid into the lungs, and that may kill a cow that was not in danger before.</p>
+                <p>A fresh cow lying in full sun overheats quickly. If she is cold-eared, drowsy or unable to rise, call the vet, prop her on her chest and move shade over her. Do not drench. Intravenous calcium can stop the heart when it is given too fast, so untrained people should not attempt it.</p>
+                <p>Retained placenta, fever or foul discharge after calving are not signs that call for more calcium. They need an examination. Do not pull on the membranes, because this can injure the uterus. Note the calving time, temperature and appetite so that the vet has useful information on arrival.</p>
+                <p>In layer houses, heat lowers feed intake and with it the daily calcium supply. Coarse limestone in the afternoon, cool water and moving air should come first. If hens are named on the label, a liquid may help for a short period. Calcium Gold contains 6000 mg calcium per 100 ml, Calcium Xtrapower 3000 mg, and both include Shatavari and Jivanti.</p>
+                <p>For the weeks around calving, read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Shell quality is covered in <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Bought for a named list and stored out of the heat, calcium liquid is ready when a suitable cow needs it and does not expire unused.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Brasília</h2>
-                <p>Dairies, please give breed share, yields, age and cases of the past year. A calcium liquid supplier in Brasília can work out a small, correct number of bottles from that.</p>
-                <p>Shops shouldn't recommend it for every tired cow. Calcium liquid is for a described situation, and a sheet beside the shelf ought to describe it.</p>
-                <p>State the hottest temperature in store, honestly.</p>
-                <p>Under the same sky:</p>
+                <p>Send us expected calvings by month, average yield and the number of listed cows. A calcium liquid supplier in Brasília can calculate a sensible quantity from these figures.</p>
+                <p>Farm shops should not recommend it for every cow that is weak. Calcium liquid belongs with a warning about animals that lie down or cannot swallow.</p>
+                <p>Do not leave bottles in a parked vehicle or beside a sunny window.</p>
+                <p>Products linked to calving and laying:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For early lactation.</span></a>
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily balance.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and heat stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                 </div>
-                <p>Cooperatives can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a calcium label for members</a>.</p>
+                <p>Dealers may order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Brasília</h2>
-                <p>Class, herbs, strengths, species and claims go through the importer. If you need a calcium liquid exporter in Brasília, add the number of cows on the vet's list.</p>
-                <p>The rest is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Where is the chair now? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Vitamin levels, herbs and claims have to be reviewed for Brazil. If you need a calcium liquid exporter in Brasília, ask for the composition and the storage limits of both strengths.</p>
+                <p>Heat protection in transit is part of <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>For sizes and quantities, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,7 +274,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Less often than high-yielding Holsteins, but older, heavy milkers can. Let a vet decide which cows need a plan.</p>
+                        <p>Less often than high-yielding Holsteins, but older cows with heavy milk can. Let a vet decide which cows need a plan.</p>
                     </div>
                 </div>
 
@@ -284,7 +284,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Shade, clean grass, near water, quiet, and visible from the house. Keep dogs and traffic away.</p>
+                        <p>Shade, clean grass, water, quiet and a clear view from the house. Keep dogs and traffic away.</p>
                     </div>
                 </div>
 
@@ -294,17 +294,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Enough for listed cows only. A calcium liquid supplier in Brasília can calculate from calvings and shelf life.</p>
+                        <p>Enough for listed cows only. A calcium liquid supplier in Brasília can calculate this from calvings and shelf life.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if the afterbirth stays in?</span>
+                        <span>What if the placenta is retained?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Do not pull it. Ask a vet, watch for fever, and contact us as a calcium liquid exporter in Brasília only about labelled use.</p>
+                        <p>Do not pull it. Call a vet and watch for fever. Contact us as a calcium liquid exporter in Brasília for questions on labelled use only.</p>
                     </div>
                 </div>
             </div>
@@ -322,7 +322,7 @@
       "name": "Do Gir and Girolando cows get milk fever?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Less often than high-yielding Holsteins, but older, heavy milkers can. Let a vet decide which cows need a plan."
+        "text": "Less often than high-yielding Holsteins, but older cows with heavy milk can. Let a vet decide which cows need a plan."
       }
     },
     {
@@ -330,7 +330,7 @@
       "name": "What makes a good calving paddock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Shade, clean grass, near water, quiet, and visible from the house. Keep dogs and traffic away."
+        "text": "Shade, clean grass, water, quiet and a clear view from the house. Keep dogs and traffic away."
       }
     },
     {
@@ -338,15 +338,15 @@
       "name": "How many bottles should be stocked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Enough for listed cows only. A calcium liquid supplier in Brasília can calculate from calvings and shelf life."
+        "text": "Enough for listed cows only. A calcium liquid supplier in Brasília can calculate this from calvings and shelf life."
       }
     },
     {
       "@type": "Question",
-      "name": "What if the afterbirth stays in?",
+      "name": "What if the placenta is retained?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Do not pull it. Ask a vet, watch for fever, and contact us as a calcium liquid exporter in Brasília only about labelled use."
+        "text": "Do not pull it. Call a vet and watch for fever. Contact us as a calcium liquid exporter in Brasília for questions on labelled use only."
       }
     }
   ]

@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Sana'a</h1>
-                    <p class="vpro-product-subtitle">Before There Was Glass They Put a Slice of Alabaster in the Window, as Thin as a Fingernail, and the Moon Came Through It</p>
+                    <p class="vpro-product-subtitle">Selected Use of Calcium Gold and Calcium Xtrapower for Hens and Dairy Cows</p>
 
                     <div class="vpro-product-features">
-                        <p>They're called moon windows. Up on the fifth floor, above the real one, half a circle. The stone's sawn, rubbed, rubbed, until your hand shows on the other side. Too thick and the room stays dark. In the morning the light falls on the whitewashed wall opposite like milk. No one ever draws a curtain over it. For egg farms, cow keepers, vets, shops and importers that need a calcium liquid manufacturer in Sana'a, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Cracked eggs reduce income quickly, and a cow that falls ill after calving can affect the food supply of a household. Calcium may be involved, but the correct response differs for each animal. For egg farms, cow keepers, vets, shops and importers that need a calcium liquid manufacturer in Sana'a, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Hold it up to the light</li>
+                            <li><i class="fas fa-check"></i> Liquid freight compared with solid calcium sources</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Fifth Floor</h2>
-                    <p class="vpro-science-desc">Can you see my hand?</p>
+                    <h2 class="vpro-science-title">What an Egg Lamp Can Show</h2>
+                    <p class="vpro-science-desc">Hold a lamp behind the egg in a dark room.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Stone</h3>
-                                <p>Shell. Made fresh each night.</p>
+                                <h3>Fine Cracks</h3>
+                                <p>Bright lines may come from weak shells or rough handling.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Rubbing</h3>
-                                <p>Grit, D3, water. Patient work.</p>
+                                <h3>Thin Areas</h3>
+                                <p>Pale patches can point to age, heat, disease or a feed problem.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Crack</h3>
-                                <p>Heat, fright, age. A dose may bridge.</p>
+                                <h3>Rough Ends</h3>
+                                <p>Record how many eggs are affected and the age of the hens.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Hold Up,<br>Rub, Set</h2>
+      <h2>Look, Correct<br>and Recheck</h2>
       <p>
-        Not too thin.
+        Allow a few days before judging the result.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Hold Up</h3>
+        <h3>Step 1: Look</h3>
         <p>
-          Look at eggs against a lamp.
+          Examine a sample of eggs and count the faults.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Rub</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Improve feed and grit first.
+          Check feed date, coarse calcium, vitamin D3 and water.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Set</h3>
+        <h3>Step 3: Recheck</h3>
         <p>
-          Use the liquid for a few days only.
+          Count again after the labelled course has ended.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Held One Up to the Light?</h2>
-                <p>An egg against a torch tells you more than a catalogue. A calcium liquid manufacturer in Sana'a's market asks what's to be seen: hairline cracks, thin spots like clouds, a rough end? From what time of the year? In the highlands the nights are cold and the days bright, by the coast it's an oven, and hens there pant their calcium away.</p>
-                <p>The stone comes from feed: layer feed with a date, coarse limestone, two to four millimetres, in the afternoon. Local limestone may do if it's clean and has been sieved. D3, sun on their backs. Cool water, all day, not only when the tanker's been.</p>
-                <p>For a few bad days there's the liquid, if hens are on the label.</p>
-                <p>The house cow gives six litres and seldom goes down with milk fever. If she does lie there after calving, cold, with her head to one side, she needs a vet and a vein, no drink. For an older good milker the vet can suggest a dose by mouth beforehand, standing, swallowing.</p>
-                <p>Goats and ewes aren't on the label.</p>
-                <p>Calcium Gold's got 6000 mg calcium per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. Legal and transport checks come first, by the buyer. Then the importer asks about herbs, approval and halal evidence.</p>
-                <p>Hold it up. The uncle's in the attic, he's got a slab of soap as big as a book, and wants to make a window of it. Dark. Too thick, says the girl. He rubs, with sand, with temperament, krrk krrk, and on one side he's through, there's a hole. Again. Slowly, says the grandmother, and in circles. It takes till evening. That's four in the afternoon, says the vet, day after day, a spoonful of small stones for each hen, that's all there is to it. And then there's a bang downstairs, the door, and there's a fine crack across a corner. That was the heat on Thursday. For that she's got something, she runs it in with a feather, five days, by the line. It holds. They put it in up there. At night they sit on the floor, all six, lamp out. Then a bowl of light gets put down on the wall, and moves across, very slowly, over the uncle's nose. The new ones are made of coloured glass, red, blue, green, set in white plaster. An old lady who's only got one of the old sort left was offered good money for it. She'd asked the man to come by again at night. He sat there till two.</p>
-                <p>The rubbing's done at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for the cow at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's run in with a feather. Can you see your hand?</p>
+                <h2>When a Calcium Liquid Is Useful and When It Is Not</h2>
+                <p>Liquids are heavy and expensive to transport compared with limestone or complete feed. A calcium liquid manufacturer in Sana'a's market should mention this before accepting a large enquiry. For normal shell formation, hens need a good layer feed every day. A bottle may support a flock for a short period, but it is not an economical main source of calcium.</p>
+                <p>Coarse limestone particles of about 2 to 4 mm can be offered in the afternoon if the feed plan allows. They remain in the gizzard and provide calcium through the night. Local stone must be tested before use, because magnesium, lead or other impurities may be too high for birds.</p>
+                <p>Climate also influences shells. Hens on the hot coastal plain may eat little and pant for many hours. Highland birds face cold nights and short winter days. Both groups need clean water, fresh feed and suitable vitamin D3, although heat protection or lighting may need more attention in one place than in the other.</p>
+                <p>Family cows with moderate milk yields have milk fever less often than high producers, but it can occur. An older cow with a previous case should be discussed with a vet before the next calving. If oral calcium is advised, she must be standing and swallowing normally when it is given.</p>
+                <p>A cow that lies down after calving, feels cold or turns her neck to one side needs emergency help. Do not force water, milk or calcium into her mouth. Keep her propped on her chest, protect her from cold or sun and contact a vet or trained animal health worker.</p>
+                <p>Calcium Gold provides 6000 mg calcium in 100 ml, while Calcium Xtrapower provides 3000 mg in the same volume. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are included in both. Goats and ewes should receive only products whose labels name them, and weakness after birth needs a veterinary examination.</p>
+                <p>Consult <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flock care, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for ruminant minerals and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for the milking cow. Calcium liquid has its place at a defined time and dose, after cheaper everyday sources have been checked.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Sana'a</h2>
-                <p>Hold ten eggs up to a lamp, and count: with that a calcium liquid supplier in Sana'a can begin. Age, number, water, heat after it.</p>
-                <p>Shops had better take half litres. Calcium liquid's heavy, and carriage may cost more than what's in it, so work that out honestly.</p>
-                <p>Cool, dark, no frost, no glare.</p>
-                <p>In other windows:</p>
+                <p>Report hen age, flock size, feed and shell faults, or the cow's age and calving history. A calcium liquid supplier in Sana'a can then compare the two strengths with other options.</p>
+                <p>Shops should keep the hen and cow directions separate. Calcium liquid sold without this explanation is easily given in the wrong amount or at the wrong time.</p>
+                <p>Check caps and inner seals when cartons arrive.</p>
+                <p>Related support for hens and ruminants:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Shops might set in <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pane of their own</a>.</p>
+                <p>Veterinary shops can review <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles under their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Sana'a</h2>
-                <p>Law, sanctions, bank, insurance, transport: the buyer's advisers. Our own check after that. If you need a calcium liquid exporter in Sana'a, a powder may travel more easily than a liquid.</p>
-                <p>With the moon: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Too thick? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Weight, heat and leakage make liquids more demanding to move than powders. Buyers who ask for a calcium liquid exporter in Sana'a should compare the full delivered cost and complete all legal and transport checks first.</p>
+                <p>Preparation is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To compare solid and liquid calcium, <a href="../contact-us.php" title="Contact Us">describe the need</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I check eggs with a torch?</span>
+                        <span>How do I examine eggs with a lamp?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In the dark, lamp behind the egg, turn it. Fine cracks shine as lines, thin places as spots.</p>
+                        <p>Work in a dark room, place the lamp behind the egg and turn it slowly. Cracks appear as bright lines.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I use broken local limestone?</span>
+                        <span>Can crushed local limestone be given to hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If it's clean, sieved to size and low in magnesium. Ask for a test.</p>
+                        <p>Only if testing shows that it is safe feed-grade material. It also needs the correct particle size.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My goat trembles after kidding. Can she have it?</span>
+                        <span>May I give the liquid to a trembling goat after kidding?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It isn't labelled for goats. A calcium liquid supplier in Sana'a should send you to a vet.</p>
+                        <p>Call a vet first. A calcium liquid supplier in Sana'a should not suggest a product that does not name goats on its label.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is a liquid worth the freight?</span>
+                        <span>Is the freight cost of a liquid worthwhile?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not always. Contact us as a calcium liquid exporter in Sana'a, and compare it with grit and feed first.</p>
+                        <p>Not in every case. Contact us as a calcium liquid exporter in Sana'a and compare it with feed and coarse limestone.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I check eggs with a torch?",
+      "name": "How do I examine eggs with a lamp?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the dark, lamp behind the egg, turn it. Fine cracks shine as lines, thin places as spots."
+        "text": "Work in a dark room, place the lamp behind the egg and turn it slowly. Cracks appear as bright lines."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use broken local limestone?",
+      "name": "Can crushed local limestone be given to hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If it's clean, sieved to size and low in magnesium. Ask for a test."
+        "text": "Only if testing shows that it is safe feed-grade material. It also needs the correct particle size."
       }
     },
     {
       "@type": "Question",
-      "name": "My goat trembles after kidding. Can she have it?",
+      "name": "May I give the liquid to a trembling goat after kidding?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It isn't labelled for goats. A calcium liquid supplier in Sana'a should send you to a vet."
+        "text": "Call a vet first. A calcium liquid supplier in Sana'a should not suggest a product that does not name goats on its label."
       }
     },
     {
       "@type": "Question",
-      "name": "Is a liquid worth the freight?",
+      "name": "Is the freight cost of a liquid worthwhile?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not always. Contact us as a calcium liquid exporter in Sana'a, and compare it with grit and feed first."
+        "text": "Not in every case. Contact us as a calcium liquid exporter in Sana'a and compare it with feed and coarse limestone."
       }
     }
   ]

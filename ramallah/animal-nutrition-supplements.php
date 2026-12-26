@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Ramallah | Varah";
-  $description = "Animal nutrition supplements from India for Ramallah vets, wholesalers, farm shops and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements from India for Ramallah vets, wholesalers, farm shops and importers. Varah Healthcare offers iron, liver and vitamin items.";
   $keyword = "Animal Nutrition Supplements manufacturer in Ramallah,Animal Nutrition Supplements supplier in Ramallah,Animal Nutrition Supplements exporter in Ramallah,Third party manufacturing of animal nutrition supplements in Ramallah,Private label animal nutrition supplements in Ramallah";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Ramallah</h1>
-                    <p class="vpro-product-subtitle">Among the Terraces Stand Little Round Stone Towers Where Families Used to Sleep in Summer to Watch Over the Figs</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Products for Recovery Under Veterinary Advice</p>
 
                     <div class="vpro-product-features">
-                        <p>Without mortar, twice as tall as a man, a staircase inside, a roof you can lie on. From June to September they moved out here, with pots, children, a goat. By day it's cool down below, at night you lie up on top and hear who's coming: a jackal, a wind, a neighbour. When the last grapes were in they went home. For vets, wholesalers, farm shops and importers that need an animal nutrition supplements manufacturer in Ramallah, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>A long dry season, twin lambs, parasites or a difficult illness can leave animals thin and weak. Nutritional support has a place once the cause is known and treatment has started. For vets, wholesalers, farm shops and importers that need an animal nutrition supplements manufacturer in Ramallah, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For vets, wholesalers, co-ops and farm shops</li>
                             <li><i class="fas fa-check"></i> For sheep, goats, cattle and poultry by label</li>
                             <li><i class="fas fa-check"></i> After worms, dry months, lambing, transport or illness</li>
-                            <li><i class="fas fa-check"></i> A watch with a beginning and an end</li>
+                            <li><i class="fas fa-check"></i> Short courses with a clear end date</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Up on the Round Roof</h2>
-                    <p class="vpro-science-desc">What was that?</p>
+                    <h2 class="vpro-science-title">When to Call a Vet Without Waiting</h2>
+                    <p class="vpro-science-desc">These signs should never be handled with a tonic.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Jackal</h3>
-                                <p>A disease. Raise the alarm at once.</p>
+                                <h3>Several Abortions</h3>
+                                <p>Wear gloves, separate the ewes and keep other people away.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wind</h3>
-                                <p>A bad day. It passes by itself.</p>
+                                <h3>Swollen Jaw and Pale Eyelids</h3>
+                                <p>Heavy worm burdens or liver fluke can cause both signs.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Night Watch</h3>
-                                <p>Support, while she is still weak.</p>
+                                <h3>Pregnant Ewe Not Eating</h3>
+                                <p>Pregnancy toxaemia or low calcium can kill within a short time.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Move In,<br>Listen, Go Home</h2>
+      <h2>Observe, Diagnose<br>and Support</h2>
       <p>
-        From June to September.
+        Each stage needs its own decision.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Move In</h3>
+        <h3>Step 1: Observe</h3>
         <p>
-          Take a close look every day.
+          Write down age, feed, number affected and when signs began.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Listen</h3>
+        <h3>Step 2: Diagnose</h3>
         <p>
-          Tell wind from jackal, with a vet.
+          Let a vet examine the animal and take samples where needed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Go Home</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          End the watch when it is over.
+          Give one suitable product for the labelled number of days.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It a Jackal or the Wind?</h2>
-                <p>If you shout at every rustle nobody comes in the end. An animal nutrition supplements manufacturer in Ramallah's market gets both sorts of calls. The ewe's sad since yesterday: wind, probably, look again tomorrow. Six ewes have aborted: jackal, gloves on, don't touch anything, vet, it could be brucellosis or something else that people get, too.</p>
-                <p>Then there are the quiet ones: worms, that show in the lids and under the jaw, nose bots, liver trouble, mites, and in dry summers lack of vitamin A and energy, blind lambs in the dusk. With twins in the last weeks ewes that go off by themselves and stop eating need help today.</p>
-                <p>The vet does the driving off. What's left is a weak animal, and for that there's the night watch: iron with proven anaemia, vitamins, energy, liver support. Species, amount, days on the label. After that you go home.</p>
-                <p>Medicines at the shop without a finding, and half the dose because it's dear, that breeds resistance. It'd be better to treat three properly.</p>
-                <p>Halal evidence is asked for by item, and the importer knows which paper counts.</p>
-                <p>Keep watch. In the garden there's a round thing made of paving stones, chest high, on it lies a mattress, and on that lie the uncle and the nephew with a saucepan and a spoon. Night. Rustle. JACKAL! screams the uncle, bang bang bang, all the lights go on, the neighbour's on his balcony in his underpants. It was the hedgehog. Quarter past eleven: JACKAL! It was a plastic bag. By midnight nobody's coming any more. The girl climbs up and lies down in between. Listen, she says. That? That's wind, it comes and goes. That? Hedgehog, he smacks his lips. They listen for a long time. Then there's something that's quite even, and stops when you breathe. She lays a finger on her mouth and looks over the edge: a ewe, on her own by the wall, head down, not chewing. No shouting. She rings the vet, quietly. Fever, she says after five minutes, good that you noticed. An injection. And now somebody's got to stay with her: for nine nights, a spoonful by the line, water, a handful of green stuff. The uncle stays. He's very good at it once he knows what for. On the tenth morning she's stamping her foot at him. The towers were built by grandfathers, and half of them have fallen in. But some have a new roof now. Walkers sleep in them, with head torches. They write in the visitors' book that it was so quiet they couldn't sleep.</p>
-                <p>For quiet summers: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are a watch for nine nights. What did you hear?</p>
+                <h2>Using Recovery Products at the Right Moment</h2>
+                <p>Wholesalers and shops receive many calls about animals that are simply described as weak. An animal nutrition supplements manufacturer in Ramallah's market should encourage them to ask more: how many animals, since when, on what feed, with fever or without. One quiet ewe on a cold morning is different from six ewes that have aborted, and the second case needs a veterinarian the same day.</p>
+                <p>Worm control works only at the correct dose. Giving half the amount to save money leaves the strongest worms alive and encourages resistance. Weigh a few animals and dose the group by its heaviest members, as the vet directs. Iron may then assist blood formation where anaemia has been confirmed. It does not kill parasites.</p>
+                <p>Late pregnancy is a demanding time for ewes and goats kept on straw and a little barley. Twins take up space in the belly and reduce feed intake while energy needs rise. Better forage and a gradual increase in concentrate during the last six weeks are the main protection. An affected animal needs veterinary care immediately.</p>
+                <p>After many months without green feed, vitamin A reserves may fall. Poor sight at dusk and weak newborn lambs are possible signs, although other causes exist. A vet can confirm the shortage and decide on the dose. Vitamins A and D are stored in the body, so repeated courses from several products can do harm.</p>
+                <p>Liver and energy products are intended for a limited period after illness, transport or poor feeding. Choose one product, read which species the label names and set the last day before starting. If the animal has not improved by then, it needs another examination and not a second bottle.</p>
+                <p>Medicines, wormers and vaccines should come through a veterinarian, with withholding periods for milk and meat written down. Shops can support good practice by keeping nutritional items apart from medicines and by refusing to recommend a supplement for unexplained losses.</p>
+                <p>Daily needs are covered better by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for the rumen and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks. Animal nutrition supplements belong to the recovery period, when feed, water and treatment are already in place.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Ramallah</h2>
-                <p>Describe the noise, says an animal nutrition supplements supplier in Ramallah: since when, how many, fever, what did the vet find? Species and weight follow.</p>
-                <p>Wholesalers need goods that keep for a long time, as deliveries can take their time. Animal nutrition supplements with two years on them are better than ones with one.</p>
-                <p>In the shade, in the tower's cellar so to speak.</p>
-                <p>In the next field:</p>
+                <p>Please mention the species, body weight and purpose, together with any diagnosis. An animal nutrition supplements supplier in Ramallah can then send directions and composition for the relevant items only.</p>
+                <p>Deliveries may take time, so remaining shelf life matters to wholesalers. Animal nutrition supplements should be ordered with the expiry date agreed in writing before dispatch.</p>
+                <p>Store liquids in a cool, dark room and sell the oldest batch first.</p>
+                <p>Supplements for everyday feeding and recovery:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For calving, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might build <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small line of their own</a>.</p>
+                <p>Wholesalers can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small range of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Ramallah</h2>
-                <p>Class, approval, Arabic text, halal evidence, entry: the importer. If you need an animal nutrition supplements exporter in Ramallah, choose two items with a long life.</p>
-                <p>From the roof you can see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Hedgehog? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>A vitamin liquid may be treated as a feed or as a veterinary item depending on its content and claims. Anyone seeking an animal nutrition supplements exporter in Ramallah should have the importer settle this point for each formula.</p>
+                <p>More about preparation is given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>To see a composition sheet, <a href="../contact-us.php" title="Contact Us">name the product</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Separate them, wear gloves, keep the material for the vet, and drink no raw milk. It can pass to people.</p>
+                        <p>Separate them, wear gloves and call a vet. Do not drink raw milk, because some causes also infect people.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is half a dose of wormer better than none?</span>
+                        <span>Can I give half a dose of wormer to save money?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it breeds resistant worms. Dose by the heavier animals' weight.</p>
+                        <p>No. Low doses encourage resistant worms. Follow the vet's dose for the actual body weight.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long do your products keep?</span>
+                        <span>How long do the products keep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is printed on each pack. An animal nutrition supplements supplier in Ramallah should tell you the remaining time before shipping.</p>
+                        <p>The date is printed on each pack. An animal nutrition supplements supplier in Ramallah should state the remaining life before an order is confirmed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to lambs?</span>
+                        <span>May lambs receive these products?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if the label names them. Contact us as an animal nutrition supplements exporter in Ramallah for the text.</p>
+                        <p>Only where the label names lambs or sheep. Contact us as an animal nutrition supplements exporter in Ramallah for the directions.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "What should I do if several ewes abort?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Separate them, wear gloves, keep the material for the vet, and drink no raw milk. It can pass to people."
+        "text": "Separate them, wear gloves and call a vet. Do not drink raw milk, because some causes also infect people."
       }
     },
     {
       "@type": "Question",
-      "name": "Is half a dose of wormer better than none?",
+      "name": "Can I give half a dose of wormer to save money?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it breeds resistant worms. Dose by the heavier animals' weight."
+        "text": "No. Low doses encourage resistant worms. Follow the vet's dose for the actual body weight."
       }
     },
     {
       "@type": "Question",
-      "name": "How long do your products keep?",
+      "name": "How long do the products keep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is printed on each pack. An animal nutrition supplements supplier in Ramallah should tell you the remaining time before shipping."
+        "text": "The date is printed on each pack. An animal nutrition supplements supplier in Ramallah should state the remaining life before an order is confirmed."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it to lambs?",
+      "name": "May lambs receive these products?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if the label names them. Contact us as an animal nutrition supplements exporter in Ramallah for the text."
+        "text": "Only where the label names lambs or sheep. Contact us as an animal nutrition supplements exporter in Ramallah for the directions."
       }
     }
   ]

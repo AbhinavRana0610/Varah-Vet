@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Growth Promoter Supplements Manufacturer in Ramallah</h1>
-                    <p class="vpro-product-subtitle">The Ice Cream Here Is Beaten With a Wooden Pestle Until You Can Pull It Like Dough, and It Hardly Melts</p>
+                    <p class="vpro-product-subtitle">A Nutrient Liquid for Broilers and a Separate Herbal Product for Calves</p>
 
                     <div class="vpro-product-features">
-                        <p>Milk, sugar, mastic, and flour ground from orchid roots. In an ice-cold drum, and then a man with a pole as long as his arm goes at it, boom, boom, boom, stretching, folding, pounding. If you only freeze it you've got a brick. If you beat it, it's elastic, hangs down off the spoon in a ribbon, rolls in pistachios. Children pull faces at it. For broiler farms, calf rearers, feed mills, vets and importers that need a growth promoter supplements manufacturer in Ramallah, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
+                        <p>Fast, even growth begins with good chicks or calves, correct temperature, clean water and sufficient feed. Nutritional products can support that work but cannot take its place. For broiler farms, calf rearers, feed mills, vets and importers that need a growth promoter supplements manufacturer in Ramallah, VARAH HEALTHCARE offers a nutrient liquid for poultry and separate herbal Calf Expert from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> A nutrient liquid, for poultry only</li>
                             <li><i class="fas fa-check"></i> Calf Expert for calves, by its label</li>
                             <li><i class="fas fa-check"></i> No antibiotics or hormones listed in either</li>
-                            <li><i class="fas fa-check"></i> Beaten a hundred times, it stretches</li>
+                            <li><i class="fas fa-check"></i> Growth followed with weights and feed records</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Ice-Cold Drum</h2>
-                    <p class="vpro-science-desc">Boom, boom.</p>
+                    <h2 class="vpro-science-title">Two Products With Different Uses</h2>
+                    <p class="vpro-science-desc">Read the species on the label first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Milk</h3>
-                                <p>The start. Without it, only ice.</p>
+                                <h3>For Poultry</h3>
+                                <p>A liquid with soya protein hydrolysate, amino acids and vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Beating</h3>
-                                <p>Day after day of good care.</p>
+                                <h3>For Calves</h3>
+                                <p>Calf Expert with herbs, vitamins and minerals in 500 ml and 1 litre.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mastic</h3>
-                                <p>A supplement. A grain, to bind.</p>
+                                <h3>In Both Cases</h3>
+                                <p>No antibiotic or hormone is listed in the formula.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Chill,<br>Beat, Stretch</h2>
+      <h2>Weigh, Compare<br>and Decide</h2>
       <p>
-        Do not stop.
+        Growth figures are more reliable than appearance.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Chill</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Set up calm, clean conditions.
+          Take a fair sample of birds on the same day each week.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Beat</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Repeat the right things daily.
+          Set weight and feed eaten beside the breed guide.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stretch</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Measure how far it has come.
+          Look for the cause of a gap before buying a product.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Brick or Ribbon?</h2>
-                <p>You can't stretch what hasn't been beaten. A growth promoter supplements manufacturer in Ramallah's market gets bricks described: chicks that are forty per cent under the curve on day twenty-eight, a calf with ribs at four months. And now a bottle? The beating was missing: warmth on night three, water, starter without mould. Milk at fixed hours.</p>
-                <p>For the beginning, then, not for the rescue, there's a nutrient liquid for poultry: soya protein hydrolysate, amino acids, vitamins, some days by the label. For calves there's Calf Expert, herbal, with vitamins and minerals, 500 ml, 1 litre, for bucket-fed ones or after a bad start.</p>
-                <p>Neither lists an antibiotic or a hormone. The name on the label, the class, halal evidence for the protein: the importer finds that out.</p>
-                <p>With broilers here feed's the biggest cost by far. So work out feed per kilo gained. Whoever sells five days later than is sensible feeds away the whole profit.</p>
-                <p>Lambs for fattening: not on the label.</p>
-                <p>Beat it. In the washing machine drum, that's been lying in the garden since March, there's something white and stiff, and the uncle's to turn it into something elastic with a rolling pin. Boom. His elbow! It's as hard as concrete. The nephew pours a bottle over it: now it'll go! It's running down the outside. That's the calf at four months, says the vet, who never got a proper drink. New milk. This time straight away, while it's still soft. Boom, that's the first four litres. Boom, twice a day at seven. Boom, straw. Boom, water. The uncle's hitting, the girl folds it over, boom, fold, boom, fold. It's as dull as anything. At a hundred the nephew's allowed to throw in a tiny lump, that's mastic, out of the calf bottle, for two weeks. Boom, fold. And suddenly it's sticking to the pole and doesn't want to let go. He pulls: a ribbon, a metre, right across to the hedge, the grandmother ducks under it. Hurrah! And now the tape measure, so we'll know, and not just think so. The orchid's become rare, for each kilo of flour thousands of roots have to be dug up. So some use cornflour now and keep quiet about it. The old ones notice. They pull, look at the end, where it tears, and say: he's stopped at eighty.</p>
-                <p>The first beats: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for calves after milk <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements are the little lump at a hundred. How far have you counted?</p>
+                <h2>Growth Support That Can Be Measured</h2>
+                <p>Feed is the greatest cost in broiler production, so growth has to be judged together with feed use. A growth promoter supplements manufacturer in Ramallah's market should ask for weekly weight, feed eaten and losses. Divide total feed by total weight gained to obtain feed conversion. If that figure worsens, a heavier bird may still earn less money.</p>
+                <p>A flock that is far below target at four weeks cannot be repaired with a bottle. The trouble often began in the first week, with cold litter, poor crop fill or late access to water. Our poultry liquid is intended for a short period in early growth or after stress, according to its label. Complete feed remains the main source of protein.</p>
+                <p>Selling at the right age also affects profit. Near the end of the cycle each additional day needs more feed for less gain. Compare the cost of one more day with the value of the extra weight. Market demand before a holiday may change the answer, but the calculation should still be made.</p>
+                <p>Calves need about three to four litres of good colostrum within the first hours. After that, regular milk, clean buckets, a dry bed and fresh water matter more than any supplement. Offer starter from the first week in small amounts. Wean when a calf has eaten enough starter for several days in a row.</p>
+                <p>Calf Expert may be considered for calves during rearing or after a poor start, once illness has been examined and treated. A calf with diarrhoea loses water and salts quickly and needs oral fluids and veterinary advice. Pale, coughing or feverish calves should not simply be placed on a growth product.</p>
+                <p>The words growth promoter can be understood in different ways. The importer has to confirm whether the name, protein source and claims are acceptable, and which evidence is needed. Neither product is described here for fattening lambs, and use should always follow the species named on the pack.</p>
+                <p>For earlier stages see <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Weaned calves may need <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Growth promoter supplements make sense when warmth, milk, starter and water are already right and progress is recorded every week.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Protein nutrients for birds</li>
                     <li><i class="fas fa-check-circle"></i> Calf Expert in 500 ml and 1 litre</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Supplier in Ramallah</h2>
-                <p>Weight on day seven, feed eaten, feed price: from that a growth promoter supplements supplier in Ramallah can work out whether it's worth it. With calves milk, hours, girth.</p>
-                <p>Mills could give each customer a table for day seven to day thirty-five. Growth promoter supplements stand there beside a figure.</p>
-                <p>Two bottles, two shelves, two colours.</p>
-                <p>In other drums:</p>
+                <p>Send day-seven weight, feed use and flock size, or milk and starter intake for calves. A growth promoter supplements supplier in Ramallah can judge from these figures whether support is reasonable.</p>
+                <p>Mills could provide customers with a weekly weight table. Growth promoter supplements can then be assessed against real numbers rather than the memory of the previous flock.</p>
+                <p>Mark the poultry and calf bottles clearly and shelve them apart.</p>
+                <p>Products for the next stage of growth:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For new chicks.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing flocks.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For heifers near calving.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                 </div>
-                <p>A name that's allowed comes by <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A locally accepted name can be used through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Growth Promoter Supplements Exporter in Ramallah</h2>
-                <p>Name, class, herbs, protein source, approval, once for birds and once for calves: importer. If you need a growth promoter supplements exporter in Ramallah, pick the one with more customers.</p>
-                <p>On to the next scoop: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Ribbon? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The two formulas need separate files. If you need a growth promoter supplements exporter in Ramallah, have the importer review the poultry liquid and Calf Expert individually, including protein source, herbs and wording.</p>
+                <p>The order process is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To review growth records with us, <a href="../contact-us.php" title="Contact Us">send your latest weights</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I work out feed per kilo gained?</span>
+                        <span>How is feed conversion calculated?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>All the feed eaten divided by total weight gained. Write both down for each batch.</p>
+                        <p>Divide all feed eaten by the total weight gained. Use the same method for every flock so results can be compared.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should I sell broilers?</span>
+                        <span>When should broilers be sold?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>When another day costs more feed than its gain brings in. A growth promoter supplements supplier in Ramallah should help you find that day.</p>
+                        <p>When another day of feed costs more than the added weight is worth. A growth promoter supplements supplier in Ramallah should support that calculation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does the liquid rescue a poor batch?</span>
+                        <span>Can the liquid save a badly grown flock?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It belongs in the first part of growth, by label.</p>
+                        <p>No. Find the cause first. The product is meant for short, labelled use beside complete feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is the soya protein documented?</span>
+                        <span>Can we see details of the soya protein?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, in the specification. Contact us as a growth promoter supplements exporter in Ramallah for your importer's copy.</p>
+                        <p>Ask for the specification. Contact us as a growth promoter supplements exporter in Ramallah and include your importer's questions.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I work out feed per kilo gained?",
+      "name": "How is feed conversion calculated?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "All the feed eaten divided by total weight gained. Write both down for each batch."
+        "text": "Divide all feed eaten by the total weight gained. Use the same method for every flock so results can be compared."
       }
     },
     {
       "@type": "Question",
-      "name": "When should I sell broilers?",
+      "name": "When should broilers be sold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When another day costs more feed than its gain brings in. A growth promoter supplements supplier in Ramallah should help you find that day."
+        "text": "When another day of feed costs more than the added weight is worth. A growth promoter supplements supplier in Ramallah should support that calculation."
       }
     },
     {
       "@type": "Question",
-      "name": "Does the liquid rescue a poor batch?",
+      "name": "Can the liquid save a badly grown flock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It belongs in the first part of growth, by label."
+        "text": "No. Find the cause first. The product is meant for short, labelled use beside complete feed."
       }
     },
     {
       "@type": "Question",
-      "name": "Is the soya protein documented?",
+      "name": "Can we see details of the soya protein?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, in the specification. Contact us as a growth promoter supplements exporter in Ramallah for your importer's copy."
+        "text": "Ask for the specification. Contact us as a growth promoter supplements exporter in Ramallah and include your importer's questions."
       }
     }
   ]

@@ -1,5 +1,5 @@
-<?php $page_title = "Dairy Cattle Feed Supplements in Saint John’s | Varah";
-  $description = "Dairy cattle feed supplements supplier in Saint John’s: Varah Healthcare, India, offers energy, calcium and udder items for dairies, vets and shops.";
+<?php $page_title = "Dairy Cattle Feed Supplements Supplier in Saint John’s | Varah";
+  $description = "Dairy cattle feed supplements for Saint John’s importers, co-ops and small dairies from Varah Healthcare, India: energy, calcium, udder and breeding items.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Saint John’s,Dairy Cattle Feed Supplements supplier in Saint John’s,Dairy Cattle Feed Supplements exporter in Saint John’s,Third party manufacturing of dairy cattle feed supplements in Saint John’s,Private label dairy cattle feed supplements in Saint John’s";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Saint John’s</h1>
-                    <p class="vpro-product-subtitle">There Was No River, So They Covered a Whole Hillside With Cement, as Smooth as a Plate, Just to Catch the Rain</p>
+                    <p class="vpro-product-subtitle">Practical Support for House Cows, Small Dairies and Suckler Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>From the air it looks as if somebody had put a giant sheet out to dry. Nothing grows on it, nobody's allowed to walk on it. If it rains for ten minutes it runs down in silver skins into a channel and into a tank. It's a hill whose only job is to wait. It may wait for five months. Then it's got to be ready, clean, and without cracks. For dairies, family cows, vets, shops and importers that need a dairy cattle feed supplements manufacturer in Saint John’s, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Most cattle keepers in Antigua and Barbuda manage small numbers on dry pasture, and any milk herd has to cope with heat and limited forage. For small dairies, cattle owners, vets, co-ops and importers that need a dairy cattle feed supplements manufacturer in Saint John’s, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India, with directions for individual cows.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For small dairies, a few cows and suckler herds</li>
                             <li><i class="fas fa-check"></i> For dry pasture, cut grass, molasses, hay and bought feed</li>
                             <li><i class="fas fa-check"></i> For drought, heat, ticks, calving and milk solids</li>
-                            <li><i class="fas fa-check"></i> Clean, no cracks, and ready for it</li>
+                            <li><i class="fas fa-check"></i> Directions that work for one cow or twenty</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the White Slope</h2>
-                    <p class="vpro-science-desc">Any clouds?</p>
+                    <h2 class="vpro-science-title">What a Milking Cow Needs Daily</h2>
+                    <p class="vpro-science-desc">Check these before opening a tub.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Slope</h3>
-                                <p>The cow. She has to catch it all.</p>
+                                <h3>Water</h3>
+                                <p>A cow in milk can drink seventy litres or more on a hot day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Channel</h3>
-                                <p>The rumen. A crack, and it is lost.</p>
+                                <h3>Forage</h3>
+                                <p>Cut grass, hay or browse must fill most of the diet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tank</h3>
-                                <p>Condition. It lasts till the next rain.</p>
+                                <h3>Shade</h3>
+                                <p>A cool resting place helps her eat, ruminate and conceive.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Sweep,<br>Mend, Catch</h2>
+      <h2>Prepare for the<br>Dry Months</h2>
       <p>
-        Before the clouds.
+        The work is done while grass is growing.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Sweep</h3>
+        <h3>Step 1: Cut</h3>
         <p>
-          Set up water, shade and hygiene.
+          Save surplus grass before it becomes stemmy.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Mend</h3>
+        <h3>Step 2: Store</h3>
         <p>
-          Close gaps in the ration early.
+          Keep bales or stacks dry and raised off the ground.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Catch</h3>
+        <h3>Step 3: Share Out</h3>
         <p>
-          Use the good weeks to the full.
+          Reserve the best forage for fresh and pregnant cows.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Do You Do With Ten Minutes' Rain?</h2>
-                <p>Whoever starts sweeping when the first drops fall has got soup in the tank. A dairy cattle feed supplements manufacturer in Saint John’s market would like to talk about the good weeks before they come. When it's green the cow gives milk and puts on flesh at the same time, if she's got no worms, no ticks, and minerals. When it's brown she lives off the tank.</p>
-                <p>So make hay or cut grass in October, even if it's just a stack under a tarpaulin. In the drought give that, and molasses with a bit of protein, and water above all: seventy litres and more for a cow, in the shade, clean. A cow that can't drink doesn't eat, and then no bag's any use.</p>
-                <p>Fat products are for high yields, and there are hardly any herds like that here. With ten litres money's better spent on hay.</p>
-                <p>Calving: not too fat, not too thin, a dry clean place, someone who looks in. Udder: hands, teats, dip. A clot or blood: vet. Our udder item's a feed.</p>
-                <p>Heat: work before eight, milk before six.</p>
-                <p>Catch it. On the slope behind the house there's grandmother's best tablecloth, spread out, at the bottom a gutter and a barrel. The uncle's lying on it with a hat on his face. Is it raining yet? It's not been raining for ten weeks. Get off! says the girl, you've got sand on your shoes. She's sweeping. The nephew's found a hole, that's a tick bite, that's worms, he sews it up, crooked, but tight. A stick has got into the gutter, that's the trough with the green slime in it, scrub. The uncle thinks it's all rather exaggerated, there's not a cloud. The vet's writing something on the barrel: calving in three weeks, minerals from now on, a scoop, energy only if she gets thin. Then there's a smell of dust and iron. One drop. Everybody's looking up. PRRRRR. Ten minutes, it runs down like silk, not a leaf in it, it gurgles, the barrel's full to the brim. Then the sun comes out and it's as if nothing had happened. The neighbour's coming running with a broom, over there by his sheet. He's got two inches of brown soup. In the old days children were given one bucket a day for everything: drinking, cooking, washing, then the floor, then the flowers. An old lady still does it like that, though she's had a tap for forty years. The flowers are used to it, she says.</p>
-                <p>Every day a scoop: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. In changing weeks: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements don't make any clouds. Have you swept?</p>
+                <h2>Keeping Small Herds Productive in a Dry Climate</h2>
+                <p>A cow loses condition quickly when pasture dries and the water trough is far away. A dairy cattle feed supplements manufacturer in Saint John’s market should put those two facts ahead of any product. Clean the trough, shade it and check the level twice a day. Low water intake reduces feed intake, and milk falls soon afterwards.</p>
+                <p>The rainy season is the time to build reserves. Spare grass can be cut and dried, and leaves from suitable legume trees add protein. Even a small covered stack is useful in March. If the reserve is not enough for the number of animals, sell some early instead of letting all of them become thin.</p>
+                <p>Molasses gives quick energy but very little protein. Offer it in measured amounts with forage and a protein source, never freely from an open drum. Too much can cause acidosis or a dangerous nervous illness. Cows that have not had it before need a gradual introduction over two to three weeks.</p>
+                <p>Protected fat is meant for high-yielding cows in early lactation. With a cow that gives ten litres, money spent on hay or shade usually has a better effect. If a buyer still wishes to compare fat products, the importer should check their source and an adviser should calculate the ration.</p>
+                <p>Calving cows need a clean, dry and quiet place where someone looks in regularly. They should be neither fat nor thin. Call for help if labour does not progress, if the cow cannot stand afterwards or if the membranes are retained. Uterine and calcium products are not a replacement for an examination.</p>
+                <p>Udder care starts with clean hands and dry teats. Dip after milking and look at the first milk every day. Clots, blood, heat or swelling need a veterinarian. Our udder product is a feed supplement without a claim to treat infection. Follow the vet's instructions on when milk may be used again after medicine.</p>
+                <p>Turn to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the daily ration, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows listed by the vet and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for feed changes. For small herds, dairy cattle feed supplements should be few in number and matched to the cow that needs them.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to small dairies and family cows</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Saint John’s</h2>
-                <p>How many litres of water, how much hay's in the stack, when's she due? A dairy cattle feed supplements supplier in Saint John’s asks those in October.</p>
-                <p>There are few herds, so let one shop or the co-op order for all. Dairy cattle feed supplements then come in one carton, not in nine.</p>
-                <p>No bag on the bare floor, it sweats.</p>
-                <p>In the same tank:</p>
+                <p>A note on cow numbers, daily milk, forage and water source is enough to begin. A dairy cattle feed supplements supplier in Saint John’s can then suggest what to leave out as well as what to buy.</p>
+                <p>Families with one or two cows need small packs. Dairy cattle feed supplements in large bags may be past their best before such a household can finish them.</p>
+                <p>Store feed where goats and dogs cannot reach it.</p>
+                <p>Items for cows and calves:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>The co-op can catch <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of its own</a>.</p>
+                <p>A co-op with enough demand can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">its own packs</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Saint John’s</h2>
-                <p>Permit, fat source, label: with the importer. If you need a dairy cattle feed supplements exporter in Saint John’s, order with other goods, otherwise freight eats up the milk.</p>
-                <p>Down the channel: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>One drop? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ingredients of animal origin and plant extracts should be cleared by the importer first. If you need a dairy cattle feed supplements exporter in Saint John’s, we can send composition for each item under review.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">how shipments are prepared</a>.</p>
+                <p>For advice on pack sizes, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,31 +258,31 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much does a cow drink here?</span>
+                        <span>How much does a milking cow drink?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often seventy to a hundred litres on hot days, more in milk. Shade the trough.</p>
+                        <p>Often seventy to one hundred litres on hot days. Keep the trough clean, shaded and close to the cow.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I feed in the drought?</span>
+                        <span>What can be fed during drought?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Saved hay, cut grass, molasses with protein, minerals. Fewer animals if there isn't enough.</p>
+                        <p>Saved hay, cut grass, suitable tree leaves and a balanced protein feed. Reduce animal numbers early if there is not enough.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is fat worth it for ten litres?</span>
+                        <span>Is protected fat useful at ten litres?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A dairy cattle feed supplements supplier in Saint John’s should tell you to buy hay.</p>
+                        <p>Rarely. A dairy cattle feed supplements supplier in Saint John’s should suggest forage, water and shade first.</p>
                     </div>
                 </div>
 
@@ -292,7 +292,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through a shop or co-op. Contact us as a dairy cattle feed supplements exporter in Saint John’s with its name.</p>
+                        <p>Ask a shop or co-op to include your need. Contact us as a dairy cattle feed supplements exporter in Saint John’s with the importer's name.</p>
                     </div>
                 </div>
             </div>
@@ -307,26 +307,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much does a cow drink here?",
+      "name": "How much does a milking cow drink?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often seventy to a hundred litres on hot days, more in milk. Shade the trough."
+        "text": "Often seventy to one hundred litres on hot days. Keep the trough clean, shaded and close to the cow."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I feed in the drought?",
+      "name": "What can be fed during drought?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Saved hay, cut grass, molasses with protein, minerals. Fewer animals if there isn't enough."
+        "text": "Saved hay, cut grass, suitable tree leaves and a balanced protein feed. Reduce animal numbers early if there is not enough."
       }
     },
     {
       "@type": "Question",
-      "name": "Is fat worth it for ten litres?",
+      "name": "Is protected fat useful at ten litres?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A dairy cattle feed supplements supplier in Saint John’s should tell you to buy hay."
+        "text": "Rarely. A dairy cattle feed supplements supplier in Saint John’s should suggest forage, water and shade first."
       }
     },
     {
@@ -334,7 +334,7 @@
       "name": "Can I order for three cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through a shop or co-op. Contact us as a dairy cattle feed supplements exporter in Saint John’s with its name."
+        "text": "Ask a shop or co-op to include your need. Contact us as a dairy cattle feed supplements exporter in Saint John’s with the importer's name."
       }
     }
   ]

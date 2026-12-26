@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Montevideo | Varah";
-  $description = "Animal feed supplements from India for Montevideo importers, feed mills, dairy, beef, sheep and poultry farms, made by Varah Healthcare to an order.";
+  $description = "Animal feed supplements from India for Montevideo importers, feed mills and cooperatives serving beef, dairy, sheep and poultry farms, by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Montevideo,Animal feed supplements supplier in Montevideo,Animal feed supplements exporter in Montevideo,Third party manufacturing of animal feed supplements in Montevideo,Private label animal feed supplements in Montevideo,Veterinary feed supplements Montevideo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Montevideo</h1>
-                    <p class="vpro-product-subtitle">They Walk Along the Sea With a Thermos Under One Arm and a Gourd in the Other Hand</p>
+                    <p class="vpro-product-subtitle">Minerals, Dairy, Rumen and Poultry Products for Uruguay's Pasture Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>On the promenade, in the bus, at the bank counter. The left arm's bent because the flask's always clamped there. The hand holds the gourd with the metal straw. How do they open a door? With an elbow. How do they shake hands? They've got a solution for that as well. For importers, feed mills and farms that need an animal feed supplements manufacturer in Montevideo, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Uruguay raises most of its cattle and sheep on open grassland, and Montevideo is where many of the importers, mills and farm input companies that serve them are based. For buyers that need an animal feed supplements manufacturer in Montevideo, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Pilkhani, Saharanpur, India, for import through an authorised local company.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills and farm cooperatives</li>
                             <li><i class="fas fa-check"></i> For dairy, beef, sheep, goats and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, registration checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Carry only what you really use</li>
+                            <li><i class="fas fa-check"></i> Composition supplied for each item under review</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Promenade</h2>
-                    <p class="vpro-science-desc">Is the water still hot?</p>
+                    <h2 class="vpro-science-title">Where a Supplement Fits on Grass</h2>
+                    <p class="vpro-science-desc">Pasture carries the herd, so look at its weak points first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Thermos</h3>
-                                <p>Pasture and feed. Always there.</p>
+                                <h3>Winter</h3>
+                                <p>Native grass grows slowly, and stocking rate decides how much is left to eat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gourd</h3>
-                                <p>The daily routine, refilled.</p>
+                                <h3>Spring</h3>
+                                <p>Clover grows fast. Bloat risk rises and calcium intake goes up.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Straw</h3>
-                                <p>A supplement. Small, but exact.</p>
+                                <h3>Dry Summers</h3>
+                                <p>Mature grass is low in protein, and shade and water limit intake.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Heat,<br>Pour, Pass</h2>
+      <h2>Selecting Products<br>for a Pasture Herd</h2>
       <p>
-        Not boiling, please.
+        Work from the paddock to the product list.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Heat</h3>
+        <h3>Step 1: Describe</h3>
         <p>
-          Get the base right first.
+          Note soil type, pasture, species, stage of production and head count.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pour</h3>
+        <h3>Step 2: Analyse</h3>
         <p>
-          A little, often, in one spot.
+          Send forage samples to a laboratory and add up all feeds already in use.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pass</h3>
+        <h3>Step 3: Decide</h3>
         <p>
-          Tell the next one how it is done.
+          Choose one item for one measured gap, with a start and an end date.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Is Under Your Arm?</h2>
-                <p>You'd only carry something round all day if you really needed it. An animal feed supplements manufacturer in Montevideo's market likes to see products in that light. There are three and a half cattle here for every person, grass almost all year, and people who know a lot about both. What could a sack from India possibly do under their arm?</p>
-                <p>Not much, and sometimes just the right thing: minerals where soils are short of phosphorus, support for a herd before calving, something for layers in the hot weeks, a product under the cooperative's name.</p>
-                <p>What's not possible must be clear as well. Growth hormones are banned in this country, and antibiotics for fattening too. Everyone selling beef abroad guards that. None of our lists contains a hormone or an antibiotic, and your importer checks the full composition against national rules and against those of the buyers.</p>
-                <p>The livestock ministry decides about registration, class and label. Every animal's got its ear tag and its traceable file, and what's fed belongs in the farm records.</p>
-                <p>If animals are ill, call the vet. Ticks and foot-and-mouth vaccination have their own programmes.</p>
-                <p>Empty your arms. Everyone comes into the yard with whatever they're carrying round for the animals, and stands there, loaded up. The manager's got a thermos, a gourd, a bucket, two tubs, a drench gun and a clipboard in his teeth. Good morning! Mmpf. Now put something down, says the old foreman, and only pick it up again when you can say out loud what it's for. Bucket: water for the calves. Up. Clipboard: up. First tub? He turns it round, reads it. It was for the drought. When was that? The year before last. It stays on the ground. Second tub, minerals, for the back paddock, the analysis said phosphorus. Up again. Drench gun: when did we last count eggs in dung? Nobody knows, so that stays down until somebody has. All at once he's got a hand free. What does one do with a free hand? He opens the gate, for the first time in years without his elbow, and the cows look up as if there was a stranger coming. And the thermos? Everybody looks at the foreman. That's got nothing to do with it, he says. That's up. The same gourd goes round, from hand to hand, and you only say thank you when you've had enough. Foreigners say it straight away out of politeness, and then wonder why they don't get any more.</p>
-                <p>For a free hand: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Animal feed supplements have to earn their place under your arm. What can stay on the ground?</p>
+                <h2>Supplement Planning for Uruguayan Livestock</h2>
+                <p>Grass supplies most of the diet on Uruguayan beef and sheep farms, so a supplement has a limited and specific job. An animal feed supplements manufacturer in Montevideo's market should first ask about soil, pasture type and stocking rate. A herd that is short of grass needs fewer animals or more feed. A herd with enough grass and a low phosphorus result may need minerals. These are different problems with different costs.</p>
+                <p>Low phosphorus is common in the country's natural pastures. Cows on such land may breed less regularly and heifers may grow slowly. A forage analysis, read by an adviser, shows how large the gap is. Improved pastures with clover and fertiliser give another result, which is why one mineral programme should not be copied from farm to farm.</p>
+                <p>Beef from Uruguay is sold to demanding export markets. Growth hormones are not permitted in cattle production there, and buyers often add conditions of their own. No hormone or antibiotic is listed in our formulas. The importer should still compare the complete composition with national rules and with the feeding standard of any beef programme the farm belongs to.</p>
+                <p>Cattle are individually identified and traced, so good feeding records fit the way farms already work. Write down the product, batch code, group, amount and dates. If a question comes up months later, the farm and the distributor can both answer it from the same entry.</p>
+                <p>Some conditions are outside the reach of any feed product. Tick fever, liver fluke, resistant worms and foot problems in sheep need a veterinarian and a control plan. A supplement may support feeding during recovery, after the animal has been examined and treated.</p>
+                <p>Distributors usually find a short range easier to manage. One ruminant mineral, one rumen product, one calcium liquid for dairies and two poultry items cover many enquiries. Counter staff can then learn the species, dose and limits of each product properly, and slow-moving stock does not pass its expiry date on the shelf.</p>
+                <p>Beef and sheep farms can begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, dairies with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and mills with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements repay their cost only when a shortage has been measured and the result is checked afterwards.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Montevideo</h2>
-                <p>What are you carrying already, and for what? With that an animal feed supplements supplier in Montevideo can begin, plus species, number, pasture, importer.</p>
-                <p>Cooperatives buy for many members and want one file per product. Animal feed supplements without a complete composition aren't worth offering here.</p>
-                <p>The label's in Spanish and is approved by the importer.</p>
-                <p>Worth carrying:</p>
+                <p>Send us the species, item, yearly quantity and the name of your importer. An animal feed supplements supplier in Montevideo can use this to prepare composition sheets and a written quotation.</p>
+                <p>Cooperatives buy for many members and often want one technical file per product. Animal feed supplements for this channel should come with Spanish directions checked by the importer.</p>
+                <p>Keep bags dry, on pallets and away from direct sun.</p>
+                <p>Product groups for local buyers:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>With your cooperative's name on it, see <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Cooperatives with their own brand can read about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Montevideo</h2>
-                <p>Making, testing and coding happen in India, importing and registering in Uruguay through an authorised company. If you need an animal feed supplements exporter in Montevideo, tell us which one.</p>
-                <p>The promenade goes on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Is there a hand free? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Goods are made, tested and coded in India. Registration, import and sale in Uruguay are handled by your authorised company. If you need an animal feed supplements exporter in Montevideo, please name that company in the first message.</p>
+                <p>Each stage of an order is described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To discuss a product list, <a href="../contact-us.php" title="Contact Us">write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,27 +278,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>None is listed. The importer should check the full composition for each item all the same.</p>
+                        <p>No hormone is listed in our formulas. The importer should check the full composition of each item against national and buyer rules.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Must a supplement go in the farm records?</span>
+                        <span>Should supplements be entered in farm records?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Keep a record of what was fed, when and to which group. An animal feed supplements supplier in Montevideo gives you the batch codes for it.</p>
+                        <p>Yes. Note product, batch code, group, amount and dates. An animal feed supplements supplier in Montevideo should provide batch-coded packs for this.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need to quote?</span>
+                        <span>What do you need for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Item, species, volume and importer. Contact us as an animal feed supplements exporter in Montevideo with those four.</p>
+                        <p>The item, species, volume, pack size and importer. Contact us as an animal feed supplements exporter in Montevideo with these details.</p>
                     </div>
                 </div>
             </div>
@@ -324,23 +324,23 @@
       "name": "Do your products contain hormones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None is listed. The importer should check the full composition for each item all the same."
+        "text": "No hormone is listed in our formulas. The importer should check the full composition of each item against national and buyer rules."
       }
     },
     {
       "@type": "Question",
-      "name": "Must a supplement go in the farm records?",
+      "name": "Should supplements be entered in farm records?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep a record of what was fed, when and to which group. An animal feed supplements supplier in Montevideo gives you the batch codes for it."
+        "text": "Yes. Note product, batch code, group, amount and dates. An animal feed supplements supplier in Montevideo should provide batch-coded packs for this."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need to quote?",
+      "name": "What do you need for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Item, species, volume and importer. Contact us as an animal feed supplements exporter in Montevideo with those four."
+        "text": "The item, species, volume, pack size and importer. Contact us as an animal feed supplements exporter in Montevideo with these details."
       }
     }
   ]

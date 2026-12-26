@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Feed Supplements Supplier in Madrid | Varah";
-  $description = "Animal feed supplements from India for Madrid importers, mills, dairy, beef, sheep, goat and poultry farms, made by Varah Healthcare to an agreed order.";
+  $description = "Animal feed supplements from India for Madrid feed operators, mills and co-operatives. Varah Healthcare makes cattle, sheep, goat and poultry products.";
   $keyword = "Animal feed supplements manufacturer in Madrid,Animal feed supplements supplier in Madrid,Animal feed supplements exporter in Madrid,Third party manufacturing of animal feed supplements in Madrid,Private label animal feed supplements in Madrid,Veterinary feed supplements Madrid";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Madrid</h1>
-                    <p class="vpro-product-subtitle">Every Road in the Country Begins at One Slab in the Pavement</p>
+                    <p class="vpro-product-subtitle">Ruminant and Poultry Supplements for Spanish Mills and Distributors</p>
 
                     <div class="vpro-product-features">
-                        <p>On the big square, in front of the building with the clock, there's a stone in the ground with a zero on it. From here they've measured every road, to the sea in the north and the sea in the south. Tourists put their foot on it and take a picture. The locals say: now walk. For importers, mills and farms that need an animal feed supplements manufacturer in Madrid, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>From Madrid, a distributor may supply dairies in the wet north, sheep farms on the central plateau, cattle on the western dehesa and poultry companies across the country. For feed operators, mills and co-operatives that need an animal feed supplements manufacturer in Madrid, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed operators, mills and co-operatives</li>
                             <li><i class="fas fa-check"></i> For dairy, beef, sheep, goats and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, European feed rules checked by the importer</li>
-                            <li><i class="fas fa-check"></i> First find your own zero</li>
+                            <li><i class="fas fa-check"></i> Results judged against figures from your own farm</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Slab</h2>
-                    <p class="vpro-science-desc">One foot is enough.</p>
+                    <h2 class="vpro-science-title">Different Regions, Different Rations</h2>
+                    <p class="vpro-science-desc">Choose the product after the feeding system.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Zero</h3>
-                                <p>Today's litres, weights, losses.</p>
+                                <h3>Northern Dairies</h3>
+                                <p>Grass silage, maize silage and concentrate feed high-yielding cows.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Road</h3>
-                                <p>One change, with a signpost.</p>
+                                <h3>Central Plateau</h3>
+                                <p>Sheep use stubble, straw and cereal feeds through dry and cold periods.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Kilometre Ten</h3>
-                                <p>Look back. Has it moved?</p>
+                                <h3>Western Dehesa</h3>
+                                <p>Cattle and sheep graze under oaks, with purchased feed in hard months.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Stand,<br>Measure, Walk</h2>
+      <h2>Baseline,<br>Change, Result</h2>
       <p>
-        Excuse me, please.
+        A supplement should be tested like any other cost.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Stand</h3>
+        <h3>Step 1: Baseline</h3>
         <p>
-          Write down where you are.
+          Write down intake, weight, milk or eggs before starting.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Measure</h3>
+        <h3>Step 2: Change</h3>
         <p>
-          Pick a figure you can check.
+          Add one product and keep the remaining management the same.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Walk</h3>
+        <h3>Step 3: Result</h3>
         <p>
-          In one direction at a time.
+          Compare the same figures on the date agreed at the start.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Is Your Kilometre Zero?</h2>
-                <p>If you don't know where you started from, you can't say if you've got anywhere. It sounds simple, and yet on most farms nobody can tell you the figure from before the last three products. An animal feed supplements manufacturer in Madrid's market would like to put a slab in your yard first of all.</p>
-                <p>From the capital, roads run out to very different farms: dairies in the rainy north, sheep on the high plain, black cattle under holm oaks in the west, big poultry companies in the east. The product that's right in Galicia may be nonsense in Extremadura.</p>
-                <p>What all of them have in common is the law. Goods from outside the European Union need an operator established here who checks the category, the additives with their identification numbers, the target species, the origin and the Spanish label. The result may be a no. We supply data, and don't use the word approved.</p>
-                <p>Drought's the topic on nearly every one of these roads. Straw gets dear, wells sink. Fewer animals and earlier decisions help more than any tin.</p>
-                <p>Bluetongue and haemorrhagic disease of deer have hit cattle and sheep hard here. Vaccines and vets are what counts.</p>
-                <p>Lay a slab. An old floor tile, a pot of paint, a big zero, and it goes exactly where everybody walks past in the morning. Then the whole family puts a foot on it, one after another, and says a figure, one that's true today. Four hundred and eleven litres in the tank. Six lambs that haven't gained anything since Sunday. Two point three tonnes of straw left. Nineteen minutes from the house to the furthest trough. The grandfather puts his stick on it and says: eighty-three, and he means himself. Write them all underneath with a date. And now it's a question of which road you'll take, for from here eleven of them lead off, and somebody'd like to walk down all of them at once, and he actually tries it, one leg to the north, one to the south. He falls over. So one. You take the lambs. Signpost: weaning, dung test, hay. In thirty days you'll be back, with your foot on the same slab, and say the same figure again, whether it's nice or not. If a supplement goes on that road, then only one, with its name on the signpost. The other ten roads don't run away. By the way, for a while the real slab lay the wrong way round after some building work, so they say. People took photographs of it all the same.</p>
-                <p>Main roads from here: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements stand on a signpost and not on the slab. What's your zero?</p>
+                <h2>Supplying Several Livestock Systems From One City</h2>
+                <p>A national sales area makes simple advice difficult. An animal feed supplements manufacturer in Madrid's market needs to know where the goods will be used, not only where the invoice will be sent. A mineral that suits cattle on dry pasture may repeat what is already in a dairy concentrate. Region, animal class and current feed should appear in every enquiry.</p>
+                <p>Farms often add products without recording what happened before. Start with a baseline. For fattening animals this may be weight and feed use. For ewes it may be body condition and lambs weaned, and for hens it may be egg numbers and shell faults. Use the product as directed, change nothing else and repeat the measurement. If there is no benefit, stop buying it.</p>
+                <p>Imports from India must be handled by an operator established in the European Union. That business examines the feed category, additives, target species, origin, producing establishment and Spanish label. The review may show that a product cannot be sold. We provide specifications and batch data, and we do not present any item as already cleared for Spain.</p>
+                <p>Drought affects many parts of the country and raises the price of straw and hay. The first decisions concern stocking rate, water and enough roughage. Minerals or vitamins can correct a proven shortage in a restricted diet, but they do not provide the missing energy. Buyers should be told this before they invest in a supplement.</p>
+                <p>Mills need more technical detail than a farm shop. They usually ask about particle size, carrier, flow, stability during pelleting and the level of each active substance. Shops need clear packs, simple directions and staff who know when to refer a customer to a vet. The same formula may require two forms of support.</p>
+                <p>Disease control stays separate from nutrition. Bluetongue and epizootic haemorrhagic disease have affected Spanish livestock, and both have to be reported when suspected. Vaccination and movement rules follow official advice. A supplement label must not suggest that the contents protect an animal from infection.</p>
+                <p>Continue with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for sheep, goats and beef, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milk herds or <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for egg and meat birds. Animal feed supplements deserve a place in the range when the customer can see why they are used and how the result will be measured.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Madrid</h2>
-                <p>Send your zero to an animal feed supplements supplier in Madrid: species, one figure, region, and the operator who'd do the importing.</p>
-                <p>Co-operative shops want sizes from two to twenty-five kilos. Animal feed supplements for mills travel by the pallet, with an analysis for each batch.</p>
-                <p>The Spanish label's released by the operator. Without that nothing's printed.</p>
-                <p>Exits:</p>
+                <p>To compare products, an animal feed supplements supplier in Madrid needs the farm region, species, main feeds and name of the responsible operator.</p>
+                <p>Co-operatives can collect this information from several members at once. Animal feed supplements with the widest practical use should be assessed first.</p>
+                <p>Keep one technical file for each product, including the approved Spanish label.</p>
+                <p>Choose a product group:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef cattle.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>If you'd rather put up a signpost with your own name, there's <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Mills that want their own name on the bag can use <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">our private label service</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Madrid</h2>
-                <p>The operator in the Union decides if goods can come in, and carries the responsibility. If you need an animal feed supplements exporter in Madrid, we'd like to write to them straight away.</p>
-                <p>The road's described on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who fell over? <a href="../contact-us.php" title="Contact Us">Write to us</a> or call +91-8475070000.</p>
+                <p>The operator in the Union decides whether goods can enter and be placed on the market. If you need an animal feed supplements exporter in Madrid, send us that company's questions together with your product list.</p>
+                <p>You can follow the planned order of work on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Which regions do you supply? <a href="../contact-us.php" title="Contact Us">Send us a short brief</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -284,7 +284,7 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How can I tell whether a supplement was worth it?</span>
+                        <span>How can I tell whether a supplement was worth its cost?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
@@ -294,11 +294,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which languages do you write in?</span>
+                        <span>Which languages can you work in?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>English, and label drafts in agreed languages. Contact us as an animal feed supplements exporter in Madrid with your item.</p>
+                        <p>We correspond in English and prepare label drafts in agreed languages. Contact us as an animal feed supplements exporter in Madrid with your product list.</p>
                     </div>
                 </div>
             </div>
@@ -329,7 +329,7 @@
     },
     {
       "@type": "Question",
-      "name": "How can I tell whether a supplement was worth it?",
+      "name": "How can I tell whether a supplement was worth its cost?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Compare the same figure before and after, with nothing else changed. An animal feed supplements supplier in Madrid should ask for that figure."
@@ -337,10 +337,10 @@
     },
     {
       "@type": "Question",
-      "name": "Which languages do you write in?",
+      "name": "Which languages can you work in?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "English, and label drafts in agreed languages. Contact us as an animal feed supplements exporter in Madrid with your item."
+        "text": "We correspond in English and prepare label drafts in agreed languages. Contact us as an animal feed supplements exporter in Madrid with your product list."
       }
     }
   ]

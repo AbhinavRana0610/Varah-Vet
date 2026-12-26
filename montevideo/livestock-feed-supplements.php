@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Montevideo | Varah";
-  $description = "Livestock feed supplement range from India for Montevideo beef, sheep and goat farms, feedlots, vets and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range for Montevideo buyers from Varah Healthcare, India: rumen, bloat, iron, bone and stress items for cattle and sheep.";
   $keyword = "Livestock Feed Supplements manufacturer in Montevideo,Livestock Feed Supplements supplier in Montevideo,Livestock Feed Supplements exporter in Montevideo,Third party manufacturing of livestock feed supplements in Montevideo,Private label livestock feed supplements in Montevideo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Montevideo</h1>
-                    <p class="vpro-product-subtitle">Three Stones on Three Cords, and the Old Rider Lets Them Whirl Round His Head</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Bone and Stress Support for Grazing and Finishing Stock</p>
 
                     <div class="vpro-product-features">
-                        <p>They hum. He lets go, they spin across the grass like a living star, wrap themselves round a fence post, and stay hanging there. Before there were fences and gates that was how they caught a running animal. Today he does it for the grandchildren, and hits nine out of ten. For beef, sheep and goat farms, feedlots, farm shops, vets and importers that need a livestock feed supplement manufacturer in Montevideo, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Cattle in Uruguay may spend winter on short native grass, spring on clover and their last months in a feedlot. Every change asks the rumen to adapt. For ranches, feedlots, sheep farms, vets and importers that need a livestock feed supplement manufacturer in Montevideo, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For suckler herds, steers, sheep, goats and calves</li>
                             <li><i class="fas fa-check"></i> For natural pasture, improved clover, oats, sorghum and grain</li>
                             <li><i class="fas fa-check"></i> For winter gaps, dry summers, weaning and feedlot entry</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> To accompany planned feed changes</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Out on the Grass</h2>
-                    <p class="vpro-science-desc">Duck!</p>
+                    <h2 class="vpro-science-title">Critical Weeks on the Ranch</h2>
+                    <p class="vpro-science-desc">Most losses fall into a few predictable periods.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Stone</h3>
-                                <p>Grass height. Measure it.</p>
+                                <h3>Late Winter</h3>
+                                <p>Short grass and pregnant cows meet at the same time.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Stone</h3>
-                                <p>Stocking rate. Do the sum.</p>
+                                <h3>Autumn Weaning</h3>
+                                <p>Calves lose milk, company and familiar feed in one day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Third Stone</h3>
-                                <p>Health. Ticks, worms, vaccines.</p>
+                                <h3>Feedlot Entry</h3>
+                                <p>Grass-fed steers need time before they can handle grain.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Swing,<br>Aim, Release</h2>
+      <h2>Moving From<br>Grass to Grain</h2>
       <p>
-        Three cords, one hand.
+        Allow two to three weeks for the full change.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Swing</h3>
+        <h3>Step 1: Settle</h3>
         <p>
-          Get all three moving at once.
+          Offer hay and clean water after transport and let the group rest.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Aim</h3>
+        <h3>Step 2: Step</h3>
         <p>
-          Pick one group, one season.
+          Raise grain in small stages and keep enough fibre in the ration.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Release</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Act early, not at the fence.
+          Look at dung, leftovers and any animal that stays away from the trough.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>All Three Have to Fly</h2>
-                <p>With one stone you only break a window. A livestock feed supplement manufacturer in Montevideo's market is met with the expectation that one product will bring down a problem which hangs on three cords: grass, number of animals, health. If one's missing the thing won't fly straight.</p>
-                <p>In winter grass hardly grows for ninety days. If you've saved standing feed in autumn, sown oats, and sold cull cows in time, you'll get through. A dry summer's the same with the signs reversed. A protein lick may make straw-like grass usable, if there's any.</p>
-                <p>On grass and clover in spring there's bloat. Weaning stress in March: low fence, hay, calm, vaccines done beforehand. Going into the feedlot takes three weeks of steps, and in those a yeast or herbal product can help, in the days on the label.</p>
-                <p>The 100 ml bottle's for mild bloat. If breathing's hard, vet or trocar, by somebody who can.</p>
-                <p>Sheep: check copper, look after feet, wool isn't made of powder. And whatever goes in must be allowed for your beef programme.</p>
-                <p>Swing them. Three socks with a potato in each, tied together, and everyone's allowed one throw at the post. But before that you call out what the potatoes mean. The son: grass! He forgets the other two, one's dragging on the ground, and the whole lot winds itself round his own neck. Laughter, untie him. That's you in July: you knew that you'd got four centimetres, and you kept all of the steers all the same. Now the neighbour. Grass, six centimetres. Animals, sold thirty. Health... health? He lets go before it's occurred to him, and it curves off to the left into the hedge. That's the calves with the ticks. The grandfather doesn't take a run-up at all. He turns his wrist, they hum, he says softly: seven centimetres, one cow to the hectare, tick dip was on Tuesday. And lets go. Whirr, clack, three times round the post. Applause. And where does the rumen stuff come in? He unwinds the cords. Here, he says, on the knot in the middle there's a drop of grease, so it doesn't chafe if you go from grass to grain in April. It's not a stone. If you throw with a drop of grease you don't hit anything. Darwin tried it when he was in the country, as he wrote. He caught his own horse. The gauchos roared with laughter, and said they'd never seen a man caught by himself.</p>
-                <p>Phosphorus and grams: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After ticks, with the vet: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's the grease on the knot. Which stone's dragging?</p>
+                <h2>Feed Changes on Uruguayan Ranches</h2>
+                <p>The amount of standing grass in autumn largely decides how the herd will come through winter. A livestock feed supplement manufacturer in Montevideo's market should say openly that no powder replaces missing forage. Measure grass height, check cow condition and compare both with head count. Selling empty and old cows early, and reserving some paddocks, usually brings more than a late purchase.</p>
+                <p>Sown oats and ryegrass can fill part of the winter gap, although young growth is watery. Mature summer grass has the opposite problem, with bulk but little protein. A protein supplement calculated by an adviser may help cattle use that dry material. Yeast, enzymes or herbs have a smaller role and cannot provide the missing nitrogen.</p>
+                <p>Weaning goes better when water, hay and secure fences are ready. Contact with the cows across a fence, quiet handling and vaccines given beforehand reduce losses. A stress product may be used for the days printed on its label. Coughing or fever in the group is a reason to call the veterinarian.</p>
+                <p>Steers that enter a feedlot straight from pasture are at risk of acidosis. Start with hay and a modest amount of concentrate, then move up in steps over two to three weeks. Every animal needs trough space. Hungry cattle should never be given free access to grain, even after a delivery problem.</p>
+                <p>Bloat appears on young clover and lucerne, and also on finely ground grain. A 100 ml bloat product is available for mild cases on veterinary advice. Severe swelling on the left side with difficult breathing is an emergency that needs a vet immediately, because the animal can die in a short time.</p>
+                <p>Sheep graze beside cattle on many properties and need separate thought. Copper that is suitable for cattle can poison them, so read the total from all feeds first. Vaccination against clostridial disease should be up to date before lambs move to rich pasture. Farms in grass-fed or wool programmes must also check permitted ingredients.</p>
+                <p>Phosphorus and daily grams are explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, convalescence under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement should be bought for a known change, used for a set number of days and then stopped.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Montevideo</h2>
-                <p>Centimetres, head per hectare, last dip: with those three a livestock feed supplement supplier in Montevideo knows more than after an hour of talking.</p>
-                <p>Feedlots ask about steers arriving per month. A livestock feed supplement for them is mixed in through the feed, at a rate that's been calculated.</p>
-                <p>Have it checked against your beef protocol first.</p>
-                <p>Hanging in the tack room:</p>
+                <p>Describe the present feed, the next feed, animal weight and head count. A livestock feed supplement supplier in Montevideo can then say whether a rumen or stress item suits the plan.</p>
+                <p>Feedlots usually want larger packs, while sheep farms use small amounts at a time. Each livestock feed supplement needs directions by species and body weight.</p>
+                <p>Protect yeast and enzyme products from damp and high temperature.</p>
+                <p>Items for mixed cattle and sheep farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Breeders' societies could have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a> made.</p>
+                <p>Mills can arrange <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a ruminant line with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Montevideo</h2>
-                <p>Yeast, enzymes, herbs, species: checked by the importer for the ministry, and by you for your buyers. If you need a livestock feed supplement exporter in Montevideo, begin before autumn.</p>
-                <p>It hums on towards <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who got caught? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Cultures, enzymes and plant ingredients may each need review by the authority. If you want a livestock feed supplement exporter in Montevideo, ask us for the source and level of each one.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">how export orders are prepared</a>.</p>
+                <p>Before weaning or feedlot entry, <a href="../contact-us.php" title="Contact Us">tell us your plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>At what grass height does it get tight?</span>
+                        <span>At what grass height should I act?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Roughly below five centimetres on natural pasture, depending on type. Your adviser knows the local figures.</p>
+                        <p>Around five centimetres on short native pasture is a warning for many farms. Ask your adviser for the figure that suits your grass type.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a rumen product replace a protein lick?</span>
+                        <span>Does a rumen product replace protein on dry grass?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. The lick brings nitrogen that microbes need. The product only supports them for a time.</p>
+                        <p>No. Rumen microbes need nitrogen from feed. The product may only support a ration that already supplies it.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask the programme. A livestock feed supplement supplier in Montevideo gives you the full composition to show them.</p>
+                        <p>Ask the programme first. A livestock feed supplement supplier in Montevideo can give you the full composition for that check.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I order for a truck of weaners?</span>
+                        <span>Can I order for one group of weaners?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, with head, weight and days. Contact us as a livestock feed supplement exporter in Montevideo for the pack.</p>
+                        <p>Send head count, weight and number of days. Contact us as a livestock feed supplement exporter in Montevideo, together with your importer, for suitable packs.</p>
                     </div>
                 </div>
             </div>
@@ -313,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "At what grass height does it get tight?",
+      "name": "At what grass height should I act?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Roughly below five centimetres on natural pasture, depending on type. Your adviser knows the local figures."
+        "text": "Around five centimetres on short native pasture is a warning for many farms. Ask your adviser for the figure that suits your grass type."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a rumen product replace a protein lick?",
+      "name": "Does a rumen product replace protein on dry grass?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The lick brings nitrogen that microbes need. The product only supports them for a time."
+        "text": "No. Rumen microbes need nitrogen from feed. The product may only support a ration that already supplies it."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Is it allowed in grass-fed programmes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask the programme. A livestock feed supplement supplier in Montevideo gives you the full composition to show them."
+        "text": "Ask the programme first. A livestock feed supplement supplier in Montevideo can give you the full composition for that check."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I order for a truck of weaners?",
+      "name": "Can I order for one group of weaners?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with head, weight and days. Contact us as a livestock feed supplement exporter in Montevideo for the pack."
+        "text": "Send head count, weight and number of days. Contact us as a livestock feed supplement exporter in Montevideo, together with your importer, for suitable packs."
       }
     }
   ]

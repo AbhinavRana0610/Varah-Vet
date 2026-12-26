@@ -1,5 +1,5 @@
-<?php $page_title = "Poultry Feed Supplements in Saint John’s | Varah";
-  $description = "Poultry feed supplements supplier in Saint John’s: Varah Healthcare, India, offers toxin, gut, shell and water items for farms, shops and vets.";
+<?php $page_title = "Poultry Feed Supplements Supplier in Saint John’s | Varah";
+  $description = "Poultry feed supplements for Saint John’s egg farms, broiler growers and shops from Varah Healthcare, India: toxin, gut, liver, vitamin and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Saint John’s,Poultry Feed Supplements supplier in Saint John’s,Poultry Feed Supplements exporter in Saint John’s,Third party manufacturing of poultry feed supplements in Saint John’s,Private label poultry feed supplements in Saint John’s";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Saint John’s</h1>
-                    <p class="vpro-product-subtitle">More Than a Hundred Stone Towers Stand About in the Fields, and Once Each Had Sails and Turned Its Head Into the Wind</p>
+                    <p class="vpro-product-subtitle">Gut, Liver, Toxin and Shell Support for Island Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>They were for crushing sugar cane. The top was made of wood, with a long pole reaching to the ground, and men, enslaved ones, pushed it round until the sails were facing the trade wind. If you got it wrong nothing moved, or everything flew to bits. Now goats stand in them. One's been given back its sails. The wind's the same. For layer and broiler farms, yard keepers, shops, vets and importers that need a poultry feed supplements manufacturer in Saint John’s, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Island poultry farms rely on imported feed and have to protect birds from heat, salty water and storms. Those conditions influence every choice of supplement. For egg farms, broiler growers, feed sellers, vets and importers that need a poultry feed supplements manufacturer in Saint John’s, VARAH HEALTHCARE offers toxin, gut, liver, shell and vitamin support from India for clearly defined uses.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For egg farms, broiler growers, shops and yards</li>
-                            <li><i class="fas fa-check"></i> For imported feed, maize, soya and local greens</li>
-                            <li><i class="fas fa-check"></i> For heat, stale feed, salty water, shells, gut and storms</li>
-                            <li><i class="fas fa-check"></i> First see where the wind's from</li>
+                            <li><i class="fas fa-check"></i> For egg farms, broiler growers, shops and small flocks</li>
+                            <li><i class="fas fa-check"></i> For imported complete feed and farm-mixed rations</li>
+                            <li><i class="fas fa-check"></i> For heat, gut, liver, toxins and shells</li>
+                            <li><i class="fas fa-check"></i> For short use, as the label directs</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Long Pole</h2>
-                    <p class="vpro-science-desc">Where is it coming from?</p>
+                    <h2 class="vpro-science-title">Housing Comes First</h2>
+                    <p class="vpro-science-desc">A well-placed shed saves feed and birds.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Trade Wind</h3>
-                                <p>Free cooling, if the shed lets it in.</p>
+                                <h3>Direction</h3>
+                                <p>Let the prevailing breeze pass across the width of the house.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pole</h3>
-                                <p>Your hand. Small turns every day.</p>
+                                <h3>Roof</h3>
+                                <p>Use an overhang and a light surface to reduce sun and rain.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tower</h3>
-                                <p>A sound shed. It stays when it blows.</p>
+                                <h3>Openings</h3>
+                                <p>Fit wire that admits air and keeps out wild birds.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Feel,<br>Turn, Fix</h2>
+      <h2>Checking a New<br>Feed Delivery</h2>
       <p>
-        With a wet finger.
+        Do it before the bags are stacked.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Feel</h3>
+        <h3>Step 1: Date</h3>
         <p>
-          Notice heat, smell and draught.
+          Read the production or expiry date on several bags.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Condition</h3>
         <p>
-          Open and shut sides as needed.
+          Refuse wet, mouldy, torn or insect-damaged feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fix</h3>
+        <h3>Step 3: Turnover</h3>
         <p>
-          Tie it all down before a storm.
+          Buy only what the flock can finish while it is fresh.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Way Is Your Shed Facing?</h2>
-                <p>The best supplement for hens on this island's free, and it comes from the east. A poultry feed supplements manufacturer in Saint John’s market says that without being asked. A shed with its long side across the wind, open at the sides, wire, a roof that sticks out and is painted white: the hens eat, lay, and stay alive at two in the afternoon. A closed one with a tin roof's an oven.</p>
-                <p>Then water: covered tank, shaded pipe, tested for salt. When it's thirty-three a hen drinks half a litre.</p>
-                <p>Then feed. It's come across the sea, it's got a date. Two months in the heat, and vitamins fade, fat goes rancid, mould starts. Buy for four weeks. A binder can hold on to part of certain toxins at low levels, but mustn't be an excuse for musty feed.</p>
-                <p>After that some days of help, by the label: something for the liver or gut on a vet's advice, vitamins in a heatwave or after a storm, coarse grit for shells.</p>
-                <p>Medicines from the vet, waiting times. Report many deaths.</p>
-                <p>Storm coming: ropes over the roof, feed high up, water in drums.</p>
-                <p>Turn it. On the lawn stands an upturned barrel with a hen in it, on top of that a kitchen chair with four tablecloths tied to it, those are the sails. The uncle's pushing the pole. It's not moving! He pushes harder, to the left, there's no wind there, that's the wall. The hen's panting. Wet your finger, says the grandmother. He licks, he holds it up. It's cold on this side. So round, all the way, the girl's helping, the nephew's hanging on to it with his feet off the ground. Now. Flap. Flap flap. It's turning! And down there a cool stream of air goes through the barrel, in at the front, out at the back. The hen shuts her beak. What's that smell? asks the vet. That's from March. Out! The new one, with a date, and because she had the other for a week there's something for the liver, for ten days. In the evening it's getting dark in the east, quite yellow. Sails off! Rope over it, double, stone on top. Next morning the chair's in the neighbour's tree. The barrel's standing. In the restored mill the sails are only put on for a few days a year now. An old man goes there each time, whose great-grandmother had to feed the rollers. He doesn't look at the sails. He puts his hand on the stone. It's warm.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements come after the wind. Is your finger wet?</p>
+                <h2>Protecting Feed, Water and Birds</h2>
+                <p>A cool, airy house does more for hens at two in the afternoon than any bottle. A poultry feed supplements manufacturer in Saint John’s market should ask about the building first. Air must move at bird height, the roof should not radiate strong heat and the flock needs room. Avoid catching or moving birds in the hottest part of the day.</p>
+                <p>A laying hen may drink half a litre on a very hot day. Tanks and pipes should be shaded, and the water needs testing if it comes from a well, a pond or a tank that is nearly empty. High salt causes wet droppings. Electrolytes would add to it, so they must be planned carefully.</p>
+                <p>Feed loses quality during weeks in a hot container and store. Vitamins decline, fat becomes rancid and moisture supports mould. Use a pallet, leave space along the wall and finish older bags first. A binder may reduce the effect of some toxins at low levels, but feed that smells musty or shows mould must not be given.</p>
+                <p>Hens that lay thin-shelled eggs should receive complete layer feed and coarse calcium in the afternoon. Look at age, heat and disease before adding a liquid. Dirty or cracked eggs also point to nests, collection times or handling. A short written count helps to find where most damage occurs.</p>
+                <p>Gut and liver products are for a limited time after the likely cause has been identified. Worms, coccidiosis, spoiled feed and bacterial disease can look alike to the owner. A vet or livestock officer can arrange an examination. Medicines need the correct withdrawal period for eggs and meat, even in a small flock.</p>
+                <p>Prepare for storms while the weather is calm. Secure loose roofing, raise feed above flood level and store clean water in covered containers. Afterwards, remove dead birds and wet litter quickly. Report unusual losses. Wild birds and shared crates can bring infection, so keep feed covered and clean equipment before reuse.</p>
+                <p>See <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for young birds, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for labelled use in layers. Poultry feed supplements should follow a clear finding and never excuse old feed, poor water or a hot house.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Saint John’s</h2>
-                <p>Which way does it face, what's the temperature at two, what's the date on the feed? A poultry feed supplements supplier in Saint John’s begins with those. Then age and number.</p>
-                <p>Shops can sell what fits on a scooter. Poultry feed supplements in small tubs with a measuring spoon go best.</p>
-                <p>Out of the sun, not on the tank.</p>
-                <p>In the other towers:</p>
+                <p>Give us flock size, bird age, type of feed, water source and the change you noticed. A poultry feed supplements supplier in Saint John’s can then discuss a small number of options.</p>
+                <p>Shops need packs that suit fifty hens as well as five hundred. Poultry feed supplements should carry a table for both, based on the label dose.</p>
+                <p>Close the pack at once, because humid air spoils powders.</p>
+                <p>Select by bird age or purpose:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Shops might set <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">sails of their own</a>.</p>
+                <p>Egg producers can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pack under their farm name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Saint John’s</h2>
-                <p>Permits, ingredients, wording: importer. If you need a poultry feed supplements exporter in Saint John’s, plan for six months, and let it arrive before the storms.</p>
-                <p>With the trade wind: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Flap? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Each product needs its own ingredient check before shipment. When you contact a poultry feed supplements exporter in Saint John’s, please mention whether you want a powder for feed or a product for water.</p>
+                <p>Freight and storage planning is under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export orders</a>.</p>
+                <p>To describe your flock, <a href="../contact-us.php" title="Contact Us">write to our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>So that the prevailing wind blows across its width and the low sun does not shine in. Ask your livestock office.</p>
+                        <p>The prevailing breeze should cross its width, and low sun should not shine deep inside. Ask your livestock office about the site.</p>
                     </div>
                 </div>
 
@@ -279,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Up to about half a litre a day, sometimes more. It must stay cool.</p>
+                        <p>About half a litre on a very hot day, sometimes more. The water must be cool, clean and always available.</p>
                     </div>
                 </div>
 
@@ -289,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It costs vitamins and appetite and can make them ill. A poultry feed supplements supplier in Saint John’s should tell you to throw it out.</p>
+                        <p>It can reduce appetite and make birds ill. A poultry feed supplements supplier in Saint John’s should tell you to discard it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have small tubs?</span>
+                        <span>Do you have small packs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, that can be planned. Contact us as a poultry feed supplements exporter in Saint John’s with the number of hens.</p>
+                        <p>Pack sizes vary by product. Contact us as a poultry feed supplements exporter in Saint John’s with the number of hens.</p>
                     </div>
                 </div>
             </div>
@@ -317,7 +316,7 @@
       "name": "How should a hen house face?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "So that the prevailing wind blows across its width and the low sun does not shine in. Ask your livestock office."
+        "text": "The prevailing breeze should cross its width, and low sun should not shine deep inside. Ask your livestock office about the site."
       }
     },
     {
@@ -325,7 +324,7 @@
       "name": "How much does a hen drink in the heat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Up to about half a litre a day, sometimes more. It must stay cool."
+        "text": "About half a litre on a very hot day, sometimes more. The water must be cool, clean and always available."
       }
     },
     {
@@ -333,15 +332,15 @@
       "name": "Is rancid feed dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It costs vitamins and appetite and can make them ill. A poultry feed supplements supplier in Saint John’s should tell you to throw it out."
+        "text": "It can reduce appetite and make birds ill. A poultry feed supplements supplier in Saint John’s should tell you to discard it."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have small tubs?",
+      "name": "Do you have small packs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, that can be planned. Contact us as a poultry feed supplements exporter in Saint John’s with the number of hens."
+        "text": "Pack sizes vary by product. Contact us as a poultry feed supplements exporter in Saint John’s with the number of hens."
       }
     }
   ]

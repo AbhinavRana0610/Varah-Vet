@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Madrid | Varah Healthcare";
-  $description = "Calcium liquid from India for Madrid importers, dairies, vets, layer farms and co-operatives from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Madrid importers, vets, dairies and egg farms. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with D3.";
   $keyword = "Calcium Liquid manufacturer in Madrid,Calcium Liquid supplier in Madrid,Calcium Liquid exporter in Madrid,Third party manufacturing of calcium liquid in Madrid,Private label calcium liquid in Madrid";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Madrid</h1>
-                    <p class="vpro-product-subtitle">Twelve Grapes at Midnight, One for Each Stroke, and Nobody Is Allowed to Start Early</p>
+                    <p class="vpro-product-subtitle">Timed Oral Calcium Support for Cows Selected by the Vet</p>
 
                     <div class="vpro-product-features">
-                        <p>On the last night of the year thousands stand under the clock with a little bag in their hands. At the first stroke, the first grape. Three seconds apiece. Anybody who starts too soon has none left at twelve, and anyone who dawdles stands there at five past with full cheeks. For dairies, vets, layer farms, co-operatives and importers that need a calcium liquid manufacturer in Madrid, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Timing has a strong effect on calcium support. Too much calcium in the dry period can be unhelpful, while help after a cow has collapsed is a task for the vet. For dairies, vets, egg farms and importers that need a calcium liquid manufacturer in Madrid, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> On the stroke, one by one</li>
+                            <li><i class="fas fa-check"></i> A calving list and written dose plan recommended</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Clock</h2>
-                    <p class="vpro-science-desc">Bag in hand.</p>
+                    <h2 class="vpro-science-title">The Right Time for Each Measure</h2>
+                    <p class="vpro-science-desc">Prevention starts weeks before the birth.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Quarter Chimes</h3>
-                                <p>Not yet! Those are only practice.</p>
+                                <h3>Close-Up Period</h3>
+                                <p>Feed a balanced dry cow diet planned by a nutritionist.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Strokes</h3>
-                                <p>Calving. Now, as printed.</p>
+                                <h3>First Hours</h3>
+                                <p>Selected cows may receive an oral product if fully alert.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Silence</h3>
-                                <p>It is over. Put the bag away.</p>
+                                <h3>Any Collapse</h3>
+                                <p>Give nothing by mouth and obtain veterinary treatment.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Peel,<br>Count, Swallow</h2>
+      <h2>Select,<br>Confirm, Record</h2>
       <p>
-        Seedless, please.
+        Use the same steps on every shift.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Peel</h3>
+        <h3>Step 1: Select</h3>
         <p>
-          Prepare it all in advance.
+          The vet names cows by age, yield and earlier cases.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Count</h3>
+        <h3>Step 2: Confirm</h3>
         <p>
-          Dose and gap by the label.
+          Check posture, awareness and swallowing before each dose.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Swallow</h3>
+        <h3>Step 3: Record</h3>
         <p>
-          She must do it by herself.
+          Note product, amount and time where the next worker will see it.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Chimes Beforehand Do Not Count</h2>
-                <p>Every year some fall for the four quarter chimes and start chewing. It's like that with calcium before calving. A calcium liquid manufacturer in Madrid's market must say plainly: in the days before, plenty of calcium's a mistake with most diets, for the cow's own supply then falls asleep. It should be woken up, with a lean or balanced close-up ration that a nutritionist's worked out.</p>
-                <p>Then come the strokes. In the first hours after the birth a cow that the vet's put on the list may get a dose, standing, awake, swallowing. The label says how much and when the next one's due, and when it's enough.</p>
-                <p>If she goes down, is cold and dozy, the game's over: vet, infusion, and nothing more in her mouth. She'd breathe it in.</p>
-                <p>In the EU, feeds for lowering the risk of milk fever have to meet fixed conditions. The importer finds out if our items do, and if Shatavari and Jivanti may be used in feed here. Without a yes there's no bottle.</p>
-                <p>Hens have their own midnight, they make the shell in the dark. Coarse lime in the late afternoon, cool water, healthy birds, and then the label. Calcium Gold: 6000 mg per 100 ml. Calcium Xtrapower: 3000 mg. Both with D3, B12 and phosphorus.</p>
-                <p>Practise the strokes. In the milking parlour everybody stands in a row with twelve grapes, and somebody bangs a ladle on the can. But first come the chimes, ding dong, ding dong, and of course two of them start. Out! What are you two called? Ten days too early and Because It Can't Do Any Harm. They have to stand at the back. Now the strokes. One. Two. It gets quick, it gets funny, someone's laughing, and with full cheeks one ought not to laugh, he coughs, he's got a grape in the wrong tube. Stop! That, says the vet, and she isn't laughing now, is exactly what happens with a cow that can't swallow. Everybody's quiet for a moment. Thump him on the back, he's all right. Third round, seriously: before each grape the person next to you nods, meaning, has swallowed. That way there are only four strokes for a cow, let's say, and between them many hours, and on a slip of paper it says at what time. Who's awake at three? The one with the cough. Good, he won't forget it. At the end twelve empty stalks lie there, and somebody sweeps them up, and shuts the bottle, and writes finished. People here believe that it brings luck for each month. In August nobody can say which grape that was.</p>
-                <p>What wakes up her own supply is at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, eggshells are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's got its strokes. Did you start too early?</p>
+                <h2>A Clear Calcium Plan for the Calving Pen</h2>
+                <p>Farmers sometimes give calcium during the last week of pregnancy to be cautious. A calcium liquid manufacturer in Madrid's market should explain the risk. With many diets, extra calcium at that stage makes the cow slower to use her own reserves. The close-up ration has to be planned as a system, with calcium, phosphorus, magnesium and potassium considered together.</p>
+                <p>Lucerne, often fed in Spain, needs particular attention because it can bring high calcium and potassium. A dry cow may be better served by another forage, depending on analysis. If the farm uses anionic salts, the nutritionist should check intake and urine pH. Changing one ingredient without the rest can upset the plan.</p>
+                <p>After birth, the list prepared by the vet becomes useful. Older cows, high producers and those with a history of milk fever may need early support. A product can be offered only while the cow stands, is alert and swallows normally. Follow the label for quantity and interval. Pour with care and never hold the head high.</p>
+                <p>Cold ears, unsteady steps and dullness can appear before collapse. Call the vet when these signs begin. A recumbent cow or one that cannot swallow must not be drenched, because fluid may enter her lungs. Keep her upright on her breastbone if this can be done safely, and wait for professional treatment. Write down when the signs began, because the vet will ask.</p>
+                <p>Feeds aimed at reducing milk fever risk can be subject to special conditions in the Union. The importer must establish whether each item qualifies, how it may be described and whether every herb is permitted. Until that review is complete, neither product should be offered for sale as a milk fever preparation.</p>
+                <p>Calcium Gold provides 6 grams, or 6000 mg, in 100 ml. Calcium Xtrapower provides 3000 mg in the same volume. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are part of each formula. Egg farms should consider hen age, health, water and coarse limestone before asking whether a liquid course is suitable.</p>
+                <p>Dry cow feeding can be discussed with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, while layer products are under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid has a short and specific task, and the calving record should show whether it was needed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Madrid</h2>
-                <p>To a calcium liquid supplier in Madrid give the close-up ration, calvings per month and the cases of the last year, and who's going to import.</p>
-                <p>Large herds inland think in canisters, farms in the north in bottles. Calcium liquid should be used up soon after opening.</p>
-                <p>Heat over forty degrees is bad for it, so it shouldn't be left in the milking parlour window.</p>
-                <p>More for the bag:</p>
+                <p>Prepare a list of due dates, lactation numbers and earlier cases. A calcium liquid supplier in Madrid can estimate pack needs from that list, with your vet making the clinical choice.</p>
+                <p>Large bottles are not always economical once opened. Compare the expected use of calcium liquid with the storage advice on the label.</p>
+                <p>Train night staff before the main calving period.</p>
+                <p>Read these beside calcium support:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Co-operatives can enquire about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles of their own</a>.</p>
+                <p>Vet groups can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs in their own design</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Madrid</h2>
-                <p>Dietetic purpose, plants, D3 total, species: four strokes for the importer. If you need a calcium liquid exporter in Madrid, he'll get the composition from us to go with them.</p>
-                <p>After midnight it's on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who coughed? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>For this product group, category and wording are as important as the formula. If you need a calcium liquid exporter in Madrid, ask the importer to review both together.</p>
+                <p>Learn how orders are prepared on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Do you know how many cows are at risk? <a href="../contact-us.php" title="Contact Us">Share the number</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why not give calcium in the last weeks before calving?</span>
+                        <span>Why not give extra calcium before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>With many diets that makes the cow's own release sluggish. Your nutritionist decides on the right system.</p>
+                        <p>With many diets it slows the release of the cow's own calcium. Your nutritionist should decide on the right system.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I know that she can swallow?</span>
+                        <span>How do I know that a cow can swallow safely?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>She is standing, alert, licks and chews. If in doubt give nothing and call the vet.</p>
+                        <p>She stands, looks alert, licks and chews. If you are in doubt, give nothing and call the vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it allowed in Spain?</span>
+                        <span>Can it be sold in Spain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after the importer has checked it. A calcium liquid supplier in Madrid should not sell it before that.</p>
+                        <p>Only after the importer has checked the product and claims. A calcium liquid supplier in Madrid should not offer it for sale earlier.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have a version for layers?</span>
+                        <span>Can laying hens receive it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Use depends on species and label. Contact us as a calcium liquid exporter in Madrid and mention hens at once.</p>
+                        <p>This depends on the approved species and directions. Contact us as a calcium liquid exporter in Madrid and mention hens in the first message.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why not give calcium in the last weeks before calving?",
+      "name": "Why not give extra calcium before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With many diets that makes the cow's own release sluggish. Your nutritionist decides on the right system."
+        "text": "With many diets it slows the release of the cow's own calcium. Your nutritionist should decide on the right system."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I know that she can swallow?",
+      "name": "How do I know that a cow can swallow safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "She is standing, alert, licks and chews. If in doubt give nothing and call the vet."
+        "text": "She stands, looks alert, licks and chews. If you are in doubt, give nothing and call the vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it allowed in Spain?",
+      "name": "Can it be sold in Spain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after the importer has checked it. A calcium liquid supplier in Madrid should not sell it before that."
+        "text": "Only after the importer has checked the product and claims. A calcium liquid supplier in Madrid should not offer it for sale earlier."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have a version for layers?",
+      "name": "Can laying hens receive it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use depends on species and label. Contact us as a calcium liquid exporter in Madrid and mention hens at once."
+        "text": "This depends on the approved species and directions. Contact us as a calcium liquid exporter in Madrid and mention hens in the first message."
       }
     }
   ]

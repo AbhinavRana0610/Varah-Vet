@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Sana'a | Varah";
-  $description = "Poultry feed supplements from India for Sana'a feed sellers, layer and broiler farms, vets, shops and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements from India for Sana'a feed sellers, layer and broiler farms and importers. Varah Healthcare offers toxin, gut and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Sana'a,Poultry Feed Supplements supplier in Sana'a,Poultry Feed Supplements exporter in Sana'a,Third party manufacturing of poultry feed supplements in Sana'a,Private label poultry feed supplements in Sana'a";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Sana'a</h1>
-                    <p class="vpro-product-subtitle">Each Lane of the Old Market Sells One Single Thing, and at the Head of Each Sits an Old Man Who Settles the Quarrels</p>
+                    <p class="vpro-product-subtitle">Feed, Gut, Liver and Shell Support for Commercial Houses and Home Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>The lane of raisins. The lane of salt. The lane of locks, clang, clang. If you want a nail you go where the nails are, and there are eleven men selling them, side by side, all friendly. Nobody'd dream of offering you soap there. In the evening the watchmen bolt the gates. If someone's scales are off everybody knows by noon tomorrow. For feed sellers, layer and broiler farms, vets, shops and importers that need a poultry feed supplements manufacturer in Sana'a, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>A poultry problem in the highlands may begin with stored feed, cold air, short winter days or poor water. Each cause needs a different answer. For feed sellers, layer and broiler farms, vets, shops and importers that need a poultry feed supplements manufacturer in Sana'a, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed sellers, egg farms, broiler growers and home flocks</li>
                             <li><i class="fas fa-check"></i> For imported maize and soya, sorghum, bran and scraps</li>
                             <li><i class="fas fa-check"></i> For toxins, cold nights, coastal heat, gut, liver and shells</li>
-                            <li><i class="fas fa-check"></i> One lane at a time</li>
+                            <li><i class="fas fa-check"></i> Product choice based on a visible, recorded problem</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Market Gate</h2>
-                    <p class="vpro-science-desc">Which lane, please?</p>
+                    <h2 class="vpro-science-title">Match the Sign With the First Check</h2>
+                    <p class="vpro-science-desc">These checks help before a vet arrives.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Lane of Water</h3>
-                                <p>Go there first. It is often that.</p>
+                                <h3>Fewer Eggs</h3>
+                                <p>Check day length, moult, age, feed intake and nesting places.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lane of Feed</h3>
-                                <p>Date, smell, moisture, amount.</p>
+                                <h3>Wet Droppings</h3>
+                                <p>Check water, salt, feed change, litter and possible gut disease.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lane of Bottles</h3>
-                                <p>The last one. Ask the old man there.</p>
+                                <h3>Pecking</h3>
+                                <p>Check space, light, feed access and external parasites.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Ask,<br>Turn, Weigh</h2>
+      <h2>Protect Feed<br>From Store to Trough</h2>
       <p>
-        No soap here.
+        Quality is easier to keep than to restore.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Ask</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Name the one thing that is wrong.
+          Read the date and look for damp, lumps, insects or musty smell.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Store</h3>
         <p>
-          Go to the lane where it belongs.
+          Use pallets, dry air and small deliveries where possible.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Weigh</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Check amounts on honest scales.
+          Empty old material from the trough before adding a fresh portion.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Lane Do You Belong In?</h2>
-                <p>Many people run straight to the lane of bottles. A poultry feed supplements manufacturer in Sana'a's market sends most of them back a few corners. No eggs? Lane of light: in winter they need lamps, or patience. Wet droppings? Lane of water. Coughing? Lane of air, then to the vet. Pecking? Lane of space. Dead ones in numbers? Straight to the vet, and shut the gate: Newcastle, flu.</p>
-                <p>The lane of feed's the longest. It's come a long way, may be old, may have got damp. Sniff, look at the date, throw out lumps. Toxin tests as far as they're available. A binder can catch a part of certain toxins at low levels. It doesn't make bad maize good.</p>
-                <p>If someone mixes for themselves with sorghum they need protein and calcium, not a tonic.</p>
-                <p>The lane of bottles, then, for some days with a reason: liver, gut, vitamins after stress, by the label. Antibiotics by a vet, with a waiting time.</p>
-                <p>Law, sanctions, bank, insurance, transport are cleared by the buyer first, approval and halal evidence by the importer.</p>
-                <p>Find your lane. The garden's divided by strings, a sign on each: WATER, LIGHT, FEED, AIR, BOTTLES. At the entrance sits the grandmother on a cushion, and next to her there's a hen that isn't laying. The uncle's been running for an hour. He's been in BOTTLES four times, he's got his arms full. She's still not laying. Come here, says the grandmother, how many hours is it light at present? He looks up. Ten. Turn left, then. In LIGHT there's the nephew with a lamp, on at five, off at nine in the evening, he writes it on the post. And what does she eat? In FEED the girl puts her nose into the sack, and pulls a face: lumps, from the summer. New one. The old one had been in there for two weeks, so now, says the vet, now you may have one out of BOTTLES, that one, for the liver, eleven days, and put the rest back. He puts them back. It takes him a while. On the ninth day there's an egg in the lane of light. The quarrel over whose it was is settled by the grandmother. She has it soft-boiled. The scales in that market used to be checked by a man with a set of brass weights in his sleeve. He came without saying anything. A seller of raisins once put his thumb on the pan. That's all known about him. It's three hundred years ago. There's still a lane where, if someone leans on something, they say: mind your raisins.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements stand in the last lane. Left or right?</p>
+                <h2>Solving Feed and Housing Problems Step by Step</h2>
+                <p>Shops are often asked for something to increase eggs. A poultry feed supplements manufacturer in Sana'a's market should ask about light first. Layers commonly need around fourteen hours of steady daily light during production. In winter a safe lamp may help, provided the hens are old enough and well fed. Moulting birds need time to rest and grow new feathers.</p>
+                <p>Imported maize, soya and compound feed may pass through several stores before use. Look at the production date and refuse bags that are wet or mouldy. Throwing away the visible lump is not enough, as toxins can spread through material that looks normal. Testing is advisable whenever a suitable laboratory is available.</p>
+                <p>A binder can reduce exposure to certain toxins at low levels if it is mixed at the stated rate. It does not kill mould or make spoiled grain fit for use. Some farms spend money on a binder while leaving bags on a damp floor. A few wooden pallets would give a better return.</p>
+                <p>People who mix their own feed may use sorghum in place of some maize. The recipe must still supply protein, calcium, phosphorus, salt, vitamins and trace elements. Ask a poultry nutritionist for a complete formula. A water-soluble vitamin does not correct a home mix that lacks protein or limestone.</p>
+                <p>Birds on the coastal plain need shade, air movement and cool water during hot months. Highland houses need protection from draughts at night while damp air is still able to escape. Write the lowest and highest temperature on the wall each day. The same figures explain many changes in feed intake.</p>
+                <p>Newcastle disease, avian influenza and other infections can cause sudden losses. Close the farm to visitors, keep dead birds away from dogs and children, and report the case. Antibiotics do not work against viruses. Where they are prescribed for bacteria, complete the course and observe the withholding time.</p>
+                <p>More detail is available on <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements should follow a proper look at feed, light, water and health, with a set date to decide whether they helped.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Sana'a</h2>
-                <p>One symptom, one date, one number: a poultry feed supplements supplier in Sana'a finds the lane with that. Then age, light, feed, water.</p>
-                <p>Shops sell to flocks of ten and of ten thousand. Poultry feed supplements in two sizes will do for both.</p>
-                <p>Shut, dry, not beside the soap.</p>
-                <p>In the other lanes:</p>
+                <p>Give the bird type, age, flock size and three recent changes you have observed. A poultry feed supplements supplier in Sana'a can use this short report to rule out unsuitable items.</p>
+                <p>Feed sellers may supply farms with thousands of birds as well as families with ten hens. Poultry feed supplements need separate directions for feed mills, water tanks and small home troughs.</p>
+                <p>Close every opened bag before leaving the store.</p>
+                <p>Compare products by poultry stage:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Sellers might open <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a stall of their own</a>.</p>
+                <p>Feed sellers can add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their name to selected products</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Sana'a</h2>
-                <p>The buyer's advisers speak first, then we check, then the authority. If you need a poultry feed supplements exporter in Sana'a, count on time, and on the chance of a no.</p>
-                <p>Out through the gate: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Which lane? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Approval questions differ for binders, enzymes, herbs and vitamins. When you need a poultry feed supplements exporter in Sana'a, first complete the legal checks and then ask the importer to review one product group at a time.</p>
+                <p>The process is outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For help with product selection, <a href="../contact-us.php" title="Contact Us">tell us what has changed</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do hens stop laying in winter?</span>
+                        <span>Why do hens lay less in winter?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Too little light, moult or cold. Fourteen hours of steady light helps, with good feed.</p>
+                        <p>Short days, moult, cold and lower feed quality are common reasons. Steady light can help mature, healthy layers.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I do with lumpy feed?</span>
+                        <span>Can lumps be removed from damp feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Don't feed it. Mould may have made toxins you can't see.</p>
+                        <p>Do not use it. Toxins may be present in parts that look clean.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I mix my own feed with sorghum?</span>
+                        <span>Can sorghum be used in home-mixed feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, with a recipe for protein, calcium and vitamins. A poultry feed supplements supplier in Sana'a should point you to a nutritionist.</p>
+                        <p>Yes, within a balanced recipe. A poultry feed supplements supplier in Sana'a should refer you to a nutritionist for the full formula.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have packs for ten hens?</span>
+                        <span>Are there packs for ten hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Small ones can be planned. Contact us as a poultry feed supplements exporter in Sana'a after your own checks.</p>
+                        <p>Ask about current small sizes. Contact us as a poultry feed supplements exporter in Sana'a and state how the product will be given.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do hens stop laying in winter?",
+      "name": "Why do hens lay less in winter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Too little light, moult or cold. Fourteen hours of steady light helps, with good feed."
+        "text": "Short days, moult, cold and lower feed quality are common reasons. Steady light can help mature, healthy layers."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I do with lumpy feed?",
+      "name": "Can lumps be removed from damp feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Don't feed it. Mould may have made toxins you can't see."
+        "text": "Do not use it. Toxins may be present in parts that look clean."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I mix my own feed with sorghum?",
+      "name": "Can sorghum be used in home-mixed feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with a recipe for protein, calcium and vitamins. A poultry feed supplements supplier in Sana'a should point you to a nutritionist."
+        "text": "Yes, within a balanced recipe. A poultry feed supplements supplier in Sana'a should refer you to a nutritionist for the full formula."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have packs for ten hens?",
+      "name": "Are there packs for ten hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Small ones can be planned. Contact us as a poultry feed supplements exporter in Sana'a after your own checks."
+        "text": "Ask about current small sizes. Contact us as a poultry feed supplements exporter in Sana'a and state how the product will be given."
       }
     }
   ]

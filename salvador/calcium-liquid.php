@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Salvador | Varah Healthcare";
-  $description = "Calcium liquid from India for Salvador dairies, egg farms, vets, wholesalers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Salvador dairy farms, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Salvador,Calcium Liquid supplier in Salvador,Calcium Liquid exporter in Salvador,Third party manufacturing of calcium liquid in Salvador,Private label calcium liquid in Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Salvador</h1>
-                    <p class="vpro-product-subtitle">Three Blows With the Machete, the Green Coconut Is Open, and You Drink Something That Took Nine Months to Get In There</p>
+                    <p class="vpro-product-subtitle">Short-Term Calcium Support at Calving and During Lay</p>
 
                     <div class="vpro-product-features">
-                        <p>He holds it in his hand, quite casually. Chop, chop, turn, chop. A lid, a straw, ice cold. The tree's been standing on the beach all this time, drinking salt water, and carrying it up fifteen metres, drop by drop, and shutting it into a skull. You're finished in two minutes. When it's empty he cuts it in half, and makes you a spoon out of its own shell. For dairies, egg farms, vets, wholesalers and importers that need a calcium liquid manufacturer in Salvador, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Bones are the cow's calcium reserve, and good feeding through the year keeps them supplied. An oral liquid only helps a selected cow through the hours around calving. For dairy farms, egg farms, vets, shops and importers that need a calcium liquid manufacturer in Salvador, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Two minutes to drink, nine months to fill</li>
+                            <li><i class="fas fa-check"></i> Sizes from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Beach Stall</h2>
-                    <p class="vpro-science-desc">One, please.</p>
+                    <h2 class="vpro-science-title">A Cow Down After Calving</h2>
+                    <p class="vpro-science-desc">Several conditions look alike at first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Tree</h3>
-                                <p>Feed and D3. It fills it slowly.</p>
+                                <h3>Milk Fever</h3>
+                                <p>More likely in older cows with high milk production.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Shell</h3>
-                                <p>Bone or eggshell. The real store.</p>
+                                <h3>Injury or Weakness</h3>
+                                <p>A hard birth or poor condition can stop a cow from rising.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Straw</h3>
-                                <p>A liquid. Quick, when time is short.</p>
+                                <h3>Botulism or Tick Fever</h3>
+                                <p>Both occur in grazing cattle and need a different response.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fill,<br>Open, Drink</h2>
+      <h2>Decide Before<br>You Drench</h2>
       <p>
-        Then throw away the straw.
+        Three checks take less than a minute.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fill</h3>
+        <h3>Step 1: Standing</h3>
         <p>
-          Build the store with daily feed.
+          If she cannot rise, call a vet and give nothing by mouth.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Open</h3>
+        <h3>Step 2: Swallowing</h3>
         <p>
-          Calving or laying draws on it.
+          Drooling or a limp tongue is a reason to stop.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Drink</h3>
+        <h3>Step 3: On the List</h3>
         <p>
-          Top up once if it runs short.
+          Use the product for cows chosen with the vet.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Months Has It Been Filling?</h2>
-                <p>You can't pour anything into a coconut through the straw. A calcium liquid manufacturer in Salvador's market keeps on having to say so, in friendly terms: a cow's bones are filled with minerals over a year, in feed, with phosphorus and sun. The bottle's for the two minutes.</p>
-                <p>The two minutes are calving, for cows that give a lot of milk, older ones, or ones that were down last time. The vet marks them. By mouth, standing, swallowing, then again as the label says. One that's lying there with cold ears needs it in the vein, and that's not something you do yourself.</p>
-                <p>Beef zebus with one calf at foot hardly ever get milk fever. If they're down it's hunger, or botulism from chewing bones, or tick fever. No bottle for that: vet.</p>
-                <p>Hens: complete layer feed, coarse limestone in the afternoon, D3, shade, cool water. For a heatwave a few days of liquid, if hens are on the label.</p>
-                <p>In Calcium Gold there are 6000 mg calcium in 100 ml, in Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari, Jivanti. Registration and herbs: for the importer to ask at the ministry.</p>
-                <p>Open one. Under the parasol stands the uncle with a rolling pin for a machete, and in front of him's a row of coconuts, those are the neighbours in green bathing caps. Next! The first is thirsty, she's just calved, on her fourth, thirty litres. Straw! Slurp. She's better, she gets up. He's thrilled. Now everybody gets a straw! The second one's a zebu, she's got a calf with her, and she's just chewing something in the shade. He puts the straw in her mouth. She looks at him. What's she chewing? asks the vet. A bone, says the girl. Take it away from her, quick! She doesn't need a drink, she needs phosphorus, all year. The third one's quite hollow. Knock: tock. You could put a hundred straws in her. She's had nothing but dry grass since last year. That's a job for the tree, says the grandmother, and she draws one on the parasol, with buckets going up, one a day. The uncle counts. That's three hundred and sixty-five. Do I have to do all that? No, says the grandmother, you've got to put them down, she'll do the carrying. On the beach they sort them by sound. The man taps with his finger and puts his ear to it, this one's for drinking, that one's for milk, that one's too old. A tourist asked if he could learn it. Of course, he said, give me your ear. He tapped on the tourist's forehead. Drinking, he said.</p>
-                <p>A job for the tree: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the straw. Knock: what does it sound like?</p>
+                <h2>Where Oral Calcium Helps and Where It Does Not</h2>
+                <p>Many cows in Bahia are beef zebus or crossbreds with moderate milk, and milk fever is uncommon among them. A calcium liquid manufacturer in Salvador's market should tell shops this openly. The product is relevant for older dairy cows with high yields, for cows with an earlier case and for others that a veterinarian has selected.</p>
+                <p>The feed in the last weeks before calving influences the risk. Cows need a separate ration with suitable fibre, enough magnesium and controlled calcium and potassium. A bottle on the day of birth cannot correct months of poor mineral supply. Nor should cows close to calving receive a calcium-rich mineral without advice.</p>
+                <p>For a listed cow that stands and swallows, follow the dose and interval on the label. Let her take small amounts at a slow pace, with the head in a natural position. Stop if she coughs. Fluid in the lungs causes severe pneumonia, which is harder to treat than the condition it was meant to help.</p>
+                <p>If a cow is lying down, treat it as urgent. Provide shade, turn her onto her breastbone if this can be done safely and phone the vet. Report the calving time, milk level, temperature and any chewing of bones. Injected calcium must be given by a trained person who watches the heart.</p>
+                <p>Weakness that began before calving points in another direction. Botulism can paralyse cattle on phosphorus-poor pasture, and tick fever brings fever and pale gums. Neither improves with a calcium drink. Removing carcasses, vaccination on advice and daily minerals are far more useful for beef herds.</p>
+                <p>Hens use a complete layer feed and coarse limestone for shell formation. In a heatwave, cool water and fresh air restore feed intake. A calcium liquid may be used for some days if the label names layers. Per 100 ml there are 6000 mg of calcium in Calcium Gold and 3000 mg in Calcium Xtrapower, both with Shatavari and Jivanti.</p>
+                <p>Year-round supply is explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, dry-cow feeding under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and egg quality under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. In a well-fed herd, calcium liquid remains a short aid for a few named cows.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Salvador</h2>
-                <p>Dairy or beef, how many litres, who was down? A calcium liquid supplier in Salvador taps first. For hens weeks, grit, midday heat.</p>
-                <p>Wholesalers near dairies need half-litre bottles. Calcium liquid for egg farms goes in canisters, with a dose per hundred litres.</p>
-                <p>In the shade, like everybody else.</p>
-                <p>From the same tree:</p>
+                <p>Tell us how many dairy cows calve each month and which strength your vet prefers. A calcium liquid supplier in Salvador can suggest bottle size and quantity.</p>
+                <p>Shops should ask whether the customer keeps dairy or beef cattle. Calcium liquid is seldom the right answer for a beef cow that cannot stand.</p>
+                <p>Keep bottles below the temperature on the label, also during transport.</p>
+                <p>Products for calving and laying periods:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers can open <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a stall of their own</a>.</p>
+                <p>Veterinary wholesalers can sell it under <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Salvador</h2>
-                <p>Shatavari, Jivanti, class, registration, Portuguese directions: with the importer. If you need a calcium liquid exporter in Salvador, clear the plants before anything else.</p>
-                <p>Down the beach: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Tock? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbal ingredients need review in Brazil before any order. Importers searching for a calcium liquid exporter in Salvador can request composition, directions and pack drawings for both strengths.</p>
+                <p>Liquid packing is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>For a pack comparison, <a href="../contact-us.php" title="Contact Us">ask Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,27 +274,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Rarely. Hunger, injury, tick fever or botulism are likelier. Call a vet.</p>
+                        <p>Milk fever is uncommon in beef cows. Hunger, injury, tick fever or botulism may be the cause, so call a vet and give nothing by mouth.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do cows chew bones, and is it dangerous?</span>
+                        <span>Why is bone chewing dangerous?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly from lack of phosphorus, and it can give them botulism. Remove carcasses, feed minerals, vaccinate on advice.</p>
+                        <p>It often shows a lack of phosphorus and can lead to botulism. Remove carcasses, feed minerals and vaccinate on veterinary advice.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to all fresh cows?</span>
+                        <span>Should every fresh cow receive it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It isn't needed. A calcium liquid supplier in Salvador should go by the vet's list.</p>
+                        <p>No. A calcium liquid supplier in Salvador should advise use only for cows on the vet's list.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Salvador with your buyers' needs.</p>
+                        <p>From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Salvador with the needs of your customers.</p>
                     </div>
                 </div>
             </div>
@@ -322,23 +322,23 @@
       "name": "My beef cow is down after calving. Is it calcium?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rarely. Hunger, injury, tick fever or botulism are likelier. Call a vet."
+        "text": "Milk fever is uncommon in beef cows. Hunger, injury, tick fever or botulism may be the cause, so call a vet and give nothing by mouth."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do cows chew bones, and is it dangerous?",
+      "name": "Why is bone chewing dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly from lack of phosphorus, and it can give them botulism. Remove carcasses, feed minerals, vaccinate on advice."
+        "text": "It often shows a lack of phosphorus and can lead to botulism. Remove carcasses, feed minerals and vaccinate on veterinary advice."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it to all fresh cows?",
+      "name": "Should every fresh cow receive it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It isn't needed. A calcium liquid supplier in Salvador should go by the vet's list."
+        "text": "No. A calcium liquid supplier in Salvador should advise use only for cows on the vet's list."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "Which sizes do you fill?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Salvador with your buyers' needs."
+        "text": "From 500 ml to 20 litres. Contact us as a calcium liquid exporter in Salvador with the needs of your customers."
       }
     }
   ]

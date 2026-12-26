@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Lisbon | Varah";
-  $description = "Dairy cattle feed supplements from India for Lisbon importers, dairy farms, island graziers, vets and mills from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements from India for Lisbon importers, dairies, vets and mills. Varah Healthcare offers energy, calcium, udder and breeding items.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Lisbon,Dairy Cattle Feed Supplements supplier in Lisbon,Dairy Cattle Feed Supplements exporter in Lisbon,Third party manufacturing of dairy cattle feed supplements in Lisbon,Private label dairy cattle feed supplements in Lisbon";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Lisbon</h1>
-                    <p class="vpro-product-subtitle">The Custard Tart Has Black Spots, and They Are Not a Mistake</p>
+                    <p class="vpro-product-subtitle">Nutrition Support for Housed Holsteins and Azorean Grazing Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>Puff pastry in a small tin, a cream of milk, egg yolk and sugar poured in, and then into an oven that's hotter than is good for any other cake. Eight minutes. The top blisters and scorches in places, underneath it stays soft. With half the heat for twice the time you'd get pudding. For dairy farms, island graziers, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Lisbon, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Portuguese milk comes mainly from two systems. In the north-west, high-yielding cows are fed maize silage and concentrate indoors. In the Azores, herds walk to green pasture for most of the year. For dairy farms, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Lisbon, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For housed Holsteins in the north and grazing herds on the islands</li>
                             <li><i class="fas fa-check"></i> For maize silage, ryegrass, pasture and concentrate</li>
                             <li><i class="fas fa-check"></i> For calving, peak milk, breeding and drying off</li>
-                            <li><i class="fas fa-check"></i> The right heat at the right minute</li>
+                            <li><i class="fas fa-check"></i> Chosen by lactation stage and condition score</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Oven</h2>
-                    <p class="vpro-science-desc">Do not open it.</p>
+                    <h2 class="vpro-science-title">Three Measures of a Fresh Cow</h2>
+                    <p class="vpro-science-desc">Records show more than appearance alone.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Pastry</h3>
-                                <p>Fibre in many thin layers.</p>
+                                <h3>Body Condition</h3>
+                                <p>Score at three fixed points: drying off, calving and week six of lactation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cream</h3>
-                                <p>Milk needs energy and protein.</p>
+                                <h3>Milk Ratio</h3>
+                                <p>A high fat to protein ratio in early milk can point to an energy shortage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Spots</h3>
-                                <p>Small losses. Normal, watched.</p>
+                                <h3>Rumination</h3>
+                                <p>Fewer cows chewing at rest suggests a fibre or sorting problem.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Line,<br>Fill, Bake</h2>
+      <h2>Group,<br>Feed, Review</h2>
       <p>
-        Eight minutes.
+        One ration rarely suits every cow.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Line</h3>
+        <h3>Step 1: Group</h3>
         <p>
-          Bring dry cows in good shape.
+          Separate heifers, fresh cows and dry cows where space allows.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fill</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          Raise the ration, not to the rim.
+          Match energy, fibre and minerals to each group.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Bake</h3>
+        <h3>Step 3: Review</h3>
         <p>
-          Watch the hot weeks closely.
+          Check condition and milk records every month.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Not Every Spot Is Burnt</h2>
-                <p>A cow that loses a bit of weight in early lactation isn't ill, she's in the oven. One that loses a lot of it is burning. A dairy cattle feed supplements manufacturer in Lisbon's market would like to help with telling the two apart: condition at drying off, at calving and six weeks later, milk fat against milk protein, a few ketone tests. Then you know if energy support's a question at all.</p>
-                <p>On the islands grass grows nearly all the year round, wet and quick. It lacks structure, and sometimes magnesium. Hay beforehand, magnesium on the vet's plan, and patience in spring are worth more there than a high-energy product.</p>
-                <p>In the maize regions of the north starch is plentiful and rumens are on edge. Check chop length, feed several times a day, and have sorting looked into.</p>
-                <p>Bypass fat's one option for healthy cows at the peak, when somebody has worked it out. It belongs in the calculation of all fats, and in Europe on the checklist of the importer too.</p>
-                <p>Udder: the first litre into the cup, separate cloths, dip, robots cleaned as well. A culture before antibiotics. Our product for the udder's a feed item, with no active drug.</p>
-                <p>Bake tarts. Three trays, one oven, and a chart on the kitchen door. On the first tray you write heifers, on the second fresh cows, on the third dry cows. All three go in at the same time, at the same heat, since that's simpler, says the one with the oven glove. After eight minutes the bell rings. Fresh cows: spots, trembling a bit in the middle, perfect. Heifers: their pastry's thinner, they're black at the edge. Dry cows: hm, they should never have been in this heat, they're running over, it smells of caramel and smoke. Open the window. So that's what happens with a single ration for everybody. Second round, and now each tray gets its own time and its own place in the oven, and someone stands in front of it and looks through the glass, without opening the door. That's what the condition score's for, you look without interfering. When do you take them out? When spots appear, not when they join up. A spot's half a point of condition. Write up the figures of ten cows as spots on the chart, with a burnt match. And the supplement? That's the cinnamon. It's on the table, in a shaker, and it's sprinkled on what's turned out well, on one tray. Nobody's ever saved a black one with cinnamon.</p>
-                <p>At calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> is the subject, in daily grams <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, in the paunch <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements stand on the table in a shaker. What do your spots look like?</p>
+                <h2>Feeding Dairy Cows by System and Stage</h2>
+                <p>Some weight loss after calving is normal because milk yield rises faster than appetite. A large loss is a warning. A dairy cattle feed supplements manufacturer in Lisbon's market should ask for condition scores and milk records before offering an energy product. If cows calve too fat, or if fresh cows compete for trough space, those faults need attention first.</p>
+                <p>Maize silage brings plenty of starch, and rumens can become unstable when chop length is too short or cows sort the ration. Push feed up often, check the mix along the whole trough and look at the dung. The nutritionist may adjust straw, chop length or buffer. Yeast or other rumen support has a role only once these points are in order.</p>
+                <p>Azorean pasture grows quickly in mild, wet weather. Young grass can be low in effective fibre, and spring growth may leave cows short of magnesium. Hay before grazing and a magnesium plan from the vet deal with both risks. Any supplement for these herds must fit the parlour or a covered trough, because there is no daily mixed ration.</p>
+                <p>Bypass fat adds energy without more starch. It can suit healthy cows near peak milk when the total fat in the diet has been calculated. Too much fat can reduce fibre digestion and intake. In the Union the importer also has to check the source of the fat before it is offered for ruminants.</p>
+                <p>Good udder health starts with clean beds, sound teats, a tested milking machine and a regular routine. A milk culture helps the vet to choose treatment. Our udder product is a feed supplement, so it has no place as a mastitis treatment. Uterine and breeding products need the same caution: fever, discharge or repeated returns to service call for an examination.</p>
+                <p>Summer heat affects herds on the mainland, and cows start to eat less well before they look distressed. Provide shade, fans, clean water and an evening feed. Move dry cows into the cooling plan too, since heat late in pregnancy can lower the next lactation. Supplements come after these measures.</p>
+                <p>Plan the calving period with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, daily minerals with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and rumen questions with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should be linked to a stage of lactation, entered in the ration sheet and withdrawn when the need has passed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to housed and grazing herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Lisbon</h2>
-                <p>Please don't write good milk to a dairy cattle feed supplements supplier in Lisbon, write three condition scores and the fat to protein ratio.</p>
-                <p>Island farms add the pasture analysis. Dairy cattle feed supplements for grazing herds have to be given in the parlour or in a trough.</p>
-                <p>Mills enclose the maximum amounts already in the concentrate.</p>
-                <p>Also from the oven:</p>
+                <p>Send herd size, average milk, main forage and recent fat and protein figures. A dairy cattle feed supplements supplier in Lisbon can use them to narrow the choice.</p>
+                <p>Island farms may add a pasture analysis. Dairy cattle feed supplements for grazing herds should be easy to measure at milking.</p>
+                <p>Mills should send the full concentrate specification, including added fat and trace elements.</p>
+                <p>Related products for dairy herds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Dairies with a farm shop or a co-operative of their own: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under your name</a>.</p>
+                <p>Co-operatives can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Lisbon</h2>
-                <p>What may be in it and what may be said about it is judged by the importer according to Union rules. If you need a dairy cattle feed supplements exporter in Lisbon, let them see the composition first.</p>
-                <p>The next tray is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Which tray was in too long? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Composition and claims must be reviewed under Union feed rules before sale. If you need a dairy cattle feed supplements exporter in Lisbon, let your importer see the ingredient list first.</p>
+                <p>Order preparation is covered under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which stage causes most trouble in your herds? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much weight loss after calving is normal?</span>
+                        <span>How much condition loss after calving is normal?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About half a condition point is common. More than that needs a look at feed, intake and health.</p>
+                        <p>About half a point is common. A larger loss needs a check of the ration, feed intake and health.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do cows on wet spring grass lack?</span>
+                        <span>What can wet spring grass lack for grazing cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often structure and magnesium. Ask your vet for a plan before turnout.</p>
+                        <p>It is often short of effective fibre and magnesium. Ask your vet for a plan before the cows go out.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do your energy products fit robot milking?</span>
+                        <span>Do your energy products suit robotic milking?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on form and permitted feeding system. A dairy cattle feed supplements supplier in Lisbon should have it checked.</p>
+                        <p>It depends on the product form and the feeding equipment. A dairy cattle feed supplements supplier in Lisbon should confirm this before you order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can we try it on a group?</span>
+                        <span>What should we send for a product review?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, once the importer has cleared it. Contact us as a dairy cattle feed supplements exporter in Lisbon with a comparison plan.</p>
+                        <p>Send the current ration and milk records. Contact us as a dairy cattle feed supplements exporter in Lisbon with your importer's details.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much weight loss after calving is normal?",
+      "name": "How much condition loss after calving is normal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About half a condition point is common. More than that needs a look at feed, intake and health."
+        "text": "About half a point is common. A larger loss needs a check of the ration, feed intake and health."
       }
     },
     {
       "@type": "Question",
-      "name": "What do cows on wet spring grass lack?",
+      "name": "What can wet spring grass lack for grazing cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often structure and magnesium. Ask your vet for a plan before turnout."
+        "text": "It is often short of effective fibre and magnesium. Ask your vet for a plan before the cows go out."
       }
     },
     {
       "@type": "Question",
-      "name": "Do your energy products fit robot milking?",
+      "name": "Do your energy products suit robotic milking?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on form and permitted feeding system. A dairy cattle feed supplements supplier in Lisbon should have it checked."
+        "text": "It depends on the product form and the feeding equipment. A dairy cattle feed supplements supplier in Lisbon should confirm this before you order."
       }
     },
     {
       "@type": "Question",
-      "name": "Can we try it on a group?",
+      "name": "What should we send for a product review?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, once the importer has cleared it. Contact us as a dairy cattle feed supplements exporter in Lisbon with a comparison plan."
+        "text": "Send the current ration and milk records. Contact us as a dairy cattle feed supplements exporter in Lisbon with your importer's details."
       }
     }
   ]

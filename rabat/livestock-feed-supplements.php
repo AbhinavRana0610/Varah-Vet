@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Rabat | Varah";
-  $description = "Livestock feed supplement range from India for Rabat sheep, goat, beef and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range from India for Rabat importers, sheep, goat and cattle farms. Varah Healthcare offers rumen, bloat, iron and bone support.";
   $keyword = "Livestock Feed Supplements manufacturer in Rabat,Livestock Feed Supplements supplier in Rabat,Livestock Feed Supplements exporter in Rabat,Third party manufacturing of livestock feed supplements in Rabat,Private label livestock feed supplements in Rabat";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Rabat</h1>
-                    <p class="vpro-product-subtitle">The Tree Is Full of Goats, They Are Standing on the Topmost Branches Like Fat Birds, and Not One Falls Down</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat, Iron and Bone Support for Barley, Straw and Grazing Diets</p>
 
                     <div class="vpro-product-features">
-                        <p>Crooked trunk, thorns, small hard leaves, and in it seventeen of them, black, white, brown, right out to the tips. They're after the fruit. Below it's been dry for months, not a blade. So they learnt to climb. The kernels come out again, and people press oil from them, that's nearly as dear as perfume. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Rabat, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Barley can carry a flock through a dry season, but it can also cause sudden illness when it is introduced too quickly. Straw, grazing and trough space need equal attention. For sheep, goat, cattle and dairy farms, vets and importers that need a livestock feed supplement manufacturer in Rabat, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For mountain flocks, steppe sheep, goats, feeders and dairies</li>
+                            <li><i class="fas fa-check"></i> For sheep, goats, beef cattle and dairy herds</li>
                             <li><i class="fas fa-check"></i> For straw, barley, browse, beet pulp, olive cake and berseem</li>
-                            <li><i class="fas fa-check"></i> For drought, first green, fattening for the feast and transport</li>
-                            <li><i class="fas fa-check"></i> Balance first, then the next branch</li>
+                            <li><i class="fas fa-check"></i> For drought, first green growth, fattening and transport</li>
+                            <li><i class="fas fa-check"></i> Roughage and trough space checked first</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Below the Argan Tree</h2>
-                    <p class="vpro-science-desc">Do not call out to them.</p>
+                    <h2 class="vpro-science-title">Common Feeds and Their Limits</h2>
+                    <p class="vpro-science-desc">Balance matters more than the number of ingredients.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Trunk</h3>
-                                <p>Fibre. Everything stands on it.</p>
+                                <h3>Barley</h3>
+                                <p>It supplies energy but needs gradual introduction and extra calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Outer Branch</h3>
-                                <p>Barley. Good, but it bends.</p>
+                                <h3>Beet Pulp</h3>
+                                <p>It offers digestible fibre and should be stored free of mould.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Balance</h3>
-                                <p>A calm rumen. It keeps them up.</p>
+                                <h3>Olive Cake</h3>
+                                <p>Its value varies, and spoiled or heavily used cake can cause trouble.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Climb,<br>Balance, Nibble</h2>
+      <h2>Roughage,<br>Grain, Observation</h2>
       <p>
-        Hoof by hoof.
+        Follow this order when feeding barley.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Climb</h3>
+        <h3>Step 1: Roughage</h3>
         <p>
-          Raise barley in small steps.
+          Give straw or hay so that animals do not eat grain when hungry.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Balance</h3>
+        <h3>Step 2: Grain</h3>
         <p>
-          Keep straw or hay beside it.
+          Divide the amount into meals and raise it in small steps.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Nibble</h3>
+        <h3>Step 3: Observation</h3>
         <p>
-          Several small meals, not one.
+          Look for loose dung, swollen flanks and animals that do not eat.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Far Out Are You?</h2>
-                <p>The best things always grow at the thin end. A livestock feed supplement manufacturer in Rabat's market knows the branch that breaks most often: barley. In dry years sheep live off it, bought dearly, tipped out in a heap. The strong ones eat two kilos and lie there bloated in the evening, the weak ones get none.</p>
-                <p>So: straw first, room for all at the trough, barley in two or three goes, over two to three weeks a bit more each time. Fattening rams for the big feast need the same slow climb, and watch out for bladder stones with lots of barley and bran. Your vet knows about calcium in the ration for that.</p>
-                <p>Olive cake and beet pulp are a good help, if they aren't mouldy.</p>
-                <p>First green after the rain, wet berseem: bloat, enterotoxaemia. Vaccinate beforehand, hay in the belly, short grazing.</p>
-                <p>In the change yeast, enzymes, herbs may support the rumen for the days on the label. For mild bloat a 100 ml bottle, on advice. If she's gasping: vet.</p>
-                <p>Climb. In the apple tree there are five of them, the aunt right at the bottom in the fork, she's straw, then the girl, the grandmother, oddly far up, and the uncle's got his eye on the last apple, right at the end of a branch like a finger. That's barley, he says, that's got strength in it. Step. Crack. Back! calls the vet. Straw first! He nibbles a bit of bark, offended. Then one foot. Wait. How's your stomach? Gurgling. Then stay there till Thursday. On Thursday another foot. The nephew, meanwhile, has eaten four apples at one go, he's hanging over a branch like a wet towel and groans. Down with him, he's to walk, the small bottle, and tomorrow hay. For the uncle there's something folded in a leaf, for the rumen, for a week, exactly for the piece where it bends. He's getting there. Another foot. He's got it! The branch bows, he bows with it, and it holds. From below the neighbours are taking photos. Tourists' buses stop on the road there, and if there are no goats up it, somebody puts them there, for a coin, and ties them on. The real ones climb by themselves, at dawn, when nobody's about. You recognise them because they aren't looking at the camera.</p>
-                <p>For any height: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After fluke and nose bots: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's folded into the leaf where it bends. Crack?</p>
+                <h2>Safe Feeding During Drought, Green Growth and Fattening</h2>
+                <p>The strongest sheep reach the trough first, so an average barley amount can be misleading. A livestock feed supplement manufacturer in Rabat's market should ask about trough length before discussing yeast or herbs. If all animals cannot eat together, some may receive a dangerous amount while others stay hungry. More space or separate groups can correct this at once.</p>
+                <p>For sheep that are new to grain, about 100 grams per head can be a cautious starting point, with straw available. Increase it in small steps for two to three weeks. Divide the daily amount into at least two meals. The final level depends on body weight, growth target and the rest of the ration, so ask an adviser.</p>
+                <p>Fattening rams on barley and bran need special mineral balance. These feeds contain far more phosphorus than calcium and may contribute to bladder stones in males. Clean water, suitable limestone and correct salt can reduce the risk. A ram that strains, kicks at his belly or passes little urine needs urgent veterinary care.</p>
+                <p>The first green growth after rain is attractive but low in fibre. Offer hay before grazing and limit time on wet berseem or young legumes. The vet can arrange vaccination against enterotoxaemia in good time. Watch lambs and hungry animals most closely, because they may eat quickly and become ill within hours.</p>
+                <p>Bloat may be mild at first and then become severe. A 100 ml product can have a role in an early, mild case when a vet advises it. A very tight left side, heavy breathing or collapse is an emergency. Keep the animal standing if possible and obtain professional help without waiting for a drink to work.</p>
+                <p>Rumen herbs, enzymes and live yeast may support a planned change for the days on the label. They do not make mouldy pulp or olive cake safe. Goats that browse in dry areas also need water and minerals. Before giving a cattle product to sheep, check copper and the approved species list.</p>
+                <p>Combine <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> with a calculated ration, use <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> after diagnosis and keep milking cow needs under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can support steady feeding, but gradual change and enough roughage carry most of the work.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Rabat</h2>
-                <p>How many grams of barley, in how many meals, with what beside it? A livestock feed supplement supplier in Rabat looks up into the tree with you. Species, weight, head, date of the feast.</p>
-                <p>Shops sell most in the ten weeks before the feast. A livestock feed supplement for rams should be ready with a calendar then.</p>
-                <p>Live yeast doesn't belong in a tin shed.</p>
-                <p>On other branches:</p>
+                <p>Send animal numbers, average weight, daily barley, roughage and trough length. A livestock feed supplement supplier in Rabat can then see whether feeding management is the first problem.</p>
+                <p>Some farms need only a few measured packs for a short period. A livestock feed supplement for a co-operative may be supplied in several sizes with the same directions.</p>
+                <p>Separate cattle and sheep products in the store.</p>
+                <p>Support for ruminant farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Co-ops might climb with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed mills may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a flock product under their brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Rabat</h2>
-                <p>Yeast, enzymes, herbs, halal evidence, authorisation: importer. If you need a livestock feed supplement exporter in Rabat, reckon backwards from the feast, at least half a year.</p>
-                <p>One branch further: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Standing firmly? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Import checks should name the yeast strain, enzyme activity and each herb. If you need a livestock feed supplement exporter in Rabat, request these details before the pack is designed.</p>
+                <p>Preparation continues under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>How much barley do your animals receive? <a href="../contact-us.php" title="Contact Us">Tell us the full ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That depends on weight and practice. Begin with about 100 grams and raise it slowly with straw.</p>
+                        <p>It depends on weight and adaptation. Begin with about 100 grams a day, provide straw and raise the amount slowly.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why do fattening rams get bladder stones?</span>
+                        <span>Why do fattening rams develop bladder stones?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Barley and bran bring much phosphorus and little calcium. Ask your vet to balance the ration.</p>
+                        <p>Barley and bran contain much phosphorus and little calcium. Ask a vet to balance minerals and check water intake.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can sheep have olive cake?</span>
+                        <span>Can sheep eat olive cake?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Fresh or well stored, in moderation. A livestock feed supplement supplier in Rabat should warn about mould and copper.</p>
+                        <p>Fresh or well-stored cake can be used in moderation. A livestock feed supplement supplier in Rabat should warn about mould and the total ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a pack for five rams?</span>
+                        <span>Can small packs be prepared?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, that can be planned. Contact us as a livestock feed supplement exporter in Rabat with weeks and dose.</p>
+                        <p>They can be discussed with the importer. Contact us as a livestock feed supplement exporter in Rabat with group size and planned days.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "How much barley can a sheep eat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That depends on weight and practice. Begin with about 100 grams and raise it slowly with straw."
+        "text": "It depends on weight and adaptation. Begin with about 100 grams a day, provide straw and raise the amount slowly."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do fattening rams get bladder stones?",
+      "name": "Why do fattening rams develop bladder stones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Barley and bran bring much phosphorus and little calcium. Ask your vet to balance the ration."
+        "text": "Barley and bran contain much phosphorus and little calcium. Ask a vet to balance minerals and check water intake."
       }
     },
     {
       "@type": "Question",
-      "name": "Can sheep have olive cake?",
+      "name": "Can sheep eat olive cake?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fresh or well stored, in moderation. A livestock feed supplement supplier in Rabat should warn about mould and copper."
+        "text": "Fresh or well-stored cake can be used in moderation. A livestock feed supplement supplier in Rabat should warn about mould and the total ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a pack for five rams?",
+      "name": "Can small packs be prepared?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, that can be planned. Contact us as a livestock feed supplement exporter in Rabat with weeks and dose."
+        "text": "They can be discussed with the importer. Contact us as a livestock feed supplement exporter in Rabat with group size and planned days."
       }
     }
   ]

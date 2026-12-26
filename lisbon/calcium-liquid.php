@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Lisbon | Varah Healthcare";
-  $description = "Calcium liquid from India for Lisbon importers, dairies, vets, layer farms and farm shops from Varah Healthcare: Calcium Gold and Xtrapower, with D3.";
+  $description = "Calcium liquid from India for Lisbon importers, dairies, vets and egg farms. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Lisbon,Calcium Liquid supplier in Lisbon,Calcium Liquid exporter in Lisbon,Third party manufacturing of calcium liquid in Lisbon,Private label calcium liquid in Lisbon";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Lisbon</h1>
-                    <p class="vpro-product-subtitle">One Funicular Goes Up Because the Other Is Coming Down</p>
+                    <p class="vpro-product-subtitle">Calcium Gold and Calcium Xtrapower for the Calving Period</p>
 
                     <div class="vpro-product-features">
-                        <p>Two little carriages hang on the same cable on the steep street. In the middle, where the rails part, they pass each other, and the drivers nod. If one were missing, the other wouldn't budge, or would race downhill. For dairies, vets, layer farms, farm shops and importers that need a calcium liquid manufacturer in Lisbon, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>At calving, a cow suddenly sends large amounts of calcium into her first milk. Most animals adjust within a day or two, but older and high-yielding cows can fall behind. For dairies, vets, layer farms, farm shops and importers that need a calcium liquid manufacturer in Lisbon, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> What goes down must come up</li>
+                            <li><i class="fas fa-check"></i> Oral use only in animals that stand and swallow</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Steep Street</h2>
-                    <p class="vpro-science-desc">Mind the cable.</p>
+                    <h2 class="vpro-science-title">Calcium Demand Around Calving</h2>
+                    <p class="vpro-science-desc">The risk is highest in the first two days.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Going Down</h3>
-                                <p>Calcium into the first milk.</p>
+                                <h3>Before</h3>
+                                <p>Dry cow feed prepares the body to release its own calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Going Up</h3>
-                                <p>Calcium out of bone and feed.</p>
+                                <h3>At Calving</h3>
+                                <p>Colostrum draws calcium faster than the cow can replace it.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Middle</h3>
-                                <p>A few hours when it jams.</p>
+                                <h3>After</h3>
+                                <p>Appetite and bone reserves gradually restore the balance.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Couple,<br>Pass, Uncouple</h2>
+      <h2>Plan, Check<br>and Give</h2>
       <p>
-        Nod to each other.
+        A written routine keeps the work calm and correct.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Couple</h3>
+        <h3>Step 1: Plan</h3>
         <p>
-          Balance the dry ration.
+          List cows with past milk fever, high yield or several lactations.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Pass</h3>
+        <h3>Step 2: Check</h3>
         <p>
-          Help at the narrow point.
+          See that the cow is alert, on her feet and swallowing.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Uncouple</h3>
+        <h3>Step 3: Give</h3>
         <p>
-          Then she runs by herself.
+          Follow the label, pour slowly and allow pauses.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>The Counterweight</h2>
-                <p>The moment first milk shoots in, one carriage goes down fast. The other, her supply from bones and gut, has to come up just as fast. With most cows the two nod to each other in the middle. With some older, milky ones the lower carriage gets stuck, and that's what's called milk fever. A calcium liquid manufacturer in Lisbon's market offers a push for this moment. The cable's greased beforehand.</p>
-                <p>Greasing means: three weeks before calving a ration with little potassium, enough magnesium, and a mineral plan which the nutritionist's worked out. On the islands' lush, well-fertilised grass that's difficult, so dry cows often do better on hay and a leaner field there.</p>
-                <p>The liquid may be given to cows that the vet's named, as long as they stand and swallow, in the cheek, in portions, according to the label. If she lies down and becomes dull, it's an emergency for the vet, and nobody pours anything any more.</p>
-                <p>Whether the item's allowed as a feed in the Union, or as a dietetic feed with its own rules, is something the importer has to find out.</p>
-                <p>With hens it's worth checking age, heat, health, light and coarse lime before looking at a label. Calcium Gold has 6000 mg per 100 ml, Calcium Xtrapower 3000 mg, both with D3, B12, phosphorus, Shatavari and Jivanti.</p>
-                <p>Hang two buckets on a rope. The rope runs over a branch, or over the barn beam, one bucket's called milk and hangs at the top, the other's called supply and stands at the bottom. Now somebody pours water into milk, slowly at first, that's the days before. It sinks a bit, supply rises, they balance each other out, how lovely. And then she calves: a whole canful at once! Milk whizzes down, supply shoots up, bangs against the beam, and the rope jumps off the branch. So that's what happens. What could you have done? One says, put water in supply as well, quickly. That's the bottle. You try it out: canful on the left, cup on the right, at the same time. Better, but it still jerks. Another says that the rope's rough. Someone fetches soap and rubs the branch with it, for a long time, three weeks in the game, one minute in reality. Canful on the left. And look, it glides, and supply comes up by itself, without a cup. So soap for everyone, a cup for a few! Hang name tags on the two buckets for the cows that are calving in October, and decide for each one: soap, or soap and cup. The carriages up in town have been going for more than a hundred years, with people on board, school bags and shopping. And every evening somebody goes along the entire cable with a lamp and an oilcan.</p>
-                <p>After the middle it's on to <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for shells to <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the cup and not the soap. Which one do your cows get?</p>
+                <h2>Milk Fever Prevention in Portuguese Herds</h2>
+                <p>The best results come from work done before the calf arrives. A calcium liquid manufacturer in Lisbon's market should first ask how dry cows are fed. For about three weeks before calving they need a controlled ration with enough magnesium and moderate potassium. A mineral rich in calcium is often unsuitable in this period, so the nutritionist should set the plan.</p>
+                <p>Forage deserves a test. Grass from heavily manured fields may contain a lot of potassium, which makes it harder for the cow to mobilise calcium. This can matter in the north-west and on well-fertilised island pasture. Hay or silage from a leaner field may suit the dry group better, provided its analysis supports the choice.</p>
+                <p>Oral calcium is meant for selected cows. Your vet may name those from the third lactation onwards, former milk fever cases and very high producers. Give the liquid into the side of the mouth in small portions while the head is held in a natural position. Never force it, and stop at once if the cow coughs.</p>
+                <p>A cow that is lying down, dull, cold or unable to swallow must receive nothing by mouth. She could inhale the liquid. Prop her on her breastbone, protect her from sun or rain and call the veterinarian. This is an emergency, even when she was milking normally a few hours earlier. Keep the practice telephone number beside the calving pen, and tell every relief milker about this rule.</p>
+                <p>Records make prevention better each year. Count cases for every hundred calvings among older cows and note the feed used before each one. A rising figure points to the dry cow ration, not to a lack of bottles. It also helps a farm shop or vet to estimate realistic stock. Share the yearly figure with the nutritionist when the dry cow ration is reviewed.</p>
+                <p>The two strengths are 6000 mg calcium per 100 ml in Calcium Gold and 3000 mg in Calcium Xtrapower. Vitamin D3, B12, phosphorus, Shatavari and Jivanti are listed in both. For layers, check age, disease, heat and coarse limestone first. The importer must assess the herbs, vitamin levels, feed category and claims for each species.</p>
+                <p>Before and after this period, look at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Egg producers can compare <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid is a short-term support for chosen animals, and its value depends on a well-managed dry period.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Lisbon</h2>
-                <p>Potassium in the dry cow forage and cases per hundred calvings: start your letter to a calcium liquid supplier in Lisbon with those.</p>
-                <p>Shops have to know which category it's to be sold under. Calcium liquid without a cleared label stays in the warehouse.</p>
-                <p>Pack size follows cases and not herd size.</p>
-                <p>On the same cable:</p>
+                <p>State the number of calvings, recent milk fever cases and dry cow forage. A calcium liquid supplier in Lisbon can then discuss strength and a sensible pack size.</p>
+                <p>Farm shops should know the approved category and directions before they put calcium liquid on sale.</p>
+                <p>Keep opened containers closed, clean and away from summer heat.</p>
+                <p>Products used in the same plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Co-operatives: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with your own label</a>.</p>
+                <p>Practices and co-operatives may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Lisbon</h2>
-                <p>Shatavari, Jivanti, vitamins, category, wording: that's the importer's list, and it comes before the price. If you need a calcium liquid exporter in Lisbon, we'll send the composition for it.</p>
-                <p>The upper station is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Did it glide? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The review of a liquid includes its herbs, vitamins, closure and shelf life. If you need a calcium liquid exporter in Lisbon, ask for the complete composition before discussing price.</p>
+                <p>The order of checks for a new liquid is shown on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>Planning the next calving season? <a href="../contact-us.php" title="Contact Us">Contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why is lush grass bad for dry cows?</span>
+                        <span>Why can lush grass be unsuitable for dry cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It often contains a lot of potassium, which hinders the release of calcium at calving. Hay or leaner grass is safer.</p>
+                        <p>It often contains a lot of potassium, which can slow the release of calcium at calving. Test the forage first.</p>
                     </div>
                 </div>
 
@@ -290,21 +290,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it better than a bolus?</span>
+                        <span>Is a liquid better than a bolus?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We do not claim that. A calcium liquid supplier in Lisbon should let your vet compare form, category and evidence.</p>
+                        <p>We do not claim that. A calcium liquid supplier in Lisbon should let your vet compare the dose, form and evidence.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do we count cases properly?</span>
+                        <span>How should we count milk fever cases?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Per hundred calvings from the third lactation on. Contact us as a calcium liquid exporter in Lisbon with that figure.</p>
+                        <p>Count them per hundred calvings from the third lactation on. Contact us as a calcium liquid exporter in Lisbon with that figure.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why is lush grass bad for dry cows?",
+      "name": "Why can lush grass be unsuitable for dry cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It often contains a lot of potassium, which hinders the release of calcium at calving. Hay or leaner grass is safer."
+        "text": "It often contains a lot of potassium, which can slow the release of calcium at calving. Test the forage first."
       }
     },
     {
@@ -335,18 +335,18 @@
     },
     {
       "@type": "Question",
-      "name": "Is it better than a bolus?",
+      "name": "Is a liquid better than a bolus?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We do not claim that. A calcium liquid supplier in Lisbon should let your vet compare form, category and evidence."
+        "text": "We do not claim that. A calcium liquid supplier in Lisbon should let your vet compare the dose, form and evidence."
       }
     },
     {
       "@type": "Question",
-      "name": "How do we count cases properly?",
+      "name": "How should we count milk fever cases?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Per hundred calvings from the third lactation on. Contact us as a calcium liquid exporter in Lisbon with that figure."
+        "text": "Count them per hundred calvings from the third lactation on. Contact us as a calcium liquid exporter in Lisbon with that figure."
       }
     }
   ]

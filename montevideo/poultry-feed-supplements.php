@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Montevideo | Varah";
-  $description = "Poultry feed supplements from India for Montevideo feed mills, layer and broiler farms, vets and importers from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements for Montevideo feed mills, egg farms and broiler growers from Varah Healthcare, India: toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Montevideo,Poultry Feed Supplements supplier in Montevideo,Poultry Feed Supplements exporter in Montevideo,Third party manufacturing of poultry feed supplements in Montevideo,Private label poultry feed supplements in Montevideo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Montevideo</h1>
-                    <p class="vpro-product-subtitle">For Forty Days Men With Painted Faces Sing in the Street About What Went Wrong</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver and Shell Support for Mills, Layers and Broilers</p>
 
                     <div class="vpro-product-features">
-                        <p>Carnival lasts longer here than anywhere else. On stages in all quarters stand choirs of seventeen, in hats, frills and glitter, and in four-part harmony they sing about the price of bread, the minister, and the pothole in our street. People cry with laughter. And at the end the pothole's known all over town. For feed mills, layer and broiler farms, vets and importers that need a poultry feed supplements manufacturer in Montevideo, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry feed in Uruguay relies on maize, sorghum, wheat by-products and soya, and grain quality can vary with each harvest. For mills, egg farms, broiler companies, vets and importers that need a poultry feed supplements manufacturer in Montevideo, VARAH HEALTHCARE offers toxin, gut, liver, shell and vitamin support from India for use in feed or water as the label states.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For mills, egg farms and broiler integrators</li>
-                            <li><i class="fas fa-check"></i> For maize, sorghum, wheat bran, soya and sunflower meal</li>
-                            <li><i class="fas fa-check"></i> For toxins, tannins, heat, gut, liver and shells</li>
-                            <li><i class="fas fa-check"></i> Sing about it, then mend it</li>
+                            <li><i class="fas fa-check"></i> For diets with maize, sorghum, wheat bran and soya</li>
+                            <li><i class="fas fa-check"></i> For toxins, gut, liver, shells and hot weeks</li>
+                            <li><i class="fas fa-check"></i> Feed and water formats, by product label</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Neighbourhood Stage</h2>
-                    <p class="vpro-science-desc">Louder, at the back!</p>
+                    <h2 class="vpro-science-title">Finding the Cause of a Drop</h2>
+                    <p class="vpro-science-desc">Flock records narrow the search.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Chorus</h3>
-                                <p>All who work in the house.</p>
+                                <h3>Intake Falls</h3>
+                                <p>Suspect heat, stale feed, an empty line or disease.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Verse</h3>
-                                <p>One fault, named with humour.</p>
+                                <h3>Litter Turns Wet</h3>
+                                <p>Check drinkers, salt level, ventilation and gut health.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Encore</h3>
-                                <p>A product, if they still ask.</p>
+                                <h3>Shells Crack</h3>
+                                <p>Compare age, limestone size, heat and egg handling.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Paint,<br>Sing, Mend</h2>
+      <h2>Managing Grain<br>Before Mixing</h2>
       <p>
-        The whole street hears.
+        A careful intake check protects every flock.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Paint</h3>
+        <h3>Step 1: Sample</h3>
         <p>
-          Collect facts, not guesses.
+          Take grain from several points of the load.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Sing</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Say aloud what is wrong.
+          Check moisture, tannin in sorghum and the likely mould toxins.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Mend</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Fix it before next Friday.
+          Reject poor lots or let the nutritionist change the formula.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does the Street Already Know?</h2>
-                <p>Very often all the workers in a hen house know what's wrong, and only the boss doesn't. A poultry feed supplements manufacturer in Montevideo's market recommends a verse for it. If somebody sings that the third fan's been standing still since December, you won't need a heat product any more, you'll need an electrician.</p>
-                <p>Sorghum's a big thing in the feed here. High-tannin kinds take protein away from the birds, so ask the mill about the variety. Wheat and maize after wet harvests get tested for DON and fumonisins. A binder works against some of them, and proof per toxin's something you should ask for.</p>
-                <p>In summer: evening feeding, cool water, salts by the vet's plan, and fewer kilos per metre.</p>
-                <p>Shells crack at the end of lay, and the cause may be lime that's too fine, bronchitis, age or cages.</p>
-                <p>Antibiotics for growth don't belong here, and for illness it's by prescription, with a waiting time. Salmonella control and reporting of bird flu are for the authority.</p>
-                <p>Sing it. Everyone paints a stripe on their nose with soot, puts a bucket on their head, and has two lines, and they're about the hen house. The feed man begins, bass, very solemn: the sorghum's red, the sorghum's cheap, it makes the hens fall fast asleep. Where from? From another supplier, since March. Aha! The boss makes a note. Second voice, the girl who collects eggs: I count the cracked ones every day, I've told him twice, he walks away. Everyone looks at the foreman. He goes red under his soot. Row four, she says in her speaking voice, the belt's got a kink in it. It isn't the shells at all! Now the grandmother, high and cutting: the bucket stands, the bucket drips, there's something growing on its lips. Ugh. So the water line gets flushed tonight. Refrain, all together, with stamping. By now they've got five verses, four of which can be put right with a screwdriver, a phone call and a brush. In the fifth it's about liver, the vet found it, after the bad maize, and there somebody may sing of a product, with the rate and for how many days, and it must rhyme. It doesn't rhyme. It's written down all the same. The jury in the real theatre gives points for voices, text and costume. But the prize that counts, they say, is if on the way home a taxi driver's whistling your verse.</p>
-                <p>There's a verse on the first week at <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, on amino acids at <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>, and on eggs at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are the encore. What does your chorus sing?</p>
+                <h2>Grain Quality, Heat and Shell Strength</h2>
+                <p>Sorghum is a useful energy grain, but some types contain tannins that reduce protein digestion. A poultry feed supplements manufacturer in Montevideo's market should ask which kind the mill receives. Low-tannin sorghum can replace a good part of the maize when amino acids are balanced. A tannin test costs little compared with several weeks of uneven growth.</p>
+                <p>Rain near harvest encourages mould in wheat and maize. Deoxynivalenol, zearalenone and fumonisins behave differently, and no binder works equally well on all of them. Ask for evidence for each toxin and for the dose used in the test. Even then, a binder is a second safeguard. Lots that exceed the accepted limit have to be kept out of the mixer.</p>
+                <p>Summer heat arrives in spells, which gives birds little time to adjust. Fans, insulation, cool drinking water and fewer birds per square metre matter most. Feeding in the early morning and evening keeps intake up. Electrolytes or vitamins may be planned for a few hot days with the veterinarian, taking the salt in water and feed into account.</p>
+                <p>Egg farms lose money when shells weaken toward the end of lay. Coarse limestone in the afternoon helps hens form the shell at night. If cracks increase between the nest and the packing table, inspect belts and transfer points before changing the feed. Pale or wrinkled shells can follow infectious bronchitis and need a diagnosis.</p>
+                <p>Gut health improves with clean water lines, dry litter and a working coccidiosis programme. A gut or liver product may support birds for the label period once the cause is known. Used without a finding for months, it only adds cost and hides the question that should have been asked.</p>
+                <p>Antibiotics belong to veterinary treatment, with records and withdrawal periods for meat and eggs. Keep wild birds away from feed and water, change boots at the door and report sudden deaths to the authority. Avian influenza and Newcastle disease cannot be managed with a supplement.</p>
+                <p>The first week is covered in <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>, amino acids in <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> and calcium for hens in <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are most useful when a record shows the problem and the same record later shows the change.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Montevideo</h2>
-                <p>Two lines will do, rhyming or not: that's how a poultry feed supplements supplier in Montevideo gets to know the problem. Then age, breed, share of sorghum, weather.</p>
-                <p>Mills send tonnage and their premix. Poultry feed supplements must fit in with it, and not double what's there.</p>
-                <p>Ask those who collect the eggs.</p>
-                <p>Further verses:</p>
+                <p>Please share bird type, age, flock size, main grain and any laboratory result. A poultry feed supplements supplier in Montevideo can then narrow the choice to one or two items.</p>
+                <p>Mills look for even mixing and stability, and farms for easy dosing in water. Poultry feed supplements should be checked in your own mixer or dosing pump first.</p>
+                <p>Keep opened bags closed and use the oldest batch first.</p>
+                <p>Items for each stage of production:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills can write their own tune with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line under their brand</a>.</p>
+                <p>Egg companies and mills can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own poultry brand</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Montevideo</h2>
-                <p>Registration, species, claims and evidence are with the importer. If you need a poultry feed supplements exporter in Montevideo, name purpose, rate and tonnes a month.</p>
-                <p>The stage is moving on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who went red? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Binders, enzymes and plant extracts are assessed ingredient by ingredient. Anyone who needs a poultry feed supplements exporter in Montevideo should pass our composition sheets to the importer at the beginning.</p>
+                <p>Read the sequence on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>With test results in hand, <a href="../contact-us.php" title="Contact Us">write to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is red sorghum bad for hens?</span>
+                        <span>Is red sorghum unsuitable for hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not every kind. High tannin lowers protein use, so ask for a tannin test and have the formula adjusted.</p>
+                        <p>Colour does not prove it. High tannin lowers protein use, so ask for a tannin test and have the formula adjusted.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I tell weak shells from rough handling?</span>
+                        <span>How do I separate weak shells from rough handling?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Compare cracks at the nest with those after the belt. If they rise on the way, look at the equipment.</p>
+                        <p>Count cracks at the nest and again after the belt. If they rise along the way, inspect the equipment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does a liver product help after bad maize?</span>
+                        <span>Does a liver product help after mouldy maize?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It may support by label, once the maize is out. A poultry feed supplements supplier in Montevideo should say that in this order.</p>
+                        <p>Remove the maize first. A poultry feed supplements supplier in Montevideo may then suggest support for the label period, with your vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have proof per toxin?</span>
+                        <span>Can you show evidence for each toxin?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask for it by product. Contact us as a poultry feed supplements exporter in Montevideo with your test results.</p>
+                        <p>Ask for the data available on each product. Contact us as a poultry feed supplements exporter in Montevideo with your grain test results.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is red sorghum bad for hens?",
+      "name": "Is red sorghum unsuitable for hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not every kind. High tannin lowers protein use, so ask for a tannin test and have the formula adjusted."
+        "text": "Colour does not prove it. High tannin lowers protein use, so ask for a tannin test and have the formula adjusted."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I tell weak shells from rough handling?",
+      "name": "How do I separate weak shells from rough handling?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Compare cracks at the nest with those after the belt. If they rise on the way, look at the equipment."
+        "text": "Count cracks at the nest and again after the belt. If they rise along the way, inspect the equipment."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a liver product help after bad maize?",
+      "name": "Does a liver product help after mouldy maize?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It may support by label, once the maize is out. A poultry feed supplements supplier in Montevideo should say that in this order."
+        "text": "Remove the maize first. A poultry feed supplements supplier in Montevideo may then suggest support for the label period, with your vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have proof per toxin?",
+      "name": "Can you show evidence for each toxin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask for it by product. Contact us as a poultry feed supplements exporter in Montevideo with your test results."
+        "text": "Ask for the data available on each product. Contact us as a poultry feed supplements exporter in Montevideo with your grain test results."
       }
     }
   ]

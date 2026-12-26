@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Lisbon | Varah";
-  $description = "Poultry feed supplements from India for Lisbon importers, feed mills, layer and broiler farms, vets and shops from Varah Healthcare: toxin, gut, shell.";
+  $description = "Poultry feed supplements from India for Lisbon feed mills, egg and broiler farms, vets and shops. Varah Healthcare offers toxin, gut and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Lisbon,Poultry Feed Supplements supplier in Lisbon,Poultry Feed Supplements exporter in Lisbon,Third party manufacturing of poultry feed supplements in Lisbon,Private label poultry feed supplements in Lisbon";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Lisbon</h1>
-                    <p class="vpro-product-subtitle">The Roast Cockerel Got Up and Crowed, and the Innocent Man Went Free</p>
+                    <p class="vpro-product-subtitle">Toxin, Gut, Liver, Shell and Water Support for Layers and Broilers</p>
 
                     <div class="vpro-product-features">
-                        <p>A pilgrim is to be hanged for theft. He points to the judge's dinner: if I'm innocent, that bird will crow. And it did. Since then the painted cockerel's stood in every kitchen, black, with red hearts. Judges have been careful ever since. For layer and broiler farms, feed mills, vets, shops and importers that need a poultry feed supplements manufacturer in Lisbon, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>When egg numbers fall or litter turns wet, feed is often blamed first. The cause may instead be water, light, mites, heat or infection, and each needs a different answer. For layer and broiler farms, feed mills, vets, shops and importers that need a poultry feed supplements manufacturer in Lisbon, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For layers, broilers and free-range birds</li>
                             <li><i class="fas fa-check"></i> For maize, wheat, soya and sunflower</li>
                             <li><i class="fas fa-check"></i> For toxins, wet litter, winter air and shells</li>
-                            <li><i class="fas fa-check"></i> Hear the evidence before you sentence</li>
+                            <li><i class="fas fa-check"></i> Selected after house, feed and flock checks</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Courtroom</h2>
-                    <p class="vpro-science-desc">All rise.</p>
+                    <h2 class="vpro-science-title">Finding the Cause of a Production Drop</h2>
+                    <p class="vpro-science-desc">Check the simple points on the same day.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Accused</h3>
-                                <p>Usually it is the feed.</p>
+                                <h3>Light</h3>
+                                <p>A power cut can change the timer and shorten the day for hens.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Witnesses</h3>
-                                <p>Water meter, scale, thermometer.</p>
+                                <h3>Water</h3>
+                                <p>Blocked drinkers or warm lines reduce feed intake quickly.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cockerel</h3>
-                                <p>The post-mortem. He crows.</p>
+                                <h3>Parasites</h3>
+                                <p>Red mites feed at night and hide in cracks by day.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Charge,<br>Hear, Judge</h2>
+      <h2>Measure,<br>Test, Correct</h2>
       <p>
-        Order, please.
+        Use figures from your own flock.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Charge</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          State what is wrong, exactly.
+          Compare feed, water, weight, eggs and deaths with last week.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Hear</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Call all witnesses.
+          Send feed or birds to a laboratory when signs persist.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Judge</h3>
+        <h3>Step 3: Correct</h3>
         <p>
-          One verdict, one measure.
+          Repair the cause and then decide whether support is useful.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Do Not Hang the Feed Too Soon</h2>
-                <p>If hens lay worse it's the feed's fault. That's soon said, and the lorry driver gets to hear it. A poultry feed supplements manufacturer in Lisbon's market has seen feed go to the gallows that was innocent. It was the water, frozen or warm. It was the lamp that had failed. It was red mite, coming out only at night.</p>
-                <p>Red mite, by the way: go into the house at midnight with a torch and look under the perches. If they're there, no vitamin will help. Cleaning and an authorised product through the vet will.</p>
-                <p>Sometimes the feed really is guilty. Local maize from a wet harvest should be tested for fusarium toxins, that from a hot dry summer for aflatoxin. A binder's a feed additive in the Union with an authorisation of its own, so the importer has to check it by name and purpose.</p>
-                <p>For shells: age of flock, bronchitis, heat, coarse lime in the afternoon. For litter: drinkers, gut, salt, air.</p>
-                <p>Antibiotics only by prescription, and preventive group treatment's strictly limited. Bird flu suspicion: ring at once.</p>
-                <p>Hold court. The judge gets a dressing gown and a wooden spoon. On the accused's bench sits a sack of feed, tied up, saying nothing. The public prosecutor reads out: since the third of the month, six per cent fewer eggs. The room murmurs. Hang it! shouts someone at the back. Knock of the spoon. First witness: the water meter. It testifies that consumption's been down since the second. Since the second? A day earlier? Interesting. Second witness: the light timer. It stutters a bit. It'd had a power cut, it says, and since then it's been going on an hour later. How long's the day for the hens now? Thirteen hours. The sack of feed raises its head. Third witness, the scale: weights normal. Fourth, a sample from the sack itself, with a laboratory report, clean. Now the defence calls the cockerel, that's the vet with three post-mortems, and he crows: nothing wrong inside, healthy girls, they just think it's January. The verdict: not guilty. The timer's sentenced to be reset and to have a battery fitted. The sack's untied and may go home to the silo. And who's sitting on the bench beside it? A tin against poor laying performance, already bought. It wasn't even accused, but it's not needed. Take it back to the shop. Paint a small red heart on the timer so that somebody looks at it every week. The judge is keeping the dressing gown on. He's caught sight of a chicken on the lunch menu and is feeling a bit uneasy.</p>
-                <p>Juvenile court: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Calcium: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Poultry feed supplements are only called up after the verdict. Who did it?</p>
+                <h2>Practical Checks for Portuguese Poultry Farms</h2>
+                <p>A new delivery of feed and a drop in lay may happen in the same week without being connected. A poultry feed supplements manufacturer in Lisbon's market should ask about lighting, drinkers, vaccination and house temperature before naming a product. Keep a sample from every feed delivery, marked with date and batch, so that a real feed problem can be proved.</p>
+                <p>Red mite deserves a regular inspection. Visit the house after dark with a torch and look below perches, in nests and along cracks. Affected hens may be pale, restless and unwilling to use the nest. Cleaning and an authorised treatment chosen with the vet are required. Vitamins do not control the parasite.</p>
+                <p>Mills in Portugal use large amounts of imported maize as well as local grain. Damp harvests may favour Fusarium toxins, while hot and dry growing conditions can favour aflatoxin. Test by lot and origin. A binder is regulated as a feed additive in the Union, and the importer must confirm that the exact substance is permitted for its purpose.</p>
+                <p>Weak shells have several causes. Look at flock age, infectious bronchitis, heat, calcium particle size and the balance of phosphorus and vitamin D3. Coarse limestone offered in the afternoon is useful because shell is formed overnight. A liquid product should not be added until the total calcium intake is known. Keep a few broken and thin-shelled eggs for the vet, with the house and date written on the tray.</p>
+                <p>Wet litter may start with a leaking nipple, excess salt, gut disease or poor ventilation. Repair leaks and measure air quality. A post-mortem can show whether coccidia or bacteria are involved. Antibiotics are used on prescription only, with strict limits on group treatment, and withdrawal periods must be respected.</p>
+                <p>Free-range flocks need covered feed and clean water that wild birds cannot reach. Follow housing orders and report signs that could indicate avian influenza. In summer, check fans before the hot period begins. Birds should always have cool water, especially in the afternoon when they need it most.</p>
+                <p>Read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for young birds, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acid support and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for permitted use in layers. Poultry feed supplements have value when they respond to a measured need and do not hide a fault in the house.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Lisbon</h2>
-                <p>Send the case file to a poultry feed supplements supplier in Lisbon: what, since when, water, light, weights, laboratory, post-mortem.</p>
-                <p>Mills ask about authorised additive names, rate and heat stability. Poultry feed supplements without these data don't get into any formula here.</p>
-                <p>Shops look after flocks of ten hens and need spoon sizes.</p>
-                <p>More witnesses:</p>
+                <p>Describe the change, the date it began, the age of the flock and any test result. A poultry feed supplements supplier in Lisbon can then discuss items with a relevant purpose.</p>
+                <p>Mills usually ask for additive names, inclusion rate and heat stability. Poultry feed supplements should pass this review before they enter a formula.</p>
+                <p>Small shops may need packs with a measuring spoon.</p>
+                <p>More products for poultry businesses:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a poultry line under your own name</a>.</p>
+                <p>Egg brands and feed mills can explore <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label products</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Lisbon</h2>
-                <p>Additive by additive, claim by claim, that's how the importer goes through our composition. If you need a poultry feed supplements exporter in Lisbon, tell us which purpose it's about.</p>
-                <p>The appeal court is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Was the sack innocent? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Every additive and claim has to be checked for the intended species. If you need a poultry feed supplements exporter in Lisbon, name the exact purpose so that we can send the right composition.</p>
+                <p>Order documents are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>What has changed in your flock? <a href="../contact-us.php" title="Contact Us">Share your records</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,11 +264,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I find red mite?</span>
+                        <span>How can we find red mite?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At night with a torch under perches and in cracks, or with cardboard traps. Ask a vet about authorised treatment.</p>
+                        <p>Inspect perches and cracks with a torch at night, or use cardboard traps. Ask a vet about authorised treatment.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, they need an authorisation for the purpose. A poultry feed supplements supplier in Lisbon should have the importer check it.</p>
+                        <p>Yes, permission applies to a substance and purpose. A poultry feed supplements supplier in Lisbon should help the importer check it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you support a mill with data?</span>
+                        <span>Can you provide data for a feed mill?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, with composition, stability and batch analysis. Contact us as a poultry feed supplements exporter in Lisbon and name the item.</p>
+                        <p>Yes, composition and batch analysis are available for review. Contact us as a poultry feed supplements exporter in Lisbon and name the item.</p>
                     </div>
                 </div>
             </div>
@@ -313,10 +313,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I find red mite?",
+      "name": "How can we find red mite?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At night with a torch under perches and in cracks, or with cardboard traps. Ask a vet about authorised treatment."
+        "text": "Inspect perches and cracks with a torch at night, or use cardboard traps. Ask a vet about authorised treatment."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Are toxin binders regulated in the EU?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, they need an authorisation for the purpose. A poultry feed supplements supplier in Lisbon should have the importer check it."
+        "text": "Yes, permission applies to a substance and purpose. A poultry feed supplements supplier in Lisbon should help the importer check it."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you support a mill with data?",
+      "name": "Can you provide data for a feed mill?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with composition, stability and batch analysis. Contact us as a poultry feed supplements exporter in Lisbon and name the item."
+        "text": "Yes, composition and batch analysis are available for review. Contact us as a poultry feed supplements exporter in Lisbon and name the item."
       }
     }
   ]

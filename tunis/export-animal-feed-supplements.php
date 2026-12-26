@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Tunis</h1>
-                    <p class="vpro-product-subtitle">The Old Seafarers Here Built Their Ships From Planks With Letters on Them, A to A, B to B, and Could Put a Fleet in the Water in a Few Weeks</p>
+                    <p class="vpro-product-subtitle">Registration Data, Bilingual Labels and Consistent Documents for Sea Freight</p>
 
                     <div class="vpro-product-features">
-                        <p>Divers found a wreck, and on the wood there were letters painted, still legible after twenty-two centuries. Everything had been cut beforehand, marked, stacked. You didn't have to be a master. You had to be able to read. The harbour was as round as a plate, with a berth for each ship, numbered. Others were still felling the tree. For companies that need an export animal feed manufacturer in Tunis, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>A well-prepared order uses one product name, one reference and one set of figures from the first form to the last pallet. This saves time when an office, port or warehouse has a question. For companies that need an export animal feed manufacturer in Tunis, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and distributors</li>
-                            <li><i class="fas fa-check"></i> By sea to a port nearby, then by road</li>
-                            <li><i class="fas fa-check"></i> Registration, papers and label prepared and marked beforehand</li>
-                            <li><i class="fas fa-check"></i> A to A, B to B</li>
+                            <li><i class="fas fa-check"></i> Packing planned for sea freight and road delivery</li>
+                            <li><i class="fas fa-check"></i> Registration and label text confirmed by the importer</li>
+                            <li><i class="fas fa-check"></i> One order reference on every paper and pallet</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Stacked Planks</h2>
-                    <p class="vpro-science-desc">Where's C?</p>
+                    <h2 class="vpro-science-title">Papers to Prepare at Each Stage</h2>
+                    <p class="vpro-science-desc">Some are ready early. Others depend on the finished batch.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Letter</h3>
-                                <p>A reference. The same on every document.</p>
+                                <h3>Before Approval</h3>
+                                <p>Composition, specification, intended use and label draft.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stack</h3>
-                                <p>Prepared parts. Ready before they're called for.</p>
+                                <h3>Before Production</h3>
+                                <p>Written acceptance, final artwork, order terms and packing plan.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Round Harbour</h3>
-                                <p>A place for each item. Nobody searches.</p>
+                                <h3>Before Dispatch</h3>
+                                <p>Batch analysis, invoice, packing list and agreed certificates.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Mark,<br>Cut, Join</h2>
+      <h2>Check, Produce<br>and Match</h2>
       <p>
-        B to B.
+        Compare documents before the vehicle is loaded.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Mark</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          Give order, batch and pallet one code.
+          The importer confirms classification, permits and required languages.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Cut</h3>
+        <h3>Step 2: Produce</h3>
         <p>
-          Prepare papers ahead of production.
+          The agreed formula is mixed, tested, packed and coded.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Join</h3>
+        <h3>Step 3: Match</h3>
         <p>
-          Put it together quickly, once it's all there.
+          Names, counts, weights and batch numbers are compared line by line.
         </p>
       </div>
     </div>
@@ -198,13 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is There a Letter on It?</h2>
-                <p>An order has twelve papers, four people, two languages, and somebody says: the certificate from last week, you know the one. An export animal feed manufacturer in Tunis's trade network paints a letter on it. One reference for the order, on the invoice, the packing list, the analysis, the certificate, the pallet, the e-mail. Batch numbers the same everywhere, right down to the hyphen.</p>
-                <p>Then cut beforehand. The importer asks the ministry and the vet service: what's to be registered, which import permit, which certificates, legalised or not, what has to be on the label in Arabic and French, what's checked in port? As long as that's running we get composition, specification, stability, label draft ready. Once the permit's there it's only a matter of putting it together.</p>
-                <p>What can't be prepared: the batch analysis, that comes with the goods. And what we haven't got we mark in red on the first day.</p>
-                <p>Pack: strong sacks, double liners, wrapped pallets with a letter on each side. In summer the liquids not on top, not at the edge.</p>
-                <p>Where's C? On the lawn there's a heap of planks, the uncle's building a ship. He's got a hammer and enthusiasm. That fits there, roughly. That one there, roughly. By noon it looks like a hedgehog. The nephew, he's the cargo, is sitting inside and looking out through the holes, eleven of them. The grandmother says nothing, she fetches a pot of paint. Everything apart. The girl paints: A. And on that one, where it belongs, A too. B. B. The vet's got the papers next to her in a row, she's painting on those as well: this here's the one with the analysis, D, and that one's got to go with crate D. There's one missing! E. Better we notice on the grass than on the water. The aunt goes and sees about E, that takes eight days, they have tea. On the ninth the uncle calls: A! Two people run. B! Clack. C, D, E. It takes twenty minutes, he hasn't even got the hammer out. It floats. A girl in a museum was standing in front of the old wood. Her grandfather had been a ship's carpenter, he'd never been to school. How did they know which piece goes where? she asked. He bent down over it, he pointed to a sign. He couldn't read it, nobody had read that for ages. Here, he said, he's pressed harder. That's what I'd do too, if my lad's got to find it in the dark.</p>
-                <p>Quickly joined: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. What letter does your export animal feed order have?</p>
+                <h2>Organising an Import From First Enquiry to Dispatch</h2>
+                <p>The importer should open a file before discussing the final price. An export animal feed manufacturer in Tunis's trade network needs the intended use, species, product form and requested quantity to prepare the right data. The competent authority can then explain whether registration, an import permit or another approval applies. A similar product already on the market is not proof that a new one is accepted.</p>
+                <p>Label work should begin with facts. The importer provides the required Arabic and French text, including species, directions, warnings, storage, batch and responsible company. We can place approved text into a draft and check that the technical figures agree with our specification. We do not give a legal opinion on local wording.</p>
+                <p>Some documents can be prepared while an application is being reviewed. These include composition, technical description, packing proposal and label draft. A batch analysis belongs to goods that have actually been made, so it cannot be issued in advance. Tell us which certificates need legalisation or an original signature.</p>
+                <p>Use one short reference on the invoice, packing list, email subject and pallet label. The same product name and weight must appear everywhere. Even a missing hyphen in a batch number may lead to extra questions. Ask one person on each side to check the full set before dispatch.</p>
+                <p>Sea freight in summer needs strong liners, secure closures and stable pallets. Liquids require inner seals and cartons that can carry the weight above them. Discuss heat, moisture and remaining shelf life with the forwarder. Delivery terms should make clear who arranges freight and insurance and when responsibility changes.</p>
+                <p>Our responsibility is to manufacture the approved goods and provide the documents agreed in the contract. The importer remains responsible for registration, clearance, duty, storage, sale and local claims. We do not quote a fixed clearance time, because official review and port handling are outside our control.</p>
+                <p>Agree in advance how a problem will be handled. The importer should note damage on arrival, take clear photographs and record the batch numbers concerned. A prompt written message allows the forwarder, insurer and manufacturer to check their own part of the order.</p>
+                <p>A sensible first comparison includes <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Once the first export animal feed file is complete, later orders can use its structure while each new batch receives its own checks.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -222,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Tunis</h2>
-                <p>An export animal feed supplier in Tunis's trade network gives you a letter first. Then importer, item, species, volume, pack, permit.</p>
-                <p>A second order's three times as quick, if the first one was marked properly. So keep the export animal feed folder, don't tidy it away.</p>
-                <p>E's still missing.</p>
-                <p>In numbered berths:</p>
+                <p>For a complete quotation, send importer, species, item, pack, quantity, delivery term and document list. An export animal feed supplier in Tunis's trade network should confirm each point in writing.</p>
+                <p>Save approved files with a version number and date. Export animal feed labels are easier to control when an old draft cannot be mistaken for the final text.</p>
+                <p>Request extra time if a certificate needs legalisation.</p>
+                <p>Product files to begin with:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -234,7 +236,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>With your own figurehead: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Brand owners can combine this work with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label development</a>.</p>
             </div>
         </div>
     </section>
@@ -245,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Tunis</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Tunis's trade network, we answer for goods and papers as far as dispatch. Registration, permit, port, duty, road and sale are the importer's.</p>
-                <p>You get the list with letters in the first week.</p>
-                <p>A? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>As an export animal feed exporter in Tunis's trade network, Varah prepares goods and agreed papers up to the dispatch point stated in the contract. Local entry, distribution and customer advice are arranged by the importer.</p>
+                <p>Good preparation reduces avoidable questions, although no manufacturer can promise official approval.</p>
+                <p>To open a product file, <a href="../contact-us.php" title="Contact Us">send your import requirements</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -263,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What can be prepared before the permit's there?</span>
+                        <span>What can be prepared while approval is pending?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Data, label draft, specification, packing plan. Not production and not loading.</p>
+                        <p>Composition, technical data, packing details and draft labels. Production and loading should wait for written confirmation.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why one reference for everything?</span>
+                        <span>Why use the same reference on every document?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>So that office, port and store all find the same thing. It saves days if questions come up.</p>
+                        <p>It links the invoice, packing list, analysis and pallets, so a question can be answered without searching through several orders.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which languages are on the label?</span>
+                        <span>Which label languages can be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Whatever the authority requires, usually Arabic and French. An export animal feed supplier in Tunis's trade network works from your checked text.</p>
+                        <p>Your importer confirms the requirement. An export animal feed supplier in Tunis's trade network can prepare a draft from checked Arabic and French text.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does a first order take?</span>
+                        <span>How long does the first order take?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It depends mostly on registration, so ask there first. Contact us as an export animal feed exporter in Tunis's trade network.</p>
+                        <p>Approval, artwork and production all affect it. Contact us as an export animal feed exporter in Tunis's trade network for the production timeline.</p>
                     </div>
                 </div>
             </div>
@@ -312,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What can be prepared before the permit's there?",
+      "name": "What can be prepared while approval is pending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Data, label draft, specification, packing plan. Not production and not loading."
+        "text": "Composition, technical data, packing details and draft labels. Production and loading should wait for written confirmation."
       }
     },
     {
       "@type": "Question",
-      "name": "Why one reference for everything?",
+      "name": "Why use the same reference on every document?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "So that office, port and store all find the same thing. It saves days if questions come up."
+        "text": "It links the invoice, packing list, analysis and pallets, so a question can be answered without searching through several orders."
       }
     },
     {
       "@type": "Question",
-      "name": "Which languages are on the label?",
+      "name": "Which label languages can be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Whatever the authority requires, usually Arabic and French. An export animal feed supplier in Tunis's trade network works from your checked text."
+        "text": "Your importer confirms the requirement. An export animal feed supplier in Tunis's trade network can prepare a draft from checked Arabic and French text."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does a first order take?",
+      "name": "How long does the first order take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends mostly on registration, so ask there first. Contact us as an export animal feed exporter in Tunis's trade network."
+        "text": "Approval, artwork and production all affect it. Contact us as an export animal feed exporter in Tunis's trade network for the production timeline."
       }
     }
   ]

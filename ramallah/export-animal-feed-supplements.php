@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Ramallah</h1>
-                    <p class="vpro-product-subtitle">The Yellow Shared Taxi Leaves When Its Seventh Seat Is Taken, Not a Minute Sooner, and Nobody Asks When</p>
+                    <p class="vpro-product-subtitle">Documents, Packing and Reserve Stock Planned Before an Order Leaves India</p>
 
                     <div class="vpro-product-features">
-                        <p>An orange-yellow minibus, engine off, radio on. The driver's calling out the name of the town, long drawn out, like a song. Four are sitting in it. Five. A student with a cello counts as two. People chat, someone's handing round sunflower seeds. Then a woman comes running with bags, slides the door shut, and he's turning the key before she's sat down. For companies that need an export animal feed manufacturer in Ramallah, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>A consignment for this market depends on several approvals that only the buyer's side can obtain. Production should start when those answers are complete, not while one of them is still open. For companies that need an export animal feed manufacturer in Ramallah, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and distributors</li>
-                            <li><i class="fas fa-check"></i> Route, crossings and insurance judged by your own forwarder</li>
-                            <li><i class="fas fa-check"></i> Permits, approvals and papers before loading</li>
-                            <li><i class="fas fa-check"></i> It leaves when all seven are in</li>
+                            <li><i class="fas fa-check"></i> Legal, bank and insurance checks made first by the buyer</li>
+                            <li><i class="fas fa-check"></i> Transport route decided by the importer and forwarder</li>
+                            <li><i class="fas fa-check"></i> Batch papers prepared to an agreed list</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Taxi Rank</h2>
-                    <p class="vpro-science-desc">One more!</p>
+                    <h2 class="vpro-science-title">Answers Needed Before Production</h2>
+                    <p class="vpro-science-desc">Collect them in writing and keep them in one file.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Six Seats</h3>
-                                <p>Goods, tests, label, permit, bank, cover.</p>
+                                <h3>Permission</h3>
+                                <p>The importer confirms licences, product acceptance and entry conditions.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Seventh</h3>
-                                <p>Whichever paper is still missing.</p>
+                                <h3>Payment and Cover</h3>
+                                <p>The bank and the insurer agree to this particular transaction.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Key</h3>
-                                <p>Loading. It turns when all sit.</p>
+                                <h3>Carriage</h3>
+                                <p>The forwarder confirms the route, handling limits and pallet height.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Call,<br>Fill, Drive</h2>
+      <h2>Confirm, Produce<br>and Dispatch</h2>
       <p>
-        No sooner.
+        No stage starts before the previous one is closed.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Call</h3>
+        <h3>Step 1: Confirm</h3>
         <p>
-          Name all that must be there.
+          Agree on items, label, papers, delivery terms and responsibility.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fill</h3>
+        <h3>Step 2: Produce</h3>
         <p>
-          Tick each seat as it is taken.
+          Make, test, fill, seal and code the approved quantity.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Drive</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Then go, with nothing left behind.
+          Check the packing list against the pallets and hand over.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Is Still Missing?</h2>
-                <p>Anyone who drives off with six has got to pay for the seventh himself. An export animal feed manufacturer in Ramallah's trade network would rather sit with the engine off. On the seats there are: the importer's licence, approval of the product by the authority in charge, import permit, health and origin papers, the wording in Arabic, bank and payment, insurance and carrier.</p>
-                <p>Which offices are responsible for which part of the way, how goods get inland from the port, what's inspected, how long that can take, that the importer and their forwarder know. It changes. We suggest no route, no crossing, no day, and don't have opinions on it.</p>
-                <p>From us come composition, specification, batch analysis, certificates of manufacture, origin and halal as far as they exist, packing list, codes. If an inspection wants every sack to be countable we pack like that.</p>
-                <p>As the way can be long and warm: a long remaining shelf life, strong pallets, liners, pallet height by the forwarder's instructions.</p>
-                <p>Store at your end, so that a delay doesn't leave a trough empty.</p>
-                <p>Get in. The sofa plus three stools are the taxi, at the front sits the uncle with a frying pan, and he's calling out the name of the kitchen, long, with a trill. The aunt gets in, she's the goods, broad, with bags. One. The nephew: laboratory slip. Two. The girl: label, she's reading aloud from right to left. Three. Then the bank, that's the grandfather, he's got to look for his glasses. Four. The dog's insurance, he'd like the window. Five. And the grandmother, with a rubber stamp in her handbag, six. Off! says the uncle, and turns the key, he's hungry. Seven! they all shout. There's a stool empty. Who's that? Nobody knows. They look at the list. Permit for this very month. Oh. So engine off. Sunflower seeds go round. Someone tells of a wedding. The aunt's changed bags from one knee to the other. The uncle's calling again, quite softly now, more for himself. Then there are footsteps in the hall, quick ones: the vet, coat open, with a sheet, still warm. She pulls the door to, and before she's even sitting it's humming. The kitchen! Everybody claps, off they go. On long journeys someone passes the fare to the front, from hand to hand, and the change comes back the same way. It's always right. If somebody's a coin short, three hands are already reaching forward before he's said anything.</p>
-                <p>Ready passengers: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Which stool's empty on your export animal feed order?</p>
+                <h2>Preparing an Order With Fewer Surprises</h2>
+                <p>The first task is legal and not commercial. An export animal feed manufacturer in Ramallah's trade network can only prepare goods after the buyer has checked the applicable law, any restrictions, payment, insurance and transport with their own advisers. We make our own separate check before accepting an order. We do not give legal advice, recommend a route or comment on how a consignment should travel inland.</p>
+                <p>Next comes the product file. It normally contains the full composition, specification, sample label and a list of questions from the competent authority. The importer finds out whether health, origin or other certificates are needed and in which form. Send us the original wording of each request, because a small difference in a title can cause delay.</p>
+                <p>We can supply composition, specification, batch analysis, invoice, packing list and available manufacturing certificates. If a requested paper does not exist for an item, we will say so at the beginning. Evidence about ingredients of animal origin or halal status has to be requested separately for each product.</p>
+                <p>Packing should suit repeated handling and possible inspection. Cartons that carry a clear count, product name and batch code are easier to check than mixed pallets. Strong liners, inner seals for liquids and wrapped pallets reduce damage. The forwarder should give height and weight limits before the packing plan is approved.</p>
+                <p>Inland travel time cannot be promised by a manufacturer in another country. Importers therefore do well to order early, ask for long remaining shelf life and keep reserve stock of everyday items such as minerals. A farm should never have to stop a daily product because the next lot is waiting somewhere on the way.</p>
+                <p>Several co-ops may be able to combine their needs through one importer. A joint list lowers the number of separate documents and may fill pallets better. Agree beforehand who pays, who receives each item and who answers customers if a batch question arises.</p>
+                <p>Typical first items are <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Keep the first export animal feed order short, so that the importer can learn from it before adding liquids or products with live cultures.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,19 +223,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Ramallah</h2>
-                <p>Seven seats: an export animal feed supplier in Ramallah's trade network reads them out with you. Importer, item, species, volume, pack, permit, cover.</p>
-                <p>Several co-ops can fill one consignment through the same importer. Export animal feed gets cheaper that way, and there's just one set of papers.</p>
-                <p>We sit and wait, it's no trouble.</p>
-                <p>Already inside:</p>
+                <p>Send the importer's name, items, species, quantity, pack size and list of required papers. An export animal feed supplier in Ramallah's trade network can then prepare a quotation that matches the real order.</p>
+                <p>Use one order reference on every page. Export animal feed documents, pallets and emails are far easier to match when names, weights and batch numbers are written in the same way.</p>
+                <p>Decide who will receive the goods and record any damage at delivery.</p>
+                <p>Product groups for the first review:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
-                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For vets and wholesalers.</span></a>
+                    <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
                 </div>
-                <p>With your own sign on the roof: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Buyers with a registered brand may add <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Ramallah</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Ramallah's trade network, we answer for goods and papers as far as dispatch. Permits, entry, inspection, transport, insurance, duty and sale are for the importer.</p>
-                <p>For every seat that's taken you'll get a message.</p>
-                <p>One more? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Varah answers for making the agreed goods and preparing agreed papers up to dispatch. As an export animal feed exporter in Ramallah's trade network, we leave permits, entry, inspection, insurance, duty and local sale to the importer.</p>
+                <p>A written yes from each party protects both buyer and manufacturer.</p>
+                <p>When your checks are complete, <a href="../contact-us.php" title="Contact Us">send the order details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which port or crossing should goods use?</span>
+                        <span>Which port or route should be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We do not suggest one. Your importer and forwarder decide on the day.</p>
+                        <p>We do not recommend one. Your importer and forwarder make that decision under current rules.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I plan with uncertain times?</span>
+                        <span>How can I plan when arrival is uncertain?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Order early, keep reserve stock, ask for long shelf life. We give no arrival date.</p>
+                        <p>Order early, ask for long shelf life and hold reserve stock. We do not promise an arrival date.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can pallets be packed for inspection?</span>
+                        <span>Can goods be packed for easy inspection?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, countable and to a set height. An export animal feed supplier in Ramallah's trade network needs the instructions in writing.</p>
+                        <p>Yes. An export animal feed supplier in Ramallah's trade network needs the counting, height and marking instructions in writing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can co-ops order together?</span>
+                        <span>Can several co-ops order together?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through one importer. Contact us as an export animal feed exporter in Ramallah's trade network with one joint list.</p>
+                        <p>They can through one authorised importer. Contact us as an export animal feed exporter in Ramallah's trade network with a joint list.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which port or crossing should goods use?",
+      "name": "Which port or route should be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We do not suggest one. Your importer and forwarder decide on the day."
+        "text": "We do not recommend one. Your importer and forwarder make that decision under current rules."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I plan with uncertain times?",
+      "name": "How can I plan when arrival is uncertain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Order early, keep reserve stock, ask for long shelf life. We give no arrival date."
+        "text": "Order early, ask for long shelf life and hold reserve stock. We do not promise an arrival date."
       }
     },
     {
       "@type": "Question",
-      "name": "Can pallets be packed for inspection?",
+      "name": "Can goods be packed for easy inspection?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, countable and to a set height. An export animal feed supplier in Ramallah's trade network needs the instructions in writing."
+        "text": "Yes. An export animal feed supplier in Ramallah's trade network needs the counting, height and marking instructions in writing."
       }
     },
     {
       "@type": "Question",
-      "name": "Can co-ops order together?",
+      "name": "Can several co-ops order together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through one importer. Contact us as an export animal feed exporter in Ramallah's trade network with one joint list."
+        "text": "They can through one authorised importer. Contact us as an export animal feed exporter in Ramallah's trade network with a joint list."
       }
     }
   ]

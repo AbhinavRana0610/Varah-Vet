@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Saint John’s | Varah";
-  $description = "Calcium liquid from India for Saint John’s egg farms, cow keepers, vets, shops and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Saint John’s egg farms, cattle keepers, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Saint John’s,Calcium Liquid supplier in Saint John’s,Calcium Liquid exporter in Saint John’s,Third party manufacturing of calcium liquid in Saint John’s,Private label calcium liquid in Saint John’s";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Saint John’s</h1>
-                    <p class="vpro-product-subtitle">The Beach on the Sister Island Is Pink, and Only When You Kneel Down Do You See That It Is Made of Tiny Broken Shells</p>
+                    <p class="vpro-product-subtitle">Liquid Calcium for Layers and Selected Cows, by Label Only</p>
 
                     <div class="vpro-product-features">
-                        <p>For miles there's nobody. From the boat you think it's the evening light. Then you've got a handful, and it's splinters, white, orange, rose, each one was a house for somebody once. The sea's taken a thousand years to break them up. There's no short cut. You can't make a beach like that in a week. For egg farms, cow keepers, vets, shops and importers that need a calcium liquid manufacturer in Saint John’s, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Shell quality is a daily concern for egg farms in a hot climate, while milk fever is a rarer problem limited mostly to heavier-milking cows. For egg farms, cattle owners, vets, shops and importers that need a calcium liquid manufacturer in Saint John’s, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India. Both contain vitamin D3, B12, phosphorus and herbal ingredients.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Grain by grain, and in between a splash</li>
+                            <li><i class="fas fa-check"></i> From 500 ml bottles to 20 litre containers</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Your Knees in the Pink</h2>
-                    <p class="vpro-science-desc">Look, a tiny one.</p>
+                    <h2 class="vpro-science-title">Reasons for Thin Shells</h2>
+                    <p class="vpro-science-desc">Look at all of them before changing the feed.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Splinters</h3>
-                                <p>Grit. Coarse, slow, lasts the night.</p>
+                                <h3>Heat</h3>
+                                <p>Hens eat less and lose carbon dioxide when they pant, which harms shell formation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wave</h3>
-                                <p>A liquid. Quick, and off again.</p>
+                                <h3>Old Feed</h3>
+                                <p>Vitamin D3 and other vitamins decline during long, warm storage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tide</h3>
-                                <p>The hen's day. Shell is made at night.</p>
+                                <h3>Age and Disease</h3>
+                                <p>Older hens and some infections produce weaker or misshapen eggs.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Kneel,<br>Look, Scatter</h2>
+      <h2>A Simple<br>Shell Check</h2>
       <p>
-        In the afternoon.
+        Repeat it on the same day each week.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Kneel</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Check shells and grit up close.
+          Record cracked and soft eggs from each house.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Look</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          See what size and when it is eaten.
+          Look at age, temperature, feed date and grit supply.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Scatter</h3>
+        <h3>Step 3: Correct</h3>
         <p>
-          Give it late, so it lasts the night.
+          Change one factor and compare the next count.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Does She Build With at Night?</h2>
-                <p>While you're asleep she's making a shell, and for that she needs about two grams of calcium in a few hours. A calcium liquid manufacturer in Saint John’s market asks what's in her crop at that time. Fine powder from the morning's long gone. Coarse splinters, two to four millimetres, eaten at four in the afternoon, dissolve slowly until dawn.</p>
-                <p>With the heat here she pants, eats less, and the shell gets thin for that reason as well. Shade, air, cool water at noon. Feed that isn't older than the date. Vitamin D3.</p>
-                <p>The bottle's the wave: some days after a storm, in a hot spell, when the ship's late. For hens only if they're on the label.</p>
-                <p>Cows: milk fever's rare with small yields. If the vet's got an older, good milker on the list, then by mouth, standing, swallowing, by the label. Down and cold: a vet, a vein.</p>
-                <p>Goats and sheep aren't on this label.</p>
-                <p>Calcium Gold: 6000 mg calcium in 100 ml. Calcium Xtrapower: 3000 mg. With D3, B12, phosphorus, Shatavari, Jivanti. The importer clears plants and permits.</p>
-                <p>Build a beach. The sandpit's empty, and by tomorrow it's got to be pink. The uncle's got a bottle of raspberry juice. Splash! Pink! They're all delighted. After an hour the sun's out, and it's grey again, and sticky, and there are wasps. That's no beach, that's a pudding, says the grandmother. She's brought a bucket of shells, from Sunday, from the soup. Bash them, says the vet, not to flour. Clonk. Clonk. The nephew's got safety goggles on. Through the sieve: too fine, that's for the path. Too big, again. Those, like lentils, there. The girl's scattering them when the clock strikes four, not sooner. That's a hen's portion. Four grams or so. At night she comes out with a torch. It's quite quiet, only it's crunching a little. By morning there's one thin layer. And in the week when it was so hot, and nobody was eating, there was a drop of juice as well, five days, by the line. After a month the uncle's lying there in his swimming trunks. It's pricking him a bit. He says it's the finest beach in the world, and you can hear from his voice that he's nearly believing it. After the great hurricane the beach had been cut in two, and the sea was running through where people used to have picnics. Everyone said that'd be it. Two years later there was a strip of sand again, as narrow as a towel, and pink. Nobody'd done anything.</p>
-                <p>Splinters: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. For cows: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's the wave. What do you hear at night?</p>
+                <h2>Calcium for Hens and Cows in Hot Weather</h2>
+                <p>A hen forms most of the shell at night and needs about two grams of calcium for it. A calcium liquid manufacturer in Saint John’s market should first ask what she has eaten in the late afternoon. Coarse limestone or clean shell grit stays in the gizzard and dissolves slowly. Fine powder eaten in the morning cannot do that job as well.</p>
+                <p>Heat makes hens eat less feed. Shade, moving air, cool water and feeding in the cooler hours bring intake back up. Check the date on layer feed too, since imported bags may already be several weeks old. Beach sand is no source of shell calcium for this purpose and may contain salt.</p>
+                <p>A liquid product can support layers for some days during a hot spell or after a storm, if hens appear on the label. Use the stated amount per litre, mix it freshly and clean the drinkers afterwards. Permanent use is not a sound plan, because excess calcium in water can reduce drinking and hide a poor ration.</p>
+                <p>Milk fever occurs mostly in older cows with a high milk yield, and few island cows fit that description. A veterinarian may still identify a cow at risk. She must be standing, alert and swallowing normally before any oral product is given. Follow the label interval and never force a large amount at once.</p>
+                <p>A cow that lies down, feels cold or cannot swallow needs a vet immediately and nothing by mouth. Keep her in shade and propped on her chest. Heat, injury, tick disease and poor condition can cause similar weakness. Injecting calcium without training is dangerous because it affects the heart.</p>
+                <p>The stronger product, Calcium Gold, has 6000 mg calcium per 100 ml, and Calcium Xtrapower has 3000 mg. Both include Shatavari and Jivanti, which the importer should mention when asking about permits. Goats and sheep may only receive a product if their species and dose are on the label. Weak ewes or does near birth need a veterinary diagnosis.</p>
+                <p>Flock feeding is covered in <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, ruminant minerals in <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and cow management in <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Used for a short period and for the right animal, calcium liquid can add to a good daily diet.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Saint John’s</h2>
-                <p>Which grit, at what time, how hot is it at noon? A calcium liquid supplier in Saint John’s kneels down first. Then age and number of hens.</p>
-                <p>A litre of liquid weighs a kilo and pays freight for it. Calcium liquid is ordered sparingly, grit you may find closer to home.</p>
-                <p>In the shade, shut, upright.</p>
-                <p>On the same shore:</p>
+                <p>Please tell us the number of hens or listed cows and the drinking system. A calcium liquid supplier in Saint John’s can estimate how much would be used within the shelf life.</p>
+                <p>Small egg producers may finish only one bottle in a season. Calcium liquid should therefore be sold with the opening date written on the label.</p>
+                <p>Rinse measuring cups and store them with the bottle.</p>
+                <p>Related items for hens and cattle:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Shops might fill <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle of their own</a>.</p>
+                <p>Egg brands may ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bottle in their design</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Saint John’s</h2>
-                <p>Herbs, species, wording, permit: importer. If you need a calcium liquid exporter in Saint John’s, two cartons of half litres will show if it's asked for.</p>
-                <p>Along the water: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Crunch? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Bottles need tight seals and upright packing for a journey with several transfers. If you need a calcium liquid exporter in Saint John’s, ask for composition, carton data and storage temperature together.</p>
+                <p>The full process is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To choose between the two strengths, <a href="../contact-us.php" title="Contact Us">ask us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,21 +270,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why should grit be given in the afternoon?</span>
+                        <span>Why is coarse grit given in the afternoon?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The shell is made at night. Coarse pieces in the gizzard give calcium until morning.</p>
+                        <p>Most of the shell is made at night. Coarse pieces in the gizzard release calcium slowly during those hours.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I use beach sand?</span>
+                        <span>Can beach sand be used?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It has salt in it and is too fine, and taking it may be forbidden. Use clean, sieved shell or limestone.</p>
+                        <p>No. It is not a reliable calcium source and may contain salt. Use clean limestone grit or shell of suitable size.</p>
                     </div>
                 </div>
 
@@ -295,7 +294,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Saint John’s should tell you to use it for some days only.</p>
+                        <p>No. A calcium liquid supplier in Saint John’s should advise short use, as directed on the label.</p>
                     </div>
                 </div>
 
@@ -305,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Half a litre, by the label's dose. Contact us as a calcium liquid exporter in Saint John’s and we'll work out the days.</p>
+                        <p>The 500 ml bottle is the smallest. Contact us as a calcium liquid exporter in Saint John’s and we will compare it with the label dose.</p>
                     </div>
                 </div>
             </div>
@@ -320,18 +319,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why should grit be given in the afternoon?",
+      "name": "Why is coarse grit given in the afternoon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The shell is made at night. Coarse pieces in the gizzard give calcium until morning."
+        "text": "Most of the shell is made at night. Coarse pieces in the gizzard release calcium slowly during those hours."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use beach sand?",
+      "name": "Can beach sand be used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It has salt in it and is too fine, and taking it may be forbidden. Use clean, sieved shell or limestone."
+        "text": "No. It is not a reliable calcium source and may contain salt. Use clean limestone grit or shell of suitable size."
       }
     },
     {
@@ -339,7 +338,7 @@
       "name": "Is the liquid needed all year?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Saint John’s should tell you to use it for some days only."
+        "text": "No. A calcium liquid supplier in Saint John’s should advise short use, as directed on the label."
       }
     },
     {
@@ -347,7 +346,7 @@
       "name": "Is there a size for forty hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Half a litre, by the label's dose. Contact us as a calcium liquid exporter in Saint John’s and we'll work out the days."
+        "text": "The 500 ml bottle is the smallest. Contact us as a calcium liquid exporter in Saint John’s and we will compare it with the label dose."
       }
     }
   ]

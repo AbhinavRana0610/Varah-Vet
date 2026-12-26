@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Tunis | Varah";
-  $description = "Poultry feed supplements from India for Tunis feed mills, layer and broiler farms, vets, pharmacies and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements from India for Tunis feed mills, layer and broiler farms and importers. Varah Healthcare offers toxin, gut, liver and shell items.";
   $keyword = "Poultry Feed Supplements manufacturer in Tunis,Poultry Feed Supplements supplier in Tunis,Poultry Feed Supplements exporter in Tunis,Third party manufacturing of poultry feed supplements in Tunis,Private label poultry feed supplements in Tunis";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Tunis</h1>
-                    <p class="vpro-product-subtitle">For the Olive Harvest People Put the Tips of Goat's Horns on Their Fingers and Comb the Branches With Them, and It Patters Down on the Cloth Like Rain</p>
+                    <p class="vpro-product-subtitle">Record-Based Selection of Toxin, Gut, Liver, Shell and Vitamin Products</p>
 
                     <div class="vpro-product-features">
-                        <p>Three horns on each hand, that's what grandfather had. Up on the ladder, and through the twigs with them, gently, as if you were combing a child's hair. The olives fall, the leaves stay on. If you beat it with a stick it's quicker, and next year there's nothing there. Down below they're sitting on the cloth, picking out the bruised ones, and singing. For feed mills, layer and broiler farms, vets, pharmacies and importers that need a poultry feed supplements manufacturer in Tunis, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>A cough in one bird does not prove that the whole house needs a product in the water. Records, inspection and diagnosis show which birds are affected and why. For feed mills, layer and broiler farms, vets, pharmacies and importers that need a poultry feed supplements manufacturer in Tunis, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, egg farms, broiler growers and yards</li>
                             <li><i class="fas fa-check"></i> For imported maize and soya, barley, wheat and bran</li>
                             <li><i class="fas fa-check"></i> For toxins, gut, liver, shells, heat, litter and water</li>
-                            <li><i class="fas fa-check"></i> Comb, don't beat</li>
+                            <li><i class="fas fa-check"></i> Defined courses with results recorded</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Ladder With Horns On</h2>
-                    <p class="vpro-science-desc">It's pattering.</p>
+                    <h2 class="vpro-science-title">Daily Figures That Show a Change</h2>
+                    <p class="vpro-science-desc">Compare them with the same flock on earlier days.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Comb</h3>
-                                <p>A targeted measure. It takes only what's ripe.</p>
+                                <h3>Water and Feed</h3>
+                                <p>A fall in drinking often appears before other signs.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Stick</h3>
-                                <p>Antibiotics on suspicion. Next year's gone.</p>
+                                <h3>Eggs or Weight</h3>
+                                <p>Record number, faults or average weight in the same way each time.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Cloth</h3>
-                                <p>Records. Everything that falls is counted.</p>
+                                <h3>Losses</h3>
+                                <p>Note the count, location and visible signs of dead birds.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Spread,<br>Comb, Sort</h2>
+      <h2>Inspect the House<br>Before Treatment</h2>
       <p>
-        Leaves stay on.
+        Move from basic systems to laboratory tests.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Spread</h3>
+        <h3>Step 1: Look</h3>
         <p>
-          Write down deaths, feed, water, eggs daily.
+          Check air, litter, light, feeders and the last drinker on each line.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Comb</h3>
+        <h3>Step 2: Test</h3>
         <p>
-          Go gently from cause to cause.
+          Send feed, water or birds for analysis when the cause is unclear.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sort</h3>
+        <h3>Step 3: Act</h3>
         <p>
-          Take out what's spoilt before it's milled.
+          Correct the fault and choose support only if it still has a role.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Are You Combing or Beating?</h2>
-                <p>There's one coughing, so something goes into the water for ten thousand. That's the stick. A poultry feed supplements manufacturer in Tunis's market would like to see you with horns on. What's on the cloth? Dead ones per day, litres of water, kilos of feed, eggs, for the last ten days. Water often falls before anything else does.</p>
-                <p>Then branch by branch: air, ammonia, dust. Litter. Nipples, flow at the end of the line. Feed: date, moisture, mould, a test for aflatoxin and fumonisin, since maize comes by ship in the damp. Then a vet opens three dead birds. Then you'll know, and need perhaps one thing.</p>
-                <p>For certain toxins, in small amounts, a binder. For liver, gut, shell, vitamins something each, for the days on the label. Antibiotics only by a vet, with a result, to the end and with waiting times. Otherwise they won't work next year.</p>
-                <p>From June: water below twenty-five degrees, feed at four and at eight in the evening, fans, roof painted white. Coarse grit for shells in the afternoon.</p>
-                <p>Salmonella, Newcastle, bird flu: plan, hygiene, report.</p>
-                <p>Mind your head! Up in the plum tree the uncle's beating with a broomstick. Whack! Leaves, twigs, a bird's nest, his hat. It's quick! Down below there's a carpet of everything. The hens are standing in it with a twig on their heads. Down, says the grandmother. She puts three thimbles on his right hand and three on his left. Now stroke. He strokes. Pitter, patter. Oh. The girl's sitting on the sheet and counting: eggs, eleven fewer than on Sunday. Water, a lot less. Since when? Since the new pipe. The vet strokes along that one, joint by joint, there, there's a rubber washer in it back to front. The uncle was going to pour in the big bottle. The bad maize? Three handfuls, she picks them out of it. For the hens that had some already there's a spoonful for ten days, for the liver, on the label. That's all. The tree's still got all its leaves on. An old woman was no longer supposed to go up ladders. She sat on the cloth, sorting. In the late afternoon, when everybody was having tea, they missed her. She was standing under her own tree, she was holding the lowest branch and running her fingers through it, without horns. There was nothing on it any more. It likes that, she said.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are ten days, after combing. What's lying on your sheet?</p>
+                <h2>A Better Order for Solving Poultry Problems</h2>
+                <p>Treating ten thousand birds because one is coughing can waste money and hide useful signs. A poultry feed supplements manufacturer in Tunis's market should ask for the last ten days of water, feed, losses and production. A sudden change points to a recent event. A slow decline may suggest age, disease, feed quality or poor house conditions.</p>
+                <p>Check ammonia at bird level, dust, wet litter, light and drinker flow. The last nipples on a line can deliver less water than the first. If the cause remains unclear, a veterinarian should examine several fresh dead birds. One post-mortem finding may not represent the full flock.</p>
+                <p>Imported maize and soya should be sampled before unloading is complete. Aflatoxin, fumonisin and other toxins require suitable laboratory methods. A binder can be selected after results and inclusion rate are known. It should not be added to every load without a reason, and it cannot make spoiled raw material acceptable.</p>
+                <p>Prepare for summer before June. Paint or insulate the roof, service fans, shade water tanks and plan lower stocking density. Feed in the cooler morning and evening hours. Labelled vitamins or electrolytes may help during severe heat, but birds first need air movement and enough cool water.</p>
+                <p>Layers need coarse calcium later in the day, correct phosphorus and vitamin D3. Thin shells should be compared with flock age, water, infection and egg handling. If the liver or gut is suspected, ask for a finding before a course begins. Record the same egg faults after the course has ended.</p>
+                <p>Antibiotics need a prescription and a bacterial cause. Complete the course and keep eggs or birds out of sale for the correct withholding period. Salmonella, Newcastle disease and avian influenza require strict hygiene and reporting. No feed supplement can replace vaccination or an official control measure.</p>
+                <p>Share the final result with everyone who works in the house. If the cause was a blocked line or late feed delivery, a small change in the daily routine can stop it from happening again.</p>
+                <p>Read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the first days, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for shell support. Poultry feed supplements should be the result of a decision supported by records, not the first reaction to every sign.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Tunis</h2>
-                <p>Ten days of figures: a poultry feed supplements supplier in Tunis would like the sheet spread out. Age, number, house, maize test.</p>
-                <p>Pharmacies can ask for water consumption, that's one question. Poultry feed supplements are often not the answer to it.</p>
-                <p>Dry, cool, off the floor.</p>
-                <p>Under the same tree:</p>
+                <p>Email a ten-day record with flock age, house size, feed date and water use. A poultry feed supplements supplier in Tunis can then ask precise questions and suggest whether veterinary tests are needed.</p>
+                <p>Mills may order a binder for one ingredient lot rather than for all production. Poultry feed supplements used in feed need inclusion data, mixing time and a record of treated batches.</p>
+                <p>Keep water products away from direct light and moisture.</p>
+                <p>Further options for birds:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills might press <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can review <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">own-brand poultry supplements</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Tunis</h2>
-                <p>For a binder the authority may ask which toxins, at what dose, on what evidence. We send what we've got and say what we haven't. If you need a poultry feed supplements exporter in Tunis, start with your commonest finding.</p>
-                <p>Off the ladder: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Pattering? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should assess each product group under local feed and veterinary rules. Before contacting a poultry feed supplements exporter in Tunis, list the species, active materials, dose and claim you expect on the label.</p>
+                <p>Document stages are explained on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To begin with the records, <a href="../contact-us.php" title="Contact Us">send your flock report</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What do I write down daily?</span>
+                        <span>What should be recorded in a poultry house?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Deaths, water, feed, eggs, temperature. A drop in water's often the first sign.</p>
+                        <p>Water, feed, losses, temperature and eggs or body weight. Record them daily where possible and note every treatment.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When are antibiotics right?</span>
+                        <span>When are antibiotics suitable?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>When a vet's found a bacterial cause and prescribed them, for the whole course, with waiting times.</p>
+                        <p>Only when a veterinarian has found a bacterial reason and written a prescription. They do not treat viral diseases.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do I need a binder in every load?</span>
+                        <span>Should every feed batch contain a toxin binder?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, go by test results. A poultry feed supplements supplier in Tunis should ask to see them.</p>
+                        <p>Not automatically. A poultry feed supplements supplier in Tunis should ask for grain analysis and the intended species.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply feed mills?</span>
+                        <span>Can feed mills buy through an importer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through the importer, yes. Contact us as a poultry feed supplements exporter in Tunis.</p>
+                        <p>Yes, after local requirements are confirmed. Contact us as a poultry feed supplements exporter in Tunis with mill capacity and pack needs.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What do I write down daily?",
+      "name": "What should be recorded in a poultry house?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Deaths, water, feed, eggs, temperature. A drop in water's often the first sign."
+        "text": "Water, feed, losses, temperature and eggs or body weight. Record them daily where possible and note every treatment."
       }
     },
     {
       "@type": "Question",
-      "name": "When are antibiotics right?",
+      "name": "When are antibiotics suitable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When a vet's found a bacterial cause and prescribed them, for the whole course, with waiting times."
+        "text": "Only when a veterinarian has found a bacterial reason and written a prescription. They do not treat viral diseases."
       }
     },
     {
       "@type": "Question",
-      "name": "Do I need a binder in every load?",
+      "name": "Should every feed batch contain a toxin binder?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, go by test results. A poultry feed supplements supplier in Tunis should ask to see them."
+        "text": "Not automatically. A poultry feed supplements supplier in Tunis should ask for grain analysis and the intended species."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply feed mills?",
+      "name": "Can feed mills buy through an importer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through the importer, yes. Contact us as a poultry feed supplements exporter in Tunis."
+        "text": "Yes, after local requirements are confirmed. Contact us as a poultry feed supplements exporter in Tunis with mill capacity and pack needs."
       }
     }
   ]

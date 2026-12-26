@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Ramallah | Varah";
-  $description = "Dairy cattle feed supplements from India for Ramallah dairies, co-ops, vets, feed mills and importers from Varah Healthcare: energy, calcium, udder.";
+  $description = "Dairy cattle feed supplements from India for Ramallah dairies, co-ops, vets and importers. Varah Healthcare offers energy, calcium and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Ramallah,Dairy Cattle Feed Supplements supplier in Ramallah,Dairy Cattle Feed Supplements exporter in Ramallah,Third party manufacturing of dairy cattle feed supplements in Ramallah,Private label dairy cattle feed supplements in Ramallah";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Ramallah</h1>
-                    <p class="vpro-product-subtitle">They Boil the White Cheese in Brine With Mastic and Black Seed, Until It Squeaks and Keeps for a Year Without a Fridge</p>
+                    <p class="vpro-product-subtitle">Nutritional Support for Housed Dairy Cows on Purchased Forage and Concentrate</p>
 
                     <div class="vpro-product-features">
-                        <p>In spring, when there's milk, more than anyone can drink, small squares get pressed, salted, laid in a cauldron. It smells of cherry stones and resin. When they swim up to the top they're done. Into the tin with them, brine on top, lid. In January somebody opens it, soaks a piece overnight, and it's April again. For dairies, co-ops, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Ramallah, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Few dairy farms in the central highlands have meadows to fall back on. Hay, silage, straw and concentrate are brought in, and every kilo has to be turned into milk. For dairies, co-ops, vets, feed mills and importers that need a dairy cattle feed supplements manufacturer in Ramallah, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For barn-fed dairies, family cows and cheese makers</li>
                             <li><i class="fas fa-check"></i> For bought hay, silage, straw, bran, barley and oilcake</li>
                             <li><i class="fas fa-check"></i> For heat, scarce water, transition, breeding and milk solids</li>
-                            <li><i class="fas fa-check"></i> Save in April for January</li>
+                            <li><i class="fas fa-check"></i> Products chosen by stage of lactation</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Cauldron</h2>
-                    <p class="vpro-science-desc">They are floating.</p>
+                    <h2 class="vpro-science-title">Where Feed Money Is Lost</h2>
+                    <p class="vpro-science-desc">Correct these points before buying an additive.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Spring Milk</h3>
-                                <p>Peak yield. Everything flows out.</p>
+                                <h3>Sorting</h3>
+                                <p>Long, dry straw is pushed aside while cows pick out the concentrate.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Brine</h3>
-                                <p>Reserves. Flesh, bone, fodder store.</p>
+                                <h3>Empty Hours</h3>
+                                <p>Feed that is out of reach at night lowers intake and milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mastic</h3>
-                                <p>A supplement. One tear, no more.</p>
+                                <h3>Heat</h3>
+                                <p>Hot cows eat less, stand longer and use energy to cool down.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Press,<br>Boil, Store</h2>
+      <h2>Measure Feed,<br>Milk and Margin</h2>
       <p>
-        For a year.
+        A weekly record is enough to begin.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Press</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Get the most from each kilo of feed.
+          Note feed offered and feed left for one group of cows.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Boil</h3>
+        <h3>Step 2: Calculate</h3>
         <p>
-          Keep hygiene and hours strict.
+          Compare the cost of dry matter with the milk it produced.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Store</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Build up again before drying off.
+          Change one item, then repeat the measurement after two to three weeks.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Have You Put in the Tin?</h2>
-                <p>A cow that's got nothing stored gives January milk in April. A dairy cattle feed supplements manufacturer in Ramallah's market talks to dairies where every bale has come by lorry. There's no meadow to fall back on. So it isn't about more, it's about how much milk comes out of one kilo of feed.</p>
-                <p>To begin with that means wasting less: chopped longer, mixed well, pushed up often, water always full, shade, since in August a cow can drink a hundred and twenty litres. Then balance, protein, minerals, for bran and straw aren't enough.</p>
-                <p>Protected fat may pay for fresh cows with a high yield, in the hot weeks. Do the sums per cow per day. For ten litres it doesn't.</p>
-                <p>Raw milk for cheese: healthy udders, tested for brucellosis, heated. That's not a detail. A lot of people in the region have caught it from fresh cheese.</p>
-                <p>Udder: dry floor, dip, vet. Our udder product's a feed with careful wording.</p>
-                <p>Preserve it. On the camping stove there's a jam pan, and the aunt's stirring. The uncle's bringing milk, a bucket, a second one, a third, it's April, he's in high spirits, he pours some for the cat, some for the neighbour, some on his shoes. What's left for the tin? asks the girl. What tin? She shows him: empty, a year long, shiny inside. He swallows. The nephew's the cow, he's been giving for sixty days, and you could hang your hat on his hips. That's what went out, says the vet, and pinches him. So a tear of mastic, that's some energy, for so many weeks, and good hay that isn't thrown underfoot. Then in autumn: pour less, feed properly, put a layer on her, not a thick one. Press, brine, lid. The uncle writes APRIL on it. They push it under the bed. In January it's cold, the bucket's nearly empty, that's normal, she's dry. They open the tin. It squeaks between his teeth like new trainers. He shuts his eyes. In one town to the north they melt it, soaked of its salt, under crispy threads, with syrup over it, orange, and carry it through the streets on a tray as big as a cartwheel. If somebody's passed an exam, or had a boy, or a girl, or got back, there's that. It has to be eaten hot. Nobody saves any.</p>
-                <p>Calving's at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, minerals at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, a rumbling rumen at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are one tear in a big pan. What does it say on your tin?</p>
+                <h2>Getting More Value From Every Kilo of Dry Matter</h2>
+                <p>When most of the ration is bought, feed efficiency matters more than a high peak. A dairy cattle feed supplements manufacturer in Ramallah's market should therefore ask about cost per kilo of dry matter and litres of milk before naming a product. Some farms can save more by reducing waste at the trough than by adding another ingredient to the mix.</p>
+                <p>Straw should be chopped and mixed with moister feed so that cows cannot sort it. Push feed up several times a day and keep water in front of the animals at all times. A cow in milk may drink well over one hundred litres on a hot day. Slow filling or a warm tank quickly shows in the milk record.</p>
+                <p>Bran and straw together do not make a balanced diet. Protein, calcium, salt and trace elements have to be calculated with the concentrate that is already fed. Ask for its label first, since many compound feeds contain a premix. A second mineral without that check can waste money or upset the balance.</p>
+                <p>Bypass fat gives extra energy without extra starch. It may be worth considering for high-yielding cows during early lactation or summer heat. Cows giving little milk seldom need it. Work out the daily cost per animal and compare it with the value of the additional milk, then stop if the figures do not support it.</p>
+                <p>Milk for white cheese needs healthy animals as well as good solids. Brucellosis can pass to people through raw milk and fresh cheese. Herds should be tested under veterinary guidance, and milk should be heat treated. Our udder product is a feed supplement. It does not treat mastitis, which needs an examination and medicine chosen by a vet.</p>
+                <p>Dry cows deserve a separate group and ration. Very fat cows have more trouble after calving, while thin cows begin lactation without reserves. Aim for moderate condition at drying off and keep it steady. Breeding and uterine supplements are only useful after a vet has checked why cows are not conceiving.</p>
+                <p>For daily balance read <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and for ration changes <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements pay best when they answer a measured problem in one group of cows, not when they are given to the entire herd out of habit.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to barn-fed and family dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Ramallah</h2>
-                <p>What does a kilo of dry matter cost you, and how much milk does it make? A dairy cattle feed supplements supplier in Ramallah should start there. Litres, stage, water.</p>
-                <p>Co-ops of cheese makers know all the small farms. Dairy cattle feed supplements could go out with the empties.</p>
-                <p>Roof, pallet, lid.</p>
-                <p>In other tins:</p>
+                <p>Useful details are herd size, average milk, forage type and concentrate per cow. A dairy cattle feed supplements supplier in Ramallah can then point to the stage where support is most likely to help.</p>
+                <p>Co-ops that collect milk already meet farmers regularly. Dairy cattle feed supplements can be offered through the same contact, together with simple advice on water, bedding and feed storage.</p>
+                <p>Close opened bags tightly and note the date on the outside.</p>
+                <p>Other items for dairy farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-ops may seal <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">tins with a name of their own</a>.</p>
+                <p>Co-ops can also discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs under their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Ramallah</h2>
-                <p>Approval, fat source, halal evidence, transport: with the importer. If you need a dairy cattle feed supplements exporter in Ramallah, allow plenty of time and order with stock in hand.</p>
-                <p>Under the bed, next to it: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Does it squeak? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Questions about fat source, protein source and halal evidence belong at the beginning of the discussion. If you need a dairy cattle feed supplements exporter in Ramallah, let the importer send these requirements with the first enquiry.</p>
+                <p>Packing and documents are described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For product data, <a href="../contact-us.php" title="Contact Us">write to us with your ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I get more milk from the same feed?</span>
+                        <span>How can milk improve without buying more feed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Good mixing, frequent pushing up, constant water, shade and no waste. Then have the ration calculated.</p>
+                        <p>Chop straw, mix evenly, push feed up often and keep cool water available. Then ask a nutritionist to check the ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is raw-milk cheese safe?</span>
+                        <span>Is fresh cheese from raw milk safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only from tested, healthy animals, and heating is safer. Ask your vet about brucellosis.</p>
+                        <p>It can carry brucellosis. Use milk from tested animals and heat it properly before making cheese.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I work out if fat pays?</span>
+                        <span>How do I know whether bypass fat pays?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, extra litres times price less cost. A dairy cattle feed supplements supplier in Ramallah should do that sum with you.</p>
+                        <p>Compare its daily cost with the value of extra milk. A dairy cattle feed supplements supplier in Ramallah should help you with that sum.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have small packs for family cows?</span>
+                        <span>Are there packs for families with one or two cows?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Of minerals, yes. Contact us as a dairy cattle feed supplements exporter in Ramallah for sizes.</p>
+                        <p>Mineral mixture is available from 1 kg. Contact us as a dairy cattle feed supplements exporter in Ramallah for other pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I get more milk from the same feed?",
+      "name": "How can milk improve without buying more feed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Good mixing, frequent pushing up, constant water, shade and no waste. Then have the ration calculated."
+        "text": "Chop straw, mix evenly, push feed up often and keep cool water available. Then ask a nutritionist to check the ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Is raw-milk cheese safe?",
+      "name": "Is fresh cheese from raw milk safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only from tested, healthy animals, and heating is safer. Ask your vet about brucellosis."
+        "text": "It can carry brucellosis. Use milk from tested animals and heat it properly before making cheese."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I work out if fat pays?",
+      "name": "How do I know whether bypass fat pays?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, extra litres times price less cost. A dairy cattle feed supplements supplier in Ramallah should do that sum with you."
+        "text": "Compare its daily cost with the value of extra milk. A dairy cattle feed supplements supplier in Ramallah should help you with that sum."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have small packs for family cows?",
+      "name": "Are there packs for families with one or two cows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Of minerals, yes. Contact us as a dairy cattle feed supplements exporter in Ramallah for sizes."
+        "text": "Mineral mixture is available from 1 kg. Contact us as a dairy cattle feed supplements exporter in Ramallah for other pack sizes."
       }
     }
   ]

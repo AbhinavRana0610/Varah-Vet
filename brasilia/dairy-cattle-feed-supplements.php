@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Brasília | Varah";
-  $description = "Dairy cattle feed supplements from India for Brasília dairies, cooperatives, vets and importers from Varah Healthcare: energy, calcium, udder, breeding.";
+  $description = "Dairy cattle feed supplements for Brasília dairy farms, cooperatives and importers from Varah Healthcare, India: energy, calcium, udder and breeding items.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Brasília,Dairy Cattle Feed Supplements supplier in Brasília,Dairy Cattle Feed Supplements exporter in Brasília,Third party manufacturing of dairy cattle feed supplements in Brasília,Private label dairy cattle feed supplements in Brasília";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Brasília</h1>
-                    <p class="vpro-product-subtitle">Pão de Queijo Disappears While You Count Them</p>
+                    <p class="vpro-product-subtitle">Nutrition Support for Girolando, Gir and Holstein Cross Herds</p>
 
                     <div class="vpro-product-features">
-                        <p>You put twelve on the table, turn round for the coffee, and there are seven. Nobody has moved. Everyone is chewing. Cheese bread is a matter of trust, tapioca flour and a cow within reach. For dairies, cooperatives, vets and importers that need a dairy cattle feed supplements manufacturer in Brasília, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Dairy farms in the Federal District, Goiás and north-western Minas Gerais keep many Girolando cows on tropical grass, with silage or sugar cane in the dry months. For farms, cooperatives, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Brasília, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India, selected by yield and stage.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For Girolando, Gir, Holstein and crosses</li>
-                            <li><i class="fas fa-check"></i> For Mombaça grass, maize silage, cane and cottonseed</li>
-                            <li><i class="fas fa-check"></i> For five dry months and a stormy half-year</li>
-                            <li><i class="fas fa-check"></i> Grams and cost per cow, not per sack</li>
+                            <li><i class="fas fa-check"></i> For tropical grass, maize silage, cane and cottonseed</li>
+                            <li><i class="fas fa-check"></i> For the dry season, the rains and calving</li>
+                            <li><i class="fas fa-check"></i> Doses calculated per cow and day</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">What Holds the Dough Together</h2>
-                    <p class="vpro-science-desc">Few things, well mixed.</p>
+                    <h2 class="vpro-science-title">Dry-Season Forage Compared</h2>
+                    <p class="vpro-science-desc">Each feed solves one problem and leaves another.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Cheese</h3>
-                                <p>Milk solids from a sound ration.</p>
+                                <h3>Sugar Cane</h3>
+                                <p>Plenty of sugar, but very little protein and few minerals.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Starch</h3>
-                                <p>Energy, not too much at once.</p>
+                                <h3>Maize Silage</h3>
+                                <p>Good energy, provided it was cut and sealed at the right time.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Heat</h3>
-                                <p>Outside yes. In the barn no.</p>
+                                <h3>Saved Pasture</h3>
+                                <p>Useful fibre with low protein by the end of the season.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Knead,<br>Shape, Bake</h2>
+      <h2>Calculate the<br>Ration Per Cow</h2>
       <p>
-        Eat while hot.
+        Scoops are guesses until they are weighed.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Knead</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          Work the ration through.
+          Check how many grams one scoop of each feed really holds.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Shape</h3>
+        <h3>Step 2: Group</h3>
         <p>
-          Groups by stage and yield.
+          Separate fresh, high-yielding and late-lactation cows.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Bake</h3>
+        <h3>Step 3: Adjust</h3>
         <p>
-          Give it time, then judge.
+          Change concentrate by milk, body condition and forage test.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Girolando Arithmetic for a Two-Season Year</h2>
-                <p>A Girolando cow is a compromise with horns: tropical toughness, reasonable milk, a mind of her own. A dairy cattle feed supplements manufacturer in Brasília's market should not feed her as though she were a Holstein in Wisconsin. First the figures: how many litres, how much body fat, what grass, what silage. Then see whether protein, energy or minerals are lacking, or simply shade.</p>
-                <p>In the dry months cane with urea or silage carries the herd. Cane gives energy, though hardly any protein or minerals. Urea has to be weighed and mixed by somebody who knows the rules, with animals adapted slowly. The rest is done by a calculated concentrate.</p>
-                <p>In the rains Mombaça shoots up a hand's breadth a day. Graze it at the correct height, or it becomes a bamboo forest. Good tropical grass lowers the feed bill more than any powder can.</p>
-                <p>Bypass fat or other energy may suit fresh, high-yielding cows in a semi-confined system, on a nutritionist's calculation. For cows on eight litres, dairy cattle feed supplements of that kind don't pay.</p>
-                <p>Ticks, tick fever, mastitis from mud: these cost more milk than any deficiency. A vet's plan for each, and dry places to lie. Our udder range can support, not treat.</p>
-                <p>Count the cheese breads. Bake exactly forty, put them on the table in the milking parlour during the morning meeting, and say nothing. After ten minutes ask how many have been eaten. Guesses between fifteen and twenty. Twenty-nine are missing. Nobody lied, people just don't notice. Now to the feed store. How many kilos of concentrate went out yesterday? About three hundred, is the opinion. Weigh what's left: it was three hundred and seventy. Where have seventy kilos got to? There's a heifer who's been fed twice, by two people who both meant well. The scoop marked one kilo holds 1.2. And the old cow by the exit gets something extra because she looks at you that way. No one's at fault, and yet it's nearly a litre per cow that you've paid for without milking it. So: scales by the door, a line on the scoop, one person per group. The old cow keeps her extra, that has been put to a vote, but it's written down now. On the next day you bake forty again. After ten minutes nobody's guessing any more. Someone says thirty-one. Correct. You're learning.</p>
-                <p>For minerals continue to <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for calving <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, for the rumen <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Give dairy cattle feed supplements by the scoop with the line. There were twelve here a moment ago.</p>
+                <h2>Practical Dairy Nutrition in the Cerrado</h2>
+                <p>Girolando cows combine heat tolerance with useful milk production, and herds differ widely in yield. A dairy cattle feed supplements manufacturer in Brasília's market should therefore begin with litres per cow, body condition and forage. A ration designed for a housed Holstein is wasteful for a grazing cow that gives ten litres, and too weak for a crossbred that gives thirty.</p>
+                <p>Cane is a common reserve because it stands in the field until it is needed. It supplies energy but little nitrogen, so nutritionists often combine it with urea or a protein meal. Urea can kill. It must be weighed, mixed evenly and introduced gradually, and hungry or unadapted cows must not receive it. A trained adviser should set the rate.</p>
+                <p>During the rains, tropical grasses such as Mombaça grow quickly and soon become stemmy. Grazing at the recommended entry height and leaving enough stubble keeps leaves in the diet. Well-managed grass reduces the concentrate bill, while a supplement added to overgrown pasture brings little. Pasture height is worth writing down every week.</p>
+                <p>Mud brings mastitis and lame cows. Drain gateways, scrape the yard and give cows a dry place to lie down. Dip teats after milking and take a sample when clots appear. Our udder product is nutritional support and has no role in treating an infection, which needs a veterinarian and often a culture.</p>
+                <p>Ticks reduce milk and spread tick fever. Control works best as a yearly plan that names the product, dose and season, since resistance develops when one treatment is repeated without testing. Cows with fever, dark urine or pale gums must be seen by a vet at once. Iron or vitamins can be discussed afterwards.</p>
+                <p>Protected fat and other energy products may suit fresh, high-yielding cows whose intake is behind their milk. The benefit should be calculated from real yields and prices. For low-yielding cows the money is better spent on shade, forage or fencing. The importer also has to confirm that all fat sources comply with Brazilian ruminant feed rules.</p>
+                <p>Read <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for cows at risk at calving, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily minerals and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support. Dairy cattle feed supplements should be reviewed at each change of season, because the forage under them changes as well.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to tropical and crossbred dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,19 +217,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Brasília</h2>
-                <p>Let a dairy cattle feed supplements supplier in Brasília know the breed share, litres by group, dry-season feed and real kilos of concentrate, weighed please.</p>
-                <p>Cooperatives with many small members should think in packs per month. Dairy cattle feed supplements for fifteen cows mustn't come in a size for a hundred and fifty.</p>
-                <p>Don't start a trial in the week the rains begin.</p>
-                <p>On the same tray:</p>
+                <p>Tell us the breed, average litres, forage and concentrate per cow. A dairy cattle feed supplements supplier in Brasília can then suggest one or two items for the right group.</p>
+                <p>Technicians who visit many farms may want data sheets in advance. Dairy cattle feed supplements have to be entered in the ration calculation like any other ingredient.</p>
+                <p>Keep feed stores closed to birds, rodents and rain.</p>
+                <p>Products for the dairy herd:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals beside grass and cane.</span></a>
-                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For high yielders after calving, on advice.</span></a>
+                    <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
+                    <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and heat stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For all farm animals.</span></a>
                 </div>
-                <p>Cooperatives can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own brand</a>.</p>
+                <p>Dairy cooperatives can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a member brand</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Brasília</h2>
-                <p>Contents, class and Portuguese label go to your importer, grams and stages to your nutritionist. If you need a dairy cattle feed supplements exporter in Brasília, copy both of them in.</p>
-                <p>Afterwards see <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>How many were missing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Cultures, fats and herbs may need separate review by the importer. If you need a dairy cattle feed supplements exporter in Brasília, request the ingredient details for every item on your list.</p>
+                <p>The transport route is discussed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>For help with a product shortlist, <a href="../contact-us.php" title="Contact Us">send us your herd data</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -262,27 +262,27 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. It supplies energy but little protein and few minerals, so it needs a balanced, professionally planned supplement.</p>
+                        <p>No. It supplies energy but little protein and few minerals, so it needs a balanced supplement planned by a professional.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do Girolando cows need bypass fat?</span>
+                        <span>Do Girolando cows need protected fat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only some high-yielding fresh cows, after calculation. Most need good grass, shade and minerals first.</p>
+                        <p>Only some fresh, high-yielding cows, after calculation. Most herds gain more from good grass, shade and minerals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Why weigh the concentrate scoop?</span>
+                        <span>Why should the concentrate scoop be weighed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Scoops and feeds differ. A dairy cattle feed supplements supplier in Brasília can only work out doses from real weights.</p>
+                        <p>Feeds differ in density. A dairy cattle feed supplements supplier in Brasília can only work out doses from real weights.</p>
                     </div>
                 </div>
 
@@ -292,7 +292,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>By height, which differs by species. Contact us as a dairy cattle feed supplements exporter in Brasília after an adviser has checked pasture and ration.</p>
+                        <p>At the entry height for its species, which an adviser can give you. Contact us as a dairy cattle feed supplements exporter in Brasília for product data.</p>
                     </div>
                 </div>
             </div>
@@ -310,23 +310,23 @@
       "name": "Is sugar cane enough for the dry season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It supplies energy but little protein and few minerals, so it needs a balanced, professionally planned supplement."
+        "text": "No. It supplies energy but little protein and few minerals, so it needs a balanced supplement planned by a professional."
       }
     },
     {
       "@type": "Question",
-      "name": "Do Girolando cows need bypass fat?",
+      "name": "Do Girolando cows need protected fat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only some high-yielding fresh cows, after calculation. Most need good grass, shade and minerals first."
+        "text": "Only some fresh, high-yielding cows, after calculation. Most herds gain more from good grass, shade and minerals."
       }
     },
     {
       "@type": "Question",
-      "name": "Why weigh the concentrate scoop?",
+      "name": "Why should the concentrate scoop be weighed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Scoops and feeds differ. A dairy cattle feed supplements supplier in Brasília can only work out doses from real weights."
+        "text": "Feeds differ in density. A dairy cattle feed supplements supplier in Brasília can only work out doses from real weights."
       }
     },
     {
@@ -334,7 +334,7 @@
       "name": "When should tropical grass be grazed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By height, which differs by species. Contact us as a dairy cattle feed supplements exporter in Brasília after an adviser has checked pasture and ration."
+        "text": "At the entry height for its species, which an adviser can give you. Contact us as a dairy cattle feed supplements exporter in Brasília for product data."
       }
     }
   ]

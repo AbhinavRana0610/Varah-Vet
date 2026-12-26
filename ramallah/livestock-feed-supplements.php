@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Ramallah | Varah";
-  $description = "Livestock feed supplement range from India for Ramallah sheep, goat and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen, bloat.";
+  $description = "Livestock feed supplement range from India for Ramallah sheep, goat and dairy farms. Varah Healthcare offers rumen, bloat, iron and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Ramallah,Livestock Feed Supplements supplier in Ramallah,Livestock Feed Supplements exporter in Ramallah,Third party manufacturing of livestock feed supplements in Ramallah,Private label livestock feed supplements in Ramallah";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Ramallah</h1>
-                    <p class="vpro-product-subtitle">They Cut the Wheat While It Is Still Green, Set It on Fire in the Field, and the Grain Comes Out Smoked, Not Burnt</p>
+                    <p class="vpro-product-subtitle">Rumen, Bloat and Stress Support for Barley Feeding and the First Green Grazing</p>
 
                     <div class="vpro-product-features">
-                        <p>It's got to be just right: milky, not hard yet. In small heaps in the sun for a day. Then somebody with a torch, others with forks who keep turning it. The beards flare up, crackle, black smoke. Ten seconds too long and it's coal. Too short and it tastes of grass. The grain in the middle's wet, and that saves it. For sheep, goat and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Ramallah, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Two periods put extra pressure on the rumen in this region: the move from dry feed to spring pasture and the fattening weeks before the main feast. Both can be managed with slow changes. For sheep, goat and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Ramallah, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For hill flocks, yard goats, fatteners, calves and dairies</li>
                             <li><i class="fas fa-check"></i> For stubble, straw, barley, bran, olive cake and spring grass</li>
                             <li><i class="fas fa-check"></i> For lean months, first green, fattening and transport</li>
-                            <li><i class="fas fa-check"></i> Turn it, and keep turning it</li>
+                            <li><i class="fas fa-check"></i> For planned ration changes over two to three weeks</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Smoking Heap</h2>
-                    <p class="vpro-science-desc">Turn!</p>
+                    <h2 class="vpro-science-title">How the Rumen Reacts to Rich Feed</h2>
+                    <p class="vpro-science-desc">Microbes need time to adapt.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Flame</h3>
-                                <p>Barley and bran. Hot and quick.</p>
+                                <h3>Too Much Barley</h3>
+                                <p>Acid builds up, animals stop eating and may become lame.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Damp Grain</h3>
-                                <p>Fibre and spittle. They protect.</p>
+                                <h3>Fresh Green Pasture</h3>
+                                <p>Low fibre and sudden intake can cause loose dung or bloat.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fork</h3>
-                                <p>You. Turning, a little at a time.</p>
+                                <h3>Enough Roughage</h3>
+                                <p>Chewing produces saliva, which helps to buffer the rumen.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Light,<br>Turn, Smother</h2>
+      <h2>Raise Barley<br>Step by Step</h2>
       <p>
-        Ten seconds.
+        The calendar matters as much as the weight.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Light</h3>
+        <h3>Step 1: First Days</h3>
         <p>
-          Begin with a small amount.
+          Begin with about 100 g a head and offer straw beforehand.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Next Two Weeks</h3>
         <p>
-          Split it into several meals.
+          Add a little every three days and split it into two or three meals.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Smother</h3>
+        <h3>Step 3: Warning Signs</h3>
         <p>
-          Stop when dung or appetite change.
+          Reduce the amount if dung softens or animals leave feed.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Smoked or Burnt?</h2>
-                <p>In the rumen it burns too, only without a flame. A livestock feed supplement manufacturer in Ramallah's market sees burnt rumens in April and in the weeks before the feast. In April, as the flock goes from dry straw on to the few weeks of green. Before the feast because a ram's to put on ten kilos in five weeks.</p>
-                <p>Barley's fire. A hundred grams, then a bit more every three days, in two or three meals, with straw or hay in front of it. Whole grains are gentler for sheep than ground ones. Bread waste's fire as well, and often mouldy.</p>
-                <p>Lots of barley and bran: bladder stones in rams. The vet plans calcium and salt, and says how much.</p>
-                <p>Clostridial vaccine before every change to richer feed.</p>
-                <p>For the changeover yeast, enzymes or herbs may help damp things down, for the days on the label. The 100 ml bottle's for mild bloat on advice. If she's gasping for air: vet.</p>
-                <p>Olive cake: fresh or ensiled, moderate, watch the copper with sheep.</p>
-                <p>Set fire to it. In the old zinc tub lies a sheaf of straw, that's the ram, he's supposed to get nice and golden by the feast. The nephew's got the matches, the uncle the garden hose, the girl the fork. Ffff! The aunt calls out how many weeks: five! Then more flame! cries the uncle, and tips barley on it, the entire sack. WHOOSH. His eyebrows are gone. Water! In the tub there's something black, that hisses. That one's lying on his side, says the vet, and his feet hurt. New sheaf. Small flame, a hundred grams. Turn. Three days. A hundred and fifty. Turn, says the girl, he's getting dark on the left: soft dung. So back a bit, straw. Between day six and fourteen somebody sprinkles some drops from a small packet over it, tsss, that keeps the middle wet. Turn. The smoke's white now, and it smells of bread, nuts, summer, the neighbours come up to the fence. Out with it. She rubs it between her palms, blows: green, whole, warm. In the villages they have it with chicken, or in soup. A story goes that soldiers once set fire to the green fields, in ancient times, and people were left standing in front of the black. An old woman picked up an ear, because she'd nothing else, and rubbed it. She chewed for a long time, they say. Then she called the others.</p>
-                <p>After the smoke: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's some drops from day six to fourteen. What colour's your smoke?</p>
+                <h2>Feeding Changes in Hill Flocks and Fattening Pens</h2>
+                <p>Rams bought for fattening are often expected to gain weight within a few weeks. A livestock feed supplement manufacturer in Ramallah's market should explain why the first days are the most dangerous. Hungry animals given a full trough of barley can develop acidosis overnight. Starting earlier and increasing slowly is safer and usually cheaper than trying to rescue sick stock.</p>
+                <p>Whole barley is generally gentler for sheep than finely ground grain because they chew it themselves. Straw or hay should always be present. Bread waste behaves like grain in the rumen and must be introduced in the same careful way. Never use mouldy bread, since some moulds produce toxins that cooking or drying does not remove.</p>
+                <p>Diets with much barley or bran contain plenty of phosphorus and little calcium. In rams and wethers this can lead to urinary stones. Clean water, salt and suitable limestone help with prevention, with amounts calculated by a vet or nutritionist. A ram that strains and passes no urine is an emergency.</p>
+                <p>Spring grazing lasts only a few weeks, so farmers want to use it fully. Give animals roughage before they go out and limit the first days. Vaccination against clostridial diseases should already be complete. Mild bloat may be supported with the 100 ml product on advice. Severe swelling with laboured breathing needs a vet at once.</p>
+                <p>Olive cake is a useful local by-product when it is fresh, properly ensiled or well dried. It contributes fibre and some fat but little digestible protein. Keep the share small and watch for rancid smell. Copper residues are possible, which is another reason to have the full sheep ration checked.</p>
+                <p>Yeast, enzymes or herbal rumen products may assist during a planned change for the number of days on the label. They cannot make a sudden change safe. Live yeast needs a cool store, and products intended for cattle must not be passed to sheep without checking species and copper content.</p>
+                <p>Continue with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for daily balance, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> after illness and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. A livestock feed supplement should accompany the feeding plan from the first day and end when animals are eating the new ration steadily.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Ramallah</h2>
-                <p>Grams of barley today, grams a week ago: a livestock feed supplement supplier in Ramallah can smell whether it's smoking. Species, weight, head, straw.</p>
-                <p>Shops sell to people who fatten five rams. A livestock feed supplement for exactly that, with a calendar, makes sense.</p>
-                <p>Yeast only with a cool store.</p>
-                <p>On other fires:</p>
+                <p>We need the number of animals, average weight, present ration and planned ration. A livestock feed supplement supplier in Ramallah can then check whether the timetable is realistic.</p>
+                <p>Shops that serve small fatteners could sell a pack for five to ten animals. A livestock feed supplement of this size is most helpful when a simple barley calendar is printed with it.</p>
+                <p>Do not store yeast products in a hot shop window or vehicle.</p>
+                <p>Products for flocks and mixed farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills could light <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed mills may develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own fattening range</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Ramallah</h2>
-                <p>Yeast strain, herbs, enzymes, halal evidence, approval, way in: the importer. If you need a livestock feed supplement exporter in Ramallah, begin right after one feast for the next.</p>
-                <p>When it's cooled down: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Whoosh? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask the importer to review yeast strains, enzymes and herbs individually. If you need a livestock feed supplement exporter in Ramallah for the fattening season, begin this review many months before the feast.</p>
+                <p>Order preparation is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To check a feeding plan, <a href="../contact-us.php" title="Contact Us">send the present ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can I feed old bread?</span>
+                        <span>Can old bread be fed to sheep?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dry, without mould, in small amounts and slowly raised, yes. Mouldy bread can kill.</p>
+                        <p>Only dry, clean bread without mould, in small amounts that are raised gradually. Mouldy bread can poison animals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Whole or ground barley for sheep?</span>
+                        <span>Should barley for sheep be ground?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Whole is gentler on the rumen, as they chew it themselves.</p>
+                        <p>Usually not. Whole barley slows eating and is gentler on the rumen for most adult sheep.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My ram is lame after two weeks of barley. Why?</span>
+                        <span>Why is my ram lame after two weeks on barley?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It may be laminitis from acidosis. Stop the grain and call the vet. A livestock feed supplement supplier in Ramallah cannot cure that.</p>
+                        <p>Laminitis after acidosis is possible. Stop the grain and call a vet. A livestock feed supplement supplier in Ramallah cannot treat this.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much must I order for five rams?</span>
+                        <span>How do I calculate the quantity?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Dose times days times five. Contact us as a livestock feed supplement exporter in Ramallah for the pack.</p>
+                        <p>Multiply the label dose by animals and days. Contact us as a livestock feed supplement exporter in Ramallah for suitable pack sizes.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I feed old bread?",
+      "name": "Can old bread be fed to sheep?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dry, without mould, in small amounts and slowly raised, yes. Mouldy bread can kill."
+        "text": "Only dry, clean bread without mould, in small amounts that are raised gradually. Mouldy bread can poison animals."
       }
     },
     {
       "@type": "Question",
-      "name": "Whole or ground barley for sheep?",
+      "name": "Should barley for sheep be ground?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Whole is gentler on the rumen, as they chew it themselves."
+        "text": "Usually not. Whole barley slows eating and is gentler on the rumen for most adult sheep."
       }
     },
     {
       "@type": "Question",
-      "name": "My ram is lame after two weeks of barley. Why?",
+      "name": "Why is my ram lame after two weeks on barley?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It may be laminitis from acidosis. Stop the grain and call the vet. A livestock feed supplement supplier in Ramallah cannot cure that."
+        "text": "Laminitis after acidosis is possible. Stop the grain and call a vet. A livestock feed supplement supplier in Ramallah cannot treat this."
       }
     },
     {
       "@type": "Question",
-      "name": "How much must I order for five rams?",
+      "name": "How do I calculate the quantity?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dose times days times five. Contact us as a livestock feed supplement exporter in Ramallah for the pack."
+        "text": "Multiply the label dose by animals and days. Contact us as a livestock feed supplement exporter in Ramallah for suitable pack sizes."
       }
     }
   ]

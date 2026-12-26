@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Tunis | Varah";
-  $description = "Dairy cattle feed supplements from India for Tunis dairies, milk centres, vets and importers from Varah Healthcare: energy, calcium, udder, breeding.";
+  $description = "Dairy cattle feed supplements from India for Tunis dairies, milk centres, vets and importers. Varah Healthcare offers energy, calcium and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Tunis,Dairy Cattle Feed Supplements supplier in Tunis,Dairy Cattle Feed Supplements exporter in Tunis,Third party manufacturing of dairy cattle feed supplements in Tunis,Private label dairy cattle feed supplements in Tunis";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Tunis</h1>
-                    <p class="vpro-product-subtitle">A Thin Crisp Triangle With an Egg Inside, the White Must Be Firm and the Yolk Runny, and You've Got to Eat It Without Getting Any on Your Shirt</p>
+                    <p class="vpro-product-subtitle">Practical Nutrition for Small Herds, Commercial Dairies and Milk Collection Centres</p>
 
                     <div class="vpro-product-features">
-                        <p>Pastry like paper, a spoonful of tuna, parsley, crack the egg in the middle, fold, into the hot oil. Fifteen seconds. Turn. Fifteen. Take it out one second too late and it's a boiled egg. They say a young man who came to ask for a girl's hand used to be given one, and the whole family looked at his tie. For dairies, milk centres, vets and importers that need a dairy cattle feed supplements manufacturer in Tunis, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Many Tunisian dairy farms keep only a few cows and deliver milk to a collection centre. They need simple, affordable routines that protect cows through calving and summer. For dairies, milk centres, vets and importers that need a dairy cattle feed supplements manufacturer in Tunis, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For small herds, larger dairies and milk centres</li>
                             <li><i class="fas fa-check"></i> For green fodder, silage, oat hay, straw, bran and concentrate</li>
                             <li><i class="fas fa-check"></i> For transition, heat, breeding, solids and dry cows</li>
-                            <li><i class="fas fa-check"></i> Fifteen seconds. Turn</li>
+                            <li><i class="fas fa-check"></i> Clear routines suited to a few cows or many</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Hot Oil</h2>
-                    <p class="vpro-science-desc">Mind your tie.</p>
+                    <h2 class="vpro-science-title">The First Ten Days After Calving</h2>
+                    <p class="vpro-science-desc">A short daily check can find illness early.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Pastry</h3>
-                                <p>The time round calving. Thin and brief.</p>
+                                <h3>Temperature</h3>
+                                <p>Record it at the same time each morning and discuss fever with a vet.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Yolk</h3>
-                                <p>Energy. It mustn't run out, or set hard.</p>
+                                <h3>Appetite and Dung</h3>
+                                <p>A cow that leaves feed or passes little dung needs attention.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Tie</h3>
-                                <p>Records. You can see there how it went.</p>
+                                <h3>Milk and Udder</h3>
+                                <p>Look for a sudden fall, clots, heat, swelling or pain.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fold,<br>Fry, Turn</h2>
+      <h2>Feed for Calving<br>and Early Milk</h2>
       <p>
-        Out with it!
+        Every ration change should be gradual.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fold</h3>
+        <h3>Step 1: Close-Up Weeks</h3>
         <p>
-          Get cow, pen and ration ready beforehand.
+          Feed a balanced dry-cow diet with controlled calcium and potassium.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fry</h3>
+        <h3>Step 2: Fresh Period</h3>
         <p>
-          Watch her closely over the few risky days.
+          Offer good forage first and increase concentrate over about two weeks.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn</h3>
+        <h3>Step 3: Peak Milk</h3>
         <p>
-          Change the ration on time, not when it suits.
+          Check body condition and calculate whether extra energy is needed.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who's Watching the Pan?</h2>
-                <p>It's not the hundred days, it's the fifteen seconds. A dairy cattle feed supplements manufacturer in Tunis's market would like somebody to be standing there when they come. The ration switches from straw to concentrate: over two weeks, not on the day of calving. The first milk: within hours, into the calf. The placenta: gone by the next morning? Temperature for ten days, morning reading, on a slip on the wall.</p>
-                <p>Anyone who's got five cows and a job in town can manage that too: two minutes per cow.</p>
-                <p>Beyond that it's the fodder. Oat hay's often cut when it's yellow, three weeks earlier it'd be worth one and a half times as much. Silage in small bags. Olive cake and prickly pear only as a filler. In July water, shade, wind, feed at night.</p>
-                <p>If a fresh cow on a good ration gives a great deal and goes thin, protected fat's possible, eight weeks, worked out.</p>
-                <p>Udder: dip, a clean cloth each, culture. Our udder item's a feed, no treatment. Raw milk for cheese: brucellosis and TB tests.</p>
-                <p>Into the oil! At the stove stands the uncle, he's wearing his tie, as visitors are coming. In the pan there's a triangle. Fifteen seconds, says the grandmother. He's explaining to the aunt how it's done. He turns round. It's black. The next one. He's afraid now and takes it out at once. It's running over the tie, down his trousers, into his shoe. The cow, that's the nephew in a brown jumper, is looking on with his mouth open, he's due tonight. Who's staying with him? asks the vet. Everyone looks at the uncle's shoe. The girl sets the alarm clock. Two. Four. Six: there, something wet in the straw. Milk into it, straight away. Morning reading: thirty-eight seven. Next morning. Next morning. The trough one shovel different every other day. And since this one's going to give like a spring there's a ladle from the tin with it, from Thursday, for eight weeks. White firm, yolk runny. One suitor had been so excited that he'd got it all over him, his shirt, his chin, his cuffs. It was dead silent. The father was looking at the ceiling. Then the grandmother pushed back her chair, she was past eighty. She picked hers up and bit right into the middle, and let it run. So, she said, with yolk on her blouse, and what did you say your name was?</p>
-                <p>In the pan daily: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. New silage: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are eight weeks from Thursday. Who's setting the alarm?</p>
+                <h2>Improving Forage, Fresh-Cow Care and Summer Milk</h2>
+                <p>The cheapest improvement may be the cutting date of oat hay. A dairy cattle feed supplements manufacturer in Tunis's market should mention this before offering an energy product. Hay cut at an earlier stage normally has better digestibility and more protein than yellow, overripe material. A forage test helps the farmer to decide how much concentrate is really required.</p>
+                <p>Small herds can still keep useful records. Write the calving date, morning temperature, milk and appetite of each fresh cow on a calendar. The task takes only a few minutes. A reading above 39.5 degrees, foul discharge or a cow that will not eat should lead to a call to the veterinarian.</p>
+                <p>Silage in small bags or pits needs firm packing and an airtight cover. Remove a fresh layer every day and throw away mouldy pieces. Olive cake and prickly pear can stretch a ration, but they do not provide enough balanced protein and minerals for a cow in full milk.</p>
+                <p>During sirocco winds and July heat, shade, water and air movement come first. Offer more feed in the evening and early morning. Bypass fat may support selected high producers during early lactation when a calculated ration remains short of energy. It gives little value to a cow whose main problem is poor hay.</p>
+                <p>Milk centres can support quality by teaching clean udder preparation, quick cooling and correct use of a teat dip. Our udder product belongs to nutrition and does not treat mastitis. Milk from cows receiving medicine must stay out of delivery for the prescribed withholding time.</p>
+                <p>Raw milk may carry brucellosis or tuberculosis. Families and cheese makers should use pasteurised milk and follow veterinary testing programmes. Cows that fail to conceive also need an examination. A breeding or uterine supplement should be used only when the likely cause and a suitable time have been identified.</p>
+                <p>Use <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> to review daily balance, <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for selected cows at calving and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for ration changes. Dairy cattle feed supplements should work beside good forage and a few regular observations.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to small herds and larger dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Tunis</h2>
-                <p>Date of calving, temperature for ten days, haymaking date: a dairy cattle feed supplements supplier in Tunis looks at the tie. Litres, breed.</p>
-                <p>Milk centres could hand out a slip for ten temperatures with every calving. Dairy cattle feed supplements would be the second line on it.</p>
-                <p>Cool, dark, shut.</p>
-                <p>From the same pan:</p>
+                <p>A milk centre can summarise average herd size, forage and common fresh-cow problems. A dairy cattle feed supplements supplier in Tunis can then discuss a small selection for its members.</p>
+                <p>Owners of five cows should not need to buy a pallet. Dairy cattle feed supplements for small farms require manageable packs, while commercial herds may ask for bulk quantities and inclusion rates.</p>
+                <p>Use a separate scoop for each opened product.</p>
+                <p>Further products for a dairy plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Milk centres might fold <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Milk centres may consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs with their own identity</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Tunis</h2>
-                <p>Vegetable or animal fat, origin, evidence for halal: that's what the importer needs from us in the first letter. If you need a dairy cattle feed supplements exporter in Tunis, order for autumn calvings in summer.</p>
-                <p>Turn it over: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Runny? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ask the importer to review fats, protein sources, additives and languages at the same time. This gives a dairy cattle feed supplements exporter in Tunis one complete technical request instead of several partial questions.</p>
+                <p>Further order steps are under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To discuss your cows, <a href="../contact-us.php" title="Contact Us">send herd and forage details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>What do I check after calving?</span>
+                        <span>What should be checked after calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Temperature for ten days, afterbirth, appetite, dung, udder. Ring a vet if she's over thirty-nine and a half.</p>
+                        <p>Temperature, appetite, dung, milk, udder and discharge for about ten days. Call a vet if one of them is abnormal.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long do I take to change the ration?</span>
+                        <span>How quickly can concentrate be increased?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About two weeks before and two after calving, a little at a time.</p>
+                        <p>Raise it over about two weeks, with plenty of good forage. The exact amount depends on milk and the full ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I manage with just five cows?</span>
+                        <span>Are these products suitable for a herd of five?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Certainly. A dairy cattle feed supplements supplier in Tunis should offer small amounts and sensible advice.</p>
+                        <p>Some may be. A dairy cattle feed supplements supplier in Tunis should look at the need and offer an appropriate pack.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you supply milk centres?</span>
+                        <span>Can milk collection centres order?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, through an importer. Contact us as a dairy cattle feed supplements exporter in Tunis.</p>
+                        <p>Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Tunis with member numbers and pack needs.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What do I check after calving?",
+      "name": "What should be checked after calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Temperature for ten days, afterbirth, appetite, dung, udder. Ring a vet if she's over thirty-nine and a half."
+        "text": "Temperature, appetite, dung, milk, udder and discharge for about ten days. Call a vet if one of them is abnormal."
       }
     },
     {
       "@type": "Question",
-      "name": "How long do I take to change the ration?",
+      "name": "How quickly can concentrate be increased?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About two weeks before and two after calving, a little at a time."
+        "text": "Raise it over about two weeks, with plenty of good forage. The exact amount depends on milk and the full ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I manage with just five cows?",
+      "name": "Are these products suitable for a herd of five?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Certainly. A dairy cattle feed supplements supplier in Tunis should offer small amounts and sensible advice."
+        "text": "Some may be. A dairy cattle feed supplements supplier in Tunis should look at the need and offer an appropriate pack."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you supply milk centres?",
+      "name": "Can milk collection centres order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, through an importer. Contact us as a dairy cattle feed supplements exporter in Tunis."
+        "text": "Yes, through an authorised importer. Contact us as a dairy cattle feed supplements exporter in Tunis with member numbers and pack needs."
       }
     }
   ]

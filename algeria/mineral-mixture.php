@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Algeria | Varah Healthcare";
-  $description = "Mineral mixture from India for Algeria sheep, cattle, goat and dairy farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Algeria importers, feed mills, sheep, goat and cattle farms. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Algeria,Mineral Mixture supplier in Algeria,Mineral Mixture exporter in Algeria,Third party manufacturing of mineral mixture in Algeria,Private label mineral mixture in Algeria";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Algeria</h1>
-                    <p class="vpro-product-subtitle">Under the Sand, Where Salty Water Once Dried Up, Roses Grow Out of Stone, Petal by Petal, No Two Alike, and Children Dig for Them With Their Bare Arms and Sell Them by the Roadside</p>
+                    <p class="vpro-product-subtitle">Daily Mineral Support for Barley, Straw, Hay and Steppe Grazing</p>
 
                     <div class="vpro-product-features">
-                        <p>Up to the shoulder in the dune, lying on your tummy. There, something sharp. Pull gently, or a leaf'll break off. Nobody made them, water rose, water went, what was dissolved in it stayed. Ten years, a hundred, who knows. Small as a thumb or as big as a table. They don't smell. A camel had a lick, it wasn't impressed. For sheep, cattle, goat and dairy farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Algeria, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Pregnant ewes often reach their period of highest mineral need while pasture is poor. Barley and straw keep them fed, but the diet may remain unbalanced. For sheep, goat, cattle and dairy farms, feed mills and importers that need a mineral mixture manufacturer in Algeria, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For copper-checked sheep, goats, cattle and calves</li>
                             <li><i class="fas fa-check"></i> For steppe pasture, stubble, barley, straw, bran and hay</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Petal by petal</li>
+                            <li><i class="fas fa-check"></i> Feed, water and copper checked together</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On Your Tummy With One Arm in the Dune</h2>
-                    <p class="vpro-science-desc">Something sharp.</p>
+                    <h2 class="vpro-science-title">Three Checks for a Ewe Ration</h2>
+                    <p class="vpro-science-desc">The answers can change the formula.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Salty Water</h3>
-                                <p>What soil and wells already give. Test it.</p>
+                                <h3>Grain Share</h3>
+                                <p>More barley or bran usually increases the need for calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Petals</h3>
-                                <p>Bone, wool, a lamb. Laid down day by day.</p>
+                                <h3>Water Quality</h3>
+                                <p>Well water can contain high levels of salt or sulphate.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Broken Leaf</h3>
-                                <p>A gap in winter. You see it in spring.</p>
+                                <h3>Products Already in Use</h3>
+                                <p>Licks, boluses and concentrate may already supply copper.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Dig,<br>Test, Layer</h2>
+      <h2>Test, Mix<br>and Distribute</h2>
       <p>
-        Pull gently.
+        Small daily amounts need an even system.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Dig</h3>
+        <h3>Step 1: Test</h3>
         <p>
-          Look for what's lying under a poor season.
+          Check forage, well water and existing feed labels.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Have water and feed analysed once.
+          Blend the weighed dose with a small amount of moist feed.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Layer</h3>
+        <h3>Step 3: Distribute</h3>
         <p>
-          Give a small amount every single day.
+          Use enough troughs for quiet and heavily pregnant ewes.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Been Laid Down in Yours?</h2>
-                <p>A ewe in her last six weeks is building bones for two, and from barley and straw. Barley's got phosphorus and hardly any calcium, straw's got neither, and the steppe in January's got wind. A mineral mixture manufacturer in Algeria's market looks for calcium with grain, for phosphorus with dry pasture, for zinc and vitamin A practically always when there's been no green for months.</p>
-                <p>Water from deep wells is often salty, sometimes with sulphate, that blocks copper. In that case no extra salt, and a test. Staggering lambs in spring, swayback, that's often a lack of copper. And too much copper kills sheep. So blood by a vet, and no guessing.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc a kilogram, plus vitamins and lactobacillus. In general 20 to 25 grams a day for sheep, goats and calves, 40 to 50 for adult cattle. Mixed into slightly damp bran, in enough troughs, or the ram eats everyone's.</p>
-                <p>Every day, a petal each. Not a heap on Friday.</p>
-                <p>Dairy cows shortly before calving: another one. Camels, horses, hens: no.</p>
-                <p>Something sharp! says the girl, she's got her arm in the sand up to the shoulder. The uncle's digging next to her with an excavator. He'd like the biggest one, for the living room. Crunch. Eleven splinters. The ewe, that's the nephew in a wool hat with a cushion under his jumper, is watching, he's having twins in March. He's got a whole tin of mineral in his bowl, for Friday, so that it's over and done with. He's pulling a face like a camel. Tip it out, says the grandmother. She lays a petal in his bran, that's a flat spoon. Tomorrow another one. She draws the days in the sand, a row, and another row. The vet's tasted the well water: ugh, and written something down. No salt for this one, then, and she'll see about the copper herself. In March there are two lambs standing there, on eight straight legs. The girl's pulled out a rose, quite whole, as big as a hand. A boy used to sell such stones by the road, he'd given one to a truck driver who had no money left and who'd wanted one for his mother. Thirty years later there was a parcel at his door. In it lay the rose, and a letter in somebody else's writing. She's gone now, it said. It stood on her windowsill all that time. She'd dusted between every petal with a matchstick. We thought you'd like to know.</p>
-                <p>When it turns green: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's one petal a day. How many days are you at?</p>
+                <h2>Mineral Planning for Sheep, Goats and Cattle</h2>
+                <p>The last weeks before lambing place heavy demands on a ewe. A mineral mixture manufacturer in Algeria's market should ask what she eats during that time. Barley contributes phosphorus but little calcium. Straw supplies bulk with low nutrient levels. Dry steppe plants vary by area and season, so a forage test is better than one national formula.</p>
+                <p>Our main values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, along with vitamins and lactobacillus. The usual guide is 20 to 25 grams daily for sheep, goats and calves. For adult cattle it is 40 to 50 grams. A nutritionist should adjust use when the rest of the diet supplies similar nutrients.</p>
+                <p>Well water can change a mineral plan. Some sources are salty, while high sulphate can reduce copper use in the body. Do not add extra salt or copper simply because animals look unwell. Test the water, review the total ration and ask a vet to investigate signs. Livestock should always have enough suitable drinking water.</p>
+                <p>Lambs with weak hind legs may suffer from copper deficiency before birth, but other diseases are possible. Excess copper can kill sheep, so a home dose is dangerous. A vet may use blood, liver or feed tests to guide action. Every lick, bolus and concentrate must be included in the copper calculation.</p>
+                <p>Daily feeding is more reliable than a large amount once a week. Weigh the total for the group and mix it evenly with slightly moist bran or feed. Provide enough space so that strong animals do not take several portions. Remove spoiled leftovers and update the total when lambs are weaned or animals are sold.</p>
+                <p>This mixture is for ruminants. It should not be mixed into poultry feed. A calcium-rich mineral may also be unsuitable for dairy cows in the last weeks before calving. Rams fed mostly grain need a careful calcium to phosphorus balance, salt and water to reduce bladder stone risk. Ask for professional advice on both groups.</p>
+                <p>Feeding changes are covered under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, recovery under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and dairy needs under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Mineral mixture should be given in a measured amount each day, with forage, water and other products checked at regular intervals.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For barley, straw, steppe and hay rations</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Algeria</h2>
-                <p>Well water, months without green, lambing date: a mineral mixture supplier in Algeria sticks an arm in for that. Species, head, troughs.</p>
-                <p>Co-ops could have the wells tested, for all to see. Mineral mixture then comes with salt, or without.</p>
-                <p>Dry, shut, off the sand.</p>
-                <p>From the same dune:</p>
+                <p>Send the main feeds, water result, species and number of animals. A mineral mixture supplier in Algeria can then check the general guide against the information available.</p>
+                <p>Large flocks may need bags that allow several days of feeding. Mineral mixture for smaller herds is easier to protect when the pack is finished soon after opening.</p>
+                <p>Store bags above the floor and close them after use.</p>
+                <p>Related support for ruminants:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, cattle and goats.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Mills might grow <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a blend of their own</a>.</p>
+                <p>Feed mills may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a custom mineral brand</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Algeria</h2>
-                <p>Sheep come first there, so copper's the figure your importer should ask us about. If you need a mineral mixture exporter in Algeria, we'll state it in writing with the batch.</p>
-                <p>By the roadside: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Sharp? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer may ask about heavy metals, phosphorus source, live culture and halal evidence. If you need a mineral mixture exporter in Algeria, request the relevant data for the exact formula before ordering.</p>
+                <p>The next actions are outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Have you tested your feed or well water? <a href="../contact-us.php" title="Contact Us">Share the results</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>My ewes get barley and straw. What's short?</span>
+                        <span>What may be missing from a barley and straw ration?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Mostly calcium, sodium, zinc and vitamin A. Add minerals daily and some green or hay if you can.</p>
+                        <p>Calcium, sodium, zinc and vitamin A are common concerns. Test the ration and include suitable roughage and protein.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>My lambs stagger. Should I give copper?</span>
+                        <span>Should copper be given when lambs stagger?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not on your own. A vet has to test, as too little and too much are both dangerous.</p>
+                        <p>Not without a diagnosis. Both a shortage and an excess can be serious, so ask a vet for tests.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is well water a problem?</span>
+                        <span>Can well water affect mineral nutrition?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It can be, with much salt or sulphate. A mineral mixture supplier in Algeria should ask for a test.</p>
+                        <p>Yes, high salt or sulphate can cause problems. A mineral mixture supplier in Algeria should ask for a water test.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for a hundred ewes a month?</span>
+                        <span>How much do 100 ewes use in a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 60 to 75 kilos by the general guide. Contact us as a mineral mixture exporter in Algeria.</p>
+                        <p>At 20 to 25 grams a day, about 60 to 75 kilograms. Contact us as a mineral mixture exporter in Algeria to discuss packing.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My ewes get barley and straw. What's short?",
+      "name": "What may be missing from a barley and straw ration?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mostly calcium, sodium, zinc and vitamin A. Add minerals daily and some green or hay if you can."
+        "text": "Calcium, sodium, zinc and vitamin A are common concerns. Test the ration and include suitable roughage and protein."
       }
     },
     {
       "@type": "Question",
-      "name": "My lambs stagger. Should I give copper?",
+      "name": "Should copper be given when lambs stagger?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not on your own. A vet has to test, as too little and too much are both dangerous."
+        "text": "Not without a diagnosis. Both a shortage and an excess can be serious, so ask a vet for tests."
       }
     },
     {
       "@type": "Question",
-      "name": "Is well water a problem?",
+      "name": "Can well water affect mineral nutrition?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can be, with much salt or sulphate. A mineral mixture supplier in Algeria should ask for a test."
+        "text": "Yes, high salt or sulphate can cause problems. A mineral mixture supplier in Algeria should ask for a water test."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for a hundred ewes a month?",
+      "name": "How much do 100 ewes use in a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 60 to 75 kilos by the general guide. Contact us as a mineral mixture exporter in Algeria."
+        "text": "At 20 to 25 grams a day, about 60 to 75 kilograms. Contact us as a mineral mixture exporter in Algeria to discuss packing."
       }
     }
   ]

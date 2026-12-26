@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Montevideo | Varah Healthcare";
-  $description = "Calcium liquid from India for Montevideo dairy farms, vets, layer farms, farm shops and importers from Varah Healthcare: Calcium Gold and Xtrapower.";
+  $description = "Calcium liquid from India for Montevideo dairy farms, egg farms, vets and importers. Varah Healthcare offers Calcium Gold and Calcium Xtrapower.";
   $keyword = "Calcium Liquid manufacturer in Montevideo,Calcium Liquid supplier in Montevideo,Calcium Liquid exporter in Montevideo,Third party manufacturing of calcium liquid in Montevideo,Private label calcium liquid in Montevideo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Montevideo</h1>
-                    <p class="vpro-product-subtitle">Three Drums Are Talking to Each Other, and the Smallest Has the Most to Say</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for Selected Dairy Cows and Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>They hang from the shoulder, are played with one stick and one bare hand, and once in a while the skins get held over a fire so that they sound bright again. The big one gives the ground, the middle one tells a story, the small one goes tick-a-tick without a break. If it stops, the whole street stumbles. For dairy farms, vets, layer farms, farm shops and importers that need a calcium liquid manufacturer in Montevideo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Milk production draws calcium from the blood faster than some older cows can replace it on the day of calving. For dairy farms, egg farms, vets, dealers and importers that need a calcium liquid manufacturer in Montevideo, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, both with vitamin D3, B12, phosphorus and herbs, for use by label and veterinary advice.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Warm the skin before you play</li>
+                            <li><i class="fas fa-check"></i> Packs from 500 ml to 20 litres</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Street Fire</h2>
-                    <p class="vpro-science-desc">Hold the drum closer.</p>
+                    <h2 class="vpro-science-title">Cows That Deserve a Closer Look</h2>
+                    <p class="vpro-science-desc">Make the list with your vet before calving starts.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Big Drum</h3>
-                                <p>Bone. Deep, slow, heavy.</p>
+                                <h3>Older Cows</h3>
+                                <p>Risk rises from the third calving onward.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Middle Drum</h3>
-                                <p>Diet in the dry weeks.</p>
+                                <h3>High Producers</h3>
+                                <p>A large volume of colostrum and milk removes more calcium.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Small Drum</h3>
-                                <p>Blood calcium. It must not stop.</p>
+                                <h3>Previous Cases</h3>
+                                <p>Cows that had milk fever before are more likely to have it again.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Warm,<br>Play, Listen</h2>
+      <h2>Calving Day<br>Checks</h2>
       <p>
-        Along the street.
+        Look at the cow before opening the bottle.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Warm</h3>
+        <h3>Step 1: Observe</h3>
         <p>
-          Prepare cows three weeks ahead.
+          She should be standing, alert and able to swallow.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Play</h3>
+        <h3>Step 2: Give</h3>
         <p>
-          Give the dose on the beat.
+          Follow the label for amount and interval, and drench slowly.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Listen</h3>
+        <h3>Step 3: Call</h3>
         <p>
-          Check ears, stance, appetite.
+          Phone the vet at once if she is lying down, cold or drowsy.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Has Dropped Out?</h2>
-                <p>A cow has only a few grams of calcium going round in her blood, and with those few her muscles, heart and gut keep time. A calcium liquid manufacturer in Montevideo's market thinks of the smallest drum. At calving the milk takes so much that it comes to a stop, although the big one, the skeleton, is full to bursting.</p>
-                <p>You warm the skins beforehand. In the last three weeks no lush clover and lucerne, not much potassium, enough magnesium, or anionic salts with a urine check, under the nutritionist's eye. With autumn calving that means in February: which paddock are the dry cows going in?</p>
-                <p>The dose on the day itself is for those the vet's ticked: third calving on, high yielders, fat ones, those who've gone down before. By mouth, standing, awake, at the interval on the label.</p>
-                <p>If she's lying down with cold ears: phone, infusion. Nothing down her throat.</p>
-                <p>Layers: summer, age, lime, disease, and only then a bottle, by the poultry label. Calcium Gold has 6000 mg, Calcium Xtrapower 3000 mg per 100 ml, both with D3, B12, phosphorus, Shatavari, Jivanti. The importer sees to registration.</p>
-                <p>Drum with us. Three buckets, big, middling, small, turned upside down, and a fourth person who's the cow and has to walk in time. Boom. The big one: she's got plenty in her bones. Ba-boom-ba, the middle one: she's on the dry paddock, with hay, without clover. Tick-a-tick-a-tick-a: the boy's on the paint tin, and he's going like a sewing machine. The cow's strutting, she's in fine form. Now calving! The udder, that's the aunt, comes up with a sponge and simply puts it on the paint tin. Tick-a... tk. The cow puts her foot down in the wrong place. She looks round. She sits on the kerb, although the big bucket's booming away as loudly as anything. Boom, boom, it's no use to her. What do we do now? In this case the vet comes. Again from the beginning, but this time the uncle's got the warm cloth ready. Sponge comes, tk, and straight away: bottle, by the label, second one twelve hours later, that keeps the boy going, a bit quieter, but he doesn't drop out, until the big one's found its way in. She walks on! In summer the old groups march through two quarters for whole nights, and behind them people dance with nothing to drink but water. Every few streets they light a newspaper fire. Without it, they say, the skin goes tired.</p>
-                <p>The warming up's at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, eggs are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid keeps the smallest one going for a night or two. Can you still hear it?</p>
+                <h2>Milk Fever Risk in Pasture-Based Herds</h2>
+                <p>Autumn calving means that the critical dry-cow weeks fall at the end of summer. A calcium liquid manufacturer in Montevideo's market should ask which paddock those cows are using. Lush legumes and heavily fertilised pasture can supply plenty of calcium and potassium, and both make it harder for a cow to draw on her own bone reserves when milk begins.</p>
+                <p>Prevention therefore starts about three weeks before the expected date. Suitable hay or silage, enough magnesium and a separate dry-cow group form the base. Some herds also use anionic salts. These need a calculated ration and regular urine pH checks, so they should be planned by the herd nutritionist.</p>
+                <p>Oral calcium is meant for selected cows. A standing, alert animal on the risk list may receive it around calving, with a repeat only as the label directs. Keep her head level and pour slowly into the side of the mouth. Liquid that enters the windpipe can cause fatal pneumonia.</p>
+                <p>A cow that is down, cold-eared or unable to swallow must receive nothing by mouth. Prop her on her breastbone, protect her from sun or wind and call the veterinarian. Calcium given into a vein acts on the heart, which is why this treatment belongs in trained hands.</p>
+                <p>Beef cows with a single calf seldom suffer from milk fever. If one goes down on lush winter oats or young grass, low magnesium is among the possible causes, and that is also urgent. Injury, tick fever and lack of feed have to be considered too. Guessing with a calcium drench wastes time.</p>
+                <p>Laying hens need their main calcium from a complete layer feed and coarse limestone. Shells may become thin with age, summer heat or infectious bronchitis, so the cause should be found first. A liquid can be used for a short period if hens are named on the label. Per 100 ml, Calcium Gold has 6000 mg calcium and Calcium Xtrapower 3000 mg, both with Shatavari and Jivanti.</p>
+                <p>Dry-cow feeding is discussed further under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and egg quality under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. With a short risk list and good preparation, calcium liquid remains a targeted aid and not a routine for every cow.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Montevideo</h2>
-                <p>Dry paddock, calvings a week, number ticked by the vet: that's the rhythm for a calcium liquid supplier in Montevideo.</p>
-                <p>Dairies order before March. Calcium liquid for layers is needed from December, so that makes two dates in the year.</p>
-                <p>The bottles get separate shelves and separate books.</p>
-                <p>Also in the procession:</p>
+                <p>Let us know how many cows calve, in which months and how many milk fever cases you had. A calcium liquid supplier in Montevideo can estimate strength, pack size and quantity from this.</p>
+                <p>Dealers may combine the product with a printed calving checklist. Calcium liquid should be kept beside the crush, together with the vet's phone number.</p>
+                <p>Store containers upright and closed, away from frost and strong sun.</p>
+                <p>Other items for the calving period:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For the calf, by label.</span></a>
                 </div>
-                <p>Cooperatives might take <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles in their own colours</a>.</p>
+                <p>Clinics and dealers can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own labelled packs</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Montevideo</h2>
-                <p>Species, herbs, class and the Spanish text are cleared by the importer. If you need a calcium liquid exporter in Montevideo, tell us your two dates.</p>
-                <p>Down the street comes <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Who sat on the kerb? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer needs to check herbs, vitamins, class and claims before either liquid is sold. When you look for a calcium liquid exporter in Montevideo, agree on leak testing and carton strength as well.</p>
+                <p>Transport packing is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To choose a strength or pack size, <a href="../contact-us.php" title="Contact Us">ask our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why keep dry cows off clover?</span>
+                        <span>Why keep dry cows off clover before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It brings a lot of calcium and potassium, and that makes the changeover at calving harder.</p>
+                        <p>Clover supplies much calcium and often potassium, which makes the change to milk production harder for the cow.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is one bottle enough?</span>
+                        <span>Is one dose enough?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The label gives number and interval. A calcium liquid supplier in Montevideo should not change it.</p>
+                        <p>The label states the amount and interval. A calcium liquid supplier in Montevideo should not advise a different dose without your vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I give it to beef cows?</span>
+                        <span>Can I give it to a beef cow that is down?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They seldom need it. Ask the vet if one goes down, as it might be magnesium.</p>
+                        <p>No. Give nothing by mouth and call a vet. Low magnesium, injury or tick fever may be responsible.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you have 20-litre containers?</span>
+                        <span>Do you offer 20-litre containers?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes. Contact us as a calcium liquid exporter in Montevideo with your calving numbers.</p>
+                        <p>Yes. Contact us as a calcium liquid exporter in Montevideo with your calving numbers and preferred strength.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why keep dry cows off clover?",
+      "name": "Why keep dry cows off clover before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It brings a lot of calcium and potassium, and that makes the changeover at calving harder."
+        "text": "Clover supplies much calcium and often potassium, which makes the change to milk production harder for the cow."
       }
     },
     {
       "@type": "Question",
-      "name": "Is one bottle enough?",
+      "name": "Is one dose enough?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The label gives number and interval. A calcium liquid supplier in Montevideo should not change it."
+        "text": "The label states the amount and interval. A calcium liquid supplier in Montevideo should not advise a different dose without your vet."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I give it to beef cows?",
+      "name": "Can I give it to a beef cow that is down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They seldom need it. Ask the vet if one goes down, as it might be magnesium."
+        "text": "No. Give nothing by mouth and call a vet. Low magnesium, injury or tick fever may be responsible."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you have 20-litre containers?",
+      "name": "Do you offer 20-litre containers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Contact us as a calcium liquid exporter in Montevideo with your calving numbers."
+        "text": "Yes. Contact us as a calcium liquid exporter in Montevideo with your calving numbers and preferred strength."
       }
     }
   ]

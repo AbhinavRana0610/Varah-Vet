@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Sana'a</h1>
-                    <p class="vpro-product-subtitle">The Whole World Named a Coffee After a Little Harbour Where Not One Coffee Bush Had Ever Grown</p>
+                    <p class="vpro-product-subtitle">Legal Checks First, Then Product Approval, Documents and Durable Packing</p>
 
                     <div class="vpro-product-features">
-                        <p>It came from the mountains, on camels, a week's journey. The town by the sea only had warehouses, scales, clerks, and heat. But that was where the sacks were stamped. Captains didn't ask any further. So a name went out on its own, on to menus, on to jars, today it's even something with chocolate. The harbour's sanded up. The mountains are still there. For companies that need an export animal feed manufacturer in Sana'a, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>An enquiry for Yemen needs more preparation than an ordinary feed order. The first questions concern permission, payment, insurance and carriage, and only then products and prices. For companies that need an export animal feed manufacturer in Sana'a, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed sellers and distributors</li>
                             <li><i class="fas fa-check"></i> Law, sanctions, bank, insurance and transport cleared by the buyer first</li>
                             <li><i class="fas fa-check"></i> We check separately whether we can accept</li>
-                            <li><i class="fas fa-check"></i> Write where it is really from</li>
+                            <li><i class="fas fa-check"></i> Production considered only after written clearance</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Among the Sacks and Scales</h2>
-                    <p class="vpro-science-desc">Whose stamp is that?</p>
+                    <h2 class="vpro-science-title">Checks Required Before a Quotation</h2>
+                    <p class="vpro-science-desc">A negative answer to any one of them ends the process.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Stamp</h3>
-                                <p>Papers. They travel further than goods.</p>
+                                <h3>Law and Parties</h3>
+                                <p>Qualified advisers review the transaction and everyone involved in it.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Mountain</h3>
-                                <p>True origin. India, and it says so.</p>
+                                <h3>Bank and Insurance</h3>
+                                <p>Both confirm in writing whether they can support the order.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Clerk</h3>
-                                <p>Your adviser. Nothing moves before.</p>
+                                <h3>Carriage and Entry</h3>
+                                <p>A licensed forwarder and the importer confirm that movement is possible.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Clear,<br>Weigh, Stamp</h2>
+      <h2>Clear, Approve<br>and Manufacture</h2>
       <p>
-        Nothing sooner.
+        Costs should not run ahead of permission.
       </p>
     </div>
 
@@ -154,7 +154,7 @@
         </div>
         <h3>Step 1: Clear</h3>
         <p>
-          Let advisers, bank, insurer answer.
+          Complete the buyer's checks and our separate internal review.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Weigh</h3>
+        <h3>Step 2: Approve</h3>
         <p>
-          Agree goods, papers, conditions.
+          Agree on formula, documents, Arabic label, packing and contract.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Stamp</h3>
+        <h3>Step 3: Manufacture</h3>
         <p>
-          Only then produce and pack.
+          Produce, test, seal, code and count the confirmed quantity.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Behind the Stamp?</h2>
-                <p>With this destination the order's turned round: first may we, then can we, then what and how much. An export animal feed manufacturer in Sana'a's trade network asks the buyer to get written answers from their own legal adviser, bank and insurer. Law, sanctions, parties concerned, payment, cover, carriage. We're no advisers in that, and we don't suggest any way round, any route, any crossing.</p>
-                <p>Then we check separately, on our side. It may be that we've got to say no. That'd be early, clear, and in writing.</p>
-                <p>If it's a yes: the importer asks the authority in charge about approval, certificates, halal evidence for each item, rules for animal ingredients, plants, cultures, the Arabic label. We provide composition, specification, batch analysis, origin and manufacturing papers, packing list. Origin India, everywhere. No nicer name.</p>
-                <p>Goods: only what keeps long without cooling, robust, in small countable packs. Expect waiting. We can name neither route nor day.</p>
-                <p>Deposit, conditions, who pays if it's cancelled: put it in writing before anyone produces.</p>
-                <p>Stamp it. At the garden table sits the uncle with a potato stamp, and next to him there's a mountain of parcels. Thump! Thump! He's enjoying himself. What does it say? asks the girl. GARDEN TABLE. But they aren't from the garden table. No, but it's where the stamp is. She takes one of them: that's from India, says the slip inside. So that goes on the outside too. He cuts a new potato. Ready, thump? Hands off, says the vet. She's got four empty chairs put there. In the first a man with glasses is to sit, that's the adviser. In the second the bank, that's the aunt with a cash box. In the third the insurance. The fourth's the carrier. As long as one of them's empty nobody stamps. The uncle waits. He's holding the potato in the air. The adviser comes, reads, says a sentence, writes it down. The aunt telephones for a long time. The third shakes his head. Oh. And now? Now nothing, says the grandmother, and puts a cloth over the parcels. Perhaps in a month's time. Perhaps not. The uncle puts the potato in some water, so it keeps. In a museum there's a map from that time, on it the harbour's as big as a city, with ships, flags. In the margin some traveller's written in a small hand that he'd asked for a coffee on the quay. They'd been very surprised. They'd brought him tea.</p>
-                <p>If all four are sitting: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Which chair's still empty at your export animal feed order?</p>
+                <h2>How an Enquiry Becomes a Possible Order</h2>
+                <p>Many buyers begin by asking for a price list. For this destination, an export animal feed manufacturer in Sana'a's trade network should begin with the names and roles of the parties. We need to know who buys, who pays, who receives the goods and how they will be used. Incomplete information prevents a proper review.</p>
+                <p>The buyer must take advice on applicable laws, sanctions, banking, insurance and transport. We do not act as adviser on these matters and do not suggest alternative routes or arrangements. Our own review is separate. If we cannot accept an enquiry, we will say so before production is planned.</p>
+                <p>When both reviews allow the next step, the importer contacts the competent authority. Questions usually cover product class, ingredient origin, live cultures, herbs, certificates and Arabic wording. Written replies should name the exact item. An answer for a mineral powder should not be assumed to cover a liquid tonic.</p>
+                <p>Our file can include composition, specification, batch analysis, a packing list and available manufacturing documents. The origin is India on every document and pack. Requests for halal evidence are checked for each item, and we will say when a paper is not available. False descriptions or missing details are never acceptable.</p>
+                <p>The product and pack should be selected for a long and uncertain journey. Dry goods, long shelf life, strong liners and small countable units reduce risk. Items that need cooling are generally a poor choice where storage conditions cannot be confirmed. We cannot state an arrival date.</p>
+                <p>The contract should cover deposits, changes, cancellation, responsibility and what happens if circumstances change before dispatch. Agree on these points while there is still time to think. Verbal assurances are difficult to prove and can harm both sides when the situation becomes complicated.</p>
+                <p>Marking deserves the same care as the documents. Product name, net weight, batch number and carton count must agree on the pack, pallet and packing list. Ask the forwarder which marks are required and whether cartons may be opened during inspection. Include spare labels only if the importer and the authority allow them.</p>
+                <p>Possible first products include <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. A small number of items keeps an export animal feed enquiry easier to review, approve, pack and explain.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Sana'a</h2>
-                <p>An export animal feed supplier in Sana'a's trade network asks first about the four chairs, and only then about item, species, volume, pack.</p>
-                <p>Please name all the parties honestly. Export animal feed with an unclear buyer or payer isn't something we take on.</p>
-                <p>A no costs nobody anything at this stage.</p>
-                <p>Under the cloth, waiting:</p>
+                <p>Provide full company details, end use, item, quantity and required documents. An export animal feed supplier in Sana'a's trade network cannot make a responsible decision from a short message that asks only for the best price.</p>
+                <p>Keep all approvals together with their dates. Export animal feed plans may need a new review if a bank, consignee, product or transport arrangement changes.</p>
+                <p>Do not order printed packaging while an important reply is outstanding.</p>
+                <p>Dry and liquid ranges to compare:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For chick sellers.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                 </div>
-                <p>With your own potato: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Own-label work can follow the same checks through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Sana'a</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Sana'a's trade network, we'd answer for goods and papers as far as dispatch, provided all checks allow an order. Approval, transport, insurance, entry, duty and sale are the buyer's.</p>
-                <p>We report each stage up to there.</p>
-                <p>Four chairs? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Our responsibility as an export animal feed exporter in Sana'a's trade network covers the agreed goods and documents up to dispatch, once an order has been accepted. Entry, movement, insurance, duty and local sale remain with the buyer and importer.</p>
+                <p>An early refusal is better than a consignment that cannot be completed.</p>
+                <p>If your written checks are ready, <a href="../contact-us.php" title="Contact Us">send them with your enquiry</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Can you advise me on sanctions?</span>
+                        <span>Can Varah advise us on sanctions?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Take that to your own legal adviser and your bank. We only check our own side.</p>
+                        <p>No. Please consult a qualified legal adviser and your bank. We only carry out our own review of an enquiry.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which route would you use?</span>
+                        <span>Which transport route do you recommend?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We don't suggest any. An export animal feed supplier in Sana'a's trade network leaves that to a licensed forwarder and insurer.</p>
+                        <p>None. An export animal feed supplier in Sana'a's trade network leaves this decision to a licensed forwarder, the insurer and the buyer.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if you say no?</span>
+                        <span>When will I know if an order is not possible?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Then you'll hear it before any money has been paid for production.</p>
+                        <p>We aim to say so during the review, before production is planned.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for your check?</span>
+                        <span>What information is needed for your review?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Full names of buyer, payer, consignee and use of the goods. Contact us as an export animal feed exporter in Sana'a's trade network with those.</p>
+                        <p>Names of buyer, payer and consignee, plus end use. Contact us as an export animal feed exporter in Sana'a's trade network with full details.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can you advise me on sanctions?",
+      "name": "Can Varah advise us on sanctions?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Take that to your own legal adviser and your bank. We only check our own side."
+        "text": "No. Please consult a qualified legal adviser and your bank. We only carry out our own review of an enquiry."
       }
     },
     {
       "@type": "Question",
-      "name": "Which route would you use?",
+      "name": "Which transport route do you recommend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We don't suggest any. An export animal feed supplier in Sana'a's trade network leaves that to a licensed forwarder and insurer."
+        "text": "None. An export animal feed supplier in Sana'a's trade network leaves this decision to a licensed forwarder, the insurer and the buyer."
       }
     },
     {
       "@type": "Question",
-      "name": "What if you say no?",
+      "name": "When will I know if an order is not possible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Then you'll hear it before any money has been paid for production."
+        "text": "We aim to say so during the review, before production is planned."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for your check?",
+      "name": "What information is needed for your review?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Full names of buyer, payer, consignee and use of the goods. Contact us as an export animal feed exporter in Sana'a's trade network with those."
+        "text": "Names of buyer, payer and consignee, plus end use. Contact us as an export animal feed exporter in Sana'a's trade network with full details."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Salvador | Varah Healthcare";
-  $description = "Mineral mixture from India for Salvador beef, dairy, goat and sheep farms, co-ops, feed mills and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture for Salvador importers, cooperatives and cattle, goat and dairy farms from Varah Healthcare, India: calcium, phosphorus, zinc, vitamins.";
   $keyword = "Mineral Mixture manufacturer in Salvador,Mineral Mixture supplier in Salvador,Mineral Mixture exporter in Salvador,Third party manufacturing of mineral mixture in Salvador,Private label mineral mixture in Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Salvador</h1>
-                    <p class="vpro-product-subtitle">The Cowboys of the Thorn Forest Ride in Leather From Head to Toe, Even the Horse, and at a Gallop Everything Goes Through</p>
+                    <p class="vpro-product-subtitle">Daily Calcium, Phosphorus and Zinc for Zebus, Dairy Cows and Goats</p>
 
                     <div class="vpro-product-features">
-                        <p>Hat, jacket, breastplate, gloves, trousers as stiff as boards. At first glance you'd think it was mad, in that heat. Then a bull breaks away, into the grey scrub, and the man goes after it, lying flat on the horse's neck, thorns as long as fingers, cracking to the left and the right. He comes out with the bull and three new scratches, on the leather. For beef, dairy, goat and sheep farms, co-ops, feed mills and importers that need a mineral mixture manufacturer in Salvador, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Many soils in Bahia's cattle and goat areas supply too little phosphorus, and dry-season forage makes the gap wider. For farms, cooperatives, feed mills, shops and importers that need a mineral mixture manufacturer in Salvador, VARAH HEALTHCARE supplies a ruminant mix with calcium, phosphorus, zinc, vitamins and lactobacillus, made in India and meant for weighed daily feeding.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For zebus, dairy cows, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For native pasture, tropical grass, cactus, silage and straw</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> Leather where the thorns are</li>
+                            <li><i class="fas fa-check"></i> Daily amounts given in grams per animal</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Edge of the Scrub</h2>
-                    <p class="vpro-science-desc">Head down!</p>
+                    <h2 class="vpro-science-title">Mineral Needs Through the Year</h2>
+                    <p class="vpro-science-desc">Demand follows growth and milk.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Thorns</h3>
-                                <p>Poor soils. They catch you in spots.</p>
+                                <h3>Rainy Months</h3>
+                                <p>Animals grow, breed and produce milk, so phosphorus use is high.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Breastplate</h3>
-                                <p>Phosphorus. That is the big one here.</p>
+                                <h3>Dry Months</h3>
+                                <p>Protein and energy often run out first.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Gloves</h3>
-                                <p>Zinc, copper. Small, and you need them.</p>
+                                <h3>Before Calving</h3>
+                                <p>Dairy cows may need a separate plan with less calcium.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Fit,<br>Fasten, Ride</h2>
+      <h2>Feed by Weight,<br>Not by Handful</h2>
       <p>
-        Even in the heat.
+        The first week sets the habit.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Fit</h3>
+        <h3>Step 1: Count</h3>
         <p>
-          Match minerals to soil and pasture.
+          List animals by group, species and average weight.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Fasten</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Offer them all year, not by mood.
+          Measure the daily amount for the group on a scale.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Ride</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Check what they really take in.
+          Check that every animal reaches the feed.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Do the Thorns Get You?</h2>
-                <p>Nobody rides into the thorns in a hat alone. A mineral mixture manufacturer in Salvador's market begins with the breastplate: phosphorus. The old soils inland hardly have any. Cows eat bones, turtles' shells, tins, and with the bones they pick up botulism, and die lame with their eyes open. They calve every other year.</p>
-                <p>Clear up carcasses, vaccinate as advised, and minerals, all year. In the rains they need them most, for then they grow, and it's just then that many stop giving them. In the dry season it's protein that's missing first, so don't expect wonders from minerals by themselves.</p>
-                <p>Ours has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide 40 to 50 grams a day for adult cattle, 20 to 25 for calves, goats and sheep. For range cattle with salt licks a mineral with salt, built for that, may suit better, compare the phosphorus per day and the price. We'd say so.</p>
-                <p>Covered trough, by the water, enough room, weigh what's gone each week. Sheep: check copper. Hens and horses: no.</p>
-                <p>The importer checks class, registration, fluorine and heavy metals, culture.</p>
-                <p>Ride. The hedge is the thorn forest, it's never been cut, and in front of it stands the nephew in a T-shirt. Through! He's through, and looks like a grater. Where did it get you? asks the vet, and she's not reaching for plasters, she's drawing him on paper: chest, chest, chest, here a hand, here a knee. That's your map. The uncle's come dragging everything that's made of leather, a sofa cushion, two handbags, a football, and ties it all on to him. Off again, says the grandmother, chest first. The breastplate, that's phosphorus, as thick as it says on the drawing. Now the gloves, zinc, thin. Knee, that's in the hay already. The girl pulls the laces tight, so it doesn't slip, that's every day, Sundays too. Now! Crack, crack, twigs are flying. He's coming out on the other side, whole, and he's got the neighbour's ball that's been in there since last summer. In the evening they hang the thing up on its nail, and it stays standing by itself as if there was somebody in it. Once a year they all ride to church in it, hundreds, it creaks like a ship. One old man's had his since he was fifteen. You can read it like a road map, he says. He runs his finger over a long scratch on the chest. That was a Tuesday.</p>
-                <p>Dry months: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's leather, every day. Where are your scratches?</p>
+                <h2>Mineral Supply on Phosphorus-Poor Land</h2>
+                <p>Cattle that chew bones, stones or tins may be trying to make up for a missing mineral. A mineral mixture manufacturer in Salvador's market should treat this as a warning. Bones and carcasses can carry the botulism toxin. Remove them, ask the vet about vaccination and offer phosphorus every day, not only when animals look poor.</p>
+                <p>The mix provides 12.75% phosphorus together with 25.5% calcium and 9000 mg zinc per kilogram. It also contains vitamins and lactobacillus. As general guidance, give adult cattle 40 to 50 grams daily, and calves, goats and sheep 20 to 25 grams. An adviser should compare these amounts with forage, concentrate and any salt mineral already in use.</p>
+                <p>Many farmers buy minerals in the dry season and stop when the grass turns green. For phosphorus, the opposite is often more useful, because animals grow and conceive during the rains. In the dry months, protein and energy deserve attention first. A mineral fed beside poor straw will not prevent weight loss.</p>
+                <p>Large ranches usually need a salt-based mineral for open troughs, with intake that the manufacturer has tested. Our product is a concentrated feed mix and has to be weighed. It fits dairy cows, penned goats and sheep, and cattle that receive a daily ration. Compare phosphorus per head and day, not only the price per bag.</p>
+                <p>Goats and sheep need trough space that lets weaker animals eat. Clean leftovers and dung from the feeder every day. Before sheep are fed, add up copper from the mineral, concentrate and pasture. Sheep can die from copper that has built up over weeks without visible signs.</p>
+                <p>Importers should ask about fluorine, heavy metals, the phosphate source and the bacterial culture. We can provide available data and the batch analysis. The product is formulated for ruminants and should not be added to poultry feed. Keep bags dry, because the vitamins and culture lose quality in moisture. Close each bag again after the daily amount has been taken out.</p>
+                <p>For feed changes in dry months see <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for weak animals after diagnosis <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for milk <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Mineral mixture gives its benefit slowly, through regular use at the right weight.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For poor pasture and dry-season diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Salvador</h2>
-                <p>Where's the farm, rain or drought, do they chew bones? A mineral mixture supplier in Salvador draws the map with that. Head, weight, what's in the trough now.</p>
-                <p>Co-ops order for the rains. Mineral mixture has to be there before the first storm turns the track to mud.</p>
-                <p>Dry, off the ground, out of reach of horses.</p>
-                <p>On the same nail:</p>
+                <p>Let us know species, numbers, forage and the mineral used at present. A mineral mixture supplier in Salvador can then calculate monthly needs and compare both labels.</p>
+                <p>Dairy cooperatives may order 20 kg packs, while goat keepers often want one or two kilograms. Mineral mixture can be packed for both groups.</p>
+                <p>Place feeders under a roof and lift them above mud.</p>
+                <p>Items used with daily minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops may stitch <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Mills can combine local knowledge with <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral brand of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Salvador</h2>
-                <p>Phosphorus source, fluorine, culture, class, registration: importer. If you need a mineral mixture exporter in Salvador, let the ministry's question come before the price.</p>
-                <p>Through the scrub to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Crack? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Class, registration and contaminant limits have to be settled by the importer. If you need a mineral mixture exporter in Salvador, ask for the specification and a recent batch analysis at the same time.</p>
+                <p>See the sequence of steps in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export section</a>.</p>
+                <p>To calculate the amount for your herd, <a href="../contact-us.php" title="Contact Us">send Varah the details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do minerals matter most in the rains?</span>
+                        <span>Why do minerals matter in the rainy season?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Cattle grow and conceive then, so they need more phosphorus. In the dry season protein is short first.</p>
+                        <p>Animals grow and conceive then, so they need more phosphorus. In the dry season, protein is usually short first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is your mixture a salt mineral for the open range?</span>
+                        <span>Is the mixture a salt mineral for open range?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, it is meant for daily feeding by weight. A mineral mixture supplier in Salvador should tell you if a salt product fits better.</p>
+                        <p>No, it is meant for weighed daily feeding. A mineral mixture supplier in Salvador should tell you if a salt product fits better.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I know what they take in?</span>
+                        <span>How can I measure intake?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Weigh what goes into the trough, and what's left after a week, then divide by head and days.</p>
+                        <p>Weigh what goes into the trough and what remains after a week. Divide the difference by animals and days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for eighty cows a month?</span>
+                        <span>How much do eighty cows need a month?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 100 to 120 kilos by the general guide. Contact us as a mineral mixture exporter in Salvador for sacks.</p>
+                        <p>About 100 to 120 kg by the general guide. Contact us as a mineral mixture exporter in Salvador for suitable bags.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do minerals matter most in the rains?",
+      "name": "Why do minerals matter in the rainy season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cattle grow and conceive then, so they need more phosphorus. In the dry season protein is short first."
+        "text": "Animals grow and conceive then, so they need more phosphorus. In the dry season, protein is usually short first."
       }
     },
     {
       "@type": "Question",
-      "name": "Is your mixture a salt mineral for the open range?",
+      "name": "Is the mixture a salt mineral for open range?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, it is meant for daily feeding by weight. A mineral mixture supplier in Salvador should tell you if a salt product fits better."
+        "text": "No, it is meant for weighed daily feeding. A mineral mixture supplier in Salvador should tell you if a salt product fits better."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I know what they take in?",
+      "name": "How can I measure intake?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Weigh what goes into the trough, and what's left after a week, then divide by head and days."
+        "text": "Weigh what goes into the trough and what remains after a week. Divide the difference by animals and days."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for eighty cows a month?",
+      "name": "How much do eighty cows need a month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 100 to 120 kilos by the general guide. Contact us as a mineral mixture exporter in Salvador for sacks."
+        "text": "About 100 to 120 kg by the general guide. Contact us as a mineral mixture exporter in Salvador for suitable bags."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Saint John’s | Varah";
-  $description = "Mineral mixture from India for Saint John’s goat, sheep and cattle keepers, co-ops, shops and importers from Varah Healthcare: calcium, phosphorus.";
+  $description = "Mineral mixture for Saint John’s goat, sheep and cattle keepers, co-ops and importers from Varah Healthcare, India: calcium, phosphorus, zinc, vitamins.";
   $keyword = "Mineral Mixture manufacturer in Saint John’s,Mineral Mixture supplier in Saint John’s,Mineral Mixture exporter in Saint John’s,Third party manufacturing of mineral mixture in Saint John’s,Private label mineral mixture in Saint John’s";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Saint John’s</h1>
-                    <p class="vpro-product-subtitle">Into the Pepperpot Goes Whatever Is Green and Whatever Is Left, Spinach, Squash, Peas, Okra, and It Tastes Different in Every House</p>
+                    <p class="vpro-product-subtitle">Ruminant Minerals for Goats, Cattle and Copper-Checked Sheep</p>
 
                     <div class="vpro-product-features">
-                        <p>Saturday, the big pot. Salted meat's been soaking since yesterday. Then it's chopped, everything there is, and chopped, and chopped. It thickens, turns dark green, blubbers. Someone lifts the lid, takes a spoon, looks at the ceiling. It needs something. What? Nobody asks what's in it already, that's known. They ask what's missing. For goat, sheep and cattle keepers, co-ops, shops and importers that need a mineral mixture manufacturer in Saint John’s, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Dry grass and browse do not supply every mineral that goats, sheep and cattle need, and the gaps differ between limestone and volcanic land. For livestock keepers, co-ops, farm shops, vets and importers that need a mineral mixture manufacturer in Saint John’s, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a mix made in India for measured feeding.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For goats, cattle, calves and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For dry grass, thorn bush, hay, molasses and legumes</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> It needs something, but what?</li>
+                            <li><i class="fas fa-check"></i> Small packs from 1 kg for small herds</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Lid Off, Spoon In</h2>
-                    <p class="vpro-science-desc">Look at the ceiling.</p>
+                    <h2 class="vpro-science-title">Local Factors to Check</h2>
+                    <p class="vpro-science-desc">They change how much mineral is useful.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Pot</h3>
-                                <p>Bush and grass. A lot of the same.</p>
+                                <h3>Soil</h3>
+                                <p>Limestone areas can have plenty of calcium in soil and water.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Spoon</h3>
-                                <p>Signs: licking, coat, bones, heat.</p>
+                                <h3>Water</h3>
+                                <p>Low ponds and some wells may already supply a good deal of salt.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pinch</h3>
-                                <p>What is missing, and nothing else.</p>
+                                <h3>Season</h3>
+                                <p>Mature dry forage contains less phosphorus than young growth.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Lift,<br>Taste, Add</h2>
+      <h2>Giving Minerals to<br>a Few Goats</h2>
       <p>
-        On Saturday, and daily.
+        Individual feeding is possible in a small herd.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Lift</h3>
+        <h3>Step 1: Weigh</h3>
         <p>
-          See what is really in the trough.
+          Measure 20 to 25 grams once and mark the level on a cup.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Taste</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Find what is short this season.
+          Stir it into a small portion of feed for each animal.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Add</h3>
+        <h3>Step 3: Separate</h3>
         <p>
-          Put in a small amount each day.
+          Tie or pen them so that one goat does not eat it all.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's Missing?</h2>
-                <p>In February it's a different pot from the one in October. A mineral mixture manufacturer in Saint John’s market would like to taste both. The land in the centre and north is limestone, that's calcium in the grass, and hardly any phosphorus or zinc. In the southwest it's old volcanic soil, there it's different again. In the drought it's all straw, then phosphorus, vitamins, protein are missing, everything. Goats chew bones and tins. That isn't naughtiness.</p>
-                <p>Water from low ponds is salty. So maybe they don't need extra salt. In the wet season they do.</p>
-                <p>Ours has 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide: 20 to 25 grams a day for goats, sheep and calves, 40 to 50 for adult cattle. If you've got plenty of calcium in the grass have the office look at the balance.</p>
-                <p>Into a handful of feed, one bowl each. Straying cattle can only be reached at the water, in a covered box, and then you never know who's had how much.</p>
-                <p>Sheep and copper: look at the figure. No hens, no donkeys.</p>
-                <p>Importer: permits, culture, label.</p>
-                <p>Taste it. In the wash boiler there's grass from the lawn, a bucketful, and the uncle's put on a chef's hat. What does it need? Salt! he says, and pours. The girl dips a spoon in, goes red, and drinks a whole jug. There was some already, says the vet, that was from the pond. Pour half away. Lid up. The grandmother takes a spoon, closes her eyes, moves her lips. The whole family's watching her mouth. Something round, she says. Hm? Phosphorus, says the vet, look, the goat's got an old bone in her mouth again. And something quite small, bright. That's zinc, her heels are cracked. The nephew's holding the tub: how much? Cap level, twenty grams for each one. The uncle would like to see it bubble. It doesn't bubble. They wait. They're having it every day now, that's the hard part, on Thursday there's a cricket match on, but it's got to go in on Thursday as well. After three weeks the goat drops the bone and walks past it. There, says the grandmother, now you can put the lid on. Two sisters in the town haven't been speaking for years because of the pumpkin. One takes it, the other one says it's for soup. On Saturdays they send the children over, each with a covered bowl. It comes back empty every time, washed. Neither's ever said a word about it.</p>
-                <p>Dry months: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. A cow: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's the pinch, on Thursdays too. What does your spoon say?</p>
+                <h2>Mineral Balance on Dry Island Pasture</h2>
+                <p>Goats that chew bones, soil or tins may be short of phosphorus or salt, although habit and hunger can play a part. A mineral mixture manufacturer in Saint John’s market should ask what they eat before giving an answer. Remove bones and rubbish from the grazing area, since both can injure animals or carry disease.</p>
+                <p>The product lists 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram. Vitamins and lactobacillus are also included. A general daily amount is 20 to 25 grams for goats, sheep and calves and 40 to 50 grams for adult cattle. The figures serve as a guide and should be adjusted to the complete diet.</p>
+                <p>Much of northern and eastern Antigua lies on limestone, while the south-west has volcanic soil. Forage from the two areas may differ, so a test is worth more than a guess. Where calcium is already high, ask an adviser whether a mix with another balance would suit the herd better.</p>
+                <p>Six goats at 20 grams each use 120 grams a day, which means that a one-kilogram pack lasts about eight days. This simple sum helps families plan their budget. It also shows when too much is being given. More than the stated amount will not make goats grow faster and can upset other minerals.</p>
+                <p>Roaming cattle are difficult to supply evenly. A covered feeder near water can help, but strong animals may take most of it. Penned stock can be fed by weight. Cows close to calving may need a lower-calcium plan, so ask a vet before giving the mix to a dry dairy cow.</p>
+                <p>Sheep are sensitive to copper. Add up the amounts in feed, licks and mineral before they receive anything, and never use a cattle product by assumption. The mix is not for hens. Keep it dry and out of salt air, because moisture causes caking and shortens the life of vitamins and culture.</p>
+                <p>In the dry season read <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for weak animals <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for a milking cow <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Mineral mixture is most useful when animals also have forage, water and regular parasite checks.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For dry grass, bush and hay diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Saint John’s</h2>
-                <p>Limestone or volcano, pond or tap, goats or sheep? That's how a mineral mixture supplier in Saint John’s lifts the lid. Number and weight after that.</p>
-                <p>For a yard with six goats there are tubs with one kilo. Mineral mixture in twenties is for the co-op, weighed out fresh.</p>
-                <p>Lid shut, salt air's greedy.</p>
-                <p>In the same pot:</p>
+                <p>We need species, number, grazing area, water source and present feed. A mineral mixture supplier in Saint John’s can then calculate how many packs would be used each month.</p>
+                <p>Shops can divide customers into goat, sheep and cattle keepers. Mineral mixture sold to a sheep owner should always come with a question about copper.</p>
+                <p>Keep tubs closed between feedings and use a dry scoop.</p>
+                <p>Next to daily minerals:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For goats, sheep and cattle.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might cook <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a pot of their own</a>.</p>
+                <p>Co-ops can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral tub in their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Saint John’s</h2>
-                <p>Culture, copper, permit, label: the importer. If you need a mineral mixture exporter in Saint John’s, it's the item that'll put up with a long journey best.</p>
-                <p>A bowl for next door: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What's missing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer may ask about the bacterial culture, phosphate source and trace elements. If you need a mineral mixture exporter in Saint John’s, we can include these points with the composition sheet.</p>
+                <p>How goods travel is explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To calculate packs for your customers, <a href="../contact-us.php" title="Contact Us">send us the animal numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -275,37 +274,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often from lack of phosphorus. Take bones away, since they can carry disease, and give minerals.</p>
+                        <p>A lack of phosphorus is one possible reason. Remove the bones, which can carry disease, and have the diet checked.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do they still need salt with pond water?</span>
+                        <span>Is salt needed with pond water?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Have the water tested. If it's salty, perhaps not. A mineral mixture supplier in Saint John’s should ask.</p>
+                        <p>Test the water first. If it is salty, extra salt may be unnecessary. A mineral mixture supplier in Saint John’s should ask about this.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I reach cattle that roam?</span>
+                        <span>How can roaming cattle be reached?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>At the water, in a covered box, though intake varies. Penned animals are easier to feed.</p>
+                        <p>Use a covered feeder near water, although intake will vary. Animals in a pen are easier to feed by weight.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does a kilo last six goats?</span>
+                        <span>How long does one kilogram last six goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About eight days at 20 grams each. Contact us as a mineral mixture exporter in Saint John’s for larger tubs.</p>
+                        <p>About eight days at 20 grams each. Contact us as a mineral mixture exporter in Saint John’s for larger packs.</p>
                     </div>
                 </div>
             </div>
@@ -323,31 +322,31 @@
       "name": "Why do my goats chew bones?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often from lack of phosphorus. Take bones away, since they can carry disease, and give minerals."
+        "text": "A lack of phosphorus is one possible reason. Remove the bones, which can carry disease, and have the diet checked."
       }
     },
     {
       "@type": "Question",
-      "name": "Do they still need salt with pond water?",
+      "name": "Is salt needed with pond water?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Have the water tested. If it's salty, perhaps not. A mineral mixture supplier in Saint John’s should ask."
+        "text": "Test the water first. If it is salty, extra salt may be unnecessary. A mineral mixture supplier in Saint John’s should ask about this."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I reach cattle that roam?",
+      "name": "How can roaming cattle be reached?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At the water, in a covered box, though intake varies. Penned animals are easier to feed."
+        "text": "Use a covered feeder near water, although intake will vary. Animals in a pen are easier to feed by weight."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does a kilo last six goats?",
+      "name": "How long does one kilogram last six goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About eight days at 20 grams each. Contact us as a mineral mixture exporter in Saint John’s for larger tubs."
+        "text": "About eight days at 20 grams each. Contact us as a mineral mixture exporter in Saint John’s for larger packs."
       }
     }
   ]

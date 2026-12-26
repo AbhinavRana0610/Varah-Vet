@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Ramallah</h1>
-                    <p class="vpro-product-subtitle">An Arch Stands on a Wooden Frame Until the Stone in the Middle Is In, and Then They Knock the Wood Away</p>
+                    <p class="vpro-product-subtitle">Two Calcium Strengths for Laying Hens and Selected Cows, by Label Directions</p>
 
                     <div class="vpro-product-features">
-                        <p>Rose, cream, yellow, the stone has got names like cheese. The mason's cut every block so that it's a finger narrower at the bottom. Left, right, left, right they climb up along the wooden curve. As long as the last one's missing not one of them holds. Then he taps it in with the heel of his hammer, listens, and says to the boy: now pull. For egg farms, dairies, vets, wholesalers and importers that need a calcium liquid manufacturer in Ramallah, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Thin shells in July and weak cows after calving have different causes, although calcium is involved in both. A liquid can help for a limited time if the main ration is also corrected. For egg farms, dairies, vets, wholesalers and importers that need a calcium liquid manufacturer in Ramallah, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> The frame is only there for a while</li>
+                            <li><i class="fas fa-check"></i> Short-term support beside a balanced ration</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the Wooden Curve</h2>
-                    <p class="vpro-science-desc">Do not pull yet.</p>
+                    <h2 class="vpro-science-title">The Basis of a Strong Eggshell</h2>
+                    <p class="vpro-science-desc">Check all three before adding a liquid.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Blocks</h3>
-                                <p>Feed, grit, D3, phosphorus.</p>
+                                <h3>Layer Feed</h3>
+                                <p>Fresh, complete feed with the right calcium and phosphorus levels.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Keystone</h3>
-                                <p>Daily balance. It holds by itself.</p>
+                                <h3>Coarse Limestone</h3>
+                                <p>Larger particles stay in the gizzard and release calcium overnight.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Wooden Frame</h3>
-                                <p>A liquid. For the days between.</p>
+                                <h3>Cool Water</h3>
+                                <p>Hens drink less from a hot tank, and feed intake then falls.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Cut,<br>Climb, Pull</h2>
+      <h2>Find the Cause,<br>Then Dose</h2>
       <p>
-        Listen first.
+        The course should be short and recorded.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Cut</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Shape the ration to the need.
+          Look at shells, feed date, particle size, water and house temperature.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Climb</h3>
+        <h3>Step 2: Correct</h3>
         <p>
-          Build it up evenly from both sides.
+          Shade the tank and improve the limestone or feed first.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Pull</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Take support away, and see it stand.
+          Use the liquid for the labelled days, then check shells without it.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Would It Stand Without the Wood?</h2>
-                <p>If you never pull you'll never know. A calcium liquid manufacturer in Ramallah's market meets egg farms that have had a bottle in the drinking water for months. Take it away for once. If the shells hold, it was wood. If they don't then a block's missing, and that's cheaper than bottles.</p>
-                <p>The blocks: complete layer feed that isn't too old. Coarse limestone in the afternoon, good stone's to be had round every corner here, sieved to the right size. Vitamin D3. Phosphorus, not too much. Cool water, when it's come by tanker and stood in a black tank on the roof it's as hot as tea in July. Shade that tank.</p>
-                <p>For the hottest week or an unsettled flock a liquid's good for a few days, by the poultry label.</p>
-                <p>Cows: vet's list, older ones, high milk, by mouth, standing, swallowing, at calving and as the label says. One that's down gets an infusion from the vet.</p>
-                <p>Goats and ewes aren't on this label. If one's trembling at lambing, that's for the vet today.</p>
-                <p>There's 6000 mg calcium per 100 ml in Calcium Gold, 3000 mg in Calcium Xtrapower, with D3, B12, phosphorus, Shatavari, Jivanti. The importer clears approval and herbs.</p>
-                <p>Build. In the yard a car tyre, cut in half, is standing on the ground, that's the frame, and over it the girl's laying bricks of soap. Left, right. The uncle's watching, and can't bear it. Can I pull? There's still a gap at the top! He pulls. Rumble. Soap everywhere, and one's in the drain. That was the shed in May, says the vet, somebody stopped the bottle and hadn't changed anything else. Again. Left: fresh feed. Right: grit, lentil-sized. Left: a sack over the water tank. Right: windows. It's getting narrower. The last one's a bit too fat. The grandmother shaves it with a kitchen knife, a little on the left, a little on the right, sets it in the gap, tap, tap. Listen! It sounds different now, higher. That's what he means. The frame's been under it for five days. Now, uncle. He doesn't dare any more. Pull! He shuts his eyes and pulls. Nothing. It's standing there with air underneath, and the cat's walking through. He sticks his head through as well, and laughs, and then he looks up at the soap over his neck, and comes out quickly. Masons used to stand under the arch when the wood was knocked out, the master first. It wasn't in any regulation. He'd fold his arms and look at his customer.</p>
-                <p>The blocks are at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, for cows at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Calcium liquid's wood for five days. When did you last pull?</p>
+                <h2>Calcium Support on Egg Farms and Dairies</h2>
+                <p>Some egg farms keep a bottle in the drinking water for months because shells improved once. A calcium liquid manufacturer in Ramallah's market should advise against this habit. If shells stay strong after the product is stopped, it is no longer needed. If they become thin again, the feed, limestone, water or health of the flock still has a fault that must be found.</p>
+                <p>Layer feed supplies most of the calcium. Part of it should come from coarse limestone of about 2 to 4 mm, offered in the afternoon, since the shell is formed mainly at night. Vitamin D3 and a correct phosphorus level are also necessary. Old feed loses vitamin strength, so check the production date.</p>
+                <p>Dark roof tanks heat quickly in summer. Shade or insulate them, bury exposed pipes where possible and flush the lines during the hottest hours. Cool water supports feed intake and shell formation together. If heat has reduced intake for a few days, a liquid may be useful where the label includes laying hens.</p>
+                <p>In dairy cows, low blood calcium appears around calving, especially in older cows and high producers. Prevention begins about three weeks earlier. Avoid forages with much potassium, limit calcium-rich feeds and provide enough magnesium under professional advice. A calcium-rich mineral is often unsuitable for this short period.</p>
+                <p>Oral calcium may be given to a selected cow if she is standing, alert and able to swallow. Pour slowly and keep her head at a natural height. A cow that is lying down, cold or confused must receive nothing by mouth. She needs a veterinarian immediately, because calcium given into the vein also requires skill.</p>
+                <p>Calcium Gold contains 6000 mg calcium per 100 ml and Calcium Xtrapower contains 3000 mg. Both include vitamin D3, B12, phosphorus, Shatavari and Jivanti. The importer checks the herbal ingredients, species and label. Trembling ewes or goats near lambing should be seen by a vet, not given a product meant for other animals.</p>
+                <p>Related guidance is available under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Used for a few days with a clear reason, calcium liquid supports the ration. Used without a date to stop, it only hides the fault.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Ramallah</h2>
-                <p>How long's the bottle been in the water, and how hot's the tank? A calcium liquid supplier in Ramallah knocks at the frame first. Age, number, grit, feed date.</p>
-                <p>Wholesalers should have the half litre and the canister. Calcium liquid for egg farms is dosed by litres drunk, not by hens counted.</p>
-                <p>Out of the sun, off the roof.</p>
-                <p>More blocks:</p>
+                <p>For hens, tell us age, number, feed and daily water use. For cows, give the number due to calve and past cases. A calcium liquid supplier in Ramallah can then discuss strength and pack size.</p>
+                <p>Wholesalers may need small bottles for family farms and larger containers for egg producers. Calcium liquid for flocks should be calculated from the water actually consumed under the label rate.</p>
+                <p>Keep containers closed, upright and away from roof heat.</p>
+                <p>Products connected with shells and calving:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For shell, gut and liver.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers can carve in <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a stone of their own</a>.</p>
+                <p>Wholesalers can request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">calcium products with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Ramallah</h2>
-                <p>Herbs, species, approval, Arabic directions, entry: through the importer. If you need a calcium liquid exporter in Ramallah, have a season's stock in the store before June.</p>
-                <p>Through the arch to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Shall we pull? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Herbs, claims and species need to be reviewed for each strength. Buyers who want a calcium liquid exporter in Ramallah should plan summer stock early and agree on seals, cartons and remaining shelf life.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for the order steps.</p>
+                <p>For help choosing a strength, <a href="../contact-us.php" title="Contact Us">describe the flock or herd</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How hot may drinking water be for hens?</span>
+                        <span>How cool should drinking water be for hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Best below 25 degrees. Shade, insulate or bury the tank, and flush the lines at noon.</p>
+                        <p>Below about 25 degrees is a good aim. Shade the tank, insulate pipes and flush lines during hot hours.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May the liquid stay in the water all summer?</span>
+                        <span>Can the liquid be used all summer?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A calcium liquid supplier in Ramallah should have you stop after the label's days and look at the shells.</p>
+                        <p>No. A calcium liquid supplier in Ramallah should advise the labelled number of days, followed by a check of feed and shells.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is local limestone suitable as grit?</span>
+                        <span>Can local limestone be used for hens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>If it is clean, sieved to 2 to 4 mm and low in magnesium. Have it tested.</p>
+                        <p>Only feed-grade material that is clean, correctly sized and tested, including for magnesium and heavy metals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is it for ewes too?</span>
+                        <span>Is the product suitable for ewes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, sheep are not on the label. Contact us as a calcium liquid exporter in Ramallah for hens and cows.</p>
+                        <p>Do not use it for a species the label does not name. Contact us as a calcium liquid exporter in Ramallah for the current directions.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How hot may drinking water be for hens?",
+      "name": "How cool should drinking water be for hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Best below 25 degrees. Shade, insulate or bury the tank, and flush the lines at noon."
+        "text": "Below about 25 degrees is a good aim. Shade the tank, insulate pipes and flush lines during hot hours."
       }
     },
     {
       "@type": "Question",
-      "name": "May the liquid stay in the water all summer?",
+      "name": "Can the liquid be used all summer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A calcium liquid supplier in Ramallah should have you stop after the label's days and look at the shells."
+        "text": "No. A calcium liquid supplier in Ramallah should advise the labelled number of days, followed by a check of feed and shells."
       }
     },
     {
       "@type": "Question",
-      "name": "Is local limestone suitable as grit?",
+      "name": "Can local limestone be used for hens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If it is clean, sieved to 2 to 4 mm and low in magnesium. Have it tested."
+        "text": "Only feed-grade material that is clean, correctly sized and tested, including for magnesium and heavy metals."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it for ewes too?",
+      "name": "Is the product suitable for ewes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, sheep are not on the label. Contact us as a calcium liquid exporter in Ramallah for hens and cows."
+        "text": "Do not use it for a species the label does not name. Contact us as a calcium liquid exporter in Ramallah for the current directions."
       }
     }
   ]

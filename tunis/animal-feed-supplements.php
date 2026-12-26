@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Tunis</h1>
-                    <p class="vpro-product-subtitle">On Summer Evenings a Man Goes From Table to Table With a Tray of Tiny Jasmine Bouquets, Each Bud Tied On by Hand, and You Stick One Behind Your Ear</p>
+                    <p class="vpro-product-subtitle">Seasonal Supplements for Tunisian Dairies, Olive-Belt Flocks and Poultry Farms</p>
 
                     <div class="vpro-product-features">
-                        <p>They're picked before sunrise, still shut. Then somebody sits in a doorway and winds thread round grass stalks, bud by bud, thirty to a bouquet. By evening they open, all at once, at just the moment you sit down for coffee. Behind the left ear means something different from behind the right. A big bunch wouldn't stay up there. For importers, feed mills and farms that need an animal feed supplements manufacturer in Tunis, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Tunisia combines rain-fed dairy areas in the north with drier olive country and range further south. A company in the capital may therefore supply customers whose animals eat very different rations. For importers, feed mills and farms that need an animal feed supplements manufacturer in Tunis, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
                             <li><i class="fas fa-check"></i> For small dairies, olive-belt sheep, goats, beef and poultry</li>
                             <li><i class="fas fa-check"></i> Made in India, registration checked by the importer</li>
-                            <li><i class="fas fa-check"></i> Small, tied by hand, on time</li>
+                            <li><i class="fas fa-check"></i> Timing planned by season and production stage</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At a Table on the Pavement</h2>
-                    <p class="vpro-science-desc">Left ear or right?</p>
+                    <h2 class="vpro-science-title">When Supplements Are Most Useful</h2>
+                    <p class="vpro-science-desc">A few weeks at the right time can matter more than all year.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bud</h3>
-                                <p>One nutrient. It's picked before it's needed.</p>
+                                <h3>Ewes</h3>
+                                <p>Review energy and minerals during the last six weeks before lambing.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Thread</h3>
-                                <p>The ration. It holds the single parts together.</p>
+                                <h3>Dairy Cows</h3>
+                                <p>Plan the weeks before calving and the first two months of milk.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Evening</h3>
-                                <p>The right moment. Earlier or later is wasted.</p>
+                                <h3>Layers</h3>
+                                <p>Check shells, water and calcium before the summer heat begins.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Pick,<br>Tie, Offer</h2>
+      <h2>Make a Yearly<br>Supplement Calendar</h2>
       <p>
-        Before sunrise.
+        It helps farms and dealers to order in time.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Pick</h3>
+        <h3>Step 1: Mark Stages</h3>
         <p>
-          Choose what your fodder doesn't have.
+          Enter lambing, calving, fattening and flock placement dates.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tie</h3>
+        <h3>Step 2: Match Feeds</h3>
         <p>
-          Bind it into the daily feed, evenly.
+          Add the months of green fodder, hay, stubble and by-products.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Offer</h3>
+        <h3>Step 3: Choose Items</h3>
         <p>
-          Start it at the stage that calls for it.
+          Select a product only where the calendar shows a clear need.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Many Buds Do You Need?</h2>
-                <p>Nobody walks through town with a whole bush behind their ear. An animal feed supplements manufacturer in Tunis's market therefore ties small. First of all a look at the table: what's there every day? Straw, bran, barley, olive cake, prickly pear, a bit of green fodder from under the irrigation. Is that enough in dry matter? If it isn't no blossom will help.</p>
-                <p>Then the moment. For ewes six weeks before lambing. For cows three weeks before calving and eight after. For hens the first hot days in June. For lambs the week before barley. Outside those times you can often leave it.</p>
-                <p>And then the buds: phosphorus, zinc, vitamin A after a year with no green, perhaps something for the liver of hens after damp maize. One, two. We've got single items for that.</p>
-                <p>The importer clarifies with the ministry how the item's registered, with which certificates, and what must be on the label in Arabic and French. If you want halal evidence ask for it item by item.</p>
-                <p>Foot-and-mouth, bluetongue, sheep pox: a vet, vaccines, report.</p>
-                <p>Horses, camels, bees, fish: nothing from us.</p>
-                <p>Left or right? At the garden table sits the uncle, he's got the whole hedge behind his ear. His head's hanging down on one side. A bee's going in and out. Lovely! he says. The ewe, that's the nephew in a fur hat, sniffs and sneezes. Take it off, says the grandmother. She's sitting in the doorway with a lapful of buds and a reel of thread. Which one? she asks the vet. This one, she says, she's got the hay test on her knee, there's none of that in his straw. And that one, for the last six weeks, he's expecting twins, look at him. Two buds. Thread round it, once, twice, on a stalk, into the bran. The rest stays on the hedge. The girl looks at the calendar: from today. Not yesterday, not next month. In the evening it opens. It's quite a small thing, you'd hardly notice it. The nephew's walking with his head up. One old seller went on doing his round though hardly anyone was buying any more. They were all looking at their phones. At the last table sat an old lady by herself, with two cups. He put one down by the second cup. She looked up. He always took the left, she said. I know, he said, and moved it over.</p>
-                <p>Two buds: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements belong to a moment. What's the calendar say?</p>
+                <h2>Choosing Products for the North, Centre and South</h2>
+                <p>A long catalogue does not help a farmer who has ten cows or sixty ewes. An animal feed supplements manufacturer in Tunis's market should connect each product with an animal, a feed and a period of the year. Minerals may be needed every day. Vitamins, liver products or rumen support usually have a shorter purpose, which should be written on the order and label.</p>
+                <p>Northern farms have more green fodder, silage and oat hay. In the centre and south, flocks depend more on stubble, straw, browse, olive by-products and prickly pear. These feeds supply bulk but may lack protein, phosphorus, zinc or vitamins. A dealer should ask what is fed now instead of assuming that one mixture suits the whole country.</p>
+                <p>Drought changes the calculation. Farmers may buy bran, barley or hay at a high price and look for savings elsewhere. Enough dry matter and water must still come first. A supplement can correct part of an imbalance, but it cannot fill the stomach or replace feed that was not purchased.</p>
+                <p>The importer asks the competent authority whether an item is a feed, a feed additive or a veterinary product. Registration, certificates and Arabic or French label text follow from that answer. We supply formula and production information for the review. We do not say that our products already have permission for sale in Tunisia.</p>
+                <p>Halal questions should be handled product by product. Ask for information on gelatine, glycerine, enzymes and other sources before samples are chosen. If suitable evidence is not available, the buyer can select another item or formula early, while no labels have been printed and no customer is waiting.</p>
+                <p>Foot and mouth disease, bluetongue, sheep pox and brucellosis are matters for veterinarians and official control programmes. Fever, mouth lesions, abortions or sudden deaths should be reported. Dealers can help by displaying an emergency number and by refusing to sell a tonic as a substitute for diagnosis.</p>
+                <p>Most ruminant plans begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, while flock managers can open <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements give clearer value when they appear in a farm calendar, with a start date, daily amount and review date.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Tunis</h2>
-                <p>What's in the trough, and which week is it? An animal feed supplements supplier in Tunis asks those two. Species, head, importer.</p>
-                <p>Farm shops could keep a calendar of lambing and heat by the till. Animal feed supplements would be ordered for a date then, not for luck.</p>
-                <p>In the shade, dry, dated.</p>
-                <p>On the same tray:</p>
+                <p>Send the species, region, main feed, stage and expected quantity. An animal feed supplements supplier in Tunis can use this outline to propose products for the correct season.</p>
+                <p>Farm shops and co-ops often serve many small holdings. Animal feed supplements in clear, modest pack sizes reduce waste and allow customers to finish one pack before its quality declines.</p>
+                <p>Check stock dates before each busy season.</p>
+                <p>Products for the farming calendar:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Tied with your own thread: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Mills and co-ops can explore <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">products under their own brand</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Tunis</h2>
-                <p>It all comes from one place in India, with a test for each batch. If you need an animal feed supplements exporter in Tunis, begin the registration when the olives are being picked, not in spring.</p>
-                <p>To the next table: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Left? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We produce the agreed goods in India, and the authorised importer handles local acceptance and entry. If you need an animal feed supplements exporter in Tunis, begin with one or two items and send their intended use.</p>
+                <p>Read about papers and packing on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To prepare a seasonal list, <a href="../contact-us.php" title="Contact Us">contact us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is there production in Tunisia?</span>
+                        <span>Are the products made in Tunisia?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. They are manufactured at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Must I give something all year?</span>
+                        <span>Must supplements be given all year?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Minerals usually yes, other things only at certain stages. Go by the label and a vet.</p>
+                        <p>A mineral may be a daily part of the ration. Other products normally have a defined stage or number of days.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if there isn't enough fodder?</span>
+                        <span>What if a farm is short of fodder?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Then buy that first. An animal feed supplements supplier in Tunis shouldn't sell blossoms to hungry animals.</p>
+                        <p>Buy suitable fodder first. An animal feed supplements supplier in Tunis should not present a powder as a replacement for feed.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do you need for an offer?</span>
+                        <span>Which details are needed for a quotation?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Species, stage, volume, importer. Contact us as an animal feed supplements exporter in Tunis with those.</p>
+                        <p>Species, stage, quantity, pack and importer. Contact us as an animal feed supplements exporter in Tunis with this information.</p>
                     </div>
                 </div>
             </div>
@@ -314,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is there production in Tunisia?",
+      "name": "Are the products made in Tunisia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. They are manufactured at Pilkhani, Saharanpur, Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "Must I give something all year?",
+      "name": "Must supplements be given all year?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Minerals usually yes, other things only at certain stages. Go by the label and a vet."
+        "text": "A mineral may be a daily part of the ration. Other products normally have a defined stage or number of days."
       }
     },
     {
       "@type": "Question",
-      "name": "What if there isn't enough fodder?",
+      "name": "What if a farm is short of fodder?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Then buy that first. An animal feed supplements supplier in Tunis shouldn't sell blossoms to hungry animals."
+        "text": "Buy suitable fodder first. An animal feed supplements supplier in Tunis should not present a powder as a replacement for feed."
       }
     },
     {
       "@type": "Question",
-      "name": "What do you need for an offer?",
+      "name": "Which details are needed for a quotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Species, stage, volume, importer. Contact us as an animal feed supplements exporter in Tunis with those."
+        "text": "Species, stage, quantity, pack and importer. Contact us as an animal feed supplements exporter in Tunis with this information."
       }
     }
   ]

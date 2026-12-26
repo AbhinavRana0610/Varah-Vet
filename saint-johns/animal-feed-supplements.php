@@ -1,5 +1,5 @@
-<?php $page_title = "Animal Feed Supplements in Saint John’s | Varah Healthcare";
-  $description = "Animal feed supplements supplier in Saint John’s: Varah Healthcare, India, makes goat, sheep, cattle and poultry products for shops and importers.";
+<?php $page_title = "Animal Feed Supplements Supplier in Saint John’s | Varah";
+  $description = "Animal feed supplements from India for Saint John’s importers, co-ops and farm shops, for goats, sheep, cattle and poultry, made by Varah Healthcare.";
   $keyword = "Animal feed supplements manufacturer in Saint John’s,Animal feed supplements supplier in Saint John’s,Animal feed supplements exporter in Saint John’s,Third party manufacturing of animal feed supplements in Saint John’s,Private label animal feed supplements in Saint John’s,Veterinary feed supplements Saint John’s";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Saint John’s</h1>
-                    <p class="vpro-product-subtitle">Cornmeal and Okra Go Into a Buttered Bowl, and Then She Swings It Round and Round Until a Ball Has Made Itself</p>
+                    <p class="vpro-product-subtitle">Feed Supplements for Small Livestock and Poultry Farms in Antigua and Barbuda</p>
 
                     <div class="vpro-product-features">
-                        <p>Pot off the fire, arm aching from beating it with a flat stick, no lumps. A spoonful goes in the bowl. No hands, no mould. She just turns her wrist, and the yellow heap rolls along the rim, gets rounder with each lap, shiny, and at last it's lying there like something from a shop. If it's too wet it'll never be a ball. Too dry and it falls apart. For importers, farm shops and farms that need an animal feed supplements manufacturer in Saint John’s, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Farms in Antigua and Barbuda are small, rainfall is uncertain and much of the animal feed arrives by sea. A useful supplement range is therefore short, clearly labelled and able to keep well. For importers, co-ops, farm shops and feed sellers that need an animal feed supplements manufacturer in Saint John’s, VARAH HEALTHCARE makes goat, sheep, cattle and poultry products in Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, co-ops, farm shops and feed sellers</li>
                             <li><i class="fas fa-check"></i> For goats, sheep, cattle, layers and broilers</li>
                             <li><i class="fas fa-check"></i> Made in India, permits and entry checked by the importer</li>
-                            <li><i class="fas fa-check"></i> No lumps, then turn it</li>
+                            <li><i class="fas fa-check"></i> A short range that suits an island market</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">The Buttered Bowl</h2>
-                    <p class="vpro-science-desc">It's all in the wrist.</p>
+                    <h2 class="vpro-science-title">Feeding Conditions on the Island</h2>
+                    <p class="vpro-science-desc">Rain and shipping shape the farm year.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Cornmeal</h3>
-                                <p>Feed. Most of the ball is that.</p>
+                                <h3>Dry Season</h3>
+                                <p>Grass browns, ponds shrink and animals travel further for less feed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Okra</h3>
-                                <p>What binds it: fibre, protein.</p>
+                                <h3>Wet Season</h3>
+                                <p>Fresh growth returns, together with worms, ticks and foot problems.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Butter</h3>
-                                <p>A supplement. A film on the rim.</p>
+                                <h3>All Year</h3>
+                                <p>Poultry depends on imported feed that has to stay fresh in the heat.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Beat,<br>Butter, Turn</h2>
+      <h2>Building a Small<br>Product Range</h2>
       <p>
-        Round and round.
+        Few items, each with a clear use.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Beat</h3>
+        <h3>Step 1: List</h3>
         <p>
-          Get the lumps out of the ration.
+          Count the animals and flocks that your customers keep.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Butter</h3>
+        <h3>Step 2: Choose</h3>
         <p>
-          Add a thin film, no more.
+          Pick one item for each need that you meet often.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Turn</h3>
+        <h3>Step 3: Reorder</h3>
         <p>
-          Give it days to come round.
+          Allow for the sea journey before stock runs low.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Too Wet or Too Dry?</h2>
-                <p>With butter alone nobody's ever made a ball. An animal feed supplements manufacturer in Saint John’s market asks about the cornmeal: what do they get to eat in April, when it hasn't rained since December? This is a dry, flat island with no river worth the name. Goats and sheep walk about looking for it. The cattle get thin. Water's in ponds, tanks, and those get low.</p>
-                <p>In the wet months it's the other way round: everything's green and soft, and the worms wake up. So there are two ration sheets a year, and two different gaps.</p>
-                <p>Hens are the other half: eggs and broilers in houses on feed that comes by ship. There it's freshness, heat, water, shells.</p>
-                <p>The importer finds out from the authority about permits, health papers, English label, plants and cultures, animal ingredients. Goods for the sister island travel once more. We send composition, specification, batch analysis.</p>
-                <p>A small market can't take a container of one thing. So a few items that keep, in tubs, and others to share the space with.</p>
-                <p>Donkeys, horses, pigs, rabbits: not on our labels.</p>
-                <p>Turn one. On the picnic table there's a salad bowl, and in it lies the uncle's lunch, grey, with holes. He's swinging it with both arms like someone launching a boat. Plop, on to the grass. The dog's pleased. Lumps, says the grandmother, and hands him the stick. Beat. That's hay, bran, whatever there is, until it's even. He beats. He's got muscles he didn't know about. Is it too wet? That's April's opposite, October, all water, says the vet, put in something dry. Is it too dry? A splash, slowly. The girl's greasing the bowl, with one finger, a film so thin you can only see it when you tilt it to the light: that's minerals, for the ewes. The nephew thinks that's stingy, he drops the whole packet in. Now the lump's shooting round like a bar of soap and out over the edge. The dog's very pleased. Again. A film. Turn your wrist, not your whole self. It rolls. It gets an edge, it loses the edge. The uncle's holding his breath. There. Round. He'd like to frame it. On Sundays you make a hollow in it with a spoon, for the gravy. Those who emigrated tried it with all sorts of flour, in all sorts of bowls. One wrote home that it wasn't the flour. She'd got a neighbour upstairs who banged on the floor when she beat it. So she always stopped too soon.</p>
-                <p>On the rim: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Animal feed supplements are a film. How's your cornmeal?</p>
+                <h2>Supplement Supply for an Island Market</h2>
+                <p>Goat, sheep and cattle owners in Antigua often use dry, open land where feed changes sharply with the rain. An animal feed supplements manufacturer in Saint John’s market should ask what the animals eat in April as well as in October. When there is little grass or water, extra minerals cannot keep weight on them. Stored forage and fewer animals come first.</p>
+                <p>The wet months bring better feed and new risks. Barber's pole worm multiplies on moist pasture, and ticks can carry serious disease. Supplements do not control either of them. A livestock officer or veterinarian can recommend treatment, after which a recovering animal may benefit from suitable nutrition.</p>
+                <p>Egg and broiler farms form the other main customer group. Their questions concern water quality, heat, shell strength and the age of imported feed. Products for hens must be kept separate from products for ruminants, both in the shop and on the farm. A mineral made for goats is not a poultry feed ingredient.</p>
+                <p>The importer confirms permits, ingredient rules and English label text with the competent authority. Plant extracts, bacterial cultures and materials of animal origin may each be questioned. Goods for Barbuda need a further local journey, so plan pack size and protection with that in mind. We provide composition and batch data for the review.</p>
+                <p>A small market can take a long time to use a large lot. Before ordering, compare expected monthly sales with the remaining shelf life. It is safer to offer three reliable products than ten that stand on the shelf until they expire. Several businesses may be able to combine their needs through one importer.</p>
+                <p>Good storage is part of quality. Keep tubs closed, off the floor and away from salt air, sunlight and roof leaks. Write the opening date on each pack. Before the storm season, move stock to a high, dry place and keep a list of batch codes somewhere safe.</p>
+                <p>Goat and cattle owners can start with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> or <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, and poultry farms with <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal feed supplements do their part when feed, water and health care are already in order.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Saint John’s</h2>
-                <p>What do they eat in April, and what in October? That's how an animal feed supplements supplier in Saint John’s begins. Species, number, water, importer after that.</p>
-                <p>Shops order little at a time and sell to people they know. Animal feed supplements in one-kilo tubs suit that better than sacks.</p>
-                <p>Heat and salt air: lid shut, off the floor.</p>
-                <p>In the same bowl:</p>
+                <p>Tell us which animals you serve, how many customers you have and what your shop sells now. An animal feed supplements supplier in Saint John’s can then propose a short list.</p>
+                <p>Many keepers have fewer than twenty goats. Animal feed supplements for them should come in small tubs with the daily amount in grams and a simple measure.</p>
+                <p>Do not sell packs that are opened or damaged.</p>
+                <p>Main product groups:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                 </div>
-                <p>A ball with your shop's name on it: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Shops can also consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">tubs with their own label</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Saint John’s</h2>
-                <p>All of it's made and tested in India, and an importer brings it on to the island. If you need an animal feed supplements exporter in Saint John’s, pick three items that nobody minds storing.</p>
-                <p>Next lap: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Lumps? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Goods are produced and tested in India and imported by an authorised business on the island. If you need an animal feed supplements exporter in Saint John’s, include that business and the products it already handles in your message.</p>
+                <p>Sea freight and papers are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To plan a range for your shop, <a href="../contact-us.php" title="Contact Us">send us a message</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -269,7 +268,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. All production takes place at Pilkhani, Saharanpur, India, and we have no office or store on the island.</p>
                     </div>
                 </div>
 
@@ -279,7 +278,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Water and feed. A supplement can't replace either. After that minerals and vitamins.</p>
+                        <p>Water and feed. A supplement cannot replace either, but minerals may help once both are available.</p>
                     </div>
                 </div>
 
@@ -289,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Through an importer, with others. An animal feed supplements supplier in Saint John’s should add up the island's needs first.</p>
+                        <p>Orders go through an importer, who can combine several needs. An animal feed supplements supplier in Saint John’s should first estimate realistic sales.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you know the import rules?</span>
+                        <span>Who checks the import rules?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Your importer asks the authority in charge. Contact us as an animal feed supplements exporter in Saint John’s for the product papers.</p>
+                        <p>Your importer asks the competent authority. Contact us as an animal feed supplements exporter in Saint John’s for the product papers.</p>
                     </div>
                 </div>
             </div>
@@ -317,7 +316,7 @@
       "name": "Do you have a plant in Antigua?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. All products are made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. All production takes place at Pilkhani, Saharanpur, India, and we have no office or store on the island."
       }
     },
     {
@@ -325,7 +324,7 @@
       "name": "What matters most in the dry season?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Water and feed. A supplement can't replace either. After that minerals and vitamins."
+        "text": "Water and feed. A supplement cannot replace either, but minerals may help once both are available."
       }
     },
     {
@@ -333,15 +332,15 @@
       "name": "Can a small shop order?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Through an importer, with others. An animal feed supplements supplier in Saint John’s should add up the island's needs first."
+        "text": "Orders go through an importer, who can combine several needs. An animal feed supplements supplier in Saint John’s should first estimate realistic sales."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you know the import rules?",
+      "name": "Who checks the import rules?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your importer asks the authority in charge. Contact us as an animal feed supplements exporter in Saint John’s for the product papers."
+        "text": "Your importer asks the competent authority. Contact us as an animal feed supplements exporter in Saint John’s for the product papers."
       }
     }
   ]

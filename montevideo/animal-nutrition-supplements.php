@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Montevideo | Varah";
-  $description = "Animal nutrition supplements from India for Montevideo vets, farm shops, stables and importers from Varah Healthcare: iron, liver, vitamins, energy.";
+  $description = "Animal nutrition supplements supplier in Montevideo: Varah Healthcare, India, offers iron, liver, vitamin and energy items for vets, dealers and importers.";
   $keyword = "Animal Nutrition Supplements manufacturer in Montevideo,Animal Nutrition Supplements supplier in Montevideo,Animal Nutrition Supplements exporter in Montevideo,Third party manufacturing of animal nutrition supplements in Montevideo,Private label animal nutrition supplements in Montevideo";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Montevideo</h1>
-                    <p class="vpro-product-subtitle">The Palace Was Meant to Be a Lighthouse, and the Architect Counted Its Floors Like Verses</p>
+                    <p class="vpro-product-subtitle">Iron, Liver, Vitamin and Energy Support for Animals in Recovery</p>
 
                     <div class="vpro-product-features">
-                        <p>A hundred metres high, hell in the basement, purgatory in the offices, heaven under the dome. He built a whole poem in concrete, with a storey for each part. At the top there really was a lamp that was supposed to talk across the river to its twin. For vets, farm shops, stables and importers that need an animal nutrition supplements manufacturer in Montevideo, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>After ticks, worms, fluke, a difficult calving or a cold storm, an animal may need extra nutrition to regain condition. That support belongs after diagnosis and treatment. For vets, farm shops, dealers and importers that need an animal nutrition supplements manufacturer in Montevideo, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For veterinary clinics, farm shops and stables</li>
-                            <li><i class="fas fa-check"></i> For cattle, sheep, horses, goats and poultry by label</li>
-                            <li><i class="fas fa-check"></i> After ticks, flukes, worms, hard calving or a cold storm</li>
-                            <li><i class="fas fa-check"></i> Floor by floor, no lift</li>
+                            <li><i class="fas fa-check"></i> For veterinary clinics, dealers and farm shops</li>
+                            <li><i class="fas fa-check"></i> For the species named on each label</li>
+                            <li><i class="fas fa-check"></i> After ticks, fluke, worms, hard calving or a cold storm</li>
+                            <li><i class="fas fa-check"></i> For the recovery stage, after diagnosis</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Stairwell</h2>
-                    <p class="vpro-science-desc">Hold the rail.</p>
+                    <h2 class="vpro-science-title">Cases for the Veterinarian First</h2>
+                    <p class="vpro-science-desc">These signs should not wait for a supplement.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Basement</h3>
-                                <p>The cause. Start down here.</p>
+                                <h3>Fever and Red Urine</h3>
+                                <p>Tick fever can kill adult cattle quickly and needs urgent treatment.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Offices</h3>
-                                <p>Treatment, forms, waiting time.</p>
+                                <h3>Swelling Under the Jaw</h3>
+                                <p>Barber's pole worm or liver fluke may be the cause in sheep.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Lamp</h3>
-                                <p>Strength again. It comes last.</p>
+                                <h3>Weakness After Shearing</h3>
+                                <p>Cold, wind and rain can kill freshly shorn sheep within hours.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Descend,<br>Work, Climb</h2>
+      <h2>Three Stages<br>of Recovery</h2>
       <p>
-        No lift today.
+        Support comes last because it depends on the other two.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Descend</h3>
+        <h3>Step 1: Diagnose</h3>
         <p>
-          Find what made her ill.
+          Examine the animal, and use blood or dung tests where advised.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Work</h3>
+        <h3>Step 2: Treat</h3>
         <p>
-          Treat, record, observe.
+          Give the prescribed medicine by weight and record the withdrawal period.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Climb</h3>
+        <h3>Step 3: Rebuild</h3>
         <p>
-          Support the last few floors.
+          Offer good feed and a suitable supplement for the days on its label.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Floor Is She On?</h2>
-                <p>Everyone wants the view from the top. An animal nutrition supplements manufacturer in Montevideo's market gets calls from people who'd like to go straight to the dome: something for strength, please. With an animal whose basement's on fire.</p>
-                <p>So down first. A heifer with red urine and fever after ticks needs the vet within hours. Sheep on wet ground get flukes and barber's pole worm, and many worms here no longer take any notice of the old drugs, so count eggs before and after. Shorn ewes in a cold storm in spring die of the weather, and shelter helps, nothing else.</p>
-                <p>In the offices there's treatment, with an entry in the book and with a waiting time, which has to be kept to the day in an exporting country.</p>
-                <p>Up on the last few floors a product with iron, vitamins, liver or energy support can lend a hand, for the species and days printed.</p>
-                <p>Horses for endurance rides and racing: check every ingredient against the rules of the sport.</p>
-                <p>Climb the building. It's the stairs from the cellar to the attic, and the ewe's going up, played by the aunt with a rug on. Everybody stands on a landing with a card. Cellar: dark, a smell of potatoes. What's wrong with you? She doesn't say, she's a ewe. The vet's got to look: eyelid white, jaw swollen, egg count, two thousand and something. Card one: worms. May she go up? Not before she's been treated with something that works on your farm! The son runs out to look in the book for which one that is. First floor, offices. He writes: number, drug, dose by weight, date, not to the abattoir until. Stamp. The ewe wants to go on, she's impatient. Halt! Ten days have to pass, second egg count. On the second floor somebody's sitting with a brown bottle, now it's his turn, iron and vitamins, twelve days, that's what it says. He gives her a capful, she climbs, puffing a bit. Third. Good pasture, clean, no steep bits. And up in the attic there's a lamp, the bedside one from the children's room. Click. She looks out through the skylight over the whole yard. Baa. Whoever was going to carry her straight up from the cellar in his arms gets to try it now, with the aunt. He gets as far as the fourth step. The architect died a few years before it was finished, by the way. For decades the lamp was dark. Now it's been repaired, and lit up sometimes on certain evenings.</p>
-                <p>Ground-floor things for the healthy: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Animal nutrition supplements are for the last flight of stairs. Where's she standing now?</p>
+                <h2>Recovery Nutrition for Cattle and Sheep</h2>
+                <p>A thin animal is often offered a tonic before anyone knows why it is thin. An animal nutrition supplements manufacturer in Montevideo's market should discourage that habit. Poor condition can come from parasites, bad teeth, chronic infection or simple lack of grass. The right supplement depends on the answer, and in several of these cases no supplement will help at all.</p>
+                <p>Tick fever is a serious risk in the northern half of the country and wherever infested cattle are moved. Fever, weakness, dark urine and pale or yellow gums need veterinary attention the same day. Iron and vitamins may be considered in convalescence, when the parasite has been treated and the animal is eating again.</p>
+                <p>Worms in sheep have become resistant to many common drugs. A dung egg count before treatment and another around two weeks later show whether the product still works. Pale eyelids point to blood loss. Iron can support the formation of new blood cells, but only good worm control stops the loss itself.</p>
+                <p>Liver fluke is found on wet ground where its host snail lives. Affected sheep and cattle lose condition and may become anaemic. The veterinarian selects a drug and the right season for treatment. Liver support products may accompany the recovery period, but they do not remove the fluke or repair permanent damage.</p>
+                <p>Shearing before a cold, wet spell can cost many sheep. Check the forecast, keep a sheltered paddock ready and make sure the flock has eaten before it leaves the shed. Vitamins given during the storm cannot replace shelter. Chilled animals need warmth, protection from wind and individual care.</p>
+                <p>Withdrawal periods for medicines must be observed exactly in a country that exports meat, wool and milk. Keep the treatment record separate from the supplement record so that nobody confuses the two. Labels should make nutritional statements only, because a claim to cure or prevent disease can place the product in a different legal class.</p>
+                <p>Healthy animals are better served by <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, by <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> during feed changes and by <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> in milk. Animal nutrition supplements should end when the recovery period ends, followed by a last look at appetite, weight and gum colour.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Montevideo</h2>
-                <p>Which card has the vet written? Tell an animal nutrition supplements supplier in Montevideo that, along with species, treatment and egg count.</p>
-                <p>Farm shops sell to people who read composition carefully. Animal nutrition supplements here need a full list, not a promise.</p>
-                <p>Keep them out of the car in January.</p>
-                <p>On other floors:</p>
+                <p>Tell us which species and recovery stage you want to cover. An animal nutrition supplements supplier in Montevideo can then send composition and directions for the few items that apply.</p>
+                <p>Farm shops should be able to explain when a vet is needed. Animal nutrition supplements need a full ingredient list at the counter as well as a clear dose.</p>
+                <p>Do not leave bottles in a hot vehicle during summer.</p>
+                <p>Related items, listed by use:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For flocks.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Clinics may furnish <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a floor in their own style</a>.</p>
+                <p>Clinics can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range in their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Montevideo</h2>
-                <p>Veterinary product or feed: the ministry draws the line, and the importer asks. If you need an animal nutrition supplements exporter in Montevideo, we'll send the composition for each item.</p>
-                <p>The stairs lead on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>How far did you get with the aunt? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer asks the livestock authority whether each item counts as feed or as a veterinary product. If you need an animal nutrition supplements exporter in Montevideo, request the composition before discussing volume.</p>
+                <p>Later steps are covered in <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>For data on a particular item, <a href="../contact-us.php" title="Contact Us">send a request</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Count eggs before and about two weeks after treatment. Your vet explains the difference needed.</p>
+                        <p>Compare dung egg counts before treatment and about two weeks after. Your vet can tell you what reduction is acceptable.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can shorn sheep be helped with vitamins in a storm?</span>
+                        <span>Can vitamins help shorn sheep in a storm?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Shelter, dry ground and feed. Look at the forecast before shearing.</p>
+                        <p>No. They need shelter, dry ground and feed. Check the forecast before shearing and keep a protected paddock ready.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a waiting time for your products?</span>
+                        <span>Do your products have a withdrawal period?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It depends on class and label. An animal nutrition supplements supplier in Montevideo should give you that in writing.</p>
+                        <p>It depends on ingredients and legal class. An animal nutrition supplements supplier in Montevideo should have the importer confirm it in writing.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which are suitable for racehorses?</span>
+                        <span>Can a supplement be given with medicine?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only what the vet and the rules allow. Contact us as an animal nutrition supplements exporter in Montevideo for the ingredients.</p>
+                        <p>Ask the vet who prescribed it. Contact us as an animal nutrition supplements exporter in Montevideo for the composition the vet will need.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "How do I know if my wormer still works?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Count eggs before and about two weeks after treatment. Your vet explains the difference needed."
+        "text": "Compare dung egg counts before treatment and about two weeks after. Your vet can tell you what reduction is acceptable."
       }
     },
     {
       "@type": "Question",
-      "name": "Can shorn sheep be helped with vitamins in a storm?",
+      "name": "Can vitamins help shorn sheep in a storm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Shelter, dry ground and feed. Look at the forecast before shearing."
+        "text": "No. They need shelter, dry ground and feed. Check the forecast before shearing and keep a protected paddock ready."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a waiting time for your products?",
+      "name": "Do your products have a withdrawal period?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on class and label. An animal nutrition supplements supplier in Montevideo should give you that in writing."
+        "text": "It depends on ingredients and legal class. An animal nutrition supplements supplier in Montevideo should have the importer confirm it in writing."
       }
     },
     {
       "@type": "Question",
-      "name": "Which are suitable for racehorses?",
+      "name": "Can a supplement be given with medicine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only what the vet and the rules allow. Contact us as an animal nutrition supplements exporter in Montevideo for the ingredients."
+        "text": "Ask the vet who prescribed it. Contact us as an animal nutrition supplements exporter in Montevideo for the composition the vet will need."
       }
     }
   ]

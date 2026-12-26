@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Feed Supplements Manufacturer in Ramallah</h1>
-                    <p class="vpro-product-subtitle">Bread Into the Oil, Then Into the Green Powder, and Mothers Give It to Their Children Before Exams So They Can Think</p>
+                    <p class="vpro-product-subtitle">Ruminant and Poultry Supplements for Farms That Depend on Bought Feed</p>
 
                     <div class="vpro-product-features">
-                        <p>Wild thyme from the hillside, dried, rubbed, with sesame, sumac, salt. Every family's got its own, and every one's the right one. It stands on the table in two little bowls, oil and green, from breakfast till the last guest's gone. It wouldn't occur to anyone to eat it by the spoonful. Without bread it's dust in your throat. For importers, feed mills and farms that need an animal feed supplements manufacturer in Ramallah, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
+                        <p>Farms in the hills around Ramallah graze green pasture for only a short part of the year. For the remaining months sheep, goats and cows live largely on barley, bran, straw and other purchased feed. For importers, feed mills and farms that need an animal feed supplements manufacturer in Ramallah, VARAH HEALTHCARE makes cattle, sheep, goat and poultry products at Saharanpur, India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, feed mills, co-ops and farm shops</li>
                             <li><i class="fas fa-check"></i> For sheep, goats, dairy cows, layers and broilers</li>
                             <li><i class="fas fa-check"></i> Made in India, entry and approval checked by the importer</li>
-                            <li><i class="fas fa-check"></i> First the bread, then the dip</li>
+                            <li><i class="fas fa-check"></i> Composition sheets supplied for the importer's review</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Two Bowls on the Table</h2>
-                    <p class="vpro-science-desc">Help yourself.</p>
+                    <h2 class="vpro-science-title">What to Settle Before Adding a Supplement</h2>
+                    <p class="vpro-science-desc">A supplement completes a ration. It does not replace one.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Bread</h3>
-                                <p>Feed and water. You get full on it.</p>
+                                <h3>Feed</h3>
+                                <p>Work out whether animals receive enough dry matter, energy and protein every day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Oil</h3>
-                                <p>Energy, protein. They bind it.</p>
+                                <h3>Water</h3>
+                                <p>Where water arrives by tanker, storage and shade decide how much stock can drink.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Green Powder</h3>
-                                <p>A supplement. It clings, or it is dust.</p>
+                                <h3>Shortage</h3>
+                                <p>Name the nutrient that is missing and choose a product that supplies it.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tear,<br>Dip, Dab</h2>
+      <h2>A Simple Order<br>of Spending</h2>
       <p>
-        A little is enough.
+        Money goes first to what limits production most.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tear</h3>
+        <h3>Step 1: Base Ration</h3>
         <p>
-          Set out the base ration first.
+          Secure clean fodder and enough water for the dry months.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dip</h3>
+        <h3>Step 2: Minerals</h3>
         <p>
-          See that energy and protein suffice.
+          Correct the calcium, phosphorus and zinc balance of ruminant feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Dab</h3>
+        <h3>Step 3: Special Products</h3>
         <p>
-          Then add a small, known amount.
+          Add a liver, vitamin or rumen product only for a defined reason.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Have You Got Any Bread in the House?</h2>
-                <p>Anyone who's got only the powder has got a cough. An animal feed supplements manufacturer in Ramallah's market asks about the bread first: how many weeks does the pasture on the hills last, a few after the winter rain? What then? Barley, bran, bought, dear, some straw, olive cake. Feed's by far the biggest bill for most keepers. So a supplement has to earn its place, coin by coin.</p>
-                <p>There are sheep and goats above all, herded or in the yard, some dairy cows, and lots of poultry houses, broilers and layers. Water's often brought by tanker and gets rationed. Whoever's got too little of it should put money in a tank, not in a bottle.</p>
-                <p>The importer clarifies which authority's in charge, which permit's needed, what conditions there are for entry, for transport, for goods of animal origin, cultures and herbs, and what the Arabic label's got to say. Crossings, times, insurance are for them and their forwarder to judge. We send composition, specification, batch analysis, halal evidence as far as it exists.</p>
-                <p>Brucellosis, peste des petits ruminants, foot-and-mouth, Newcastle: vaccines, vet, reporting. We've got nothing for them.</p>
-                <p>Donkeys, horses, camels, rabbits: not on our labels.</p>
-                <p>Dip. On the terrace there's a table with a white cloth, and the uncle's hungry. He sees the green bowl, takes a tablespoon, heaped, in it goes. Nothing's to be heard for a second. Then a cloud comes out, green, from his nose as well, the cat runs away. Bread! He's making signs. That's the goat, says the vet, patting him on the back, who's getting a handful of minerals and nothing to go with it. Water. Now again, properly. The grandmother tears off a piece, it's warm, that's straw and barley. She folds it like a little boat. Into the oil, that's a bit of bran with protein. And now only the tip into the green. Aah. The nephew's counting how often you can do that before the bowl's empty: forty times. And before the bread's gone? Three. So what do you buy more of? asks the girl. He works it out. The uncle's got a green moustache, and says with dignity: bread. In spring whole families climb up the hills with cloth bags, and pick, and picking's been regulated since there got to be too little of it. Some grow it in rows now. It isn't the same, says every grandmother. But when the grandchildren live abroad she sends them a kilo, in a jam jar, wrapped in three socks.</p>
-                <p>To dip in: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Animal feed supplements need something to cling to. What's in your bread bin?</p>
+                <h2>Choosing Supplements When Feed Is the Largest Cost</h2>
+                <p>Feed takes the biggest share of spending on most livestock farms in the area, so each extra product has to earn its place. An animal feed supplements manufacturer in Ramallah's market should first ask how many weeks the hill pasture lasts and what replaces it. The answer is usually barley, wheat bran, straw and some olive cake. These feeds have clear strengths and gaps, and the choice of supplement follows from them.</p>
+                <p>Sheep and goats are the most common ruminants, kept either on the hills or in yards near the house. Dairy cows are mostly housed and fed throughout the year. Broiler and layer farms use compound feed based on imported grain. A shop that serves all three groups needs separate products and separate advice for each of them.</p>
+                <p>Summer is long and dry. Pasture turns to stubble, vitamin A in the forage falls and animals drink far more. A shaded tank and a clean trough can improve intake more than any powder. Once water is reliable, minerals and a short vitamin programme can be planned around lambing, calving or the hottest weeks.</p>
+                <p>The authorised importer has to identify the competent authority and confirm product class, ingredients, permits and the Arabic label. Extra questions may apply to live cultures, herbs and materials of animal origin. If customers want halal evidence, ask for it item by item. We supply composition, specification and batch analysis, and we do not claim that any product is already accepted for sale.</p>
+                <p>Supplements have no role in stopping infectious disease. Brucellosis, foot and mouth disease, peste des petits ruminants and Newcastle disease call for vaccination plans, a veterinarian and prompt reporting. A sales assistant who hears about abortions, blisters or sudden deaths should send the customer to a vet and not to the shelf.</p>
+                <p>Good directions prevent waste. A farmer with twenty ewes needs grams per head, a measuring scoop and the number of days in the pack. Bulk users need an inclusion rate per tonne and a mixing order. Ask for both forms of instruction if the same product will be sold to shops and mills.</p>
+                <p>Most enquiries begin with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for ruminants, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> for rumen support and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> for flocks. Animal feed supplements should be reviewed each time the main feed changes, because yesterday's gap may already be closed by a new ration.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Certified ISO and GMP units</li>
                     <li><i class="fas fa-check-circle"></i> Cattle, small-ruminant and poultry lines</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Supplier in Ramallah</h2>
-                <p>What do they eat in August? With that an animal feed supplements supplier in Ramallah looks into the bread bin. Species, head, water, importer come next.</p>
-                <p>Farm shops give a lot of credit and count every sack. Animal feed supplements in small packs tie up less money there.</p>
-                <p>Arabic on the label, checked by the importer.</p>
-                <p>More little bowls:</p>
+                <p>Tell us the species, number of animals, present feed and water source. With this information an animal feed supplements supplier in Ramallah can suggest a short list instead of a full catalogue.</p>
+                <p>Farm shops often sell on credit and have little storage. Animal feed supplements in small, long-life packs suit them better than a large mixed stock that moves slowly.</p>
+                <p>Keep sacks on pallets, in shade and away from walls that become damp in winter.</p>
+                <p>Products for ruminants and flocks:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Your family's own recipe goes into <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Mills and co-ops with their own name can consider <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Feed Supplements Exporter in Ramallah</h2>
-                <p>All of it's made and tested in India. An authorised importer sees to entry and transport. If you need an animal feed supplements exporter in Ramallah, clear up the way first, then the list.</p>
-                <p>The next bowl: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Green moustache? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>All goods are made and tested in India. Companies looking for an animal feed supplements exporter in Ramallah should have an authorised importer who can handle entry, transport and local approval.</p>
+                <p>The working sequence is set out on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To compare products, <a href="../contact-us.php" title="Contact Us">send us your feed list</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Do you produce locally?</span>
+                        <span>Does Varah manufacture in Ramallah?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
+                        <p>No. Every product is made at Pilkhani, Saharanpur, Uttar Pradesh, India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What should I buy first if money is short?</span>
+                        <span>What should a small farm buy first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feed and water storage. After that minerals. An animal feed supplements supplier in Ramallah should say it in that order.</p>
+                        <p>Enough feed and safe water storage. A mineral for ruminants usually comes next. An animal feed supplements supplier in Ramallah should advise that order.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Who arranges transport and crossings?</span>
+                        <span>Who arranges transport and entry?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Your importer and their forwarder. We only prepare goods and papers.</p>
+                        <p>Your importer and their forwarder. We prepare the agreed goods and documents for dispatch from India.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are your labels in Arabic?</span>
+                        <span>Can labels be printed in Arabic?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We can prepare them from approved text. Contact us as an animal feed supplements exporter in Ramallah with the importer's draft.</p>
+                        <p>Yes, from text your importer has checked. Contact us as an animal feed supplements exporter in Ramallah and include the draft.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you produce locally?",
+      "name": "Does Varah manufacture in Ramallah?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Everything is made at Pilkhani, Saharanpur, Uttar Pradesh, India."
+        "text": "No. Every product is made at Pilkhani, Saharanpur, Uttar Pradesh, India."
       }
     },
     {
       "@type": "Question",
-      "name": "What should I buy first if money is short?",
+      "name": "What should a small farm buy first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feed and water storage. After that minerals. An animal feed supplements supplier in Ramallah should say it in that order."
+        "text": "Enough feed and safe water storage. A mineral for ruminants usually comes next. An animal feed supplements supplier in Ramallah should advise that order."
       }
     },
     {
       "@type": "Question",
-      "name": "Who arranges transport and crossings?",
+      "name": "Who arranges transport and entry?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your importer and their forwarder. We only prepare goods and papers."
+        "text": "Your importer and their forwarder. We prepare the agreed goods and documents for dispatch from India."
       }
     },
     {
       "@type": "Question",
-      "name": "Are your labels in Arabic?",
+      "name": "Can labels be printed in Arabic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We can prepare them from approved text. Contact us as an animal feed supplements exporter in Ramallah with the importer's draft."
+        "text": "Yes, from text your importer has checked. Contact us as an animal feed supplements exporter in Ramallah and include the draft."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Sana'a | Varah";
-  $description = "Livestock feed supplement range from India for Sana'a sheep, goat, cattle and dairy keepers, feed sellers, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Sana'a sheep, goat, cattle and dairy keepers. Varah Healthcare offers rumen, bloat, iron and bone support.";
   $keyword = "Livestock Feed Supplements manufacturer in Sana'a,Livestock Feed Supplements supplier in Sana'a,Livestock Feed Supplements exporter in Sana'a,Third party manufacturing of livestock feed supplements in Sana'a,Private label livestock feed supplements in Sana'a";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Sana'a</h1>
-                    <p class="vpro-product-subtitle">They Go Through the Sorghum Singing and Strip Off the Lower Leaves, One Side Sings a Line, the Other Side Answers</p>
+                    <p class="vpro-product-subtitle">Rumen and Bloat Support for Sorghum, Lucerne, Straw and Barley Feeding</p>
 
                     <div class="vpro-product-features">
-                        <p>Terraces like stairs for giants, one field on each step, some as wide as a bed. The stalks are taller than a man. The bottom leaves, always the bottom ones, come off, so that air gets through, and into the cloth on her back. That's the goats' supper. The upper ones stay on, because they're making the grain. If anyone takes the wrong ones the song stops. For sheep, goat, cattle and dairy keepers, feed sellers, vets and importers that need a livestock feed supplement manufacturer in Sana'a, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sorghum is one of the most valuable fodder plants in the highlands, but it must be cut and fed at the right stage. Lucerne and barley also need care during a change of ration. For sheep, goat, cattle and dairy keepers, feed sellers, vets and importers that need a livestock feed supplement manufacturer in Sana'a, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For terrace flocks, yard goats, fatteners, cows and calves</li>
-                            <li><i class="fas fa-check"></i> For sorghum leaves, straw, lucerne, bran, barley and browse</li>
-                            <li><i class="fas fa-check"></i> For young regrowth, first rain, fattening and moving</li>
-                            <li><i class="fas fa-check"></i> The bottom ones, and only those</li>
+                            <li><i class="fas fa-check"></i> For terrace flocks, yard goats, fattening animals, cows and calves</li>
+                            <li><i class="fas fa-check"></i> For rations of mature sorghum, straw, lucerne, bran and barley</li>
+                            <li><i class="fas fa-check"></i> For feed changes, fattening and transport</li>
+                            <li><i class="fas fa-check"></i> Used only after dangerous feeds have been removed</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Third Step</h2>
-                    <p class="vpro-science-desc">Line. Answer.</p>
+                    <h2 class="vpro-science-title">Fodder Risks to Recognise</h2>
+                    <p class="vpro-science-desc">No supplement makes these feeds safe.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Lower Leaves</h3>
-                                <p>Safe, ripe fodder. Every day some.</p>
+                                <h3>Young or Stressed Sorghum</h3>
+                                <p>Fresh shoots and wilted plants may contain dangerous prussic acid.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Young Shoots</h3>
-                                <p>Regrowth. It can poison in minutes.</p>
+                                <h3>Wet Young Lucerne</h3>
+                                <p>Rapid eating can cause gas to build up in the rumen.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Song</h3>
-                                <p>The daily rhythm. It keeps you careful.</p>
+                                <h3>Mouldy Stalks</h3>
+                                <p>Poor storage can produce toxins and cause animals to refuse feed.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Strip, Wilt</h2>
+      <h2>Bring In New Fodder<br>Without Haste</h2>
       <p>
-        And sing.
+        Two to three weeks is a sensible period.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Fill First</h3>
         <p>
-          Check the height before you cut.
+          Give safe dry fodder before animals reach the new feed.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Strip</h3>
+        <h3>Step 2: Mix</h3>
         <p>
-          Take what is ripe, a bit each day.
+          Offer a small share and increase it every few days.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Wilt</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Let it dry off, then feed with straw.
+          Look for swelling, loose dung, lameness or animals that stop eating.
         </p>
       </div>
     </div>
@@ -198,16 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Is It Taller Than a Man?</h2>
-                <p>Sorghum feeds half the country's animals, and now and then it kills one before you've put down the sickle. A livestock feed supplement manufacturer in Sana'a's market says that first, for there's no product against it: young plants, regrowth after cutting, wilted by drought or frost, contain prussic acid. Under knee to hip height don't feed it, don't let goats in. Wait till it's tall. If one's gasping with bright red gums get a vet, that instant.</p>
-                <p>Lucerne when it's young and wet: bloat. Wilt it, straw first.</p>
-                <p>Barley for fattening before the feast: a hundred grams, then a little more every three days, three weeks. Water with it.</p>
-                <p>Bran by the bucket with rams: bladder stones. Have calcium and salt worked out.</p>
-                <p>In changeovers like these yeast, enzymes or herbs may help by the label. For mild bloat 100 ml, on advice.</p>
-                <p>Vaccinate against clostridia and goat plague, if you can get it.</p>
-                <p>Sheep: compare copper. Camels and donkeys: no.</p>
-                <p>Sing. The nephew and the girl are standing in the maize behind the shed, to the left and right of the uncle, he's the goat, he's tied up and he's hungry. The leaf at the bottom! sings the girl. Is broad and is brown! the nephew answers. They're stripping, stuffing it in the cloth. The uncle's rope's a bit too long. On the edge something's coming up again, fresh, quite tender, a hand high, he stretches out his tongue. The song stops. NO! The grandmother's got him by the horn. What's the matter? It's green! That's just it, says the vet, that's got something in it that'll have you lying flat before we can untie you. How tall is it? Up to his ankle. How tall must it be? They hold the nephew next to it: taller than him. The rope's shortened. For supper there's a bundle of the bottom ones, left to lie in the sun till noon, straw around it, like a cigar. Because he only got straw last week something's crumbled in for the first eight days, for the stomach. He chews. The leaf at the bottom, he hums with his mouth full. Many steps have fallen in where nobody sings any more. If one wall goes the rain takes the four underneath. An old man goes up every morning with a stone under his arm. He puts it in. On the way he sings the first line. Lately, he says, somebody's been answering, from across the valley. He doesn't know who.</p>
-                <p>Every day: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After worms: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. The house cow: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can't make young sorghum safe. How tall's yours?</p>
+                <h2>Safe Feeding of Terrace Fodder and Grain</h2>
+                <p>Goats often enter a harvested sorghum field to eat the new shoots. A livestock feed supplement manufacturer in Sana'a's market must put the warning before the product: young regrowth and plants damaged by drought or frost can release cyanide and kill within minutes. Keep animals out until the crop is tall and mature enough, following advice for the local variety.</p>
+                <p>Signs of poisoning include fast breathing, staggering, convulsions and unusually bright red gums. Remove all animals from the field and call a veterinarian immediately. Treatment is possible only if it begins very quickly. Do not lose time by giving a rumen tonic, oil or a home remedy by mouth.</p>
+                <p>Lucerne supplies protein and calcium, yet hungry cattle can bloat when they eat it young and wet. Let the cut fodder wilt, offer straw first and divide the amount. A 100 ml bloat product may assist a mild case on veterinary advice. A tight left side with difficult breathing is an emergency.</p>
+                <p>Barley and bran are often used to prepare animals for festivals. Start with around 100 grams of grain for a sheep or goat, keep straw available and add small amounts over two to three weeks. Too much grain at once can cause acidosis, lameness or death, especially in animals that arrived hungry.</p>
+                <p>Male sheep and goats on large amounts of bran may develop urinary stones. The ration should contain more calcium than phosphorus, and clean water has to be available. An adviser may recommend limestone and salt. Straining without passing urine requires urgent help, because the bladder can burst.</p>
+                <p>Vaccines against clostridial disease and peste des petits ruminants should be discussed before animals are moved or fattened. Check copper before any cattle product is given to sheep. Yeast, enzymes or herbs can be used only for the species and number of days shown on the label.</p>
+                <p>See <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for the daily ration, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for household cows. A livestock feed supplement supports safe feeding habits, but the choice and maturity of the fodder decide whether animals stay well.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -225,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Sana'a</h2>
-                <p>What's growing, how high, and what did they eat last week? A livestock feed supplement supplier in Sana'a listens for the song. Species, weight, head.</p>
-                <p>Sellers could stock the 100 ml bottle and a mineral. A livestock feed supplement in a big drum would only be split up without its label.</p>
-                <p>Yeast hardly survives without cooling, so better leave it out.</p>
-                <p>On other steps:</p>
+                <p>Name the animals, their weight, today's fodder and the feed you want to introduce. A livestock feed supplement supplier in Sana'a should check these facts before discussing a rumen product.</p>
+                <p>Families may need a pack for only a few animals. A livestock feed supplement in a small size stays fresher than a large opened bag shared between neighbours.</p>
+                <p>Keep yeast cool and all products dry.</p>
+                <p>For ruminants in different situations:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -237,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Sellers might sing <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Feed sellers can prepare <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">small ruminant packs</a>.</p>
             </div>
         </div>
     </section>
@@ -248,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Sana'a</h2>
-                <p>The buyer's legal, bank, insurance and transport checks first, then ours. After that approval, halal evidence, herbs. If you need a livestock feed supplement exporter in Sana'a, choose items that don't mind waiting.</p>
-                <p>Down the steps: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Line? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast is less suitable where transport and storage may become hot. Buyers looking for a livestock feed supplement exporter in Sana'a can ask us which items in the range do not contain live cultures.</p>
+                <p>Further information is on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>To review a feed change, <a href="../contact-us.php" title="Contact Us">write down the present ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -266,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When is sorghum safe to feed green?</span>
+                        <span>When can green sorghum be fed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not when young, regrowing, wilted or frosted. Wait until it's well over a metre and ask your extension worker for your variety.</p>
+                        <p>Not while it is young, regrowing, wilted or damaged by frost. Ask a local adviser for the safe stage of your variety.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What are the signs of poisoning?</span>
+                        <span>What does sorghum poisoning look like?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Gasping, staggering, bright red gums, within minutes. Call a vet at once and take the rest away from it.</p>
+                        <p>Fast breathing, staggering and bright red gums can appear within minutes. Remove the herd and call a vet at once.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does drying help?</span>
+                        <span>Does drying make sorghum safe?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay's usually safer, but have doubtful lots tested. A livestock feed supplement supplier in Sana'a can't treat poisoning.</p>
+                        <p>Risk is often lower in well-dried hay, but it may not disappear. A livestock feed supplement supplier in Sana'a should advise testing doubtful fodder.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a pack for four goats?</span>
+                        <span>Can I buy enough for only four goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, small ones can be planned. Contact us as a livestock feed supplement exporter in Sana'a.</p>
+                        <p>Ask about available pack sizes. Contact us as a livestock feed supplement exporter in Sana'a and give their weight.</p>
                     </div>
                 </div>
             </div>
@@ -315,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When is sorghum safe to feed green?",
+      "name": "When can green sorghum be fed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not when young, regrowing, wilted or frosted. Wait until it's well over a metre and ask your extension worker for your variety."
+        "text": "Not while it is young, regrowing, wilted or damaged by frost. Ask a local adviser for the safe stage of your variety."
       }
     },
     {
       "@type": "Question",
-      "name": "What are the signs of poisoning?",
+      "name": "What does sorghum poisoning look like?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gasping, staggering, bright red gums, within minutes. Call a vet at once and take the rest away from it."
+        "text": "Fast breathing, staggering and bright red gums can appear within minutes. Remove the herd and call a vet at once."
       }
     },
     {
       "@type": "Question",
-      "name": "Does drying help?",
+      "name": "Does drying make sorghum safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay's usually safer, but have doubtful lots tested. A livestock feed supplement supplier in Sana'a can't treat poisoning."
+        "text": "Risk is often lower in well-dried hay, but it may not disappear. A livestock feed supplement supplier in Sana'a should advise testing doubtful fodder."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a pack for four goats?",
+      "name": "Can I buy enough for only four goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, small ones can be planned. Contact us as a livestock feed supplement exporter in Sana'a."
+        "text": "Ask about available pack sizes. Contact us as a livestock feed supplement exporter in Sana'a and give their weight."
       }
     }
   ]

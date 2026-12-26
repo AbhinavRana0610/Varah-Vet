@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Sana'a | Varah Healthcare";
-  $description = "Mineral mixture from India for Sana'a sheep, goat and cattle keepers, co-ops, feed sellers and importers from Varah Healthcare: phosphorus and zinc.";
+  $description = "Mineral mixture from India for Sana'a sheep, goat and cattle keepers, co-ops and importers. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Sana'a,Mineral Mixture supplier in Sana'a,Mineral Mixture exporter in Sana'a,Third party manufacturing of mineral mixture in Sana'a,Private label mineral mixture in Sana'a";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Sana'a</h1>
-                    <p class="vpro-product-subtitle">On Top of the Boiling Stone Bowl Comes a Spoonful of Green Foam, Beaten From a Seed That Is as Hard as Gravel and Bitter</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Animals Fed on Sorghum Residues</p>
 
                     <div class="vpro-product-features">
-                        <p>It's hissing so loudly that you can't talk. The boy sets it down with tongs, on a scrap of newspaper. Stew, bread, and on top that cloud. Fenugreek, ground, soaked for hours, the bitter water poured off, twice, three times. Then beaten by hand till it stands. If you put it in as it comes it's sand. Everyone tears bread, everyone eats out of the middle. For sheep, goat and cattle keepers, co-ops, feed sellers and importers that need a mineral mixture manufacturer in Sana'a, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Sorghum stalks and cereal straw keep many highland animals alive through the dry months, but they contain few minerals. A measured daily supplement can close part of that gap. For sheep, goat and cattle keepers, co-ops, feed sellers and importers that need a mineral mixture manufacturer in Sana'a, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For goats, cattle, calves and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For sorghum straw, leaves, bran, barley and lucerne</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> A spoonful, prepared properly</li>
+                            <li><i class="fas fa-check"></i> Daily amount adjusted for small goats</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Stone Bowl</h2>
-                    <p class="vpro-science-desc">Hot!</p>
+                    <h2 class="vpro-science-title">Minerals Supplied by Common Fodder</h2>
+                    <p class="vpro-science-desc">Two feeds can balance or worsen each other.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Stew</h3>
-                                <p>Straw and leaves. Plenty, but flat.</p>
+                                <h3>Sorghum Stalks</h3>
+                                <p>Mostly fibre, with low phosphorus, sodium and vitamin levels.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Hard Seed</h3>
-                                <p>Minerals. Raw, they are only gravel.</p>
+                                <h3>Lucerne</h3>
+                                <p>A good source of calcium, but not a complete mineral ration.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Foam</h3>
-                                <p>Mixed in well. Now each one gets some.</p>
+                                <h3>Wheat Bran</h3>
+                                <p>Rich in phosphorus and low in calcium when fed in large amounts.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Soak,<br>Beat, Top</h2>
+      <h2>Help Animals<br>Eat the Full Amount</h2>
       <p>
-        Pour off twice.
+        Powder left in the trough gives no benefit.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Soak</h3>
+        <h3>Step 1: Measure</h3>
         <p>
-          Dampen bran or chopped straw.
+          Use a level scoop that matches the animal's weight.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Beat</h3>
+        <h3>Step 2: Moisten</h3>
         <p>
-          Stir the measured share right in.
+          Mix the portion into slightly damp bran or chopped fodder.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Top</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Serve it to each one, daily.
+          Check that quieter animals also receive their share.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Are They Eating It, or Leaving It at the Bottom?</h2>
-                <p>In many yards there's a grey layer in the trough, that was the mineral. A mineral mixture manufacturer in Sana'a's market would rather explain the soaking than sell a second sack. A handful of bran, a little water, the scoop in, stir with your fingers, then over the straw. Now it sticks.</p>
-                <p>With sorghum straw there's a shortage of nearly everything: phosphorus, calcium, zinc, sodium, vitamin A. Lucerne brings calcium. Bran brings phosphorus. So for an animal on lucerne and bran less is needed than for one on straw. Salt from the market, clean, for licking, that's cheap and does good.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. General guide: 20 to 25 grams a day for sheep, goats and calves, 40 to 50 for adult cattle. The small highland goats of twenty kilos will need less. Ask us.</p>
-                <p>Sheep: copper only if it's right for them. No hens, donkeys, camels.</p>
-                <p>In the lean months fodder comes first, a mineral can't replace any.</p>
-                <p>The buyer clears law, sanctions, bank, insurance, transport. After that the importer: approval, culture, halal evidence.</p>
-                <p>Beat it. In the soup plate the uncle's got a heap of yellow gravel, he's poured it straight from the bag on to the straw, and he's calling the goats. They sniff, blow, fffft, it's all on the floor. They eat the straw. Ungrateful! he says. Try it yourself, says the grandmother, and he does, crunch, he makes a face like a lemon. Water on it. Wait. Oh, waiting again. Pour off. Water. The girl's reading him the bag meanwhile, all of it, the small print too, how much for a goat of that size. By four o'clock it's soft. The nephew gets the whisk, that's his hand, round and round, and it's swelling, it's light, it's climbing up the side. One spoonful for each. Not a ladle! says the vet. She strikes it off. Over the straw it goes, and it clings to it, on every stalk. Four goats, four bowls. They're licking the bottoms, clink, clink. The uncle's holding his spoon out as well, there's some stew left over. The bowls come from one village where there's a soft grey stone, they're turned by hand, and with every year they get blacker and better. A new one's got to be cooked in with fat for a week, and nobody lends theirs out. Two brothers divided up an inheritance, house, fields, all of it peacefully. Because of the bowl they eat together every Friday.</p>
-                <p>Straw months: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. The cow: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture has to be stirred in. What's lying at the bottom of your trough?</p>
+                <h2>Mineral Feeding on Highland Smallholdings</h2>
+                <p>A layer of grey powder at the bottom of a trough shows that the mineral has not reached the animals. A mineral mixture manufacturer in Sana'a's market should explain feeding as carefully as composition. Stir the measured portion into a handful of damp bran, then mix it through chopped stalks. The powder sticks to the feed and is less likely to be lost.</p>
+                <p>Our listed values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kg, together with vitamins and lactobacillus. The general guide is 40 to 50 grams daily for adult cattle and 20 to 25 grams for calves, sheep and goats. A twenty-kilo goat may need less, so ask for advice by weight.</p>
+                <p>The rest of the diet changes the need. Lucerne already supplies calcium, and bran supplies phosphorus. Animals on straw alone lack energy and protein as well as minerals. In that situation the first purchase should be better fodder. No mineral product can prevent weight loss when the stomach is half empty.</p>
+                <p>Clean common salt provides sodium and may be offered separately where water is sufficient. It is not a replacement for phosphorus or zinc. If a mixture already contains salt, include that amount in the plan. Sudden free access after a long shortage can lead some animals to take too much.</p>
+                <p>Do not give more because one animal looks weak. Pale eyelids may point to parasites, and stiff legs may have several causes. A trained person should examine animals that do not improve. Sheep also require a copper check, since a cattle feed or another supplement may already contain more than they tolerate.</p>
+                <p>The mixture is for ruminants, not for hens, whose calcium needs are different. A cow near calving should have a separate plan, as extra calcium at that time can be unsuitable. Store the pack above the floor and keep a dry scoop inside a clean container, not in the open bag.</p>
+                <p>For ration changes read <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, for recovery <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and for the milking cow <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Mineral mixture is most effective when it is eaten regularly with enough fodder and water.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For straw, leaf and bran diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Sana'a</h2>
-                <p>What do they eat, how heavy are they really, what's left over? A mineral mixture supplier in Sana'a looks into the trough with that. Number, sheep or goats.</p>
-                <p>One-kilo packs with a small scoop suit a yard. Mineral mixture for a co-op can come in twenties, shared out with the label.</p>
-                <p>Dry, shut. It keeps, and that's worth a lot.</p>
-                <p>In the next bowl:</p>
+                <p>Describe the fodder, species, number and average weight of the animals. A mineral mixture supplier in Sana'a can then estimate a daily quantity and show how long one pack will last.</p>
+                <p>Co-ops can divide deliveries by member while keeping packs sealed. Mineral mixture should not be repacked into unmarked bags, because the dose, batch code and expiry date would be lost.</p>
+                <p>Close the pack after each use and protect it from steam.</p>
+                <p>Other products for highland livestock:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops might beat <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mixture of their own</a>.</p>
+                <p>Farmer groups may discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral pack of their own</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Sana'a</h2>
-                <p>Buyer's checks, ours, then authority: in that order. If you need a mineral mixture exporter in Sana'a, it's the most patient item we've got, dry, and long-lasting.</p>
-                <p>With tongs: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Crunch? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>As a dry product, a mineral can be simpler to plan than a liquid. Those who need a mineral mixture exporter in Sana'a should still complete legal checks and ask about the live culture, copper and phosphate source.</p>
+                <p>All stages are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
+                <p>To estimate your need, <a href="../contact-us.php" title="Contact Us">send animal numbers and fodder</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do my goats leave the powder?</span>
+                        <span>Why do goats leave mineral powder behind?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It's dry and separate. Mix it into damp bran and spread it over chopped fodder.</p>
+                        <p>It may be too dry or separate from the feed. Mix a measured amount with damp bran and chopped fodder.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is market salt enough?</span>
+                        <span>Is ordinary salt enough?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It brings sodium, not phosphorus or zinc. Both together are better, if the amounts are right.</p>
+                        <p>No. Salt supplies sodium and chloride. It does not provide useful phosphorus, calcium or zinc.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for a twenty-kilo goat?</span>
+                        <span>How much should a twenty-kilo goat receive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Less than the general guide. A mineral mixture supplier in Sana'a should work it out by weight.</p>
+                        <p>Usually less than the general guide. A mineral mixture supplier in Sana'a should calculate it from weight and diet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How long does a kilo last four goats?</span>
+                        <span>How long will 1 kg last four goats?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About twelve days at 20 grams, longer for small ones. Contact us as a mineral mixture exporter in Sana'a after your checks.</p>
+                        <p>About twelve days at 20 grams each. Contact us as a mineral mixture exporter in Sana'a for other quantities.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do my goats leave the powder?",
+      "name": "Why do goats leave mineral powder behind?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It's dry and separate. Mix it into damp bran and spread it over chopped fodder."
+        "text": "It may be too dry or separate from the feed. Mix a measured amount with damp bran and chopped fodder."
       }
     },
     {
       "@type": "Question",
-      "name": "Is market salt enough?",
+      "name": "Is ordinary salt enough?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It brings sodium, not phosphorus or zinc. Both together are better, if the amounts are right."
+        "text": "No. Salt supplies sodium and chloride. It does not provide useful phosphorus, calcium or zinc."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for a twenty-kilo goat?",
+      "name": "How much should a twenty-kilo goat receive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Less than the general guide. A mineral mixture supplier in Sana'a should work it out by weight."
+        "text": "Usually less than the general guide. A mineral mixture supplier in Sana'a should calculate it from weight and diet."
       }
     },
     {
       "@type": "Question",
-      "name": "How long does a kilo last four goats?",
+      "name": "How long will 1 kg last four goats?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About twelve days at 20 grams, longer for small ones. Contact us as a mineral mixture exporter in Sana'a after your checks."
+        "text": "About twelve days at 20 grams each. Contact us as a mineral mixture exporter in Sana'a for other quantities."
       }
     }
   ]

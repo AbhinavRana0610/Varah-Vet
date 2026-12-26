@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Montevideo</h1>
-                    <p class="vpro-product-subtitle">In the Old Port Market the Clock Stopped, and the Grills Have Been Burning Ever Since</p>
+                    <p class="vpro-product-subtitle">Documents, Registration Checks and Sea Freight for Uruguayan Importers</p>
 
                     <div class="vpro-product-features">
-                        <p>An iron hall as big as a railway station, and under it there's one fire after another. Whole sides of ribs lean at an angle over the embers. The grill man moves coals with a small shovel, a hand's breadth here, a hand's breadth there. Nobody asks how much longer. For companies that need an export animal feed manufacturer in Montevideo, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Montevideo has the country's main container port, so most feed products that arrive by sea enter Uruguay here. For companies that need an export animal feed manufacturer in Montevideo, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels, packing and batch documents, once the importer has confirmed that entry is possible.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For importers, distributors and cooperatives</li>
-                            <li><i class="fas fa-check"></i> By sea to the river mouth</li>
-                            <li><i class="fas fa-check"></i> A country that sells food to the world and checks accordingly</li>
-                            <li><i class="fas fa-check"></i> Embers, not flames</li>
+                            <li><i class="fas fa-check"></i> Sea freight to the port of Montevideo</li>
+                            <li><i class="fas fa-check"></i> Composition and batch data for the importer's file</li>
+                            <li><i class="fas fa-check"></i> Production after label and formula are agreed</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Behind the Counter</h2>
-                    <p class="vpro-science-desc">How would you like it?</p>
+                    <h2 class="vpro-science-title">Three Files to Complete First</h2>
+                    <p class="vpro-science-desc">Goods should not move until all three are ready.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Wood</h3>
-                                <p>Preparation. It burns down first.</p>
+                                <h3>Company</h3>
+                                <p>The importer's own authorisation to bring in and sell feed products.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Embers</h3>
-                                <p>Signed facts. Even heat.</p>
+                                <h3>Product</h3>
+                                <p>Composition, class, permitted ingredients and registration where required.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Meat</h3>
-                                <p>Goods. Not on before that.</p>
+                                <h3>Label</h3>
+                                <p>Spanish text with species, directions, origin and batch details.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Light,<br>Wait, Move</h2>
+      <h2>From Enquiry<br>to Shipment</h2>
       <p>
-        A hand's breadth.
+        Written agreement at each stage avoids costly changes.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Light</h3>
+        <h3>Step 1: Enquire</h3>
         <p>
-          Name importer, item, purpose.
+          State importer, item, purpose, pack size and expected quantity.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wait</h3>
+        <h3>Step 2: Confirm</h3>
         <p>
-          Let permit and label settle.
+          Agree formula, documents, label, price and terms in writing.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Move</h3>
+        <h3>Step 3: Ship</h3>
         <p>
-          Make, load, inform, store.
+          We produce, test, code and pack, then the forwarder arranges transport.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Nobody Grills Over Flames</h2>
-                <p>Tourists see the fire and think it's starting. The grill man's only just lit the wood. An export animal feed manufacturer in Montevideo's trade network would like to say it as clearly as that: a price list, a nice talk, a photo with samples, those are flames. You can't cook on them.</p>
-                <p>Embers are when the importer has registration as a company and for the product, when the ministry's settled class and ingredients, when it's clear which substances your own export customers forbid, and when the Spanish label's been approved.</p>
-                <p>To this we add composition, specification, process, analysis per batch, a statement on what's not in the formula, packing list, code. We only say what we can prove.</p>
-                <p>The goods come round the Cape or through canals, for weeks, and land in a port that also handles goods for neighbours. Goods in transit to another country need that country's approval, and this isn't a formality.</p>
-                <p>We don't give a day of arrival. We do give you the state of the fire.</p>
-                <p>Move the coals. In the yard there's a grill, and for once nothing's going on it until every bit of wood has said what it is. The brother-in-law's in a hurry and he's already got the ribs in his hand, dripping. Back! First log: company registration. Is it burning or is it glowing? It's burning, the form was only handed in on Monday. So wait. Second log, composition: glowing, grey on the outside, you can hold your hand over it for four seconds. Third: does our biggest meat buyer in Europe have a list of forbidden stuff? The table goes quiet. That's a wet log, says the uncle, it's hissing. Somebody goes in to ring up. Fourth, label. There's a word in it that means something quite different here from what it does in Spain, and the aunt can't stop laughing. New word. In the meantime people are drinking something with ice in it and someone's cutting bread. After forty minutes there are embers everywhere, even, orange, without a tongue of flame. Now! He puts the ribs on, bone side down, and it hardly makes a sound. That's how it should be, says the uncle, if it hisses loudly you were too early. They say the hall was intended for another country, a station in the Andes, and the ship ran aground here, so they put it up in Montevideo. It isn't true. But people like telling it while they wait.</p>
-                <p>What usually goes on first: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Is your export animal feed plan burning or glowing?</p>
+                <h2>Preparing a Feed Import Into Uruguay</h2>
+                <p>A price list is only the beginning of an import project. An export animal feed manufacturer in Montevideo's trade network should ask who the importer is and whether the product can be registered. The livestock authority decides on class, ingredients and labels. Until the importer has a written answer, any delivery plan is a guess and packaging should not be printed. The same answer also tells both sides which documents have to be prepared.</p>
+                <p>Uruguay sells meat and milk products to many countries, and those customers look closely at what animals are fed. The importer should therefore check two sets of conditions, the national rules and the requirements of the farm's own buyers. Substances that are acceptable in one market may be refused in another.</p>
+                <p>We provide composition, specification, a description of the process, batch analysis, commercial invoice and packing list. A statement about ingredients that are not part of the agreed formula can be prepared as well. We cannot issue Uruguayan permits, and we do not say that an item is registered there unless the importer holds the proof.</p>
+                <p>Sea freight from India to the River Plate is long and usually includes a change of vessel. Bags need a sound inner liner, cartons must stand stacking, and liquids should pass a leak test. Pallet weight and height should suit the forwarder's plan. Remaining shelf life on arrival deserves a line in the contract, because registration and transport use up part of it.</p>
+                <p>Some goods that land in Montevideo are meant for a neighbouring country. Transit does not remove the need for approval at the destination. Each country has its own registration, language and label demands, so stock prepared for Uruguay cannot simply be sent across the border.</p>
+                <p>Agree on delivery terms, insurance and the point at which responsibility passes to the buyer. Decide how the goods are inspected on arrival, how complaints are reported and what happens if a lot is refused. These points take an hour to discuss before the order and can take months to settle later.</p>
+                <p>Importers often review <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> first. Taking a single item through registration shows how the process works and gives a realistic calendar for the next export animal feed order.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Montevideo</h2>
-                <p>An export animal feed supplier in Montevideo's trade network asks for the logs: importer, item, species, volume, and whatever your customers have forbidden.</p>
-                <p>If you distribute to the interior and also over the border, list both. Export animal feed without a clear destination stays in the store.</p>
-                <p>Allow for summer holidays: in January hardly anybody signs.</p>
-                <p>For the grill:</p>
+                <p>An export animal feed supplier in Montevideo's trade network needs the importer's company details, the product name, volume, pack and preferred delivery terms to prepare an offer.</p>
+                <p>Forward the authority's document list exactly as you received it. Export animal feed papers often fail because one name or weight differs between two pages.</p>
+                <p>Ask your customs agent to read the drafts before goods are loaded.</p>
+                <p>Product groups to consider for import:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For dairies.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For clinics.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>Over your own fire, so to speak: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>A buyer's own label can be included from the start through <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Montevideo</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Montevideo's trade network, we're responsible for product and proof. Registration, duty and sales are for the Uruguayan importer.</p>
-                <p>You hear about it whenever a coal's been moved, until dispatch.</p>
-                <p>Does it hiss? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>As an export animal feed exporter in Montevideo's trade network, we prepare the agreed goods and documents in India. Entry, duty, storage and sale are the importer's responsibility.</p>
+                <p>Seasonal products should be planned well ahead, since registration and sea freight both take time.</p>
+                <p>If your importer has a document list, <a href="../contact-us.php" title="Contact Us">send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,17 +268,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We give a statement for the agreed formula. If your buyers want laboratory proof, agree on tests beforehand.</p>
+                        <p>We can give a statement for the agreed formula. If your buyers want laboratory results, agree on the tests before production.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do you deliver to neighbouring countries through this port?</span>
+                        <span>Can goods continue to a neighbouring country?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only with that country's approval and transit arranged by the forwarder.</p>
+                        <p>Only if that country accepts the product and your forwarder arranges transit. Its label and registration rules apply separately.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The importer finds out from the ministry. An export animal feed supplier in Montevideo's trade network should not guess.</p>
+                        <p>The importer should ask the authority. An export animal feed supplier in Montevideo's trade network cannot give a reliable date for it.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>When should I start for next winter?</span>
+                        <span>When should a winter order be started?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Now, more or less. Contact us as an export animal feed exporter in Montevideo's trade network with your first log.</p>
+                        <p>Begin in the previous spring if registration is still open. Contact us as an export animal feed exporter in Montevideo's trade network with the item and volume.</p>
                     </div>
                 </div>
             </div>
@@ -316,15 +316,15 @@
       "name": "Can you confirm that no hormones are used?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We give a statement for the agreed formula. If your buyers want laboratory proof, agree on tests beforehand."
+        "text": "We can give a statement for the agreed formula. If your buyers want laboratory results, agree on the tests before production."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you deliver to neighbouring countries through this port?",
+      "name": "Can goods continue to a neighbouring country?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only with that country's approval and transit arranged by the forwarder."
+        "text": "Only if that country accepts the product and your forwarder arranges transit. Its label and registration rules apply separately."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "How long does registration take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The importer finds out from the ministry. An export animal feed supplier in Montevideo's trade network should not guess."
+        "text": "The importer should ask the authority. An export animal feed supplier in Montevideo's trade network cannot give a reliable date for it."
       }
     },
     {
       "@type": "Question",
-      "name": "When should I start for next winter?",
+      "name": "When should a winter order be started?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Now, more or less. Contact us as an export animal feed exporter in Montevideo's trade network with your first log."
+        "text": "Begin in the previous spring if registration is still open. Contact us as an export animal feed exporter in Montevideo's trade network with the item and volume."
       }
     }
   ]

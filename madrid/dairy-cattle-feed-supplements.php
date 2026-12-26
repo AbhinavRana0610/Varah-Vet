@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Madrid | Varah";
-  $description = "Dairy cattle feed supplements from India for Madrid importers, Spanish dairy farms, vets, mills and co-operatives from Varah Healthcare: energy, udder.";
+  $description = "Dairy cattle feed supplements from India for Madrid importers, mills, vets and dairies. Varah Healthcare offers energy, calcium and udder support items.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Madrid,Dairy Cattle Feed Supplements supplier in Madrid,Dairy Cattle Feed Supplements exporter in Madrid,Third party manufacturing of dairy cattle feed supplements in Madrid,Private label dairy cattle feed supplements in Madrid";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Madrid</h1>
-                    <p class="vpro-product-subtitle">One Pot, Three Courses: First the Broth, Then the Chickpeas, Then the Meat</p>
+                    <p class="vpro-product-subtitle">Support for Heat, Calving and Early Lactation in Spanish Dairies</p>
 
                     <div class="vpro-product-features">
-                        <p>Since early morning the clay pot's been standing at the edge of the fire. At two o'clock the clear soup with noodles comes, then a plate of chickpeas and cabbage, and only at the end what everybody's been able to smell all along. Anyone who asks for the meat first is from somewhere else. For dairy farms, vets, mills, co-operatives and importers that need a dairy cattle feed supplements manufacturer in Madrid, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>A family dairy in Galicia and a large herd on the inland plateau may both milk Holsteins, but they face different forage, climate and labour conditions. For dairy farms, vets, mills and importers that need a dairy cattle feed supplements manufacturer in Madrid, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For northern family farms and large inland herds</li>
                             <li><i class="fas fa-check"></i> For maize silage, alfalfa, straw and concentrate</li>
                             <li><i class="fas fa-check"></i> For heat, calving, peak milk and drying off</li>
-                            <li><i class="fas fa-check"></i> In the right order, from one pot</li>
+                            <li><i class="fas fa-check"></i> Water, cooling and forage reviewed first</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Clay Pot</h2>
-                    <p class="vpro-science-desc">Napkin in your collar.</p>
+                    <h2 class="vpro-science-title">What Limits Milk in Summer</h2>
+                    <p class="vpro-science-desc">Correct the largest limit first.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Course</h3>
-                                <p>Water. Cool, clean, plenty.</p>
+                                <h3>Water</h3>
+                                <p>High-yielding cows can drink well over 100 litres on a hot day.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Course</h3>
-                                <p>Forage and concentrate, mixed.</p>
+                                <h3>Heat</h3>
+                                <p>Cows eat less and rest poorly when nights stay warm.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Third Course</h3>
-                                <p>Extras, for those who need them.</p>
+                                <h3>Feed</h3>
+                                <p>A mixed ration can heat up in the trough and lose appeal.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Simmer,<br>Serve, Rest</h2>
+      <h2>Cool, Feed<br>and Support</h2>
       <p>
-        No phones at the table.
+        The order matters on hot farms.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Simmer</h3>
+        <h3>Step 1: Cool</h3>
         <p>
-          Change slowly, over weeks.
+          Use shade, moving air and wetting where cows gather.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Serve</h3>
+        <h3>Step 2: Feed</h3>
         <p>
-          In order, at fixed times.
+          Offer fresh ration in the evening and early morning.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Rest</h3>
+        <h3>Step 3: Support</h3>
         <p>
-          Let them lie and chew.
+          Add a product only for a stage that needs it.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Who Asked for the Meat First?</h2>
-                <p>When milk drops people like to order the third course. A dairy cattle feed supplements manufacturer in Madrid's market cooks precisely that, and nevertheless brings you the soup first. Water: in July a good cow drinks far beyond a hundred litres. Two troughs for ninety cows, warm, green at the edges, and you can forget the rest.</p>
-                <p>Heat's the big cost inland. Fans and soaking at the feed fence, shade in the waiting yard, feeding at ten at night. The dry cows too, since a hot dry period shows in the next milk. Buffers, potassium and sodium are adjusted by the nutritionist.</p>
-                <p>Alfalfa from the Ebro valley's excellent, and makes dry cow diets tricky because of potassium and calcium. Close-up cows get their own mix.</p>
-                <p>For fresh cows of high yield bypass fat or another energy source may fit. In the Union the importer looks at the ingredient, and the nutritionist at the sum.</p>
-                <p>Udders in the heat: flies, wet beds, cell counts up. One cloth per cow, dip, culture. Dry cow treatment's chosen by the vet cow by cow. Our udder item's a feed with no antibiotic.</p>
-                <p>Cook a three-course meal for ninety. A long table in the barn alley, three pots, empty, and three waiters in aprons. At the head of it sits cow 214, played by someone who's always hungry. First course! calls the first waiter, and he's to say what's in it as he serves: a hundred and ten litres of water at eighteen degrees. The waiter goes out to look, comes back and says quietly, twenty-seven degrees, and there's a frog. Sent back to the kitchen! No second course until the first's right, that's how it is in this house. So somebody scrubs the trough and puts up a sheet of tin for shade. Second course: mixed ration. She pokes about in it with her fork. All the long bits are at the edge, she's picking out the maize. Too dry, too long. A bit of water in the wagon, chop shorter, once again. It's three o'clock by now, and everyone's got a genuine rumbling stomach. And the third waiter's been standing there since one, with his silver dish and the lid on. Now! He lifts it. In it's a small spoon with something on it, for cows up to day forty that are losing condition. Are you day forty? he asks. Two hundred and six, says 214. Then I'm sorry, madam. She takes it well. She had two helpings of the second. In the real restaurants they ladle the broth with the same iron ladle as in 1870.</p>
-                <p>The day of birth is at <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>, the grams are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, new feed at <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements lie under the silver lid. Has the frog moved out?</p>
+                <h2>Practical Dairy Nutrition From Galicia to the Plateau</h2>
+                <p>When milk production falls in July, a new additive may seem like the quickest answer. A dairy cattle feed supplements manufacturer in Madrid's market should first ask how many cows share each trough and how fast it refills. Clean water close to the milking exit allows the herd to drink when demand is highest. Poor flow can restrict both intake and milk.</p>
+                <p>Cooling should cover the waiting yard as well as the resting area. Cows stand close together before milking and heat builds up quickly there. Fans and soaking need to be used in a way that keeps beds dry. Include the dry group in the plan, since heat late in pregnancy can reduce later milk and affect the unborn calf.</p>
+                <p>Lucerne is a useful forage in many Spanish rations. It also brings calcium and potassium, which can make a close-up diet difficult to balance. Cows in the last weeks before calving should not automatically receive the milking ration. A nutritionist can plan a separate mix with suitable forage, magnesium and mineral levels.</p>
+                <p>Fresh cows need steady intake more than sudden amounts of concentrate. Raise grain in steps and maintain effective fibre. Bypass fat or another energy source may suit healthy, high-yielding animals that lose condition. Check days in milk, total dietary fat and the origin of the ingredient before using it.</p>
+                <p>Udder problems often increase when flies, humidity and dirty beds occur together. Use a separate cloth for each cow, keep the teat dip routine and ask the vet about sampling. The item we offer for udder support is nutritional. It contains no listed antibiotic and must not delay treatment of a painful, hard or hot quarter.</p>
+                <p>Regional advice makes the range more useful. Farms in the humid north may begin with silage quality and grass changes. Inland dairies may ask about water, stored lucerne and summer intake. Both groups should enter each supplement in the ration calculation, so that vitamins, minerals and fat are not duplicated. Advisers can then remove a product as soon as its purpose has ended.</p>
+                <p>For the period around birth, read <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Daily trace elements are discussed under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and rumen support is grouped with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements should follow the herd's stage and season, with milk records used to review them.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to hot inland and rainy northern herds</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Madrid</h2>
-                <p>Water temperature at four in the afternoon: please begin your letter to a dairy cattle feed supplements supplier in Madrid with that. Then ration, days in milk, body condition.</p>
-                <p>Mills name what's in the concentrate, so that nothing's served double. Dairy cattle feed supplements count towards the maximum levels as well.</p>
-                <p>Family farms in the north ask for small bags.</p>
-                <p>Also on the menu:</p>
+                <p>Please include average yield, days in milk, forage analysis and the hottest months. A dairy cattle feed supplements supplier in Madrid can use this summary to suggest suitable specifications.</p>
+                <p>Large farms may prefer products that mix evenly in a total ration. Dairy cattle feed supplements for small herds need a safe scoop and simple daily directions.</p>
+                <p>Check that liquids stay within their labelled storage temperature.</p>
+                <p>Dairy products to consider together:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For recovery with a vet.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Co-operatives may serve it <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">under their own name</a>.</p>
+                <p>Milk co-operatives can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a dedicated member range</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Madrid</h2>
-                <p>Which ingredient's allowed for cattle, and with what wording, the importer checks in the EU registers. If you need a dairy cattle feed supplements exporter in Madrid, ask for the full recipe of one item.</p>
-                <p>Coffee's served at <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Who wanted the meat first? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Ingredient origin is a central question for feed given to cows. If you need a dairy cattle feed supplements exporter in Madrid, ask for source declarations before the importer reviews the label.</p>
+                <p>Information on ordering is available under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Preparing for summer or calving? <a href="../contact-us.php" title="Contact Us">Tell us the herd details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -278,21 +278,21 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I use bypass fat for all cows?</span>
+                        <span>Can bypass fat be given to every cow?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is meant for healthy ones with an energy gap. A dairy cattle feed supplements supplier in Madrid should ask for days in milk.</p>
+                        <p>It is mainly for healthy cows with an energy gap. A dairy cattle feed supplements supplier in Madrid should ask for days in milk.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can we test with one pen?</span>
+                        <span>Can we compare the product in two pens?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>After clearance, yes. Contact us as a dairy cattle feed supplements exporter in Madrid with a second pen for comparison.</p>
+                        <p>Yes, after import and label checks are complete. Contact us as a dairy cattle feed supplements exporter in Madrid with your comparison plan.</p>
                     </div>
                 </div>
             </div>
@@ -323,18 +323,18 @@
     },
     {
       "@type": "Question",
-      "name": "May I use bypass fat for all cows?",
+      "name": "Can bypass fat be given to every cow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is meant for healthy ones with an energy gap. A dairy cattle feed supplements supplier in Madrid should ask for days in milk."
+        "text": "It is mainly for healthy cows with an energy gap. A dairy cattle feed supplements supplier in Madrid should ask for days in milk."
       }
     },
     {
       "@type": "Question",
-      "name": "Can we test with one pen?",
+      "name": "Can we compare the product in two pens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "After clearance, yes. Contact us as a dairy cattle feed supplements exporter in Madrid with a second pen for comparison."
+        "text": "Yes, after import and label checks are complete. Contact us as a dairy cattle feed supplements exporter in Madrid with your comparison plan."
       }
     }
   ]

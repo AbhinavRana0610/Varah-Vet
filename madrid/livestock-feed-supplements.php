@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Madrid | Varah";
-  $description = "Livestock feed supplement range from India for Madrid importers, sheep, goat and beef farms, transhumant herders, vets and mills from Varah Healthcare.";
+  $description = "Livestock feed supplement range from India for Madrid importers, sheep, goat and beef farms. Varah Healthcare offers rumen, iron, bone and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Madrid,Livestock Feed Supplements supplier in Madrid,Livestock Feed Supplements exporter in Madrid,Third party manufacturing of livestock feed supplements in Madrid,Private label livestock feed supplements in Madrid";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Madrid</h1>
-                    <p class="vpro-product-subtitle">Once a Year Two Thousand Sheep Walk Past the Bank, and They Have the Right to</p>
+                    <p class="vpro-product-subtitle">Rumen and Stress Support for Grazing, Lambing and Feedlot Entry</p>
 
                     <div class="vpro-product-features">
-                        <p>One Sunday in autumn there's bleating between the ministries. Shepherds with staffs, dogs, bells, and in front of the town hall someone counts out fifty old coins into the mayor's hand, the toll from 1418. The path is older than the street. For sheep, goat and beef farms, herders, vets, mills and importers that need a livestock feed supplement manufacturer in Madrid, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Spanish livestock can move between mountain grazing, cereal stubble, dehesa and intensive feeding within one year. The rumen needs time at every stage. For sheep, goat and beef farms, feedlots, vets and importers that need a livestock feed supplement manufacturer in Madrid, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For Merino and dairy sheep, goats, sucklers and stores</li>
+                            <li><i class="fas fa-check"></i> For Merino and dairy sheep, goats and beef cattle</li>
                             <li><i class="fas fa-check"></i> For stubble, dehesa, mountain grass, straw and concentrate</li>
-                            <li><i class="fas fa-check"></i> For the walk, drought, feedlot entry and lambing</li>
-                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress lines</li>
+                            <li><i class="fas fa-check"></i> For seasonal moves, drought, feedlot entry and lambing</li>
+                            <li><i class="fas fa-check"></i> Rumen, bloat, iron, bone and stress products</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Between the Ministries</h2>
-                    <p class="vpro-science-desc">Mind the droppings.</p>
+                    <h2 class="vpro-science-title">Three Demanding Feed Changes</h2>
+                    <p class="vpro-science-desc">Use a written plan for each group.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Path</h3>
-                                <p>Go to the feed when you can.</p>
+                                <h3>Pasture to Feedlot</h3>
+                                <p>Young cattle need rest, water and hay before full concentrate.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dog</h3>
-                                <p>Keep the group together, calmly.</p>
+                                <h3>Stubble to Green Growth</h3>
+                                <p>Hungry sheep should not graze wet legumes without preparation.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Coins</h3>
-                                <p>Small costs. Pay them on time.</p>
+                                <h3>Late Pregnancy</h3>
+                                <p>Ewes with twins need more energy although rumen space is reduced.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Set Off,<br>Walk, Arrive</h2>
+      <h2>Rest,<br>Adapt, Grow</h2>
       <p>
-        Bells on.
+        A slow start protects later performance.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Set Off</h3>
+        <h3>Step 1: Rest</h3>
         <p>
-          Only with sound feet and teeth.
+          Give new arrivals water, dry bedding and palatable hay.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Walk</h3>
+        <h3>Step 2: Adapt</h3>
         <p>
-          Water, rest, no racing.
+          Increase concentrate in steps over two to three weeks.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Arrive</h3>
+        <h3>Step 3: Grow</h3>
         <p>
-          Hay first, then new grass.
+          Hold a stable ration and investigate animals that fall behind.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>They Walk to Where It Grows</h2>
-                <p>Transhumance is the oldest feeding plan in the country. You don't carry feed to the animals, you take animals to the feed. A livestock feed supplement manufacturer in Madrid's market finds that instructive: before you supplement anything, ask where something's growing, and whether they could go there. Stubble at the neighbour's, a firebreak, an almond grove after the harvest.</p>
-                <p>On the way what counts is feet, water and quiet. Upon arrival: hay, slow habituation to young grass, vaccination against clostridia done weeks before. Herbs and yeast may go with it for some days.</p>
-                <p>Calves coming into a feedlot face the reverse. From mother and oak tree to concentrate and straw in a day. Rest, water, hay, vaccines, and grain over two to three weeks. Acidosis is made in the first ten days.</p>
-                <p>Dairy ewes on much concentrate need structure and patience. Goats that browse on rockrose and oak take in tannins, which isn't bad in moderation.</p>
-                <p>Bloat with breathlessness: vet. The 100 ml bottle's for mild cases, by label and local clearance. No copper for sheep unchecked. Bluetongue: vaccinate as recommended, report.</p>
-                <p>Walk through the town. That is, through the yard, across the veranda, between the parked cars and out to the far trough, with everything you'd have to take on the journey, and the sheep are cousins with bells on. In front goes the shepherd with a hat. At the first corner a cousin sits down, she's got a stone in her shoe. That's hoof trimming, it should've been done two weeks ago. On we go. At the washing line somebody finds a dish of olives and eats the lot. Stop! That's the rich meadow, if you let them on that hungry, you'll have three with bellies like drums. So have some bread beforehand, everybody, bread's hay. In front of the terrace sits aunt with her hand out: the toll. Fifty, please. What for? For the vet's certificate, the ear tags, the permit to move them. Everyone back to the start, with bells on, grumbling. On the third go it works. Feet done, papers in hand, bread in their stomachs, a drink at the well, half an hour in the shade. At the far trough the shepherd takes a small bottle or a small bag from his pocket, for the first week in the new place, he reads out what's on it, and puts it back again. It was the smallest thing he carried. On the great day in the city the traffic lights go on changing all the time, green, red, green. The sheep cross at red.</p>
-                <p>Grams are at <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, stragglers at <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>, dairy cows at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement fits in a trouser pocket. Where's something growing just now?</p>
+                <h2>Feeding Through Movement, Drought and Fattening</h2>
+                <p>Before buying a rumen product, look for available feed. A livestock feed supplement manufacturer in Madrid's market should ask whether stubble, mountain grazing or conserved forage can meet more of the need. The answer changes with rainfall and permission to move animals. A supplement can support the chosen feed, but it is a poor replacement for roughage.</p>
+                <p>Young cattle entering a feedlot have often been weaned, sorted and transported within a few days. Offer clean water and hay first. Keep groups stable and ask the vet to plan vaccination. Starter concentrate should be introduced gradually over two to three weeks. Loose dung, less chewing or uneven intake means that the step was too large.</p>
+                <p>Barley and wheat are valuable feeds, yet their starch ferments quickly. Coarse processing, enough fibre and several smaller meals reduce the danger of acidosis. Check that all animals can reach the trough together. Yeast or herbal support may be useful during adaptation if permitted, while feeding control remains the main protection.</p>
+                <p>Ewes and goats need different attention around birth. Watch condition from mid-pregnancy so that no animal becomes too thin or too fat. Good hay and a measured concentrate can help ewes carrying twins. An animal that separates from the flock, stops eating or grinds her teeth needs a vet the same day.</p>
+                <p>Browse and oak leaves contain tannins. Moderate amounts are part of normal grazing in some areas, but many green acorns or young oak leaves can poison cattle. Bloat is another urgent risk. A 100 ml product is considered only for a mild case under advice. Tight swelling with difficult breathing requires immediate veterinary help.</p>
+                <p>Water planning supports all other work. Check flow, distance and cleanliness before a hot month begins. Sheep products also need a copper check, especially on farms that store cattle feed nearby. Put the species name on each feed bin and keep a record of what was given during transport or drought.</p>
+                <p>Plan daily intake with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery with <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement is easiest to manage when its start and finish are linked to a known change in feeding.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Madrid</h2>
-                <p>Your route, or your feedlot entry plan, that's the best start for a livestock feed supplement supplier in Madrid, with head count, species and dates.</p>
-                <p>Feedlots ask for authorised yeast strains with a number, by the tonne of feed. A livestock feed supplement for walking flocks has to be light and to withstand heat.</p>
-                <p>Mills say what's already in the starter feed.</p>
-                <p>In the saddlebag:</p>
+                <p>Describe where the animals come from, what they will eat next and how many days are available. A livestock feed supplement supplier in Madrid can then judge whether a product fits that plan.</p>
+                <p>Feedlots need reliable mixing in larger batches. Grazing farms may choose a livestock feed supplement that can be measured into covered troughs.</p>
+                <p>Remove wet or mouldy feed before adding anything new.</p>
+                <p>For grazing and fattening groups:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Breeders' associations might like <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a bag with their own brand</a>.</p>
+                <p>Sheep and beef co-operatives can create <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a range for their members</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Madrid</h2>
-                <p>Strains, enzymes, plants, each has to be authorised or listed in the Union for the species, and the importer looks that up. If you need a livestock feed supplement exporter in Madrid, begin in spring for autumn.</p>
-                <p>The old path leads on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Did you have the fifty? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Declared strains, enzymes and plant extracts must match the importer's file. If you need a livestock feed supplement exporter in Madrid, request this information before planning a label.</p>
+                <p>The remaining order steps are explained under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">supply for export</a>.</p>
+                <p>Is a group about to change feed? <a href="../contact-us.php" title="Contact Us">Send the plan</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -274,11 +274,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What must be done before a long walk?</span>
+                        <span>What should be checked before moving sheep a long way?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Feet, vaccinations, papers and a check of teeth and condition. Leave weak ones at home or drive them.</p>
+                        <p>Check feet, vaccinations, papers, teeth and condition. Weak animals should stay behind unless a vet considers them fit.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In moderation usually not. Many green acorns or young leaves can poison cattle. A livestock feed supplement supplier in Madrid should mention that.</p>
+                        <p>Moderate browsing is usually tolerated, but many green acorns or young leaves can poison cattle. A livestock feed supplement supplier in Madrid should mention this.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is your yeast authorised in the EU?</span>
+                        <span>Is the yeast permitted in the EU?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The importer has to check strain and species. Contact us as a livestock feed supplement exporter in Madrid for the details.</p>
+                        <p>The importer has to check the exact strain and species. Contact us as a livestock feed supplement exporter in Madrid for these details.</p>
                     </div>
                 </div>
             </div>
@@ -321,10 +321,10 @@
     },
     {
       "@type": "Question",
-      "name": "What must be done before a long walk?",
+      "name": "What should be checked before moving sheep a long way?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feet, vaccinations, papers and a check of teeth and condition. Leave weak ones at home or drive them."
+        "text": "Check feet, vaccinations, papers, teeth and condition. Weak animals should stay behind unless a vet considers them fit."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Are tannins from oak dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In moderation usually not. Many green acorns or young leaves can poison cattle. A livestock feed supplement supplier in Madrid should mention that."
+        "text": "Moderate browsing is usually tolerated, but many green acorns or young leaves can poison cattle. A livestock feed supplement supplier in Madrid should mention this."
       }
     },
     {
       "@type": "Question",
-      "name": "Is your yeast authorised in the EU?",
+      "name": "Is the yeast permitted in the EU?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The importer has to check strain and species. Contact us as a livestock feed supplement exporter in Madrid for the details."
+        "text": "The importer has to check the exact strain and species. Contact us as a livestock feed supplement exporter in Madrid for these details."
       }
     }
   ]

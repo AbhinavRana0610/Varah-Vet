@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Ramallah | Varah Healthcare";
-  $description = "Mineral mixture from India for Ramallah sheep, goat and dairy farms, co-ops, feed mills, shops and importers from Varah Healthcare: calcium and zinc.";
+  $description = "Mineral mixture from India for Ramallah sheep, goat and dairy farms, co-ops, mills and importers. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Ramallah,Mineral Mixture supplier in Ramallah,Mineral Mixture exporter in Ramallah,Third party manufacturing of mineral mixture in Ramallah,Private label mineral mixture in Ramallah";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Ramallah</h1>
-                    <p class="vpro-product-subtitle">Into the Grape Juice Goes a Handful of White Earth, It Foams, and Afterwards the Sourness Has Gone</p>
+                    <p class="vpro-product-subtitle">Balanced Minerals for Straw, Stubble and Barley Rations in Limestone Hills</p>
 
                     <div class="vpro-product-features">
-                        <p>You tread the grapes, let the juice run, and it pulls your mouth together. Then the aunt comes with a bucket of pale soil from a certain slope, no other. Stir. Hiss. It foams up like something alive. Overnight it sinks to the bottom, and takes the acid with it. On top there's clear juice, that's boiled down till it runs like honey. For sheep, goat and dairy farms, co-ops, feed mills, shops and importers that need a mineral mixture manufacturer in Ramallah, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Limestone soils do not guarantee a balanced diet. Dry stubble and straw are low in phosphorus and zinc, while barley and bran bring phosphorus but very little calcium. For sheep, goat and dairy farms, co-ops, feed mills, shops and importers that need a mineral mixture manufacturer in Ramallah, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For sheep if copper is checked, goats, cattle and calves</li>
                             <li><i class="fas fa-check"></i> For straw, barley, bran, stubble, browse and silage</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> The right earth, by the handful</li>
+                            <li><i class="fas fa-check"></i> Quantity set by species, weight and ration</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Foaming Tub</h2>
-                    <p class="vpro-science-desc">From which slope?</p>
+                    <h2 class="vpro-science-title">Mineral Profile of Common Local Feeds</h2>
+                    <p class="vpro-science-desc">The gap changes with the feed in the trough.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The White Earth</h3>
-                                <p>Calcium. It balances the grain.</p>
+                                <h3>Barley and Bran</h3>
+                                <p>High in phosphorus compared with calcium, so limestone may be needed.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Right Slope</h3>
-                                <p>Quality. Not every earth will do.</p>
+                                <h3>Straw and Stubble</h3>
+                                <p>Low in phosphorus, zinc and vitamins after the dry season begins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Handful</h3>
-                                <p>A dose. Too much makes it flat.</p>
+                                <h3>Spring Browse and Pasture</h3>
+                                <p>Richer in calcium and vitamins, but available only for a short time.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Taste,<br>Stir, Settle</h2>
+      <h2>Check, Weigh<br>and Mix Daily</h2>
       <p>
-        Overnight.
+        Steady small amounts give the best control.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Taste</h3>
+        <h3>Step 1: Check</h3>
         <p>
-          Find out what is out of balance.
+          List all feeds, premixes and salt already offered.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Stir</h3>
+        <h3>Step 2: Weigh</h3>
         <p>
-          Mix in the measured amount.
+          Measure the daily amount once and mark the scoop.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Settle</h3>
+        <h3>Step 3: Mix</h3>
         <p>
-          Give it time to take effect.
+          Blend it with slightly damp bran so that every animal eats some.
         </p>
       </div>
     </div>
@@ -204,15 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Has Been Pulling Your Mouth Together?</h2>
-                <p>Barley and bran are sour in their own way: a lot of phosphorus, hardly any calcium. A mineral mixture manufacturer in Ramallah's market sees flocks that live on it for nine months of the year. Lambs with bent legs, rams that can't pass water, ewes that lie down at lambing. That's where white earth's needed, calcium above all, and on the vet's advice.</p>
-                <p>The hills themselves are limestone, and what grows on them for a few weeks has calcium. In the stubble there's nearly nothing. Zinc's short on lime soils, that shows in the skin, wool and hooves.</p>
-                <p>In ours there's 25.5% calcium, 12.75% phosphorus, 9000 mg zinc per kilogram, vitamins, lactobacillus. As a general guide it's 20 to 25 grams a day for sheep, goats and calves, 40 to 50 for adult cattle. For fattening rams on lots of barley have it checked first, for they've got phosphorus enough, and perhaps they only need lime and salt. We'd say so.</p>
-                <p>Copper: sheep store it and die of it. Read our figure, and add up the feed.</p>
-                <p>Mix it in the bran, in the shade, daily.</p>
-                <p>Approval, culture and entry are the importer's. Not for hens or donkeys.</p>
-                <p>Stir. In the paddling pool there are nine bunches of grapes and the uncle, barefoot, purple to the knees. The girl gives him a glass. He drinks, one eye shuts by itself. Earth! The nephew's bringing some, black, from the flower bed, with a worm in it. No! Pale, from up there by the almond tree. Why? Because that's lime, says the vet, and the other one's just dirt, and in one from the garage there'd be copper pipe as well. He's off, comes back with a bucket. All of it in? A handful. PFFFSCH. It foams over the edge, the uncle's standing in a cloud up to his tummy, and calls for help and it tickles. That's how it is with twenty grams for a ewe, says the grandmother, you don't see it foam, but that's what happens. They leave it overnight. The next morning it's as clear as tea. He tries, with his eye shut to be on the safe side. It opens. Oh! And for the ram? A different bucket, he's got enough of the one and none of the other, we'll ask first. The earth comes from a few places people know by heart. A geologist had some analysed: ninety per cent lime, fine as flour. He asked the aunt how her grandmother could've known that. She hadn't, said the aunt. She'd licked a lot of hills.</p>
-                <p>Barley: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Pale lids: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A mineral mixture's a handful from the right slope. Which eye's shut?</p>
+                <h2>Setting the Right Mineral Balance for Each Group</h2>
+                <p>A flock may live on straw, barley and bran for much of the year. A mineral mixture manufacturer in Ramallah's market should calculate what these feeds already provide before suggesting an amount. A breeding ewe on straw has one kind of shortage. A ram receiving a large barley ration has another, and the same product may not suit both.</p>
+                <p>The listed analysis is 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, with vitamins and lactobacillus. As a general guide, adult cattle receive 40 to 50 grams a day. Calves, sheep and goats receive 20 to 25 grams. Adjust these figures if a compound feed or premix is already used.</p>
+                <p>Rams and wethers on heavy grain feeding are at risk of urinary stones. Because grain is already rich in phosphorus, they may need limestone and salt rather than more phosphorus. Have the complete ration calculated before giving them this mixture. Plenty of clean water is part of the same prevention.</p>
+                <p>Zinc shortage can appear on calcareous soils and on dry forage. Rough skin, poor wool or weak hooves are possible signs, but mites, wet ground and other shortages look similar. Ask for a veterinary examination or feed analysis when many animals are affected. Guessing can delay the correct treatment.</p>
+                <p>Sheep store copper in the liver and can die after a long period of excess. Compare the batch composition with all other feeds before use, including olive cake and any concentrate made for cattle. Cows close to calving also need separate advice, because calcium-rich mineral is often unsuitable in the last weeks.</p>
+                <p>Loose powder placed in a windy yard is easily lost. Mix a weighed amount into damp bran under a roof and give all animals enough trough space. Do not leave mixture where hens can reach it. It is formulated for ruminants, and poultry need a different balance.</p>
+                <p>Rumen products are described under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, recovery items under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milking cows under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Mineral mixture gives steady value when it is fed every day in a known amount and reviewed whenever the ration changes.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For barley, bran and straw diets</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -230,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Ramallah</h2>
-                <p>How much barley, how much bran, ewes or rams? A mineral mixture supplier in Ramallah has a taste first. Weight, head, signs.</p>
-                <p>Co-ops can hand it out by the five-kilo bag, with the label on. Mineral mixture for mills goes in twenties, straight into the sheep feed.</p>
-                <p>Dry, and out of the reach of hens.</p>
-                <p>In other tubs:</p>
+                <p>Write down the daily amounts of barley, bran, straw and concentrate for each group. A mineral mixture supplier in Ramallah can use this list to see whether calcium or phosphorus is the real need.</p>
+                <p>Co-ops usually prefer packs that members can carry home, while mills need 20 kg bags. Mineral mixture for both can carry the same formula with different feeding directions.</p>
+                <p>Protect opened packs from moisture and stir only with a dry scoop.</p>
+                <p>Related products for ruminants:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and cattle.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
@@ -242,7 +241,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Co-ops may stir <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mixture of their own</a>.</p>
+                <p>Co-ops may ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral adapted to their members</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Ramallah</h2>
-                <p>Composition, copper, culture, approval, transport, Arabic text: importer. If you need a mineral mixture exporter in Ramallah, it's an item that keeps well, so order for half a year.</p>
-                <p>Clear as tea: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Pfffsch? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Dry minerals generally store well, so they can form the reserve in an uncertain supply chain. If you need a mineral mixture exporter in Ramallah, ask the importer to review composition, copper, live culture and the Arabic label.</p>
+                <p>The remaining steps are listed under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>For a quantity estimate, <a href="../contact-us.php" title="Contact Us">send your animal numbers</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do my lambs have bent legs?</span>
+                        <span>Why might lambs develop bent legs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Perhaps too little calcium or vitamin D with much grain. A vet should look at ration and lambs.</p>
+                        <p>Too little calcium, phosphorus or vitamin D is possible, but injuries and other causes exist. A vet should examine lambs and ration.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do rams on barley need your mixture?</span>
+                        <span>Should fattening rams receive this mixture?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Not automatically. A mineral mixture supplier in Ramallah should check phosphorus first, because of bladder stones.</p>
+                        <p>Not automatically. A mineral mixture supplier in Ramallah should first check phosphorus in the grain, because of the risk of urinary stones.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I use lime from the hills instead?</span>
+                        <span>Can crushed local stone replace a mineral product?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Clean feed-grade limestone gives calcium only, no zinc or phosphorus. Do not use unknown soil.</p>
+                        <p>No. Unknown stone may be impure. Even feed-grade limestone supplies calcium only, without useful zinc or phosphorus.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much for sixty ewes for six months?</span>
+                        <span>How much do sixty ewes need for six months?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>About 240 kilos by the general guide. Contact us as a mineral mixture exporter in Ramallah for packs.</p>
+                        <p>About 215 to 270 kg at 20 to 25 g a day. Contact us as a mineral mixture exporter in Ramallah for pack options.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do my lambs have bent legs?",
+      "name": "Why might lambs develop bent legs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Perhaps too little calcium or vitamin D with much grain. A vet should look at ration and lambs."
+        "text": "Too little calcium, phosphorus or vitamin D is possible, but injuries and other causes exist. A vet should examine lambs and ration."
       }
     },
     {
       "@type": "Question",
-      "name": "Do rams on barley need your mixture?",
+      "name": "Should fattening rams receive this mixture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not automatically. A mineral mixture supplier in Ramallah should check phosphorus first, because of bladder stones."
+        "text": "Not automatically. A mineral mixture supplier in Ramallah should first check phosphorus in the grain, because of the risk of urinary stones."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use lime from the hills instead?",
+      "name": "Can crushed local stone replace a mineral product?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Clean feed-grade limestone gives calcium only, no zinc or phosphorus. Do not use unknown soil."
+        "text": "No. Unknown stone may be impure. Even feed-grade limestone supplies calcium only, without useful zinc or phosphorus."
       }
     },
     {
       "@type": "Question",
-      "name": "How much for sixty ewes for six months?",
+      "name": "How much do sixty ewes need for six months?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "About 240 kilos by the general guide. Contact us as a mineral mixture exporter in Ramallah for packs."
+        "text": "About 215 to 270 kg at 20 to 25 g a day. Contact us as a mineral mixture exporter in Ramallah for pack options."
       }
     }
   ]

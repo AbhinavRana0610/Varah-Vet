@@ -1,5 +1,5 @@
 <?php $page_title = "Calcium Liquid Supplier in Rabat | Varah Healthcare";
-  $description = "Calcium liquid from India for Rabat dairies, vets, egg farms, wholesalers and importers from Varah Healthcare: Calcium Gold and Calcium Xtrapower.";
+  $description = "Calcium liquid from India for Rabat importers, dairies, vets and egg farms. Varah Healthcare offers Calcium Gold and Calcium Xtrapower with vitamin D3.";
   $keyword = "Calcium Liquid manufacturer in Rabat,Calcium Liquid supplier in Rabat,Calcium Liquid exporter in Rabat,Third party manufacturing of calcium liquid in Rabat,Private label calcium liquid in Rabat";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Rabat</h1>
-                    <p class="vpro-product-subtitle">They Rub the Wet Lime Plaster With a River Pebble for Days, Then With Olive Soap, and After That It Holds Water</p>
+                    <p class="vpro-product-subtitle">Oral Calcium for At-Risk Cows and Labelled Use in Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Lime from the kilns behind the town, with sand in it, and ash. On to the wall, smooth. When it's beginning to set the man takes a flat stone, as big as an egg, and polishes in small circles, till his arm's gone numb. Then black soap. The two of them join up, lime and oil, and something comes about that's like skin. Baths are lined with it, basins, cisterns. For dairies, vets, egg farms, wholesalers and importers that need a calcium liquid manufacturer in Rabat, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Berseem and lucerne are valued on Moroccan dairy farms, but they can complicate feeding in the last weeks of pregnancy. A sound dry cow plan is the first protection against milk fever. For dairies, vets, egg farms, co-operatives and importers that need a calcium liquid manufacturer in Rabat, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> Lime alone lets the water through</li>
+                            <li><i class="fas fa-check"></i> Dry cow ration reviewed before the first bottle</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In Front of the Damp Wall</h2>
-                    <p class="vpro-science-desc">Small circles.</p>
+                    <h2 class="vpro-science-title">Before Using an Oral Calcium Product</h2>
+                    <p class="vpro-science-desc">All three points should be clear.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Lime</h3>
-                                <p>Calcium. Porous on its own.</p>
+                                <h3>Risk Group</h3>
+                                <p>The vet considers age, milk yield and previous cases.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Pebble</h3>
-                                <p>Sun, D3, movement, daily habit.</p>
+                                <h3>Safe Swallowing</h3>
+                                <p>She must stand, look alert and control her head.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Soap</h3>
-                                <p>The dose that seals one weak day.</p>
+                                <h3>Dry Cow Forage</h3>
+                                <p>Forage high in potassium may explain repeated trouble.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Spread,<br>Polish, Seal</h2>
+      <h2>Adjust, Watch<br>and Assist</h2>
       <p>
-        Till the arm is numb.
+        Act in stages around the birth.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Spread</h3>
+        <h3>Step 1: Adjust</h3>
         <p>
-          Base diet, laid on evenly.
+          Plan forage and minerals during the close-up period.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Polish</h3>
+        <h3>Step 2: Watch</h3>
         <p>
-          Care for it over many weeks.
+          Observe the cow closely during labour and the next two days.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Seal</h3>
+        <h3>Step 3: Assist</h3>
         <p>
-          Protect the critical hours.
+          Use the label dose or call the vet, depending on her condition.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Does It Hold Water Yet?</h2>
-                <p>If you soap a wall that's crumbling you've got wet crumbs. A calcium liquid manufacturer in Rabat's market looks at the dry cows first: berseem and lucerne, that's a lot of potassium and calcium, straight before calving, and then she can't get at her own store. So straw, silage, bran, magnesium, by the vet's plan.</p>
-                <p>After that there are cows with a thin place: from the third calving on, with a lot of milk, or down last year. They can be given a dose by mouth, at calving and again later as on the label, provided they're standing and swallowing. If she's lying there with cold ears it's the vet's infusion.</p>
-                <p>Hens along the coast lay in damp heat. Coarse limestone in the afternoon, fresh feed, cool water, wind. For a few poor days a liquid, if hens are on the label.</p>
-                <p>Ewes at lambing can lack calcium too, but this isn't labelled for them, so ask the vet.</p>
-                <p>Calcium Gold's got 6000 mg in 100 ml, Calcium Xtrapower 3000 mg, both along with D3, B12, phosphorus, Shatavari, Jivanti. Authorisation, herbs, species: that's for the importer to clear.</p>
-                <p>Polish it. The garden wall's got a patch of grey porridge on it, and the uncle's to rub it with an egg-shaped stone. Three circles. Done! The nephew sprays water on it, that's the calving. It runs in, it comes out at the back. Hm. Another go. Small circles, says the grandmother, smaller. That's straw instead of lucerne. That's magnesium. That's an hour outside each day. After two hours the uncle's got a shoulder like stone, and the wall looks like the inside of a shell. Water: it's rolling off, in pearls. Only down there on the left it's going in, a patch as big as a hand. What's that? Number 31, fourth calving, says the girl. The vet gets a small piece of black soap out of her bag. There, just there. Once, and twelve hours later once again. The uncle would like to soap the entire wall, now that he's got the hang of it. It'd get so slippery, says the vet, that your good cows would slide off. Spray! It pearls. All over. He strokes it, quite gently, with the back of his hand. The old masters say you can hear when it's done. The stone sings. Young people come from all over the world to learn it in two weeks. In the second week, when their arms are so tired that they can't press any more, it starts to turn out well.</p>
-                <p>The plaster's at <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, for hens at <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's the piece of soap. Is it pearling?</p>
+                <h2>Milk Fever Prevention With Berseem and Lucerne Rations</h2>
+                <p>Many calving problems start in the feed trough several weeks earlier. A calcium liquid manufacturer in Rabat's market should ask how much berseem or lucerne dry cows receive. These forages can supply generous potassium and calcium. Both may make it harder for the body to release its own calcium when milk begins, although forage analysis should confirm the actual levels. Ask the milk collector or vet whether other farms on the same forage see similar cases.</p>
+                <p>For the last three weeks, a vet or nutritionist may reduce those forages and use suitable hay, silage or straw with controlled concentrate and magnesium. The usual high-calcium mineral can be unsuitable during this stage. Pregnant cows still need enough energy and protein, so removing one forage without balancing the rest is not a complete answer.</p>
+                <p>The vet can identify cows from the third calving onwards, high producers and animals with a previous case. After birth, offer oral support only when the animal stands and swallows normally. Hold the head level, place the liquid in the side of the mouth and pour slowly. Another dose depends on the label and her condition.</p>
+                <p>Cold ears, weakness and a wobbling walk are warnings. If the cow lies down, becomes dull or cannot swallow, keep liquid away from her mouth and call the vet at once. Fluid in the lungs can be fatal. Support her on the breastbone, provide shade or shelter and keep people calm around her.</p>
+                <p>This product is intended for the species on its approved label. Ewes may also suffer low calcium near lambing, but they should not receive a cattle dose by guesswork. The same applies to goats. Similar signs can have another cause, so a vet needs to decide on treatment and the correct preparation.</p>
+                <p>For 100 ml, Calcium Gold lists 6000 mg calcium and Calcium Xtrapower lists 3000 mg. The formulas also include D3, B12, phosphorus, Shatavari and Jivanti. In layers, inspect coarse limestone, water, heat and bird health before considering a short course. The importer checks species, herbs, wording and any halal evidence that is needed.</p>
+                <p>Feeding before calving links with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> and <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, and eggshell advice continues under <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid should remain a targeted measure within a wider plan, not a routine drink for every cow.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -229,10 +229,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Rabat</h2>
-                <p>What's in the dry cows' trough, who was down? A calcium liquid supplier in Rabat sprays water on there first. For hens, weeks, grit, noon temperature.</p>
-                <p>Co-op pharmacies take half-litre bottles by the case. Calcium liquid in twenty litres is for egg farms with a clean dosing pump.</p>
-                <p>In the cool, away from the wall that gets the sun.</p>
-                <p>On the same wall:</p>
+                <p>Give the vet and calcium liquid supplier in Rabat a list of expected calvings, previous cases and close-up feeds. The likely need can then be judged more accurately.</p>
+                <p>Co-operatives may prefer small bottles for individual farms. Calcium liquid in larger containers needs clean measuring equipment and faster use after opening.</p>
+                <p>Keep it out of vehicles parked in the sun.</p>
+                <p>Compare these feeding products:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -241,7 +241,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Wholesalers can polish <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Dairy groups can ask about <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">bottles with their label</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Rabat</h2>
-                <p>Both plants by their botanical names, class, species, bilingual directions: these go to the office through the importer. If you need a calcium liquid exporter in Rabat, let that run over the winter.</p>
-                <p>Smoothly on to <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Is it singing? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer reviews the complete formula, target species and permitted use. If you need a calcium liquid exporter in Rabat, ask about cap quality, carton protection and shelf life at the same time.</p>
+                <p>General shipping steps are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>How are your dry cows fed? <a href="../contact-us.php" title="Contact Us">Send the ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,41 +270,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is lucerne bad before calving?</span>
+                        <span>Is lucerne suitable just before calving?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>For the last three weeks mostly yes. Your vet or adviser plans what to give instead.</p>
+                        <p>Large amounts are often unsuitable because of calcium and potassium. Your vet or nutritionist should plan the final weeks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can ewes have Calcium Gold?</span>
+                        <span>Can ewes receive Calcium Gold?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>It is not labelled for them. A calcium liquid supplier in Rabat should send you to a vet.</p>
+                        <p>Only if the approved label names them. A calcium liquid supplier in Rabat should refer a weak ewe to a vet.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I give it safely?</span>
+                        <span>How should the liquid be given?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Head level, slowly, into the cheek, only if she swallows. Have someone show you.</p>
+                        <p>Use it only in a cow that swallows normally. Keep the head level, pour slowly and stop if she coughs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is there a carton with twelve bottles?</span>
+                        <span>Can bottles be packed in cartons?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>That can be arranged. Contact us as a calcium liquid exporter in Rabat for packing data.</p>
+                        <p>Yes, the carton can be agreed with the order. Contact us as a calcium liquid exporter in Rabat for packing data.</p>
                     </div>
                 </div>
             </div>
@@ -319,34 +319,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is lucerne bad before calving?",
+      "name": "Is lucerne suitable just before calving?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For the last three weeks mostly yes. Your vet or adviser plans what to give instead."
+        "text": "Large amounts are often unsuitable because of calcium and potassium. Your vet or nutritionist should plan the final weeks."
       }
     },
     {
       "@type": "Question",
-      "name": "Can ewes have Calcium Gold?",
+      "name": "Can ewes receive Calcium Gold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is not labelled for them. A calcium liquid supplier in Rabat should send you to a vet."
+        "text": "Only if the approved label names them. A calcium liquid supplier in Rabat should refer a weak ewe to a vet."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I give it safely?",
+      "name": "How should the liquid be given?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Head level, slowly, into the cheek, only if she swallows. Have someone show you."
+        "text": "Use it only in a cow that swallows normally. Keep the head level, pour slowly and stop if she coughs."
       }
     },
     {
       "@type": "Question",
-      "name": "Is there a carton with twelve bottles?",
+      "name": "Can bottles be packed in cartons?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That can be arranged. Contact us as a calcium liquid exporter in Rabat for packing data."
+        "text": "Yes, the carton can be agreed with the order. Contact us as a calcium liquid exporter in Rabat for packing data."
       }
     }
   ]

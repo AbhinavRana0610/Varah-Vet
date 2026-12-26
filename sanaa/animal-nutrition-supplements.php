@@ -1,5 +1,5 @@
 <?php $page_title = "Animal Nutrition Supplements Supplier in Sana'a | Varah";
-  $description = "Animal nutrition supplements from India for Sana'a vets, wholesalers, veterinary shops and importers from Varah Healthcare: iron, liver, vitamins.";
+  $description = "Animal nutrition supplements from India for Sana'a vets, wholesalers, veterinary shops and importers. Varah Healthcare offers iron, liver and vitamins.";
   $keyword = "Animal Nutrition Supplements manufacturer in Sana'a,Animal Nutrition Supplements supplier in Sana'a,Animal Nutrition Supplements exporter in Sana'a,Third party manufacturing of animal nutrition supplements in Sana'a,Private label animal nutrition supplements in Sana'a";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Animal Nutrition Supplements Manufacturer in Sana'a</h1>
-                    <p class="vpro-product-subtitle">On an Island Far Out in the Sea Stand Trees Like Umbrellas Blown Inside Out, and if You Scratch Them They Bleed Red</p>
+                    <p class="vpro-product-subtitle">Iron, Vitamin, Liver and Energy Support After Diagnosis and Treatment</p>
 
                     <div class="vpro-product-features">
-                        <p>Up on the plateau, in the mist. Every branch divides in two, and again, till there's a roof up there, green, thick, that combs water out of the cloud. The people cut a notch no longer than a finger. A drop comes out, dark red, it hardens in the sun. They put it on cuts, on gums, on burns, and dye with it. One notch per tree. Then they leave it alone for years. For vets, wholesalers, veterinary shops and importers that need an animal nutrition supplements manufacturer in Sana'a, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
+                        <p>Where veterinary help may be a long journey away, it is tempting to give the same tonic for every illness. This wastes money and delays proper care. For vets, wholesalers, veterinary shops and importers that need an animal nutrition supplements manufacturer in Sana'a, VARAH HEALTHCARE offers iron, liver, vitamin, energy and immunity support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For vets, trained field workers, wholesalers and shops</li>
                             <li><i class="fas fa-check"></i> For sheep, goats, cattle and poultry by label</li>
                             <li><i class="fas fa-check"></i> After worms, lean months, lambing, transport or illness</li>
-                            <li><i class="fas fa-check"></i> One notch, one drop</li>
+                            <li><i class="fas fa-check"></i> Each product matched to one nutritional purpose</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Mist, Under the Roof</h2>
-                    <p class="vpro-science-desc">Do not cut deeper.</p>
+                    <h2 class="vpro-science-title">A Basic Check Before Any Product</h2>
+                    <p class="vpro-science-desc">Write the answers down before calling for advice.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Notch</h3>
-                                <p>The problem. Look at it properly.</p>
+                                <h3>Eyelids</h3>
+                                <p>Pale membranes suggest anaemia, often linked with worms or liver fluke.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Red Drop</h3>
-                                <p>A small help, for one place.</p>
+                                <h3>Breathing and Mouth</h3>
+                                <p>Cough, discharge and mouth sores in several goats may signal a serious disease.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Roof</h3>
-                                <p>Shade, water, fodder. That heals.</p>
+                                <h3>Appetite and Movement</h3>
+                                <p>Record when the animal last ate, stood, chewed and passed dung.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Dab, Leave</h2>
+      <h2>Reach the Right<br>Decision by Phone</h2>
       <p>
-        For years.
+        Clear facts save time over long distances.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Describe</h3>
         <p>
-          Find out what is wrong, with a vet.
+          Give species, age, number sick, number dead and first day of illness.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Dab</h3>
+        <h3>Step 2: Follow Advice</h3>
         <p>
-          Use a little of the right thing.
+          Separate animals and use medicine only as directed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Leave</h3>
+        <h3>Step 3: Recover</h3>
         <p>
-          Then give time, and stop.
+          Add nutritional support for the period stated on the label.
         </p>
       </div>
     </div>
@@ -198,14 +198,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Which Spot Is It?</h2>
-                <p>Red looks like medicine, that's why it gets put on everything. An animal nutrition supplements manufacturer in Sana'a's market gets asked for red iron syrup for a cough, for lameness, for not eating. It works on one thing only, on anaemia, and that's mostly got a cause that's sucking away inside.</p>
-                <p>So the eyelids: white means worms or fluke, treat by weight. Cough, runny nose, sores in the mouth in several goats at once: that may be plague, isolate, report, don't sell. Abortions: gloves, keep children away. Vaccines save more than all the bottles.</p>
-                <p>Few vets, long ways. Then have a trained field worker, a telephone, and a sheet with doses by weight. Not half a tablet for each.</p>
-                <p>Afterwards, for the label's days: iron if anaemia's certain, vitamins after months of dry fodder, energy for a weak ewe, liver on advice.</p>
-                <p>It's the buyer who has law, sanctions, bank and transport cleared first. If the item's a feed or a medicine, and what halal evidence is needed, the importer asks.</p>
-                <p>Dab. In the middle of the lawn there's an umbrella that's been blown inside out, under it lies the uncle with his foot in the air. He's got a splinter in his toe. Red! he groans. The nephew's got a bottle of something red, and he dabs: on the forehead. On the knee. On the belly, that'll be good for it too. The uncle looks like a strawberry. And the toe? asks the girl. Oh. They'd not looked down there. The vet's got tweezers, a lamp, nobody speaks. Out. That was it, no red needed for that. Then, where it was, one drop. One. The bottle's shut again. Up! says the uncle, everything's better! Lie down, says the grandmother, and she turns the umbrella so the shade falls on him, and puts down water, and a bowl. For six days he gets something in it, a spoon, by the line, because he'd lost blood from those worms in autumn. He finds that the best thing about it's the shade. The trees get to be several hundred years old, and goats eat every seedling. So people have started building little stone walls, as high as a knee, round each young one. A boy's got nineteen of them to look after. They grow by a finger's breadth in a year. He won't ever sit under them. He's told them that, he says, and they'd taken it well.</p>
-                <p>So there's less bleeding: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements are for the one spot. Forehead or toe?</p>
+                <h2>Nutritional Support Where Veterinary Services Are Distant</h2>
+                <p>Iron syrup is sometimes requested for coughing, lameness or loss of appetite. An animal nutrition supplements manufacturer in Sana'a's market should correct that idea. Iron has a purpose when anaemia has been confirmed. The cause may be stomach worms, liver fluke, ticks or bleeding, and each of these requires its own treatment. Without that treatment the animal will become pale again.</p>
+                <p>Several goats with fever, runny eyes, diarrhoea and sores in the mouth may have peste des petits ruminants. Keep them apart from the flock, stop all sales and movement, and inform a veterinarian or animal health worker. Selling the sick animals spreads the disease to other villages. A supplement has no place at this stage.</p>
+                <p>Wormers must be given by body weight. A simple weigh band or a scale at a cooperative can prevent underdosing. Dividing one tablet between several adult animals is a common way to create resistance. Ask for a written table that shows the correct dose for small highland goats as well as for heavier sheep and cattle.</p>
+                <p>Months of dry fodder can reduce vitamin A supply. Ewes and goats carrying twins may also lack energy in the final weeks. Better leaves, a little grain introduced slowly and suitable minerals are the first measures. A vitamin or energy item can be added for a short period when the label and adviser agree.</p>
+                <p>Abortions should be handled as a possible human health risk. Wear gloves, keep pregnant women and children away and follow advice for disposing of the material. Do not drink raw milk from the group. Never place aborted material near a well, a feed store or other animals.</p>
+                <p>Shops can prepare a notice with emergency signs and the phone number of the nearest animal health worker. Staff should ask questions before selling a bottle. Good records and vaccination prevent more losses than a shelf full of tonics that look alike.</p>
+                <p>Keep a small notebook for the flock. Write the date, animal, signs, medicine, supplement and result on one line. If the same illness returns after the next rains, this record will help the animal health worker to find a pattern and plan prevention.</p>
+                <p>Prevention continues with <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Animal nutrition supplements then have a smaller but useful task, which is helping treated animals regain strength while the family improves their feed.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Focused products for recovery stages</li>
                     <li><i class="fas fa-check-circle"></i> Oral use with clear directions</li>
@@ -223,10 +224,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Supplier in Sana'a</h2>
-                <p>What do the eyelids look like, how many are ill, since when? An animal nutrition supplements supplier in Sana'a won't dab anything before that. Species, weight.</p>
-                <p>Shops need goods that keep long without cooling. Animal nutrition supplements in light plastic with clear lines are the right thing.</p>
-                <p>In the shade, like the uncle.</p>
-                <p>Under the same roof:</p>
+                <p>State the diagnosis, species and approximate weight in your enquiry. An animal nutrition supplements supplier in Sana'a can then compare only those products that fit the case.</p>
+                <p>Wholesalers should prefer items with a clear purpose and long remaining life. Animal nutrition supplements that are poorly understood tend to stay on the shelf until they expire.</p>
+                <p>Protect bottles from direct sun, frost and broken seals.</p>
+                <p>Products for prevention and recovery:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant balance.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen, bloat and stress.</span></a>
@@ -235,7 +236,7 @@
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves or poultry, by label.</span></a>
                 </div>
-                <p>Wholesalers might have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a drop of their own</a>.</p>
+                <p>Veterinary wholesalers can develop <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">clearly labelled packs</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +247,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Animal Nutrition Supplements Exporter in Sana'a</h2>
-                <p>First of all the legal, bank, insurance and transport checks of the buyer, then ours. Only then class, approval, Arabic text. If you need an animal nutrition supplements exporter in Sana'a, take two items with a long life.</p>
-                <p>Across the plateau: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
-                <p>Which spot? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Oral tonics may be classed as feed in one place and as medicine in another. If your firm needs an animal nutrition supplements exporter in Sana'a, have the importer obtain a written classification for every item.</p>
+                <p>Document planning is covered on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For a list of ingredients, <a href="../contact-us.php" title="Contact Us">tell us which purpose you need</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +265,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Several goats have sores in the mouth and runny eyes. What now?</span>
+                        <span>What if several goats have mouth sores and runny eyes?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Separate them, call a vet or field worker, don't sell or move any. It may be plague.</p>
+                        <p>Separate them, stop movement and call a vet or animal health worker. Peste des petits ruminants is possible.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I dose without scales?</span>
+                        <span>How can I estimate weight without a scale?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Use a weigh band or compare with a known weight, and round up for wormers as the vet advises.</p>
+                        <p>Use a weigh band made for that species. Ask your vet how to dose safely when the result is uncertain.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Does iron help against coughing?</span>
+                        <span>Does iron help a coughing goat?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. An animal nutrition supplements supplier in Sana'a should ask about the lungs, not sell syrup.</p>
+                        <p>Iron does not treat a cough. An animal nutrition supplements supplier in Sana'a should advise an examination first.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which items keep best?</span>
+                        <span>Which products keep longest?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Ask for the date on each. Contact us as an animal nutrition supplements exporter in Sana'a after your own checks.</p>
+                        <p>Check the expiry date of each batch. Contact us as an animal nutrition supplements exporter in Sana'a for current shelf-life details.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +314,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Several goats have sores in the mouth and runny eyes. What now?",
+      "name": "What if several goats have mouth sores and runny eyes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Separate them, call a vet or field worker, don't sell or move any. It may be plague."
+        "text": "Separate them, stop movement and call a vet or animal health worker. Peste des petits ruminants is possible."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I dose without scales?",
+      "name": "How can I estimate weight without a scale?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use a weigh band or compare with a known weight, and round up for wormers as the vet advises."
+        "text": "Use a weigh band made for that species. Ask your vet how to dose safely when the result is uncertain."
       }
     },
     {
       "@type": "Question",
-      "name": "Does iron help against coughing?",
+      "name": "Does iron help a coughing goat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. An animal nutrition supplements supplier in Sana'a should ask about the lungs, not sell syrup."
+        "text": "Iron does not treat a cough. An animal nutrition supplements supplier in Sana'a should advise an examination first."
       }
     },
     {
       "@type": "Question",
-      "name": "Which items keep best?",
+      "name": "Which products keep longest?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ask for the date on each. Contact us as an animal nutrition supplements exporter in Sana'a after your own checks."
+        "text": "Check the expiry date of each batch. Contact us as an animal nutrition supplements exporter in Sana'a for current shelf-life details."
       }
     }
   ]

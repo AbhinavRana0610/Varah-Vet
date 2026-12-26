@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Tunis | Varah";
-  $description = "Livestock feed supplement range from India for Tunis sheep, goat, beef and dairy farms, feed mills, vets and importers from Varah Healthcare: rumen.";
+  $description = "Livestock feed supplement range from India for Tunis sheep, goat, beef and dairy farms from Varah Healthcare: rumen, bloat, iron and stress support.";
   $keyword = "Livestock Feed Supplements manufacturer in Tunis,Livestock Feed Supplements supplier in Tunis,Livestock Feed Supplements exporter in Tunis,Third party manufacturing of livestock feed supplements in Tunis,Private label livestock feed supplements in Tunis";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Tunis</h1>
-                    <p class="vpro-product-subtitle">On the Flat Islands They Catch Octopus With an Ordinary Clay Jar, No Hook, No Bait, It's Just Lying on the Sea Bed, and He Thinks: What a Nice Flat, and Moves In</p>
+                    <p class="vpro-product-subtitle">Rumen Support for Stubble, Olive By-Products, Prickly Pear and Barley</p>
 
                     <div class="vpro-product-features">
-                        <p>Forty jars on one rope, in shallow water. The fisherman comes back after three days. He doesn't chase, he doesn't tug. An octopus is clever and suspicious, he can open screw tops. But a quiet dark hole that belongs to nobody he feels with one arm, then with two. On the third night he's brought his stones along, for the door. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Tunis, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Sheep and goats in Tunisia make use of many feeds that would otherwise be wasted. Olive leaves, cake, prickly pear and cereal stubble can all help, provided that each one is prepared and introduced correctly. For sheep, goat, beef and dairy farms, feed mills, vets and importers that need a livestock feed supplement manufacturer in Tunis, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For flocks in the olive belt, goats, beef, dairies, lambs and calves</li>
                             <li><i class="fas fa-check"></i> For stubble, straw, olive leaves and cake, prickly pear, barley and pasture</li>
                             <li><i class="fas fa-check"></i> For feed changes, fattening, drought, transport and lambing</li>
-                            <li><i class="fas fa-check"></i> Put the jar down and wait</li>
+                            <li><i class="fas fa-check"></i> Used with a feed change plan of two to three weeks</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Up to Your Knees in the Shallow Sea</h2>
-                    <p class="vpro-science-desc">One arm's in.</p>
+                    <h2 class="vpro-science-title">Local Feeds and Their Limits</h2>
+                    <p class="vpro-science-desc">Low-cost feed still needs balance.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Jar</h3>
-                                <p>New feed. Put it there, don't force it.</p>
+                                <h3>Olive Cake</h3>
+                                <p>Fibre and fat, but little digestible protein. Use a limited share.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The First Arm</h3>
-                                <p>A mouthful on day one. That's plenty.</p>
+                                <h3>Prickly Pear</h3>
+                                <p>Mostly water. Remove thorns and always provide dry roughage.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Third Night</h3>
-                                <p>By then the rumen's furnished for it.</p>
+                                <h3>Fallen Grain</h3>
+                                <p>Hungry sheep can eat too much starch on fresh stubble.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Place,<br>Wait, Return</h2>
+      <h2>Give Microbes Time<br>to Adjust</h2>
       <p>
-        Three days.
+        New feed should enter in small portions.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Place</h3>
+        <h3>Step 1: Start</h3>
         <p>
-          Offer a little beside what they know.
+          Replace only a small part of the familiar ration.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Wait</h3>
+        <h3>Step 2: Increase</h3>
         <p>
-          Let gut bacteria settle in on their own.
+          Raise the share every few days if dung and appetite stay normal.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Return</h3>
+        <h3>Step 3: Settle</h3>
         <p>
-          Come back, look, and only then add more.
+          Keep the final ration steady before weaning, moving or selling.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Has One Arm Gone In Yet?</h2>
-                <p>A sheep can be forced to eat, its rumen can't. A livestock feed supplement manufacturer in Tunis's market lays the jar down: a handful of the new stuff beside the old, for three days, then two, for ten to fourteen days altogether. The bacteria move in by themselves, with stones for the door.</p>
-                <p>What moves here? Stubble after harvest: glean the ears first, or graze it in turns, full bellies beforehand. Olive cake: a filler, without mould, a small share, no feed by itself. Olive leaves: fresh, fine. Prickly pear: burn off the thorns, with straw, or they get diarrhoea. Barley for lambs: from a hundred grams upwards, over three weeks, straw, limestone, water.</p>
-                <p>Ahead of the feast many are fattened quickly. That's when most die of it. Start four weeks sooner.</p>
-                <p>While it's moving in yeast, enzymes, herbs may help, by the label. For mild bloat a 100 ml bottle, on advice. If she's gasping or lying down, a vet.</p>
-                <p>Bluetongue comes with midges in late summer: vaccines by plan. Copper with sheep. Horses, camels: no.</p>
-                <p>What a nice flat! On the lawn there's a jar as big as a barrel, that's the new trough. The ram, that's the nephew in a fur hat, is standing ten metres away. In you go! The uncle's pushing from behind. The ram plants his feet. The uncle pulls from the front. In the end the uncle's in the jar and the ram's on the roof. Leave him, says the grandmother. She puts the jar on the grass, quite casually, a handful of barley in it, she goes in and shuts the door. One hour. Two. A foot. The girl writes: day one, one foot, one mouthful. Day three: his head. The vet's put a pinch in it from today till the eleventh, that helps when you're furnishing. Day ten: he's got two stones there and he lets nobody in, not even the uncle. One old fisherman had pulled up a jar, there was one sitting in it and she wouldn't let go. He looked: eggs, right at the back, like grapes, and she was blowing water over them. He was poor, it was February. He lowered the jar again, very slowly, back to the same spot. He tied a red rag to the rope. In spring he wasn't the only one who'd tied one on.</p>
-                <p>In every jar a bit of <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. After ticks: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's in there till the eleventh. How many arms have gone in?</p>
+                <h2>Using Tunisian By-Products Without Upsetting the Rumen</h2>
+                <p>Rumen microbes adapt to a new feed over days, not hours. A livestock feed supplement manufacturer in Tunis's market should ask for the change plan before naming yeast, enzymes or herbs. Allow about two weeks for a mild change and about three weeks for a move to much grain. The supplement follows this timetable and does not shorten it.</p>
+                <p>After harvest, stubble can contain ears and spilled grain. Let sheep enter with full stomachs, limit the first visits and gather heavy grain patches if possible. Vaccination against clostridial disease should be up to date. A group that becomes dull, bloated or lame must leave the field and be examined.</p>
+                <p>Olive cake varies with the oil process and storage. Good material can take the place of part of the roughage, but a large share dilutes the diet. Mould, rancid smell and excess copper are possible concerns. Fresh olive leaves may be more palatable, though pesticide residues and dirt should be considered.</p>
+                <p>Prickly pear pads are valuable during dry periods because they contain water and energy. Singe or remove thorns, chop the pads and feed straw or hay with them. Without fibre, animals may develop loose dung. The pads also contain little protein, so they cannot carry lambs or milking ewes alone.</p>
+                <p>Barley fattening should begin well before the main feast. Start with roughly 100 grams per lamb and increase in small steps, with roughage always available. Suitable limestone and clean water help to reduce the risk of urinary stones. New arrivals need rest, hay and a health check before grain.</p>
+                <p>Bluetongue is spread by biting midges and often becomes a concern in late summer and autumn. Follow the veterinary vaccination plan. Mild bloat may be supported with the 100 ml product under advice, but laboured breathing needs emergency help. Check copper before any cattle feed product is offered to sheep.</p>
+                <p>Everyday minerals are explained under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, recovery items under <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> and milk production under <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement can support adaptation, while patience and roughage provide the real foundation.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for sheep, goats and cattle</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Tunis</h2>
-                <p>What are they eating now, what are they to eat in two weeks? A livestock feed supplement supplier in Tunis puts a jar down between the two. Weight, head.</p>
-                <p>Fatteners buy at the market and want to start in the evening. A livestock feed supplement should come with one line: today only straw and water.</p>
-                <p>Dry, yeast cool.</p>
-                <p>On the same rope:</p>
+                <p>Tell us which by-products are available, their share in the ration and the age of the animals. A livestock feed supplement supplier in Tunis can then check where support may fit.</p>
+                <p>Fattening farms usually plan by batches of lambs. A livestock feed supplement pack should show how many animals and days it covers, based on the dose printed on the label.</p>
+                <p>Keep fresh by-products apart from dry feed and use them quickly.</p>
+                <p>Support for ruminants through the year:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily sheep, goat and cattle minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For dairy cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Mills might lower <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a jar of their own</a>.</p>
+                <p>Mills may request <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a product for local by-products</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Tunis</h2>
-                <p>With yeast the authority sometimes asks for the strain, with enzymes the activity, with herbs the plant part. If you need a livestock feed supplement exporter in Tunis, we enclose all three with the first letter.</p>
-                <p>In shallow water: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Moved in? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Plant extracts, enzymes and cultures should be listed by exact name. Importers comparing a livestock feed supplement exporter in Tunis can use that list to check approval, storage and label claims.</p>
+                <p>Preparation is outlined under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>To review a ration change, <a href="../contact-us.php" title="Contact Us">send feeds and daily amounts</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -264,41 +264,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How do I feed prickly pear?</span>
+                        <span>How should prickly pear be prepared?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Thorns burnt off, chopped, always with straw or hay, a small amount to start with. It's mostly water.</p>
+                        <p>Remove or singe the thorns, chop the pads and give straw or hay. Begin with a small amount.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How much olive cake?</span>
+                        <span>How much olive cake may be fed?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only a small part of the ration, dry and without mould. It fills, it doesn't fatten.</p>
+                        <p>Use a limited share and have the ration calculated. Quality, fat, copper and the animal's stage all matter.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What do I do with newly bought lambs?</span>
+                        <span>What should newly bought lambs receive first?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Hay or straw, water, rest. A livestock feed supplement supplier in Tunis should advise against barley on the first day.</p>
+                        <p>Water, hay, shade and rest. A livestock feed supplement supplier in Tunis should advise against a large barley meal on arrival.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are there packs for fifty lambs?</span>
+                        <span>Can a pack be planned for fifty lambs?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>They can be planned by days and dose. Contact us as a livestock feed supplement exporter in Tunis.</p>
+                        <p>Yes, from dose, days and body weight. Contact us as a livestock feed supplement exporter in Tunis with these figures.</p>
                     </div>
                 </div>
             </div>
@@ -313,34 +313,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I feed prickly pear?",
+      "name": "How should prickly pear be prepared?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Thorns burnt off, chopped, always with straw or hay, a small amount to start with. It's mostly water."
+        "text": "Remove or singe the thorns, chop the pads and give straw or hay. Begin with a small amount."
       }
     },
     {
       "@type": "Question",
-      "name": "How much olive cake?",
+      "name": "How much olive cake may be fed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only a small part of the ration, dry and without mould. It fills, it doesn't fatten."
+        "text": "Use a limited share and have the ration calculated. Quality, fat, copper and the animal's stage all matter."
       }
     },
     {
       "@type": "Question",
-      "name": "What do I do with newly bought lambs?",
+      "name": "What should newly bought lambs receive first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hay or straw, water, rest. A livestock feed supplement supplier in Tunis should advise against barley on the first day."
+        "text": "Water, hay, shade and rest. A livestock feed supplement supplier in Tunis should advise against a large barley meal on arrival."
       }
     },
     {
       "@type": "Question",
-      "name": "Are there packs for fifty lambs?",
+      "name": "Can a pack be planned for fifty lambs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "They can be planned by days and dose. Contact us as a livestock feed supplement exporter in Tunis."
+        "text": "Yes, from dose, days and body weight. Contact us as a livestock feed supplement exporter in Tunis with these figures."
       }
     }
   ]

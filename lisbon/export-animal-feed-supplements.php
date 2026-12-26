@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Export Animal Feed Manufacturer in Lisbon</h1>
-                    <p class="vpro-product-subtitle">The Little Ship Could Sail Against the Wind, in Zigzags</p>
+                    <p class="vpro-product-subtitle">Import Preparation for Feed Supplements From India to Portugal</p>
 
                     <div class="vpro-product-features">
-                        <p>Big proud ships could only go where the wind was blowing. The caravel was small, had triangular sails, and tacked: a stretch to the left, a stretch to the right, and still it went forward. People laughed at the detour until it came home. For companies that need an export animal feed manufacturer in Lisbon, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels and packing.</p>
+                        <p>Feed that enters Portugal from outside the European Union must meet Union and national requirements. The work begins long before a container is booked. For companies that need an export animal feed manufacturer in Lisbon, VARAH HEALTHCARE supplies cattle, livestock and poultry products from India with agreed formulas, labels, packing and batch documents.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed importers established in the Union</li>
                             <li><i class="fas fa-check"></i> Rules checked before goods are made</li>
-                            <li><i class="fas fa-check"></i> By sea to an agreed port of entry</li>
-                            <li><i class="fas fa-check"></i> Zigzag, but forward</li>
+                            <li><i class="fas fa-check"></i> Sea freight to an agreed port of entry</li>
+                            <li><i class="fas fa-check"></i> Written approval before production</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Tiller</h2>
-                    <p class="vpro-science-desc">Duck, the boom.</p>
+                    <h2 class="vpro-science-title">What the Importer Reviews</h2>
+                    <p class="vpro-science-desc">Each answer can change the formula.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>First Tack</h3>
-                                <p>Category, additives, species.</p>
+                                <h3>Product</h3>
+                                <p>Feed category, ingredients, additives and target species.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Second Tack</h3>
-                                <p>Origin, establishment, residues.</p>
+                                <h3>Origin</h3>
+                                <p>Country, producing establishment and any material of animal origin.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Third Tack</h3>
-                                <p>Label, border check, storage.</p>
+                                <h3>Market</h3>
+                                <p>Portuguese label, permitted claims, storage and traceability.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Tack,<br>Turn, Tack</h2>
+      <h2>Review, Agree<br>and Dispatch</h2>
       <p>
-        Ready about.
+        No stage should start early.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Tack</h3>
+        <h3>Step 1: Review</h3>
         <p>
-          Ask one authority question.
+          The importer checks the full composition with the competent authority.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Turn</h3>
+        <h3>Step 2: Agree</h3>
         <p>
-          Change the plan by the answer.
+          Both sides sign the formula, label, quantity and terms.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Tack</h3>
+        <h3>Step 3: Dispatch</h3>
         <p>
-          Go for the next one.
+          Goods are tested, coded, packed and released with their documents.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Into the Wind</h2>
-                <p>For feed from outside, Europe's a headwind, and that isn't an insult but the weather. An export animal feed manufacturer in Lisbon's trade network that promises you a straight course either has never sailed, or is keeping something quiet.</p>
-                <p>First tack: what's the product? Complementary feed, premixture, additive? Is each additive authorised for this species, and within which maximum? What about zinc in the entire ration, copper for sheep, the word growth promoter? The importer's obliged to know that and gets it from us in the form of a full composition.</p>
-                <p>Second tack: may goods of this kind come from this country and this establishment? With ingredients of animal origin things get stricter still. If the answer's no, you turn, meaning another formula, another product, or none.</p>
-                <p>Third tack: Portuguese label, responsible operator, entry through a suitable control post, samples, storage at your place.</p>
-                <p>We deliver data, tests and goods, and don't write approved on anything that isn't. Time's reckoned in months, and we give no arrival date.</p>
-                <p>Sail across the yard. A broom's the mast, a sheet's the sail, and somebody stands at the far end with the garden fan or a big piece of cardboard, that's the wind, right in your face. Over there, behind the wind, is the port, a deckchair with a flag. The first one walks straight at it. The sheet's flapping about his ears, he's pushing, sweating, and gets as far as the flower bed. That's the application that says: product for animals, please approve. The second sets off at an angle, fetches a slip from the left-hand wall, it says category cleared, turns round, ready about, everyone ducks because of the broom, and goes off to the right-hand wall. Another slip: vitamin D3, maximum for calves lower, change the formula. She takes a pencil, changes it, turns. Seen from outside it looks silly, she's going back and forth and is hardly any closer. But look at her feet! Each time it's two metres. On the fifth turn she sits down in the deckchair. Count the slips, there are five, and lay them next to one another: that's your file. If at the third there'd been a no, she'd have turned for home, with dry feet, and it'd have cost some paper and no container. So write your questions down before setting off, in the order of the walls. The wind's lowering his cardboard now, his arms are aching. He was really nice, he says, he'd only been blowing the way he always does.</p>
-                <p>For the first voyage take one thing that's easily explained: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> or <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. How many tacks does your export animal feed product still need?</p>
+                <h2>Preparing a Supplement Order for the Union</h2>
+                <p>An early question about ingredients can save a rejected consignment. An export animal feed manufacturer in Lisbon's trade network should be ready to list every active substance, carrier, flavour and processing aid. The importer uses that list to decide whether the product can be sold as a complementary feed, a premixture or something else, and which conditions apply.</p>
+                <p>Additives receive particular attention. Vitamins, trace elements, enzymes and microbial strains need permission in the Union for the species concerned, and many have a maximum level in the daily ration. Zinc is counted from all sources. Copper needs extra care in products for sheep. If one item fails the review, it has to be removed or the project stopped.</p>
+                <p>The next subject is origin. Materials from animals are subject to strict rules and some cannot be used in ruminant feed at all. The importer must also find out whether the producing establishment can supply this type of feed to the Union. We provide available facts about our Indian units and do not suggest that this question has already been decided.</p>
+                <p>Portugal has several cargo ports, including Leixões, Lisbon and Sines. The freight forwarder should confirm which one can handle the required feed controls. A port near the buyer's store is of little use if the goods cannot be inspected there. Put the chosen port and delivery term in the order, along with the party that pays for storage and sampling. Allow time for documents to be checked in advance, and make sure every paper uses the same product name, batch code and net weight.</p>
+                <p>Names and claims can delay a label. The term growth promoter may not be usable, and statements about treating disease are not allowed on feed. The Portuguese text also needs a responsible operator, directions, batch number and storage advice. Have the importer approve the final file before thousands of labels are printed.</p>
+                <p>Keep a project file with the approved formula, label version, test results and correspondence. A change in one ingredient should create a new version of each document. This makes later orders easier, and it helps both sides trace a batch quickly if a customer reports a fault. File the inspection result and delivery note with the same batch record.</p>
+                <p>Review one simple item first, such as <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> or <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. The questions raised by a first export animal feed project will show how much time and work a wider range is likely to need.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> ISO and GMP-certified units</li>
                     <li><i class="fas fa-check-circle"></i> Supply across several regions</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Supplier in Lisbon</h2>
-                <p>For an export animal feed supplier in Lisbon's trade network the most valuable letter's one that contains the importer's list of questions, numbered.</p>
-                <p>After that come product, species, volume and pack. Export animal feed isn't quoted for before the first tack.</p>
-                <p>Every answer changes the version number, on all papers at once.</p>
-                <p>Small ships:</p>
+                <p>An export animal feed supplier in Lisbon's trade network can prepare a clearer reply when the importer's questions arrive in one numbered list.</p>
+                <p>Add the product, species, yearly quantity, pack and port. Export animal feed prices are quoted after these points are known.</p>
+                <p>Tell us at the start if the goods will also be sold outside Portugal.</p>
+                <p>Products buyers often review:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant feeding.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For practices.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For hatcheries.</span></a>
                 </div>
-                <p>The sail with your own cross on it: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a>.</p>
+                <p>Companies with their own trademark can include <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">private label supply</a> in the same review.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Export Animal Feed Exporter in Lisbon</h2>
-                <p>Enquiries reach us from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Lisbon's trade network, we take responsibility for product data, tests and codes. The operator in the Union takes it for everything that applies there.</p>
-                <p>You'll hear where the goods are until they're dispatched.</p>
-                <p>What was on slip three? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>We receive enquiries from Asia, Africa, Europe, the Middle East and the Americas. As an export animal feed exporter in Lisbon's trade network, we answer for product data, testing and coding. The importer answers for entry, registration, label compliance and sale.</p>
+                <p>Dispatch details are shared as the order progresses.</p>
+                <p>Do you have a list of import questions? <a href="../contact-us.php" title="Contact Us">Send it to us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,17 +268,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often months, depending on product and answers. Nobody can seriously name a day.</p>
+                        <p>It depends on the product and on the answers received. Ask your importer for a realistic estimate before planning a launch.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What happens if one additive is not authorised?</span>
+                        <span>What happens if an additive is not permitted?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Then it comes out of the formula or the project ends. The importer decides on the basis of the rules.</p>
+                        <p>It must be removed from the formula, or the project ends. The importer decides on the basis of the rules.</p>
                     </div>
                 </div>
 
@@ -288,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>The feed business operator there. An export animal feed supplier in Lisbon's trade network supplies the facts.</p>
+                        <p>The feed business operator there. An export animal feed supplier in Lisbon's trade network provides the product facts.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can you start production in parallel?</span>
+                        <span>Can production start during the review?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, only after clearance and signed terms. Contact us as an export animal feed exporter in Lisbon with your questions.</p>
+                        <p>No. It starts after approval and signed terms. Contact us as an export animal feed exporter in Lisbon with your questions.</p>
                     </div>
                 </div>
             </div>
@@ -316,15 +316,15 @@
       "name": "How long do the checks take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often months, depending on product and answers. Nobody can seriously name a day."
+        "text": "It depends on the product and on the answers received. Ask your importer for a realistic estimate before planning a launch."
       }
     },
     {
       "@type": "Question",
-      "name": "What happens if one additive is not authorised?",
+      "name": "What happens if an additive is not permitted?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Then it comes out of the formula or the project ends. The importer decides on the basis of the rules."
+        "text": "It must be removed from the formula, or the project ends. The importer decides on the basis of the rules."
       }
     },
     {
@@ -332,15 +332,15 @@
       "name": "Who is responsible in the Union?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The feed business operator there. An export animal feed supplier in Lisbon's trade network supplies the facts."
+        "text": "The feed business operator there. An export animal feed supplier in Lisbon's trade network provides the product facts."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you start production in parallel?",
+      "name": "Can production start during the review?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, only after clearance and signed terms. Contact us as an export animal feed exporter in Lisbon with your questions."
+        "text": "No. It starts after approval and signed terms. Contact us as an export animal feed exporter in Lisbon with your questions."
       }
     }
   ]

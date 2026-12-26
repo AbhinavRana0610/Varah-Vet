@@ -1,5 +1,5 @@
 <?php $page_title = "Mineral Mixture Supplier in Lisbon | Varah Healthcare";
-  $description = "Mineral mixture from India for Lisbon importers, mills, dairy, beef, goat and sheep farms and farm shops from Varah Healthcare: calcium, phosphorus, zinc.";
+  $description = "Mineral mixture from India for Lisbon importers, mills, dairy, beef, sheep and goat farms. Varah Healthcare supplies calcium, phosphorus and zinc.";
   $keyword = "Mineral Mixture manufacturer in Lisbon,Mineral Mixture supplier in Lisbon,Mineral Mixture exporter in Lisbon,Third party manufacturing of mineral mixture in Lisbon,Private label mineral mixture in Lisbon";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Mineral Mixture Manufacturer in Lisbon</h1>
-                    <p class="vpro-product-subtitle">The Pavement Is Laid Stone by Stone, White and Black, on Your Knees</p>
+                    <p class="vpro-product-subtitle">Calcium, Phosphorus, Zinc and Vitamins for Ruminant Rations</p>
 
                     <div class="vpro-product-features">
-                        <p>A man sits on a little stool on the square, a cube of limestone in his left hand, a hammer in his right. Tap, tap, it fits. Next. By evening he's got two square metres, and in them there's a wave. Thousands walk across it, and notice only when a stone's missing. For mills, dairy, beef, goat and sheep farms, farm shops and importers that need a mineral mixture manufacturer in Lisbon, VARAH HEALTHCARE supplies calcium, phosphorus, zinc and vitamins from India.</p>
+                        <p>Minerals should fill a gap in the ration. Adding a premix, a lick and a bagged mixture without calculation can create an excess and waste money. For mills, dairy, beef, goat and sheep farms, farm shops and importers that need a mineral mixture manufacturer in Lisbon, VARAH HEALTHCARE supplies calcium, phosphorus, zinc, vitamins and lactobacillus in a product made in India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cattle, calves, goats and copper-checked sheep</li>
                             <li><i class="fas fa-check"></i> For dry pasture, straw, maize silage and island grass</li>
                             <li><i class="fas fa-check"></i> Vitamins and lactobacillus included</li>
-                            <li><i class="fas fa-check"></i> One stone for each gap, no more</li>
+                            <li><i class="fas fa-check"></i> Total intake calculated before use</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">On the Little Stool</h2>
-                    <p class="vpro-science-desc">Mind your fingers.</p>
+                    <h2 class="vpro-science-title">Mineral Sources in the Daily Ration</h2>
+                    <p class="vpro-science-desc">Count all of them together.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>White Stones</h3>
-                                <p>Calcium. Plenty in limestone soils.</p>
+                                <h3>Forage</h3>
+                                <p>Values change with soil, plant type and stage of growth.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Black Stones</h3>
-                                <p>Phosphorus. Rarer, dearer.</p>
+                                <h3>Compound Feed</h3>
+                                <p>It often includes calcium, phosphorus, zinc and vitamins.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Small Ones</h3>
-                                <p>Zinc and others, hard to see.</p>
+                                <h3>Licks and Boluses</h3>
+                                <p>These can add copper, selenium and other trace elements.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Look,<br>Tap, Fit</h2>
+      <h2>Analyse,<br>Add Up, Feed</h2>
       <p>
-        On your knees.
+        The calculation takes little time.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Look</h3>
+        <h3>Step 1: Analyse</h3>
         <p>
-          Where is there a hole?
+          Test the main forage and read every feed label.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Tap</h3>
+        <h3>Step 2: Add Up</h3>
         <p>
-          Trim the amount to size.
+          Work out grams or milligrams per animal each day.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Fit</h3>
+        <h3>Step 3: Feed</h3>
         <p>
-          Not above, not below.
+          Supply the missing amount and measure what is eaten.
         </p>
       </div>
     </div>
@@ -204,14 +204,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Fill Holes, Do Not Pile Stones</h2>
-                <p>If you tip a load of stones on a pavement, you haven't mended it, you've blocked it. That's what happens with minerals when a premix, a lick, a bucket and a bag are all given together. A mineral mixture manufacturer in Lisbon's market kneels down first: what's already lying there, what's missing?</p>
-                <p>In Europe that isn't just common sense but law. For zinc, copper, selenium and others there are maximum levels in the total ration. Ours contains 9000 mg zinc per kilogram, so your adviser has to work out if it fits together with what's in the feed. If it doesn't, leave it.</p>
-                <p>Then there's 25.5% calcium, 12.75% phosphorus, vitamins and lactobacillus. As a general guide adult cattle get 40 to 50 grams a day, calves, sheep and goats 20 to 25, as far as label and importer confirm that for here. The culture has to be an authorised strain.</p>
-                <p>On the schist soils of the interior phosphorus is short, and in summer pasture almost everywhere. On limestone it's rarely calcium that's missing. Island grass on volcanic soil's a story of its own, with cobalt, copper and selenium in the main roles. Test it.</p>
-                <p>Sheep are sensitive to copper. That isn't up for discussion.</p>
-                <p>Lay a pavement. In the yard you mark off a square metre, spread sand, and tip out two buckets of pebbles, light ones and dark ones, along with a handful of tiny red ones. The pattern's on paper: that's what a suckler cow needs in September. Now all the feeds take turns to lay their stones. Dry grass: a few light ones, hardly any dark. Straw: next to nothing, he shrugs. The lick from last year: white, white, white, he's not looking at all, he's laying them on top of others. Stop! There's a hump there now, someone's going to trip over it. Take them off. When everybody's finished, you look at it from the side with your cheek on the ground: here it's smooth, here's a hole, dark, there's another dark one, and red's missing in three places. The mixture's allowed to go now. It taps, fits, taps. Forty grams' worth, say. Do all the holes have a stone in them? Then stop, even if there's something left in the bucket, that's the hardest part of the trade. The old master runs his flat hand over it. He's got knees like an elephant. If the feed changes, take out a corner and lay it again, you don't tear up the square for that. For a week everyone walks round the edge out of respect. Then the billy goat stands right in the middle of the wave, and looks as though it had always been his.</p>
-                <p>Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. Flocks and sucklers: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture goes into holes and not on humps. Have you had your cheek on the ground?</p>
+                <h2>Minerals for Pasture, Silage and Straw</h2>
+                <p>A mineral shortage and a mineral excess can both reduce performance. A mineral mixture manufacturer in Lisbon's market should ask for the present feed labels before recommending an amount. Forage results are useful as well, because pasture on acid soils in the interior may differ greatly from forage grown on limestone or volcanic ground.</p>
+                <p>Our listed values are 25.5% calcium, 12.75% phosphorus and 9000 mg zinc per kilogram, together with vitamins and lactobacillus. General guidance is 40 to 50 grams daily for adult cattle. Calves, sheep and goats are commonly given 20 to 25 grams. The final directions for Portugal depend on the importer's review and the whole ration. Use a scale to find out how much one level scoop of the product holds, and write that weight on the feed store wall.</p>
+                <p>At 50 grams, the mixture provides about 12.8 grams of calcium, 6.4 grams of phosphorus and 450 mg of zinc. These figures can be placed directly in a ration sheet. Zinc from feed, premix and licks must be included, since the Union sets maximum levels for the complete diet. If the total is too high, the product should not be added.</p>
+                <p>Dry summer pasture often contains little phosphorus and protein. Correcting only one of them may bring a poor response. Suckler cows and ewes need enough energy, protein and water before minerals can work well. On green Azorean grass, magnesium, copper, cobalt or selenium may be the more important question, and testing should decide it. Take forage samples from several fields and label each one with its cutting date.</p>
+                <p>Do not offer the mixture to sheep until copper from all sources has been checked. Our product should also stay away from poultry, which need a different balance. Dry cows close to calving are another special group. A calcium-rich mineral is often unsuitable for them, so follow the vet's or nutritionist's transition plan.</p>
+                <p>Outdoor troughs need a cover and enough space for shy animals. Replace damp, hard or dirty product. Record the date and weight each time the trough is filled, then calculate use per head. A sudden increase may mean that forage has become poor or that another group has gained access.</p>
+                <p>Milking cows can be planned with <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, grazing groups with <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a> and calving support with <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Mineral mixture gives the best value when a test, a ration sheet and a measured amount support its use.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For dry range, straw, silage and island grass</li>
                     <li><i class="fas fa-check-circle"></i> 25.5% calcium</li>
@@ -229,19 +229,19 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Supplier in Lisbon</h2>
-                <p>All sources on one sheet, with grams: that's how a mineral mixture supplier in Lisbon can lay a stone. Add species, soil type and month.</p>
-                <p>Mills calculate the total zinc themselves and show it to us. Mineral mixture that goes over the limit is reformulated or not ordered.</p>
-                <p>Suckler herds outdoors need a covered trough.</p>
-                <p>Other patterns:</p>
+                <p>Collect the labels of all current feeds on one page. A mineral mixture supplier in Lisbon can then compare them with our analysis and species directions.</p>
+                <p>Feed mills may want to discuss an adjusted formula. Mineral mixture for a mill also needs suitable particle size, flow and carrier data.</p>
+                <p>Packs from 1 to 20 kg serve both small and larger farms.</p>
+                <p>Products linked to mineral feeding:</p>
                 <div class="vwb-products">
-                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For sheep, goats and beef cattle.</span></a>
+                    <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk, on advice.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, vitamins and recovery.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For hens, with other minerals.</span></a>
                 </div>
-                <p>Farm shops and associations: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a mineral with your own pattern</a>.</p>
+                <p>Mills with their own customers can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded mineral</a>.</p>
             </div>
         </div>
     </section>
@@ -252,9 +252,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Mineral Mixture Exporter in Lisbon</h2>
-                <p>Zinc sum, strain of the culture, species, Portuguese label: the importer ticks off these four. If you need a mineral mixture exporter in Lisbon, ask for the analysis for that.</p>
-                <p>The road's paved as far as <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>Where was the hump? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Zinc level, lactobacillus strain, phosphorus source and target species are important review points. If you need a mineral mixture exporter in Lisbon, request the analysis and give it to your importer.</p>
+                <p>Further steps appear under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Do you have forage results to compare? <a href="../contact-us.php" title="Contact Us">Send them</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -270,11 +270,11 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Is 9000 mg zinc per kilogram allowed?</span>
+                        <span>Is the zinc level acceptable in the EU?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>What counts is the category and the total in the daily ration. Importer and adviser have to work that out.</p>
+                        <p>It depends on the feed category and the total daily ration. The importer and nutritionist must calculate it.</p>
                     </div>
                 </div>
 
@@ -290,11 +290,11 @@
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Can I combine lick and mixture?</span>
+                        <span>Can a lick and this mixture be used together?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only after adding everything up. A mineral mixture supplier in Lisbon should ask for all the labels.</p>
+                        <p>Only after both have been added to the ration sheet. A mineral mixture supplier in Lisbon should ask for all labels.</p>
                     </div>
                 </div>
 
@@ -304,7 +304,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We do not present it as such. Contact us as a mineral mixture exporter in Lisbon for conventional use, and ask your certifier about anything else.</p>
+                        <p>We do not present it as organic. Contact us as a mineral mixture exporter in Lisbon for conventional use and ask your certifier.</p>
                     </div>
                 </div>
             </div>
@@ -319,10 +319,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is 9000 mg zinc per kilogram allowed?",
+      "name": "Is the zinc level acceptable in the EU?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "What counts is the category and the total in the daily ration. Importer and adviser have to work that out."
+        "text": "It depends on the feed category and the total daily ration. The importer and nutritionist must calculate it."
       }
     },
     {
@@ -335,10 +335,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can I combine lick and mixture?",
+      "name": "Can a lick and this mixture be used together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only after adding everything up. A mineral mixture supplier in Lisbon should ask for all the labels."
+        "text": "Only after both have been added to the ration sheet. A mineral mixture supplier in Lisbon should ask for all labels."
       }
     },
     {
@@ -346,7 +346,7 @@
       "name": "Is it suitable for organic farms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We do not present it as such. Contact us as a mineral mixture exporter in Lisbon for conventional use, and ask your certifier about anything else."
+        "text": "We do not present it as organic. Contact us as a mineral mixture exporter in Lisbon for conventional use and ask your certifier."
       }
     }
   ]

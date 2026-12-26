@@ -1,5 +1,5 @@
 <?php $page_title = "Dairy Cattle Feed Supplements Supplier in Sana'a | Varah";
-  $description = "Dairy cattle feed supplements from India for Sana'a dairies, family cows, vets, feed sellers and importers from Varah Healthcare: calcium, energy.";
+  $description = "Dairy cattle feed supplements from India for Sana'a dairies, family cows, vets and importers. Varah Healthcare offers calcium, energy and udder support.";
   $keyword = "Dairy Cattle Feed Supplements manufacturer in Sana'a,Dairy Cattle Feed Supplements supplier in Sana'a,Dairy Cattle Feed Supplements exporter in Sana'a,Third party manufacturing of dairy cattle feed supplements in Sana'a,Private label dairy cattle feed supplements in Sana'a";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -62,15 +62,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Dairy Cattle Feed Supplements Manufacturer in Sana'a</h1>
-                    <p class="vpro-product-subtitle">The Beans Were Sold Across the Sea, and at Home They Drank the Husks, With Ginger, and Found That They Were Good</p>
+                    <p class="vpro-product-subtitle">Feeding Support for Family Cows and Small Dairies Using Sorghum and Lucerne</p>
 
                     <div class="vpro-product-features">
-                        <p>Golden brown, light, like the skins of nuts. Into the pot with a piece of ginger, cinnamon, let it come to the boil three times. It smells of tea, of hay, of something red. The whole world was drinking the inside. Those who'd grown it kept the outside, since it was there. Nowadays you can order it in fine cafés far away, at four times the price. For dairies, family cows, vets, feed sellers and importers that need a dairy cattle feed supplements manufacturer in Sana'a, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
+                        <p>Many cows in the highlands live close to the house and provide milk for a whole family. Their feed is prepared by hand from sorghum leaves, lucerne, straw and bran. For dairies, family cow keepers, vets, feed sellers and importers that need a dairy cattle feed supplements manufacturer in Sana'a, VARAH HEALTHCARE offers energy, calcium, udder, uterine and breeding support from India.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For the one house cow, small dairies and co-ops</li>
+                            <li><i class="fas fa-check"></i> For family cows, small dairies and co-ops</li>
                             <li><i class="fas fa-check"></i> For sorghum leaves, straw, lucerne, bran and peelings</li>
-                            <li><i class="fas fa-check"></i> For lean months, calving, breeding and more solids</li>
-                            <li><i class="fas fa-check"></i> What have you got? Begin with that</li>
+                            <li><i class="fas fa-check"></i> For lean months, calving, breeding and milk solids</li>
+                            <li><i class="fas fa-check"></i> Advice that starts with fodder already on the farm</li>
                         </ul>
                     </div>
 
@@ -96,26 +96,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Beside the Little Pot</h2>
-                    <p class="vpro-science-desc">Let it boil up again.</p>
+                    <h2 class="vpro-science-title">Low-Cost Ways to Support Milk</h2>
+                    <p class="vpro-science-desc">These steps come before a purchased additive.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Husks</h3>
-                                <p>What is there: leaf, bran, stubble.</p>
+                                <h3>More Water</h3>
+                                <p>Offer clean water several times a day instead of one evening bucket.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Ginger</h3>
-                                <p>Something small that lifts it.</p>
+                                <h3>Better Fodder</h3>
+                                <p>Cut lucerne on time and keep sorghum leaves dry and free of mould.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Bean</h3>
-                                <p>Bought feed. Good, but it costs.</p>
+                                <h3>Less Waste</h3>
+                                <p>Chop coarse stalks and mix them with leafy feed.</p>
                             </div>
                         </li>
                     </ul>
@@ -130,9 +130,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Keep,<br>Boil, Sip</h2>
+      <h2>From Dry Period<br>to Daily Milk</h2>
       <p>
-        Three times.
+        Three moments deserve attention.
       </p>
     </div>
 
@@ -146,9 +146,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Keep</h3>
+        <h3>Step 1: Before Calving</h3>
         <p>
-          Do not waste what the farm gives.
+          Keep the cow in moderate condition with clean, dry bedding.
         </p>
       </div>
 
@@ -161,9 +161,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Boil</h3>
+        <h3>Step 2: At Calving</h3>
         <p>
-          Chop, wet, mix, so she eats it.
+          Get help if labour stops, the womb comes out or she cannot rise.
         </p>
       </div>
 
@@ -178,9 +178,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Sip</h3>
+        <h3>Step 3: In Milk</h3>
         <p>
-          Add a little where it counts.
+          Increase bran or concentrate gradually as appetite returns.
         </p>
       </div>
     </div>
@@ -192,14 +192,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What Have You Been Throwing Away?</h2>
-                <p>In many houses one cow stands on the ground floor and gives milk for three families. A dairy cattle feed supplements manufacturer in Sana'a's market would like to begin at her trough. Women wrap sorghum stalks in green lucerne and put it in her mouth, bundle by bundle, hours of work, and she eats even the hard bits then. No bag's as clever as that.</p>
-                <p>What else is there? Leaves from the lower half of the sorghum, bean straw, bran, vegetable peel, without salt or mould. Chopped, a bit damp. Water: if she only gets a bucket in the evening she'll give half. Two, three buckets, that's the cheapest milk.</p>
-                <p>Then minerals, daily. Round calving a bit of bran or grain more. Protected fat's for cows with a high yield, for six litres save your money.</p>
-                <p>Calving: clean straw, clean hands. Down, cold, womb out, afterbirth hanging: a vet or a trained helper.</p>
-                <p>Udder: wash, dry, first milk in a cup. Boil the milk, because of brucellosis.</p>
-                <p>Boil some up. The kitchen floor's full of what's over, the uncle's sweeping: outer leaves, pea pods, a crust, the bran out of the sieve, and he's got the dustpan at the bin already. Stop! says the grandmother. And what's in that purse there? That's for the good stuff, he says proudly, from the shop, a bag with a cow on it, winking. Put it away for now. She sorts: that's mouldy, off with it. That's good. That too. The girl's chopping. The nephew winds a hard stalk in something green, he's got the knack, like a parcel, and pushes it into the aunt's mouth, she's the cow, and she's looking at the ceiling. She chews. Another! Eleven parcels. Water, a bucket, one more. Then the vet opens the purse and takes out three small coins: these for minerals, a spoonful every day. The remainder goes back in. And the winking cow? The day after calving, perhaps, a little, till she's on her feet, the vet says, that's the ginger. In the evening there's a finger more in the pail. The uncle's looking at the dustpan as if it had been talking. Learned men wrote whole letters about whether the husks were even allowed to be drunk, they made people so cheerful. It was argued over for a century. In the meantime somebody always had the pot on.</p>
-                <p>Every day: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Calving: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a>. Changes of feed: <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements are the ginger. What's in your dustpan?</p>
+                <h2>Feeding the Household Cow Through the Year</h2>
+                <p>A cow giving six litres does not need the feeding plan of a cow giving thirty. A dairy cattle feed supplements manufacturer in Sana'a's market should say this clearly. For modest milk yields, enough leafy fodder, water, salt and a balanced mineral are usually more useful than bypass fat. Energy products are intended mainly for high-yielding animals whose ration has been calculated.</p>
+                <p>Women do much of the daily feeding in many households. Traditional hand feeding with sorghum wrapped in lucerne takes time, but it helps the cow eat coarse parts together with leaves. Chopping can give a similar benefit with less work. Advice and training should reach the person who feeds the animal, not only the person who buys the bag.</p>
+                <p>Kitchen peelings, bean straw and bran can add variety. Remove plastic, spoiled food and salty leftovers. Bring in every new feed over two to three weeks. Large amounts of bran supply phosphorus with little calcium, so the mineral balance has to be considered before another product is mixed in.</p>
+                <p>Water can be the limiting factor. A family cow may need forty to seventy litres a day, with more during heat or higher production. Offer it in several portions when supply is restricted. If she is thirsty, she will also eat less, and no powder can make up for that loss.</p>
+                <p>Calving problems require skilled hands. A cow that is cold, weak or unable to stand must not be given drinks or liquid supplements by mouth. Call a veterinarian or trained animal health worker. A retained afterbirth should not be pulled out by force, because this can cause bleeding and infection.</p>
+                <p>Wash and dry the udder before milking and look at the first streams. Clots, heat or pain may mean mastitis. The udder supplement is not a treatment. Boil milk before children or adults drink it, as raw milk can carry brucellosis and other infections.</p>
+                <p>Daily minerals are described under <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>, calving support under <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> and feed changes under <a href="livestock-feed-supplements.php" title="Livestock Feed Supplements">livestock feed supplements</a>. Dairy cattle feed supplements help most when the family has already improved water, fodder and milking hygiene.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Suited to house cows and small dairies</li>
                     <li><i class="fas fa-check-circle"></i> Energy and bypass-fat options</li>
@@ -217,10 +217,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Supplier in Sana'a</h2>
-                <p>How many buckets of water does she get? That's what a dairy cattle feed supplements supplier in Sana'a asks before litres, calving date, fodder.</p>
-                <p>Women mostly look after the cow, so the directions need to reach them. Dairy cattle feed supplements with drawings on the pack do that.</p>
-                <p>Keep shut, in the dry, away from the stove.</p>
-                <p>In the other pots:</p>
+                <p>Tell us how many litres the cow gives, when she calved and what she eats. A dairy cattle feed supplements supplier in Sana'a should use these answers before recommending an energy or calcium product.</p>
+                <p>Shops may serve families with one cow and dairies with thirty. Dairy cattle feed supplements for these groups need different pack sizes, even when the feeding guide is identical.</p>
+                <p>Keep feed products apart from salt sacks, soap and farm chemicals.</p>
+                <p>Support for cows at other stages:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For minerals in the daily feed.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For cows at risk at calving, on advice.</span></a>
@@ -229,7 +229,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For heifer calves, by label.</span></a>
                     <a class="vwb-product" href="animal-feed-supplements.php" title="Animal Feed Supplements"><h3>Animal Feed Supplements</h3><span>For the complete range.</span></a>
                 </div>
-                <p>Sellers might brew <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a small line of their own</a>.</p>
+                <p>Dairy groups can plan <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a simple pack with their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -240,9 +240,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Dairy Cattle Feed Supplements Exporter in Sana'a</h2>
-                <p>Law, sanctions, bank, insurance, transport: first of all the buyer's advisers. Then approval and halal evidence through the importer. If you need a dairy cattle feed supplements exporter in Sana'a, we'll only give an answer after our own check.</p>
-                <p>Boiling up again: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What have you got? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer should confirm which herbs, fats and animal-derived materials are accepted. Those looking for a dairy cattle feed supplements exporter in Sana'a need this answer, along with legal and transport clearance, before a product is selected.</p>
+                <p>Read <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for the complete sequence.</p>
+                <p>To discuss a suitable item, <a href="../contact-us.php" title="Contact Us">describe the cow and her ration</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -258,41 +258,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>How much water does a house cow need?</span>
+                        <span>How much water does a family cow need?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Often forty to seventy litres a day, more in heat and in milk. Offer it several times.</p>
+                        <p>Often forty to seventy litres daily, and more in hot weather or at higher milk yield. Offer it several times.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is wrapped sorghum better than loose?</span>
+                        <span>Is chopped sorghum better than whole stalks?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>She wastes less and eats the coarse parts too. It takes time, but it works.</p>
+                        <p>It is usually eaten with less waste. Mix it with leafy fodder and never feed mouldy or very young sorghum.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do I need an energy product for six litres?</span>
+                        <span>Is an energy product needed for six litres of milk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No. A dairy cattle feed supplements supplier in Sana'a should suggest bran, water and minerals.</p>
+                        <p>Usually not. A dairy cattle feed supplements supplier in Sana'a should first suggest better fodder, water and minerals.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Do your labels have pictures?</span>
+                        <span>Can instructions include pictures?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>We can plan them with the approved text. Contact us as a dairy cattle feed supplements exporter in Sana'a.</p>
+                        <p>They can be planned with the approved text. Contact us as a dairy cattle feed supplements exporter in Sana'a with your label needs.</p>
                     </div>
                 </div>
             </div>
@@ -307,34 +307,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much water does a house cow need?",
+      "name": "How much water does a family cow need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Often forty to seventy litres a day, more in heat and in milk. Offer it several times."
+        "text": "Often forty to seventy litres daily, and more in hot weather or at higher milk yield. Offer it several times."
       }
     },
     {
       "@type": "Question",
-      "name": "Is wrapped sorghum better than loose?",
+      "name": "Is chopped sorghum better than whole stalks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "She wastes less and eats the coarse parts too. It takes time, but it works."
+        "text": "It is usually eaten with less waste. Mix it with leafy fodder and never feed mouldy or very young sorghum."
       }
     },
     {
       "@type": "Question",
-      "name": "Do I need an energy product for six litres?",
+      "name": "Is an energy product needed for six litres of milk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A dairy cattle feed supplements supplier in Sana'a should suggest bran, water and minerals."
+        "text": "Usually not. A dairy cattle feed supplements supplier in Sana'a should first suggest better fodder, water and minerals."
       }
     },
     {
       "@type": "Question",
-      "name": "Do your labels have pictures?",
+      "name": "Can instructions include pictures?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We can plan them with the approved text. Contact us as a dairy cattle feed supplements exporter in Sana'a."
+        "text": "They can be planned with the approved text. Contact us as a dairy cattle feed supplements exporter in Sana'a with your label needs."
       }
     }
   ]

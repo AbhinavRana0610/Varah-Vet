@@ -1,5 +1,5 @@
 <?php $page_title = "Poultry Feed Supplements Supplier in Salvador | Varah";
-  $description = "Poultry feed supplements from India for Salvador feed mills, layer and broiler farms, vets, wholesalers and importers from Varah Healthcare: toxin, gut.";
+  $description = "Poultry feed supplements for Salvador feed mills, layer farms and broiler growers from Varah Healthcare, India: toxin, gut, liver and shell support.";
   $keyword = "Poultry Feed Supplements manufacturer in Salvador,Poultry Feed Supplements supplier in Salvador,Poultry Feed Supplements exporter in Salvador,Third party manufacturing of poultry feed supplements in Salvador,Private label poultry feed supplements in Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,15 +68,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Poultry Feed Supplements Manufacturer in Salvador</h1>
-                    <p class="vpro-product-subtitle">When There Is a Goal, the Shout Goes Through the City Three Times, Because the Radio Is Quicker Than the Television</p>
+                    <p class="vpro-product-subtitle">Support for Layers and Broilers in Hot, Humid Poultry Houses</p>
 
                     <div class="vpro-product-features">
-                        <p>On match day the streets are empty. All the windows are open. First there's a yell from the kiosk, that's the old man with his transistor. Everyone in front of a screen goes stiff: the ball's still in midfield. Four seconds. Then the cable houses. Ten seconds later the ones with the internet. The last to know is the student on the fifth floor, and he's been hearing for a while that he's about to be happy. For feed mills, layer and broiler farms, vets, wholesalers and importers that need a poultry feed supplements manufacturer in Salvador, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
+                        <p>Poultry farms near the coast of Bahia manage high temperature and high humidity at the same time, while feed ingredients may travel a long way before mixing. For feed mills, layer farms, broiler companies, vets and importers that need a poultry feed supplements manufacturer in Salvador, VARAH HEALTHCARE offers toxin, gut, liver, shell, vitamin and water support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For feed mills, integrators, layer houses and family farms</li>
-                            <li><i class="fas fa-check"></i> For maize, soya, sorghum, bran and oils</li>
-                            <li><i class="fas fa-check"></i> For toxins, damp heat, gut, liver, shells and litter</li>
-                            <li><i class="fas fa-check"></i> Who hears it first?</li>
+                            <li><i class="fas fa-check"></i> For maize, soya, sorghum and bran diets</li>
+                            <li><i class="fas fa-check"></i> For toxins, heat, gut, liver and shells</li>
+                            <li><i class="fas fa-check"></i> Chosen from daily flock records</li>
                         </ul>
                     </div>
 
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Open Window</h2>
-                    <p class="vpro-science-desc">GOOOAL! Where?</p>
+                    <h2 class="vpro-science-title">Daily Figures That Warn Early</h2>
+                    <p class="vpro-science-desc">Water usually changes before eggs or weight.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Radio</h3>
-                                <p>Water meter. It knows by noon.</p>
+                                <h3>Water Use</h3>
+                                <p>Compare it with yesterday at the same time.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Television</h3>
-                                <p>Feed and eggs. The next day.</p>
+                                <h3>Feed Intake</h3>
+                                <p>A fall may follow heat, stale feed or illness.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Fifth Floor</h3>
-                                <p>Deaths. By then all have heard.</p>
+                                <h3>Egg Count and Shells</h3>
+                                <p>They show a problem that began some days earlier.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Listen,<br>Believe, Act</h2>
+      <h2>When Water Use<br>Changes</h2>
       <p>
-        Four seconds ahead.
+        Follow the same short routine each time.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Listen</h3>
+        <h3>Step 1: Inspect</h3>
         <p>
-          Follow the quickest signal daily.
+          Look for leaks, blocked nipples and heat.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Believe</h3>
+        <h3>Step 2: Compare</h3>
         <p>
-          Trust it before you see it.
+          Check feed intake, droppings, deaths and salt in the feed.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Act</h3>
+        <h3>Step 3: Report</h3>
         <p>
-          Look in the shed that same day.
+          Call the vet if no simple reason is found.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>How Late Is Your Television?</h2>
-                <p>Most people wait for the picture. A poultry feed supplements manufacturer in Salvador's market would rather talk about the radio. Water consumption's quickest: up by ten per cent, or down, and something's up in the house today. Feed shows it tomorrow, eggs the day after, shells in a week, dead birds at the end.</p>
-                <p>What does the radio report here? Heat, usually, thirty-three with damp air, they pant, water goes up. Wind, fans, cool water, feeding early and late. Then maize: harvested wet, or stored too long, with aflatoxin or fumonisin. Test lots, turn bad ones away. A binder may catch some of certain toxins at low levels.</p>
-                <p>Then wet litter by the sea, coccidia, ammonia. That's air and turning, and the vet.</p>
-                <p>Shells: grit at four, D3, not too old.</p>
-                <p>When you know what it is there may be something for the liver, the gut, the kidneys, for the days on the label. Not on suspicion for weeks. Antibiotics only by prescription, with waiting time.</p>
-                <p>Avian flu, Newcastle: gate, boots, nets, report at once.</p>
-                <p>Goal. Three windows of the house are open. In the kitchen stands the grandmother with the old radio on her shoulder, in the living room the uncle sits with the big television, he's paid a lot for it, and in the attic the nephew's got his phone. GOAL! the grandmother shouts. Where? calls the uncle, nothing's happening, it's a throw-in! He's laughing at her. Three. Four. He jumps up, GOAL! and knocks the peanuts over. From the attic: what? what is it? Don't tell me! That's just like in the hen house, says the vet, who's come for the water sheet. Yesterday nineteen, today twenty-two. Shout, she says. GOAL! shouts the girl, though it's really the opposite. The uncle's looking at the eggs: they're all there, they're lovely! It's a throw-in, says the vet, wait. They're going in now. It smells a bit sour by the new sack. Out with it. For the ones that had some there's something for the liver, ten days, from this evening. On Thursday the uncle finds nine soft eggs. He comes running, quite excited. The grandmother nods. That was the goal on Monday. Since they've known about the delay some people do it on purpose: they sit by the window, eyes shut, television off, and hear how it comes closer through the streets like rain. An old couple have been doing it for years. They can't stand the tension, they say. And then they know, by how it sounds, for whom.</p>
-                <p>Little ones: <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a>. Amino acids: <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. Shells: <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> too. Poultry feed supplements are for when you've heard it in time. Radio or fifth floor?</p>
+                <h2>Heat, Humidity and Feed Quality</h2>
+                <p>Good records save money because they show trouble early. A poultry feed supplements manufacturer in Salvador's market should ask for water, feed, egg and mortality figures from the last two weeks. A ten per cent change in water use without a change in weather deserves attention that day. Choosing a product without this information is guesswork.</p>
+                <p>Birds cool themselves by panting, and humid air slows evaporation. Air speed, roof insulation, cool water and lower bird density should be improved first. Feed early and late, and avoid handling birds in the afternoon. Vitamins or electrolytes can support a flock for some days if the total salt intake has been checked.</p>
+                <p>Maize that is stored in a warm, moist place can develop mould and insects. Measure moisture at delivery, empty silos completely and keep a sample of each load. Aflatoxin and fumonisins need laboratory tests. A binder may reduce the effect of certain toxins when levels are low, but contaminated lots must be refused.</p>
+                <p>Wet litter irritates feet, eyes and airways. Check drinkers and ventilation, then droppings and feed salt. Coccidiosis can cause sudden losses and calls for a veterinarian. Turning or replacing litter is unpopular work, yet it often improves a house more than another additive in the water tank. Take droppings or dead birds to a laboratory if the problem returns with every flock.</p>
+                <p>Shell quality depends on age, disease, calcium particle size and vitamin D3. Give part of the calcium as coarse limestone in the late afternoon, so that hens can use it during the night. Collect eggs more often on hot days. If shells become pale and misshapen, test for infectious disease. Note the hen age on every record, because older flocks normally lay larger eggs with thinner shells.</p>
+                <p>Liver, gut and kidney products are intended for a known need and a limited period. Family farms should avoid buying several bottles for the same symptom. Antibiotics require a veterinary prescription and correct withdrawal times. Newcastle disease and avian influenza must be reported, and strict hygiene at the entrance protects neighbouring farms too.</p>
+                <p>Read <a href="chick-feed-supplements.php" title="Chick Feed Supplements">chick feed supplements</a> for the first week, <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a> for amino acids and <a href="calcium-liquid.php" title="Calcium Liquid">calcium liquid</a> for layers where the label permits. Poultry feed supplements are easiest to judge when the farm already writes down water, feed and eggs each day.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Support against feed toxins</li>
                     <li><i class="fas fa-check-circle"></i> Gut, liver, kidney and shell choices</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Supplier in Salvador</h2>
-                <p>Water, seven days, in litres: a poultry feed supplements supplier in Salvador's got his ear on that. Then age, breed, maize lot, temperature at two.</p>
-                <p>Mills in the west buy maize next door, mills by the coast wait for the lorry. Poultry feed supplements for both, but tested on different lots.</p>
-                <p>Bags off the damp floor.</p>
-                <p>Through the other windows:</p>
+                <p>Send flock age, number, house type and the figures that have changed. A poultry feed supplements supplier in Salvador can then suggest what to check and which items may fit.</p>
+                <p>Wholesalers who serve small egg farms may prefer light packs. Poultry feed supplements for mills need tested mixing directions and larger bags.</p>
+                <p>Close bags after use and keep them out of the poultry house.</p>
+                <p>Product choices for poultry farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                     <a class="vwb-product" href="calcium-liquid.php" title="Calcium Liquid"><h3>Calcium Liquid</h3><span>For layers, by label.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, never for hens.</span></a>
                 </div>
-                <p>Mills can broadcast <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a line of their own</a>.</p>
+                <p>Egg brands and mills can order <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">packs in their own name</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Poultry Feed Supplements Exporter in Salvador</h2>
-                <p>Class, registration, permitted claims, Portuguese label: importer. If you need a poultry feed supplements exporter in Salvador, send your last three toxin results with it.</p>
-                <p>Four seconds later: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Goal? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer checks each binder, enzyme, vitamin and plant extract before entry. If you need a poultry feed supplements exporter in Salvador, state whether the item is meant for feed or for water.</p>
+                <p>Further steps are given under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export preparation</a>.</p>
+                <p>To discuss flock records, <a href="../contact-us.php" title="Contact Us">send them to Varah</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Which figure should I look at each day?</span>
+                        <span>Which figure should be checked every day?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Water first, compared with yesterday. Then feed, eggs, temperature and deaths.</p>
+                        <p>Start with water use and compare it with the day before. Then look at feed, eggs, temperature and deaths.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Water is up by ten per cent. What do I do?</span>
+                        <span>Water use rose by ten per cent. What next?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Check heat, leaks, salt in the feed, droppings, and ring the vet if there's no simple reason.</p>
+                        <p>Check heat, leaks, feed salt and droppings. Call the vet if there is no simple explanation.</p>
                     </div>
                 </div>
 
@@ -299,7 +298,7 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Yes, in small packs via wholesalers. Contact us as a poultry feed supplements exporter in Salvador.</p>
+                        <p>Yes, through importers and wholesalers. Contact us as a poultry feed supplements exporter in Salvador about small packs.</p>
                     </div>
                 </div>
             </div>
@@ -314,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which figure should I look at each day?",
+      "name": "Which figure should be checked every day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Water first, compared with yesterday. Then feed, eggs, temperature and deaths."
+        "text": "Start with water use and compare it with the day before. Then look at feed, eggs, temperature and deaths."
       }
     },
     {
       "@type": "Question",
-      "name": "Water is up by ten per cent. What do I do?",
+      "name": "Water use rose by ten per cent. What next?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Check heat, leaks, salt in the feed, droppings, and ring the vet if there's no simple reason."
+        "text": "Check heat, leaks, feed salt and droppings. Call the vet if there is no simple explanation."
       }
     },
     {
@@ -341,7 +340,7 @@
       "name": "Do you supply family farms?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, in small packs via wholesalers. Contact us as a poultry feed supplements exporter in Salvador."
+        "text": "Yes, through importers and wholesalers. Contact us as a poultry feed supplements exporter in Salvador about small packs."
       }
     }
   ]

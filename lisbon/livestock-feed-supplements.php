@@ -1,5 +1,5 @@
 <?php $page_title = "Livestock Feed Supplement Supplier in Lisbon | Varah";
-  $description = "Livestock feed supplement range from India for Lisbon importers, sheep, goat and beef farms, estates, vets and mills from Varah Healthcare: rumen, iron.";
+  $description = "Livestock feed supplement range from India for Lisbon importers, sheep, goat and beef farms. Varah Healthcare offers rumen, bloat, iron and bone support.";
   $keyword = "Livestock Feed Supplements manufacturer in Lisbon,Livestock Feed Supplements supplier in Lisbon,Livestock Feed Supplements exporter in Lisbon,Third party manufacturing of livestock feed supplements in Lisbon,Private label livestock feed supplements in Lisbon";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,10 +68,10 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Livestock Feed Supplement Manufacturer in Lisbon</h1>
-                    <p class="vpro-product-subtitle">The Knife Grinder Whistles, and Everyone Looks in the Drawer</p>
+                    <p class="vpro-product-subtitle">Rumen, Iron, Bone and Stress Support for Grazing Herds and Flocks</p>
 
                     <div class="vpro-product-features">
-                        <p>A few notes on a little pan pipe, up and down, and an old man pushes a bicycle with a grindstone through the lane. Windows open. Do I have a blunt one? He takes it, tests it on his thumb, and gives some back: that one's still good. For sheep, goat and beef farms, estates, vets, mills and importers that need a livestock feed supplement manufacturer in Lisbon, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
+                        <p>Portugal's extensive farms follow the rain. Green pasture in autumn and spring gives way to dry grass, stubble and purchased forage in summer. For sheep, goat and beef farms, estates, vets, mills and importers that need a livestock feed supplement manufacturer in Lisbon, VARAH HEALTHCARE offers rumen, bloat, iron, bone and stress support from India.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For Merino and dairy sheep, goats, Alentejo cattle and calves</li>
                             <li><i class="fas fa-check"></i> For stubble, dry pasture, straw, acorns and hay</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">At the Grindstone</h2>
-                    <p class="vpro-science-desc">Watch your thumb.</p>
+                    <h2 class="vpro-science-title">Seasonal Pressure on Pasture</h2>
+                    <p class="vpro-science-desc">Plan each change before it begins.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>Blunt</h3>
-                                <p>It really is lacking. Work on it.</p>
+                                <h3>Late Summer</h3>
+                                <p>Mature grass is low in protein, and animals walk far to water.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Still Good</h3>
-                                <p>Give it back. Save your money.</p>
+                                <h3>First Rain</h3>
+                                <p>Fast green growth raises the risk of bloat, worms and clostridial disease.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>Rusty</h3>
-                                <p>A case for the vet.</p>
+                                <h3>Autumn Acorns</h3>
+                                <p>Large amounts, especially when green, can poison cattle.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Whistle,<br>Test, Grind</h2>
+      <h2>Prepare,<br>Change, Watch</h2>
       <p>
-        Sparks are normal.
+        Allow two to three weeks for a new feed.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Whistle</h3>
+        <h3>Step 1: Prepare</h3>
         <p>
-          Go through it twice a year.
+          Vaccinate on the vet's advice and test the forage.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Test</h3>
+        <h3>Step 2: Change</h3>
         <p>
-          Condition, dung, feed, teeth.
+          Introduce the new feed in small steps with hay available.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Grind</h3>
+        <h3>Step 3: Watch</h3>
         <p>
-          Only what is blunt.
+          Check dung, flank shape, appetite and stragglers daily.
         </p>
       </div>
     </div>
@@ -198,14 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>That One Is Still Good</h2>
-                <p>A tradesman who says it's still good has customers for life. A livestock feed supplement manufacturer in Lisbon's market would like to whistle through your farm twice a year in this way, in July and November, and hear what's blunt.</p>
-                <p>In July, under the oaks, the grass is white and dry. It contains energy that nobody can get at, for there's too little protein with it. A bit of protein in a block or cake, water at a sensible distance, shade, and dry ewes in good order: that's the sharpest tool. Yeast and herbs can support a rumen in a change of feed. They don't make straw into hay.</p>
-                <p>In November, after the first rain, everything's suddenly tender green. Now sheep are at risk from clostridia and bloat, and from worms. Vaccinate beforehand, give straw, let them on hungry never, briefly always.</p>
-                <p>Acorns are good, but green ones in quantity are poisonous for cattle. After a storm fence off the area and wait.</p>
-                <p>Tight flank and gasping: vet. The 100 ml bottle's meant for mild bloat, by label and if it's permitted. For sheep every product's read for copper. Bluetongue suspicion and lumpy skin disease have to be reported.</p>
-                <p>Whistle. One of you gets a bicycle, a grindstone or a round cheese for one, and a flute, and rides slowly past sheds, trough, store and lambing pen. At each the person responsible comes out and brings what's blunt in his opinion. The shepherd brings hoof trimmers. Really blunt, sparks fly, there you are. The woman from the feed store brings a tin for the rumen, half full. The grinder tests it with his thumb. What was it for? For the change to stubble in June. And how was the dung? Fine. Then it's still good, close it, that's for next June, if it hasn't expired. She's almost disappointed. The tractor driver comes with a ewe, that's not a knife, but all right. The grinder feels her back. Blunt, very! Teeth: two missing. Oh. Rusty, then. She goes on the list for the vet, or on the list to be sold. The boss comes last and brings a catalogue, forty pages, everything in it looks sharp. The man on the bicycle leafs through it, licks his thumb, leafs on, and gives it back. It cuts wonderfully, he says, paper. By the end there are four things on the slate: hoof trimmers, protein block for August, straw before the first grass, vaccine in October. A small dash is behind two of them, where a product could help for a week or so. When people hear the pipe in town they say that rain's coming. That's not true. But it does mean that somebody's looked in the drawer.</p>
-                <p>Teeth and grams: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a>. Convalescents: <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a>. Milk: <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>. A livestock feed supplement's only ground if it's blunt. What does the thumb say?</p>
+                <h2>Managing Sheep, Goats and Beef Through the Year</h2>
+                <p>Animals on the open oak pastures of the south must find much of their own feed. A livestock feed supplement manufacturer in Lisbon's market should know what that landscape offers in each month. In July there may be plenty of dry grass but too little protein to use it well. In November the problem can be the opposite, with soft green feed and little fibre.</p>
+                <p>Dry grass is digested better when the rumen microbes receive some protein. A block, cake or legume hay may provide it, with water within reasonable walking distance. Yeast and herbal rumen products can support a planned ration, but they do not turn straw into good hay. Dry ewes and pregnant cows should be fed according to condition.</p>
+                <p>Autumn growth calls for patience. Offer straw or hay before the first grazing period and keep hungry animals off lush clover or lucerne. The vet can plan clostridial vaccination and worm testing. Move stock gradually over two to three weeks. Rapid changes cause losses that no additive can reliably stop.</p>
+                <p>Bloat needs quick judgement. Mild cases may be supported with the 100 ml bloat product if a vet advises it and the label allows it. A tight left flank with laboured breathing is an emergency. Do not wait to see whether a drink works, because the pressure can stop the animal from breathing.</p>
+                <p>Oak trees bring shade and useful acorns, yet they also carry a risk. After strong wind, green acorns may cover the ground, and cattle that eat many can suffer kidney damage. Fence off affected areas and offer other feed. Call a vet for constipation, dark dung, dullness or swelling below the jaw.</p>
+                <p>Milking ewes and goats in central Portugal need steady energy and minerals in early lactation. Mixed farms must keep cattle products away from sheep unless copper has been checked. Iron support should follow a diagnosis, and bone products need to fit the total calcium and phosphorus in the ration. Kids and lambs being prepared for sale need the same slow introduction to concentrate as older animals.</p>
+                <p>Choose <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> for a measured daily supply, <a href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements">animal nutrition supplements</a> for recovery and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a> for milking cows. A livestock feed supplement does its best work when it supports a grazing plan that already covers water, forage and health.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Right for large and small ruminants</li>
                     <li><i class="fas fa-check-circle"></i> Rumen herbs, enzymes and live yeast</li>
@@ -223,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Supplier in Lisbon</h2>
-                <p>The four things on the slate are all a livestock feed supplement supplier in Lisbon needs for a start, with species, numbers and the month.</p>
-                <p>Estates calculate per hundred animals. A livestock feed supplement for free-ranging herds has to work in a block or trough, so ask whether that form exists.</p>
-                <p>The yeast strain's checked for authorisation first.</p>
-                <p>On the bicycle:</p>
+                <p>Give the species, number of animals, month and present grazing. A livestock feed supplement supplier in Lisbon can match these facts with the forms available.</p>
+                <p>Free-ranging groups are difficult to dose one by one. Ask whether a livestock feed supplement can be mixed in trough feed, and measure what each group eats.</p>
+                <p>Do not leave open bags in the field.</p>
+                <p>Products for extensive farms:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily cattle, sheep and goat minerals.</span></a>
                     <a class="vwb-product" href="animal-nutrition-supplements.php" title="Animal Nutrition Supplements"><h3>Animal Nutrition Supplements</h3><span>For iron, liver and vitamins.</span></a>
@@ -235,7 +235,7 @@
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For calves, by label.</span></a>
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For layers and broilers.</span></a>
                 </div>
-                <p>Breeders' associations: <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a seasonal pack of your own</a>.</p>
+                <p>Estates and mills can discuss <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a branded range</a>.</p>
             </div>
         </div>
     </section>
@@ -246,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Livestock Feed Supplement Exporter in Lisbon</h2>
-                <p>Microbial strains, enzymes and herbs are looked at one by one by the importer under feed law. If you need a livestock feed supplement exporter in Lisbon, ask us for this list, strain numbers included.</p>
-                <p>The next lane is <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
-                <p>What was still good? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Live yeast, enzymes and herbs are assessed separately under Union rules. If you need a livestock feed supplement exporter in Lisbon, ask us for the exact strains and ingredients.</p>
+                <p>Further preparation is described under <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export supply</a>.</p>
+                <p>Which season is hardest for your flocks? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -268,37 +268,37 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Usually some protein, water nearby and shade. Then they make better use of the grass.</p>
+                        <p>Usually some protein, water nearby and shade. These help them make better use of the grass.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Are acorns dangerous?</span>
+                        <span>Are acorns dangerous for cattle?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Green ones in large amounts can poison cattle. Fence off after storms and ask a vet about signs.</p>
+                        <p>Large amounts can poison them, especially when the acorns are green. Fence off affected areas and call a vet about any signs.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Is any yeast allowed in the EU?</span>
+                        <span>Is every yeast permitted in the EU?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, authorised strains count. A livestock feed supplement supplier in Lisbon should state the strain for the importer.</p>
+                        <p>No, permission applies to particular strains. A livestock feed supplement supplier in Lisbon should give the importer the strain name.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I get sheep through the first green?</span>
+                        <span>How should sheep start on autumn grass?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Vaccinate in time, give straw first, let them graze briefly. Contact us as a livestock feed supplement exporter in Lisbon for support by label.</p>
+                        <p>Vaccinate in time, offer hay first and graze briefly. Contact us as a livestock feed supplement exporter in Lisbon for product details.</p>
                     </div>
                 </div>
             </div>
@@ -316,31 +316,31 @@
       "name": "What do cattle on dry summer grass need most?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Usually some protein, water nearby and shade. Then they make better use of the grass."
+        "text": "Usually some protein, water nearby and shade. These help them make better use of the grass."
       }
     },
     {
       "@type": "Question",
-      "name": "Are acorns dangerous?",
+      "name": "Are acorns dangerous for cattle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Green ones in large amounts can poison cattle. Fence off after storms and ask a vet about signs."
+        "text": "Large amounts can poison them, especially when the acorns are green. Fence off affected areas and call a vet about any signs."
       }
     },
     {
       "@type": "Question",
-      "name": "Is any yeast allowed in the EU?",
+      "name": "Is every yeast permitted in the EU?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, authorised strains count. A livestock feed supplement supplier in Lisbon should state the strain for the importer."
+        "text": "No, permission applies to particular strains. A livestock feed supplement supplier in Lisbon should give the importer the strain name."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I get sheep through the first green?",
+      "name": "How should sheep start on autumn grass?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Vaccinate in time, give straw first, let them graze briefly. Contact us as a livestock feed supplement exporter in Lisbon for support by label."
+        "text": "Vaccinate in time, offer hay first and graze briefly. Contact us as a livestock feed supplement exporter in Lisbon for product details."
       }
     }
   ]

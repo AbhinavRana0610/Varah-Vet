@@ -74,15 +74,15 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Calcium Liquid Manufacturer in Tunis</h1>
-                    <p class="vpro-product-subtitle">The Romans Brought Water to the City From a Mountain a Hundred and Thirty Kilometres Away, Without a Pump, the Channel Just Slopes by a Few Fingers Every Hundred Steps</p>
+                    <p class="vpro-product-subtitle">Calving Support for Selected Dairy Cows and Short Courses for Laying Hens</p>
 
                     <div class="vpro-product-features">
-                        <p>Arches across the fields, as high as houses, then underground, then arches again. If it's too steep the water tears the channel apart. If it's too flat it stands still and goes green. It was walking for days, day and night. In the baths by the sea somebody was dipping a toe in, and up on the mountain a man was clearing leaves out of the spring. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Tunis, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
+                        <p>Green fodder is welcome on a dairy farm, but too much of it before calving can make calcium control more difficult. Hens face another challenge when summer heat lowers feed intake. For dairies, egg farms, vets, pharmacies and importers that need a calcium liquid manufacturer in Tunis, VARAH HEALTHCARE offers Calcium Gold and Calcium Xtrapower from India, with vitamin D3, B12, phosphorus and herbs.</p>
                         <ul class="vpro-features-list">
                             <li><i class="fas fa-check"></i> For cows a vet considers at risk around calving</li>
                             <li><i class="fas fa-check"></i> For laying hens where the label allows</li>
                             <li><i class="fas fa-check"></i> 6000 mg or 3000 mg calcium per 100 ml</li>
-                            <li><i class="fas fa-check"></i> A few fingers every hundred steps</li>
+                            <li><i class="fas fa-check"></i> Used with a dry-cow plan or complete layer feed</li>
                         </ul>
                     </div>
 
@@ -108,26 +108,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">Under the High Arches</h2>
-                    <p class="vpro-science-desc">It's flowing.</p>
+                    <h2 class="vpro-science-title">Three Checks Around Calving</h2>
+                    <p class="vpro-science-desc">They decide whether an oral liquid is suitable.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Spring</h3>
-                                <p>Feed and bone. The calcium comes from there.</p>
+                                <h3>Risk</h3>
+                                <p>Note age, milk yield, condition and any previous milk fever.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Slope</h3>
-                                <p>The body's own controls. Neither steep nor flat.</p>
+                                <h3>Swallowing</h3>
+                                <p>Give liquid only to an alert cow that stands and swallows normally.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Dry Hour</h3>
-                                <p>The first day. That's when you may help.</p>
+                                <h3>Ration</h3>
+                                <p>Review potassium, calcium, magnesium and the dry-cow forage.</p>
                             </div>
                         </li>
                     </ul>
@@ -142,9 +142,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Clear,<br>Level, Top Up</h2>
+      <h2>Prevent, Select<br>and Observe</h2>
       <p>
-        Leaves out.
+        Most of the work happens before calving.
       </p>
     </div>
 
@@ -158,9 +158,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Clear</h3>
+        <h3>Step 1: Prevent</h3>
         <p>
-          Keep dry-cow feed simple and right.
+          Change the close-up ration gradually with professional advice.
         </p>
       </div>
 
@@ -173,9 +173,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Level</h3>
+        <h3>Step 2: Select</h3>
         <p>
-          Look for the days the flow could stop.
+          Choose at-risk cows with the vet instead of dosing all of them.
         </p>
       </div>
 
@@ -190,9 +190,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Top Up</h3>
+        <h3>Step 3: Observe</h3>
         <p>
-          Add a dose there, and then no more.
+          Check standing, appetite and body warmth through the first two days.
         </p>
       </div>
     </div>
@@ -204,15 +204,15 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>Where Does the Flow Stop?</h2>
-                <p>In the baths somebody's shouting: no water! And they pour a bucket in down there, every day. A calcium liquid manufacturer in Tunis's market would rather walk back along the channel. Where does it stop? On the first day after calving, with the older ones, with those giving a lot. Why? As it was flowing too easily before: green fodder and bran, too much potassium, the body had no need to regulate anything.</p>
-                <p>So level it: in the last three weeks oat hay, straw, a measured amount of concentrate, magnesium, a bit of sun. Not too fat. After calving, slowly more.</p>
-                <p>For those the vet calls at risk you top up at the one dry spot: a dose by mouth after calving, if she's standing and swallowing. Another according to the label. By day three it's flowing by itself.</p>
-                <p>If she's lying down the arch has collapsed. No bucket. A vet, a drip, slowly.</p>
-                <p>With hens: in June, when they're panting, the flow gets thin. Coarse limestone in the late afternoon, cool water, D3. The liquid for days, if the label names hens.</p>
-                <p>Calcium Gold: 6000 mg in 100 ml. Calcium Xtrapower: 3000 mg. In both D3, B12, phosphorus, Shatavari and Jivanti, which the importer has cleared.</p>
-                <p>No water! In the bathtub sits the uncle, with soap in his hair. In the garden there's a channel, made out of gutters, on chairs, from the rain barrel at the back right into the bathroom window, the girl built it, with a spirit level. It ran for weeks. Now it's dripping. More pressure! he shouts. The nephew tips a whole barrel in at the top. Whoosh, two chairs fall over, the aunt's wet. Not like that, says the grandmother. She walks along it, she's got her hand in the gutter. Here it's still flowing. Here too. There, by the plum tree, it's standing, a chair's sunk in. That's the first day, says the vet, that's where the old cow is. One cup in there, exactly there. And in the evening one. In the meantime the girl puts a tile under the chair leg, a finger thick. It gurgles. It's moving. Ah, comes from the bathroom. On the mountain a watchman used to live by the spring, alone. He'd never been to the city. A traveller told him about the baths: marble, steam, a thousand people. And do they know where it comes from? he asked. The traveller hesitated. No, he said. The old man was picking out a leaf. That's how it should be, he said, he was pleased. If they knew it'd mean that it had stopped.</p>
-                <p>The slope: <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, for hens <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid's a cup, and one in the evening. Which chair's sunk in?</p>
+                <h2>Calcium Planning for Fresh Cows and Summer Eggs</h2>
+                <p>Potassium in lush green fodder can reduce a cow's ability to regulate calcium at calving. A calcium liquid manufacturer in Tunis's market should therefore ask about forage before discussing dose. Mature oat hay or straw may fit part of the close-up ration after analysis. It has to be balanced with enough protein, energy and magnesium.</p>
+                <p>Older cows and high producers need closer observation, especially if they had milk fever before. Your vet may recommend oral calcium for selected animals around calving. Give it slowly while the cow stands with her head in a natural position. Follow the label for the amount and interval, and stop if she coughs or cannot swallow.</p>
+                <p>A cow that is down, cold or confused needs a veterinarian without delay. Do not give calcium, water or oil by mouth. Support her on her chest and move hard objects away. Injected calcium needs careful medical use, since an unsuitable dose or speed can affect the heart.</p>
+                <p>Egg farms should prepare for hot weather in advance. Offer coarse limestone later in the day, keep water cool and check that the layer feed is fresh. Hens that eat less take in less calcium, protein and vitamins together. A liquid may help for a short labelled period, but it is not a replacement for feed.</p>
+                <p>Shell faults can also follow age, infection, poor vitamin D3, rough collection or an unsuitable phosphorus level. Count soft, thin and cracked eggs separately for a week. If the pattern continues, ask a poultry vet and the feed mill to investigate. This is more reliable than changing products every few days.</p>
+                <p>Per 100 ml, Calcium Gold has 6000 mg calcium, and Calcium Xtrapower has 3000 mg. The two products include vitamin D3, B12, phosphorus, Shatavari and Jivanti. Species, herbal ingredients and claims should be checked by the importer, while the user follows the approved label.</p>
+                <p>Keep a short record of each case. Note the calving date, age of the cow, product, amount, time and result. After one season, the vet can see whether the dry-cow ration needs to change.</p>
+                <p>For the wider plan, read <a href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements">dairy cattle feed supplements</a>, <a href="mineral-mixture.php" title="Mineral Mixture">mineral mixture</a> and <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a>. Calcium liquid can assist at a critical moment, but preparation of the ration decides how often that moment becomes a problem.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> Gold with 6000 mg per 100 ml</li>
                     <li><i class="fas fa-check-circle"></i> Xtrapower with 3000 mg per 100 ml</li>
@@ -230,10 +230,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Supplier in Tunis</h2>
-                <p>Green fodder before calving, age, litres? A calcium liquid supplier in Tunis walks along the channel with those. For hens panting, cracks, lime.</p>
-                <p>Pharmacies stand at the lower end. Calcium liquid sells better there with one question: which day is it?</p>
-                <p>In the shade, shut tight.</p>
-                <p>Along the same arches:</p>
+                <p>Dairies should provide close-up forage, number of calvings and past cases. Egg farms can add hen age and shell records. A calcium liquid supplier in Tunis can then explain which strength and pack may be relevant.</p>
+                <p>Veterinary pharmacies should separate cow and poultry directions at the counter. Calcium liquid can be measured incorrectly when a customer relies on memory instead of the label.</p>
+                <p>Return caps tightly and keep bottles away from windows.</p>
+                <p>Products for the wider calcium plan:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="dairy-cattle-feed-supplements.php" title="Dairy Cattle Feed Supplements"><h3>Dairy Cattle Feed Supplements</h3><span>For cows in milk.</span></a>
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For daily ruminant minerals.</span></a>
@@ -242,7 +242,7 @@
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For rumen and stress.</span></a>
                     <a class="vwb-product" href="chick-feed-supplements.php" title="Chick Feed Supplements"><h3>Chick Feed Supplements</h3><span>For the first days.</span></a>
                 </div>
-                <p>Pharmacies might channel <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a label of their own</a>.</p>
+                <p>Clinics can ask for <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their own bottle design</a>.</p>
             </div>
         </div>
     </section>
@@ -253,9 +253,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Calcium Liquid Exporter in Tunis</h2>
-                <p>Liquids by ship in July cook on deck, so ask for a place below, or send them in winter. If you need a calcium liquid exporter in Tunis, reckon with that.</p>
-                <p>To the baths: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
-                <p>Gurgling? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>Liquids need a suitable bottle, seal, carton and storage plan. To work with a calcium liquid exporter in Tunis, agree on these points after the importer has checked composition and label.</p>
+                <p>See <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a> for document stages.</p>
+                <p>To compare the two strengths, <a href="../contact-us.php" title="Contact Us">send herd or flock details</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -271,41 +271,41 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>Why do cows on green fodder get milk fever?</span>
+                        <span>Why can green fodder increase milk fever risk?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Lots of potassium before calving makes it hard to regulate calcium. Oat hay and straw suit the last weeks better.</p>
+                        <p>It may contain much potassium, which can disturb calcium regulation around calving. Test the forage and plan the ration with an adviser.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How many doses?</span>
+                        <span>How many oral doses should a cow receive?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>As the label says, usually round calving and only for cows at risk. Not daily for weeks.</p>
+                        <p>Follow the label and your vet's advice. The product is for selected cows around calving, not for daily use over many weeks.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>What if she's down?</span>
+                        <span>What if the cow cannot stand?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A vet immediately and nothing by mouth. A calcium liquid supplier in Tunis has to put that first.</p>
+                        <p>Give nothing by mouth. A calcium liquid supplier in Tunis should direct you to emergency veterinary care.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>Which containers do you have?</span>
+                        <span>Which containers can be ordered?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>500 ml to 20 litres. Contact us as a calcium liquid exporter in Tunis.</p>
+                        <p>The range extends from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tunis for available packing.</p>
                     </div>
                 </div>
             </div>
@@ -320,34 +320,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do cows on green fodder get milk fever?",
+      "name": "Why can green fodder increase milk fever risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Lots of potassium before calving makes it hard to regulate calcium. Oat hay and straw suit the last weeks better."
+        "text": "It may contain much potassium, which can disturb calcium regulation around calving. Test the forage and plan the ration with an adviser."
       }
     },
     {
       "@type": "Question",
-      "name": "How many doses?",
+      "name": "How many oral doses should a cow receive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As the label says, usually round calving and only for cows at risk. Not daily for weeks."
+        "text": "Follow the label and your vet's advice. The product is for selected cows around calving, not for daily use over many weeks."
       }
     },
     {
       "@type": "Question",
-      "name": "What if she's down?",
+      "name": "What if the cow cannot stand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A vet immediately and nothing by mouth. A calcium liquid supplier in Tunis has to put that first."
+        "text": "Give nothing by mouth. A calcium liquid supplier in Tunis should direct you to emergency veterinary care."
       }
     },
     {
       "@type": "Question",
-      "name": "Which containers do you have?",
+      "name": "Which containers can be ordered?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "500 ml to 20 litres. Contact us as a calcium liquid exporter in Tunis."
+        "text": "The range extends from 500 ml to 20 litres. Contact us as a calcium liquid exporter in Tunis for available packing."
       }
     }
   ]

@@ -1,5 +1,5 @@
 <?php $page_title = "Chick Feed Supplier in Salvador | Varah Healthcare";
-  $description = "Chick feed supplements from India for Salvador hatcheries, broiler farms, family keepers, shops and importers from Varah Healthcare: early vitamins.";
+  $description = "Chick feed supplements for Salvador hatcheries, broiler growers and layer farms from Varah Healthcare, India: early vitamins, liver and kidney support.";
   $keyword = "Chick Feed Supplements manufacturer in Salvador,Chick Feed Supplements supplier in Salvador,Chick Feed Supplements exporter in Salvador,Third party manufacturing of chick feed supplements in Salvador,Private label chick feed supplements in Salvador";
   include('header.php'); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
@@ -68,12 +68,12 @@
                     <div class="vpro-details-bg"></div>
 
                     <h1 class="vpro-product-title">Chick Feed Manufacturer in Salvador</h1>
-                    <p class="vpro-product-subtitle">In Winter the Whales Come Up From the Ice to Have Their Calves in Warm Shallow Water, Where There Is Nothing to Eat</p>
+                    <p class="vpro-product-subtitle">First-Week Vitamins and Organ Support for Warm and Humid Regions</p>
 
                     <div class="vpro-product-features">
-                        <p>Four thousand kilometres, for a bay with water like a bath. The calf's as heavy as a car, and hasn't any fat on it yet. In the ice it'd be dead in an hour. Here it's lying on its mother's back, slipping off, being pushed up for air. It drinks hundreds of litres a day. She hasn't eaten a thing for months. She knew what the water was like before she had it. For hatcheries, broiler farms, family keepers, shops and importers that need a chick feed manufacturer in Salvador, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India.</p>
+                        <p>Warm weather does not remove the need for brooding. Chicks still require a warm floor on arrival, and nights in Bahia's highlands can be cool. For hatcheries, integrated farms, layer units, small keepers and importers that need a chick feed manufacturer in Salvador, VARAH HEALTHCARE offers early vitamins with liver and kidney support from India, to be used for short periods.</p>
                         <ul class="vpro-features-list">
-                            <li><i class="fas fa-check"></i> For hatcheries, integrated farms, layer units and yards</li>
+                            <li><i class="fas fa-check"></i> For hatcheries, integrated farms, layer units and small flocks</li>
                             <li><i class="fas fa-check"></i> For broilers, layers and free-range breeds</li>
                             <li><i class="fas fa-check"></i> Vitamins for a few days, in clean water</li>
                             <li><i class="fas fa-check"></i> Liver and kidney support on a vet's advice</li>
@@ -102,26 +102,26 @@
                 </div>
 
                 <div class="vpro-science-text">
-                    <h2 class="vpro-science-title">In the Shallow Bay</h2>
-                    <p class="vpro-science-desc">There, a small back.</p>
+                    <h2 class="vpro-science-title">What the Pattern of Chicks Shows</h2>
+                    <p class="vpro-science-desc">Look for a minute without disturbing them.</p>
 
                     <ul class="vpro-science-features">
                         <li>
                             <div>
-                                <h3>The Warm Bay</h3>
-                                <p>A house heated before they come.</p>
+                                <h3>Piled Up</h3>
+                                <p>They are cold, or a draught is blowing on them.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Push Up</h3>
-                                <p>Help to the drinker, one by one.</p>
+                                <h3>Along the Edges</h3>
+                                <p>The centre is too hot or the air is stale.</p>
                             </div>
                         </li>
                         <li>
                             <div>
-                                <h3>The Milk</h3>
-                                <p>Starter. Rich, fresh, always there.</p>
+                                <h3>Loose Groups</h3>
+                                <p>Heat, light and access to feed are about right.</p>
                             </div>
                         </li>
                     </ul>
@@ -136,9 +136,9 @@
   <div class="container">
     <div class="heading">
       <span class="tag">OUR WORK PROCESS</span>
-      <h2>Choose,<br>Warm, Lift</h2>
+      <h2>Before the<br>Truck Arrives</h2>
       <p>
-        Four thousand kilometres.
+        Late preparation cannot be made up afterwards.
       </p>
     </div>
 
@@ -152,9 +152,9 @@
           </svg>
           <!-- <span class="step-number">1</span> -->
         </div>
-        <h3>Step 1: Choose</h3>
+        <h3>Step 1: Heat the Floor</h3>
         <p>
-          Have the place ready in advance.
+          Concrete may need a full day to warm through.
         </p>
       </div>
 
@@ -167,9 +167,9 @@
           </svg>
           <!-- <span class="step-number">2</span> -->
         </div>
-        <h3>Step 2: Warm</h3>
+        <h3>Step 2: Fill the Drinkers</h3>
         <p>
-          Floor, not just air. Then measure.
+          Use fresh water that has not stood in a hot pipe.
         </p>
       </div>
 
@@ -184,9 +184,9 @@
           </svg>
           <!-- <span class="step-number">3</span> -->
         </div>
-        <h3>Step 3: Lift</h3>
+        <h3>Step 3: Spread the Feed</h3>
         <p>
-          Show the weak ones where to drink.
+          Place starter on paper close to the water.
         </p>
       </div>
     </div>
@@ -198,15 +198,14 @@
     <section class="vwb-section vwb-alt">
         <div class="vpro-container">
             <div class="vwb-inner">
-                <h2>What's the Water Like Where They Land?</h2>
-                <p>The whale travels for weeks, for the sake of a temperature. A chick feed manufacturer in Salvador's market sometimes sees people switch the heater on when the lorry's already hooting. A concrete floor takes a day. Thirty-two degrees on the litter, in the tropics too: in the highlands inland it's fourteen at night in July.</p>
-                <p>On the coast it's rather the opposite. Damp, hot, fans. Watch how they're lying: in a heap, cold. At the edge with beaks open, hot. Spread out like freckles, right.</p>
-                <p>Drinkers at eye level, water fresh, not from the hot pipe. Dip a few beaks in. Crops in the evening: full, soft.</p>
-                <p>Vitamins by the label for some days, if the trip was long or the start rough. If you're a contract grower, ask your company, they've got their plan.</p>
-                <p>Free-range breeds have the same first week as any others. They go outside later.</p>
-                <p>Vaccines, coccidiosis, bird flu: vet, clean boots, no wild birds, report deaths.</p>
-                <p>Give them a bay. The bathtub's full to a hand's width, with ducks in it, and the uncle's coming from the kitchen, he's the whale, he's got a grey blanket on, on his back's the nephew, he's the calf. In! Wait, says the girl. She sticks her elbow in. That's nineteen, she says, that's the ice. They're standing in the corridor, he's heavy, he's getting heavier. The grandmother pours hot water in, stirs, feels, pours. That's how you do it on the day before, says the vet to the uncle, not with the calf on your back. Now. Thirty-two. In. The nephew slides off, glug. Push him up! Pfff. Under again. Up. The third time he finds the edge by himself. The bottle: there's milk in it, that's crumbs, and in the first three some drops of something in a small measuring glass, as he's been four thousand kilometres on the road, says the vet, and draws three lines on the tiles. The uncle asks if there's anything for him, too. No. He's a whale. He looks at the kitchen door. For three months? His stomach's rumbling, the ducks are trembling. When the calf's strong enough they swim back down together, and out there, from the boats, you see two spouts, a tall one and one that's rather small and a bit crooked. The captain switches off his engine. He's got a microphone and he usually explains things. At that point, he says, he always forgets what.</p>
-                <p>When they swim off: <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins are three lines on the tiles. What does your elbow say?</p>
+                <h2>Brooding on the Coast and in the Highlands</h2>
+                <p>Measure warmth where the chicks sit. A chick feed manufacturer in Salvador's market should recommend a thermometer in the litter, at about 30 to 32 degrees on arrival. Air may feel hot to a person while the concrete below is still cool. In higher inland areas, winter nights can drop well below the comfort level of day-old birds.</p>
+                <p>On the coast, humidity is the larger problem. Chicks lose heat by panting, and moist air makes this less effective. Fans should move air without blowing directly on the youngest birds. Remove wet litter around drinkers the same day, since dampness increases ammonia and favours coccidiosis.</p>
+                <p>Watch the first drink. Dip a few beaks gently, tap the nipples and make sure that every bird finds water. In the evening, feel crops from several parts of the house. They should be soft and full. If many are empty, look at light, temperature and distance to feed before reaching for a product.</p>
+                <p>Vitamins can support chicks after a long or hot journey, for the days stated on the label. Mix only what will be used that day. Warm water loses quality quickly, so leftovers should be thrown away. Starter feed supplies vitamins every day, and a longer course is not automatically better.</p>
+                <p>Free-range breeds need the same careful first week as commercial birds. They may go outside only when they are feathered and the weather is suitable. Give a complete starter, not kitchen scraps or whole maize alone. A fenced area that dries quickly after rain lowers disease risk later. Lock the birds in at night, since rats and other predators take many young chicks.</p>
+                <p>Contract growers must follow the feeding and medicine plan of their company. Liver or kidney support is considered when a veterinarian has a reason for it. Repeated deaths, bloody droppings, breathing noise or swollen heads need a rapid diagnosis. Keep boots, crates and visitors from carrying infection between houses, and look after the youngest flock first each day.</p>
+                <p>For later stages read <a href="poultry-feed-supplements.php" title="Poultry Feed Supplements">poultry feed supplements</a> and <a href="growth-promoter-supplements.php" title="Growth Promoter Supplements">growth promoter supplements</a>. The chick feed vitamins give brief support after arrival, and careful brooding does the rest of the work.</p>
                 <ul class="vwb-benefits">
                     <li><i class="fas fa-check-circle"></i> For small sheds and larger houses</li>
                     <li><i class="fas fa-check-circle"></i> Vitamins that dissolve in water</li>
@@ -224,10 +223,10 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Supplier in Salvador</h2>
-                <p>What was the floor temperature an hour before they came? A chick feed supplier in Salvador would like that in degrees. Breed, number, hours on the road.</p>
-                <p>Shops inland sell a hundred at a time on order. Chick feed vitamins in a sachet for a hundred would go with it.</p>
-                <p>Dry, dark, not in the shop window.</p>
-                <p>In the same bay:</p>
+                <p>We would like to know bird type, weekly placement and the time chicks spend on the road. A chick feed supplier in Salvador can then recommend sachets or tubs.</p>
+                <p>Farm shops can hand out a simple list for the first seven days. Chick feed vitamins belong near the end of that list, because warmth, water and starter decide more.</p>
+                <p>Keep a dry spoon in the tub and never use a wet hand.</p>
+                <p>Poultry items and other groups:</p>
                 <div class="vwb-products">
                     <a class="vwb-product" href="poultry-feed-supplements.php" title="Poultry Feed Supplements"><h3>Poultry Feed Supplements</h3><span>For growing birds and layers.</span></a>
                     <a class="vwb-product" href="growth-promoter-supplements.php" title="Growth Promoter Supplements"><h3>Growth Promoter Supplements</h3><span>For broiler amino acids.</span></a>
@@ -236,7 +235,7 @@
                     <a class="vwb-product" href="mineral-mixture.php" title="Mineral Mixture"><h3>Mineral Mixture</h3><span>For ruminants, not for chicks.</span></a>
                     <a class="vwb-product" href="livestock-feed-supplements.php" title="Livestock Feed Supplements"><h3>Livestock Feed Supplements</h3><span>For cattle, sheep and goats.</span></a>
                 </div>
-                <p>Hatcheries might pass on <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">a sachet of their own</a>.</p>
+                <p>Hatcheries can have <a href="private-label-animal-feed-supplement.php" title="Private Label Animal Feed Supplement">their name on the pack</a>.</p>
             </div>
         </div>
     </section>
@@ -247,9 +246,9 @@
         <div class="vpro-container">
             <div class="vwb-inner">
                 <h2>Chick Feed Exporter in Salvador</h2>
-                <p>Vitamins, class, registration, Portuguese text: importer. If you want a chick feed exporter in Salvador, say how many litres one sachet's to be for.</p>
-                <p>Back to the south: <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">export planning</a>.</p>
-                <p>Pfff? <a href="../contact-us.php" title="Contact Us">Tell us</a> or call +91-8475070000.</p>
+                <p>The importer needs the vitamin levels, carrier and directions for each pack. Anyone looking for a chick feed exporter in Salvador should also ask how the powder behaves in local water.</p>
+                <p>Packing and papers are on <a href="export-animal-feed-supplements.php" title="Export Animal Feed Supplements">the export page</a>.</p>
+                <p>For sachet or tub options, <a href="../contact-us.php" title="Contact Us">contact our team</a> or call +91-8475070000.</p>
             </div>
         </div>
     </section>
@@ -265,21 +264,21 @@
             <div class="vpro-faq-container">
                 <div class="vpro-faq-item active">
                     <div class="vpro-faq-question">
-                        <span>When should I start heating?</span>
+                        <span>When should heating begin?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>A day or so earlier for concrete, so that the litter itself is warm when they come.</p>
+                        <p>About a day earlier for concrete floors, so that the litter itself is warm when the chicks arrive.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>How do I read the way they lie?</span>
+                        <span>How do I read the way chicks lie?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>In a heap means cold, at the edge and gaping means hot, evenly spread means right.</p>
+                        <p>Piled together means cold, panting along the edges means hot, and evenly spread means comfortable.</p>
                     </div>
                 </div>
 
@@ -289,17 +288,17 @@
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>No, the first week is the same. A chick feed supplier in Salvador should tell you that.</p>
+                        <p>No, the first week is the same. A chick feed supplier in Salvador should recommend warmth, starter and clean water for them too.</p>
                     </div>
                 </div>
 
                 <div class="vpro-faq-item">
                     <div class="vpro-faq-question">
-                        <span>May I use it as a contract grower?</span>
+                        <span>May contract growers use it?</span>
                         <i class="fas fa-chevron-down"></i>
                     </div>
                     <div class="vpro-faq-answer">
-                        <p>Only if your company agrees. Contact us as a chick feed exporter in Salvador for the label to show them.</p>
+                        <p>Only if the company agrees. Contact us as a chick feed exporter in Salvador for the label and composition to show them.</p>
                     </div>
                 </div>
             </div>
@@ -314,18 +313,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When should I start heating?",
+      "name": "When should heating begin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A day or so earlier for concrete, so that the litter itself is warm when they come."
+        "text": "About a day earlier for concrete floors, so that the litter itself is warm when the chicks arrive."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I read the way they lie?",
+      "name": "How do I read the way chicks lie?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In a heap means cold, at the edge and gaping means hot, evenly spread means right."
+        "text": "Piled together means cold, panting along the edges means hot, and evenly spread means comfortable."
       }
     },
     {
@@ -333,15 +332,15 @@
       "name": "Do free-range chicks need a different start?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, the first week is the same. A chick feed supplier in Salvador should tell you that."
+        "text": "No, the first week is the same. A chick feed supplier in Salvador should recommend warmth, starter and clean water for them too."
       }
     },
     {
       "@type": "Question",
-      "name": "May I use it as a contract grower?",
+      "name": "May contract growers use it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only if your company agrees. Contact us as a chick feed exporter in Salvador for the label to show them."
+        "text": "Only if the company agrees. Contact us as a chick feed exporter in Salvador for the label and composition to show them."
       }
     }
   ]
